@@ -1,0 +1,22 @@
+---
+description: Load protocol and critical traps for ALTTP JP1.0 SNES assembly
+globs: **/*.asm
+alwaysApply: false
+---
+
+# ALTTP JP1.0 ASM Protocol
+
+- Read `.cursor/skills/alttp-jp-asm/SKILL.md` first, then open only the 1–2 `reference/` files needed for your task.
+- Grep `symbols_wram.asm`, `symbols_sram.asm`, `symbols_apu.asm`, and `values.asm` for matching lines instead of reading them whole.
+- Do not redefine Futaba's built-in PPU/APU register names (`INIDISP`, `NMITIMEN`, `VMADDR`, etc.).
+
+## Hard Traps (details in `reference/`)
+
+1. **8-bit default:** Reset ends in `SEP #$30`; match `REP`/`SEP` or `PHP`/`PLP` around width changes.
+2. **Direct page:** `D` stays `$0000` except the polyhedral IRQ thread (`$1F00`).
+3. **Stack:** `$7E0137`–`$7E01FF` (`STACK`); overflow corrupts `SONGBANK` and `ANIMVRAM`.
+4. **Scrap:** `SCRAP00`–`SCRAP0F` (`$7E0000`–`$7E000F`) are volatile across calls and NMI.
+5. **NMI lag:** Nonzero `LAG` (`$7E0012`) skips bulk DMA updates (stripes, CGRAM, HUD, OAM, sprites, tilemaps) and joypad read.
+6. **Volatile VRAM:** Byte range `$8000`–`$87FF` is overwritten every non-lag frame by Link/item/follower DMA.
+7. **Shared palettes & CGRAM:** `DOCGRAM` uploads all `$200` bytes from `$7EC500`; `COLROOM` swaps Link between sprite palettes 0 and 7; filters rewrite shared rows.
+8. **Persistent SRAM:** `FREESRAM` (`$701E00`) survives sessions; saves require both `SCHKSML` (`$55AA`) and `SAVECKSML` (`$5A5A` sum).
