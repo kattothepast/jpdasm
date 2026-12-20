@@ -11182,6 +11182,7 @@ WaterSwitch_ReleaseGate:
 
 ;===================================================================================================
 
+; The pointer table entries are |06BB1A| dw WaterSwitch_OAMData.step_0, |06BB1C| dw WaterSwitch_OAMData.step_1, |06BB1E| dw WaterSwitch_OAMData.step_2, |06BB20| dw WaterSwitch_OAMData.step_3, |06BB22| dw WaterSwitch_OAMData.step_4, |06BB24| dw WaterSwitch_OAMData.step_5, |06BB26| dw WaterSwitch_OAMData.step_6, and |06BB28| dw WaterSwitch_OAMData.step_7.
 WaterSwitch_OAMData:
 .step_0
 |06BA6A| db $04, $14, $DC, $20

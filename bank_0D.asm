@@ -17632,6 +17632,7 @@ ItemMenuNameText_Bow:
 
 ;===================================================================================================
 
+; The pointer table entries are |0DFAB3| dw ItemIcons.bows, |0DFAB5| dw ItemIcons.booms, |0DFAB7| dw ItemIcons.hook, |0DFAB9| dw ItemIcons.bombs, |0DFABB| dw ItemIcons.powder, |0DFABD| dw ItemIcons.fire_rod, |0DFABF| dw ItemIcons.ice_rod, |0DFAC1| dw ItemIcons.bombos, |0DFAC3| dw ItemIcons.ether, |0DFAC5| dw ItemIcons.quake, |0DFAC7| dw ItemIcons.lamp, |0DFAC9| dw ItemIcons.hammer, |0DFACB| dw ItemIcons.flute, |0DFACD| dw ItemIcons.net, |0DFACF| dw ItemIcons.book, |0DFAD1| dw ItemIcons.bottles, |0DFAD3| dw ItemIcons.somaria, |0DFAD5| dw ItemIcons.byrna, |0DFAD7| dw ItemIcons.cape, |0DFAD9| dw ItemIcons.mirror, |0DFADB| dw ItemIcons.gloves, |0DFADD| dw ItemIcons.boots, |0DFADF| dw ItemIcons.flippers, |0DFAE1| dw ItemIcons.pearl, |0DFAE3| dw ItemIcons.unused_nothing, |0DFAE5| dw ItemIcons.sword, |0DFAE7| dw ItemIcons.shield, |0DFAE9| dw ItemIcons.mail, |0DFAEB| dw ItemIcons.bottles, |0DFAED| dw ItemIcons.bottles, |0DFAEF| dw ItemIcons.bottles, |0DFAF1| dw ItemIcons.bottles, and |0DFAF3| dw ItemIcons.white_glove.
 ItemIcons:
 
 .bows

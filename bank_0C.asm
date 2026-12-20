@@ -15403,6 +15403,7 @@ Attract_TriggerBGDMA:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CF105| dw AttractOAMData.king_size, |0CF107| dw AttractOAMData.mantle_size, |0CF109| dw AttractOAMData.king_offset_x, |0CF10B| dw AttractOAMData.mantle_offset_x, |0CF10D| dw AttractOAMData.king_offset_y, |0CF10F| dw AttractOAMData.mantle_offset_y, |0CF111| dw AttractOAMData.king_char, |0CF113| dw AttractOAMData.mantle_char, |0CF115| dw AttractOAMData.king_prop, and |0CF117| dw AttractOAMData.mantle_prop.
 AttractOAMData:
 
 .king_size
@@ -15439,6 +15440,7 @@ AttractOAMData:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0CF2B8| dw AttractAgahnimOAM.char_step0, |0CF2BA| dw AttractAgahnimOAM.char_step1, |0CF2BC| dw AttractAgahnimOAM.char_step2, |0CF2BE| dw AttractAgahnimOAM.char_step3, |0CF2C0| dw AttractAgahnimOAM.char_step4, |0CF2C2| dw AttractAgahnimOAM.prop_step0, |0CF2C4| dw AttractAgahnimOAM.prop_step1, |0CF2C6| dw AttractAgahnimOAM.prop_step2, |0CF2C8| dw AttractAgahnimOAM.prop_step0, |0CF2CA| dw AttractAgahnimOAM.prop_step0, |0CF4BA| dw AttractAgahnimOAM.char_step3, |0CF4BC| dw AttractAgahnimOAM.char_step5, |0CF4BE| dw AttractAgahnimOAM.char_step3, |0CF4C0| dw AttractAgahnimOAM.char_step6, |0CF4C2| dw AttractAgahnimOAM.char_step3, |0CF4C4| dw AttractAgahnimOAM.char_step5, |0CF4C6| dw AttractAgahnimOAM.char_step3, and |0CF4C8| dw AttractAgahnimOAM.char_step4.
 AttractAgahnimOAM:
 
 .size
@@ -15486,6 +15488,7 @@ AttractAgahnimOAM:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0CF4B6| dw AttractAltarMaidenOAM.char_step0 and |0CF4B8| dw AttractAltarMaidenOAM.char_step1.
 AttractAltarMaidenOAM:
 
 .size
@@ -15508,6 +15511,7 @@ AttractAltarMaidenOAM:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0CF49E| dw AttractAltarMaidenShadowOAM.offset_x_step0, |0CF4A0| dw AttractAltarMaidenShadowOAM.offset_x_step0, |0CF4A2| dw AttractAltarMaidenShadowOAM.offset_x_step1, |0CF4A4| dw AttractAltarMaidenShadowOAM.offset_x_step1, |0CF4A6| dw AttractAltarMaidenShadowOAM.offset_x_step2, |0CF4A8| dw AttractAltarMaidenShadowOAM.offset_x_step2, |0CF4AA| dw AttractAltarMaidenShadowOAM.offset_x_step3, and |0CF4AC| dw AttractAltarMaidenShadowOAM.offset_x_step4.
 AttractAltarMaidenShadowOAM:
 
 .size
@@ -15543,6 +15547,7 @@ AttractAltarMaidenShadowOAM:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CF4D1| dw DramagahnimSpellOAM.char_step0, |0CF4D3| dw DramagahnimSpellOAM.char_step1, |0CF4D5| dw DramagahnimSpellOAM.prop_step0, and |0CF4D7| dw DramagahnimSpellOAM.prop_step1.
 DramagahnimSpellOAM:
 
 .size
@@ -15593,6 +15598,7 @@ DramagahnimSpellOAM:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0CF5C4| dw AttractTelebubbleOAM.step0_offset_x, |0CF5C6| dw AttractTelebubbleOAM.step1_offset_x, |0CF5C8| dw AttractTelebubbleOAM.step0_offset_y, |0CF5CA| dw AttractTelebubbleOAM.step1_offset_y, |0CF5CC| dw AttractTelebubbleOAM.step0_char, |0CF5CE| dw AttractTelebubbleOAM.step1_char, |0CF5D0| dw AttractTelebubbleOAM.step0_prop, and |0CF5D2| dw AttractTelebubbleOAM.step1_prop.
 AttractTelebubbleOAM:
 
 .size
