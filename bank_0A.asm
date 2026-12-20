@@ -8448,7 +8448,8 @@ OverworldMap_CheckForCrystal:
 |0AC5EB| RTS
 
 ;===================================================================================================
-; Byte table indexed by map scroll. Callers store the byte in $0F; one path then overwrites $0F.
+; Byte table indexed by map scroll. One caller stores the byte in $0F and then overwrites $0F.
+; The other caller keeps the byte in $0F and later compares it with $E2.
 ; TODO: the drawn meaning of each byte is still unverified
 ;===================================================================================================
 WorldMap_SpritePositions:

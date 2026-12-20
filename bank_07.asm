@@ -20972,7 +20972,9 @@ DominantDiagonalDirection:
 |07E65A| db $08, $04, $02, $01
 
 ;===================================================================================================
-; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny. TODO: whether the unlabeled $02 entries are reachable
+; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny and stored in $00 as the animation timer.
+; Index is $2F>>1, plus 4 when $5E is $06 or when on ice, or $0C for straight stair doors and grabbing.
+; TODO: whether the unlabeled $02 entries are reachable
 ;===================================================================================================
 WalkAnimationTimer_other:
 |07E65E| db $04 ; bunny/carry walk up
@@ -21418,6 +21420,8 @@ HandleLinkAnimation_Swimming:
 
 pool HandleLinkAnimation_Dash
 
+; HandleLinkAnimation_Dash selects an index from $0374 against .thresholds, then loads
+; .timers_a_idk (index shifted left 3) or .timers_charge and compares that byte with the incremented $2D counter.
 ; TODO how to get most of these values?
 .timers_a_idk
 |07E82B| db $03, $03, $05, $03, $03, $03, $05, $03
