@@ -5696,6 +5696,16 @@ FluteMenu_AdvanceMode:
 
 ;===================================================================================================
 
+; The source line is |0AB838| LDA.l FluteMenuNumbers.pos_x_low,X.
+; The source line is |0AB843| LDA.l FluteMenuNumbers.pos_x_high,X.
+; The source line is |0AB84E| LDA.l FluteMenuNumbers.pos_y_low,X.
+; The source line is |0AB859| LDA.l FluteMenuNumbers.pos_y_high,X.
+; The source line is |0AB86B| LDA.l FluteMenuNumbers.char,X.
+; The source line is |0AB884| LDA.l FluteMenuNumbers.pos_x_low,X.
+; The source line is |0AB88F| LDA.l FluteMenuNumbers.pos_x_high,X.
+; The source line is |0AB89A| LDA.l FluteMenuNumbers.pos_y_low,X.
+; The source line is |0AB8A5| LDA.l FluteMenuNumbers.pos_y_high,X.
+; The source line is |0AB8B7| LDA.l FluteMenuNumbers.char,X.
 FluteMenuNumbers:
 .char
 |0AB77B| db $7F
@@ -6124,6 +6134,7 @@ FluteMenu_FadeInAndQuack:
 
 ;===================================================================================================
 
+; The source line is |029EC0| JSL SpawnLandingDuck.
 #SpawnLandingDuck:
 |0AB990| STZ.w $0200
 |0AB993| STZ.b $B0
@@ -6162,6 +6173,7 @@ Module0E_07_OverworldMap:
 
 ;===================================================================================================
 
+; The source line is |0AB9C9| BNE EXIT_0AB9C6.
 #EXIT_0AB9C6:
 |0AB9C6| RTL
 
@@ -6386,12 +6398,16 @@ UNREACHABLE_0ABAD5:
 
 ;===================================================================================================
 
+; The source line is |0ABB4C| LDA.l WorldMap_BaseZoom,X.
 WorldMap_BaseZoom:
 |0ABAE3| db $21 ; zoomed out
 |0ABAE4| db $0C ; zoomed in
 
 ;===================================================================================================
 
+; The source line is |0ABBC7| ADC.l WorldMap_PanMovements,X.
+; The source line is |0ABBE9| ADC.l WorldMap_PanMovements,X.
+; The source line is |0ABD22| ADC.l WorldMap_PanMovements.
 WorldMap_PanMovements:
 |0ABAE5| dw $0000 ; none
 |0ABAE7| dw $0000 ; none
@@ -6404,6 +6420,8 @@ WorldMap_PanMovements:
 
 ;===================================================================================================
 
+; The source line is |0ABBC0| CMP.l WorldMap_PanBoundaries,X.
+; The source line is |0ABBE2| CMP.l WorldMap_PanBoundaries,X.
 WorldMap_PanBoundaries:
 |0ABAF5| db $00, $00 ; none
 |0ABAF7| db $00, $00 ; none
@@ -6414,6 +6432,7 @@ WorldMap_PanBoundaries:
 
 ;===================================================================================================
 
+; The source line is |0ABB10| LDA.l WorldMapHDMA_ZoomPointers,X.
 WorldMapHDMA_ZoomPointers:
 |0ABB01| dw WorldMapHDMA_ZoomedOut
 |0ABB03| dw WorldMapHDMA_ZoomedIn
@@ -6620,6 +6639,7 @@ WorldMap_PlayerControl:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0ABBF7| BNE EXIT_0ABBF4.
 #EXIT_0ABBF4:
 |0ABBF4| RTL
 
@@ -6683,6 +6703,8 @@ WorldMap_RestoreGraphics:
 
 ;===================================================================================================
 
+; The source line is |0CF037| JSL Attract_SetUpConclusionHDMA.
+; The source line is |0CF65F| JSL Attract_SetUpConclusionHDMA.
 Attract_SetUpConclusionHDMA:
 |0ABC52| LDA.w #WorldMapHDMA_AttractMode
 |0ABC55| STA.w DMA7ADDRL
@@ -6745,6 +6767,7 @@ WorldMap_ExitMap:
 
 ;===================================================================================================
 
+; The source line is |0ABA5C| JSR WorldMap_SetUpHDMA.
 WorldMap_SetUpHDMA:
 |0ABCA8| REP #$20
 
@@ -6946,6 +6969,7 @@ WorldMap_SetUpHDMA:
 
 ;===================================================================================================
 
+; The source line is |0ABA4F| JSR WorldMap_FillTilemapWithEF.
 WorldMap_FillTilemapWithEF:
 |0ABDB7| REP #$20
 
@@ -7026,6 +7050,8 @@ WorldMapIcon_posy_spr0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC0BE| LDA.l WorldMapIcon_posx_spr1+1,X.
+; The source line is |0AC0C8| LDA.l WorldMapIcon_posx_spr1+0,X.
 WorldMapIcon_posx_spr1:
 |0ABE1A| dw $FF00 ; 0x00
 |0ABE1C| dw $FF00 ; 0x01
@@ -7051,6 +7077,8 @@ WorldMapIcon_posy_spr1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC13D| LDA.l WorldMapIcon_posx_spr2+1,X.
+; The source line is |0AC147| LDA.l WorldMapIcon_posx_spr2+0,X.
 WorldMapIcon_posx_spr2:
 |0ABE3E| dw $FF00 ; 0x00
 |0ABE40| dw $FF00 ; 0x01
@@ -7076,6 +7104,8 @@ WorldMapIcon_posy_spr2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC1B9| LDA.l WorldMapIcon_posx_spr3+1,X.
+; The source line is |0AC1C3| LDA.l WorldMapIcon_posx_spr3+0,X.
 WorldMapIcon_posx_spr3:
 |0ABE62| dw $FF00 ; 0x00
 |0ABE64| dw $FF00 ; 0x01
@@ -7101,6 +7131,8 @@ WorldMapIcon_posy_spr3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC235| LDA.l WorldMapIcon_posx_spr4+1,X.
+; The source line is |0AC23F| LDA.l WorldMapIcon_posx_spr4+0,X.
 WorldMapIcon_posx_spr4:
 |0ABE86| dw $FF00 ; 0x00
 |0ABE88| dw $FF00 ; 0x01
@@ -7126,6 +7158,8 @@ WorldMapIcon_posy_spr4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC2B1| LDA.l WorldMapIcon_posx_spr5+1,X.
+; The source line is |0AC2BB| LDA.l WorldMapIcon_posx_spr5+0,X.
 WorldMapIcon_posx_spr5:
 |0ABEAA| dw $FF00 ; 0x00
 |0ABEAC| dw $FF00 ; 0x01
@@ -7151,6 +7185,8 @@ WorldMapIcon_posy_spr5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC32D| LDA.l WorldMapIcon_posx_spr6+1,X.
+; The source line is |0AC337| LDA.l WorldMapIcon_posx_spr6+0,X.
 WorldMapIcon_posx_spr6:
 |0ABECE| dw $FF00 ; 0x00
 |0ABED0| dw $FF00 ; 0x01
@@ -7176,6 +7212,9 @@ WorldMapIcon_posy_spr6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC05F| LDA.l WorldMapIcon_tile_spr0+1,X.
+; The source line is |0AC07F| LDA.l WorldMapIcon_tile_spr0+1,X.
+; The source line is |0AC087| LDA.l WorldMapIcon_tile_spr0+0,X.
 WorldMapIcon_tile_spr0:
 |0ABEF2| db $00, $00 ; 0x00
 |0ABEF4| db $00, $00 ; 0x01
@@ -7189,6 +7228,9 @@ WorldMapIcon_tile_spr0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC0E0| LDA.l WorldMapIcon_tile_spr1+1,X.
+; The source line is |0AC0FE| LDA.l WorldMapIcon_tile_spr1+1,X.
+; The source line is |0AC106| LDA.l WorldMapIcon_tile_spr1+0,X.
 WorldMapIcon_tile_spr1:
 |0ABF04| db $00, $00 ; 0x00
 |0ABF06| db $00, $00 ; 0x01
@@ -7202,6 +7244,9 @@ WorldMapIcon_tile_spr1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC15F| LDA.l WorldMapIcon_tile_spr2+1,X.
+; The source line is |0AC17F| LDA.l WorldMapIcon_tile_spr2+1,X.
+; The source line is |0AC187| LDA.l WorldMapIcon_tile_spr2+0,X.
 WorldMapIcon_tile_spr2:
 |0ABF16| db $00, $00 ; 0x00
 |0ABF18| db $00, $00 ; 0x01
@@ -7215,6 +7260,9 @@ WorldMapIcon_tile_spr2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC1DB| LDA.l WorldMapIcon_tile_spr3+1,X.
+; The source line is |0AC1FB| LDA.l WorldMapIcon_tile_spr3+1,X.
+; The source line is |0AC203| LDA.l WorldMapIcon_tile_spr3+0,X.
 WorldMapIcon_tile_spr3:
 |0ABF28| db $00, $00 ; 0x00
 |0ABF2A| db $00, $00 ; 0x01
@@ -7228,6 +7276,9 @@ WorldMapIcon_tile_spr3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC257| LDA.l WorldMapIcon_tile_spr4+1,X.
+; The source line is |0AC277| LDA.l WorldMapIcon_tile_spr4+1,X.
+; The source line is |0AC27F| LDA.l WorldMapIcon_tile_spr4+0,X.
 WorldMapIcon_tile_spr4:
 |0ABF3A| db $00, $00 ; 0x00
 |0ABF3C| db $00, $00 ; 0x01
@@ -7241,6 +7292,9 @@ WorldMapIcon_tile_spr4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC2D3| LDA.l WorldMapIcon_tile_spr5+1,X.
+; The source line is |0AC2F3| LDA.l WorldMapIcon_tile_spr5+1,X.
+; The source line is |0AC2FB| LDA.l WorldMapIcon_tile_spr5+0,X.
 WorldMapIcon_tile_spr5:
 |0ABF4C| db $00, $00 ; 0x00
 |0ABF4E| db $00, $00 ; 0x01
@@ -7254,6 +7308,9 @@ WorldMapIcon_tile_spr5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC34F| LDA.l WorldMapIcon_tile_spr6+1,X.
+; The source line is |0AC36F| LDA.l WorldMapIcon_tile_spr6+1,X.
+; The source line is |0AC377| LDA.l WorldMapIcon_tile_spr6+0,X.
 WorldMapIcon_tile_spr6:
 |0ABF5E| db $00, $00 ; 0x00
 |0ABF60| db $00, $00 ; 0x01
@@ -7267,16 +7324,25 @@ WorldMapIcon_tile_spr6:
 
 ;===================================================================================================
 
+; The source line is |0AC099| LDA.l WorldMap_RedXChars,X.
+; The source line is |0AC118| LDA.l WorldMap_RedXChars,X.
+; The source line is |0AC199| LDA.l WorldMap_RedXChars,X.
+; The source line is |0AC215| LDA.l WorldMap_RedXChars,X.
+; The source line is |0AC291| LDA.l WorldMap_RedXChars,X.
+; The source line is |0AC30D| LDA.l WorldMap_RedXChars,X.
+; The source line is |0AC389| LDA.l WorldMap_RedXChars,X.
 WorldMap_RedXChars:
 |0ABF70| db $68, $69, $78, $69
 
 ;===================================================================================================
 
+; The source line is |0AC003| LDA.l WorldMap_PortalProps,X.
 WorldMap_PortalProps:
 |0ABF74| db $34, $74, $F4, $B4
 
 ;===================================================================================================
 
+; The source line is |0ABBF1| JSR WorldMap_HandleSprites.
 WorldMap_HandleSprites:
 |0ABF78| LDA.b $1A
 |0ABF7A| AND.b #$10
@@ -8060,6 +8126,18 @@ WorldMap_HandleSprites:
 
 ;===================================================================================================
 
+; The source line is |0AB7F9| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AB865| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AB8B1| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0ABF7E| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0ABFF4| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AC074| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AC0F3| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AC174| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AC1F0| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AC26C| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AC2E8| JSR WorldMap_CalculateOAMCoordinates.
+; The source line is |0AC364| JSR WorldMap_CalculateOAMCoordinates.
 WorldMap_CalculateOAMCoordinates:
 |0AC3B1| LDA.w $0636
 |0AC3B4| BNE .zoomed_in
@@ -8527,6 +8605,8 @@ WorldMap_MultiplyAxB:
 
 ;===================================================================================================
 
+; The source line is |0AC3DC| JSR WorldMap_ShiftNibblesRight.
+; The source line is |0AC459| JSR WorldMap_ShiftNibblesRight.
 WorldMap_ShiftNibblesRight:
 |0AC592| REP #$30
 
@@ -8541,6 +8621,13 @@ WorldMap_ShiftNibblesRight:
 
 ;===================================================================================================
 
+; The source line is |0AC06F| JSR WorldMapIcon_AdjustCoordinate.
+; The source line is |0AC0F0| JSR WorldMapIcon_AdjustCoordinate.
+; The source line is |0AC16F| JSR WorldMapIcon_AdjustCoordinate.
+; The source line is |0AC1EB| JSR WorldMapIcon_AdjustCoordinate.
+; The source line is |0AC267| JSR WorldMapIcon_AdjustCoordinate.
+; The source line is |0AC2E3| JSR WorldMapIcon_AdjustCoordinate.
+; The source line is |0AC35F| JSR WorldMapIcon_AdjustCoordinate.
 WorldMapIcon_AdjustCoordinate:
 |0AC59B| REP #$20
 
@@ -8574,6 +8661,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC02D| JSR OverworldMap_CheckForPendant.
+; The source line is |0AC0AE| JSR OverworldMap_CheckForPendant.
+; The source line is |0AC12D| JSR OverworldMap_CheckForPendant.
 OverworldMap_CheckForPendant:
 |0AC5BB| LDA.l $7EF3C7 ; check for pendants as map marker
 |0AC5BF| CMP.b #$03
@@ -8589,6 +8679,10 @@ OverworldMap_CheckForPendant:
 
 ;===================================================================================================
 
+; The source line is |0AC5C1| BNE OverworldMap_PrizeCheckFail.
+; The source line is |0AC5CB| BEQ OverworldMap_PrizeCheckFail.
+; The source line is |0AC5DE| BNE OverworldMap_PrizeCheckFail.
+; The source line is |0AC5E8| BEQ OverworldMap_PrizeCheckFail.
 OverworldMap_PrizeCheckFail:
 |0AC5CF| CLC
 
@@ -8612,6 +8706,13 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AC032| JSR OverworldMap_CheckForCrystal.
+; The source line is |0AC0B3| JSR OverworldMap_CheckForCrystal.
+; The source line is |0AC132| JSR OverworldMap_CheckForCrystal.
+; The source line is |0AC1AE| JSR OverworldMap_CheckForCrystal.
+; The source line is |0AC22A| JSR OverworldMap_CheckForCrystal.
+; The source line is |0AC2A6| JSR OverworldMap_CheckForCrystal.
+; The source line is |0AC322| JSR OverworldMap_CheckForCrystal.
 OverworldMap_CheckForCrystal:
 |0AC5D8| LDA.l $7EF3C7 ; check for crystals as map marker
 |0AC5DC| CMP.b #$07
@@ -8676,6 +8777,8 @@ WorldMap_SpritePositions:
 
 ;===================================================================================================
 
+; The source line is |008E57| LDA.b #^WorldMap_LightWorldTilemap.
+; The source line is |008E84| ADC.w #WorldMap_LightWorldTilemap.
 WorldMap_LightWorldTilemap:
 |0AC739| db $28, $28, $28, $28, $28, $28, $28, $28 ; Quadrant 0, Row 00, Strip 0
 |0AC741| db $28, $28, $28, $28, $28, $28, $28, $28 ; Quadrant 0, Row 00, Strip 1
@@ -9201,6 +9304,7 @@ WorldMap_LightWorldTilemap:
 
 ;===================================================================================================
 
+; The source line is |0ABAA4| LDA.l WorldMap_DarkWorldTilemap,X.
 WorldMap_DarkWorldTilemap:
 |0AD739| db $26, $27, $14, $14, $14, $A5, $14, $26 ; Row 00, Strip 0
 |0AD741| db $24, $25, $56, $35, $5B, $73, $74, $28 ; Row 00, Strip 1
@@ -10319,6 +10423,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE2DD| JSR DungeonMap_BuildFloorListBoxes.
 DungeonMap_BuildFloorListBoxes:
 |0AE305| REP #$20
 
@@ -10589,6 +10694,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE3EE| JSR DungeonMap_DrawBorderForRooms.
+; The source line is |0AE41C| JSR DungeonMap_DrawBorderForRooms.
+; The source line is |0AEA4D| JSR DungeonMap_DrawBorderForRooms.
 DungeonMap_DrawBorderForRooms:
 |0AE459| REP #$30
 
@@ -10718,6 +10826,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE3EB| JSR DungeonMap_DrawFloorNumbersByRoom.
+; The source line is |0AE419| JSR DungeonMap_DrawFloorNumbersByRoom.
+; The source line is |0AEA4A| JSR DungeonMap_DrawFloorNumbersByRoom.
 DungeonMap_DrawFloorNumbersByRoom:
 |0AE509| REP #$30
 
@@ -10820,6 +10931,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE3F1| JSR DungeonMap_DrawDungeonLayout.
+; The source line is |0AE41F| JSR DungeonMap_DrawDungeonLayout.
+; The source line is |0AEA50| JSR DungeonMap_DrawDungeonLayout.
 DungeonMap_DrawDungeonLayout:
 |0AE589| REP #$30
 
@@ -10868,6 +10982,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE59B| JSR DungeonMap_DrawSingleRowOfRooms.
 DungeonMap_DrawSingleRowOfRooms:
 |0AE5CC| REP #$30
 
@@ -11357,6 +11472,9 @@ DungeonMap_DrawSingleRowOfRooms:
 
 ;===================================================================================================
 
+; The source line is |0AE8B5| ADC.w DungeonMapRoomMarkerYBase,Y.
+; The source line is |0AE952| ADC.w DungeonMapRoomMarkerYBase.
+; The source line is |0AEBDB| ADC.w DungeonMapRoomMarkerYBase,Y.
 DungeonMapRoomMarkerYBase:
 |0AE803| dw $001F, $007F
 
@@ -11384,6 +11502,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE8FF| CMP.w DungeonMapBossRooms,X.
+; The source line is |0AEDFC| LDA.w DungeonMapBossRooms,X.
 DungeonMapBossRooms:
 |0AE817| dw $000F ; ROOM 000F - Sewers: none
 |0AE819| dw $000F ; ROOM 000F - Castle: none
@@ -11667,6 +11787,7 @@ DungeonMap_HandleInputAndSprites:
 
 ;===================================================================================================
 
+; The source line is |0AE964| JSL DungeonMap_HandleInput.
 DungeonMap_HandleInput:
 |0AE96B| PHB
 |0AE96C| PHK
@@ -11696,12 +11817,15 @@ DungeonMap_HandleInput:
 
 ;===================================================================================================
 
+; The source line is |0AE946| ADC.w DungeonMap_PanValues,Y.
+; The source line is |0AEA64| ADC.w DungeonMap_PanValues,X.
 DungeonMap_PanValues:
 |0AE985| dw  96
 |0AE987| dw -96
 
 ;===================================================================================================
 
+; The source line is |0AE974| JSL DungeonMap_HandleMovementInput.
 DungeonMap_HandleMovementInput:
 |0AE989| JSL DungeonMap_HandleFloorSelect
 
@@ -11715,6 +11839,7 @@ DungeonMap_HandleMovementInput:
 
 ;===================================================================================================
 
+; The source line is |0AE989| JSL DungeonMap_HandleFloorSelect.
 DungeonMap_HandleFloorSelect:
 |0AE996| REP #$30
 
@@ -11924,6 +12049,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE992| JMP.w DungeonMap_ScrollFloors.
 DungeonMap_ScrollFloors:
 |0AEA8F| REP #$30
 
@@ -11957,6 +12083,8 @@ DungeonMap_ScrollFloors:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AEA85| BRA EXIT_0AEABF.
+; The source line is |0AEAB8| BNE EXIT_0AEABF.
 #EXIT_0AEABF:
 |0AEABF| SEP #$30
 
@@ -11964,6 +12092,7 @@ DungeonMap_ScrollFloors:
 
 ;===================================================================================================
 
+; The source line is |0AE968| JMP.w DungeonMap_DrawSprites.
 DungeonMap_DrawSprites:
 |0AEAC2| PHB
 |0AEAC3| PHK
@@ -12017,6 +12146,7 @@ DungeonMap_DrawSprites:
 
 ;===================================================================================================
 
+; The source line is |0AEB2F| LDA.w LinkPointingPositionX.
 LinkPointingPositionX:
 |0AEAFE| db $19
 
@@ -12026,6 +12156,7 @@ BossIconPositionY:
 
 ;===================================================================================================
 
+; The source line is |0AEADE| JSR DungeonMap_DrawLinkPointing.
 DungeonMap_DrawLinkPointing:
 |0AEB00| REP #$10
 
@@ -12111,6 +12242,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AEAEE| JSR DungeonMap_DrawBlinkingIndicator.
 DungeonMap_DrawBlinkingIndicator:
 |0AEB60| LDX.b $00
 
@@ -12193,6 +12325,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AEAE3| JSR DungeonMap_DrawLocationMarker.
 DungeonMap_DrawLocationMarker:
 |0AEBB8| LDY.b #$03
 
@@ -12274,6 +12407,7 @@ DungeonMap_DrawLocationMarker:
 
 ;===================================================================================================
 
+; The source line is |0AEAF6| JSR DungeonMap_DrawFloorNumberObjects.
 DungeonMap_DrawFloorNumberObjects:
 |0AEC1A| REP #$10
 
@@ -12424,6 +12558,10 @@ DungeonMap_DrawFloorNumberObjects:
 
 ;===================================================================================================
 
+; The source line is |0AEB37| LDA.w FloorIconOffsetY,Y.
+; The source line is |0AEC64| LDA.w FloorIconOffsetY,Y.
+; The source line is |0AED66| LDA.w FloorIconOffsetY,Y.
+; The source line is |0AEEEF| LDA.w FloorIconOffsetY,Y.
 FloorIconOffsetY:
 |0AECCE| db $BB ; distance scrolled indexes this table
 |0AECCF| db $AB
@@ -12436,6 +12574,8 @@ FloorIconOffsetY:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AECAE| LDA.w FloorNumberOAMChar,Y.
+; The source line is |0AECBA| LDA.w FloorNumberOAMChar,Y.
 FloorNumberOAMChar:
 |0AECD6| db $1E ; 1
 |0AECD7| db $1F ; 2
@@ -12448,11 +12588,13 @@ FloorNumberOAMChar:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AED12| LDA.w FloorNumberBlinkProps.
 FloorNumberBlinkProps:
 |0AECDE| db $3D
 
 ;===================================================================================================
 
+; The source line is |0AEAF9| JSR DungeonMap_DrawFloorBlinker.
 DungeonMap_DrawFloorBlinker:
 |0AECDF| LDA.b $00
 |0AECE1| STA.b $05
@@ -12692,6 +12834,7 @@ DungeonMap_DrawFloorBlinker:
 
 ;===================================================================================================
 
+; The source line is |0AEAF3| JSR DungeonMap_DrawBossIcon.
 DungeonMap_DrawBossIcon:
 |0AEDF4| REP #$10
 
@@ -12795,6 +12938,8 @@ DungeonMap_DrawBossIcon:
 
 ;===================================================================================================
 
+; The source line is |0AEE5C| LDA.w DungeonMap_BossSkull_char.
+; The source line is |0AEEF5| LDA.w DungeonMap_BossSkull_char.
 #DungeonMap_BossSkull_char:
 |0AEE6B| db $31
 
@@ -12815,6 +12960,10 @@ DungeonMap_DrawBossIcon:
 
 ;===================================================================================================
 
+; The source line is |0AE8D6| ADC.w DungeonMap_BossRoomFloor+0,X.
+; The source line is |0AE928| SBC.w DungeonMap_BossRoomFloor+0,X.
+; The source line is |0AEE1A| LDA.w DungeonMap_BossRoomFloor+1,X.
+; The source line is |0AEEAD| ADC.w DungeonMap_BossRoomFloor+0,X.
 DungeonMap_BossRoomFloor:
 |0AEE89| dw $FFFF ; // - Sewers
 |0AEE8B| dw $FFFF ; // - Hyrule Castle
@@ -12833,6 +12982,7 @@ DungeonMap_BossRoomFloor:
 
 ;===================================================================================================
 
+; The source line is |0AEE23| JSR DungeonMap_DrawBossIconByFloor.
 DungeonMap_DrawBossIconByFloor:
 |0AEEA5| LDA.w DungeonMapFloorCountData,X
 |0AEEA8| AND.b #$0F
@@ -13358,6 +13508,9 @@ DungeonMapFloorCountData:
 
 ;===================================================================================================
 
+; The source line is |0AE5F7| LDA.w DungeonMapFloorToDataOffset,Y.
+; The source line is |0AE86C| LDA.w DungeonMapFloorToDataOffset,Y.
+; The source line is |0AE8E1| ADC.w DungeonMapFloorToDataOffset,Y.
 DungeonMapFloorToDataOffset:
 |0AF605| dw $0000
 |0AF607| dw $0019
@@ -13370,6 +13523,10 @@ DungeonMapFloorToDataOffset:
 
 ;===================================================================================================
 
+; The source line is |0AE5F2| LDA.w DungeonMapRoomPointers,X.
+; The source line is |0AE634| LDA.w DungeonMapRoomPointers,X.
+; The source line is |0AE867| LDA.w DungeonMapRoomPointers,X.
+; The source line is |0AE8DD| LDA.w DungeonMapRoomPointers,X.
 DungeonMapRoomPointers:
 |0AF615| dw DungeonMapRoomData_Sewers
 |0AF617| dw DungeonMapRoomData_HyruleCastle
@@ -13857,6 +14014,7 @@ DungeonMapRoomData_GanonsTower:
 
 ;===================================================================================================
 
+; The source line is |0AE64F| LDA.w DungeonMapRoomOrderPointers,X.
 DungeonMapRoomOrderPointers:
 |0AFBF4| dw DungeonMapRoomOrder_Sewers
 |0AFBF6| dw DungeonMapRoomOrder_HyruleCastle
@@ -14144,6 +14302,8 @@ NULL_0AFCCA:
 
 ;===================================================================================================
 
+; The source line is |0AFD9C| LDA.w HUDBigNumbersTop,Y.
+; The source line is |0AFE22| LDA.w HUDBigNumbersTop,Y.
 HUDBigNumbersTop:
 |0AFD00| dw $2508 ; 1
 |0AFD02| dw $2509 ; 2
@@ -14159,6 +14319,8 @@ HUDBigNumbersTop:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AFDA3| LDA.w HUDBigNumbersBottom,Y.
+; The source line is |0AFE29| LDA.w HUDBigNumbersBottom,Y.
 HUDBigNumbersBottom:
 |0AFD16| dw $2518 ; 1
 |0AFD18| dw $2519 ; 2
@@ -14174,6 +14336,9 @@ HUDBigNumbersBottom:
 
 ;===================================================================================================
 
+; The source line is |02875C| JML HandleFloorIndicator.
+; The source line is |029907| JSL HandleFloorIndicator.
+; The source line is |09F32D| JSL HandleFloorIndicator.
 HandleFloorIndicator:
 |0AFD2C| REP #$30
 
@@ -14292,6 +14457,7 @@ HideHUDTimer:
 
 ;===================================================================================================
 
+; The source line is |02A4A4| JSL HandleHUDTimer.
 HandleHUDTimer:
 |0AFDC8| LDA.w $04B5
 |0AFDCB| BNE .dont_tick
@@ -14417,6 +14583,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0286A6| JSL HandleRoomLayerEffect.
+; The source line is |029E26| JSL HandleRoomLayerEffect.
+; The source line is |029E39| JSL HandleRoomLayerEffect.
+; The source line is |029E55| JSL HandleRoomLayerEffect.
 HandleRoomLayerEffect:
 |0AFE80| LDA.b $AD
 |0AFE82| ASL A
