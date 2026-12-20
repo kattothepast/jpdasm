@@ -46,6 +46,8 @@ Reset:
 ; parses OAM for transfer
 ; repeat
 ;===================================================================================================
+; The source line is |008036| BEQ MainGameLoop.
+; The source line is |00805F| BRA MainGameLoop.
 MainGameLoop:
 |008034| LDA.b $12 ; LAG
 |008036| BEQ MainGameLoop
@@ -732,6 +734,8 @@ EraseTilemaps_normal:
 ; $00 = tile for BG1/BG2
 ; $02 = tile for BG3
 ;---------------------------------------------------------------------------------------------------
+; The source line is |00833D| BRA EraseTilemaps.
+; The source line is |008349| BRA EraseTilemaps.
 EraseTilemaps:
 |008355| STA.b $00
 
@@ -809,6 +813,7 @@ EraseTilemaps:
 ;===================================================================================================
 ; Reads joypad inputs and saves them to WRAM
 ;===================================================================================================
+; The source line is |008141| JSR ReadJoypad.
 ReadJoypad:
 |0083D1| STZ.w JOYPAD
 
@@ -843,6 +848,7 @@ ReadJoypad:
 ;===================================================================================================
 ; Not used as an entry point, but read and checked by other code.
 ;===================================================================================================
+; The source line is |0CDB7E| LDA.l Player2JoypadReturn.
 #Player2JoypadReturn:
 |0083F8| RTS
 
@@ -882,6 +888,7 @@ ReadJoypad:
 ;===================================================================================================
 ; Moves everything in the OAM buffer off screen by setting all Y-coordinates to 240.
 ;===================================================================================================
+; The source line is |008053| JSR ClearOAMBuffer.
 ClearOAMBuffer:
 |00841E| LDX.b #$60
 
@@ -965,6 +972,7 @@ SaveFileCopyOffsets:
 ;===================================================================================================
 ; Addresses for things
 ;===================================================================================================
+; The source line is |0086D2| LDA.w PushblockGfxPointers,X.
 PushblockGfxPointers:
 |008494| dw $7EA480 ; 4/4
 |008496| dw $7EA4C0 ; 3/4
@@ -1068,6 +1076,7 @@ StarTileOffset:
 ;===================================================================================================
 ; also contains gfx stuff
 ;===================================================================================================
+; The source line is |00805A| JSR PrepareOAMForTransfer.
 PrepareOAMForTransfer:
 |0085FC| LDY.b #$1C
 
@@ -1337,6 +1346,207 @@ PrepareOAMForTransfer:
 ;===================================================================================================
 ; Uses A to read local 16-bit vectors from where the routine was called.
 ;===================================================================================================
+; The source line is |028B54| JSL JumpTableLocal.
+; The source line is |028D3D| JSL JumpTableLocal.
+; The source line is |028E2F| JSL JumpTableLocal.
+; The source line is |028EAB| JSL JumpTableLocal.
+; The source line is |028F6A| JSL JumpTableLocal.
+; The source line is |029293| JSL JumpTableLocal.
+; The source line is |029424| JSL JumpTableLocal.
+; The source line is |029585| JSL JumpTableLocal.
+; The source line is |029707| JSL JumpTableLocal.
+; The source line is |02981F| JSL JumpTableLocal.
+; The source line is |02984E| JSL JumpTableLocal.
+; The source line is |02AD62| JSL JumpTableLocal.
+; The source line is |02ADF5| JSL JumpTableLocal.
+; The source line is |02AE11| JSL JumpTableLocal.
+; The source line is |02B005| JSL JumpTableLocal.
+; The source line is |02B08D| JSL JumpTableLocal.
+; The source line is |02B35E| JSL JumpTableLocal.
+; The source line is |02B462| JSL JumpTableLocal.
+; The source line is |058209| JSL JumpTableLocal.
+; The source line is |0585D2| JSL JumpTableLocal.
+; The source line is |058756| JSL JumpTableLocal.
+; The source line is |0588C8| JSL JumpTableLocal.
+; The source line is |0588F8| JSL JumpTableLocal.
+; The source line is |058D36| JSL JumpTableLocal.
+; The source line is |059432| JSL JumpTableLocal.
+; The source line is |059964| JSL JumpTableLocal.
+; The source line is |059D73| JSL JumpTableLocal.
+; The source line is |05A3AF| JSL JumpTableLocal.
+; The source line is |05DB91| JSL JumpTableLocal.
+; The source line is |05DBC9| JSL JumpTableLocal.
+; The source line is |05DBDB| JSL JumpTableLocal.
+; The source line is |05DBEB| JSL JumpTableLocal.
+; The source line is |05DD00| JSL JumpTableLocal.
+; The source line is |05DD15| JSL JumpTableLocal.
+; The source line is |05DD66| JSL JumpTableLocal.
+; The source line is |05DE36| JSL JumpTableLocal.
+; The source line is |05DE44| JSL JumpTableLocal.
+; The source line is |05DF1C| JSL JumpTableLocal.
+; The source line is |05E05B| JSL JumpTableLocal.
+; The source line is |05E44B| JSL JumpTableLocal.
+; The source line is |05E46E| JSL JumpTableLocal.
+; The source line is |05E6FA| JSL JumpTableLocal.
+; The source line is |05E8E9| JSL JumpTableLocal.
+; The source line is |05EAB0| JSL JumpTableLocal.
+; The source line is |05ECB5| JSL JumpTableLocal.
+; The source line is |05ECCB| JSL JumpTableLocal.
+; The source line is |05ED6C| JSL JumpTableLocal.
+; The source line is |05F0E2| JSL JumpTableLocal.
+; The source line is |05F150| JSL JumpTableLocal.
+; The source line is |05F2A1| JSL JumpTableLocal.
+; The source line is |05F33B| JSL JumpTableLocal.
+; The source line is |05F47E| JSL JumpTableLocal.
+; The source line is |05F636| JSL JumpTableLocal.
+; The source line is |05FAF1| JSL JumpTableLocal.
+; The source line is |05FBFA| JSL JumpTableLocal.
+; The source line is |05FC42| JSL JumpTableLocal.
+; The source line is |05FCDC| JSL JumpTableLocal.
+; The source line is |05FD8E| JSL JumpTableLocal.
+; The source line is |0684F0| JSL JumpTableLocal.
+; The source line is |068657| JSL JumpTableLocal.
+; The source line is |068C13| JSL JumpTableLocal.
+; The source line is |0694FD| JSL JumpTableLocal.
+; The source line is |069614| JSL JumpTableLocal.
+; The source line is |069714| JSL JumpTableLocal.
+; The source line is |06985D| JSL JumpTableLocal.
+; The source line is |069900| JSL JumpTableLocal.
+; The source line is |069C4A| JSL JumpTableLocal.
+; The source line is |069E43| JSL JumpTableLocal.
+; The source line is |069F2D| JSL JumpTableLocal.
+; The source line is |06AD94| JSL JumpTableLocal.
+; The source line is |06ADA5| JSL JumpTableLocal.
+; The source line is |06ADEC| JSL JumpTableLocal.
+; The source line is |06AE15| JSL JumpTableLocal.
+; The source line is |06AE8C| JSL JumpTableLocal.
+; The source line is |06AF46| JSL JumpTableLocal.
+; The source line is |06AF51| JSL JumpTableLocal.
+; The source line is |06AF8F| JSL JumpTableLocal.
+; The source line is |06B052| JSL JumpTableLocal.
+; The source line is |06B068| JSL JumpTableLocal.
+; The source line is |06B1F9| JSL JumpTableLocal.
+; The source line is |06B20E| JSL JumpTableLocal.
+; The source line is |06B3CF| JSL JumpTableLocal.
+; The source line is |06B95E| JSL JumpTableLocal.
+; The source line is |06BA0F| JSL JumpTableLocal.
+; The source line is |06BCC1| JSL JumpTableLocal.
+; The source line is |06BDCC| JSL JumpTableLocal.
+; The source line is |06BDF6| JSL JumpTableLocal.
+; The source line is |06C434| JSL JumpTableLocal.
+; The source line is |06C457| JSL JumpTableLocal.
+; The source line is |06CF06| JSL JumpTableLocal.
+; The source line is |06CFBB| JSL JumpTableLocal.
+; The source line is |06D156| JSL JumpTableLocal.
+; The source line is |0AB753| JSL JumpTableLocal.
+; The source line is |0AB9B2| JSL JumpTableLocal.
+; The source line is |0CC419| JSL JumpTableLocal.
+; The source line is |0CC507| JSL JumpTableLocal.
+; The source line is |0CC515| JSL JumpTableLocal.
+; The source line is |0CC52C| JSL JumpTableLocal.
+; The source line is |0CC588| JSL JumpTableLocal.
+; The source line is |0CC9CA| JSL JumpTableLocal.
+; The source line is |0CCB0E| JSL JumpTableLocal.
+; The source line is |0DC2DC| JSL JumpTableLocal.
+; The source line is |0DC765| JSL JumpTableLocal.
+; The source line is |0DC792| JSL JumpTableLocal.
+; The source line is |0DC79D| JSL JumpTableLocal.
+; The source line is |0DC991| JSL JumpTableLocal.
+; The source line is |0DCB64| JSL JumpTableLocal.
+; The source line is |0DCC06| JSL JumpTableLocal.
+; The source line is |0DDD3C| JSL JumpTableLocal.
+; The source line is |0DEEBC| JSL JumpTableLocal.
+; The source line is |0EEE1B| JSL JumpTableLocal.
+; The source line is |0EEF81| JSL JumpTableLocal.
+; The source line is |0EF0FB| JSL JumpTableLocal.
+; The source line is |0EF14B| JSL JumpTableLocal.
+; The source line is |0EF21C| JSL JumpTableLocal.
+; The source line is |0EF294| JSL JumpTableLocal.
+; The source line is |0EFA7A| JSL JumpTableLocal.
+; The source line is |1AF5B0| JSL JumpTableLocal.
+; The source line is |1AF631| JSL JumpTableLocal.
+; The source line is |1D8147| JSL JumpTableLocal.
+; The source line is |1D825E| JSL JumpTableLocal.
+; The source line is |1D8680| JSL JumpTableLocal.
+; The source line is |1D8BE4| JSL JumpTableLocal.
+; The source line is |1D8F5E| JSL JumpTableLocal.
+; The source line is |1D9CDF| JSL JumpTableLocal.
+; The source line is |1DA3C0| JSL JumpTableLocal.
+; The source line is |1DAD1C| JSL JumpTableLocal.
+; The source line is |1DAE5D| JSL JumpTableLocal.
+; The source line is |1DB23D| JSL JumpTableLocal.
+; The source line is |1DB91D| JSL JumpTableLocal.
+; The source line is |1DBF00| JSL JumpTableLocal.
+; The source line is |1DC285| JSL JumpTableLocal.
+; The source line is |1DC2C4| JSL JumpTableLocal.
+; The source line is |1DC439| JSL JumpTableLocal.
+; The source line is |1DC4F1| JSL JumpTableLocal.
+; The source line is |1DC711| JSL JumpTableLocal.
+; The source line is |1DC902| JSL JumpTableLocal.
+; The source line is |1DCD58| JSL JumpTableLocal.
+; The source line is |1DD237| JSL JumpTableLocal.
+; The source line is |1DD273| JSL JumpTableLocal.
+; The source line is |1DD7F4| JSL JumpTableLocal.
+; The source line is |1DDC94| JSL JumpTableLocal.
+; The source line is |1DDDA0| JSL JumpTableLocal.
+; The source line is |1DDFDA| JSL JumpTableLocal.
+; The source line is |1DE4E1| JSL JumpTableLocal.
+; The source line is |1DEBFE| JSL JumpTableLocal.
+; The source line is |1DEFA0| JSL JumpTableLocal.
+; The source line is |1DF94E| JSL JumpTableLocal.
+; The source line is |1DF962| JSL JumpTableLocal.
+; The source line is |1DFC4B| JSL JumpTableLocal.
+; The source line is |1DFD6E| JSL JumpTableLocal.
+; The source line is |1E8180| JSL JumpTableLocal.
+; The source line is |1E8BCE| JSL JumpTableLocal.
+; The source line is |1E8DDF| JSL JumpTableLocal.
+; The source line is |1E8EC8| JSL JumpTableLocal.
+; The source line is |1E9221| JSL JumpTableLocal.
+; The source line is |1E9563| JSL JumpTableLocal.
+; The source line is |1E984D| JSL JumpTableLocal.
+; The source line is |1E9964| JSL JumpTableLocal.
+; The source line is |1E9A82| JSL JumpTableLocal.
+; The source line is |1E9B22| JSL JumpTableLocal.
+; The source line is |1E9C75| JSL JumpTableLocal.
+; The source line is |1E9D6E| JSL JumpTableLocal.
+; The source line is |1E9E97| JSL JumpTableLocal.
+; The source line is |1EA1DE| JSL JumpTableLocal.
+; The source line is |1EA552| JSL JumpTableLocal.
+; The source line is |1EA758| JSL JumpTableLocal.
+; The source line is |1EAAE0| JSL JumpTableLocal.
+; The source line is |1EAF17| JSL JumpTableLocal.
+; The source line is |1EB043| JSL JumpTableLocal.
+; The source line is |1EB288| JSL JumpTableLocal.
+; The source line is |1EB4B4| JSL JumpTableLocal.
+; The source line is |1EB9B2| JSL JumpTableLocal.
+; The source line is |1EBBCB| JSL JumpTableLocal.
+; The source line is |1EBEC6| JSL JumpTableLocal.
+; The source line is |1EC110| JSL JumpTableLocal.
+; The source line is |1EC3E5| JSL JumpTableLocal.
+; The source line is |1EC852| JSL JumpTableLocal.
+; The source line is |1ECC35| JSL JumpTableLocal.
+; The source line is |1ECE47| JSL JumpTableLocal.
+; The source line is |1ED34F| JSL JumpTableLocal.
+; The source line is |1EDC58| JSL JumpTableLocal.
+; The source line is |1EDE60| JSL JumpTableLocal.
+; The source line is |1EE10E| JSL JumpTableLocal.
+; The source line is |1EE2EC| JSL JumpTableLocal.
+; The source line is |1EE3D4| JSL JumpTableLocal.
+; The source line is |1EE4DD| JSL JumpTableLocal.
+; The source line is |1EE996| JSL JumpTableLocal.
+; The source line is |1EE9A3| JSL JumpTableLocal.
+; The source line is |1EE9EA| JSL JumpTableLocal.
+; The source line is |1EEAF3| JSL JumpTableLocal.
+; The source line is |1EEB30| JSL JumpTableLocal.
+; The source line is |1EECA2| JSL JumpTableLocal.
+; The source line is |1EEEE6| JSL JumpTableLocal.
+; The source line is |1EEFA9| JSL JumpTableLocal.
+; The source line is |1EF039| JSL JumpTableLocal.
+; The source line is |1EF086| JSL JumpTableLocal.
+; The source line is |1EF0F4| JSL JumpTableLocal.
+; The source line is |1EF6CB| JSL JumpTableLocal.
+; The source line is |1EF87F| JSL JumpTableLocal.
+; The source line is |1EFB78| JSL JumpTableLocal.
 JumpTableLocal:
 ; save Y
 |008781| STY.b $03
@@ -1374,6 +1584,18 @@ JumpTableLocal:
 ;===================================================================================================
 ; Uses A to read 24-bit vectors from where the routine was called.
 ;===================================================================================================
+; The source line is |00F8B3| JSL JumpTableLong.
+; The source line is |00F8EB| JSL JumpTableLong.
+; The source line is |0287D0| JSL JumpTableLong.
+; The source line is |028F36| JSL JumpTableLong.
+; The source line is |02B12A| JSL JumpTableLong.
+; The source line is |0AE0C3| JSL JumpTableLong.
+; The source line is |0CC115| JSL JumpTableLong.
+; The source line is |0CC187| JSL JumpTableLong.
+; The source line is |0CCC76| JSL JumpTableLong.
+; The source line is |0CCF4F| JSL JumpTableLong.
+; The source line is |0CD361| JSL JumpTableLong.
+; The source line is |0CD757| JSL JumpTableLong.
 JumpTableLong:
 ; save Y
 |00879C| STY.b $05
@@ -1680,6 +1902,7 @@ LoadSongBank:
 ;===================================================================================================
 ; Transfers the always-loaded material which is followed by the Overworld bank
 ;===================================================================================================
+; The source line is |008029| JSR LoadIntroSongBank.
 LoadIntroSongBank:
 |008901| LDA.b #SamplePointers
 |008903| STA.b $00
@@ -1756,6 +1979,27 @@ LoadCreditsSongs:
 ; Flags INIDISP and its DP queue to enable force blank
 ; Disables HDMA directly and its DP queue
 ;===================================================================================================
+; The source line is |028046| JSL EnableForceBlank.
+; The source line is |02848E| JSL EnableForceBlank.
+; The source line is |028502| JSL EnableForceBlank.
+; The source line is |0285FF| JSL EnableForceBlank.
+; The source line is |029938| JSL EnableForceBlank.
+; The source line is |029A17| JSL EnableForceBlank.
+; The source line is |029E5D| JSL EnableForceBlank.
+; The source line is |029F2C| JSL EnableForceBlank.
+; The source line is |0AB9D1| JSL EnableForceBlank.
+; The source line is |0ABBF9| JSL EnableForceBlank.
+; The source line is |0CC13C| JSL EnableForceBlank.
+; The source line is |0CC208| JSL EnableForceBlank.
+; The source line is |0CCC89| JSL EnableForceBlank.
+; The source line is |0CCD9D| JSL EnableForceBlank.
+; The source line is |0CED61| JSL EnableForceBlank.
+; The source line is |0CEE38| JSL EnableForceBlank.
+; The source line is |0CF0EF| JSL EnableForceBlank.
+; The source line is |0CF64F| JSL EnableForceBlank.
+; The source line is |0EE645| JSL EnableForceBlank.
+; The source line is |18BC1A| JSL EnableForceBlank.
+; The source line is |18BCFB| JSL EnableForceBlank.
 EnableForceBlank:
 |00893D| LDA.b #$80
 |00893F| STA.w INIDISP
@@ -2523,6 +2767,8 @@ NMI_UploadSubscreenOverlayLatter:
 ;    A = Number of chunks * 8
 ;    X = Offset into 7F4000
 ;===================================================================================================
+; The source line is |008D7A| BRA NMI_HandleArbitraryTilemap.
+; The source line is |008D94| BRA NMI_HandleArbitraryTilemap.
 NMI_HandleArbitraryTilemap:
 |008DAE| STA.b $02
 
@@ -3490,6 +3736,8 @@ BuildBG1QuadrantForUpload_not_triggered:
 ; For RLE encoding, the size of the transfer is equal to the number of bytes minus 2.
 ; For raw data, the size of the transfer is the number of bytes minus 1.
 ;===================================================================================================
+; The source line is |008BE2| JSR HandleStripes14.
+; The source line is |0090FD| JSR HandleStripes14.
 HandleStripes14:
 |0092A1| REP #$10
 
@@ -3671,6 +3919,12 @@ UpdateIRQGFX:
 ;===================================================================================================
 ; Used for stripes operated with $14
 ;===================================================================================================
+; The source line is |008BD3| LDA.w StripesSource.low-1,Y.
+; The source line is |008BD8| LDA.w StripesSource.high-1,Y.
+; The source line is |008BDD| LDA.w StripesSource.bank-1,Y.
+; The source line is |0090EE| LDA.w StripesSource.low-1,Y.
+; The source line is |0090F3| LDA.w StripesSource.high-1,Y.
+; The source line is |0090F8| LDA.w StripesSource.bank-1,Y.
 StripesSource:
 
 .low
@@ -3709,6 +3963,7 @@ StripesSource:
 ;===================================================================================================
 ; Bank10 addresses of where to get head, body, and aux part graphics
 ;===================================================================================================
+; The source line is |008661| LDA.w LinkOAM_HeadAddresses,X.
 LinkOAM_HeadAddresses:
 |009396| dw LinkGraphics+$0080 ; 0x000 - $108080
 |009398| dw LinkGraphics+$0080 ; 0x001 - $108080
@@ -4455,6 +4710,15 @@ BitMasks:
 |0098C6| dw $1000 ; Desert Palace
 
 ; Continues the BitMasks words from Agahnim's Tower. The moving-wall path ANDs $0403 with DoorFlagMasks-1,Y.
+; The source line is |0192BD| AND.w DoorFlagMasks-1,Y.
+; The source line is |019561| AND.w DoorFlagMasks+1.
+; The source line is |01965E| AND.w DoorFlagMasks+1.
+; The source line is |019D4E| AND.w DoorFlagMasks+1.
+; The source line is |01CA4B| ORA.w DoorFlagMasks-1,X.
+; The source line is |01CACF| ORA.l DoorFlagMasks+1.
+; The source line is |01CB3B| ORA.l DoorFlagMasks+1.
+; The source line is |01CB4C| AND.l DoorFlagMasks+1.
+; The source line is |01CB64| ORA.l DoorFlagMasks+1.
 DoorFlagMasks:
 |0098C8| dw $0800 ; Agahnim's Tower
 |0098CA| dw $0400 ; Swamp Palace
@@ -4470,6 +4734,8 @@ DoorFlagMasks:
 |0098DE| dw $0001
 
 ; Bitwise complements of the BitMasks and DoorFlagMasks words. One caller ANDs BitMasksInverted,Y with $068C.
+; The source line is |01D01C| AND.w BitMasksInverted,Y.
+; The source line is |01D41B| AND.w BitMasksInverted,Y.
 BitMasksInverted:
 |0098E0| dw $7FFF ; Sewers
 |0098E2| dw $BFFF ; Hyrule Castle
@@ -4491,6 +4757,13 @@ BitMasksInverted:
 ;===================================================================================================
 
 ; Used for chests, doors, etc.
+; The source line is |0198B8| AND.w RoomFlagMask,X.
+; The source line is |0198F2| AND.w RoomFlagMask,X.
+; The source line is |019949| AND.l RoomFlagMask,X.
+; The source line is |0199D6| AND.w RoomFlagMask,X.
+; The source line is |01EBA7| ORA.w RoomFlagMask,Y.
+; The source line is |01EC3C| ORA.w RoomFlagMask,Y.
+; The source line is |01ED06| ORA.w RoomFlagMask,Y.
 RoomFlagMask:
 |009900| dw $0100
 |009902| dw $0200
@@ -4573,6 +4846,9 @@ DoorTilemapPositions_NorthWall:
 |009988| dw $03DC
 
 ; RoomDraw loads DoorTilemapPositions_NorthMiddle,X into Y.
+; The source line is |01A921| LDY.w DoorTilemapPositions_NorthMiddle,X.
+; The source line is |01AD5A| LDY.w DoorTilemapPositions_NorthMiddle,X.
+; The source line is |01FA5F| CMP.w DoorTilemapPositions_NorthMiddle.
 DoorTilemapPositions_NorthMiddle:
 |00998A| dw $121C
 |00998C| dw $123C
@@ -4582,6 +4858,7 @@ DoorTilemapPositions_NorthMiddle:
 |009994| dw $13DC
 
 ; RoomDraw_Door_South loads DoorTilemapPositions_SouthMiddle,X into Y and stores it in $08.
+; The source line is |01A984| LDY.w DoorTilemapPositions_SouthMiddle,X.
 DoorTilemapPositions_SouthMiddle:
 |009996| dw $0D1C
 |009998| dw $0D3C
@@ -4594,12 +4871,14 @@ DoorTilemapPositions_SouthMiddle:
 |0099A6| dw $1D5C
 
 ; Compared with the door tilemap address masked by $1FFF. An address at or above this word takes the one-sided door path.
+; The source line is |01FB20| CMP.w DoorTilemapPositions_LowerLayerEntrance.
 DoorTilemapPositions_LowerLayerEntrance:
 |0099A8| dw $1B9C
 |0099AA| dw $1BBC
 |0099AC| dw $1BDC
 
 ; RoomDraw_Door_West loads DoorTilemapPositions_WestWall,X into Y and stores it in $08.
+; The source line is |01AAD7| LDY.w DoorTilemapPositions_WestWall,X.
 DoorTilemapPositions_WestWall:
 |0099AE| dw $0784
 |0099B0| dw $0F84
@@ -4609,6 +4888,9 @@ DoorTilemapPositions_WestWall:
 |0099B8| dw $178A
 
 ; One caller loads DoorTilemapPositions_WestMiddle,X into Y after setting $0460 bit $0010.
+; The source line is |01AB31| LDY.w DoorTilemapPositions_WestMiddle,X.
+; The source line is |01AE52| LDY.w DoorTilemapPositions_WestMiddle,X.
+; The source line is |01FBD7| CMP.w DoorTilemapPositions_WestMiddle.
 DoorTilemapPositions_WestMiddle:
 |0099BA| dw $07C4
 |0099BC| dw $0FC4
@@ -4618,6 +4900,7 @@ DoorTilemapPositions_WestMiddle:
 |0099C4| dw $17CA
 
 ; RoomDraw_Door_East loads DoorTilemapPositions_EastMiddle,X into Y and stores it in $08.
+; The source line is |01AB99| LDY.w DoorTilemapPositions_EastMiddle,X.
 DoorTilemapPositions_EastMiddle:
 |0099C6| dw $07B4
 |0099C8| dw $0FB4
@@ -4627,6 +4910,7 @@ DoorTilemapPositions_EastMiddle:
 |0099D0| dw $17AE
 
 ; Compared with the door tilemap address masked by $07FF. An address at or above this word takes the one-sided door path.
+; The source line is |01FC95| CMP.w DoorTilemapPositions_EastWall.
 DoorTilemapPositions_EastWall:
 |0099D2| dw $07F4
 |0099D4| dw $0FF4
@@ -4779,6 +5063,7 @@ PartnerDoorSelfLocation:
 |009AC6| dw $0063, $0073, $0083, $0093, $00A3, $00B3 ; West
 
 ; On a PartnerDoorSelfLocation match, the word at the same index is stored in $00.
+; The source line is |01B798| LDA.w PartnerDoorLocation,X.
 PartnerDoorLocation:
 |009AD2| dw $0061, $0071, $0081, $0091, $00A1, $00B1 ; North
 |009ADE| dw $0000, $0010, $0020, $0030, $0040, $0050 ; South
@@ -4857,11 +5142,16 @@ WaterOverlayHDMAPositionOffset:
 |009B40| dw $0005
 
 ; Indexed by $B2 or $B4 doubled. The loaded word is stored in $0686 or $0684.
+; The source line is |01950A| LDA.w WaterOverlayHDMASize,X.
+; The source line is |019519| LDA.w WaterOverlayHDMASize,X.
+; The source line is |0195F8| LDA.w WaterOverlayHDMASize,X.
+; The source line is |01960B| LDA.w WaterOverlayHDMASize,X.
 WaterOverlayHDMASize:
 |009B42| dw $0020
 |009B44| dw $0030
 
 ; Indexed by $B4 doubled. The loaded word is stored in $04.
+; The source line is |01968D| LDA.w WaterOverlayObjectCount,X.
 WaterOverlayObjectCount:
 |009B46| dw $0040
 |009B48| dw $0050
@@ -8716,6 +9006,7 @@ DoorGFXDataOffset_East:
 ;===================================================================================================
 
 ; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
+; The source line is |01FAD0| LDY.w DoorAnimGFXDataOffset_North,X.
 DoorAnimGFXDataOffset_North:
 |00CF24| dw RoomDrawObjectData.obj306A ; Lower layer shutter
 |00CF26| dw RoomDrawObjectData.obj306A ; Key doors
@@ -8723,6 +9014,7 @@ DoorAnimGFXDataOffset_North:
 |00CF2A| dw RoomDrawObjectData.obj309A ; Lower layer key door
 
 ; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
+; The source line is |01FB87| LDY.w DoorAnimGFXDataOffset_South,X.
 DoorAnimGFXDataOffset_South:
 |00CF2C| dw RoomDrawObjectData.obj30B2 ; Lower layer shutter
 |00CF2E| dw RoomDrawObjectData.obj30CA ; Key doors
@@ -8730,6 +9022,7 @@ DoorAnimGFXDataOffset_South:
 |00CF32| dw RoomDrawObjectData.obj30FA ; Lower layer key door
 
 ; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
+; The source line is |01FC3E| LDY.w DoorAnimGFXDataOffset_West,X.
 DoorAnimGFXDataOffset_West:
 |00CF34| dw RoomDrawObjectData.obj3112 ; Lower layer shutter
 |00CF36| dw RoomDrawObjectData.obj312A ; Key doors
@@ -8737,6 +9030,7 @@ DoorAnimGFXDataOffset_West:
 |00CF3A| dw RoomDrawObjectData.obj315A ; Lower layer key door
 
 ; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
+; The source line is |01FCFC| LDY.w DoorAnimGFXDataOffset_East,X.
 DoorAnimGFXDataOffset_East:
 |00CF3C| dw RoomDrawObjectData.obj3172 ; Lower layer shutter
 |00CF3E| dw RoomDrawObjectData.obj318A ; Key doors
@@ -8769,6 +9063,30 @@ NULL_00CF46:
 ;===================================================================================================
 ; GFX sheet pointers
 ;===================================================================================================
+; The source line is |00D57B| LDA.w GFXSheetPointers.sprite_bank,Y.
+; The source line is |00D582| LDA.w GFXSheetPointers.sprite_high,Y.
+; The source line is |00D587| LDA.w GFXSheetPointers.sprite_low,Y.
+; The source line is |00DAD9| LDA.w GFXSheetPointers.sprite_low,Y.
+; The source line is |00DADE| LDA.w GFXSheetPointers.sprite_high,Y.
+; The source line is |00DAE3| LDA.w GFXSheetPointers.sprite_bank,Y.
+; The source line is |00E318| LDA.w GFXSheetPointers.sprite_bank.
+; The source line is |00E31D| LDA.w GFXSheetPointers.sprite_high.
+; The source line is |00E322| LDA.w GFXSheetPointers.sprite_low.
+; The source line is |00E4A2| LDA.w GFXSheetPointers.sprite_bank,Y.
+; The source line is |00E4A9| LDA.w GFXSheetPointers.sprite_high,Y.
+; The source line is |00E4AE| LDA.w GFXSheetPointers.sprite_low,Y.
+; The source line is |00E6FA| LDA.w GFXSheetPointers.sprite_bank,Y.
+; The source line is |00E6FF| LDA.w GFXSheetPointers.sprite_high,Y.
+; The source line is |00E704| LDA.w GFXSheetPointers.sprite_low,Y.
+; The source line is |00E76E| LDA.w GFXSheetPointers.sprite_bank,Y.
+; The source line is |00E773| LDA.w GFXSheetPointers.sprite_high,Y.
+; The source line is |00E778| LDA.w GFXSheetPointers.sprite_low,Y.
+; The source line is |00E7B2| LDA.w GFXSheetPointers.sprite_bank,Y.
+; The source line is |00E7B7| LDA.w GFXSheetPointers.sprite_high,Y.
+; The source line is |00E7BC| LDA.w GFXSheetPointers.sprite_low,Y.
+; The source line is |00E7CF| LDA.w GFXSheetPointers.background_bank,Y.
+; The source line is |00E7D4| LDA.w GFXSheetPointers.background_high,Y.
+; The source line is |00E7D9| LDA.w GFXSheetPointers.background_low,Y.
 GFXSheetPointers:
 
 .background_bank
@@ -10271,6 +10589,14 @@ UNREACHABLE_00D5C5:
 ;===================================================================================================
 ; This actual entry is never used.
 ;===================================================================================================
+; The source line is |00D387| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
+; The source line is |00D39B| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
+; The source line is |00D3E5| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
+; The source line is |00D3F9| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
+; The source line is |00D415| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
+; The source line is |00D429| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
+; The source line is |00D441| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
+; The source line is |00D4A2| JSR Do3bppToWRAM4bpp_LeftPal.arbitrary.
 Do3bppToWRAM4bpp_LeftPal:
 |00D60B| LDY.w #$0008
 
@@ -10337,6 +10663,18 @@ Do3bppToWRAM4bpp_LeftPal:
 ;===================================================================================================
 ; This actual entry is never used.
 ;===================================================================================================
+; The source line is |00D2C9| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D2D4| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D2E9| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D2F4| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D32E| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D339| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D368| JSR Do3bppToWRAM4bpp_RightPal.
+; The source line is |00D370| JSR Do3bppToWRAM4bpp_RightPal.
+; The source line is |00D565| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D570| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D5AF| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
+; The source line is |00D5B9| JSR Do3bppToWRAM4bpp_RightPal.arbitrary.
 Do3bppToWRAM4bpp_RightPal:
 |00D659| LDY.w #$0006
 
@@ -10410,6 +10748,9 @@ Do3bppToWRAM4bpp_RightPal:
 ;===================================================================================================
 ; Decompresses the four BGSET2 ($0AA2) auxiliary sheets into the $7E6000 buffer
 ;===================================================================================================
+; The source line is |028BEF| JSL LoadTransAuxGFX.
+; The source line is |029311| JSL LoadTransAuxGFX.
+; The source line is |02AAAF| JSL LoadTransAuxGFX.
 LoadTransAuxGFX:
 |00D6AE| PHB
 |00D6AF| PHK
@@ -11841,6 +12182,8 @@ IncrementalVRAMUpload:
 ;===================================================================================================
 ; Expands the $7E6000 3bpp auxiliary sheets to 4bpp, choosing left/right palettes from BGSET2 ($0AA2)
 ;===================================================================================================
+; The source line is |028D11| JSL PrepTransAuxGfx.
+; The source line is |02AAB3| JSL PrepTransAuxGfx.
 PrepTransAuxGfx:
 |00DF5A| LDA.b #$7E
 |00DF5C| STA.b $02
@@ -14237,6 +14580,7 @@ FilterColorsInRange:
 ;===================================================================================================
 ; Sets all the colors to black
 ;===================================================================================================
+; The source line is |0EEE59| JSL ResetHUDPalettes4and5.
 ResetHUDPalettes4and5:
 |00EB59| REP #$20
 
