@@ -316,6 +316,8 @@ LinkPoseData:
 
 ;===================================================================================================
 
+; The source line is |0DA514| LDA.w LinkAuxOAMFlip-1,Y.
+; The source line is |0DA5A1| LDA.w LinkAuxOAMFlip-1,Y.
 LinkAuxOAMFlip:
 |0D838D| db $00, $00, $00, $40, $40, $48, $C0
 |0D8394| db $48, $C0, $48, $C0, $48, $C0, $40
@@ -674,6 +676,8 @@ LinkAnimationPose:
 
 ;===================================================================================================
 
+; The source line is |0DA4B6| LDA.w LinkAnimationAux1,Y.
+; The source line is |0DA50A| LDA.w LinkAnimationAux1,Y.
 LinkAnimationAux1:
 ; falling
 |0D89F9| db $00, $FF, $FF, $02, $03, $04, $FF
@@ -729,6 +733,8 @@ LinkAnimationAux1:
 
 ;===================================================================================================
 
+; The source line is |0DA543| LDA.w LinkAnimationAux2,Y.
+; The source line is |0DA597| LDA.w LinkAnimationAux2,Y.
 LinkAnimationAux2:
 ; falling
 |0D8A75| db $01, $FF, $FF, $FF, $FF, $FF, $FF
@@ -784,6 +790,7 @@ LinkAnimationAux2:
 
 ;===================================================================================================
 
+; The source line is |0DAB72| LDA.w LinkAnimationWeaponIndex,Y.
 LinkAnimationWeaponIndex:
 ; walking
 ; charging dash
@@ -1000,6 +1007,7 @@ LinkAnimationWeaponIndex:
 
 ;===================================================================================================
 
+; The source line is |0DABEC| LDA.w LinkAnimationShieldIndex,Y.
 LinkAnimationShieldIndex:
 ; walking
 ; charging dash
@@ -1216,6 +1224,7 @@ LinkAnimationShieldIndex:
 
 ;===================================================================================================
 
+; The source line is |0DA656| ADC.w LinkAnimationSwordY,Y.
 LinkAnimationSwordY:
 ; walking
 ; charging dash
@@ -1432,6 +1441,7 @@ LinkAnimationSwordY:
 
 ;===================================================================================================
 
+; The source line is |0DA661| ADC.w LinkAnimationSwordX,Y.
 LinkAnimationSwordX:
 ; walking
 ; charging dash
@@ -1648,6 +1658,7 @@ LinkAnimationSwordX:
 
 ;===================================================================================================
 
+; The source line is |0DA4F3| LDA.w LinkAnimationAux1Y,Y.
 LinkAnimationAux1Y:
 ; falling
 |0D92ED| db   0,  -1,  -1,   8,   8,   8,  -1
@@ -1703,6 +1714,7 @@ LinkAnimationAux1Y:
 
 ;===================================================================================================
 
+; The source line is |0DA4FF| LDA.w LinkAnimationAux1X,Y.
 LinkAnimationAux1X:
 ; falling
 |0D9369| db   8,  -1,  -1,   4,   4,   4,  -1
@@ -1758,6 +1770,7 @@ LinkAnimationAux1X:
 
 ;===================================================================================================
 
+; The source line is |0DA580| LDA.w LinkAnimationAux2Y,Y.
 LinkAnimationAux2Y:
 ; falling
 |0D93E5| db  16,  -1,  -1,  -1,  -1,  -1,  -1
@@ -1813,6 +1826,7 @@ LinkAnimationAux2Y:
 
 ;===================================================================================================
 
+; The source line is |0DA58C| LDA.w LinkAnimationAux2X,Y.
 LinkAnimationAux2X:
 ; falling
 |0D9461| db  -8,  -1,  -1,  -1,  -1,  -1,  -1
@@ -1868,6 +1882,7 @@ LinkAnimationAux2X:
 
 ;===================================================================================================
 
+; The source line is |0DA7B5| ADC.w LinkAnimationShieldY,Y.
 LinkAnimationShieldY:
 ; walking
 ; charging dash
@@ -2084,6 +2099,8 @@ LinkAnimationShieldY:
 
 ;===================================================================================================
 
+; The source line is |0DA7C1| ADC.w LinkAnimationShieldX,Y.
+; The source line is |0DA7C8| LDA.w LinkAnimationShieldX,Y.
 LinkAnimationShieldX:
 ; walking
 ; charging dash
@@ -2300,6 +2317,9 @@ LinkAnimationShieldX:
 
 ;===================================================================================================
 
+; The source line is |0DA8BB| LDA.w LinkShadowOffsetY,Y.
+; The source line is |0DA8D7| ADC.w LinkShadowOffsetY,Y.
+; The source line is |0DAF02| ADC.w LinkShadowOffsetY,Y.
 LinkShadowOffsetY:
 |0D98DB| db  16,  16,  17,  17
 |0D98DF| db  16,  16,  16,  16
@@ -2307,6 +2327,8 @@ LinkShadowOffsetY:
 
 ;===================================================================================================
 
+; The source line is |0DA8DF| ADC.w LinkShadowOffsetX,Y.
+; The source line is |0DAF0A| ADC.w LinkShadowOffsetX,Y.
 LinkShadowOffsetX:
 |0D98E7| db   0,   0,  -1,   1
 |0D98EB| db   0,   0,   0,   0
@@ -2314,6 +2336,8 @@ LinkShadowOffsetX:
 
 ;===================================================================================================
 
+; The source line is |079E99| LDA.l AttackHitboxY,X.
+; The source line is |0DA685| LDA.w AttackHitboxY,Y.
 AttackHitboxY:
 ; walking
 ; charging dash
@@ -2530,6 +2554,8 @@ AttackHitboxY:
 
 ;===================================================================================================
 
+; The source line is |079E9F| LDA.l AttackHitboxX,X.
+; The source line is |0DA68A| LDA.w AttackHitboxX,Y.
 AttackHitboxX:
 ; walking
 ; charging dash
@@ -2746,6 +2772,7 @@ AttackHitboxX:
 
 ;===================================================================================================
 
+; The source line is |0DA470| LDA.w LinkAnimationAuxBufferSet,Y.
 LinkAnimationAuxBufferSet:
 ; walking
 ; charging dash
@@ -2962,6 +2989,8 @@ LinkAnimationAuxBufferSet:
 
 ;===================================================================================================
 
+; The source line is |079E8F| LDA.l LinkAnimationDataOffsets,X.
+; The source line is |0DA467| LDA.w LinkAnimationDataOffsets,Y.
 LinkAnimationDataOffsets:
 ; up
 |0D9EF0| dw $0000 ; 0x00 - Walking
@@ -3139,6 +3168,8 @@ LinkAnimationDataOffsets:
 
 ;===================================================================================================
 
+; The source line is |079E80| LDA.l LinkAnimationDirectionToTableOffset,X.
+; The source line is |0DA459| LDA.w LinkAnimationDirectionToTableOffset,X.
 LinkAnimationDirectionToTableOffset:
 |0DA030| dw $0000 ; up
 |0DA032| dw $0050 ; down
@@ -3147,6 +3178,7 @@ LinkAnimationDirectionToTableOffset:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA4AF| ADC.w LinkAnimationAuxOffsets,X.
 LinkAnimationAuxOffsets:
 ; up
 |0DA038| dw $0000 ; falling
@@ -3186,6 +3218,7 @@ LinkAnimationAuxOffsets:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA454| LDA.w LinkAnimationAuxDirectionToTableOffset,X.
 LinkAnimationAuxDirectionToTableOffset:
 |0DA070| dw $0000 ; up
 |0DA072| dw $000E ; down
@@ -3284,36 +3317,47 @@ ShadowOAMBufferOffsets_SetB:
 
 ;===================================================================================================
 
+; The source line is |0DA4CA| LDA.w Aux1OAMBufferOffsetPointers,X.
 Aux1OAMBufferOffsetPointers:
 |0DA108| dw Aux1OAMBufferOffsets_SetA
 |0DA10A| dw Aux1OAMBufferOffsets_SetB
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA557| LDA.w Aux2OAMBufferOffsetPointers,X.
 Aux2OAMBufferOffsetPointers:
 |0DA10C| dw Aux2OAMBufferOffsets_SetA
 |0DA10E| dw Aux2OAMBufferOffsets_SetB
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA6C4| LDA.w WeaponOAMBufferOffsetPointers,X.
+; The source line is |0DADD3| LDA.w WeaponOAMBufferOffsetPointers,X.
 WeaponOAMBufferOffsetPointers:
 |0DA110| dw WeaponOAMBufferOffsets_SetA
 |0DA112| dw WeaponOAMBufferOffsets_SetB
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA94F| LDA.w ElfOAMBufferOffsetPointers,X.
 ElfOAMBufferOffsetPointers:
 |0DA114| dw ElfOAMBufferOffsets_SetA
 |0DA116| dw ElfOAMBufferOffsets_SetB
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA7EC| LDA.w ShieldOAMBufferOffsetPointers,X.
 ShieldOAMBufferOffsetPointers:
 |0DA118| dw ShieldOAMBufferOffsets_SetA
 |0DA11A| dw ShieldOAMBufferOffsets_SetB
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA8E8| LDA.w ShadowOAMBufferOffsetPointers,X.
+; The source line is |0DAA95| LDA.w ShadowOAMBufferOffsetPointers,X.
+; The source line is |0DAE79| LDA.w ShadowOAMBufferOffsetPointers,X.
+; The source line is |0DAF19| LDA.w ShadowOAMBufferOffsetPointers+0,X.
+; The source line is |0DAF1E| LDA.w ShadowOAMBufferOffsetPointers+1,X.
 ShadowOAMBufferOffsetPointers:
 |0DA11C| dw ShadowOAMBufferOffsets_SetA
 |0DA11E| dw ShadowOAMBufferOffsets_SetB
@@ -3332,6 +3376,7 @@ LinkObjectPriority:
 
 ;===================================================================================================
 
+; The source line is |0DA69E| LDA.w RodOAMPalette,Y.
 RodOAMPalette:
 |0DA12E| db $02 ; fire rod
 |0DA12F| db $04 ; ice rod
@@ -3339,12 +3384,15 @@ RodOAMPalette:
 
 ;===================================================================================================
 
+; The source line is |0DA270| LDA.w ClimbingStairsPose,X.
+; The source line is |0DAFB1| LDA.w ClimbingStairsPose,X.
 ClimbingStairsPose:
 |0DA131| db $00, $01, $02, $00, $01, $02, $00, $01
 |0DA139| db $02
 
 ;===================================================================================================
 
+; The source line is |0DA3D8| LDY.w ItemsAUseDrawIndex,X.
 ItemsAUseDrawIndex:
 |0DA13A| db $06 ; rod
 |0DA13B| db $06 ; hammer
@@ -3379,6 +3427,7 @@ WeirdGrabIndices:
 
 ;===================================================================================================
 
+; The source line is |0DA495| CMP.w AnimationsWithAuxParts,X.
 AnimationsWithAuxParts:
 |0DA150| dw $0004 ; falling
 |0DA152| dw $0010 ; lifting item
@@ -3390,6 +3439,7 @@ AnimationsWithAuxParts:
 
 ;===================================================================================================
 
+; The source line is |0DA1C7| LDA.w StraightStairsYOffset,Y.
 StraightStairsYOffset:
 |0DA15E| dw  0, -2, -3,  0, -2, -3 ; up
 |0DA16A| dw  0,  0,  0,  0,  0,  0 ; up
@@ -3980,6 +4030,19 @@ DrawLink:
 
 ;===================================================================================================
 
+; The source line is |0DA220| BRL ContinueDrawingLink.
+; The source line is |0DA231| BRL ContinueDrawingLink.
+; The source line is |0DA246| BRL ContinueDrawingLink.
+; The source line is |0DA2ED| BRL ContinueDrawingLink.
+; The source line is |0DA32D| BRL ContinueDrawingLink.
+; The source line is |0DA35E| BRL ContinueDrawingLink.
+; The source line is |0DA389| BRL ContinueDrawingLink.
+; The source line is |0DA3BE| BRL ContinueDrawingLink.
+; The source line is |0DA3ED| BRA ContinueDrawingLink.
+; The source line is |0DA410| BRA ContinueDrawingLink.
+; The source line is |0DA416| BEQ ContinueDrawingLink.
+; The source line is |0DA420| BRA ContinueDrawingLink.
+; The source line is |0DA42A| BCC ContinueDrawingLink.
 ContinueDrawingLink:
 |0DA435| STY.w $0354
 
@@ -4274,6 +4337,8 @@ ContinueDrawingLink:
 
 ;===================================================================================================
 
+; The source line is |0DA49E| BRL DrawLinksWeapon.
+; The source line is |0DA54E| BRL DrawLinksWeapon.
 DrawLinksWeapon:
 ; I can't find any place this bit would be set
 |0DA5CE| LDA.w $0309
@@ -4599,6 +4664,7 @@ DrawLinksWeapon:
 
 ;===================================================================================================
 
+; The source line is |0DA63A| BRL DrawLinksShield.
 DrawLinksShield:
 |0DA780| REP #$30
 
@@ -4772,6 +4838,7 @@ DrawLinksShield:
 
 ;===================================================================================================
 
+; The source line is |0DA799| BRL DrawLinksShadow.
 DrawLinksShadow:
 |0DA857| SEP #$30
 
@@ -4957,6 +5024,8 @@ DrawLinksShadow:
 
 ;===================================================================================================
 
+; The source line is |0DA85F| BRL DrawLinksBody.
+; The source line is |0DA898| BRL DrawLinksBody.
 DrawLinksBody:
 |0DA94B| REP #$30
 
@@ -5108,6 +5177,8 @@ DrawLinksBody:
 
 ;===================================================================================================
 
+; The source line is |0DA979| BRL FinalizeLinkDraw.
+; The source line is |0DA9EB| BEQ FinalizeLinkDraw.
 FinalizeLinkDraw:
 |0DAA18| SEP #$30
 
@@ -5339,12 +5410,14 @@ WeaponDrawIndex:
 
 ;===================================================================================================
 
+; The source line is |0DAB9F| LDY.w RodDrawIndexOffset,X.
 RodDrawIndexOffset:
 |0DAB18| db $01, $04, $01, $04, $06, $02, $00, $05
 |0DAB20| db $00, $05
 
 ;===================================================================================================
 
+; The source line is |0DAB80| LDA.w WeaponDrawSize,X.
 WeaponDrawSize:
 |0DAB22| db $00
 |0DAB23| db $00
@@ -5425,6 +5498,7 @@ WeaponDrawSize:
 
 ;===================================================================================================
 
+; The source line is |0DA635| JSR SetWeaponVRAMOffsets.
 SetWeaponVRAMOffsets:
 |0DAB6E| REP #$30
 
@@ -5515,6 +5589,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA794| JSR SetEquipmentVRAMOffsets.
 SetEquipmentVRAMOffsets:
 |0DABE6| REP #$30
 
@@ -5592,6 +5667,8 @@ SetEquipmentVRAMOffsets:
 
 ;===================================================================================================
 
+; The source line is |079EC1| LDA.l SwordSwingTipTile,X.
+; The source line is |0DAD1A| LDA.w SwordSwingTipTile,Y.
 SwordSwingTipTile:
 .up
 |0DAC45| dw $FFFF
@@ -5639,6 +5716,9 @@ SwordSwingTipTile:
 
 ;===================================================================================================
 
+; The source line is |079ECC| LDA.l SwordSwingTipOffsetY,X.
+; The source line is |0DAD40| LDA.w SwordSwingTipOffsetY,Y.
+; The source line is |0DAD50| LDA.w SwordSwingTipOffsetY,Y.
 SwordSwingTipOffsetY:
 .up
 |0DAC8D| db $FF
@@ -5686,6 +5766,9 @@ SwordSwingTipOffsetY:
 
 ;===================================================================================================
 
+; The source line is |079ED2| LDA.l SwordSwingTipOffsetX,X.
+; The source line is |0DAD48| LDA.w SwordSwingTipOffsetX,Y.
+; The source line is |0DAD55| LDA.w SwordSwingTipOffsetX,Y.
 SwordSwingTipOffsetX:
 .up
 |0DACB1| db $FF
@@ -5733,6 +5816,7 @@ SwordSwingTipOffsetX:
 
 ;===================================================================================================
 
+; The source line is |0DA6DD| JSR DrawSwordSwingTip.
 DrawSwordSwingTip:
 |0DACD5| LDA.b $0A
 |0DACD7| PHA
@@ -5902,6 +5986,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA5D6| JSR UnusedWeaponSettings.
 UnusedWeaponSettings:
 |0DADB6| SEP #$30
 
@@ -6021,6 +6106,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA895| JSR DrawFallingShadow.
 DrawFallingShadow:
 ; 0x00 = big shadow
 ; 0x04 = medium shadow
@@ -6172,6 +6258,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DA874| JSR DrawFootObject.
 DrawFootObject:
 |0DAED1| LDA.w $0356
 |0DAED4| INC A
@@ -6375,6 +6462,8 @@ UNREACHABLE_0DAFA6:
 
 ;===================================================================================================
 
+; The source line is |0DA7CB| JSR CalculateEquipmentOffsetX.
+; The source line is |0DAD5A| JSR CalculateEquipmentOffsetX.
 CalculateEquipmentOffsetX:
 |0DAFC0| REP #$20
 
@@ -8453,6 +8542,17 @@ SpriteData_Deflection:
 
 ;===================================================================================================
 
+; The source line is |0581AD| JSL LoadSpriteProperties.
+; The source line is |068180| JSL LoadSpriteProperties.
+; The source line is |06864D| JSL LoadSpriteProperties.
+; The source line is |068B3D| JSL LoadSpriteProperties.
+; The source line is |06A5EB| JSL LoadSpriteProperties.
+; The source line is |06EDD4| JSL LoadSpriteProperties.
+; The source line is |06F9F3| JSL LoadSpriteProperties.
+; The source line is |1DA05F| JSL LoadSpriteProperties.
+; The source line is |1DC808| JSL LoadSpriteProperties.
+; The source line is |1DDEEA| JSL LoadSpriteProperties.
+; The source line is |1DF6A3| JSL LoadSpriteProperties.
 LoadSpriteProperties:
 |0DB818| JSL ResetSpriteProperties
 
@@ -8500,6 +8600,7 @@ LoadSpriteProperties:
 
 ;===================================================================================================
 
+; The source line is |058F86| JSL GetInitialSpritePalette.
 GetInitialSpritePalette:
 |0DB85C| PHY
 
@@ -8580,6 +8681,7 @@ ResetSpriteProperties:
 
 ;===================================================================================================
 
+; The source line is |06EDC6| LDA.l DamageSubclassValue,X.
 DamageSubclassValue:
 |0DB8F1| db $00, $01, $20, $FF, $FC, $FB, $00, $00 ; 0x00 - Boomerang
 |0DB8F9| db $00, $02, $40, $04, $00, $00, $00, $00 ; 0x01 - Sword 1
@@ -8879,41 +8981,134 @@ GetRandomNumber:
 
 ;===================================================================================================
 
+; The source line is |0582FE| JSL AllocateOAMInRegionA.
+; The source line is |068413| JSL AllocateOAMInRegionA.
+; The source line is |06A73D| JSL AllocateOAMInRegionA.
+; The source line is |08835A| JSL AllocateOAMInRegionA.
+; The source line is |088477| JSL AllocateOAMInRegionA.
+; The source line is |088FB8| JSL AllocateOAMInRegionA.
+; The source line is |08A7B1| JSL AllocateOAMInRegionA.
+; The source line is |08AA8F| JSL AllocateOAMInRegionA.
+; The source line is |08C058| JSL AllocateOAMInRegionA.
+; The source line is |08F3FF| JSL AllocateOAMInRegionA.
+; The source line is |08FB42| JSL AllocateOAMInRegionA.
+; The source line is |09B10C| JSL AllocateOAMInRegionA.
+; The source line is |0ECDCD| JSL AllocateOAMInRegionA.
+; The source line is |0ED034| JSL AllocateOAMInRegionA.
+; The source line is |0ED0C7| JSL AllocateOAMInRegionA.
+; The source line is |0ED0E3| JSL AllocateOAMInRegionA.
+; The source line is |0ED138| JSL AllocateOAMInRegionA.
+; The source line is |0ED190| JSL AllocateOAMInRegionA.
+; The source line is |0ED412| JSL AllocateOAMInRegionA.
+; The source line is |0ED454| JSL AllocateOAMInRegionA.
+; The source line is |1AFA77| JSL AllocateOAMInRegionA.
+; The source line is |1DD518| JSL AllocateOAMInRegionA.
+; The source line is |1DD5B9| JSL AllocateOAMInRegionA.
+; The source line is |1DD5EB| JSL AllocateOAMInRegionA.
+; The source line is |1DD6B3| JSL AllocateOAMInRegionA.
+; The source line is |1EFFCD| JSL AllocateOAMInRegionA.
 AllocateOAMInRegionA:
 |0DBA80| LDY.b #$00
 |0DBA82| BRA AllocateOAMInRegion
 
 ;===================================================================================================
 
+; The source line is |058548| JSL AllocateOAMInRegionB.
+; The source line is |058D2B| JSL AllocateOAMInRegionB.
+; The source line is |059076| JSL AllocateOAMInRegionB.
+; The source line is |059658| JSL AllocateOAMInRegionB.
+; The source line is |05A7BE| JSL AllocateOAMInRegionB.
+; The source line is |05A822| JSL AllocateOAMInRegionB.
+; The source line is |05DC99| JSL AllocateOAMInRegionB.
+; The source line is |06ABD9| JSL AllocateOAMInRegionB.
+; The source line is |06B736| JSL AllocateOAMInRegionB.
+; The source line is |06F8A3| JSL AllocateOAMInRegionB.
+; The source line is |07F0C5| JSL AllocateOAMInRegionB.
+; The source line is |08C050| JSL AllocateOAMInRegionB.
+; The source line is |08EE21| JSL AllocateOAMInRegionB.
+; The source line is |08F921| JSL AllocateOAMInRegionB.
+; The source line is |09AE04| JSL AllocateOAMInRegionB.
+; The source line is |0DCFCE| JSL AllocateOAMInRegionB.
+; The source line is |0DD386| JSL AllocateOAMInRegionB.
+; The source line is |1AFCB5| JSL AllocateOAMInRegionB.
+; The source line is |1D810E| JSL AllocateOAMInRegionB.
+; The source line is |1D8137| JSL AllocateOAMInRegionB.
+; The source line is |1D9F1F| JSL AllocateOAMInRegionB.
+; The source line is |1E88CB| JSL AllocateOAMInRegionB.
+; The source line is |1E8A9F| JSL AllocateOAMInRegionB.
+; The source line is |1EB1D3| JSL AllocateOAMInRegionB.
+; The source line is |1EBD1F| JSL AllocateOAMInRegionB.
+; The source line is |1ED9E7| JSL AllocateOAMInRegionB.
+; The source line is |1EEEB4| JSL AllocateOAMInRegionB.
+; The source line is |1EF856| JSL AllocateOAMInRegionB.
 AllocateOAMInRegionB:
 |0DBA84| LDY.b #$02
 |0DBA86| BRA AllocateOAMInRegion
 
 ;===================================================================================================
 
+; The source line is |03EB76| JSL AllocateOAMInRegionC.
+; The source line is |058A96| JSL AllocateOAMInRegionC.
+; The source line is |059080| JSL AllocateOAMInRegionC.
+; The source line is |05968D| JSL AllocateOAMInRegionC.
+; The source line is |059D0B| JSL AllocateOAMInRegionC.
+; The source line is |05A7C6| JSL AllocateOAMInRegionC.
+; The source line is |0685AA| JSL AllocateOAMInRegionC.
+; The source line is |06BEBE| JSL AllocateOAMInRegionC.
+; The source line is |06C3AB| JSL AllocateOAMInRegionC.
+; The source line is |06D256| JSL AllocateOAMInRegionC.
+; The source line is |06DDCB| JSL AllocateOAMInRegionC.
+; The source line is |06F89D| JSL AllocateOAMInRegionC.
+; The source line is |08D557| JSL AllocateOAMInRegionC.
+; The source line is |08F360| JSL AllocateOAMInRegionC.
+; The source line is |0DD85C| JSL AllocateOAMInRegionC.
+; The source line is |1DDF7D| JSL AllocateOAMInRegionC.
+; The source line is |1ED9E1| JSL AllocateOAMInRegionC.
+; The source line is |1EE216| JSL AllocateOAMInRegionC.
 AllocateOAMInRegionC:
 |0DBA88| LDY.b #$04
 |0DBA8A| BRA AllocateOAMInRegion
 
 ;===================================================================================================
 
+; The source line is |06840D| JSL AllocateOAMInRegionD.
+; The source line is |08834E| JSL AllocateOAMInRegionD.
+; The source line is |08846B| JSL AllocateOAMInRegionD.
+; The source line is |088FAC| JSL AllocateOAMInRegionD.
+; The source line is |08A7AB| JSL AllocateOAMInRegionD.
+; The source line is |08AA89| JSL AllocateOAMInRegionD.
+; The source line is |08F405| JSL AllocateOAMInRegionD.
+; The source line is |08FB4C| JSL AllocateOAMInRegionD.
+; The source line is |09B0FE| JSL AllocateOAMInRegionD.
 AllocateOAMInRegionD:
 |0DBA8C| LDY.b #$06
 |0DBA8E| BRA AllocateOAMInRegion
 
 ;===================================================================================================
 
+; The source line is |088471| JSL AllocateOAMInRegionE.
+; The source line is |08F927| JSL AllocateOAMInRegionE.
 AllocateOAMInRegionE:
 |0DBA90| LDY.b #$08
 |0DBA92| BRA AllocateOAMInRegion
 
 ;===================================================================================================
 
+; The source line is |068407| JSL AllocateOAMInRegionF.
+; The source line is |088354| JSL AllocateOAMInRegionF.
+; The source line is |088FB2| JSL AllocateOAMInRegionF.
+; The source line is |08FB51| JSL AllocateOAMInRegionF.
+; The source line is |09B0F0| JSL AllocateOAMInRegionF.
 AllocateOAMInRegionF:
 |0DBA94| LDY.b #$0A
 
 ;===================================================================================================
 
+; The source line is |0DBA82| BRA AllocateOAMInRegion.
+; The source line is |0DBA86| BRA AllocateOAMInRegion.
+; The source line is |0DBA8A| BRA AllocateOAMInRegion.
+; The source line is |0DBA8E| BRA AllocateOAMInRegion.
+; The source line is |0DBA92| BRA AllocateOAMInRegion.
 AllocateOAMInRegion:
 |0DBA96| PHB
 |0DBA97| PHK
@@ -9028,6 +9223,7 @@ AllocateOAMInRegion:
 
 ;===================================================================================================
 
+; The source line is |0DBBC2| LDA.l SFXPanFlags,X.
 SFXPanFlags:
 |0DBB5B| db $00 ; none
 |0DBB5C| db $80 ; left
@@ -9035,6 +9231,13 @@ SFXPanFlags:
 
 ;===================================================================================================
 
+; The source line is |088038| JSL CalculateAncillaSFXPan.
+; The source line is |09834C| JSL CalculateAncillaSFXPan.
+; The source line is |098357| JSL CalculateAncillaSFXPan.
+; The source line is |098F3A| JSL CalculateAncillaSFXPan.
+; The source line is |09AD48| JSL CalculateAncillaSFXPan.
+; The source line is |1CF6F3| JSL CalculateAncillaSFXPan.
+; The source line is |1CF778| JSL CalculateAncillaSFXPan.
 CalculateAncillaSFXPan:
 |0DBB5E| LDA.w $0C18,X
 |0DBB61| XBA
@@ -9044,6 +9247,33 @@ CalculateAncillaSFXPan:
 
 ;===================================================================================================
 
+; The source line is |06814C| JSL CalculateLinkSFXPan.
+; The source line is |06F6C6| JSL CalculateLinkSFXPan.
+; The source line is |078039| JSL CalculateLinkSFXPan.
+; The source line is |079C90| JSL CalculateLinkSFXPan.
+; The source line is |088018| JSL CalculateLinkSFXPan.
+; The source line is |09819F| JSL CalculateLinkSFXPan.
+; The source line is |0986FE| JSL CalculateLinkSFXPan.
+; The source line is |09875A| JSL CalculateLinkSFXPan.
+; The source line is |098874| JSL CalculateLinkSFXPan.
+; The source line is |09889A| JSL CalculateLinkSFXPan.
+; The source line is |0988A5| JSL CalculateLinkSFXPan.
+; The source line is |098A29| JSL CalculateLinkSFXPan.
+; The source line is |098ADE| JSL CalculateLinkSFXPan.
+; The source line is |0990A5| JSL CalculateLinkSFXPan.
+; The source line is |099102| JSL CalculateLinkSFXPan.
+; The source line is |09910D| JSL CalculateLinkSFXPan.
+; The source line is |09915B| JSL CalculateLinkSFXPan.
+; The source line is |099166| JSL CalculateLinkSFXPan.
+; The source line is |0991CA| JSL CalculateLinkSFXPan.
+; The source line is |09921F| JSL CalculateLinkSFXPan.
+; The source line is |099363| JSL CalculateLinkSFXPan.
+; The source line is |09985F| JSL CalculateLinkSFXPan.
+; The source line is |0998F0| JSL CalculateLinkSFXPan.
+; The source line is |099A80| JSL CalculateLinkSFXPan.
+; The source line is |099AC3| JSL CalculateLinkSFXPan.
+; The source line is |1CFA7F| JSL CalculateLinkSFXPan.
+; The source line is |1E8D66| JSL CalculateLinkSFXPan.
 CalculateLinkSFXPan:
 |0DBB67| LDA.b $23
 |0DBB69| XBA
@@ -9053,6 +9283,9 @@ CalculateLinkSFXPan:
 
 ;===================================================================================================
 
+; The source line is |05E501| JSL QueueSpriteSFX1WithPan.
+; The source line is |05FB20| JSL QueueSpriteSFX1WithPan.
+; The source line is |1DA3EF| JSL QueueSpriteSFX1WithPan.
 QueueSpriteSFX1WithPan:
 |0DBB6E| PHY
 
@@ -9069,6 +9302,104 @@ QueueSpriteSFX1WithPan:
 
 ;===================================================================================================
 
+; The source line is |058246| JSL QueueSpriteSFX2WithPan.
+; The source line is |059720| JSL QueueSpriteSFX2WithPan.
+; The source line is |059B42| JSL QueueSpriteSFX2WithPan.
+; The source line is |059DB4| JSL QueueSpriteSFX2WithPan.
+; The source line is |059E4C| JSL QueueSpriteSFX2WithPan.
+; The source line is |05A3D1| JSL QueueSpriteSFX2WithPan.
+; The source line is |05A5CA| JSL QueueSpriteSFX2WithPan.
+; The source line is |05AB8F| JSL QueueSpriteSFX2WithPan.
+; The source line is |05B797| JSL QueueSpriteSFX2WithPan.
+; The source line is |05BF06| JSL QueueSpriteSFX2WithPan.
+; The source line is |05D7A6| JSL QueueSpriteSFX2WithPan.
+; The source line is |05DA15| JSL QueueSpriteSFX2WithPan.
+; The source line is |05DD5A| JSL QueueSpriteSFX2WithPan.
+; The source line is |05E2C1| JSL QueueSpriteSFX2WithPan.
+; The source line is |05F848| JSL QueueSpriteSFX2WithPan.
+; The source line is |05FCD5| JSL QueueSpriteSFX2WithPan.
+; The source line is |0694D0| JSL QueueSpriteSFX2WithPan.
+; The source line is |06A856| JSL QueueSpriteSFX2WithPan.
+; The source line is |06AFF5| JSL QueueSpriteSFX2WithPan.
+; The source line is |06B0FF| JSL QueueSpriteSFX2WithPan.
+; The source line is |06B3C8| JSL QueueSpriteSFX2WithPan.
+; The source line is |06B7BC| JSL QueueSpriteSFX2WithPan.
+; The source line is |06BA30| JSL QueueSpriteSFX2WithPan.
+; The source line is |06BA65| JSL QueueSpriteSFX2WithPan.
+; The source line is |06C16B| JSL QueueSpriteSFX2WithPan.
+; The source line is |06D0EA| JSL QueueSpriteSFX2WithPan.
+; The source line is |06D1AF| JSL QueueSpriteSFX2WithPan.
+; The source line is |06D4D7| JSL QueueSpriteSFX2WithPan.
+; The source line is |06D5D7| JSL QueueSpriteSFX2WithPan.
+; The source line is |06D818| JSL QueueSpriteSFX2WithPan.
+; The source line is |06E043| JSL QueueSpriteSFX2WithPan.
+; The source line is |06E0C0| JSL QueueSpriteSFX2WithPan.
+; The source line is |06E25C| JSL QueueSpriteSFX2WithPan.
+; The source line is |06ED26| JSL QueueSpriteSFX2WithPan.
+; The source line is |06EE5D| JSL QueueSpriteSFX2WithPan.
+; The source line is |06EE68| JSL QueueSpriteSFX2WithPan.
+; The source line is |06EF2C| JSL QueueSpriteSFX2WithPan.
+; The source line is |06F1AF| JSL QueueSpriteSFX2WithPan.
+; The source line is |06F286| JSL QueueSpriteSFX2WithPan.
+; The source line is |06F314| JSL QueueSpriteSFX2WithPan.
+; The source line is |06F45A| JSL QueueSpriteSFX2WithPan.
+; The source line is |06F6D7| JSL QueueSpriteSFX2WithPan.
+; The source line is |06FC48| JSL QueueSpriteSFX2WithPan.
+; The source line is |09AE60| JSL QueueSpriteSFX2WithPan.
+; The source line is |09AE96| JSL QueueSpriteSFX2WithPan.
+; The source line is |09BCB8| JSL QueueSpriteSFX2WithPan.
+; The source line is |09BE01| JSL QueueSpriteSFX2WithPan.
+; The source line is |09EEDB| JSL QueueSpriteSFX2WithPan.
+; The source line is |1AF621| JSL QueueSpriteSFX2WithPan.
+; The source line is |1D816E| JSL QueueSpriteSFX2WithPan.
+; The source line is |1D8665| JSL QueueSpriteSFX2WithPan.
+; The source line is |1D90B6| JSL QueueSpriteSFX2WithPan.
+; The source line is |1D9171| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DB163| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DB364| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DBB23| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DBDE2| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DC432| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DC67B| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DC695| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DCB1B| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DD083| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DD7ED| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DDC2C| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DE18B| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DE1C9| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DE20F| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DE5C5| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DEFDB| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DF059| JSL QueueSpriteSFX2WithPan.
+; The source line is |1DF420| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E83E6| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E84A5| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E8E0F| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E8F8B| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E9094| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E918D| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E93BE| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E9512| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E97B5| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E97D1| JSL QueueSpriteSFX2WithPan.
+; The source line is |1E9F9F| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EA833| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EAB22| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EB01E| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EB527| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EB543| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EBC2B| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EBC7F| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EBD18| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EC2A9| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EC3A1| JSL QueueSpriteSFX2WithPan.
+; The source line is |1ED3C6| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EDAF6| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EE54A| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EE5B9| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EF380| JSL QueueSpriteSFX2WithPan.
+; The source line is |1EFC34| JSL QueueSpriteSFX2WithPan.
 QueueSpriteSFX2WithPan:
 |0DBB7C| PHY
 
@@ -9085,6 +9416,94 @@ QueueSpriteSFX2WithPan:
 
 ;===================================================================================================
 
+; The source line is |0580FE| JSL QueueSpriteSFX3WithPan.
+; The source line is |058FD3| JSL QueueSpriteSFX3WithPan.
+; The source line is |059225| JSL QueueSpriteSFX3WithPan.
+; The source line is |05A0C5| JSL QueueSpriteSFX3WithPan.
+; The source line is |05A923| JSL QueueSpriteSFX3WithPan.
+; The source line is |05AAC9| JSL QueueSpriteSFX3WithPan.
+; The source line is |05AC8D| JSL QueueSpriteSFX3WithPan.
+; The source line is |05B129| JSL QueueSpriteSFX3WithPan.
+; The source line is |05C035| JSL QueueSpriteSFX3WithPan.
+; The source line is |05C50E| JSL QueueSpriteSFX3WithPan.
+; The source line is |05CC4C| JSL QueueSpriteSFX3WithPan.
+; The source line is |05D0CF| JSL QueueSpriteSFX3WithPan.
+; The source line is |05DC3B| JSL QueueSpriteSFX3WithPan.
+; The source line is |05F0AA| JSL QueueSpriteSFX3WithPan.
+; The source line is |05F6CF| JSL QueueSpriteSFX3WithPan.
+; The source line is |05F76C| JSL QueueSpriteSFX3WithPan.
+; The source line is |05F811| JSL QueueSpriteSFX3WithPan.
+; The source line is |05FC3B| JSL QueueSpriteSFX3WithPan.
+; The source line is |05FC99| JSL QueueSpriteSFX3WithPan.
+; The source line is |068059| JSL QueueSpriteSFX3WithPan.
+; The source line is |06A7F2| JSL QueueSpriteSFX3WithPan.
+; The source line is |06AA07| JSL QueueSpriteSFX3WithPan.
+; The source line is |06B94F| JSL QueueSpriteSFX3WithPan.
+; The source line is |06BA52| JSL QueueSpriteSFX3WithPan.
+; The source line is |06D151| JSL QueueSpriteSFX3WithPan.
+; The source line is |06DFAB| JSL QueueSpriteSFX3WithPan.
+; The source line is |06EDE1| JSL QueueSpriteSFX3WithPan.
+; The source line is |06EEE4| JSL QueueSpriteSFX3WithPan.
+; The source line is |06EFA3| JSL QueueSpriteSFX3WithPan.
+; The source line is |06F095| JSL QueueSpriteSFX3WithPan.
+; The source line is |06F1C0| JSL QueueSpriteSFX3WithPan.
+; The source line is |06FC1D| JSL QueueSpriteSFX3WithPan.
+; The source line is |09AEBE| JSL QueueSpriteSFX3WithPan.
+; The source line is |09C010| JSL QueueSpriteSFX3WithPan.
+; The source line is |0DCBD2| JSL QueueSpriteSFX3WithPan.
+; The source line is |0DD9FB| JSL QueueSpriteSFX3WithPan.
+; The source line is |1AF68E| JSL QueueSpriteSFX3WithPan.
+; The source line is |1AFE8D| JSL QueueSpriteSFX3WithPan.
+; The source line is |1D8967| JSL QueueSpriteSFX3WithPan.
+; The source line is |1D8AB1| JSL QueueSpriteSFX3WithPan.
+; The source line is |1D8C87| JSL QueueSpriteSFX3WithPan.
+; The source line is |1D94B5| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DA345| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DA4AC| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DAE10| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DBB11| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DBD71| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DBF6A| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DC821| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DCAE5| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DD779| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DDCAB| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DDDDE| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DEED5| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DEF3F| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DF98F| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DFC02| JSL QueueSpriteSFX3WithPan.
+; The source line is |1DFDFE| JSL QueueSpriteSFX3WithPan.
+; The source line is |1E8271| JSL QueueSpriteSFX3WithPan.
+; The source line is |1E82F0| JSL QueueSpriteSFX3WithPan.
+; The source line is |1E9134| JSL QueueSpriteSFX3WithPan.
+; The source line is |1E92F1| JSL QueueSpriteSFX3WithPan.
+; The source line is |1E9E1F| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EA482| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EA643| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EA9CC| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EAA41| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EAC15| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EACBC| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EAF77| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EB0BE| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EB516| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EB5EF| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EB65D| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EBFA8| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EBFDB| JSL QueueSpriteSFX3WithPan.
+; The source line is |1ED56A| JSL QueueSpriteSFX3WithPan.
+; The source line is |1ED694| JSL QueueSpriteSFX3WithPan.
+; The source line is |1ED6AE| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EDAEC| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EDAFC| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EDB92| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EE031| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EE153| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EE15E| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EE660| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EEDBE| JSL QueueSpriteSFX3WithPan.
+; The source line is |1EF593| JSL QueueSpriteSFX3WithPan.
 QueueSpriteSFX3WithPan:
 |0DBB8A| PHY
 
@@ -9101,6 +9520,9 @@ QueueSpriteSFX3WithPan:
 
 ;===================================================================================================
 
+; The source line is |0DBB74| JSR ApplySpriteSFXPanning.
+; The source line is |0DBB82| JSR ApplySpriteSFXPanning.
+; The source line is |0DBB90| JSR ApplySpriteSFXPanning.
 ApplySpriteSFXPanning:
 |0DBB98| STA.b $0D
 
@@ -9111,6 +9533,14 @@ ApplySpriteSFXPanning:
 
 ;===================================================================================================
 
+; The source line is |06E0FC| JSL CalculateSpriteSFXPan.
+; The source line is |06EE9C| JSL CalculateSpriteSFXPan.
+; The source line is |06F362| JSL CalculateSpriteSFXPan.
+; The source line is |0DBB9A| JSL CalculateSpriteSFXPan.
+; The source line is |1D80E7| JSL CalculateSpriteSFXPan.
+; The source line is |1DA76D| JSL CalculateSpriteSFXPan.
+; The source line is |1DD7B8| JSL CalculateSpriteSFXPan.
+; The source line is |1E831D| JSL CalculateSpriteSFXPan.
 CalculateSpriteSFXPan:
 |0DBBA1| LDA.w $0D30,X
 |0DBBA4| XBA
@@ -9118,6 +9548,8 @@ CalculateSpriteSFXPan:
 
 ;===================================================================================================
 
+; The source line is |0DBB65| BRA CalculateSFXPan.
+; The source line is |0DBB6C| BRA CalculateSFXPan.
 CalculateSFXPan:
 |0DBBA8| REP #$20
 
@@ -9163,6 +9595,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01D1D8| JSL CalculateArbitrarySFXPan.
+; The source line is |01F450| JSL CalculateArbitrarySFXPan.
+; The source line is |09BC48| JSL CalculateArbitrarySFXPan.
 CalculateArbitrarySFXPan:
 |0DBBD0| SEC
 |0DBBD1| SBC.b $E2
@@ -9272,6 +9707,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E9C6B| JSL SpriteDraw_Babasu.
 SpriteDraw_Babasu:
 |0DBD20| PHB
 |0DBD21| PHK
@@ -9358,6 +9794,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E9D5C| JSL SpriteDraw_Wizzrobe.
 SpriteDraw_Wizzrobe:
 |0DBE06| PHB
 |0DBE07| PHK
@@ -9413,6 +9850,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E9D20| JSL SpriteDraw_WizzrobeBeam.
 SpriteDraw_WizzrobeBeam:
 |0DBE68| PHB
 |0DBE69| PHK
@@ -9503,6 +9941,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E981D| JSL SpriteDraw_Freezor.
 SpriteDraw_Freezor:
 |0DBFA6| PHB
 |0DBFA7| PHK
@@ -9620,6 +10059,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E920B| JSL SpriteDraw_Zazak.
 SpriteDraw_Zazak:
 |0DC0A6| PHB
 |0DC0A7| PHK
@@ -9760,6 +10200,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |0DC21F| BNE SpriteDontDraw_Stalfos.
 SpriteDontDraw_Stalfos:
 |0DC217| JSL GetScreenCoordinates_long
 
@@ -9767,6 +10208,8 @@ SpriteDontDraw_Stalfos:
 
 ;===================================================================================================
 
+; The source line is |1E914B| JSL SpriteDraw_Stalfos.
+; The source line is |1E9202| JSL SpriteDraw_Stalfos.
 SpriteDraw_Stalfos:
 |0DC21C| LDA.w $0E10,X
 |0DC21F| BNE SpriteDontDraw_Stalfos
@@ -9835,6 +10278,7 @@ SpriteDraw_Stalfos:
 
 ;===================================================================================================
 
+; The source line is |05C1BF| JSL CheckTileSolidity.
 CheckTileSolidity:
 |0DC26E| LDA.w $0F20,X
 |0DC271| CMP.b #$01
@@ -9929,6 +10373,7 @@ CheckTileSolidity:
 
 ;===================================================================================================
 
+; The source line is |06C0BF| JSL Sprite_29_Adult.
 Sprite_29_Adult:
 |0DC2D1| PHB
 |0DC2D2| PHK
@@ -10115,6 +10560,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DC343| JSR SpriteDraw_FluteDad.
 SpriteDraw_FluteDad:
 |0DC3E1| LDA.b #$02
 |0DC3E3| STA.b $06
@@ -10179,6 +10625,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DC2E6| JSR SpriteDraw_BlindsHutGuy.
 SpriteDraw_BlindsHutGuy:
 |0DC481| LDA.b #$02
 |0DC483| STA.b $06
@@ -10208,6 +10655,7 @@ SpriteDraw_BlindsHutGuy:
 
 ;===================================================================================================
 
+; The source line is |06C0C4| JSL Sprite_2A_SweepingLady.
 Sprite_2A_SweepingLady:
 |0DC4A5| PHB
 |0DC4A6| PHK
@@ -10258,6 +10706,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DC4AD| JSR SpriteDraw_SweepingLady.
 SpriteDraw_SweepingLady:
 |0DC4EB| LDA.b #$02
 |0DC4ED| STA.b $06
@@ -10282,6 +10731,7 @@ SpriteDraw_SweepingLady:
 
 ;===================================================================================================
 
+; The source line is |06C0C9| JSL Sprite_2C_Lumberjacks.
 Sprite_2C_Lumberjacks:
 |0DC50B| PHB
 |0DC50C| PHK
@@ -10403,6 +10853,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DC523| JSR CheckProximityToBumpkin.
+; The source line is |0DC53C| JSR CheckProximityToBumpkin.
 CheckProximityToBumpkin:
 |0DC58F| REP #$20
 
@@ -10477,6 +10929,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DC51B| JSR SpriteDraw_Lumberjack.
 SpriteDraw_Lumberjack:
 |0DC6BA| LDA.b #$0B
 |0DC6BC| STA.b $06
@@ -10564,6 +11017,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DC6E6| JSR SpriteDraw_NecklessMan.
 SpriteDraw_NecklessMan:
 |0DC737| LDA.b #$03
 |0DC739| STA.b $06
@@ -10591,6 +11045,7 @@ SpriteDraw_NecklessMan:
 
 ;===================================================================================================
 
+; The source line is |06C0CE| JSL Sprite_31_FortuneTeller.
 Sprite_31_FortuneTeller:
 |0DC75A| PHB
 |0DC75B| PHK
@@ -10670,6 +11125,12 @@ FortuneTeller_LightWorld:
 
 ;===================================================================================================
 
+; The source line is |0DC7CD| CMP.w FortunePrices,Y.
+; The source line is |0DC968| LDA.w FortunePrices,Y.
+; The source line is |0DC978| SBC.w FortunePrices,Y.
+; The source line is |0DC9B9| CMP.w FortunePrices,Y.
+; The source line is |0DCA1A| LDA.w FortunePrices,Y.
+; The source line is |0DCA7B| SBC.w FortunePrices,Y.
 FortunePrices:
 |0DC7B1| dw  10,  15,  20,  30
 
@@ -10770,6 +11231,8 @@ FortuneTeller_LightWorld_HandleResponse:
 
 ;===================================================================================================
 
+; The source line is |0DC93D| LDA.w FortuneTellerMessage.low,Y.
+; The source line is |0DC941| LDA.w FortuneTellerMessage.high,Y.
 FortuneTellerMessage:
 
 .low
@@ -10986,6 +11449,21 @@ FortuneTeller_PerformPseudoScience:
 
 ;===================================================================================================
 
+; The source line is |0DC855| JMP.w FortuneTeller_DisplayMessage.
+; The source line is |0DC865| JMP.w FortuneTeller_DisplayMessage.
+; The source line is |0DC877| JMP.w FortuneTeller_DisplayMessage.
+; The source line is |0DC889| JMP.w FortuneTeller_DisplayMessage.
+; The source line is |0DC899| JMP.w FortuneTeller_DisplayMessage.
+; The source line is |0DC8A7| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC8B6| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC8C3| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC8D0| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC8DF| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC8EE| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC8FB| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC90A| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC919| BCS FortuneTeller_DisplayMessage.
+; The source line is |0DC920| BCS FortuneTeller_DisplayMessage.
 FortuneTeller_DisplayMessage:
 |0DC927| LDA.l $7EF3C6
 |0DC92B| EOR.b #$40
@@ -11014,6 +11492,21 @@ FortuneTeller_DisplayMessage:
 
 ;===================================================================================================
 
+; The source line is |0DC860| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC872| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC884| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC894| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC8A4| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC8B3| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC8C0| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC8CD| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC8DC| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC8EB| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC8F8| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC907| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC916| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC91D| JSR FortuneTeller_PrepareNextMessage.
+; The source line is |0DC924| JSR FortuneTeller_PrepareNextMessage.
 FortuneTeller_PrepareNextMessage:
 |0DC94B| LDY.b $03
 
@@ -11199,6 +11692,7 @@ FortuneTeller_DarkWorld_DemandPayment:
 
 ;===================================================================================================
 
+; The source line is |0DC96B| JMP.w FortuneTeller_DemandPayment.
 FortuneTeller_DemandPayment:
 
 .count1E4
@@ -11334,6 +11828,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DC783| JSR SpriteDraw_FortuneTeller.
 SpriteDraw_FortuneTeller:
 |0DCAF1| LDA.l $7EF3CA
 |0DCAF5| ASL A
@@ -11367,6 +11862,8 @@ SpriteDraw_FortuneTeller:
 
 ;===================================================================================================
 
+; The source line is |068A94| JSL SpawnDumbBarrierSprite.
+; The source line is |068ACB| JSL SpawnDumbBarrierSprite.
 SpawnDumbBarrierSprite:
 |0DCB1A| LDA.b #$31 ; SPRITE 31
 |0DCB1C| JSL SpawnSpriteDynamically
@@ -11396,6 +11893,7 @@ SpawnDumbBarrierSprite:
 
 ;===================================================================================================
 
+; The source line is |06C0D3| JSL Sprite_2F_RaceGameLady.
 Sprite_2F_RaceGameLady:
 |0DCB44| PHB
 |0DCB45| PHK
@@ -11509,6 +12007,7 @@ RaceGameLady_FireStarterPistol:
 
 ;===================================================================================================
 
+; The source line is |06C0D8| JSL Sprite_30_RaceGameGuy.
 Sprite_30_RaceGameGuy:
 |0DCBDA| PHB
 |0DCBDB| PHK
@@ -11809,6 +12308,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DCBE2| JSL SpriteDraw_YoungGamer.
+; The source line is |1EF078| JSL SpriteDraw_YoungGamer.
 SpriteDraw_YoungGamer:
 |0DCD97| PHB
 |0DCD98| PHK
@@ -11894,6 +12395,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05EC9E| JSL SpriteDraw_Maiden.
+; The source line is |1ECE1C| JSL SpriteDraw_Maiden.
+; The source line is |1EE8B0| JSL SpriteDraw_Maiden.
 SpriteDraw_Maiden:
 |0DCE4F| PHB
 |0DCE50| PHK
@@ -11982,6 +12486,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05DCEB| JSL SpriteDraw_Priest.
+; The source line is |1EEAE1| JSL SpriteDraw_Priest.
 SpriteDraw_Priest:
 |0DCF21| PHB
 |0DCF22| PHK
@@ -12047,6 +12553,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06AF60| JSL SpriteDraw_FluteKid.
 SpriteDraw_FluteKid:
 |0DCFC9| PHB
 |0DCFCA| PHK
@@ -12104,6 +12611,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B048| JSL SpriteDraw_Stumpy.
 SpriteDraw_Stumpy:
 |0DD030| PHB
 |0DD031| PHK
@@ -12177,6 +12685,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05F2B2| JSL SpriteDraw_MedallionTabletDebris.
 SpriteDraw_MedallionTabletDebris:
 |0DD110| PHB
 |0DD111| PHK
@@ -12245,6 +12754,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05F30C| JSL SpriteDraw_MedallionTablet.
 SpriteDraw_MedallionTablet:
 |0DD1D2| PHB
 |0DD1D3| PHK
@@ -12369,6 +12879,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05DE2C| JSL SpriteDraw_Uncle.
 SpriteDraw_Uncle:
 |0DD381| PHB
 |0DD382| PHK
@@ -12466,6 +12977,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B954| JSL SpriteDraw_SickKid.
 SpriteDraw_SickKid:
 |0DD46B| PHB
 |0DD46C| PHK
@@ -12499,6 +13011,16 @@ SpriteDraw_SickKid:
 
 ;===================================================================================================
 
+; The source line is |0DC2E9| JSR CheckIfActive_bank0D.
+; The source line is |0DC32E| JSR CheckIfActive_bank0D.
+; The source line is |0DC346| JSR CheckIfActive_bank0D.
+; The source line is |0DC4B0| JSR CheckIfActive_bank0D.
+; The source line is |0DC51E| JSR CheckIfActive_bank0D.
+; The source line is |0DC6E9| JSR CheckIfActive_bank0D.
+; The source line is |0DC76D| JSR CheckIfActive_bank0D.
+; The source line is |0DC786| JSR CheckIfActive_bank0D.
+; The source line is |0DCB50| JSR CheckIfActive_bank0D.
+; The source line is |0DCBE6| JSR CheckIfActive_bank0D.
 CheckIfActive_bank0D:
 |0DD48F| LDA.w $0DD0,X
 |0DD492| CMP.b #$09 ; SPRITE STATE 09
@@ -12576,6 +13098,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E8E47| JSL SpriteDraw_Zirro.
 SpriteDraw_Zirro:
 |0DD55C| PHB
 |0DD55D| PHK
@@ -12640,6 +13163,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E8E14| JSL SpriteDraw_ZirroBomb.
 SpriteDraw_ZirroBomb:
 |0DD5F6| PHB
 |0DD5F7| PHK
@@ -12683,6 +13207,7 @@ SpriteDraw_ZirroBomb:
 
 ;===================================================================================================
 
+; The source line is |1EDFF2| JSL PlayerBee_HoneInOnTarget.
 PlayerBee_HoneInOnTarget:
 |0DD621| LDA.w $0E20,Y
 |0DD624| CMP.b #$88 ; SPRITE 88
@@ -12797,6 +13322,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E8DCD| JSL SpriteDraw_Pikit.
 SpriteDraw_Pikit:
 |0DD6D6| PHB
 |0DD6D7| PHK
@@ -12867,6 +13393,8 @@ SpriteDraw_Pikit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DD73F| BNE EXIT_0DD729.
+; The source line is |0DD744| BNE EXIT_0DD729.
 #EXIT_0DD729:
 |0DD729| RTS
 
@@ -12884,6 +13412,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DD6D9| JSR SpriteDraw_PikitTongue.
 SpriteDraw_PikitTongue:
 |0DD73A| LDA.w $0D80,X
 |0DD73D| CMP.b #$02
@@ -13050,6 +13579,8 @@ SpriteDraw_PikitTongue:
 
 ;===================================================================================================
 
+; The source line is |0DD7AD| JSR ThreeNOP.
+; The source line is |0DD7CB| JSR ThreeNOP.
 ThreeNOP:
 |0DD803| NOP ; A one
 |0DD804| NOP ; A two
@@ -13093,6 +13624,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DD724| JSR SpriteDraw_PikitLoot.
 SpriteDraw_PikitLoot:
 |0DD848| LDA.w $0ED0,X
 |0DD84B| BEQ .exit
@@ -13224,6 +13756,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1E9518| JSL SpriteDraw_Kholdstare.
 SpriteDraw_Kholdstare:
 |0DD97F| PHB
 |0DD980| PHK
@@ -13328,6 +13861,12 @@ SpriteDraw_Kholdstare:
 
 ;===================================================================================================
 
+; The source line is |0587B2| JSL ShootFireball.
+; The source line is |059807| JSL ShootFireball.
+; The source line is |1DA4A4| JSL ShootFireball.
+; The source line is |1DC83F| JSL ShootFireball.
+; The source line is |1DC879| JSL ShootFireball.
+; The source line is |1DE12F| JSL ShootFireball.
 ShootFireball:
 |0DD9F6| PHB
 |0DD9F7| PHK
@@ -13453,6 +13992,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05821F| JSL SpriteDraw_ArcheryGameHost.
 SpriteDraw_ArcheryGameHost:
 |0DDAB4| PHB
 |0DDAB5| PHK
@@ -13540,6 +14080,13 @@ NULL_0DDB07:
 
 ;===================================================================================================
 
+; The source line is |06C6BA| LDA.l CapacityUpgrades.bombs_bcd,X.
+; The source line is |06C73D| LDA.l CapacityUpgrades.arrows_bcd,X.
+; The source line is |0DDC30| CMP.w CapacityUpgrades.bombs_hex,Y.
+; The source line is |0DDC52| CMP.w CapacityUpgrades.arrows_hex,Y.
+; The source line is |1EE19F| LDA.l CapacityUpgrades.bombs_hex,X.
+; The source line is |1EF2B8| LDA.l CapacityUpgrades.arrows_hex,X.
+; The source line is |1EF2F9| LDA.l CapacityUpgrades.bombs_hex,X.
 CapacityUpgrades:
 .bombs_bcd
 |0DDB40| db $10, $15, $20, $25, $30, $35, $40, $50
@@ -13555,6 +14102,7 @@ CapacityUpgrades:
 
 ;===================================================================================================
 
+; The source line is |0DDC8C| CMP.w HeartBeepThresholds,X.
 HeartBeepThresholds:
 |0DDB60| db $09, $09, $09, $09, $09, $09, $09, $09
 |0DDB68| db $11, $11, $11, $11, $11, $11, $11, $19
@@ -13562,6 +14110,13 @@ HeartBeepThresholds:
 
 ;===================================================================================================
 
+; The source line is |00F83A| JSL HandleItemRefills.
+; The source line is |0282F0| JSL HandleItemRefills.
+; The source line is |028758| JSL HandleItemRefills.
+; The source line is |029AC6| JSL HandleItemRefills.
+; The source line is |029B89| JSL HandleItemRefills.
+; The source line is |02A3C0| JSL HandleItemRefills.
+; The source line is |09F715| JSL HandleItemRefills.
 HandleItemRefills:
 |0DDB75| PHB
 |0DDB76| PHK
@@ -13576,6 +14131,16 @@ HandleItemRefills:
 
 ;===================================================================================================
 
+; The source line is |05E4F2| JSL RefreshItemIcon.
+; The source line is |05FBD7| JSL RefreshItemIcon.
+; The source line is |06C82E| JSL RefreshItemIcon.
+; The source line is |06CFFF| JSL RefreshItemIcon.
+; The source line is |079A0E| JSL RefreshItemIcon.
+; The source line is |07A079| JSL RefreshItemIcon.
+; The source line is |09813A| JSL RefreshItemIcon.
+; The source line is |098749| JSL RefreshItemIcon.
+; The source line is |0DDC71| JSL RefreshItemIcon.
+; The source line is |1EDE0C| JSL RefreshItemIcon.
 RefreshItemIcon:
 |0DDB7F| PHB
 |0DDB80| PHK
@@ -13596,6 +14161,7 @@ RefreshItemIcon:
 
 ;===================================================================================================
 
+; The source line is |0DDB7B| BEQ RefillLogic.
 RefillLogic:
 |0DDB92| LDA.l $7EF373 ; check magic refill
 |0DDB96| BEQ .magic_refill_done
@@ -13872,6 +14438,8 @@ Module0E_01_ItemMenu:
 
 ;===================================================================================================
 
+; The source line is |0280B4| JSL UpdateEquippedItem_long.
+; The source line is |02812A| JSL UpdateEquippedItem_long.
 UpdateEquippedItem_long:
 |0DDD32| JSR UpdateEquippedItem
 
@@ -13879,6 +14447,7 @@ UpdateEquippedItem_long:
 
 ;===================================================================================================
 
+; The source line is |0DDD2D| JSR HandleItemMenu.
 HandleItemMenu:
 |0DDD36| INC.w $0206
 
@@ -14230,6 +14799,12 @@ LookForMenuItem_Left:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DDE32| JSR LookForMenuItem_Right.
+; The source line is |0DDE8D| JSR LookForMenuItem_Right.
+; The source line is |0DDEE8| BCC LookForMenuItem_Right.
+; The source line is |0DDF70| JSR LookForMenuItem_Right.
+; The source line is |0DE10B| JSR LookForMenuItem_Right.
+; The source line is |0DE3C5| JMP.w LookForMenuItem_Right.
 LookForMenuItem_Right:
 |0DDEE2| JSR FindNextMenuItem
 
@@ -14240,6 +14815,8 @@ LookForMenuItem_Right:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DDEFD| BCC LookForMenuItem_Up.
+; The source line is |0DDF4F| JSR LookForMenuItem_Up.
 LookForMenuItem_Up:
 |0DDEEB| JSR FindPreviousMenuItem
 |0DDEEE| JSR FindPreviousMenuItem
@@ -14254,6 +14831,8 @@ LookForMenuItem_Up:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0DDF12| BCC LookForMenuItem_Down.
+; The source line is |0DDF5A| JSR LookForMenuItem_Down.
 LookForMenuItem_Down:
 |0DDF00| JSR FindNextMenuItem
 |0DDF03| JSR FindNextMenuItem
@@ -14397,6 +14976,7 @@ UpdateHUD:
 
 ;===================================================================================================
 
+; The source line is |0DDD32| JSR UpdateEquippedItem.
 UpdateEquippedItem:
 |0DDFAF| LDX.w $0202
 
@@ -14759,6 +15339,8 @@ BottleMenu:
 
 ;===================================================================================================
 
+; The source line is |0DE26D| LDA.w BottleMenuCursorPosition,Y.
+; The source line is |0DF0A0| LDA.w BottleMenuCursorPosition,Y.
 BottleMenuCursorPosition:
 |0DE177| dw $0088
 |0DE179| dw $0188
@@ -14767,6 +15349,7 @@ BottleMenuCursorPosition:
 
 ;===================================================================================================
 
+; The source line is |0DE12A| JSR UpdateBottleMenu.
 UpdateBottleMenu:
 |0DE17F| REP #$30
 
@@ -15088,6 +15671,50 @@ BottleMenu_RestoreMenu:
 
 ;===================================================================================================
 
+; The source line is |0DE1D5| JSR DrawMenuIcon.
+; The source line is |0DE1EB| JSR DrawMenuIcon.
+; The source line is |0DE201| JSR DrawMenuIcon.
+; The source line is |0DE217| JSR DrawMenuIcon.
+; The source line is |0DE23C| JSR DrawMenuIcon.
+; The source line is |0DE48B| JSR DrawMenuIcon.
+; The source line is |0DE4A1| JSR DrawMenuIcon.
+; The source line is |0DE4B7| JSR DrawMenuIcon.
+; The source line is |0DE4D2| JSR DrawMenuIcon.
+; The source line is |0DE4E8| JSR DrawMenuIcon.
+; The source line is |0DE4FE| JSR DrawMenuIcon.
+; The source line is |0DE514| JSR DrawMenuIcon.
+; The source line is |0DE52A| JSR DrawMenuIcon.
+; The source line is |0DE540| JSR DrawMenuIcon.
+; The source line is |0DE556| JSR DrawMenuIcon.
+; The source line is |0DE56C| JSR DrawMenuIcon.
+; The source line is |0DE582| JSR DrawMenuIcon.
+; The source line is |0DE598| JSR DrawMenuIcon.
+; The source line is |0DE5AE| JSR DrawMenuIcon.
+; The source line is |0DE5C4| JSR DrawMenuIcon.
+; The source line is |0DE5E9| JSR DrawMenuIcon.
+; The source line is |0DE5FF| JSR DrawMenuIcon.
+; The source line is |0DE615| JSR DrawMenuIcon.
+; The source line is |0DE62B| JSR DrawMenuIcon.
+; The source line is |0DE641| JSR DrawMenuIcon.
+; The source line is |0DE7CC| JSR DrawMenuIcon.
+; The source line is |0DE7E2| JSR DrawMenuIcon.
+; The source line is |0DE7F8| JSR DrawMenuIcon.
+; The source line is |0DEA28| JSR DrawMenuIcon.
+; The source line is |0DEA42| JSR DrawMenuIcon.
+; The source line is |0DEA5C| JSR DrawMenuIcon.
+; The source line is |0DECFE| JSR DrawMenuIcon.
+; The source line is |0DEDFB| JSR DrawMenuIcon.
+; The source line is |0DEE1B| JSR DrawMenuIcon.
+; The source line is |0DEE36| JSR DrawMenuIcon.
+; The source line is |0DEE51| JSR DrawMenuIcon.
+; The source line is |0DEE87| JSR DrawMenuIcon.
+; The source line is |0DEEB0| JSR DrawMenuIcon.
+; The source line is |0DEF61| JSR DrawMenuIcon.
+; The source line is |0DF00F| JSR DrawMenuIcon.
+; The source line is |0DF025| JSR DrawMenuIcon.
+; The source line is |0DF03B| JSR DrawMenuIcon.
+; The source line is |0DF051| JSR DrawMenuIcon.
+; The source line is |0DF06F| JSR DrawMenuIcon.
 DrawMenuIcon:
 |0DE372| LDA.b $02
 |0DE374| ASL A
@@ -15122,6 +15749,8 @@ DrawMenuIcon:
 
 ;===================================================================================================
 
+; The source line is |0280AC| JSL SearchForEquippedItem_long.
+; The source line is |028122| JSL SearchForEquippedItem_long.
 SearchForEquippedItem_long:
 |0DE395| JSR SearchForEquippedItem
 
@@ -15129,6 +15758,9 @@ SearchForEquippedItem_long:
 
 ;===================================================================================================
 
+; The source line is |0DDB82| JSR SearchForEquippedItem.
+; The source line is |0DDDAB| JSR SearchForEquippedItem.
+; The source line is |0DE395| JSR SearchForEquippedItem.
 SearchForEquippedItem:
 |0DE399| SEP #$30
 
@@ -15169,6 +15801,14 @@ SearchForEquippedItem:
 
 ;===================================================================================================
 
+; The source line is |0DDDB0| JSR GetPaletteMask.
+; The source line is |0DDDB8| JSR GetPaletteMask.
+; The source line is |0DDDC0| JSR GetPaletteMask.
+; The source line is |0DDDD4| JSR GetPaletteMask.
+; The source line is |0DDE41| JSR GetPaletteMask.
+; The source line is |0DDF8A| JSR GetPaletteMask.
+; The source line is |0DE11A| JSR GetPaletteMask.
+; The source line is |0DE351| JSR GetPaletteMask.
 GetPaletteMask:
 |0DE3C8| SEP #$30
 
@@ -15189,6 +15829,9 @@ GetPaletteMask:
 
 ;===================================================================================================
 
+; The source line is |0DDDB3| JSR DrawYItems.
+; The source line is |0DDF8D| JSR DrawYItems.
+; The source line is |0DE11D| JSR DrawYItems.
 DrawYItems:
 |0DE3D9| REP #$30
 
@@ -15601,6 +16244,7 @@ DrawYItems:
 
 ;===================================================================================================
 
+; The source line is |0DDDBB| JSR DrawEquippedItemBox.
 DrawEquippedItemBox:
 |0DE647| REP #$30
 
@@ -15681,6 +16325,7 @@ DrawEquippedItemBox:
 
 ;===================================================================================================
 
+; The source line is |0DDDC3| JSR DrawAbilityText.
 DrawAbilityText:
 |0DE6B6| REP #$30
 
@@ -15859,6 +16504,7 @@ DrawAbilityText:
 
 ;===================================================================================================
 
+; The source line is |0DDDC6| JSR DrawAbilityIcons.
 DrawAbilityIcons:
 |0DE7B7| REP #$30
 
@@ -16018,6 +16664,15 @@ PendantsWindow:
 
 ;===================================================================================================
 
+; The source line is |0DEA67| LDA.w CrystalsWindow.row0,X.
+; The source line is |0DEA6D| LDA.w CrystalsWindow.row1,X.
+; The source line is |0DEA73| LDA.w CrystalsWindow.row2,X.
+; The source line is |0DEA79| LDA.w CrystalsWindow.row3,X.
+; The source line is |0DEA7F| LDA.w CrystalsWindow.row4,X.
+; The source line is |0DEA85| LDA.w CrystalsWindow.row5,X.
+; The source line is |0DEA8B| LDA.w CrystalsWindow.row6,X.
+; The source line is |0DEA91| LDA.w CrystalsWindow.row7,X.
+; The source line is |0DEA97| LDA.w CrystalsWindow.row8,X.
 CrystalsWindow:
 
 .row0
@@ -16068,6 +16723,7 @@ DrawProgressWindow:
 
 ;===================================================================================================
 
+; The source line is |0DE9CE| BCC DrawPendantsWindow.
 DrawPendantsWindow:
 |0DE9D3| REP #$30
 
@@ -16164,6 +16820,7 @@ DrawPendantsWindow:
 
 ;===================================================================================================
 
+; The source line is |0DE9D0| JMP.w DrawCrystalsWindow.
 DrawCrystalsWindow:
 |0DEA62| REP #$30
 
@@ -16301,6 +16958,10 @@ DrawCrystalsWindow:
 
 ;===================================================================================================
 
+; The source line is |0DDE35| JSR DrawEquippedYItem.
+; The source line is |0DDE90| JSR DrawEquippedYItem.
+; The source line is |0DDF90| JSR DrawEquippedYItem.
+; The source line is |0DE120| JSR DrawEquippedYItem.
 DrawEquippedYItem:
 |0DEB3A| REP #$30
 
@@ -16610,6 +17271,8 @@ DrawEquippedYItem:
 
 ;===================================================================================================
 
+; The source line is |0DDDCC| JSR DrawMoonPearl.
+; The source line is |0DE349| JSR DrawMoonPearl.
 DrawMoonPearl:
 |0DECE9| REP #$30
 
@@ -16640,18 +17303,22 @@ REPandSEP30:
 
 ;===================================================================================================
 
+; The source line is |0DEDB7| LDA.w EQUIPMENT,X.
 EQUIPMENT:
 |0DED09| dw $2479, $247A, $247B, $247C
 |0DED11| dw $248C, $24F5, $24F5, $24F5
 
 ;===================================================================================================
 
+; The source line is |0DEDBF| LDA.w DUNGEONITEM,X.
 DUNGEONITEM:
 |0DED19| dw $2469, $246A, $246B, $246C
 |0DED21| dw $246D, $246E, $246F, $24F5
 
 ;===================================================================================================
 
+; The source line is |0DDDD7| JSR DrawEquipmentWindow.
+; The source line is |0DE354| JSR DrawEquipmentWindow.
 DrawEquipmentWindow:
 |0DED29| REP #$30
 
@@ -16834,6 +17501,8 @@ DrawEquipmentWindow:
 
 ;===================================================================================================
 
+; The source line is |0DDDDA| JSR DrawShieldIcon.
+; The source line is |0DE357| JSR DrawShieldIcon.
 DrawShieldIcon:
 |0DEE21| REP #$30
 
@@ -16855,6 +17524,8 @@ DrawShieldIcon:
 
 ;===================================================================================================
 
+; The source line is |0DDDDD| JSR DrawMailIcon.
+; The source line is |0DE35A| JSR DrawMailIcon.
 DrawMailIcon:
 |0DEE3C| REP #$30
 
@@ -16876,6 +17547,8 @@ DrawMailIcon:
 
 ;===================================================================================================
 
+; The source line is |0DDDE0| JSR DrawMapAndBigKey.
+; The source line is |0DE35D| JSR DrawMapAndBigKey.
 DrawMapAndBigKey:
 |0DEE57| REP #$30
 
@@ -16958,6 +17631,7 @@ DrawMapAndBigKey:
 
 ;===================================================================================================
 
+; The source line is |0DEE70| JSR CheckForDungeonPrize.
 CheckForDungeonPrize:
 |0DEEB6| SEP #$30
 
@@ -16997,11 +17671,21 @@ CheckForBow:
 
 ;===================================================================================================
 
+; The source line is |0DEEF2| BRA CheckThePrize.
+; The source line is |0DEEF8| BRA CheckThePrize.
+; The source line is |0DEEFE| BRA CheckThePrize.
+; The source line is |0DEF04| BRA CheckThePrize.
+; The source line is |0DEF0A| BRA CheckThePrize.
+; The source line is |0DEF10| BRA CheckThePrize.
+; The source line is |0DEF16| BRA CheckThePrize.
+; The source line is |0DEF1D| BRA CheckThePrize.
 CheckThePrize:
 |0DEEE5| BEQ NoPrizeHad
 
 ;===================================================================================================
 
+; The source line is |0DEF25| BEQ HaveThePrize.
+; The source line is |0DEF32| BEQ HaveThePrize.
 HaveThePrize:
 |0DEEE7| LDA.b #$01
 |0DEEE9| STA.b $02
@@ -17094,6 +17778,8 @@ CheckForRedMail:
 
 ;===================================================================================================
 
+; The source line is |0DDDE3| JSR DrawCompass.
+; The source line is |0DE360| JSR DrawCompass.
 DrawCompass:
 |0DEF39| REP #$30
 
@@ -17135,6 +17821,7 @@ DrawCompass:
 
 ;===================================================================================================
 
+; The source line is |0DDE44| JSR DrawBottleSubmenu.
 DrawBottleSubmenu:
 |0DEF67| REP #$30
 
@@ -17385,6 +18072,10 @@ DrawBottleSubmenu:
 
 ;===================================================================================================
 
+; The source line is |0DFC7B| JSR HexToDec.
+; The source line is |0DFCAB| JSR HexToDec.
+; The source line is |0DFCCF| JSR HexToDec.
+; The source line is |0DFCFD| JSR HexToDec.
 HexToDec:
 |0DF0F7| REP #$30
 
@@ -17438,6 +18129,9 @@ HexToDec:
 
 ;===================================================================================================
 
+; The source line is |00F8FB| JSL FullyRefillHealth.
+; The source line is |00F918| JSL FullyRefillHealth.
+; The source line is |029B5D| JSL FullyRefillHealth.
 FullyRefillHealth:
 |0DF128| LDA.l $7EF36D ; while current HP < MAX_HP
 |0DF12C| CMP.l $7EF36C
@@ -17467,6 +18161,7 @@ FullyRefillHealth:
 
 ;===================================================================================================
 
+; The source line is |0DDD11| JSR AnimateHeartRefill.
 AnimateHeartRefill:
 |0DF14F| SEP #$30
 
@@ -17550,6 +18245,9 @@ AnimateHeartRefill:
 
 ;===================================================================================================
 
+; The source line is |00F911| JSL FullyRefillMagic.
+; The source line is |00F922| JSL FullyRefillMagic.
+; The source line is |029B54| JSL FullyRefillMagic.
 FullyRefillMagic:
 |0DF1B3| SEP #$30
 
@@ -17571,6 +18269,8 @@ FullyRefillMagic:
 
 ;===================================================================================================
 
+; The source line is |0DECD1| LDA.w ItemMenuNameText_YItems+$00,X.
+; The source line is |0DECD7| LDA.w ItemMenuNameText_YItems+$10,X.
 ItemMenuNameText_YItems:
 |0DF1C9| dw $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5 ; ユミ
 |0DF1D9| dw $24F5, $24F5, $2574, $24F5, $24F5, $256F, $24F5, $24F5 ; bow
@@ -17634,6 +18334,10 @@ ItemMenuNameText_YItems:
 
 ;===================================================================================================
 
+; The source line is |0DE2DC| LDA.w ItemMenuNameText_Bottles+$00,X.
+; The source line is |0DE2E2| LDA.w ItemMenuNameText_Bottles+$10,X.
+; The source line is |0DEBD6| LDA.w ItemMenuNameText_Bottles+$00,X.
+; The source line is |0DEBDC| LDA.w ItemMenuNameText_Bottles+$10,X.
 ItemMenuNameText_Bottles:
 |0DF449| dw $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5 ; きのこ
 |0DF459| dw $24F5, $24F5, $2406, $2418, $2409, $24F5, $24F5, $24F5 ; mushroom
@@ -17661,12 +18365,16 @@ ItemMenuNameText_Bottles:
 
 ;===================================================================================================
 
+; The source line is |0DEC0D| LDA.w ItemMenuNameText_Powder+$00,X.
+; The source line is |0DEC13| LDA.w ItemMenuNameText_Powder+$10,X.
 ItemMenuNameText_Powder:
 |0DF549| dw $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5 ; まほうのこな
 |0DF559| dw $24F5, $241E, $241D, $2402, $2418, $2409, $2414, $24F5 ; magic powder
 
 ;===================================================================================================
 
+; The source line is |0DEC7B| LDA.w ItemMenuNameText_Flute+$00,X.
+; The source line is |0DEC81| LDA.w ItemMenuNameText_Flute+$10,X.
 ItemMenuNameText_Flute:
 |0DF569| dw $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5 ; オカリナ
 |0DF579| dw $24F5, $24F5, $2554, $2555, $2577, $2564, $24F5, $24F5 ; ocarina
@@ -17676,6 +18384,8 @@ ItemMenuNameText_Flute:
 
 ;===================================================================================================
 
+; The source line is |0DEC44| LDA.w ItemMenuNameText_Mirror+$00,X.
+; The source line is |0DEC4A| LDA.w ItemMenuNameText_Mirror+$10,X.
 ItemMenuNameText_Mirror:
 |0DF5A9| dw $24F5, $242F, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5 ; マジカルミラー
 |0DF5B9| dw $256E, $255B, $2555, $2578, $256F, $2576, $243F, $24F5 ; magic mirror
@@ -17685,6 +18395,8 @@ ItemMenuNameText_Mirror:
 
 ;===================================================================================================
 
+; The source line is |0DECB1| LDA.w ItemMenuNameText_Bow+$00,X.
+; The source line is |0DECB7| LDA.w ItemMenuNameText_Bow+$10,X.
 ItemMenuNameText_Bow:
 |0DF5E9| dw $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5, $24F5 ; ヤ　と　ユミ
 |0DF5F9| dw $24F5, $2573, $24F5, $2413, $24F5, $2574, $256F, $24F5 ; bow and arrows
@@ -17871,6 +18583,26 @@ ItemIcons:
 
 ;===================================================================================================
 
+; The source line is |0DE6F6| LDA.w AbilityText.main_jumble+0,X.
+; The source line is |0DE6FC| LDA.w AbilityText.main_jumble+2,X.
+; The source line is |0DE702| LDA.w AbilityText.main_jumble+4,X.
+; The source line is |0DE708| LDA.w AbilityText.main_jumble+6,X.
+; The source line is |0DE70E| LDA.w AbilityText.main_jumble+8,X.
+; The source line is |0DE714| LDA.w AbilityText.main_jumble+10,X.
+; The source line is |0DE71A| LDA.w AbilityText.main_jumble+12,X.
+; The source line is |0DE720| LDA.w AbilityText.main_jumble+14,X.
+; The source line is |0DE726| LDA.w AbilityText.main_jumble+16,X.
+; The source line is |0DE72C| LDA.w AbilityText.main_jumble+18,X.
+; The source line is |0DE823| LDA.w AbilityText.lifts+0,X.
+; The source line is |0DE829| LDA.w AbilityText.lifts+2,X.
+; The source line is |0DE82F| LDA.w AbilityText.lifts+4,X.
+; The source line is |0DE835| LDA.w AbilityText.lifts+6,X.
+; The source line is |0DE83B| LDA.w AbilityText.lifts+8,X.
+; The source line is |0DE841| LDA.w AbilityText.lifts+10,X.
+; The source line is |0DE847| LDA.w AbilityText.lifts+12,X.
+; The source line is |0DE84D| LDA.w AbilityText.lifts+14,X.
+; The source line is |0DE853| LDA.w AbilityText.lifts+16,X.
+; The source line is |0DE859| LDA.w AbilityText.lifts+18,X.
 AbilityText:
 
 .lifts
@@ -17909,32 +18641,44 @@ AbilityText:
 
 ;===================================================================================================
 
+; The source line is |0DF102| CMP.w PowersOfTen,Y.
+; The source line is |0DF108| SBC.w PowersOfTen,Y.
 PowersOfTen:
 |0DFA19| dw  10
 |0DFA1B| dw 100
 
 ;===================================================================================================
 
+; The source line is |0DFBB6| LDA.b #FullHeartTiles.
+; The source line is |0DFBBA| LDA.b #>FullHeartTiles.
+; The source line is |0DFBBE| LDA.b #^FullHeartTiles.
 FullHeartTiles:
 |0DFA1D| dw $24A2, $24A2, $24A2
 
 ;===================================================================================================
 
+; The source line is |0DFBE2| LDA.b #HeartTiles.
+; The source line is |0DFBE6| LDA.b #>HeartTiles.
+; The source line is |0DFBEA| LDA.b #^HeartTiles.
 HeartTiles:
 |0DFA23| dw $24A2, $24A1, $24A0
 
 ;===================================================================================================
 
+; The source line is |0DF191| LDA.l HeartFlipTiles+0,X.
+; The source line is |0DF198| LDA.l HeartFlipTiles+1,X.
 HeartFlipTiles:
 |0DFA29| dw $24A3, $24A4, $24A3, $24A0
 
 ;===================================================================================================
 
+; The source line is |0DF187| LDA.l AllOnes,X.
 AllOnes:
 |0DFA31| db $01, $01, $01, $01
 
 ;===================================================================================================
 
+; The source line is |0DDFB2| LDA.l MenuToEquipID,X.
 MenuToEquipID:
 |0DFA35| db $00 ; 0x00 - Nothing
 
@@ -17972,6 +18716,11 @@ MenuToEquipID:
 
 ;===================================================================================================
 
+; The source line is |028A0A| JSL RestoreTorchBackground.
+; The source line is |029056| JSL RestoreTorchBackground.
+; The source line is |0293DB| JSL RestoreTorchBackground.
+; The source line is |029AAE| JSL RestoreTorchBackground.
+; The source line is |0DDFD9| JSL RestoreTorchBackground.
 RestoreTorchBackground:
 |0DFA53| LDA.l $7EF34A
 |0DFA57| BEQ .exit
@@ -17999,6 +18748,11 @@ RestoreTorchBackground:
 
 ;===================================================================================================
 
+; The source line is |07A1A4| JSL RebuildHUD_long.
+; The source line is |07A1CF| JSL RebuildHUD_long.
+; The source line is |07A205| JSL RebuildHUD_long.
+; The source line is |07A21D| JSL RebuildHUD_long.
+; The source line is |07A235| JSL RebuildHUD_long.
 RebuildHUD_long:
 |0DFA78| PHB
 |0DFA79| PHK
@@ -18012,6 +18766,8 @@ RebuildHUD_long:
 
 ;===================================================================================================
 
+; The source line is |029C9C| JSL RebuildHUD_HideKeys.
+; The source line is |029E64| JSL RebuildHUD_HideKeys.
 RebuildHUD_HideKeys:
 |0DFA80| LDA.b #$00
 |0DFA82| STA.l $7EC017
@@ -18020,6 +18776,8 @@ RebuildHUD_HideKeys:
 
 ;===================================================================================================
 
+; The source line is |02816A| JSL RebuildHUD_Keys.
+; The source line is |029A35| JSL RebuildHUD_Keys.
 RebuildHUD_Keys:
 |0DFA88| STA.l $7EF36F
 
@@ -18054,6 +18812,7 @@ RebuildHUD:
 
 ;===================================================================================================
 
+; The source line is |0DDFAC| JSR RebuildHUD_update.
 #RebuildHUD_update:
 |0DFAA5| REP #$30
 
@@ -18074,6 +18833,10 @@ RebuildHUD:
 
 ;===================================================================================================
 
+; The source line is |0DFB87| LDA.w ItemIconPointers,X.
+; The source line is |0EF7FF| LDA.l ItemIconPointers+0,X.
+; The source line is |0EF805| LDA.l ItemIconPointers+1,X.
+; The source line is |0EF80B| LDA.b #^ItemIconPointers.
 ItemIconPointers:
 |0DFAB3| dw ItemIcons.bows
 |0DFAB5| dw ItemIcons.booms
@@ -18120,6 +18883,9 @@ ItemIconPointers:
 
 ;===================================================================================================
 
+; The source line is |0DE248| LDY.w MenuCursorPositions,X.
+; The source line is |0DEB45| LDY.w MenuCursorPositions,X.
+; The source line is |0DF07B| LDY.w MenuCursorPositions,X.
 MenuCursorPositions:
 |0DFAF5| dw $11C8, $11CE, $11D4, $11DA, $11E0
 |0DFAFF| dw $1288, $128E, $1294, $129A, $12A0
@@ -18128,6 +18894,7 @@ MenuCursorPositions:
 
 ;===================================================================================================
 
+; The source line is |0DFBB1| JSR UpdateHUDBuffer_update_item.
 UpdateHUDBuffer_update_item:
 |0DFB1D| SEP #$30
 
@@ -18246,11 +19013,13 @@ UpdateHUDBuffer_update_item:
 
 ;===================================================================================================
 
+; The source line is |0DFAAA| JSR UpdateHUDBuffer.
 UpdateHUDBuffer:
 |0DFBB1| JSR UpdateHUDBuffer_update_item
 
 ;===================================================================================================
 
+; The source line is |0DDD21| JSR UpdateHUDBuffer_skip_item.
 #UpdateHUDBuffer_skip_item:
 |0DFBB4| SEP #$30
 
@@ -18332,6 +19101,7 @@ UpdateHUDBuffer:
 
 ;===================================================================================================
 
+; The source line is |0DDD0E| JSR UpdateHUDBuffer_skip_hearts.
 #UpdateHUDBuffer_skip_hearts:
 |0DFC29| REP #$30
 
@@ -18603,6 +19373,8 @@ UNREACHABLE_0DFD1A:
 
 ;===================================================================================================
 
+; The source line is |0DFBDD| JSR UpdateHearts.
+; The source line is |0DFC26| JSR UpdateHearts.
 UpdateHearts:
 |0DFDCB| LDX.w #$0000
 
@@ -18643,6 +19415,9 @@ UpdateHearts:
 
 ;===================================================================================================
 
+; The source line is |0DFDDD| JSR DrawSingleHeart.
+; The source line is |0DFDEC| BRA DrawSingleHeart.
+; The source line is |0DFDF6| BRA DrawSingleHeart.
 DrawSingleHeart:
 |0DFDF9| CPX.w #$0014
 |0DFDFC| BCC .dont_advance_row
@@ -18665,6 +19440,10 @@ DrawSingleHeart:
 
 ;===================================================================================================
 
+; The source line is |0DFC5B| LDA.w MagicGaugeTiles+0,X.
+; The source line is |0DFC62| LDA.w MagicGaugeTiles+2,X.
+; The source line is |0DFC69| LDA.w MagicGaugeTiles+4,X.
+; The source line is |0DFC70| LDA.w MagicGaugeTiles+6,X.
 MagicGaugeTiles:
 |0DFE0F| dw $3CF5, $3CF5, $3CF5, $3CF5
 |0DFE17| dw $3CF5, $3CF5, $3CF5, $3C5F
@@ -18686,6 +19465,8 @@ MagicGaugeTiles:
 
 ;===================================================================================================
 
+; The source line is |0DFA96| LDX.w #HUDTemplate.
+; The source line is |0DFA9C| MVN ^HUDTemplate, $7E.
 HUDTemplate:
 |0DFE97| dw $207F, $207F, $2850, $A856
 |0DFE9F| dw $2852, $285B, $285B, $285C
