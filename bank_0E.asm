@@ -6727,6 +6727,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Draw order in Epilogue_SpriteDraw_Kakariko2: bee, then old lady, then remaining slots
 ; The pointer table entry is |0EC3ED| dw Epilogue_SpriteDraw_Kakariko2.
 Epilogue_SpriteDraw_Kakariko2:
 |0ECF7F| PHX

@@ -18694,6 +18694,7 @@ ByrnaWindupSpark_TransmuteToNormal:
 
 ;===================================================================================================
 
+; Ancilla31_ByrnaSpark decrements $03B1, and when it reaches 0 it reloads 1 and applies ByrnaMagicCost.
 ; The pointer table entry is |0883DF| dw Ancilla31_ByrnaSpark.
 Ancilla31_ByrnaSpark:
 |08DC94| PHX

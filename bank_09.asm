@@ -3232,6 +3232,7 @@ ConfigureRevivalAncillae:
 
 ;===================================================================================================
 
+; AncillaAdd_CaneOfByrnaInitSpark writes 9 to ANC0MISCH ($03B1,X).
 ; The source line is |07AF44| JSL AncillaAdd_CaneOfByrnaInitSpark.
 AncillaAdd_CaneOfByrnaInitSpark:
 |098ECC| PHB

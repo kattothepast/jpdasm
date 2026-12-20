@@ -8013,6 +8013,7 @@ RoomDraw_OneSidedShutters_North:
 
 ;===================================================================================================
 
+; RoomDraw_Door_South loads DoorTilemapPositions_SouthMiddle,X into Y and stores it in $08.
 ; The pointer table entry is |0186F2| dw RoomDraw_Door_South.
 RoomDraw_Door_South:
 |01A984| LDY.w DoorTilemapPositions_SouthMiddle,X
@@ -8290,6 +8291,7 @@ RoomDraw_OneSidedShutters_South:
 
 ;===================================================================================================
 
+; RoomDraw_Door_West loads DoorTilemapPositions_WestWall,X into Y and stores it in $08.
 ; The pointer table entry is |0186F4| dw RoomDraw_Door_West.
 RoomDraw_Door_West:
 |01AAD7| LDY.w DoorTilemapPositions_WestWall,X
@@ -8454,6 +8456,7 @@ RoomDraw_NormalRangedDoors_West:
 
 ;===================================================================================================
 
+; RoomDraw_Door_East loads DoorTilemapPositions_EastMiddle,X into Y and stores it in $08.
 ; The pointer table entry is |0186F6| dw RoomDraw_Door_East.
 RoomDraw_Door_East:
 |01AB99| LDY.w DoorTilemapPositions_EastMiddle,X
@@ -17087,6 +17090,7 @@ ClearAwayExplodingWall:
 
 ;===================================================================================================
 
+; Indexed by the low nibble returned by TestAndIDLiftableObject.
 ; The source line is |07D3D2| JSL TestAndIDLiftableObject.
 TestAndIDLiftableObject:
 |01D746| REP #$30
@@ -17742,6 +17746,7 @@ FAIL_01DAB4:
 
 ;===================================================================================================
 
+; HandleItemTileAction_Underworld continues only when the COLMAPA upper nibble is $7.
 ; The source line is |1BBD7E| JML HandleItemTileAction_Underworld.
 HandleItemTileAction_Underworld:
 |01DAB9| REP #$30
@@ -22599,6 +22604,7 @@ UNREACHABLE_01F3DD:
 
 ;===================================================================================================
 
+; LightTorch reads FIRETILE.
 ; The source line is |01F3E8| BRA LightTorch.continue.
 ; The source line is |07A25B| JSL LightTorch.
 ; The source line is |088750| JSL LightTorch.

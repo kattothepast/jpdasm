@@ -13358,6 +13358,7 @@ RockSmashReplaceOffset:
 
 ;===================================================================================================
 
+; GetLinkMap16Coords indexes by $2F AND $00FF, adds the word to $22, ANDs $FFF0, and stores $02.
 ; The source line is |1BBF9F| JSR GetLinkMap16Coords.
 ; The source line is |1BC06E| JSR GetLinkMap16Coords.
 ; The source line is |1BC078| JSR GetLinkMap16Coords.
@@ -18755,6 +18756,7 @@ PaletteLoad_Sword:
 
 ;===================================================================================================
 
+; PaletteLoad_Shield indexes by $7EF35A AND $00FF after REP #$21, masks the byte with $00FF, adds PaletteData.shield_00, and stores $00.
 ; The source line is |02C3AF| JSL PaletteLoad_Shield.
 ; The source line is |02C42B| JSL PaletteLoad_Shield.
 ; The source line is |098782| JSL PaletteLoad_Shield.
@@ -18808,6 +18810,7 @@ UNREACHABLE_1BED4F:
 
 ;===================================================================================================
 
+; Indoor path after PaletteLoad_SpriteEnvironment finds $1B nonzero. Indexes PaletteIDtoOffset by $0AB1 and stores PaletteData.environment_00 plus that offset in $00.
 ; The source line is |00E458| JSL PaletteLoad_SpriteEnvironment.
 ; The source line is |02B3FA| JSL PaletteLoad_SpriteEnvironment.
 ; The source line is |02C3B3| JSL PaletteLoad_SpriteEnvironment.

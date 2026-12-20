@@ -26318,6 +26318,7 @@ MeetYourDemise:
 
 ;===================================================================================================
 
+; ForcePrizeDrop can replace that new sprite with a prize.
 ; The source line is |06E3CB| JMP.w ForcePrizeDrop.
 ; The source line is |06FA5D| JSR ForcePrizeDrop.
 #ForcePrizeDrop:

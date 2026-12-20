@@ -18433,6 +18433,7 @@ HexToDec:
 
 ;===================================================================================================
 
+; FullyRefillHealth returns carry set once HP is full.
 ; The source line is |00F8FB| JSL FullyRefillHealth.
 ; The source line is |00F918| JSL FullyRefillHealth.
 ; The source line is |029B5D| JSL FullyRefillHealth.
@@ -18549,6 +18550,7 @@ AnimateHeartRefill:
 
 ;===================================================================================================
 
+; FullyRefillMagic returns carry set once magic is $80.
 ; The source line is |00F911| JSL FullyRefillMagic.
 ; The source line is |00F922| JSL FullyRefillMagic.
 ; The source line is |029B54| JSL FullyRefillMagic.

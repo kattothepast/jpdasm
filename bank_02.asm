@@ -17953,6 +17953,7 @@ UnderworldExitData:
 
 ;===================================================================================================
 
+; LoadOverworldFromUnderworld stores UnderworldExitData.door_graphic_location as a 16-bit word into $0698; table words including $8124, $87BE, $8158, and $82BE set that high bit
 ; The source line is |0282E2| JSR LoadOverworldFromUnderworld.
 ; The source line is |028522| JSR LoadOverworldFromUnderworld.
 ; The source line is |029D5C| JSR LoadOverworldFromUnderworld.
@@ -18421,6 +18422,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; LoadSpecialOverworld writes .camera600/.camera602/.camera604 to $0600/$0602/$0604; an earlier indexed read of .camera600 goes to $0708
 ; The source line is |028527| JSR LoadSpecialOverworld.
 ; The source line is |029F52| JSR LoadSpecialOverworld.
 ; The source line is |02B0F7| JSR LoadSpecialOverworld.

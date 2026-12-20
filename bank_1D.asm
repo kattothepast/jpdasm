@@ -11060,6 +11060,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; ChainChomp_MoveChain steps existing slots toward a computed target
 ; The source line is |1DBFA6| JSR ChainChomp_MoveChain.
 ; The source line is |1DC019| JSR ChainChomp_MoveChain.
 ; The source line is |1DC01C| JSR ChainChomp_MoveChain.
