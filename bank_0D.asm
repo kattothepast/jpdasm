@@ -3352,7 +3352,7 @@ WeirdGrabIndices:
 |0DA148| db $26 ; tree pull
 |0DA149| db $0B ; prayer
 |0DA14A| db $0B ; unused
-|0DA14B| db $0C ; TODO interesting...
+|0DA14B| db $0C ; same draw index as the shovel entry in ItemsBUseDrawIndex
 |0DA14C| db $0B ; unused
 |0DA14D| db $0B ; unused
 |0DA14E| db $0B ; unused
@@ -5239,7 +5239,7 @@ FindMostSignificantBit:
 |0DAACB| RTS
 
 ;===================================================================================================
-; TODO analyze, format, annotate
+; Indexed at $0DAB89; the selected byte becomes the weapon draw index in Y
 WeaponDrawIndex:
 |0DAACC| db $06
 |0DAACD| db $06
@@ -5480,7 +5480,7 @@ SetWeaponVRAMOffsets:
 |0DABC9| RTS
 
 ;===================================================================================================
-; TODO analyze
+; Shield and rod VRAM index tables used by SetEquipmentVRAMOffsets
 pool SetEquipmentVRAMOffsets
 
 .shield_id

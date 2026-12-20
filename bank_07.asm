@@ -537,7 +537,7 @@ LinkState_Default:
 ;---------------------------------------------------------------------------------------------------
 
 .finish_up
-; TODO analyze and verify these
+; After direction is chosen, run diagonal collision, apply velocity, then cardinal collision
 |0782B5| JSR HandleLinkDiagonalCollision
 |0782B8| JSL HandleLinkVelocity
 |0782BC| JSR HandleLinkCardinalCollision
@@ -1435,8 +1435,8 @@ LinkState_Recoil:
 .no_deep_water_interaction
 |0786F0| INC.w $02C6
 
-; TODO??
-|0786F3| LDA.w $02C6
+; BOUNCESHIFT ($02C6) counts bounce steps; 4 ends the bounce
+|0786F3| LDA.w $02C6 ; BOUNCESHIFT
 |0786F6| CMP.b #$04
 |0786F8| BEQ .done_bouncing
 
@@ -2405,7 +2405,7 @@ LinkState_HoppingHorizontallyOW:
 ;===================================================================================================
 
 pool FindVerticalHopTile
-; TODO verify
+; Indexed by absolute KNBX ($28) >> 4; written to HOPVZ2 ($0362/$0363)
 .speed_z
 |078B85| db $20, $20, $20, $28
 |078B89| db $30, $38, $40, $48
@@ -2727,7 +2727,7 @@ pool FindHorizontalHopTile
 |078CFD| db $1C, $24, $24, $24, $24, $24, $24, $26
 |078D05| db $26, $26, $26, $26, $26, $26, $28, $28
 
-; TODO verify
+; Indexed by absolute distance from Link X to the hop target, >> 3; written to HOPVZ2 ($0362/$0363)
 .speed_z
 |078D0D| db $14, $14, $14, $14, $14, $14, $14, $18
 |078D15| db $18, $20, $20, $20, $24, $24, $24, $26
@@ -5818,7 +5818,7 @@ HandleAPress:
 |079C02| STZ.w $0301
 |079C05| STZ.w $037A
 
-; TODO investigate when this activates and what happens
+; Reached when USEY1 ($0301) or USEY2 ($037A) was set; clears the boomerang slot if ANCILLA 05 is active
 |079C08| JSR ResetBoomerangYStuff
 
 |079C0B| STZ.w $035F
@@ -9291,8 +9291,8 @@ DeleteHookshot:
 ;---------------------------------------------------------------------------------------------------
 
 .not_on_deep_water
-; TODO ANALYZE
-|07ACF9| LDA.b $59
+; Low nibble of TACTPIT ($59) starts pit fall: LINKSTATE 01, FALLTM ($5C) = 9, FALLPOSE ($5A) = 0, SLIP ($5B) = 1
+|07ACF9| LDA.b $59 ; TACTPIT
 |07ACFB| AND.b #$0F
 |07ACFD| BEQ .not_pit
 
@@ -12562,9 +12562,9 @@ CheckForWaterTiles_Vertical:
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO stairs
+; If TACTSTAIR ($58) low 3 bits are not 7, run HandleLinkStairDetection
 .continue
-|07BC74| LDA.b $58
+|07BC74| LDA.b $58 ; TACTSTAIR
 |07BC76| AND.b #$07
 |07BC78| CMP.b #$07
 |07BC7A| BNE HandleLinkStairDetection
@@ -12583,7 +12583,7 @@ CheckForWaterTiles_Vertical:
 |07BC8C| AND.b #$77
 |07BC8E| BEQ .no_stairs
 
-; TODO good submodule info
+; TACTAUTOST ($02C0) bits: SUBMODE $08 when bits $70 are clear, otherwise SUBMODE $10; MODE becomes $07
 |07BC90| LDY.b #$08
 |07BC92| AND.b #$70
 |07BC94| BEQ .merged_layer_stairs
@@ -12591,10 +12591,10 @@ CheckForWaterTiles_Vertical:
 |07BC96| LDY.b #$10
 
 .merged_layer_stairs
-|07BC98| STY.b $11
+|07BC98| STY.b $11 ; SUBMODE
 
 |07BC9A| LDA.b #$07
-|07BC9C| STA.b $10
+|07BC9C| STA.b $10 ; MODE
 
 |07BC9E| JSR CancelDash
 
@@ -15062,8 +15062,8 @@ HandlePushingObstruction_Horizontal:
 ;===================================================================================================
 
 RestartPushingTimer_UnflagDoors_Horizontal:
-; TODO why does this check for layer???
-|07C8BC| LDA.b $EE
+; LAYER ($EE) nonzero exits before the door unflag and the push timer restart
+|07C8BC| LDA.b $EE ; LAYER
 |07C8BE| BNE EXIT_07C8D1
 
 |07C8C0| LDA.b $48
@@ -15365,7 +15365,7 @@ HandleLinkLedgeTile_Horizontal:
 |07CA40| RTS
 
 ;===================================================================================================
-; TODO these weird EP tiles?
+; TACTEP ($0370) bits $77 run the ledge hop timer, then set LINKSTATE $0F or $10
 CheckForWeirdLedges_Horizontal:
 |07CA41| LDA.w $0370
 |07CA44| AND.b #$77
@@ -15843,7 +15843,7 @@ HopInOrOutOfWater_Horizontal:
 |07CC6B| RTS
 
 ;===================================================================================================
-; TODO teleports happen here
+; Signed pixel offsets indexed by the absolute X or Y velocity. HandleLinkDiagonalKickback adds the X offset to POSX and the Y offset to POSY
 ;===================================================================================================
 DiagonalKickback:
 
@@ -16536,8 +16536,8 @@ pool TileDetect_MainHandler
 endpool
 
 ;---------------------------------------------------------------------------------------------------
-; uses an input in Y register - TODO finish identifying
-;   00 - 
+; uses an input in Y register
+;   00 - HandleRecoilAndTimer after landing
 ;   01 - sword/powder
 ;   02 - shovel
 ;   03 - Hammer
@@ -18347,7 +18347,7 @@ pool ExecuteTileDetection_underworld
 endpool
 
 ;===================================================================================================
-; TODO
+; Dispatches underworld or overworld tile detection from INDOORS ($1B)
 ; Enters with:
 ;   $0A - bit to set
 ;
@@ -19307,7 +19307,7 @@ TileBehavior_DiggableGround:
 |07DE58| RTS
 
 ;===================================================================================================
-; TODO
+; Liftable TILETYPE IDs matched by TileBehavior_Liftable
 ;===================================================================================================
 pool TileBehavior_Liftable
 
@@ -19579,7 +19579,7 @@ PushBlock_GetGeneralizedTileInteractionOfTarget:
 |07E03A| RTS
 
 ;===================================================================================================
-; TODO analyze
+; Slope height table. FlagMovingIntoSlopes_Vertical loads a byte and subtracts the pixel offset into $00
 DifferenceFor6BLowNibble:
 |07E03B| db $00, $01, $02, $03, $04, $05, $06, $07 ; ◥
 |07E043| db $07, $06, $05, $04, $03, $02, $01, $00 ; ◤
@@ -20871,8 +20871,8 @@ ApplyConveyorToLink:
 |07E5F7| LDA.w $0372
 |07E5FA| BEQ .run_conveyor
 
-; TODO what does this do???
-|07E5FC| LDA.w $02F1
+; When DASHSTOP ($02F1) is $20, skip the conveyor if its direction bit is set in WALKDIR ($67)
+|07E5FC| LDA.w $02F1 ; DASHSTOP
 |07E5FF| CMP.b #$20
 |07E601| BNE .run_conveyor
 
@@ -20959,7 +20959,7 @@ DominantDiagonalDirection:
 |07E65A| db $08, $04, $02, $01
 
 ;===================================================================================================
-; TODO are others reachable?
+; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny. TODO: whether the unlabeled $02 entries are reachable
 ;===================================================================================================
 WalkAnimationTimer_other:
 |07E65E| db $04 ; bunny/carry walk up
@@ -23639,8 +23639,8 @@ FindSpiralStairsLandingSpot:
 ;---------------------------------------------------------------------------------------------------
 
 .going_up
-; TODO???
-|07F3A9| LDA.w $030A
+; STRAIN ($030A) == 2 sets KNBY ($27) to $10 and clears $28
+|07F3A9| LDA.w $030A ; STRAIN
 |07F3AC| CMP.b #$02
 |07F3AE| BNE .dont_recoil
 

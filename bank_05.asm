@@ -12473,8 +12473,8 @@ Guard_ShootProbeAndStuff:
 Guard_OnPatrol:
 |05C403| JSR Guard_SendOutProbe
 
-; TODO $0E30 needs analysis
-|05C406| LDA.w $0E30,X
+; SPR0MISCE ($0E30) low 3 bits >= 5 sends the guard to Guard_ShootProbeAndStuff
+|05C406| LDA.w $0E30,X ; SPR0MISCE
 |05C409| AND.b #$07
 |05C40B| CMP.b #$05
 |05C40D| BCC .check_timer

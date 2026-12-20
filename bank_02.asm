@@ -4967,7 +4967,7 @@ ExitToOverworld:
 |029967| LDA.w $0699
 |02996A| BEQ .delay_advance
 
-; TODO Seems to make a longer walk... can't find a way to trigger it...
+; REPLTMAPH ($0699) bit 7 selects walk delay $18; the bit is then cleared. LoadOverworldFromUnderworld stores UnderworldExitData.door_graphic_location as a 16-bit word into $0698; table words including $8124, $87BE, $8158, and $82BE set that high bit
 |02996C| LDX.b #$00
 |02996E| ASL A
 |02996F| BCC .not_long_walk
@@ -7350,7 +7350,7 @@ OverworldScreenTilemapChange:
 |02A529| dw $003F
 
 ;===================================================================================================
-; TODO organize
+; Added to BG tilemap address $84 during overworld screen transitions
 OverworldScreenTilemapChangeByScreen:
 |02A52B| dw $0060, $0060, $0060, $0060
 |02A533| dw $0060, $0060, $0060, $0060
@@ -7426,7 +7426,7 @@ OverworldScreenIDChange:
 |02A731| dw $FFF0 ; north
 
 ;===================================================================================================
-; TODO format
+; Added to camera coordinate $0700 before SetOverworldCameraBoundaries
 OverworldMixedCoordsChange:
 |02A733| dw $FFF0
 |02A735| dw $0010
@@ -10803,7 +10803,7 @@ AdjustQuadrant:
 |02B968| RTS
 
 ;===================================================================================================
-; TODO analyze
+; Vertical pass: steps $E8 by the Link Y speed step while Link is past $0618/$061A and $E8 has not reached $0600,X. ROOM $FFFF skips that scroll step
 ;===================================================================================================
 HandleUnderworldCamera:
 |02B969| REP #$20
@@ -13013,6 +13013,7 @@ CleanUpAndPrepDesertPrayerHDMA:
 
 ;===================================================================================================
 ; TODO Name entrances
+; Parallel tables loaded by entrance index: room ID, scrolls, Link coordinates, camera triggers
 ;===================================================================================================
 EntranceData:
 
@@ -16184,6 +16185,7 @@ LoadSpawnEntrance:
 
 ;===================================================================================================
 ; TODO NAME
+; Parallel tables matched by room ID when leaving the underworld
 ;===================================================================================================
 UnderworldExitData:
 
@@ -17634,7 +17636,7 @@ LoadCachedEntranceProperties:
 |02E444| RTS
 
 ;===================================================================================================
-; TODO better names
+; LoadSpecialOverworld writes .camera600/.camera602/.camera604 to $0600/$0602/$0604; an earlier indexed read of .camera600 goes to $0708
 pool LoadSpecialOverworld
 
 .camera600
@@ -20645,7 +20647,7 @@ Map16ReadOffset_Horizontal:
 Map16ReadOffset_Vertical:
 |02F5E9| dw $0410, $F410
 
-; TODO what is this buffer
+; Low/high Map16 stripe buffer offsets, $0000 and $0020
 Map16BufferOffsetLow:
 |02F5ED| dw $0000
 

@@ -2306,7 +2306,7 @@ SpritePrep_Ganon_PrepareBattle:
 |1D8D3F| RTL
 
 ;===================================================================================================
-; TODO ANALYZE
+; .offset_x1 is added to angle $0B08. The high bits index .offset_x2 into $0D51 and .offset_x3 into $0D41
 ;===================================================================================================
 pool Ganon_HandleFireBatCircle
 
@@ -4032,7 +4032,7 @@ UNREACHABLE_1D955E:
 |1D955E| RTS
 
 ;===================================================================================================
-; TODO ANALYZE
+; Projects speed $20 toward the target, adjusts trident velocity, then MoveSpriteXY_bank1D
 ;===================================================================================================
 Ganon_MoveWithTrident:
 |1D955F| LDA.b #$20
@@ -6599,7 +6599,7 @@ Blind_CheckBumpDamage:
 |1DA6CE| RTS
 
 ;===================================================================================================
-; TODO analyze and verify
+; Blind_Animate indexes .step by Link X >> 5 and .head_dir by facing and BLINDDIR. Blind_AnimateRobes indexes .robe
 ;===================================================================================================
 pool Blind_Animate
 
@@ -9501,7 +9501,7 @@ Sidenexx_Move:
 
 |1DBA55| PLX
 
-; TODO some timer based on the neck movement?
+; $01 is set when any segment is not on its boundary. Only when $01 stays 0 does this decrement SPR0AI ($0D80) and reload SPR0TIMERA ($0DF0)
 |1DBA56| LDA.b $01
 |1DBA58| BNE .exit
 
@@ -10857,7 +10857,7 @@ ChainChomp_MoveChain:
 |1DC0F1| RTS
 
 ;===================================================================================================
-; TODO how is this distinct from above?
+; Writes the sprite screen position into the first chain slot, then pulls each later slot toward the previous one within 8 pixels. ChainChomp_MoveChain steps existing slots toward a computed target
 ;===================================================================================================
 ChainChomp_HandleLeash:
 |1DC0F2| PHX

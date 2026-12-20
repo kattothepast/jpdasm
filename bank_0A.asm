@@ -8446,7 +8446,8 @@ OverworldMap_CheckForCrystal:
 |0AC5EB| RTS
 
 ;===================================================================================================
-; TODO needs analysis
+; Byte table indexed by map scroll. Callers store the byte in $0F; one path then overwrites $0F.
+; TODO: the drawn meaning of each byte is still unverified
 ;===================================================================================================
 WorldMap_SpritePositions:
 |0AC5EC| db $E0, $E0, $E0, $E0, $E0, $E0, $E0, $E0

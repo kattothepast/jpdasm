@@ -3189,9 +3189,9 @@ AncillaAdd_CaneOfByrnaInitSpark:
 
 |098EE5| STZ.w $0C5E,X
 
-; TODO analyze
+; ANC0MISCH ($03B1,X) is set to 9 after the ancilla is added. TODO: what value 9 selects
 |098EE8| LDA.b #$09
-|098EEA| STA.w $03B1,X
+|098EEA| STA.w $03B1,X ; ANC0MISCH
 
 |098EED| LDA.b #$01
 |098EEF| STA.w $037B
@@ -4734,7 +4734,7 @@ AncillaAdd_SpinAttackInitSpark:
 ;===================================================================================================
 
 pool AncillaAdd_BlastWall
-; TODO verify
+; Direction pairs already labeled up/down/left/right
 .offset_xy
 |099646| dw  -8,   0 ; up
 |09964A| dw  -8,  16 ; down
@@ -7206,8 +7206,8 @@ Follower_BasicMover:
 
 |09A228| LDY.b $5D
 
-; TODO ?
-|09A22A| LDA.w $02D0
+; FLWHOOK ($02D0) skips the hookshot-drag check
+|09A22A| LDA.w $02D0 ; FLWHOOK
 |09A22D| BNE .ignore_hook
 
 |09A22F| CPY.b #$13 ; LINKSTATE 13
@@ -8225,9 +8225,9 @@ AnimateAndDrawFollower:
 |09A907| LDA.b #$20
 |09A909| BRA .continue
 
-; TODO what module is expected here?
+; SUBMODE ($11) $0E copies follower priority from LAYER ($EE)
 .not_floating_outdoors
-|09A90B| LDA.b $11
+|09A90B| LDA.b $11 ; SUBMODE
 |09A90D| CMP.b #$0E
 |09A90F| BNE .dont_copy_priority
 
@@ -12576,7 +12576,7 @@ Overlord04_Unused:
 |09BDAC| LDA.b #$30
 |09BDAE| INC.w $0B28,X
 
-; TODO ? probably need to force one to spawn to see what's up
+; OL0TA ($0B28,X) counts spawns. On step 4 it resets and writes $D0 to OL0TB ($0B30,X); otherwise OL0TB is $30. Spawn coordinates come from Link plus BlobSpawner offsets
 |09BDB1| LDY.w $0B28,X
 |09BDB4| CPY.b #$04
 |09BDB6| BNE .not_max_y_position

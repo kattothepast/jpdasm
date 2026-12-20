@@ -498,7 +498,7 @@ HelmasaurKingLeg_OffsetYBaseIndex:
 |1E829C| db $00, $08, $10, $18
 
 ;===================================================================================================
-; TODO analyze and better sublabels
+; Increments $0B0C, then steps tail rotation $0B30 and accumulates it into $0B2D/$0B2E
 ;===================================================================================================
 HelmasaurKing_SwingTail:
 |1E82A0| INC.w $0B0C
@@ -1488,7 +1488,7 @@ SpriteDraw_HelmasaurKing_Mouth:
 |1E88EF| RTS
 
 ;===================================================================================================
-; TODO analyze
+; HelmasaurKing_OperateTail indexes .multiplier_a, adding $10 to the index when SPR0MISCI ($0EC0) is nonzero, which reaches the bytes at .multiplier_b. The label .multiplier_b itself is unreferenced. .multiplier_c is multiplied separately
 ;===================================================================================================
 pool HelmasaurKing_OperateTail
 
@@ -5656,7 +5656,7 @@ Kyameron_Moving:
 |1E9F89| INC.w $0EC0,X
 
 .no_vertical_collision
-; Bounce counter TODO document more things
+; Horizontal and vertical tile collision each increment SPR0MISCI ($0EC0); at 3 the sprite takes the damage path
 |1E9F8C| LDA.w $0EC0,X
 |1E9F8F| CMP.b #$03
 |1E9F91| BCC .can_bounce_more
@@ -8588,7 +8588,7 @@ Blob_Active:
 
 |1EB179| JSR MoveSpriteXY_bank1E
 
-; TODO this need more analysis to under this conceptually
+; SPR0MISCJ ($0ED0) counts up until it equals SPR0MISCH ($0EB0); equality clears $0ED0 and loads a random SPR0TIMERC ($0E10)
 |1EB17C| INC.w $0ED0,X
 
 |1EB17F| LDA.w $0ED0,X
@@ -9585,7 +9585,7 @@ ControlArrghi:
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO analyze
+; Starts the puff loop at index $0FB5
 .start_puffs
 |1EB71B| STZ.w $0FB5
 
@@ -14869,7 +14869,7 @@ Agahnim_EmergeFromShadow:
 |1ED539| RTS
 
 ;===================================================================================================
-; TODO verify
+; Indexed by SPR0TIMERA >> 4. .attack_anim_offset goes to $0D90; .attack_anim_ball_step, plus .attack_anim_ball_step_offset when nonzero, goes to SPR0MISCH ($0EB0)
 pool Agahnim_Attack
 
 .attack_anim_offset
@@ -17314,8 +17314,7 @@ Kiki_Flee:
 .dont_flag
 |1EE322| SEP #$30
 
-; TODO ??
-; analyze
+; Clears sprite state when scratch $01 or $03 is nonzero. While sprite Z is zero, the window test writes $FFFF into $01 when both screen axes are within $D0 of the flee window. TODO: the values of $01 and $03 on entry
 |1EE324| LDA.b $01
 |1EE326| ORA.b $03
 |1EE328| BEQ .stay

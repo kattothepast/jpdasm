@@ -19464,7 +19464,7 @@ Ancilla_SetupBasicHitbox:
 |08E30A| RTS
 
 ;===================================================================================================
-; TODO verify table size
+; Three groups of four OAM properties and X/Y offsets for the Somaria block draw
 pool AncillaDraw_SomariaBlock
 
 .prop
@@ -20407,7 +20407,7 @@ pool SomariaBlock_HandlePlayerInteraction
 |08E7D6| db   0
 |08E7D7| db   0
 
-; TODO verify
+; No bank_*.asm reference to this label was found
 .unused_a
 |08E7D8| db -32
 |08E7D9| db  32
@@ -21697,7 +21697,7 @@ Gravestone_Move:
 |08EDE5| STA.w $0698
 
 ;---------------------------------------------------------------------------------------------------
-; TODO analyze
+; UPDATE32ID ($0692) becomes $48 when REPLTMAP is $0532, $60 when it is $0488, otherwise $40
 |08EDE8| LDY.b #$48
 
 |08EDEA| CMP.w #$0532

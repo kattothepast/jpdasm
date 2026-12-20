@@ -12487,7 +12487,7 @@ HandleItemTileAction_Overworld:
 |1BBE58| LDY.w #$0DC3 ; MAP16.0DC3 : Shovel hole
 |1BBE5B| BRA OverworldTileAction_RevealSecret
 
-.tall_grass ; TODO verify
+.tall_grass ; USEY2 ($037A) == 1 exits without the dig secret
 |1BBE5D| LDA.w $037A
 |1BBE60| AND.w #$00FF
 |1BBE63| CMP.w #$0001
@@ -12851,7 +12851,7 @@ HandleOverworldLiftables:
 |1BC02D| AND.w #$0008
 |1BC030| LSR A
 |1BC031| LSR A
-|1BC032| TSB.b $06 ; TODO figure out what these TSBs are for
+|1BC032| TSB.b $06 ; bit 3 of $02, shifted down, is set into $06
 
 |1BC034| LDA.b $00
 |1BC036| LSR A
@@ -15748,7 +15748,7 @@ AnimateEntrance_GanonsTower_step03:
 
 |1BD049| LDA.w #$0E84 ; MAP16.0E84
 
-; TODO where is this
+; Tilemap offset $055E
 .draw_at_055E
 |1BD04C| LDX.w #$055E
 
@@ -15961,7 +15961,7 @@ AnimateEntrance_GanonsTower_step03:
 
 |1BD196| LDA.w #$0E9B ; MAP16.0E9B
 
-; TODO where is this
+; Tilemap offset $05E0
 .draw1_at_05E0_advance
 |1BD199| LDX.w #$05E0
 
@@ -17556,7 +17556,7 @@ PaletteWorldIDtoOffset:
 
 ;===================================================================================================
 
-; TODO more descriptiveness in all of these
+; Sprite palette loaders. PALSPR0/PALSPR1/PALSPR2 and PALAB1 select the palette IDs.
 
 ; this is palette 0
 PaletteLoad_SpritePal0Left:

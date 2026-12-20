@@ -6442,7 +6442,7 @@ Hinox_Walk:
 |06A06B| RTS
 
 ;===================================================================================================
-; TODO is all of this used?
+; OAM groups selected by SpriteDraw_Hinox through .oam_group_pointers
 ;===================================================================================================
 pool SpriteDraw_Hinox
 
@@ -24628,7 +24628,7 @@ MeetYourDemise:
 |06FA1C| LDA.b #$15
 |06FA1E| STA.w $0F10,X
 
-|06FA21| LDA.b #$FF ; TODO why stun timer?
+|06FA21| LDA.b #$FF ; SPR0STUN. TODO: why this path writes $FF
 |06FA23| STA.w $0B58,X
 
 |06FA26| BRA .post_death_stuff
@@ -24971,7 +24971,7 @@ pool SpriteModule_Fall2
 |06FBDC| db $FF, $3F, $1F, $0F, $0F, $07, $03, $01
 |06FBE4| db $FF, $3F, $1F, $0F, $07, $03, $01, $00
 
-; TODO verify
+; Added to the fall anim step when that step is below $0C; indexed by SPR0MISCD ($0DE0)
 .head_data_offset
 |06FBEC| db $00, $04, $08, $00
 
@@ -24995,8 +24995,8 @@ SpriteModule_Fall2:
 |06FBFD| CMP.b #$40
 |06FBFF| BCC .continue_a
 
-; TODO wtf does this imply?
-|06FC01| LDA.w $0F50,X
+; When SPR0OAMPROP ($0F50) is 5, the fall timer $0DF0 is set to $3F (.not_frozen is the other path)
+|06FC01| LDA.w $0F50,X ; SPR0OAMPROP
 |06FC04| CMP.b #$05
 |06FC06| BNE .not_frozen
 
@@ -25320,7 +25320,7 @@ pool SpriteDraw_FallingHumanoid
 endpool
 
 ;---------------------------------------------------------------------------------------------------
-; TODO verify name
+; Drawn from SpriteModule_Fall2 after the head offset is applied
 SpriteDraw_FallingHumanoid:
 |06FE61| JSR GetScreenCoordinates
 

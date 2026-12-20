@@ -6845,7 +6845,7 @@ Epilogue_SpriteDraw_DrawShadow:
 
 pool Epilogue_SpriteDraw_AnimateLostWoodsThief
 
-; TODO format
+; Delay reloaded into SPR0TIMERA ($0DF0) for the current step
 .timer
 |0ED03D| db $0A, $0A, $0A, $0A, $14, $08, $08, $00
 |0ED045| db $FF, $0C, $0C, $0C, $0C, $0C, $0C, $1E
@@ -6866,7 +6866,7 @@ Epilogue_SpriteDraw_AnimateRunningKidAndLocksmith:
 |0ED073| LDA.b #$30
 
 ;===================================================================================================
-; TODO needs some analysis
+; Advances SPR0MISCA ($0D90,X) through the timer/pose tables, looping steps $08->$06, $16->$15, and $1C->$1B. Pose $FF uses FRAME
 Epilogue_SpriteDraw_AnimateLostWoodsThief:
 |0ED075| JSR Epilogue_SpriteDraw_DrawShadow.parameterized_priority
 

@@ -10826,7 +10826,7 @@ LoadBasicObjectAttributes_full:
 |01B966| RTS
 
 ;===================================================================================================
-; TODO verify all
+; Writes star-tile, stair, and related TILETYPE values into the room attribute maps
 LoadComplexObjectAttributes:
 |01B967| REP #$30
 
@@ -16829,6 +16829,7 @@ pool HandleUnderworldLiftables TestAndIDLiftableObject
 ;---------------------------------------------------------------------------------------------------
 
 ; TODO not sure what upper nibble is still...
+; Low nibble of the tile word indexes this table; the loaded word is kept in Y or $06
 .category
 |01D9E0| dw $5252 ; hammer pegs
 |01D9E2| dw $5050 ; pots
