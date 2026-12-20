@@ -2,6 +2,12 @@ org $048000
 
 ;===================================================================================================
 
+; The source line is |02F48F| LDA.l Map32_BottomLeft+0,X.
+; The source line is |02F496| LDA.l Map32_BottomLeft+1,X.
+; The source line is |02F49D| LDA.l Map32_BottomLeft+2,X.
+; The source line is |02F4A4| LDA.l Map32_BottomLeft+3,X.
+; The source line is |02F4AB| LDA.l Map32_BottomLeft+4,X.
+; The source line is |02F4BD| LDA.l Map32_BottomLeft+5,X.
 Map32_BottomLeft:
 |048000| db $0A, $0C, $0B, $0D : db $00, $00 ; 0x0000–0x0003: 0x00A, 0x00C, 0x00B, 0x00D
 |048006| db $04, $0F, $11, $13 : db $00, $00 ; 0x0004–0x0007: 0x004, 0x00F, 0x011, 0x013
@@ -2214,6 +2220,12 @@ Map32_BottomLeft:
 
 ;===================================================================================================
 
+; The source line is |02F4CF| LDA.l Map32_BottomRight+0,X.
+; The source line is |02F4D6| LDA.l Map32_BottomRight+1,X.
+; The source line is |02F4DD| LDA.l Map32_BottomRight+2,X.
+; The source line is |02F4E4| LDA.l Map32_BottomRight+3,X.
+; The source line is |02F4EB| LDA.l Map32_BottomRight+4,X.
+; The source line is |02F4FD| LDA.l Map32_BottomRight+5,X.
 Map32_BottomRight:
 |04B3C0| db $0B, $0A, $0C, $0E : db $00, $00 ; 0x0000–0x0003: 0x00B, 0x00A, 0x00C, 0x00E
 |04B3C6| db $04, $10, $12, $11 : db $00, $00 ; 0x0004–0x0007: 0x004, 0x010, 0x012, 0x011
@@ -4426,6 +4438,15 @@ Map32_BottomRight:
 
 ;===================================================================================================
 
+; The source line is |02EC62| JSL MemorizeMap16Change.
+; The source line is |02EC73| JSL MemorizeMap16Change.
+; The source line is |02EC84| JSL MemorizeMap16Change.
+; The source line is |1BBEC7| JSL MemorizeMap16Change.
+; The source line is |1BC016| JSL MemorizeMap16Change.
+; The source line is |1BC1A8| JSL MemorizeMap16Change.
+; The source line is |1BC1E8| JSL MemorizeMap16Change.
+; The source line is |1BC1FA| JSL MemorizeMap16Change.
+; The source line is |1BCAAB| JSL MemorizeMap16Change.
 MemorizeMap16Change:
 |04E780| CMP.w #$0DBF ; MAP16.0DBF : cut grass
 |04E783| BEQ .exit
@@ -4456,11 +4477,13 @@ MemorizeMap16Change:
 
 ;===================================================================================================
 
+; The source line is |04E7C1| LDA.l TRPegLocations,X.
 TRPegLocations:
 |04E7A1| dw $0826, $05A0, $081A
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBDDF| JSL HandlePegPuzzles.
 HandlePegPuzzles:
 ; Are we on the LW Turtle Rock portal screen?
 |04E7A7| LDA.b $8A
@@ -4527,6 +4550,7 @@ HandlePegPuzzles:
 
 ;===================================================================================================
 
+; The source line is |04E7AC| BNE HandleStakeGarden.
 HandleStakeGarden:
 ; Are we on the hammer peg field screen?
 |04E804| CMP.w #$0062 ; OW 62
@@ -4637,6 +4661,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02A925| JSL CheckForSpecialOverworldTrigger.
 CheckForSpecialOverworldTrigger:
 |04E889| REP #$31
 
@@ -4700,6 +4725,8 @@ CheckForSpecialOverworldTrigger:
 
 ;===================================================================================================
 
+; The source line is |04E88B| JSR GetMap16Object.
+; The source line is |04E925| JSR GetMap16Object.
 GetMap16Object:
 |04E8DA| LDA.b $20
 |04E8DC| CLC
@@ -4765,6 +4792,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |04E938| BMI EXIT_04E920.
 #EXIT_04E920:
 |04E920| SEP #$30
 
@@ -4772,6 +4800,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02AA82| JSL CheckForReturnTrigger.
 CheckForReturnTrigger:
 |04E923| REP #$31
 
@@ -4852,6 +4881,8 @@ NULL_04E96F:
 
 ;===================================================================================================
 
+; The source line is |01B850| LDA.l OverlayDataPointers+1,X.
+; The source line is |01B856| LDA.l OverlayDataPointers+0,X.
 OverlayDataPointers:
 |04E9A0| dl OverlayData_00
 |04E9A3| dl OverlayData_01
@@ -5165,6 +5196,8 @@ OverlayData_12:
 
 ;===================================================================================================
 
+; The source line is |018826| LDA.l RoomLayoutPointers+1,X.
+; The source line is |01882C| LDA.l RoomLayoutPointers+0,X.
 RoomLayoutPointers:
 |04EC0F| dl RoomLayout_00
 |04EC12| dl RoomLayout_01
@@ -5435,6 +5468,10 @@ RoomLayout_07:
 
 ;===================================================================================================
 
+; The source line is |019C24| LDA.w #^WaterOverlayData.
+; The source line is |019C29| LDA.w #WaterOverlayData.
+; The source line is |01CBAC| LDA.w #^WaterOverlayData.
+; The source line is |01CBB1| LDA.w #WaterOverlayData.
 WaterOverlayData:
 |04EEAD| db $1B, $A1, $C9 ; 0x0C9: Flood water (medium) ⇲ | { 06, 28 } | Size: 0D
 |04EEB0| db $51, $A1, $C9 ; 0x0C9: Flood water (medium) ⇲ | { 14, 28 } | Size: 05
@@ -5445,6 +5482,10 @@ WaterOverlayData:
 
 ;===================================================================================================
 
+; The source line is |02D85D| LDA.l PushableBlocks+0*128,X.
+; The source line is |02D864| LDA.l PushableBlocks+1*128,X.
+; The source line is |02D86B| LDA.l PushableBlocks+2*128,X.
+; The source line is |02D872| LDA.l PushableBlocks+3*128,X.
 PushableBlocks:
 ;           roomID, tilemap index
 |04EEBE| dw $010B, $193A ; ROOM 010B
@@ -5593,6 +5634,9 @@ PushableBlocks:
 
 ;===================================================================================================
 
+; The source line is |02D879| LDA.l LightableTorches+0*128,X.
+; The source line is |02D880| LDA.l LightableTorches+1*128,X.
+; The source line is |02D887| LDA.l LightableTorches+2*128,X.
 LightableTorches:
 ;         dw  room : dw tilemap index, ...                : terminator
 |04F04A| dw $0043 : dw $03AA, $03B6, $09AA, $09B6        : dw $FFFF ; ROOM 0043
@@ -5627,6 +5671,8 @@ LightableTorches:
 
 ;===================================================================================================
 
+; The source line is |0CDB41| LDA.b #^DefaultSaveFileItems.
+; The source line is |0CDBAB| LDA.w DefaultSaveFileItems,Y.
 DefaultSaveFileItems:
 .bage
 |04F16A| db $01 ; $x340 - bow (normal)
@@ -5756,6 +5802,8 @@ DefaultSaveFileItems:
 
 ;===================================================================================================
 
+; The source line is |01B5DC| LDA.l RoomHeaderPointers,X.
+; The source line is |01B5E6| LDA.b #^RoomHeaderPointers.
 RoomHeaderPointers:
 |04F1E2| dw RoomHeader_Room0000
 |04F1E4| dw RoomHeader_Room0001
@@ -10916,6 +10964,9 @@ NULL_04FCDD:
 
 ;===================================================================================================
 
+; The source line is |02FBE1| LDA.b #EnemyDamageCompressed.
+; The source line is |02FBE5| LDA.b #>EnemyDamageCompressed.
+; The source line is |02FBE9| LDA.b #^EnemyDamageCompressed.
 EnemyDamageCompressed:
 |04FCE0| db $22 ; Repeat byte
 |04FCE1| db $11

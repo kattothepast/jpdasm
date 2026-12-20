@@ -2,6 +2,12 @@ org $038000
 
 ;===================================================================================================
 
+; The source line is |02F40F| LDA.l Map32_TopLeft+0,X.
+; The source line is |02F416| LDA.l Map32_TopLeft+1,X.
+; The source line is |02F41D| LDA.l Map32_TopLeft+2,X.
+; The source line is |02F424| LDA.l Map32_TopLeft+3,X.
+; The source line is |02F42B| LDA.l Map32_TopLeft+4,X.
+; The source line is |02F43D| LDA.l Map32_TopLeft+5,X.
 Map32_TopLeft:
 |038000| db $00, $02, $01, $02 : db $00, $00 ; 0x0000–0x0003: 0x000, 0x002, 0x001, 0x002
 |038006| db $03, $05, $07, $09 : db $00, $00 ; 0x0004–0x0007: 0x003, 0x005, 0x007, 0x009
@@ -2214,6 +2220,12 @@ Map32_TopLeft:
 
 ;===================================================================================================
 
+; The source line is |02F44F| LDA.l Map32_TopRight+0,X.
+; The source line is |02F456| LDA.l Map32_TopRight+1,X.
+; The source line is |02F45D| LDA.l Map32_TopRight+2,X.
+; The source line is |02F464| LDA.l Map32_TopRight+3,X.
+; The source line is |02F46B| LDA.l Map32_TopRight+4,X.
+; The source line is |02F47D| LDA.l Map32_TopRight+5,X.
 Map32_TopRight:
 |03B3C0| db $01, $00, $02, $00 : db $00, $00 ; 0x0000–0x0003: 0x001, 0x000, 0x002, 0x000
 |03B3C6| db $04, $06, $08, $07 : db $00, $00 ; 0x0004–0x0007: 0x004, 0x006, 0x008, 0x007
@@ -4426,6 +4438,20 @@ Map32_TopRight:
 
 ;===================================================================================================
 
+; The source line is |05B4BD| LDA.l TrigTable,X.
+; The source line is |05B4CA| LDA.l TrigTable,X.
+; The source line is |1D8DDC| LDA.l TrigTable,X.
+; The source line is |1D8DEF| LDA.l TrigTable,X.
+; The source line is |1DBBC6| LDA.l TrigTable,X.
+; The source line is |1DBBD9| LDA.l TrigTable,X.
+; The source line is |1DED10| LDA.l TrigTable,X.
+; The source line is |1DED23| LDA.l TrigTable,X.
+; The source line is |1E8985| LDA.l TrigTable,X.
+; The source line is |1E8998| LDA.l TrigTable,X.
+; The source line is |1EB76D| LDA.l TrigTable,X.
+; The source line is |1EB780| LDA.l TrigTable,X.
+; The source line is |1ED085| LDA.l TrigTable,X.
+; The source line is |1ED092| LDA.l TrigTable,X.
 TrigTable:
 |03E780| dw   0,   3,   6,   9,  12,  15,  18,  21
 |03E790| dw  25,  28,  31,  34,  37,  40,  40,  46
@@ -4489,6 +4515,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06BDD8| JSL SpriteDraw_Hobo.
 SpriteDraw_Hobo:
 |03E9E0| PHB
 |03E9E1| PHK
@@ -4519,6 +4546,7 @@ SpriteDraw_Hobo:
 
 ;===================================================================================================
 
+; The source line is |1D809F| JSL HammerLandmine.
 HammerLandmine:
 |03EA01| LDA.w $0301
 |03EA04| AND.b #$0A
@@ -4541,6 +4569,7 @@ HammerLandmine:
 
 ;===================================================================================================
 
+; The source line is |0683C2| JSL NRURURU.
 NRURURU:
 ; Check for R press from player1 joypad
 |03EA1D| LDA.b $F2
@@ -4626,6 +4655,11 @@ NRURURU:
 
 ;===================================================================================================
 
+; The source line is |03EA23| JMP.w DebugHandleNonBAGE.
+; The source line is |03EA2F| BNE DebugHandleNonBAGE.
+; The source line is |03EA38| BNE DebugHandleNonBAGE.
+; The source line is |03EA41| BNE DebugHandleNonBAGE.
+; The source line is |03EA4A| BNE DebugHandleNonBAGE.
 DebugHandleNonBAGE:
 |03EAA7| SEP #$20
 
@@ -4639,6 +4673,7 @@ DebugHandleNonBAGE:
 
 ;===================================================================================================
 
+; The source line is |03EA54| JSL UpgradeEquipmentCheat.
 #UpgradeEquipmentCheat:
 ; Checks for A button presses.
 |03EAB1| BPL .exit
@@ -4756,6 +4791,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1EB8A9| JSL SpriteDraw_ArrghusWake.
 SpriteDraw_ArrghusWake:
 |03EB58| PHB
 |03EB59| PHK
