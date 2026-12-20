@@ -5486,6 +5486,7 @@ LinkState_Sleeping:
 
 ;===================================================================================================
 
+; The pointer table entry is |079A44| dw SnoringInBed.
 SnoringInBed:
 |079A52| LDA.b $1A
 |079A54| AND.b #$1F
@@ -5500,6 +5501,7 @@ SnoringInBed:
 
 ;===================================================================================================
 
+; The pointer table entry is |079A46| dw SittingUpInBed.
 SittingUpInBed:
 |079A61| LDA.b $11
 |079A63| BNE .exit
@@ -5541,6 +5543,7 @@ SittingUpInBed:
 
 ;===================================================================================================
 
+; The pointer table entry is |079A48| dw JumpingOutOfBed.
 JumpingOutOfBed:
 |079A91| DEC.w $0374
 |079A94| BPL .exit
@@ -6576,6 +6579,7 @@ CreateRodShot:
 
 ;===================================================================================================
 
+; The pointer table entry is |079F4B| dw CreateIceShot.
 CreateIceShot:
 |079F56| LDA.b #$0B ; ANCILLA 0B
 |079F58| LDY.b #$01
@@ -6585,6 +6589,7 @@ CreateIceShot:
 
 ;===================================================================================================
 
+; The pointer table entry is |079F49| dw CreateFireShot.
 CreateFireShot:
 |079F5F| LDA.b #$02 ; ANCILLA 02
 |079F61| LDY.b #$01
@@ -8806,6 +8811,7 @@ LinkState_CrossingWorlds:
 
 ;===================================================================================================
 
+; The pointer table entry is |079C3F| dw PerformDesertPrayer.
 PerformDesertPrayer:
 |07AA55| LDA.b #$05
 |07AA57| STA.b $11
@@ -10197,6 +10203,7 @@ ResetBasicActions:
 
 ;===================================================================================================
 
+; The pointer table entry is |079C41| dw PerformThrow.
 PerformThrow:
 |07B105| LDA.w $0314
 |07B108| ORA.w $02EC
@@ -10346,6 +10353,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |079B84| dw HandleDO_LiftCarryThrow.
 HandleDO_LiftCarryThrow:
 |07B1B3| LDA.w $0308
 |07B1B6| BEQ EXIT_07B181
@@ -10486,6 +10494,7 @@ HandleDO_LiftCarryThrow:
 
 ;===================================================================================================
 
+; The pointer table entry is |079C43| dw PerformDash.
 PerformDash:
 |07B26A| LDA.w $02F5
 |07B26D| BNE EXIT_07B269
@@ -10564,6 +10573,7 @@ PerformDash:
 
 ;===================================================================================================
 
+; The pointer table entry is |079C45| dw PerformGrab.
 PerformGrab:
 |07B2D7| LDA.b $3A
 |07B2D9| AND.b #$80
@@ -10607,6 +10617,7 @@ LinkStrain:
 
 ;===================================================================================================
 
+; The pointer table entry is |079B88| dw HandleDO_PullObject.
 HandleDO_PullObject:
 |07B30B| LDA.b $67
 |07B30D| AND.b #$F0
@@ -10674,6 +10685,7 @@ HandleDO_PullObject:
 
 ;===================================================================================================
 
+; The pointer table entry is |079C4B| dw PerformStatueDrag.
 PerformStatueDrag:
 |07B35A| LDA.b #$02
 |07B35C| STA.w $0376
@@ -10692,6 +10704,7 @@ PerformStatueDrag:
 
 ;===================================================================================================
 
+; The pointer table entry is |079B8E| dw HandleDO_StatueDrag.
 HandleDO_StatueDrag:
 |07B372| LDA.b #$14
 |07B374| STA.b $5E
@@ -10774,6 +10787,7 @@ HandleDO_StatueDrag:
 
 ;===================================================================================================
 
+; The pointer table entry is |079C4D| dw PerformRupeePull.
 PerformRupeePull:
 |07B3CE| LDA.b $2F
 |07B3D0| BNE EXIT_07B3F5
@@ -11003,6 +11017,7 @@ LinkState_TreePull:
 
 ;===================================================================================================
 
+; The pointer table entry is |079C47| dw PerformRead.
 PerformRead:
 |07B4DB| REP #$30
 
@@ -11138,6 +11153,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079C49| dw PerformOpenChest.
 PerformOpenChest:
 |07B55D| LDA.b $2F
 |07B55F| BNE EXIT_07B5A8
