@@ -16829,7 +16829,7 @@ pool HandleUnderworldLiftables TestAndIDLiftableObject
 ;---------------------------------------------------------------------------------------------------
 
 ; TODO not sure what upper nibble is still...
-; Low nibble of the tile word indexes this table; the loaded word is kept in Y or $06
+; Low nibble of the tile word indexes this table; the loaded word is stored in $06
 .category
 |01D9E0| dw $5252 ; hammer pegs
 |01D9E2| dw $5050 ; pots
