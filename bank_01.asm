@@ -10895,6 +10895,7 @@ LoadEveryObjectAttributeSet:
 
 ;===================================================================================================
 
+; The pointer table entry is |01B8A8| dw LoadBasicObjectAttributes.
 LoadBasicObjectAttributes:
 |01B8E3| REP #$20
 
@@ -10905,6 +10906,7 @@ LoadBasicObjectAttributes:
 
 ;===================================================================================================
 
+; The pointer table entry is |01B8AA| dw LoadBasicObjectAttributes_partial.
 LoadBasicObjectAttributes_partial:
 |01B8EC| REP #$20
 
@@ -11013,6 +11015,7 @@ LoadBasicObjectAttributes_full:
 
 ;===================================================================================================
 ; Writes star-tile, stair, and related TILETYPE values into the room attribute maps
+; The pointer table entry is |01B8AC| dw LoadComplexObjectAttributes.
 LoadComplexObjectAttributes:
 |01B967| REP #$30
 
@@ -11769,6 +11772,7 @@ SetChestAttributes:
 
 ;===================================================================================================
 
+; The pointer table entry is |01B8AE| dw LoadDoorObjectAttributes.
 LoadDoorObjectAttributes:
 |01BE17| REP #$30
 
@@ -12398,6 +12402,7 @@ ChangeDoorToSwitch:
 
 ;===================================================================================================
 
+; The pointer table entry is |01B8B0| dw InitializePegAttributes.
 InitializePegAttributes:
 |01C21C| INC.w $0200
 
@@ -21165,6 +21170,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |028F3A| dl IncrementallyDrainSwampPool.
 IncrementallyDrainSwampPool:
 |01EF52| LDA.w $0424
 |01EF55| AND.b #$07
@@ -21284,6 +21290,7 @@ IncrementallyDrainSwampPool:
 
 ;===================================================================================================
 
+; The pointer table entry is |028F3D| dl DeleteSwampPoolWaterOverlay.
 DeleteSwampPoolWaterOverlay:
 |01EFEA| REP #$30
 
@@ -21328,6 +21335,7 @@ DeleteSwampPoolWaterOverlay:
 
 ;===================================================================================================
 
+; The pointer table entries are |01F079| dw FloodSwampWater_PrepTilemap, |01F07B| dw FloodSwampWater_PrepTilemap, |01F07D| dw FloodSwampWater_PrepTilemap, |01F07F| dw FloodSwampWater_PrepTilemap, |028F40| dl FloodSwampWater_PrepTilemap, |028F43| dl FloodSwampWater_PrepTilemap, |028F46| dl FloodSwampWater_PrepTilemap, and |028F49| dl FloodSwampWater_PrepTilemap.
 FloodSwampWater_PrepTilemap:
 |01F044| JSL BuildBG1QuadrantForUpload
 
@@ -21408,6 +21416,7 @@ FloodSwampWater:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |01F081| dw FloodSwampWater_VomitWater, |01F083| dw FloodSwampWater_VomitWater, |01F085| dw FloodSwampWater_VomitWater, |01F087| dw FloodSwampWater_VomitWater, and |01F089| dw FloodSwampWater_VomitWater.
 FloodSwampWater_VomitWater:
 |01F099| DEC.w $0424
 |01F09C| BNE EXIT_01F098
@@ -21550,6 +21559,7 @@ AdjustWaterVomit:
 
 ;===================================================================================================
 
+; The pointer table entry is |01F08B| dw FloodSwampWater_SpillToFloor.
 FloodSwampWater_SpillToFloor:
 |01F16B| LDA.b #$03
 |01F16D| STA.b $96
@@ -21579,6 +21589,7 @@ FloodSwampWater_SpillToFloor:
 
 ;===================================================================================================
 
+; The pointer table entry is |01F08D| dw FloodSwampWater_CoverFloor.
 FloodSwampWater_CoverFloor:
 |01F18A| LDA.w $0424
 |01F18D| AND.b #$03
@@ -21638,6 +21649,7 @@ FloodSwampWater_CoverFloor:
 
 ;===================================================================================================
 
+; The pointer table entry is |01F08F| dw FloodSwampWater_RiseInLevel.
 FloodSwampWater_RiseInLevel:
 |01F1DF| LDA.w $0424
 |01F1E2| AND.b #$07
@@ -21841,6 +21853,7 @@ FloodDam:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01F2F8| dw FloodDam_Expand.
 FloodDam_Expand:
 |01F30A| INC.w $0470
 
@@ -21953,11 +21966,13 @@ FloodDam_Expand:
 
 ;===================================================================================================
 
+; The pointer table entry is |01F2F0| dw FloodDam_PrepTiles_init.
 FloodDam_PrepTiles_init:
 |01F3A5| STZ.w $045C
 
 ;===================================================================================================
 
+; The pointer table entries are |01F2F2| dw FloodDam_PrepTiles, |01F2F4| dw FloodDam_PrepTiles, and |01F2F6| dw FloodDam_PrepTiles.
 FloodDam_PrepTiles:
 |01F3A8| STZ.w $0418
 
@@ -21974,6 +21989,7 @@ FloodDam_PrepTiles:
 
 ;===================================================================================================
 
+; The pointer table entry is |01F2FA| dw FloodDam_Fill.
 FloodDam_Fill:
 |01F3BB| INC.w $0684
 
