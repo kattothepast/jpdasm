@@ -5043,7 +5043,7 @@ Epilogue_HandleSceneFade:
 |0EC4A5| RTS
 
 ;===================================================================================================
-; TODO label each sprite
+; Castle ending sprites are named in the position comments below
 ;===================================================================================================
 pool Epilogue_SpriteData
 
@@ -5425,7 +5425,7 @@ ProceedToEpilogueSpriteLoad:
 |0EC684| BRA ProceedTo_Epilogue_LoadSprites_GenericOW
 
 ;===================================================================================================
-; TODO each sprite name
+; Loads SPRITE 2E (flute kid), 9F (haunted grove rabbit), and A0 (haunted grove bird)
 ;===================================================================================================
 pool Epilogue_LoadSprites_Grove
 
@@ -5540,6 +5540,7 @@ Epilogue_LoadSprites_Witch:
 
 ;===================================================================================================
 
+; Cuccos (SPRITE 0B), sweeping lady (SPRITE 2A), and bee (SPRITE 79)
 Epilogue_LoadSprites_Kakariko2:
 |0EC701| LDY.b #$01
 
@@ -5547,7 +5548,7 @@ Epilogue_LoadSprites_Kakariko2:
 |0EC703| LDA.b #$39
 |0EC705| STA.w $0F53,Y
 
-|0EC708| LDA.b #$0B ; SPRITE 0B
+|0EC708| LDA.b #$0B ; SPRITE 0B - CUCCO
 |0EC70A| STA.w $0E23,Y
 
 |0EC70D| LDA.b #$10
@@ -5561,10 +5562,10 @@ Epilogue_LoadSprites_Kakariko2:
 
 ;---------------------------------------------------------------------------------------------------
 
-|0EC71A| LDA.b #$2A ; SPRITE 2A
+|0EC71A| LDA.b #$2A ; SPRITE 2A - SWEEPING LADY
 |0EC71C| STA.w $0E25
 
-|0EC71F| LDA.b #$79 ; SPRITE 79
+|0EC71F| LDA.b #$79 ; SPRITE 79 - BEE
 |0EC721| STA.w $0E26
 
 |0EC724| LDA.b #$01
@@ -6650,7 +6651,7 @@ EpilogueOAMGroup_SickParents:
 ;===================================================================================================
 
 pool Epilogue_SpriteDraw_Kakariko2
-; TODO who's who
+; Draw order in Epilogue_SpriteDraw_Kakariko2: bee, then old lady, then remaining slots
 .object_count
 |0ECF6D| db $03
 |0ECF6E| db $03
@@ -7827,7 +7828,7 @@ pool Epilogue_SpriteDraw_LostWoods
 .pickle_pose
 |0ED61D| db $00, $01, $00
 
-; TODO who's who pickles
+; Slots 0-4 use SPRITE 0D (buzzblob, drawn as pickles); slots 5-6 use SPRITE 00 (raven)
 .target_y
 |0ED620| db $02, $08, $20, $20, $08
 
@@ -12458,7 +12459,7 @@ RenderText_DrawSingleCharacter:
 |0EF352| AND.w #$0003
 |0EF355| TAX
 
-|0EF356| LDA.w RenderText_MaskerThing,X
+|0EF356| LDA.w RenderText_PixelAdvance,X
 |0EF359| CLC
 |0EF35A| ADC.w $1CE6
 |0EF35D| TAY
@@ -12531,7 +12532,7 @@ RenderText_DrawSingleCharacter:
 |0EF3B6| AND.w #$0003
 |0EF3B9| TAX
 
-|0EF3BA| LDA.w RenderText_MaskerThing,X
+|0EF3BA| LDA.w RenderText_PixelAdvance,X
 |0EF3BD| CLC
 |0EF3BE| ADC.w $1CE6
 |0EF3C1| TAY
@@ -12711,7 +12712,7 @@ RenderText_DrawSingleChar:
 |0EF492| AND.b #$03
 |0EF494| TAY
 
-|0EF495| LDA.w RenderText_MaskerThing,Y
+|0EF495| LDA.w RenderText_PixelAdvance,Y
 |0EF498| TAY
 
 |0EF499| LDA.w .masks,Y
@@ -14060,7 +14061,8 @@ RenderText_SetSpeed:
 |0EFAD8| RTS
 
 ;===================================================================================================
-; TODO not sure what this really is meant to do
+; Consumes the next message byte, indexes Command7BTiles by its low 7 bits,
+; and writes one tile word to $12D8,Y and one tile word to $1300,Y
 RenderText_Command7B:
 |0EFAD9| REP #$30
 
@@ -14097,7 +14099,8 @@ RenderText_Command7B:
 |0EFB06| JMP.w RenderText_DrawMessageCharacters
 
 ;===================================================================================================
-; TODO not sure what this really is meant to do
+; Consumes the next message byte, indexes Command7CTiles by its low 7 bits,
+; and writes two tile words to $12D8,Y and two tile words to $1300,Y
 RenderText_Command7C:
 |0EFB09| REP #$30
 
@@ -14654,7 +14657,8 @@ RenderText_WaitTimers:
 
 ;===================================================================================================
 
-RenderText_MaskerThing:
+; Indexed by the low 2 bits of the caller; added to MSGPXL ($1CE6)
+RenderText_PixelAdvance:
 |0EFD7C| db $08
 |0EFD7D| db $03
 

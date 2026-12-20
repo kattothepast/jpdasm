@@ -242,7 +242,7 @@ LinkState_Default:
 ;---------------------------------------------------------------------------------------------------
 
 .no_bunny
-|078129| STZ.w $02CA ; I have no clue TODO set related to $0302 which is ????
+|078129| STZ.w $02CA ; PUSHFALL
 
 |07812C| LDA.b $4D
 |07812E| BEQ .not_recoiling
@@ -734,7 +734,7 @@ LinkState_Bunny:
 |0783A9| STA.w $037F
 
 .dont_toggle_oob
-|0783AC| STZ.w $02CA
+|0783AC| STZ.w $02CA ; PUSHFALL
 
 |0783AF| LDA.w $0345
 |0783B2| BNE LinkState_Bunny.recache
@@ -3300,7 +3300,7 @@ LinkState_Dashing:
 |078FB4| STA.b $3C
 
 .no_b_press
-|078FB6| STZ.w $02CA
+|078FB6| STZ.w $02CA ; PUSHFALL
 
 |078FB9| LDA.b $4D
 |078FBB| BEQ .not_recoiling
@@ -3923,18 +3923,18 @@ PitFallDetectionFlags:
 LinkState_Pits:
 |0792CD| STZ.b $67
 
-|0792CF| LDA.w $0302
+|0792CF| LDA.w $0302 ; COLLIDE
 |0792D2| BEQ .no_wall_touch
 
-; TODO is this possible to reach?
-|0792D4| INC.w $02CA
+; Reached while COLLIDE is set; PUSHFALL counts up and clamps at $1F
+|0792D4| INC.w $02CA ; PUSHFALL
 
 |0792D7| LDA.w $02CA
 |0792DA| CMP.b #$20
 |0792DC| BNE .no_wall_touch
 
 |0792DE| LDA.b #$1F
-|0792E0| STA.w $02CA
+|0792E0| STA.w $02CA ; PUSHFALL
 
 |0792E3| BRA .check_for_pits
 
@@ -10192,7 +10192,7 @@ PerformThrow:
 .continue_b
 |07B13E| LDX.b #$08
 
-; TODO analyze
+; Match the facing tile against LinkToss.liftable_tiles, then spawn the throwable
 .next_a
 |07B140| CMP.w LinkToss.liftable_tiles,X
 |07B143| BEQ .matched
@@ -10261,7 +10261,7 @@ pool LinkToss
 .timer_b
 |07B185| db $05
 
-; TODO unused?
+; No bank_07.asm instruction loads these words; only .timer_a and .timer_b are read
 |07B186| dw $000A, $0017, $0012, $0012
 |07B18E| dw $0008, $0008, $FFFE, $0011
 
@@ -10757,7 +10757,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO bad branch names
+; GRABBING ($0376) nonzero starts the strain timers; releasing A returns to LINKSTATE 00
 LinkState_TreePull:
 |07B3FF| JSR CacheCameraPropertiesIfOutdoors
 
@@ -10769,7 +10769,7 @@ LinkState_TreePull:
 ;---------------------------------------------------------------------------------------------------
 
 .not_recoiling
-|07B409| LDA.w $0376
+|07B409| LDA.w $0376 ; GRABBING
 |07B40C| BEQ .strain_adjusted
 
 |07B40E| LDA.b $3A
@@ -24155,13 +24155,16 @@ NULL_07F877:
 
 ;===================================================================================================
 
-PaletteBlackAndWhiteSomething_Conditional:
-|07F890| LDA.b $B0
-|07F892| BNE PaletteBlackSomething
+; First SUBSUB step fills palettes white; later steps run the blinding-white filter,
+; then either restore the saved palettes or black the BG5 B row
+SavePalettesAndFillWhite_Conditional:
+|07F890| LDA.b $B0 ; SUBSUB
+|07F892| BNE RunBlindingWhiteThenRestoreOrBlack
 
 ;===================================================================================================
 
-PaletteBlackAndWhiteSomething:
+; Saves backup palettes $7EC300–$7EC4FF to $7FDD80, then fills them with $7FFF
+SavePalettesAndFillWhite:
 |07F894| REP #$20
 
 |07F896| LDX.b #$00
@@ -24209,7 +24212,8 @@ PaletteBlackAndWhiteSomething:
 
 ;===================================================================================================
 
-PaletteBlackSomething:
+; Runs the white filter; when $7EC009 reaches $FF, blacks the $7EC3B0/$7EC5B0 row
+RunBlindingWhiteThenRestoreOrBlack:
 |07F8EC| JSL PaletteFilter_BlindingWhite
 
 |07F8F0| REP #$30

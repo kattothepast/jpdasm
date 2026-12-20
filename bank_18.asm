@@ -1,6 +1,8 @@
 org $188000
 
 ;===================================================================================================
+; Continuation of GFX_D0 from bank_17.asm; sheet ends at $18829A
+;===================================================================================================
 
 |188000| dw $55BE
 |188002| db $01 ; Raw block
@@ -6859,6 +6861,8 @@ NULL_18BAE1:
 |18BBF1| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |18BBF9| db $FF, $FF, $FF, $FF, $FF, $FF, $FF
 
+;===================================================================================================
+; CODE: dungeon-map interface steps after the GFX data and FREE ROM
 ;===================================================================================================
 ; Just increment the INIDISP mirror until it's at max brightness
 ; then move on to the next step

@@ -3552,10 +3552,10 @@ SpritePrep_StandardGuard_Indoors:
 ;===================================================================================================
 
 SpritePrep_StandardGuard:
-|068FDD| LDA.w $0E30,X
+|068FDD| LDA.w $0E30,X ; SPR0MISCE
 |068FE0| BEQ .dont_turn
 
-; TODO ???
+; Low 3 bits >= 5 take the special turn path
 |068FE2| LDY.b #$00
 
 |068FE4| AND.b #$07
@@ -3640,7 +3640,8 @@ SpritePrep_StandardGuard:
 
 ;---------------------------------------------------------------------------------------------------
 
-.data ; TODO wtf is this though
+; Direction written to $0DA0,X from the guard prep index built above
+.data
 |069042| db $00, $02, $01, $03, $06, $04, $05, $07
 
 ;===================================================================================================
@@ -17430,11 +17431,11 @@ CheckIfActive_bank06:
 ; This table converts a sprite's ID to a class
 ; Add the values in $0E20,X and $0DC0,X to get a class
 ; use that class to index SpriteDraw_IDtoClass ($06:DB0C)
-; TODO verify all
+; Class $00 is shared by many sprite IDs in SpriteDraw_IDtoClass, including OCTOROK
 ;===================================================================================================
 SpriteDraw_ClassToChar:
 
-; 0x00 - TODO octorok?
+; 0x00 - shared draw class; OCTOROK is one of the IDs that map here
 |06DA11| db $A0, $A2, $A0, $A2
 |06DA15| db $80, $82, $80, $82
 
@@ -20551,7 +20552,7 @@ GetTileType:
 ;===================================================================================================
 
 pool CheckSlopedTileCollision
-; TODO analyze and better name
+; Slope height for each pixel X ($00-$07). Rows are TILETYPE $10-$13 after subtracting $10.
 .angle
 |06E8DC| db $07, $06, $05, $04, $03, $02, $01, $00
 |06E8E4| db $00, $01, $02, $03, $04, $05, $06, $07
@@ -20600,7 +20601,7 @@ CheckSlopedTileCollision:
 
 |06E91F| LDA.b $06
 |06E921| CMP.b #$02
-|06E923| BCC .flip_comparison ; TODO elaborate
+|06E923| BCC .flip_comparison ; TILETYPE $10/$11 compare X against the slope height
 
 |06E925| LDA.b $04
 |06E927| CMP.w .angle,Y
@@ -21226,7 +21227,7 @@ GetDirectionTowardsPoint:
 |06EB63| RTL
 
 ;===================================================================================================
-; TODO rename I think?
+; Sword/hitbox clash: recoils the sprite and Link, places a tink, and may fall through to damage
 ;===================================================================================================
 ParrySwordAttacks:
 |06EB64| PHB

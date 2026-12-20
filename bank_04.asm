@@ -4578,7 +4578,7 @@ FlashTowerAfterCrystals:
 |04E840| LDA.b #$2E ; SFX2.2E
 |04E842| STA.w $012E
 
-|04E845| JML PaletteBlackAndWhiteSomething
+|04E845| JML SavePalettesAndFillWhite
 
 ;---------------------------------------------------------------------------------------------------
 

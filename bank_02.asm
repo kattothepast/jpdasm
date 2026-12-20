@@ -6432,7 +6432,7 @@ Module19_0C_HoldTriforce:
 |02A05F| DEC.b $C8
 |02A061| BNE .exit
 
-|02A063| JSL PaletteBlackAndWhiteSomething
+|02A063| JSL SavePalettesAndFillWhite
 
 |02A067| INC.b $11
 
@@ -7870,7 +7870,7 @@ Module09_LoadNewMapAndGFX:
 |02AAC5| STZ.w $04C8
 |02AAC8| STZ.w $04C9
 
-|02AACB| JSR SomeTilemapChange
+|02AACB| JSR Overworld_DrawQuadrantsOverlaysAndAdvance
 
 |02AACE| INC.w $0710
 
@@ -9496,7 +9496,7 @@ MirrorWarp_LoadSpritesAndColors:
 
 ; Converts palettes toward black and white, then waits in the bird submodule
 Module09_2B_PaletteThenWaitForBird:
-|02B354| JSL PaletteBlackAndWhiteSomething_Conditional
+|02B354| JSL SavePalettesAndFillWhite_Conditional
 
 ;===================================================================================================
 
@@ -12719,17 +12719,17 @@ LoadUnderworldPalettes:
 |02C3BF| JSL PaletteLoad_UnderworldSet
 
 ;===================================================================================================
-; TODO analyze
+; Copies PALBG / PALAB8 / PALAB7 into CACHE_AB6 / CACHE_AB8 / CACHE_AB7
 ;===================================================================================================
 Overworld_CopyPalettesToCache_WithPrep:
-|02C3C3| LDA.w $0AB6
-|02C3C6| STA.l $7EC20A
+|02C3C3| LDA.w $0AB6 ; PALBG
+|02C3C6| STA.l $7EC20A ; CACHE_AB6
 
-|02C3CA| LDA.w $0AB8
-|02C3CD| STA.l $7EC20B
+|02C3CA| LDA.w $0AB8 ; PALAB8
+|02C3CD| STA.l $7EC20B ; CACHE_AB8
 
-|02C3D1| LDA.w $0AB7
-|02C3D4| STA.l $7EC20C
+|02C3D1| LDA.w $0AB7 ; PALAB7
+|02C3D4| STA.l $7EC20C ; CACHE_AB7
 
 |02C3D8| REP #$20
 
@@ -17820,8 +17820,8 @@ LoadSpecialOverworld:
 
 |02E670| REP #$20
 
-; TODO is this checking for credits?
-|02E672| LDA.b $A0
+; ROOM ($A0) $1010 is redirected to overworld screen $82
+|02E672| LDA.b $A0 ; ROOM
 |02E674| CMP.w #$1010
 |02E677| BNE .not_zora
 
@@ -18845,8 +18845,9 @@ TriggerAndFinishMapLoadStripe_Horizontal:
 |02ED4B| RTS
 
 ;===================================================================================================
-; TODO figure out
-SomeTilemapChange:
+; Same quadrant draw and $0DBE tilemap fill as DrawOverworldQuadrantsAndOverlays,
+; then overlays/bomb doors, then advances SUBMODE ($11)
+Overworld_DrawQuadrantsOverlaysAndAdvance:
 |02ED4C| REP #$30
 
 |02ED4E| JSR Overworld_DecompressAndDrawAllQuadrants

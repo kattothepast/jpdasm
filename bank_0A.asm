@@ -6825,8 +6825,8 @@ WorldMapHDMA_AttractMode:
 |0ABDF5| db $00 ; end
 
 ;===================================================================================================
-; Numbers in comments are the value of $7EF3C7
-; TODO document what's being displayed for each
+; Numbers in comments are MAPICON ($7EF3C7)
+; Position tables hold X/Y for world-map icon sprites; $FF00 marks an unused slot
 ;===================================================================================================
 WorldMapIcon_posx_spr0:
 |0ABDF6| dw $07FF ; 0x00
@@ -8255,8 +8255,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO document params
-; $0D - char
+; $0D is the sprite character. When FRAME ($1A) bit 4 is clear and $0D is crystal char $64,
+; replace $0D with the crystal number and continue; otherwise skip the number
 WorldMap_HandleSpriteBlink:
 |0AC52E| LDA.b $1A
 |0AC530| LSR A

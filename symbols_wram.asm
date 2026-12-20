@@ -980,7 +980,7 @@ JUNK_7E0223     = $7E0223
 UNUSED_7E0224   = $7E0224
 
 ; Forces ancilla priority higher during drawing and checks.
-; TODO also collision related
+; Ancilla tile collision also reads and writes this byte for layer/ledge handling.
 ; LENGTH: 0x0A
 ANC0FPRI        = $7E0280
 ANC1FPRI        = $7E0281
@@ -1095,7 +1095,8 @@ UNUSED_7E02C8   = $7E02C8
 PITANIMX        = $7E02C9
 
 ; Timer that counts up to 0x1F when pushing a wall into falling.
-; TODO unsure of what it accomplishes.
+; LinkState_Pits increments this while COLLIDE ($0302) is set and clamps it at $1F.
+; LinkState_Default and other Link states clear it. No other bank_*.asm readers were found.
 PUSHFALL        = $7E02CA
 
 ; Swim stroke timer?
@@ -1361,8 +1362,8 @@ FLOORVXH        = $7E0313
 ; When near a liftable sprite, this holds its slot +1.
 SPRLIFT         = $7E0314
 
-; TODO
-; Some type of flag set for collision checks
+; Link collision flag. Some push/door paths write 2, then test bit 1 before resetting door props.
+; Vertical obstruction handling copies bit 0 into $48.
 COLFLAG         = $7E0315
 
 ; Flags which axes moving walls should push or something.
@@ -1466,7 +1467,7 @@ SWIMDIR         = $7E0340
 ; High byte unused but written.
 ; bbbb dddd
 ;   d - deep water
-;   b - tile 0B TODO
+;   b - TILETYPE 0B (Collision, unused deep water in overworld)
 ; SEE TILE ACT NOTES
 TACTDEEPW       = $7E0341
 TACTDEEPWH      = $7E0342
@@ -1584,9 +1585,10 @@ HOPVZ2H         = $7E0363
 HOPZ            = $7E0364
 HOPZH           = $7E0365
 
-; Tile act bitfield used by liftables in some weird way?? TODO
+; Tile act bitfield used by liftables.
 ; High byte unused but written.
 ; .... llll
+; Lift checks test bit 0. TileBehavior_Liftable ORs the matched lift mask into this byte.
 ; SEE TILE ACT NOTES
 TACTLIFTC       = $7E0366
 TACTLIFTCH      = $7E0367
@@ -2694,7 +2696,8 @@ WCALCLEFTH      = $7E0671
 UNUSED_7E0672   = $7E0672
 UNUSED_7E0673   = $7E0673
 
-; Moving wall stuff TODO
+; Iris, lamp, and water HDMA window edges. Lamp/iris code writes Link Y minus IRISTOP here;
+; water HDMA writes the water-line window top.
 WCALCSIZEY      = $7E0674
 WCALCSIZEYH     = $7E0675
 WCALCSIZEX      = $7E0676
@@ -2767,8 +2770,8 @@ UNUSED_7E069B   = $7E069B
 OWTRANDIR       = $7E069C
 OWTRANDIRH      = $7E069D
 
-; TODO
-; Something with extra camera scroll values
+; Extra camera/scroll offsets. Overworld camera code writes Y or X into $069E,X
+; and later adds $069E to BG2 vertical scroll. Sprite activation reads the sign of $069E.
 SCROLLHUHY      = $7E069E
 SCROLLHUHX      = $7E069F
 
@@ -2958,8 +2961,9 @@ GFXSTEAL        = $7E0AAA
 ; FREE RAM: 0x01
 UNUSED_7E0AAB   = $7E0AAB
 
-; TODO
-; Palette loading stuff
+; Sprite palette IDs. PALSPR0 is read by PaletteLoad_SpritePal0Left.
+; PALSPR1/PALSPR2 are read by PaletteLoad_SpriteAux1/PaletteLoad_SpriteAux2.
+; Underworld room load writes UnderworldPaletteSets bytes 1-3 into these three IDs.
 PALSPR0         = $7E0AAC
 PALSPR1         = $7E0AAD
 PALSPR2         = $7E0AAE
@@ -2970,7 +2974,7 @@ UNUSED_7E0AAF   = $7E0AAF
 ; Only referenced in an unreachable palette routine.
 PALUNU          = $7E0AB0
 
-; TODO
+; Underworld sprite-environment palette ID, read by PaletteLoad_SpriteEnvironment_Underworld
 PALAB1          = $7E0AB1
 
 ; Used for loading BG3 colors
@@ -2985,7 +2989,8 @@ PALBG           = $7E0AB6
 ; Read in one place but never used
 PALAB7          = $7E0AB7
 
-; TODO
+; Overworld animated BG palette ID, read by PaletteLoad_OWBG3.
+; Also copied to CACHE_AB8 by Overworld_CopyPalettesToCache_WithPrep.
 PALAB8          = $7E0AB8
 
 ; FREE RAM: 0x04
@@ -4793,7 +4798,7 @@ ROOMSTRIPES     = $7E1100
 
 ;---------------------------------------------------------------------------------------------------
 
-; Door types TODO
+; Door type IDs; names are listed under DOORTYPE in values.asm
 DOOR0ATYPE      = $7E1980
 DOOR0ADIRT      = $7E1981
 DOOR1ATYPE      = $7E1982
@@ -5725,8 +5730,8 @@ CACHE_BGACT     = $7EC208
 ; FREE RAM: 0x01
 UNUSED_7EC209   = $7EC209
 
-; TODO update with names
-; Caches variables, but never used
+; Written by Overworld_CopyPalettesToCache_WithPrep from PALBG / PALAB8 / PALAB7
+; No bank_*.asm reader of these cache addresses was found
 CACHE_AB6       = $7EC20A
 CACHE_AB8       = $7EC20B
 CACHE_AB7       = $7EC20C
@@ -5898,7 +5903,8 @@ UNUSED_7EC900   = $7EC900
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO
+; Polyhedral bitmap buffer, $0800 bytes. Cleared by Polyhedral_EmptyBitMapBuffer
+; and DMA'd to VRAM word $5800 by UpdateIRQGFX.
 POLYDRAW        = $7EE800
 
 ;---------------------------------------------------------------------------------------------------

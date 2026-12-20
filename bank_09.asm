@@ -7360,7 +7360,7 @@ NotLiterallyFollowing:
 
 ;===================================================================================================
 
-; TODO WTF IS THIS?
+; Indexed by FOLLOWER ID in $7EF3CC; replaces the current follower ID
 pool Follower_OldMan
 
 .replacement_follower

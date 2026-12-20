@@ -4045,6 +4045,9 @@ CustomUnderworldTileTypes:
 |0FFD22| db $08, $08, $0E, $0E, $0E, $0E, $68, $69
 
 ;===================================================================================================
+; CODE: copies UnderworldTileTypes into TILEATTR ($7EFE00–$7EFF00 and $7EFFC0)
+; The $7EFF40/$7EFF80 window is filled separately by LoadUnderworldTileTypes
+;===================================================================================================
 
 LoadDefaultTileTypes:
 |0FFD2A| REP #$20
@@ -4080,6 +4083,7 @@ LoadDefaultTileTypes:
 
 ;===================================================================================================
 
+; CODE: copies the BGSET2 ($0AA2) custom tile-type set into $7EFF40 and $7EFF80
 LoadUnderworldTileTypes:
 |0FFD65| PHB
 |0FFD66| PHK
@@ -4087,7 +4091,7 @@ LoadUnderworldTileTypes:
 
 |0FFD68| REP #$30
 
-|0FFD6A| LDA.w $0AA2
+|0FFD6A| LDA.w $0AA2 ; BGSET2
 |0FFD6D| AND.w #$00FF
 |0FFD70| ASL A
 |0FFD71| TAX

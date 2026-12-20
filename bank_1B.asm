@@ -18109,7 +18109,7 @@ PaletteLoadMultiple:
 ;---------------------------------------------------------------------------------------------------
 
 .next_palette
-|1BEF56| LDA.w $0AA8 ; get an offset for X start TODO
+|1BEF56| LDA.w $0AA8 ; PALBUFNL
 |1BEF59| CLC
 |1BEF5A| ADC.b $04
 |1BEF5C| TAX

@@ -3864,7 +3864,9 @@ Ganon_Phase1_Warp:
 |1D947D| LDA.b #$05
 
 ;===================================================================================================
-; TODO describe params
+; Incoming A is stored in $00 and later written to $0D80,X.
+; Picks a warp from Ganon_WarpLocation using $0E30,X and RNG bits 0-1,
+; then writes the destination X/Y to $7FFD5C/$7FFD68
 ;===================================================================================================
 Ganon_SelectWarpLocation:
 |1D947F| STA.b $00

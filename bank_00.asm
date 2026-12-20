@@ -15407,7 +15407,8 @@ IrisSpotlight_ResetTable:
 |00F44B| RTL
 
 ;===================================================================================================
-; TODO document routine
+; Divides the incoming A by IRISTOP ($067C), indexes .multiplicand with the quotient,
+; multiplies that byte by IRISTOP, and writes the clamped circle value to $08
 ;===================================================================================================
 pool IrisSpotlight_CalculateCircleValue
 
@@ -15440,7 +15441,7 @@ IrisSpotlight_CalculateCircleValue:
 |00F4CF| STA.w WRDIVH
 |00F4D2| STZ.w WRDIVL
 
-|00F4D5| LDA.w $067C
+|00F4D5| LDA.w $067C ; IRISTOP
 |00F4D8| STA.w WRDIVB
 
 |00F4DB| NOP
@@ -15464,7 +15465,7 @@ IrisSpotlight_CalculateCircleValue:
 |00F4ED| STY.b $0A
 |00F4EF| STY.w WRMPYA
 
-|00F4F2| LDA.w $067C
+|00F4F2| LDA.w $067C ; IRISTOP
 |00F4F5| STA.w WRMPYB
 
 |00F4F8| NOP
@@ -15525,7 +15526,7 @@ IrisSpotlight_CalculateCircleValue:
 |00F53E| RTS
 
 ;===================================================================================================
-; TODO document routine
+; Direction offsets used by OrientVerticalLampCone and OrientHorizontalLampCone
 ;===================================================================================================
 pool OrientVerticalLampCone OrientHorizontalLampCone
 
@@ -15567,10 +15568,10 @@ OrientLampLightCone:
 |00F577| AND.w #$00FF
 |00F57A| STA.b $00
 
-; TODO analyze doorway nonsense
+; If DOORWAY ($6C) is set, pick the lamp cone from door orientation and Link's position
 |00F57C| TAX
 
-|00F57D| LDA.b $6C
+|00F57D| LDA.b $6C ; DOORWAY
 |00F57F| AND.w #$00FF
 |00F582| BEQ .not_in_doorway
 
@@ -15624,8 +15625,7 @@ OrientLampLightCone:
 
 ;===================================================================================================
 
-; TODO analyze this further
-; not complex though
+; Places the vertical lamp window from Link X/Y minus camera, then clamps to .max
 OrientVerticalLampCone:
 |00F5B8| LDA.b $22
 |00F5BA| SEC

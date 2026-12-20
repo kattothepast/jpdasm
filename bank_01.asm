@@ -11658,7 +11658,7 @@ LoadSingleDoorAttribute:
 |01BE77| CMP.w #$0040 ; DOORTYPE 40
 |01BE7A| BCC .normalish_doors
 
-|01BE7C| JMP.w AddDoorwayPropsForWeirdos
+|01BE7C| JMP.w AddDoorwayPropsForDoorType40Plus
 
 .normalish_doors
 |01BE7F| CMP.w #$0018 ; DOORTYPE 18
@@ -11965,19 +11965,20 @@ LoadBlastWallAttribute:
 |01C084| RTS
 
 ;===================================================================================================
-; TODO better name
-AddDoorwayPropsForWeirdos:
-|01C085| CMP.w #$0040 ; DOORTYPE 40
+; Door types >= $40. Types $40 and $46 always take the full long doorway props path.
+; Other types in this range use OPENED ($068C) to choose full props or a short write.
+AddDoorwayPropsForDoorType40Plus:
+|01C085| CMP.w #$0040 ; DOORTYPE 40 - Normal door (lower layer)
 |01C088| BEQ AddFullLongDoorwayProps
 
-|01C08A| CMP.w #$0046 ; DOORTYPE 46
+|01C08A| CMP.w #$0046 ; DOORTYPE 46 - Explicit room door
 |01C08D| BEQ AddFullLongDoorwayProps
 
 |01C08F| TYA
 |01C090| AND.w #$00FF
 |01C093| TAX
 
-|01C094| LDA.w $068C
+|01C094| LDA.w $068C ; OPENED
 |01C097| AND.w BitMasks,X
 |01C09A| BNE AddFullLongDoorwayProps
 

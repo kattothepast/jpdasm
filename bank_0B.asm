@@ -16698,6 +16698,8 @@ NULL_0BFE49:
 |0BFE69| db $FF, $FF, $FF, $FF, $FF, $FF, $FF
 
 ;===================================================================================================
+; CODE: overworld helpers after the Map32 streams and FREE ROM
+;===================================================================================================
 
 Overworld_SetFixedColAndScroll:
 |0BFE70| STZ.b $1D
@@ -16938,28 +16940,29 @@ DragToLastEntrance:
 
 ;===================================================================================================
 
+; Clears post-death Link/ancilla flags, then falls into ResetAncillaAndLink
 ResetSomeThingsAfterDeath:
-|0BFFBF| STZ.w $0345
+|0BFFBF| STZ.w $0345 ; DEEPWATER
 
 ; [WTF] this is changed to your room ID from $09F538
-|0BFFC2| STA.w $005E
+|0BFFC2| STA.w $005E ; SPEED
 
-|0BFFC5| STZ.w $03F3
-|0BFFC8| STZ.w $0322
+|0BFFC5| STZ.w $03F3 ; CONVEYOR
+|0BFFC8| STZ.w $0322 ; MASK0CON
 
-|0BFFCB| STZ.w $02E4
-|0BFFCE| STZ.w $0ABD
-|0BFFD1| STZ.w $036B
-|0BFFD4| STZ.w $0373
+|0BFFCB| STZ.w $02E4 ; CUTSCENE
+|0BFFCE| STZ.w $0ABD ; COLROOM
+|0BFFD1| STZ.w $036B ; DIESPIN
+|0BFFD4| STZ.w $0373 ; HURTME
 
 |0BFFD7| STZ.b $27
 |0BFFD9| STZ.b $28
 |0BFFDB| STZ.b $29
-|0BFFDD| STZ.b $24
+|0BFFDD| STZ.b $24 ; POSZ
 
-|0BFFDF| STZ.w $0351
-|0BFFE2| STZ.w $0316
-|0BFFE5| STZ.w $031F
+|0BFFDF| STZ.w $0351 ; FEETS
+|0BFFE2| STZ.w $0316 ; MVONY
+|0BFFE5| STZ.w $031F ; IFRAMES
 
 |0BFFE8| LDA.b #$00 ; LINKSTATE 00
 |0BFFEA| STA.b $5D

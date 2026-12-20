@@ -21118,21 +21118,21 @@ SomariaPlatform_HandleTile:
 
 .valid_tile
 |1EF87F| JSL JumpTableLocal
-|1EF883| dw SomariaPlatform_HandleDoNothing
-|1EF885| dw SomariaPlatform_HandleDoNothing
-|1EF887| dw SomariaPlatform_HandleRisingSlope
-|1EF889| dw SomariaPlatform_HandleFallingSlope
-|1EF88B| dw SomariaPlatform_HandleFallingSlope
-|1EF88D| dw SomariaPlatform_HandleRisingSlope
-|1EF88F| dw SomariaPlatform_HandleTJunctionDLR
-|1EF891| dw SomariaPlatform_HandleTJunctionULR
-|1EF893| dw SomariaPlatform_HandleTJunctionUDR
-|1EF895| dw SomariaPlatform_HandleTJunctionUDL
-|1EF897| dw SomariaPlatform_Handle4WayJunction
-|1EF899| dw SomariaPlatform_HandleCrossOver
-|1EF89B| dw SomariaPlatform_HandleUnknown
-|1EF89D| dw SomariaPlatform_HandleDoNothing
-|1EF89F| dw SomariaPlatform_HandleStation
+|1EF883| dw SomariaPlatform_HandleDoNothing       ; B0 - Somaria ─
+|1EF885| dw SomariaPlatform_HandleDoNothing       ; B1 - Somaria │
+|1EF887| dw SomariaPlatform_HandleRisingSlope     ; B2 - Somaria ┌
+|1EF889| dw SomariaPlatform_HandleFallingSlope    ; B3 - Somaria └
+|1EF88B| dw SomariaPlatform_HandleFallingSlope    ; B4 - Somaria ┐
+|1EF88D| dw SomariaPlatform_HandleRisingSlope     ; B5 - Somaria ┘
+|1EF88F| dw SomariaPlatform_HandleTJunctionDLR    ; B6 - Somaria 1 way
+|1EF891| dw SomariaPlatform_HandleTJunctionULR    ; B7 - Somaria ┬
+|1EF893| dw SomariaPlatform_HandleTJunctionUDR    ; B8 - Somaria ┴
+|1EF895| dw SomariaPlatform_HandleTJunctionUDL    ; B9 - Somaria ├
+|1EF897| dw SomariaPlatform_Handle4WayJunction    ; BA - Somaria ┤
+|1EF899| dw SomariaPlatform_HandleCrossOver       ; BB - Somaria ┼
+|1EF89B| dw SomariaPlatform_Handle2WayJunction    ; BC - Somaria 2 way
+|1EF89D| dw SomariaPlatform_HandleDoNothing       ; BD - Somaria ┼ crossover
+|1EF89F| dw SomariaPlatform_HandleStation         ; BE - Pipe entrance
 
 ;===================================================================================================
 
@@ -21623,7 +21623,7 @@ SomariaPlatform_HandleCrossOver:
 
 ;===================================================================================================
 
-pool SomariaPlatform_HandleUnknown
+pool SomariaPlatform_Handle2WayJunction
 
 .dpad_press
 |1EFAEF| db $0C, $0C, $03, $03
@@ -21632,11 +21632,12 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
-SomariaPlatform_HandleUnknown:
+; Tile BC (Somaria 2-way): d-pad sets SPR0MISCD ($0DE0) or enables dragging
+SomariaPlatform_Handle2WayJunction:
 |1EFAF3| LDA.b #$01
 |1EFAF5| STA.w $0D80,X
 
-|1EFAF8| LDY.w $0DE0,X
+|1EFAF8| LDY.w $0DE0,X ; SPR0MISCD
 
 |1EFAFB| LDA.b $F0
 |1EFAFD| AND.w .dpad_press,Y

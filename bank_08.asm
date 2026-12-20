@@ -1687,268 +1687,269 @@ Ancilla03:
 |088852| RTS
 
 ;===================================================================================================
-; TODO
-; Tile type ID -> 0, 1, 2, 3, 4 
+; Indexed by TILETYPE from values.asm
+; Class values used by the Class1 collision handler:
+; 0 no collision, 1 collision, 2 slope, 3 collision only if ANC0MISCJ ($03CA,X) is set, 4 high-priority toggle of $0280,X
 ;===================================================================================================
 Ancilla_TileCollisionBehaviorClass1:
 
 .interaction
-|088853| db $00 ; 00
-|088854| db $01 ; 01
-|088855| db $00 ; 02
-|088856| db $03 ; 03
-|088857| db $00 ; 04
-|088858| db $00 ; 05
-|088859| db $00 ; 06
-|08885A| db $00 ; 07
-|08885B| db $00 ; 08
-|08885C| db $00 ; 09
-|08885D| db $03 ; 0A
-|08885E| db $00 ; 0B
-|08885F| db $00 ; 0C
-|088860| db $00 ; 0D
-|088861| db $00 ; 0E
-|088862| db $00 ; 0F
-|088863| db $01 ; 10
-|088864| db $01 ; 11
-|088865| db $01 ; 12
-|088866| db $01 ; 13
-|088867| db $00 ; 14
-|088868| db $00 ; 15
-|088869| db $00 ; 16
-|08886A| db $00 ; 17
-|08886B| db $02 ; 18
-|08886C| db $02 ; 19
-|08886D| db $02 ; 1A
-|08886E| db $02 ; 1B
-|08886F| db $00 ; 1C
-|088870| db $03 ; 1D
-|088871| db $03 ; 1E
-|088872| db $03 ; 1F
-|088873| db $00 ; 20
-|088874| db $00 ; 21
-|088875| db $00 ; 22
-|088876| db $00 ; 23
-|088877| db $00 ; 24
-|088878| db $00 ; 25
-|088879| db $01 ; 26
-|08887A| db $01 ; 27
-|08887B| db $04 ; 28
-|08887C| db $04 ; 29
-|08887D| db $04 ; 2A
-|08887E| db $04 ; 2B
-|08887F| db $04 ; 2C
-|088880| db $04 ; 2D
-|088881| db $04 ; 2E
-|088882| db $04 ; 2F
-|088883| db $01 ; 30
-|088884| db $01 ; 31
-|088885| db $01 ; 32
-|088886| db $01 ; 33
-|088887| db $01 ; 34
-|088888| db $01 ; 35
-|088889| db $01 ; 36
-|08888A| db $01 ; 37
-|08888B| db $00 ; 38
-|08888C| db $00 ; 39
-|08888D| db $00 ; 3A
-|08888E| db $00 ; 3B
-|08888F| db $00 ; 3C
-|088890| db $03 ; 3D
-|088891| db $03 ; 3E
-|088892| db $03 ; 3F
-|088893| db $00 ; 40
-|088894| db $00 ; 41
-|088895| db $00 ; 42
-|088896| db $01 ; 43
-|088897| db $00 ; 44
-|088898| db $00 ; 45
-|088899| db $00 ; 46
-|08889A| db $00 ; 47
-|08889B| db $00 ; 48
-|08889C| db $00 ; 49
-|08889D| db $00 ; 4A
-|08889E| db $00 ; 4B
-|08889F| db $04 ; 4C
-|0888A0| db $04 ; 4D
-|0888A1| db $04 ; 4E
-|0888A2| db $04 ; 4F
-|0888A3| db $00 ; 50
-|0888A4| db $00 ; 51
-|0888A5| db $00 ; 52
-|0888A6| db $00 ; 53
-|0888A7| db $00 ; 54
-|0888A8| db $00 ; 55
-|0888A9| db $00 ; 56
-|0888AA| db $00 ; 57
-|0888AB| db $01 ; 58
-|0888AC| db $01 ; 59
-|0888AD| db $01 ; 5A
-|0888AE| db $01 ; 5B
-|0888AF| db $01 ; 5C
-|0888B0| db $01 ; 5D
-|0888B1| db $00 ; 5E
-|0888B2| db $00 ; 5F
-|0888B3| db $00 ; 60
-|0888B4| db $00 ; 61
-|0888B5| db $00 ; 62
-|0888B6| db $01 ; 63
-|0888B7| db $00 ; 64
-|0888B8| db $00 ; 65
-|0888B9| db $00 ; 66
-|0888BA| db $00 ; 67
-|0888BB| db $00 ; 68
-|0888BC| db $00 ; 69
-|0888BD| db $00 ; 6A
-|0888BE| db $00 ; 6B
-|0888BF| db $01 ; 6C
-|0888C0| db $01 ; 6D
-|0888C1| db $01 ; 6E
-|0888C2| db $01 ; 6F
-|0888C3| db $01 ; 70
-|0888C4| db $01 ; 71
-|0888C5| db $01 ; 72
-|0888C6| db $01 ; 73
-|0888C7| db $01 ; 74
-|0888C8| db $01 ; 75
-|0888C9| db $01 ; 76
-|0888CA| db $01 ; 77
-|0888CB| db $01 ; 78
-|0888CC| db $01 ; 79
-|0888CD| db $01 ; 7A
-|0888CE| db $01 ; 7B
-|0888CF| db $01 ; 7C
-|0888D0| db $01 ; 7D
-|0888D1| db $01 ; 7E
-|0888D2| db $01 ; 7F
-|0888D3| db $00 ; 80
-|0888D4| db $00 ; 81
-|0888D5| db $00 ; 82
-|0888D6| db $00 ; 83
-|0888D7| db $00 ; 84
-|0888D8| db $00 ; 85
-|0888D9| db $00 ; 86
-|0888DA| db $00 ; 87
-|0888DB| db $01 ; 88
-|0888DC| db $01 ; 89
-|0888DD| db $01 ; 8A
-|0888DE| db $01 ; 8B
-|0888DF| db $01 ; 8C
-|0888E0| db $01 ; 8D
-|0888E1| db $00 ; 8E
-|0888E2| db $01 ; 8F
-|0888E3| db $00 ; 90
-|0888E4| db $00 ; 91
-|0888E5| db $00 ; 92
-|0888E6| db $00 ; 93
-|0888E7| db $00 ; 94
-|0888E8| db $00 ; 95
-|0888E9| db $00 ; 96
-|0888EA| db $00 ; 97
-|0888EB| db $00 ; 98
-|0888EC| db $00 ; 99
-|0888ED| db $00 ; 9A
-|0888EE| db $00 ; 9B
-|0888EF| db $00 ; 9C
-|0888F0| db $00 ; 9D
-|0888F1| db $00 ; 9E
-|0888F2| db $00 ; 9F
-|0888F3| db $00 ; A0
-|0888F4| db $00 ; A1
-|0888F5| db $00 ; A2
-|0888F6| db $00 ; A3
-|0888F7| db $00 ; A4
-|0888F8| db $00 ; A5
-|0888F9| db $00 ; A6
-|0888FA| db $00 ; A7
-|0888FB| db $00 ; A8
-|0888FC| db $00 ; A9
-|0888FD| db $00 ; AA
-|0888FE| db $00 ; AB
-|0888FF| db $00 ; AC
-|088900| db $00 ; AD
-|088901| db $00 ; AE
-|088902| db $00 ; AF
-|088903| db $00 ; B0
-|088904| db $00 ; B1
-|088905| db $00 ; B2
-|088906| db $00 ; B3
-|088907| db $00 ; B4
-|088908| db $00 ; B5
-|088909| db $00 ; B6
-|08890A| db $00 ; B7
-|08890B| db $00 ; B8
-|08890C| db $00 ; B9
-|08890D| db $00 ; BA
-|08890E| db $00 ; BB
-|08890F| db $00 ; BC
-|088910| db $00 ; BD
-|088911| db $00 ; BE
-|088912| db $00 ; BF
-|088913| db $01 ; C0
-|088914| db $01 ; C1
-|088915| db $01 ; C2
-|088916| db $01 ; C3
-|088917| db $01 ; C4
-|088918| db $01 ; C5
-|088919| db $01 ; C6
-|08891A| db $01 ; C7
-|08891B| db $01 ; C8
-|08891C| db $01 ; C9
-|08891D| db $01 ; CA
-|08891E| db $01 ; CB
-|08891F| db $01 ; CC
-|088920| db $01 ; CD
-|088921| db $01 ; CE
-|088922| db $01 ; CF
-|088923| db $00 ; D0
-|088924| db $00 ; D1
-|088925| db $00 ; D2
-|088926| db $00 ; D3
-|088927| db $00 ; D4
-|088928| db $00 ; D5
-|088929| db $00 ; D6
-|08892A| db $00 ; D7
-|08892B| db $00 ; D8
-|08892C| db $00 ; D9
-|08892D| db $00 ; DA
-|08892E| db $00 ; DB
-|08892F| db $00 ; DC
-|088930| db $00 ; DD
-|088931| db $00 ; DE
-|088932| db $00 ; DF
-|088933| db $00 ; E0
-|088934| db $00 ; E1
-|088935| db $00 ; E2
-|088936| db $00 ; E3
-|088937| db $00 ; E4
-|088938| db $00 ; E5
-|088939| db $00 ; E6
-|08893A| db $00 ; E7
-|08893B| db $00 ; E8
-|08893C| db $00 ; E9
-|08893D| db $00 ; EA
-|08893E| db $00 ; EB
-|08893F| db $00 ; EC
-|088940| db $00 ; ED
-|088941| db $00 ; EE
-|088942| db $00 ; EF
-|088943| db $01 ; F0
-|088944| db $01 ; F1
-|088945| db $01 ; F2
-|088946| db $01 ; F3
-|088947| db $01 ; F4
-|088948| db $01 ; F5
-|088949| db $01 ; F6
-|08894A| db $01 ; F7
-|08894B| db $01 ; F8
-|08894C| db $01 ; F9
-|08894D| db $01 ; FA
-|08894E| db $01 ; FB
-|08894F| db $01 ; FC
-|088950| db $01 ; FD
-|088951| db $01 ; FE
-|088952| db $01 ; FF
+|088853| db $00 ; 00 - Nothing (standard floor)
+|088854| db $01 ; 01 - Collision
+|088855| db $00 ; 02 - Collision (short)
+|088856| db $03 ; 03 - Collision
+|088857| db $00 ; 04 - Collision (short ledge)
+|088858| db $00 ; 05 - Nothing (unused)
+|088859| db $00 ; 06 - Nothing (unused)
+|08885A| db $00 ; 07 - Nothing (unused)
+|08885B| db $00 ; 08 - Deep water
+|08885C| db $00 ; 09 - Shallow water
+|08885D| db $03 ; 0A - Short water ladder
+|08885E| db $00 ; 0B - Collision (weird, unused deep water in overworld)
+|08885F| db $00 ; 0C - Overlay mask
+|088860| db $00 ; 0D - Spike floor
+|088861| db $00 ; 0E - GT ice
+|088862| db $00 ; 0F - Ice palace ice
+|088863| db $01 ; 10 - Slope ◤
+|088864| db $01 ; 11 - Slope ◥
+|088865| db $01 ; 12 - Slope ◣
+|088866| db $01 ; 13 - Slope ◢
+|088867| db $00 ; 14 - Nothing (unused)
+|088868| db $00 ; 15 - Nothing (unused)
+|088869| db $00 ; 16 - Nothing (unused)
+|08886A| db $00 ; 17 - Nothing (unused)
+|08886B| db $02 ; 18 - Slope ◤
+|08886C| db $02 ; 19 - Slope ◥
+|08886D| db $02 ; 1A - Slope ◣
+|08886E| db $02 ; 1B - Slope ◢
+|08886F| db $00 ; 1C - Layer 2 overlay
+|088870| db $03 ; 1D - North single-layer auto stairs
+|088871| db $03 ; 1E - North layer-swap auto stairs
+|088872| db $03 ; 1F - North layer-swap auto stairs
+|088873| db $00 ; 20 - Pit
+|088874| db $00 ; 21 - Nothing (unused)
+|088875| db $00 ; 22 - Manual stairs
+|088876| db $00 ; 23 - Pot switch
+|088877| db $00 ; 24 - Pressure switch
+|088878| db $00 ; 25 - Nothing (unused but referenced by somaria blocks)
+|088879| db $01 ; 26 - Collision (near stairs?)
+|08887A| db $01 ; 27 - General hookable object
+|08887B| db $04 ; 28 - North ledge
+|08887C| db $04 ; 29 - South ledge
+|08887D| db $04 ; 2A - East ledge
+|08887E| db $04 ; 2B - West ledge
+|08887F| db $04 ; 2C - ◤ ledge
+|088880| db $04 ; 2D - ◣ ledge
+|088881| db $04 ; 2E - ◥ ledge
+|088882| db $04 ; 2F - ◢ ledge
+|088883| db $01 ; 30 - Straight inter-room stairs south/up 0
+|088884| db $01 ; 31 - Straight inter-room stairs south/up 1
+|088885| db $01 ; 32 - Straight inter-room stairs south/up 2
+|088886| db $01 ; 33 - Straight inter-room stairs south/up 3
+|088887| db $01 ; 34 - Straight inter-room stairs north/down 0
+|088888| db $01 ; 35 - Straight inter-room stairs north/down 1
+|088889| db $01 ; 36 - Straight inter-room stairs north/down 2
+|08888A| db $01 ; 37 - Straight inter-room stairs north/down 3
+|08888B| db $00 ; 38 - Straight inter-room stairs north/down edge
+|08888C| db $00 ; 39 - Straight inter-room stairs south/up edge
+|08888D| db $00 ; 3A - Star tile (inactive on load)
+|08888E| db $00 ; 3B - Star tile (active on load)
+|08888F| db $00 ; 3C - Nothing (unused)
+|088890| db $03 ; 3D - South single-layer auto stairs
+|088891| db $03 ; 3E - South layer-swap auto stairs
+|088892| db $03 ; 3F - South layer-swap auto stairs
+|088893| db $00 ; 40 - Thick grass
+|088894| db $00 ; 41 - Nothing (unused)
+|088895| db $00 ; 42 - Gravestone / Tower of Hera ledge shadows
+|088896| db $01 ; 43 - Skull Woods entrance / Hera columns
+|088897| db $00 ; 44 - Spike
+|088898| db $00 ; 45 - Nothing (unused)
+|088899| db $00 ; 46 - Desert Tablet
+|08889A| db $00 ; 47 - Nothing (unused)
+|08889B| db $00 ; 48 - Diggable ground
+|08889C| db $00 ; 49 - Nothing (unused)
+|08889D| db $00 ; 4A - Diggable ground
+|08889E| db $00 ; 4B - Warp tile
+|08889F| db $04 ; 4C - Nothing / Unused square corner on overworld
+|0888A0| db $04 ; 4D - Nothing / Unused square corner on overworld
+|0888A1| db $04 ; 4E - Square corners in EP overworld
+|0888A2| db $04 ; 4F - Square corners in EP overworld
+|0888A3| db $00 ; 50 - Green bush
+|0888A4| db $00 ; 51 - Dark bush
+|0888A5| db $00 ; 52 - Gray rock
+|0888A6| db $00 ; 53 - Black rock
+|0888A7| db $00 ; 54 - Hint tile / Sign
+|0888A8| db $00 ; 55 - Big gray rock
+|0888A9| db $00 ; 56 - Big black rock
+|0888AA| db $00 ; 57 - Bonk rocks
+|0888AB| db $01 ; 58 - Chest 0
+|0888AC| db $01 ; 59 - Chest 1
+|0888AD| db $01 ; 5A - Chest 2
+|0888AE| db $01 ; 5B - Chest 3
+|0888AF| db $01 ; 5C - Chest 4
+|0888B0| db $01 ; 5D - Chest 5
+|0888B1| db $00 ; 5E - Spiral stairs
+|0888B2| db $00 ; 5F - Spiral stairs
+|0888B3| db $00 ; 60 - Rupee tile
+|0888B4| db $00 ; 61 - Nothing (unused)
+|0888B5| db $00 ; 62 - Bombable floor
+|0888B6| db $01 ; 63 - Minigame chest
+|0888B7| db $00 ; 64 - Nothing (unused)
+|0888B8| db $00 ; 65 - Nothing (unused)
+|0888B9| db $00 ; 66 - Crystal peg down
+|0888BA| db $00 ; 67 - Crystal peg up
+|0888BB| db $00 ; 68 - Upwards conveyor
+|0888BC| db $00 ; 69 - Downwards conveyor
+|0888BD| db $00 ; 6A - Leftwards conveyor
+|0888BE| db $00 ; 6B - Rightwards conveyor
+|0888BF| db $01 ; 6C - North vines
+|0888C0| db $01 ; 6D - South vines
+|0888C1| db $01 ; 6E - West vines
+|0888C2| db $01 ; 6F - East vines
+|0888C3| db $01 ; 70 - Pot/Hammer peg/Push block 00
+|0888C4| db $01 ; 71 - Pot/Hammer peg/Push block 01
+|0888C5| db $01 ; 72 - Pot/Hammer peg/Push block 02
+|0888C6| db $01 ; 73 - Pot/Hammer peg/Push block 03
+|0888C7| db $01 ; 74 - Pot/Hammer peg/Push block 04
+|0888C8| db $01 ; 75 - Pot/Hammer peg/Push block 05
+|0888C9| db $01 ; 76 - Pot/Hammer peg/Push block 06
+|0888CA| db $01 ; 77 - Pot/Hammer peg/Push block 07
+|0888CB| db $01 ; 78 - Pot/Hammer peg/Push block 08
+|0888CC| db $01 ; 79 - Pot/Hammer peg/Push block 09
+|0888CD| db $01 ; 7A - Pot/Hammer peg/Push block 0A
+|0888CE| db $01 ; 7B - Pot/Hammer peg/Push block 0B
+|0888CF| db $01 ; 7C - Pot/Hammer peg/Push block 0C
+|0888D0| db $01 ; 7D - Pot/Hammer peg/Push block 0D
+|0888D1| db $01 ; 7E - Pot/Hammer peg/Push block 0E
+|0888D2| db $01 ; 7F - Pot/Hammer peg/Push block 0F
+|0888D3| db $00 ; 80 - North/South door
+|0888D4| db $00 ; 81 - East/West door
+|0888D5| db $00 ; 82 - North/South shutter door
+|0888D6| db $00 ; 83 - East/West shutter door
+|0888D7| db $00 ; 84 - North/South layer 2 door
+|0888D8| db $00 ; 85 - East/West layer 2 door
+|0888D9| db $00 ; 86 - North/South layer 2 shutter door
+|0888DA| db $00 ; 87 - East/West layer 2 shutter door
+|0888DB| db $01 ; 88 - Some type of door (?)
+|0888DC| db $01 ; 89 - East/West transport door
+|0888DD| db $01 ; 8A - Some type of door (?)
+|0888DE| db $01 ; 8B - Some type of door (?)
+|0888DF| db $01 ; 8C - Some type of door (?)
+|0888E0| db $01 ; 8D - Some type of door (?)
+|0888E1| db $00 ; 8E - Entrance door
+|0888E2| db $01 ; 8F - Entrance door
+|0888E3| db $00 ; 90 - Layer toggle shutter door (?)
+|0888E4| db $00 ; 91 - Layer toggle shutter door (?)
+|0888E5| db $00 ; 92 - Layer toggle shutter door (?)
+|0888E6| db $00 ; 93 - Layer toggle shutter door (?)
+|0888E7| db $00 ; 94 - Layer toggle shutter door (?)
+|0888E8| db $00 ; 95 - Layer toggle shutter door (?)
+|0888E9| db $00 ; 96 - Layer toggle shutter door (?)
+|0888EA| db $00 ; 97 - Layer toggle shutter door (?)
+|0888EB| db $00 ; 98 - Layer+Dungeon toggle shutter door (?)
+|0888EC| db $00 ; 99 - Layer+Dungeon toggle shutter door (?)
+|0888ED| db $00 ; 9A - Layer+Dungeon toggle shutter door (?)
+|0888EE| db $00 ; 9B - Layer+Dungeon toggle shutter door (?)
+|0888EF| db $00 ; 9C - Layer+Dungeon toggle shutter door (?)
+|0888F0| db $00 ; 9D - Layer+Dungeon toggle shutter door (?)
+|0888F1| db $00 ; 9E - Layer+Dungeon toggle shutter door (?)
+|0888F2| db $00 ; 9F - Layer+Dungeon toggle shutter door (?)
+|0888F3| db $00 ; A0 - North/South Dungeon swap door
+|0888F4| db $00 ; A1 - Dungeon toggle door (?)
+|0888F5| db $00 ; A2 - Dungeon toggle door (?)
+|0888F6| db $00 ; A3 - Dungeon toggle door (?)
+|0888F7| db $00 ; A4 - Dungeon toggle door (?)
+|0888F8| db $00 ; A5 - Dungeon toggle door (?)
+|0888F9| db $00 ; A6 - Nothing (unused)
+|0888FA| db $00 ; A7 - Nothing (unused)
+|0888FB| db $00 ; A8 - Layer+Dungeon toggle shutter door (?)
+|0888FC| db $00 ; A9 - Layer+Dungeon toggle shutter door (?)
+|0888FD| db $00 ; AA - Layer+Dungeon toggle shutter door (?)
+|0888FE| db $00 ; AB - Layer+Dungeon toggle shutter door (?)
+|0888FF| db $00 ; AC - Layer+Dungeon toggle shutter door (?)
+|088900| db $00 ; AD - Layer+Dungeon toggle shutter door (?)
+|088901| db $00 ; AE - Layer+Dungeon toggle shutter door (?)
+|088902| db $00 ; AF - Layer+Dungeon toggle shutter door (?)
+|088903| db $00 ; B0 - Somaria ─
+|088904| db $00 ; B1 - Somaria │
+|088905| db $00 ; B2 - Somaria ┌
+|088906| db $00 ; B3 - Somaria └
+|088907| db $00 ; B4 - Somaria ┐
+|088908| db $00 ; B5 - Somaria ┘
+|088909| db $00 ; B6 - Somaria ⍰ 1 way
+|08890A| db $00 ; B7 - Somaria ┬
+|08890B| db $00 ; B8 - Somaria ┴
+|08890C| db $00 ; B9 - Somaria ├
+|08890D| db $00 ; BA - Somaria ┤
+|08890E| db $00 ; BB - Somaria ┼
+|08890F| db $00 ; BC - Somaria ⍰ 2 way
+|088910| db $00 ; BD - Somaria ┼ crossover
+|088911| db $00 ; BE - Pipe entrance
+|088912| db $00 ; BF - Nothing (unused)
+|088913| db $01 ; C0 - Torch 00
+|088914| db $01 ; C1 - Torch 01
+|088915| db $01 ; C2 - Torch 02
+|088916| db $01 ; C3 - Torch 03
+|088917| db $01 ; C4 - Torch 04
+|088918| db $01 ; C5 - Torch 05
+|088919| db $01 ; C6 - Torch 06
+|08891A| db $01 ; C7 - Torch 07
+|08891B| db $01 ; C8 - Torch 08
+|08891C| db $01 ; C9 - Torch 09
+|08891D| db $01 ; CA - Torch 0A
+|08891E| db $01 ; CB - Torch 0B
+|08891F| db $01 ; CC - Torch 0C
+|088920| db $01 ; CD - Torch 0D
+|088921| db $01 ; CE - Torch 0E
+|088922| db $01 ; CF - Torch 0F
+|088923| db $00 ; D0 - Nothing (unused)
+|088924| db $00 ; D1 - Nothing (unused)
+|088925| db $00 ; D2 - Nothing (unused)
+|088926| db $00 ; D3 - Nothing (unused)
+|088927| db $00 ; D4 - Nothing (unused)
+|088928| db $00 ; D5 - Nothing (unused)
+|088929| db $00 ; D6 - Nothing (unused)
+|08892A| db $00 ; D7 - Nothing (unused)
+|08892B| db $00 ; D8 - Nothing (unused)
+|08892C| db $00 ; D9 - Nothing (unused)
+|08892D| db $00 ; DA - Nothing (unused)
+|08892E| db $00 ; DB - Nothing (unused)
+|08892F| db $00 ; DC - Nothing (unused)
+|088930| db $00 ; DD - Nothing (unused)
+|088931| db $00 ; DE - Nothing (unused)
+|088932| db $00 ; DF - Nothing (unused)
+|088933| db $00 ; E0 - Nothing (unused)
+|088934| db $00 ; E1 - Nothing (unused)
+|088935| db $00 ; E2 - Nothing (unused)
+|088936| db $00 ; E3 - Nothing (unused)
+|088937| db $00 ; E4 - Nothing (unused)
+|088938| db $00 ; E5 - Nothing (unused)
+|088939| db $00 ; E6 - Nothing (unused)
+|08893A| db $00 ; E7 - Nothing (unused)
+|08893B| db $00 ; E8 - Nothing (unused)
+|08893C| db $00 ; E9 - Nothing (unused)
+|08893D| db $00 ; EA - Nothing (unused)
+|08893E| db $00 ; EB - Nothing (unused)
+|08893F| db $00 ; EC - Nothing (unused)
+|088940| db $00 ; ED - Nothing (unused)
+|088941| db $00 ; EE - Nothing (unused)
+|088942| db $00 ; EF - Nothing (unused)
+|088943| db $01 ; F0 - Door 0 bottom
+|088944| db $01 ; F1 - Door 1 bottom
+|088945| db $01 ; F2 - Door 2 bottom
+|088946| db $01 ; F3 - Door 3 bottom
+|088947| db $01 ; F4 - Door 4 bottom
+|088948| db $01 ; F5 - Door 5 bottom
+|088949| db $01 ; F6 - Door 6 bottom
+|08894A| db $01 ; F7 - Door 7 bottom
+|08894B| db $01 ; F8 - Door 0 top
+|08894C| db $01 ; F9 - Door 1 top
+|08894D| db $01 ; FA - Door 2 top
+|08894E| db $01 ; FB - Door 3 top
+|08894F| db $01 ; FC - Door 4 top
+|088950| db $01 ; FD - Door 5 top
+|088951| db $01 ; FE - Door 6 top
+|088952| db $01 ; FF - Door 7 top
 
 ;---------------------------------------------------------------------------------------------------
 
@@ -2262,267 +2263,269 @@ AlertSprites:
 |088ABE| RTS
 
 ;===================================================================================================
-; TODO
+; Indexed by TILETYPE from values.asm
+; Class values used by the Class2 collision handler:
+; 0 no collision, 2 slope, 3 collision unless ANC0MISCJ ($03CA,X) is set, 4 ledge, other nonzero values collide
 ;===================================================================================================
 Ancilla_TileCollisionBehaviorClass2:
 
 .interaction
-|088ABF| db $00 ; 00
-|088AC0| db $01 ; 01
-|088AC1| db $00 ; 02
-|088AC2| db $00 ; 03
-|088AC3| db $01 ; 04
-|088AC4| db $00 ; 05
-|088AC5| db $00 ; 06
-|088AC6| db $00 ; 07
-|088AC7| db $00 ; 08
-|088AC8| db $00 ; 09
-|088AC9| db $03 ; 0A
-|088ACA| db $00 ; 0B
-|088ACB| db $00 ; 0C
-|088ACC| db $00 ; 0D
-|088ACD| db $00 ; 0E
-|088ACE| db $00 ; 0F
-|088ACF| db $01 ; 10
-|088AD0| db $01 ; 11
-|088AD1| db $01 ; 12
-|088AD2| db $01 ; 13
-|088AD3| db $00 ; 14
-|088AD4| db $00 ; 15
-|088AD5| db $00 ; 16
-|088AD6| db $00 ; 17
-|088AD7| db $02 ; 18
-|088AD8| db $02 ; 19
-|088AD9| db $02 ; 1A
-|088ADA| db $02 ; 1B
-|088ADB| db $00 ; 1C
-|088ADC| db $03 ; 1D
-|088ADD| db $03 ; 1E
-|088ADE| db $03 ; 1F
-|088ADF| db $00 ; 20
-|088AE0| db $00 ; 21
-|088AE1| db $00 ; 22
-|088AE2| db $00 ; 23
-|088AE3| db $00 ; 24
-|088AE4| db $00 ; 25
-|088AE5| db $01 ; 26
-|088AE6| db $01 ; 27
-|088AE7| db $04 ; 28
-|088AE8| db $04 ; 29
-|088AE9| db $04 ; 2A
-|088AEA| db $04 ; 2B
-|088AEB| db $04 ; 2C
-|088AEC| db $04 ; 2D
-|088AED| db $04 ; 2E
-|088AEE| db $04 ; 2F
-|088AEF| db $01 ; 30
-|088AF0| db $01 ; 31
-|088AF1| db $01 ; 32
-|088AF2| db $01 ; 33
-|088AF3| db $01 ; 34
-|088AF4| db $01 ; 35
-|088AF5| db $01 ; 36
-|088AF6| db $01 ; 37
-|088AF7| db $00 ; 38
-|088AF8| db $00 ; 39
-|088AF9| db $00 ; 3A
-|088AFA| db $00 ; 3B
-|088AFB| db $00 ; 3C
-|088AFC| db $03 ; 3D
-|088AFD| db $03 ; 3E
-|088AFE| db $03 ; 3F
-|088AFF| db $00 ; 40
-|088B00| db $00 ; 41
-|088B01| db $00 ; 42
-|088B02| db $01 ; 43
-|088B03| db $00 ; 44
-|088B04| db $00 ; 45
-|088B05| db $00 ; 46
-|088B06| db $00 ; 47
-|088B07| db $00 ; 48
-|088B08| db $00 ; 49
-|088B09| db $00 ; 4A
-|088B0A| db $00 ; 4B
-|088B0B| db $04 ; 4C
-|088B0C| db $04 ; 4D
-|088B0D| db $04 ; 4E
-|088B0E| db $04 ; 4F
-|088B0F| db $00 ; 50
-|088B10| db $00 ; 51
-|088B11| db $00 ; 52
-|088B12| db $00 ; 53
-|088B13| db $00 ; 54
-|088B14| db $00 ; 55
-|088B15| db $00 ; 56
-|088B16| db $00 ; 57
-|088B17| db $00 ; 58
-|088B18| db $00 ; 59
-|088B19| db $00 ; 5A
-|088B1A| db $00 ; 5B
-|088B1B| db $00 ; 5C
-|088B1C| db $00 ; 5D
-|088B1D| db $00 ; 5E
-|088B1E| db $00 ; 5F
-|088B1F| db $00 ; 60
-|088B20| db $00 ; 61
-|088B21| db $00 ; 62
-|088B22| db $00 ; 63
-|088B23| db $00 ; 64
-|088B24| db $00 ; 65
-|088B25| db $00 ; 66
-|088B26| db $00 ; 67
-|088B27| db $00 ; 68
-|088B28| db $00 ; 69
-|088B29| db $00 ; 6A
-|088B2A| db $00 ; 6B
-|088B2B| db $01 ; 6C
-|088B2C| db $01 ; 6D
-|088B2D| db $01 ; 6E
-|088B2E| db $01 ; 6F
-|088B2F| db $00 ; 70
-|088B30| db $00 ; 71
-|088B31| db $00 ; 72
-|088B32| db $00 ; 73
-|088B33| db $00 ; 74
-|088B34| db $00 ; 75
-|088B35| db $00 ; 76
-|088B36| db $00 ; 77
-|088B37| db $00 ; 78
-|088B38| db $00 ; 79
-|088B39| db $00 ; 7A
-|088B3A| db $00 ; 7B
-|088B3B| db $00 ; 7C
-|088B3C| db $00 ; 7D
-|088B3D| db $00 ; 7E
-|088B3E| db $00 ; 7F
-|088B3F| db $01 ; 80
-|088B40| db $01 ; 81
-|088B41| db $01 ; 82
-|088B42| db $01 ; 83
-|088B43| db $01 ; 84
-|088B44| db $01 ; 85
-|088B45| db $01 ; 86
-|088B46| db $01 ; 87
-|088B47| db $01 ; 88
-|088B48| db $01 ; 89
-|088B49| db $01 ; 8A
-|088B4A| db $01 ; 8B
-|088B4B| db $01 ; 8C
-|088B4C| db $01 ; 8D
-|088B4D| db $00 ; 8E
-|088B4E| db $01 ; 8F
-|088B4F| db $01 ; 90
-|088B50| db $01 ; 91
-|088B51| db $01 ; 92
-|088B52| db $01 ; 93
-|088B53| db $01 ; 94
-|088B54| db $01 ; 95
-|088B55| db $01 ; 96
-|088B56| db $01 ; 97
-|088B57| db $01 ; 98
-|088B58| db $01 ; 99
-|088B59| db $01 ; 9A
-|088B5A| db $01 ; 9B
-|088B5B| db $01 ; 9C
-|088B5C| db $01 ; 9D
-|088B5D| db $01 ; 9E
-|088B5E| db $01 ; 9F
-|088B5F| db $01 ; A0
-|088B60| db $01 ; A1
-|088B61| db $01 ; A2
-|088B62| db $01 ; A3
-|088B63| db $01 ; A4
-|088B64| db $01 ; A5
-|088B65| db $01 ; A6
-|088B66| db $01 ; A7
-|088B67| db $01 ; A8
-|088B68| db $01 ; A9
-|088B69| db $01 ; AA
-|088B6A| db $01 ; AB
-|088B6B| db $01 ; AC
-|088B6C| db $01 ; AD
-|088B6D| db $01 ; AE
-|088B6E| db $01 ; AF
-|088B6F| db $00 ; B0
-|088B70| db $00 ; B1
-|088B71| db $00 ; B2
-|088B72| db $00 ; B3
-|088B73| db $00 ; B4
-|088B74| db $00 ; B5
-|088B75| db $00 ; B6
-|088B76| db $00 ; B7
-|088B77| db $00 ; B8
-|088B78| db $00 ; B9
-|088B79| db $00 ; BA
-|088B7A| db $00 ; BB
-|088B7B| db $00 ; BC
-|088B7C| db $00 ; BD
-|088B7D| db $00 ; BE
-|088B7E| db $00 ; BF
-|088B7F| db $00 ; C0
-|088B80| db $00 ; C1
-|088B81| db $00 ; C2
-|088B82| db $00 ; C3
-|088B83| db $00 ; C4
-|088B84| db $00 ; C5
-|088B85| db $00 ; C6
-|088B86| db $00 ; C7
-|088B87| db $00 ; C8
-|088B88| db $00 ; C9
-|088B89| db $00 ; CA
-|088B8A| db $00 ; CB
-|088B8B| db $00 ; CC
-|088B8C| db $00 ; CD
-|088B8D| db $00 ; CE
-|088B8E| db $00 ; CF
-|088B8F| db $00 ; D0
-|088B90| db $00 ; D1
-|088B91| db $00 ; D2
-|088B92| db $00 ; D3
-|088B93| db $00 ; D4
-|088B94| db $00 ; D5
-|088B95| db $00 ; D6
-|088B96| db $00 ; D7
-|088B97| db $00 ; D8
-|088B98| db $00 ; D9
-|088B99| db $00 ; DA
-|088B9A| db $00 ; DB
-|088B9B| db $00 ; DC
-|088B9C| db $00 ; DD
-|088B9D| db $00 ; DE
-|088B9E| db $00 ; DF
-|088B9F| db $00 ; E0
-|088BA0| db $00 ; E1
-|088BA1| db $00 ; E2
-|088BA2| db $00 ; E3
-|088BA3| db $00 ; E4
-|088BA4| db $00 ; E5
-|088BA5| db $00 ; E6
-|088BA6| db $00 ; E7
-|088BA7| db $00 ; E8
-|088BA8| db $00 ; E9
-|088BA9| db $00 ; EA
-|088BAA| db $00 ; EB
-|088BAB| db $00 ; EC
-|088BAC| db $00 ; ED
-|088BAD| db $00 ; EE
-|088BAE| db $00 ; EF
-|088BAF| db $01 ; F0
-|088BB0| db $01 ; F1
-|088BB1| db $01 ; F2
-|088BB2| db $01 ; F3
-|088BB3| db $01 ; F4
-|088BB4| db $01 ; F5
-|088BB5| db $01 ; F6
-|088BB6| db $01 ; F7
-|088BB7| db $01 ; F8
-|088BB8| db $01 ; F9
-|088BB9| db $01 ; FA
-|088BBA| db $01 ; FB
-|088BBB| db $01 ; FC
-|088BBC| db $01 ; FD
-|088BBD| db $01 ; FE
-|088BBE| db $01 ; FF
+|088ABF| db $00 ; 00 - Nothing (standard floor)
+|088AC0| db $01 ; 01 - Collision
+|088AC1| db $00 ; 02 - Collision (short)
+|088AC2| db $00 ; 03 - Collision
+|088AC3| db $01 ; 04 - Collision (short ledge)
+|088AC4| db $00 ; 05 - Nothing (unused)
+|088AC5| db $00 ; 06 - Nothing (unused)
+|088AC6| db $00 ; 07 - Nothing (unused)
+|088AC7| db $00 ; 08 - Deep water
+|088AC8| db $00 ; 09 - Shallow water
+|088AC9| db $03 ; 0A - Short water ladder
+|088ACA| db $00 ; 0B - Collision (weird, unused deep water in overworld)
+|088ACB| db $00 ; 0C - Overlay mask
+|088ACC| db $00 ; 0D - Spike floor
+|088ACD| db $00 ; 0E - GT ice
+|088ACE| db $00 ; 0F - Ice palace ice
+|088ACF| db $01 ; 10 - Slope ◤
+|088AD0| db $01 ; 11 - Slope ◥
+|088AD1| db $01 ; 12 - Slope ◣
+|088AD2| db $01 ; 13 - Slope ◢
+|088AD3| db $00 ; 14 - Nothing (unused)
+|088AD4| db $00 ; 15 - Nothing (unused)
+|088AD5| db $00 ; 16 - Nothing (unused)
+|088AD6| db $00 ; 17 - Nothing (unused)
+|088AD7| db $02 ; 18 - Slope ◤
+|088AD8| db $02 ; 19 - Slope ◥
+|088AD9| db $02 ; 1A - Slope ◣
+|088ADA| db $02 ; 1B - Slope ◢
+|088ADB| db $00 ; 1C - Layer 2 overlay
+|088ADC| db $03 ; 1D - North single-layer auto stairs
+|088ADD| db $03 ; 1E - North layer-swap auto stairs
+|088ADE| db $03 ; 1F - North layer-swap auto stairs
+|088ADF| db $00 ; 20 - Pit
+|088AE0| db $00 ; 21 - Nothing (unused)
+|088AE1| db $00 ; 22 - Manual stairs
+|088AE2| db $00 ; 23 - Pot switch
+|088AE3| db $00 ; 24 - Pressure switch
+|088AE4| db $00 ; 25 - Nothing (unused but referenced by somaria blocks)
+|088AE5| db $01 ; 26 - Collision (near stairs?)
+|088AE6| db $01 ; 27 - General hookable object
+|088AE7| db $04 ; 28 - North ledge
+|088AE8| db $04 ; 29 - South ledge
+|088AE9| db $04 ; 2A - East ledge
+|088AEA| db $04 ; 2B - West ledge
+|088AEB| db $04 ; 2C - ◤ ledge
+|088AEC| db $04 ; 2D - ◣ ledge
+|088AED| db $04 ; 2E - ◥ ledge
+|088AEE| db $04 ; 2F - ◢ ledge
+|088AEF| db $01 ; 30 - Straight inter-room stairs south/up 0
+|088AF0| db $01 ; 31 - Straight inter-room stairs south/up 1
+|088AF1| db $01 ; 32 - Straight inter-room stairs south/up 2
+|088AF2| db $01 ; 33 - Straight inter-room stairs south/up 3
+|088AF3| db $01 ; 34 - Straight inter-room stairs north/down 0
+|088AF4| db $01 ; 35 - Straight inter-room stairs north/down 1
+|088AF5| db $01 ; 36 - Straight inter-room stairs north/down 2
+|088AF6| db $01 ; 37 - Straight inter-room stairs north/down 3
+|088AF7| db $00 ; 38 - Straight inter-room stairs north/down edge
+|088AF8| db $00 ; 39 - Straight inter-room stairs south/up edge
+|088AF9| db $00 ; 3A - Star tile (inactive on load)
+|088AFA| db $00 ; 3B - Star tile (active on load)
+|088AFB| db $00 ; 3C - Nothing (unused)
+|088AFC| db $03 ; 3D - South single-layer auto stairs
+|088AFD| db $03 ; 3E - South layer-swap auto stairs
+|088AFE| db $03 ; 3F - South layer-swap auto stairs
+|088AFF| db $00 ; 40 - Thick grass
+|088B00| db $00 ; 41 - Nothing (unused)
+|088B01| db $00 ; 42 - Gravestone / Tower of Hera ledge shadows
+|088B02| db $01 ; 43 - Skull Woods entrance / Hera columns
+|088B03| db $00 ; 44 - Spike
+|088B04| db $00 ; 45 - Nothing (unused)
+|088B05| db $00 ; 46 - Desert Tablet
+|088B06| db $00 ; 47 - Nothing (unused)
+|088B07| db $00 ; 48 - Diggable ground
+|088B08| db $00 ; 49 - Nothing (unused)
+|088B09| db $00 ; 4A - Diggable ground
+|088B0A| db $00 ; 4B - Warp tile
+|088B0B| db $04 ; 4C - Nothing / Unused square corner on overworld
+|088B0C| db $04 ; 4D - Nothing / Unused square corner on overworld
+|088B0D| db $04 ; 4E - Square corners in EP overworld
+|088B0E| db $04 ; 4F - Square corners in EP overworld
+|088B0F| db $00 ; 50 - Green bush
+|088B10| db $00 ; 51 - Dark bush
+|088B11| db $00 ; 52 - Gray rock
+|088B12| db $00 ; 53 - Black rock
+|088B13| db $00 ; 54 - Hint tile / Sign
+|088B14| db $00 ; 55 - Big gray rock
+|088B15| db $00 ; 56 - Big black rock
+|088B16| db $00 ; 57 - Bonk rocks
+|088B17| db $00 ; 58 - Chest 0
+|088B18| db $00 ; 59 - Chest 1
+|088B19| db $00 ; 5A - Chest 2
+|088B1A| db $00 ; 5B - Chest 3
+|088B1B| db $00 ; 5C - Chest 4
+|088B1C| db $00 ; 5D - Chest 5
+|088B1D| db $00 ; 5E - Spiral stairs
+|088B1E| db $00 ; 5F - Spiral stairs
+|088B1F| db $00 ; 60 - Rupee tile
+|088B20| db $00 ; 61 - Nothing (unused)
+|088B21| db $00 ; 62 - Bombable floor
+|088B22| db $00 ; 63 - Minigame chest
+|088B23| db $00 ; 64 - Nothing (unused)
+|088B24| db $00 ; 65 - Nothing (unused)
+|088B25| db $00 ; 66 - Crystal peg down
+|088B26| db $00 ; 67 - Crystal peg up
+|088B27| db $00 ; 68 - Upwards conveyor
+|088B28| db $00 ; 69 - Downwards conveyor
+|088B29| db $00 ; 6A - Leftwards conveyor
+|088B2A| db $00 ; 6B - Rightwards conveyor
+|088B2B| db $01 ; 6C - North vines
+|088B2C| db $01 ; 6D - South vines
+|088B2D| db $01 ; 6E - West vines
+|088B2E| db $01 ; 6F - East vines
+|088B2F| db $00 ; 70 - Pot/Hammer peg/Push block 00
+|088B30| db $00 ; 71 - Pot/Hammer peg/Push block 01
+|088B31| db $00 ; 72 - Pot/Hammer peg/Push block 02
+|088B32| db $00 ; 73 - Pot/Hammer peg/Push block 03
+|088B33| db $00 ; 74 - Pot/Hammer peg/Push block 04
+|088B34| db $00 ; 75 - Pot/Hammer peg/Push block 05
+|088B35| db $00 ; 76 - Pot/Hammer peg/Push block 06
+|088B36| db $00 ; 77 - Pot/Hammer peg/Push block 07
+|088B37| db $00 ; 78 - Pot/Hammer peg/Push block 08
+|088B38| db $00 ; 79 - Pot/Hammer peg/Push block 09
+|088B39| db $00 ; 7A - Pot/Hammer peg/Push block 0A
+|088B3A| db $00 ; 7B - Pot/Hammer peg/Push block 0B
+|088B3B| db $00 ; 7C - Pot/Hammer peg/Push block 0C
+|088B3C| db $00 ; 7D - Pot/Hammer peg/Push block 0D
+|088B3D| db $00 ; 7E - Pot/Hammer peg/Push block 0E
+|088B3E| db $00 ; 7F - Pot/Hammer peg/Push block 0F
+|088B3F| db $01 ; 80 - North/South door
+|088B40| db $01 ; 81 - East/West door
+|088B41| db $01 ; 82 - North/South shutter door
+|088B42| db $01 ; 83 - East/West shutter door
+|088B43| db $01 ; 84 - North/South layer 2 door
+|088B44| db $01 ; 85 - East/West layer 2 door
+|088B45| db $01 ; 86 - North/South layer 2 shutter door
+|088B46| db $01 ; 87 - East/West layer 2 shutter door
+|088B47| db $01 ; 88 - Some type of door (?)
+|088B48| db $01 ; 89 - East/West transport door
+|088B49| db $01 ; 8A - Some type of door (?)
+|088B4A| db $01 ; 8B - Some type of door (?)
+|088B4B| db $01 ; 8C - Some type of door (?)
+|088B4C| db $01 ; 8D - Some type of door (?)
+|088B4D| db $00 ; 8E - Entrance door
+|088B4E| db $01 ; 8F - Entrance door
+|088B4F| db $01 ; 90 - Layer toggle shutter door (?)
+|088B50| db $01 ; 91 - Layer toggle shutter door (?)
+|088B51| db $01 ; 92 - Layer toggle shutter door (?)
+|088B52| db $01 ; 93 - Layer toggle shutter door (?)
+|088B53| db $01 ; 94 - Layer toggle shutter door (?)
+|088B54| db $01 ; 95 - Layer toggle shutter door (?)
+|088B55| db $01 ; 96 - Layer toggle shutter door (?)
+|088B56| db $01 ; 97 - Layer toggle shutter door (?)
+|088B57| db $01 ; 98 - Layer+Dungeon toggle shutter door (?)
+|088B58| db $01 ; 99 - Layer+Dungeon toggle shutter door (?)
+|088B59| db $01 ; 9A - Layer+Dungeon toggle shutter door (?)
+|088B5A| db $01 ; 9B - Layer+Dungeon toggle shutter door (?)
+|088B5B| db $01 ; 9C - Layer+Dungeon toggle shutter door (?)
+|088B5C| db $01 ; 9D - Layer+Dungeon toggle shutter door (?)
+|088B5D| db $01 ; 9E - Layer+Dungeon toggle shutter door (?)
+|088B5E| db $01 ; 9F - Layer+Dungeon toggle shutter door (?)
+|088B5F| db $01 ; A0 - North/South Dungeon swap door
+|088B60| db $01 ; A1 - Dungeon toggle door (?)
+|088B61| db $01 ; A2 - Dungeon toggle door (?)
+|088B62| db $01 ; A3 - Dungeon toggle door (?)
+|088B63| db $01 ; A4 - Dungeon toggle door (?)
+|088B64| db $01 ; A5 - Dungeon toggle door (?)
+|088B65| db $01 ; A6 - Nothing (unused)
+|088B66| db $01 ; A7 - Nothing (unused)
+|088B67| db $01 ; A8 - Layer+Dungeon toggle shutter door (?)
+|088B68| db $01 ; A9 - Layer+Dungeon toggle shutter door (?)
+|088B69| db $01 ; AA - Layer+Dungeon toggle shutter door (?)
+|088B6A| db $01 ; AB - Layer+Dungeon toggle shutter door (?)
+|088B6B| db $01 ; AC - Layer+Dungeon toggle shutter door (?)
+|088B6C| db $01 ; AD - Layer+Dungeon toggle shutter door (?)
+|088B6D| db $01 ; AE - Layer+Dungeon toggle shutter door (?)
+|088B6E| db $01 ; AF - Layer+Dungeon toggle shutter door (?)
+|088B6F| db $00 ; B0 - Somaria ─
+|088B70| db $00 ; B1 - Somaria │
+|088B71| db $00 ; B2 - Somaria ┌
+|088B72| db $00 ; B3 - Somaria └
+|088B73| db $00 ; B4 - Somaria ┐
+|088B74| db $00 ; B5 - Somaria ┘
+|088B75| db $00 ; B6 - Somaria ⍰ 1 way
+|088B76| db $00 ; B7 - Somaria ┬
+|088B77| db $00 ; B8 - Somaria ┴
+|088B78| db $00 ; B9 - Somaria ├
+|088B79| db $00 ; BA - Somaria ┤
+|088B7A| db $00 ; BB - Somaria ┼
+|088B7B| db $00 ; BC - Somaria ⍰ 2 way
+|088B7C| db $00 ; BD - Somaria ┼ crossover
+|088B7D| db $00 ; BE - Pipe entrance
+|088B7E| db $00 ; BF - Nothing (unused)
+|088B7F| db $00 ; C0 - Torch 00
+|088B80| db $00 ; C1 - Torch 01
+|088B81| db $00 ; C2 - Torch 02
+|088B82| db $00 ; C3 - Torch 03
+|088B83| db $00 ; C4 - Torch 04
+|088B84| db $00 ; C5 - Torch 05
+|088B85| db $00 ; C6 - Torch 06
+|088B86| db $00 ; C7 - Torch 07
+|088B87| db $00 ; C8 - Torch 08
+|088B88| db $00 ; C9 - Torch 09
+|088B89| db $00 ; CA - Torch 0A
+|088B8A| db $00 ; CB - Torch 0B
+|088B8B| db $00 ; CC - Torch 0C
+|088B8C| db $00 ; CD - Torch 0D
+|088B8D| db $00 ; CE - Torch 0E
+|088B8E| db $00 ; CF - Torch 0F
+|088B8F| db $00 ; D0 - Nothing (unused)
+|088B90| db $00 ; D1 - Nothing (unused)
+|088B91| db $00 ; D2 - Nothing (unused)
+|088B92| db $00 ; D3 - Nothing (unused)
+|088B93| db $00 ; D4 - Nothing (unused)
+|088B94| db $00 ; D5 - Nothing (unused)
+|088B95| db $00 ; D6 - Nothing (unused)
+|088B96| db $00 ; D7 - Nothing (unused)
+|088B97| db $00 ; D8 - Nothing (unused)
+|088B98| db $00 ; D9 - Nothing (unused)
+|088B99| db $00 ; DA - Nothing (unused)
+|088B9A| db $00 ; DB - Nothing (unused)
+|088B9B| db $00 ; DC - Nothing (unused)
+|088B9C| db $00 ; DD - Nothing (unused)
+|088B9D| db $00 ; DE - Nothing (unused)
+|088B9E| db $00 ; DF - Nothing (unused)
+|088B9F| db $00 ; E0 - Nothing (unused)
+|088BA0| db $00 ; E1 - Nothing (unused)
+|088BA1| db $00 ; E2 - Nothing (unused)
+|088BA2| db $00 ; E3 - Nothing (unused)
+|088BA3| db $00 ; E4 - Nothing (unused)
+|088BA4| db $00 ; E5 - Nothing (unused)
+|088BA5| db $00 ; E6 - Nothing (unused)
+|088BA6| db $00 ; E7 - Nothing (unused)
+|088BA7| db $00 ; E8 - Nothing (unused)
+|088BA8| db $00 ; E9 - Nothing (unused)
+|088BA9| db $00 ; EA - Nothing (unused)
+|088BAA| db $00 ; EB - Nothing (unused)
+|088BAB| db $00 ; EC - Nothing (unused)
+|088BAC| db $00 ; ED - Nothing (unused)
+|088BAD| db $00 ; EE - Nothing (unused)
+|088BAE| db $00 ; EF - Nothing (unused)
+|088BAF| db $01 ; F0 - Door 0 bottom
+|088BB0| db $01 ; F1 - Door 1 bottom
+|088BB1| db $01 ; F2 - Door 2 bottom
+|088BB2| db $01 ; F3 - Door 3 bottom
+|088BB3| db $01 ; F4 - Door 4 bottom
+|088BB4| db $01 ; F5 - Door 5 bottom
+|088BB5| db $01 ; F6 - Door 6 bottom
+|088BB6| db $01 ; F7 - Door 7 bottom
+|088BB7| db $01 ; F8 - Door 0 top
+|088BB8| db $01 ; F9 - Door 1 top
+|088BB9| db $01 ; FA - Door 2 top
+|088BBA| db $01 ; FB - Door 3 top
+|088BBB| db $01 ; FC - Door 4 top
+|088BBC| db $01 ; FD - Door 5 top
+|088BBD| db $01 ; FE - Door 6 top
+|088BBE| db $01 ; FF - Door 7 top
 
 ;---------------------------------------------------------------------------------------------------
 
@@ -11161,17 +11164,17 @@ QuakeSpell_FinishingTouches:
 |08B71A| RTS
 
 ;===================================================================================================
-; TODO analyze RAM
+; Copies ANC_7F581E into BG1SHAKEV ($011C), then stores the negated value back
 ;===================================================================================================
 QuakeSpell_ShakeScreen:
 |08B71B| REP #$20
 
-|08B71D| LDA.l $7F581E
-|08B721| STA.w $011C
+|08B71D| LDA.l $7F581E ; ANC_7F581E
+|08B721| STA.w $011C ; BG1SHAKEV
 
 |08B724| EOR.w #$FFFF
 |08B727| INC A
-|08B728| STA.l $7F581E
+|08B728| STA.l $7F581E ; ANC_7F581E
 
 |08B72C| SEP #$20
 
@@ -24477,7 +24480,8 @@ Hookshot_CheckForTileAllowanceUnderworld:
 |08FAEE| RTS
 
 ;===================================================================================================
-; TODO analyze
+; Incoming A indexes the Y/X multipliers and sign bytes; $08 scales both products.
+; Callers copy ANC_7F5808 into $08 before the call. Stores the signed Y/X results in $00 and $04
 ;===================================================================================================
 Ancilla_GetRadialProjection:
 |08FAEF| PHX
