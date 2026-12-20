@@ -2,6 +2,7 @@ org $1F8000
 
 ;===================================================================================================
 
+; Data. 320 three-byte dl pointers. With 16-bit A, the cited loads read the words at +1,X and +0,X and store them to $B8 and $B7. Both cited sites take X from $0110, and the first site's comment says that index holds roomID*3.
 ; The source line is |018745| LDA.l RoomData_ObjectDataPointers+1,X.
 ; The source line is |01874B| LDA.l RoomData_ObjectDataPointers+0,X.
 ; The source line is |01883E| LDA.l RoomData_ObjectDataPointers+1,X.
@@ -330,6 +331,7 @@ RoomData_ObjectDataPointers:
 
 ;===================================================================================================
 
+; Data. 320 three-byte dl pointers. With 16-bit A, the cited loads read the words at +1,X and +0,X and store them to $B8 and $B7. One consumer sets X from $A0 times 3. The other consumer sets X from the room id in X times 3. Each cited consumer then reads words through [$B7] until $FFFF.
 ; The source line is |01B6C5| LDA.l RoomData_DoorDataPointers+1,X.
 ; The source line is |01B6CB| LDA.l RoomData_DoorDataPointers+0,X.
 ; The source line is |01B7F7| LDA.l RoomData_DoorDataPointers+1,X.
@@ -658,6 +660,7 @@ RoomData_DoorDataPointers:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $00, $00. Layer 1 has no object record. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entries are |1F800F| dl RoomDataTiles_Empty, |1F802D| dl RoomDataTiles_Empty, |1F806F| dl RoomDataTiles_Empty, |1F8087| dl RoomDataTiles_Empty, |1F80D5| dl RoomDataTiles_Empty, |1F80D8| dl RoomDataTiles_Empty, |1F813B| dl RoomDataTiles_Empty, |1F814D| dl RoomDataTiles_Empty, |1F8168| dl RoomDataTiles_Empty, |1F816B| dl RoomDataTiles_Empty, |1F816E| dl RoomDataTiles_Empty, |1F8192| dl RoomDataTiles_Empty, |1F8198| dl RoomDataTiles_Empty, |1F819E| dl RoomDataTiles_Empty, |1F81AD| dl RoomDataTiles_Empty, |1F81BC| dl RoomDataTiles_Empty, |1F81CE| dl RoomDataTiles_Empty, |1F8207| dl RoomDataTiles_Empty, |1F8237| dl RoomDataTiles_Empty, |1F825E| dl RoomDataTiles_Empty, |1F8267| dl RoomDataTiles_Empty, |1F826D| dl RoomDataTiles_Empty, |1F8279| dl RoomDataTiles_Empty, |1F827C| dl RoomDataTiles_Empty, |1F8285| dl RoomDataTiles_Empty, |1F8297| dl RoomDataTiles_Empty, |1F82BB| dl RoomDataTiles_Empty, |1F82C4| dl RoomDataTiles_Empty, |1F82E2| dl RoomDataTiles_Empty, |1F82E5| dl RoomDataTiles_Empty, |1F82F4| dl RoomDataTiles_Empty, |1F8384| dl RoomDataTiles_Empty, |1F8387| dl RoomDataTiles_Empty, |1F838A| dl RoomDataTiles_Empty, |1F838D| dl RoomDataTiles_Empty, |1F83B4| dl RoomDataTiles_Empty, |1F83B7| dl RoomDataTiles_Empty, |1F83BA| dl RoomDataTiles_Empty, and |1F83BD| dl RoomDataTiles_Empty.
 RoomDataTiles_Empty:
 |1F8780| db $00, $00 ; Floors and Layout
@@ -667,6 +670,7 @@ RoomDataTiles_Empty:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entries are |1F83CF| dl RoomDataDoors_Empty, |1F83ED| dl RoomDataDoors_Empty, |1F842F| dl RoomDataDoors_Empty, |1F8447| dl RoomDataDoors_Empty, |1F8495| dl RoomDataDoors_Empty, |1F8498| dl RoomDataDoors_Empty, |1F84FB| dl RoomDataDoors_Empty, |1F850D| dl RoomDataDoors_Empty, |1F8528| dl RoomDataDoors_Empty, |1F852B| dl RoomDataDoors_Empty, |1F852E| dl RoomDataDoors_Empty, |1F8552| dl RoomDataDoors_Empty, |1F8558| dl RoomDataDoors_Empty, |1F855E| dl RoomDataDoors_Empty, |1F856D| dl RoomDataDoors_Empty, |1F857C| dl RoomDataDoors_Empty, |1F858E| dl RoomDataDoors_Empty, |1F85C7| dl RoomDataDoors_Empty, |1F85F7| dl RoomDataDoors_Empty, |1F861E| dl RoomDataDoors_Empty, |1F8627| dl RoomDataDoors_Empty, |1F862D| dl RoomDataDoors_Empty, |1F8639| dl RoomDataDoors_Empty, |1F863C| dl RoomDataDoors_Empty, |1F8645| dl RoomDataDoors_Empty, |1F8657| dl RoomDataDoors_Empty, |1F867B| dl RoomDataDoors_Empty, |1F8684| dl RoomDataDoors_Empty, |1F86A2| dl RoomDataDoors_Empty, |1F86A5| dl RoomDataDoors_Empty, |1F86B4| dl RoomDataDoors_Empty, |1F8744| dl RoomDataDoors_Empty, |1F8747| dl RoomDataDoors_Empty, |1F874A| dl RoomDataDoors_Empty, |1F874D| dl RoomDataDoors_Empty, |1F8774| dl RoomDataDoors_Empty, |1F8777| dl RoomDataDoors_Empty, |1F877A| dl RoomDataDoors_Empty, and |1F877D| dl RoomDataDoors_Empty.
 RoomDataDoors_Empty:
 |1F8788| db $FF, $FF ; End
@@ -674,6 +678,7 @@ RoomDataDoors_Empty:
 ;===================================================================================================
 
 RoomDataTiles_0033:
+; Data. Floor and layout bytes $E9, $00. Layer 1 has no object record. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entries are |1F8099| dl RoomDataTiles_0033, |1F8378| dl RoomDataTiles_LanmolasClone, |1F837B| dl RoomDataTiles_LanmolasClone, |1F837E| dl RoomDataTiles_LanmolasClone, |1F8381| dl RoomDataTiles_LanmolasClone, |1F8390| dl RoomDataTiles_LanmolasClone, |1F8393| dl RoomDataTiles_LanmolasClone, |1F8396| dl RoomDataTiles_LanmolasClone, |1F8399| dl RoomDataTiles_LanmolasClone, |1F839C| dl RoomDataTiles_LanmolasClone, |1F839F| dl RoomDataTiles_LanmolasClone, |1F83A2| dl RoomDataTiles_LanmolasClone, |1F83A5| dl RoomDataTiles_LanmolasClone, |1F83A8| dl RoomDataTiles_LanmolasClone, |1F83AB| dl RoomDataTiles_LanmolasClone, |1F83AE| dl RoomDataTiles_LanmolasClone, and |1F83B1| dl RoomDataTiles_LanmolasClone.
 RoomDataTiles_LanmolasClone:
 |1F878A| db $E9, $00 ; Floors and Layout
@@ -684,6 +689,7 @@ RoomDataTiles_LanmolasClone:
 ;---------------------------------------------------------------------------------------------------
 
 RoomDataDoors_0033:
+; Data. 1 door record, commented as DOORTYPE 18 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entries are |1F8459| dl RoomDataDoors_0033, |1F8738| dl RoomDataDoors_LanmolasClone, |1F873B| dl RoomDataDoors_LanmolasClone, |1F873E| dl RoomDataDoors_LanmolasClone, |1F8741| dl RoomDataDoors_LanmolasClone, |1F8750| dl RoomDataDoors_LanmolasClone, |1F8753| dl RoomDataDoors_LanmolasClone, |1F8756| dl RoomDataDoors_LanmolasClone, |1F8759| dl RoomDataDoors_LanmolasClone, |1F875C| dl RoomDataDoors_LanmolasClone, |1F875F| dl RoomDataDoors_LanmolasClone, |1F8762| dl RoomDataDoors_LanmolasClone, |1F8765| dl RoomDataDoors_LanmolasClone, |1F8768| dl RoomDataDoors_LanmolasClone, |1F876B| dl RoomDataDoors_LanmolasClone, |1F876E| dl RoomDataDoors_LanmolasClone, and |1F8771| dl RoomDataDoors_LanmolasClone.
 RoomDataDoors_LanmolasClone:
 |1F8792| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -691,6 +697,7 @@ RoomDataDoors_LanmolasClone:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $ED, $18. Layer 1 has 29 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, concave) ▜, Wall torches (north) ↔, Wall torches (south) ↔, Pot, Boss entrance, Wall columns (west) ↕, Wall columns (east) ↕, Ceiling (large) ⇲. Layer 2 has 1 object record commented as Moving wall (west) ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80C9| dl RoomDataTiles_0043.
 RoomDataTiles_0043:
 |1F8796| db $ED, $18 ; Floors and Layout
@@ -730,6 +737,7 @@ RoomDataTiles_0043:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 1E | North 00; DOORTYPE 1C | North 10; DOORTYPE 1C | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8489| dl RoomDataDoors_0043.
 RoomDataDoors_0043:
 |1F87F8| db $00, $1E ; DOORTYPE 1E | North 00
@@ -739,6 +747,7 @@ RoomDataDoors_0043:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $51, $08. Layer 1 has 55 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▟, Corner (top, convex) ▛, Pot, Statues ↔, Corner (bottom, concave) ▛, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, north) ↔, Wall (bottom, south) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Floor 2 ⇲, Rail ↕, Interroom spiral stairs down (top), Wall columns (north) ↔, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80F9| dl RoomDataTiles_0053.
 RoomDataTiles_0053:
 |1F8800| db $51, $08 ; Floors and Layout
@@ -803,6 +812,7 @@ RoomDataTiles_0053:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 36 | North 0C; DOORTYPE 38 | West 10; DOORTYPE 1C | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84B9| dl RoomDataDoors_0053.
 RoomDataDoors_0053:
 |1F88AD| db $60, $36 ; DOORTYPE 36 | North 0C
@@ -812,6 +822,7 @@ RoomDataDoors_0053:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $ED, $08. Layer 1 has 16 object records commented as Interroom spiral stairs up (top), Wall columns (west) ↕, Wall columns (east) ↕, Wall decors (west) ↕, Wall decors (east) ↕, Pot, Blocks ↔, Statues ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8129| dl RoomDataTiles_0063.
 RoomDataTiles_0063:
 |1F88B5| db $ED, $08 ; Floors and Layout
@@ -837,6 +848,7 @@ RoomDataTiles_0063:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 20 | North 00; DOORTYPE 36 | North 0C; DOORTYPE 0A | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84E9| dl RoomDataDoors_0063.
 RoomDataDoors_0063:
 |1F88ED| db $00, $20 ; DOORTYPE 20 | North 00
@@ -846,6 +858,7 @@ RoomDataDoors_0063:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $19, $00. Layer 1 has 39 object records commented as Wall (top, north) ↔, Floor 1 ⇲, Corner (top, convex) ▛, Wall (top, south) ↔, Corner (top, convex) ▜, Wall (top, west) ↕, Wall (top, east) ↕, Chest platform (tall) ⇲, Platform stairs ↔, Tall torches ↔, Big chest, Floor 2 ⇲, Carpet trim ↔, Carpet trim ↕, Wall columns (north) ↔, Wall decors (north) ↔, Pot, Telepathy tile. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8159| dl RoomDataTiles_0073.
 RoomDataTiles_0073:
 |1F88F5| db $19, $00 ; Floors and Layout
@@ -894,6 +907,7 @@ RoomDataTiles_0073:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 36 | North 0C; DOORTYPE 38 | West 10; DOORTYPE 00 | North 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8519| dl RoomDataDoors_0073.
 RoomDataDoors_0073:
 |1F8972| db $60, $36 ; DOORTYPE 36 | North 0C
@@ -903,6 +917,7 @@ RoomDataDoors_0073:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $19, $10. Layer 1 has 76 object records commented as Wall (top, north) ↔, Floor 1 ⇲, Wall (top, south) ↔, Corner (top, convex) ▜, Wall (top, west) ↕, Corner (top, convex) ▟, Corner (top, concave) ▛, Corner (top, convex) ▛, Wall (top, east) ↕, Corner (top, concave) ▜, Corner (top, convex) ▙, Carpet trim ↔, Carpet trim ↕, Floor 2 ⇲, Pot, Chest, Tall torches ↔, Thick rail ↕, Wall columns (north) ↔, Wall flair (north) ↔, Wall flair (south) ↔, Ceiling (large) ⇲, Ceiling ↕, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F815C| dl RoomDataTiles_0074.
 RoomDataTiles_0074:
 |1F897A| db $19, $10 ; Floors and Layout
@@ -988,6 +1003,7 @@ RoomDataTiles_0074:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 00 | North 10; DOORTYPE 00 | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F851C| dl RoomDataDoors_0074.
 RoomDataDoors_0074:
 |1F8A66| db $80, $00 ; DOORTYPE 00 | North 10
@@ -996,6 +1012,7 @@ RoomDataDoors_0074:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $19, $08. Layer 1 has 23 object records commented as Wall (top, north) ↔, Floor 1 ⇲, Wall (top, south) ↔, Corner (top, convex) ▜, Wall (top, west) ↕, Corner (top, convex) ▛, Wall (top, east) ↕, Pot, Carpet trim ↕, Carpet trim ↔, Floor 2 ⇲, Tall torches ↔, Chest, Wall columns (west) ↕, Wall columns (east) ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F815F| dl RoomDataTiles_0075.
 RoomDataTiles_0075:
 |1F8A6C| db $19, $08 ; Floors and Layout
@@ -1028,6 +1045,7 @@ RoomDataTiles_0075:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 38 | North 0C; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F851F| dl RoomDataDoors_0075.
 RoomDataDoors_0075:
 |1F8AB9| db $60, $38 ; DOORTYPE 38 | North 0C
@@ -1036,6 +1054,7 @@ RoomDataDoors_0075:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $19, $08. Layer 1 has 81 object records commented as Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Wall (top, west) ↕, Corner (top, convex) ▟, Floor 1 ⇲, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Carpet trim ↔, Carpet trim ↕, Floor 2 ⇲, Water floor ⇲, Tall torches ↔, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┏━┛ (convex) ↔, Water edge ┗━┓ (concave) ↔, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┏━┛ (concave) ↔, Water edge ┗━┓ (convex) ↔, Pot, Wall columns (north) ↔, Wall flair (west) ↕, Wall flair (east) ↕, Wall flair (south) ↔, Blocks ↔, Corner (top, convex) ▜, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8189| dl RoomDataTiles_0083.
 RoomDataTiles_0083:
 |1F8ABF| db $19, $08 ; Floors and Layout
@@ -1126,6 +1145,7 @@ RoomDataTiles_0083:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 36 | North 0C; DOORTYPE 0A | South 0C; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8549| dl RoomDataDoors_0083.
 RoomDataDoors_0083:
 |1F8BBA| db $60, $36 ; DOORTYPE 36 | North 0C
@@ -1135,6 +1155,7 @@ RoomDataDoors_0083:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $19, $1C. Layer 1 has 79 object records commented as Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▛, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall (top, east) ↕, Corner (top, convex) ▛, Floor 1 ⇲, Floor 2 ⇲, Carpet trim ↔, Carpet trim ↕, Columns ↔, Wall flair (south) ↔, Wall flair (east) ↕, Wall columns (west) ↕, Wall columns (south) ↔, Wall columns (east) ↕, Pot, Ceiling (large) ⇲, Ceiling ↔, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F818C| dl RoomDataTiles_0084.
 RoomDataTiles_0084:
 |1F8BC2| db $19, $1C ; Floors and Layout
@@ -1223,6 +1244,7 @@ RoomDataTiles_0084:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 0A | South 0E, then the end marker $FF, $FF.
 ; The pointer table entry is |1F854C| dl RoomDataDoors_0084.
 RoomDataDoors_0084:
 |1F8CB7| db $71, $0A ; DOORTYPE 0A | South 0E
@@ -1230,6 +1252,7 @@ RoomDataDoors_0084:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $19, $0C. Layer 1 has 62 object records commented as Floor 1 ⇲, Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, west) ↕, Wall (top, south) ↔, Corner (top, convex) ▟, Corner (top, convex) ▜, Corner (top, concave) ▙, Floor 2 ⇲, Wall flair (north) ↔, Chest, Statues ↔, Carpet trim ↔, Carpet trim ↕, Corner (top, convex) ▛, Wall flair (west) ↕, Wall flair (east) ↕, Wall decors (west) ↕, Wall decors (east) ↕, Wall columns (north) ↔, Pot, Ceiling (large) ⇲, Ceiling ↕, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F818F| dl RoomDataTiles_0085.
 RoomDataTiles_0085:
 |1F8CBB| db $19, $0C ; Floors and Layout
@@ -1301,6 +1324,7 @@ RoomDataTiles_0085:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 18 | North 04; DOORTYPE 1C | West 0C; DOORTYPE 0A | South 10; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F854F| dl RoomDataDoors_0085.
 RoomDataDoors_0085:
 |1F8D7D| db $20, $18 ; DOORTYPE 18 | North 04
@@ -1311,6 +1335,7 @@ RoomDataDoors_0085:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E9, $00. Layer 1 has 28 object records commented as Carpet ↔, Wall columns (north) ↔, Drapes (north) ↔, Carpet trim ↕, Carpet trim ↔, Agahnim's altar, Tall torches ↔, Interroom straight stairs down (south, top), Carpet ↕, Boss entrance, Tall torches ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8090| dl RoomDataTiles_0030.
 RoomDataTiles_0030:
 |1F8D87| db $E9, $00 ; Floors and Layout
@@ -1348,6 +1373,7 @@ RoomDataTiles_0030:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 32 | North 00; DOORTYPE 38 | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8450| dl RoomDataDoors_0030.
 RoomDataDoors_0030:
 |1F8DE3| db $00, $32 ; DOORTYPE 32 | North 00
@@ -1356,6 +1382,7 @@ RoomDataDoors_0030:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $11, $0C. Layer 1 has 44 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Wall torches (west) ↕, Wall torches (east) ↕, Interroom straight stairs up (north, top), Carpet ↔, Carpet trim ↔, Carpet trim ↕, Intraroom stairs north (separate layers), Ceiling (large) ⇲, Ceiling ↔. Layer 2 has 29 object records commented as Layer 2 pit mask (medium) ⇲, Layer 2 pit mask (large) ⇲, Deep corner (concave) ▛, Deep wall (north) ↔, Deep wall (east) ↕, Deep corner (concave) ▜, Deep wall (west) ↕, Deep corner (concave) ▙, Deep wall (south) ↔, Statues ↔, Interroom spiral stairs down (bottom), Wall (top, north) ↔, Wall (top, south) ↔. The bytes after the layer 2 terminator have 10 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80C0| dl RoomDataTiles_0040.
 RoomDataTiles_0040:
 |1F8DE9| db $11, $0C ; Floors and Layout
@@ -1448,6 +1475,7 @@ RoomDataTiles_0040:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 40 | West 16, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8480| dl RoomDataDoors_0040.
 RoomDataDoors_0040:
 |1F8EEA| db $B2, $40 ; DOORTYPE 40 | West 16
@@ -1455,6 +1483,7 @@ RoomDataDoors_0040:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 39 object records commented as Wall decors (west) ↕, Wall decors (east) ↕, Thick rail ↔, Thick rail ↕, Blocks ↕, Pot, Rail ↔, Carpet ↕, Carpet ↔, Statues ↔, Telepathy tile, Wall columns (north) ↔, Interroom spiral stairs up (top), Interroom spiral stairs down (top). Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8210| dl RoomDataTiles_00B0.
 RoomDataTiles_00B0:
 |1F8EEE| db $E1, $00 ; Floors and Layout
@@ -1503,6 +1532,7 @@ RoomDataTiles_00B0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | North 0C; DOORTYPE 18 | West 0C; DOORTYPE 1C | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85D0| dl RoomDataDoors_00B0.
 RoomDataDoors_00B0:
 |1F8F6B| db $60, $18 ; DOORTYPE 18 | North 0C
@@ -1512,6 +1542,7 @@ RoomDataDoors_00B0:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $0C. Layer 1 has 55 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Wall (bottom, east) ↕, Layer 2 pit mask (large) ⇲, Layer 2 pit mask (medium) ⇲, Deep wall (west) ↕, Deep corner (concave) ▛, Deep wall (south) ↔, Deep corner (concave) ▙, Deep wall (east) ↕, Deep wall (north) ↔, Deep corner (concave) ▜, Rail ↔, Pot, Carpet ↕, Rail ↕, Carpet ↔, Wall columns (north) ↔, Interroom spiral stairs up (top), Wall decors (south) ↔, Statues ↔, Interroom spiral stairs down (top). Layer 2 has 2 object records commented as Layer 2 mask (full), Lamp cones. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8240| dl RoomDataTiles_00C0.
 RoomDataTiles_00C0:
 |1F8F73| db $E1, $0C ; Floors and Layout
@@ -1578,6 +1609,7 @@ RoomDataTiles_00C0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 36 | West 0C; DOORTYPE 38 | West 10; DOORTYPE 20 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8600| dl RoomDataDoors_00C0.
 RoomDataDoors_00C0:
 |1F9026| db $62, $36 ; DOORTYPE 36 | West 0C
@@ -1587,6 +1619,7 @@ RoomDataDoors_00C0:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $0C. Layer 1 has 55 object records commented as Rail ↕, Long rail ↕, Rail ↔, Pot, Chest, Wall columns (north) ↔, Interroom spiral stairs up (top), Carpet ↕, Carpet ↔, Interroom spiral stairs down (top), Statues ↔. Layer 2 has 1 object record commented as Lamp cones. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8270| dl RoomDataTiles_00D0.
 RoomDataTiles_00D0:
 |1F902E| db $E1, $0C ; Floors and Layout
@@ -1652,6 +1685,7 @@ RoomDataTiles_00D0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 1C | West 10; DOORTYPE 38 | West 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8630| dl RoomDataDoors_00D0.
 RoomDataDoors_00D0:
 |1F90DE| db $82, $1C ; DOORTYPE 1C | West 10
@@ -1660,6 +1694,7 @@ RoomDataDoors_00D0:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 31 object records commented as Wall decors (west) ↕, Wall decors (east) ↕, Wall columns (west) ↕, Wall columns (east) ↕, Rail ↕, Rail ↔, Carpet ↕, Carpet ↔, Chest, Wall columns (north) ↔, Interroom spiral stairs up (top), Tall torches ↕, Statues ↔, Carpet trim ↕, Carpet trim ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F82A0| dl RoomDataTiles_00E0.
 RoomDataTiles_00E0:
 |1F90E4| db $E1, $00 ; Floors and Layout
@@ -1700,6 +1735,7 @@ RoomDataTiles_00E0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 38 | West 0C; DOORTYPE 38 | North 0C; DOORTYPE 20 | North 04; DOORTYPE 0A | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8660| dl RoomDataDoors_00E0.
 RoomDataDoors_00E0:
 |1F9149| db $62, $38 ; DOORTYPE 38 | West 0C
@@ -1711,6 +1747,7 @@ RoomDataDoors_00E0:
 ;===================================================================================================
 
 RoomDataTiles_000D:
+; Data. Floor and layout bytes $A9, $00. Layer 1 has 16 object records commented as Floor 2 ⇲, Agahnim's Room, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, east) ↕, Corner (top, concave) ▟, Diagonal layer 2 mask A ◤, Diagonal layer 2 mask A ◥. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entries are |1F8027| dl RoomDataTiles_000D and |1F8060| dl RoomDataTiles_0020.
 RoomDataTiles_0020:
 |1F9153| db $A9, $00 ; Floors and Layout
@@ -1737,6 +1774,7 @@ RoomDataTiles_0020:
 ;---------------------------------------------------------------------------------------------------
 
 RoomDataDoors_000D:
+; Data. 1 door record, commented as DOORTYPE 18 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entries are |1F83E7| dl RoomDataDoors_000D and |1F8420| dl RoomDataDoors_0020.
 RoomDataDoors_0020:
 |1F918B| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -1744,6 +1782,7 @@ RoomDataDoors_0020:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $F2, $1C. Layer 1 has 83 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Corner (top, concave) ▜, Corner (top, convex) ▙, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, convex) ▟, Wall (bottom, west) ↕, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Rail ↔, Rail ↕, Statues ↔, Telepathy tile, Wall columns (west) ↕, Wall columns (east) ↕, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge (east) ↕, Water edge ┗━┛ (concave) ↔, Wall torches (west) ↕, Wall torches (east) ↕, Interroom spiral stairs down (top), Water grate (west), Waterfall face (empty), Floor 3 ⇲| { 08, 2A }, Floor 3 ⇲| { 18, 2A }, Floor 3 ⇲| { 26, 2A }, Floor 3 ⇲| { 2E, 1E }, Intraroom stairs north (swim layer), Intraroom stairs south (swim layer), Water ladder (north), Chest, Ceiling (large) ⇲, Ceiling ↕, Ceiling ↔. Layer 2 has 8 object records commented as Layer 2 swim mask ⇲, Flood water (medium) ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8078| dl RoomDataTiles_0028.
 RoomDataTiles_0028:
 |1F918F| db $F2, $1C ; Floors and Layout
@@ -1844,6 +1883,7 @@ RoomDataTiles_0028:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 22 | North 00; DOORTYPE 0A | South 0E, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8438| dl RoomDataDoors_0028.
 RoomDataDoors_0028:
 |1F92A8| db $00, $22 ; DOORTYPE 22 | North 00
@@ -1852,6 +1892,7 @@ RoomDataDoors_0028:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $04. Layer 1 has 55 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Wall columns (west) ↕, Wall columns (east) ↕, Interroom spiral stairs up (top), Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┏━┓ (convex) ↔, Water edge ┗━┛ (convex) ↔, Water grate (south), Waterfall face (short), Pot, Medusa head, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80A8| dl RoomDataTiles_0038.
 RoomDataTiles_0038:
 |1F92AE| db $E1, $04 ; Floors and Layout
@@ -1916,6 +1957,7 @@ RoomDataTiles_0038:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 2E | West 00; DOORTYPE 1C | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8468| dl RoomDataDoors_0038.
 RoomDataDoors_0038:
 |1F935B| db $02, $2E ; DOORTYPE 2E | West 00
@@ -1924,6 +1966,7 @@ RoomDataDoors_0038:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $F1, $10. Layer 1 has 90 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Wall (top, west) ↕, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Carpet ↕, Corner (top, convex) ▛, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (bottom, concave) ▛, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Rail ↕, Carpet trim ↕, Chest, Wall columns (north) ↔, Wall columns (south) ↔, Wall torches (north) ↔, Wall torches (south) ↔, Thick rail ↔, Hammer peg, Carpet ↔, Waterfall face (empty), Corner (top, convex) ▜, Corner (top, concave) ▙, Corner (bottom, convex) ▟, Rail ↔, Statues ↔, Pot, Blocks ↔, 4-way shooter block, Water grate (south), Floor 3 ⇲| { 0C, 30 }, Floor 3 ⇲| { 1A, 30 }, Floor 3 ⇲| { 1E, 2A }, Floor 3 ⇲| { 1E, 0A }, Floor 3 ⇲| { 1E, 14 }, Intraroom stairs north (swim layer), Intraroom stairs south (swim layer), Water ladder (north), Diagonal ceiling A ◤, Diagonal ceiling A ◣, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has 9 object records commented as Layer 2 swim mask ⇲, Flood water B (large) ⇲, Flood water (medium) ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80A5| dl RoomDataTiles_0037.
 RoomDataTiles_0037:
 |1F9361| db $F1, $10 ; Floors and Layout
@@ -2032,6 +2075,7 @@ RoomDataTiles_0037:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 2E | West 00; DOORTYPE 2E | East 0C; DOORTYPE 1C | North 0C; DOORTYPE 1C | East 10; DOORTYPE 00 | West 04; DOORTYPE 02 | North 14, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8465| dl RoomDataDoors_0037.
 RoomDataDoors_0037:
 |1F9492| db $02, $2E ; DOORTYPE 2E | West 00
@@ -2044,6 +2088,7 @@ RoomDataDoors_0037:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 158 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Wall (top, south) ↔, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, convex) ▟, Wall (bottom, west) ↕, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, convex) ▙, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Corner (bottom, convex) ▛, Corner (bottom, concave) ▙, Corner (bottom, convex) ▜, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┏━┛ (convex) ↔, Water edge ┗━┓ (concave) ↔, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┏━┛ (concave) ↔, Water edge ┗━┓ (convex) ↔, Water edge ┗━┛ (convex) ↔, Water edge ┏━┓ (convex) ↔, Rail ↔, Rail ↕, Pot, Wall decors (north) ↔, Wall decors (south) ↔, Wall decors (west) ↕, Wall decors (east) ↕, Statues ↔, Large decor, Big chest, Intraroom stairs north (merged layers), Intraroom stairs south (merged layers), Water grate (south), Waterfall face (long), Medusa head, Ceiling (large) ⇲. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80A2| dl RoomDataTiles_0036.
 RoomDataTiles_0036:
 |1F94A0| db $E1, $1C ; Floors and Layout
@@ -2212,6 +2257,7 @@ RoomDataTiles_0036:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 2E | East 0C; DOORTYPE 1C | North 02; DOORTYPE 1C | West 00; DOORTYPE 00 | West 04; DOORTYPE 00 | East 10; DOORTYPE 02 | South 14, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8462| dl RoomDataDoors_0036.
 RoomDataDoors_0036:
 |1F9685| db $63, $2E ; DOORTYPE 2E | East 0C
@@ -2224,6 +2270,7 @@ RoomDataDoors_0036:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $F1, $10. Layer 1 has 103 object records commented as Corner (top, concave) ▛, Carpet ↕, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, east) ↕, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (top, concave) ▜, Corner (top, convex) ▙, Corner (top, convex) ▛, Corner (top, concave) ▟, Corner (bottom, convex) ▟, Wall columns (north) ↔, Wall columns (south) ↔, Wall torches (north) ↔, Wall torches (south) ↔, Chest, Pot, Carpet trim ↕, Rail ↕, Blue pegs ↔, Statues ↔, Thick rail ↕, Blue pegs ↕, Waterfall face (empty), Rail ↔, 4-way shooter block, Floor 3 ⇲| { 1E, 0A }, Floor 3 ⇲| { 1E, 14 }, Water grate (south), Floor 3 ⇲| { 0C, 2E }, Floor 3 ⇲| { 0C, 30 }, Floor 3 ⇲| { 1E, 2A }, Floor 3 ⇲| { 1A, 2E }, Floor 3 ⇲| { 1A, 30 }, Block, Intraroom stairs south (swim layer), Ceiling (large) ⇲, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Ceiling ↕. Layer 2 has 11 object records commented as Layer 2 swim mask ⇲, Flood water B (large) ⇲, Flood water (medium) ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F809F| dl RoomDataTiles_0035.
 RoomDataTiles_0035:
 |1F9693| db $F1, $10 ; Floors and Layout
@@ -2347,6 +2394,7 @@ RoomDataTiles_0035:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 1C | East 0C; DOORTYPE 00 | West 00; DOORTYPE 00 | West 04; DOORTYPE 00 | North 10; DOORTYPE 00 | East 10; DOORTYPE 02 | North 14, then the end marker $FF, $FF.
 ; The pointer table entry is |1F845F| dl RoomDataDoors_0035.
 RoomDataDoors_0035:
 |1F97F1| db $63, $1C ; DOORTYPE 1C | East 0C
@@ -2359,6 +2407,7 @@ RoomDataDoors_0035:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 102 object records commented as Corner (top, concave) ▛, Carpet ↕, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▟, Corner (top, convex) ▛, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, convex) ▟, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Wall columns (north) ↔, Wall columns (south) ↔, Wall torches (north) ↔, Wall torches (south) ↔, Carpet trim ↕, Chest, Pot, Spike blocks ⇲, Orange pegs ↕, Interroom spiral stairs up (top), Rail ↔, Rail ↕, Water floor ⇲, Water edge ┏━┛ (convex) ↔, Water edge (west) ↕, Water edge ┏━┓ (concave) ↔, Water edge (east) ↕, Water edge ┗━┛ (concave) ↔, Water grate (south), Waterfall face (long), Intraroom stairs south (merged layers), Ceiling (large) ⇲, Ceiling ↕. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F809C| dl RoomDataTiles_0034.
 RoomDataTiles_0034:
 |1F97FF| db $E1, $1C ; Floors and Layout
@@ -2471,6 +2520,7 @@ RoomDataTiles_0034:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 00 | East 0C; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F845C| dl RoomDataDoors_0034.
 RoomDataDoors_0034:
 |1F993C| db $63, $00 ; DOORTYPE 00 | East 0C
@@ -2479,6 +2529,7 @@ RoomDataDoors_0034:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $82, $1C. Layer 1 has 97 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Water floor ⇲, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall columns (west) ↕, Wall columns (east) ↕, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┏━┛ (convex) ↔, Water edge ┗━┓ (concave) ↔, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┏━┛ (concave) ↔, Water edge ┗━┓ (convex) ↔, Water grate (south), Waterfall face (short), Pit ⇲, Medusa head, Block, Interroom spiral stairs down (top), Pot, Wall torches (east) ↕, Ceiling (large) ⇲, Ceiling ↔, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80FC| dl RoomDataTiles_0054.
 RoomDataTiles_0054:
 |1F9942| db $82, $1C ; Floors and Layout
@@ -2585,12 +2636,14 @@ RoomDataTiles_0054:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F84BC| dl RoomDataDoors_0054.
 RoomDataDoors_0054:
 |1F9A6D| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $10. Layer 1 has 107 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▜, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (bottom, convex) ▛, Corner (bottom, convex) ▜, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (bottom, convex) ▟, Corner (bottom, convex) ▙, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┏━┓ (convex) ↔, Water edge ┗━┛ (convex) ↔, Wall decors (east) ↕, Chest, Blocks ↔, Pot, Water grate (north), Ceiling ↕, Ceiling (large) ⇲. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80D2| dl RoomDataTiles_0046.
 RoomDataTiles_0046:
 |1F9A6F| db $E1, $10 ; Floors and Layout
@@ -2708,6 +2761,7 @@ RoomDataTiles_0046:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 02 | North 08; DOORTYPE 02 | North 12; DOORTYPE 02 | North 16, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8492| dl RoomDataDoors_0046.
 RoomDataDoors_0046:
 |1F9BBB| db $40, $02 ; DOORTYPE 02 | North 08
@@ -2717,6 +2771,7 @@ RoomDataDoors_0046:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $14. Layer 1 has 80 object records commented as Wall columns (north) ↔, Wall torches (north) ↔, Wall columns (south) ↔, Large decor, Medusa head, Wall torches (west) ↕, Pot, Corner (top, concave) ▙, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Corner (top, concave) ▜, Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, convex) ▙, Statues ↔, 4-way shooter block, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┗━┛ (convex) ↔, Interroom spiral stairs down (top), Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8072| dl RoomDataTiles_0026.
 RoomDataTiles_0026:
 |1F9BC3| db $E1, $14 ; Floors and Layout
@@ -2806,6 +2861,7 @@ RoomDataTiles_0026:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 1C | South 0E; DOORTYPE 36 | North 0C; DOORTYPE 36 | North 10; DOORTYPE 00 | West 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8432| dl RoomDataDoors_0026.
 RoomDataDoors_0026:
 |1F9CBB| db $71, $1C ; DOORTYPE 1C | South 0E
@@ -2816,6 +2872,7 @@ RoomDataDoors_0026:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $F3, $0C. Layer 1 has 111 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, concave) ▜, Wall (top, north) ↔, Corner (top, convex) ▙, Wall (top, east) ↕, Corner (top, convex) ▛, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (bottom, convex) ▙, Corner (bottom, convex) ▛, Wall torches (west) ↕, Wall torches (east) ↕, Wall decors (south) ↔, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┗━┓ (convex) ↔, Water edge ┏━┛ (concave) ↔, Rail ↔, Rail ↕, Pot, Interroom spiral stairs up (top), Floor 3 ⇲| { 28, 0F }, Floor 3 ⇲| { 28, 2A }, Floor 3 ⇲| { 2E, 2A }, Floor 3 ⇲| { 28, 30 }, Floor 3 ⇲| { 2E, 30 }, Intraroom stairs north (swim layer), Intraroom stairs south (swim layer), Chest, Ceiling ↕, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has 9 object records commented as Layer 2 swim mask ⇲, Flood water (large) ⇲, Flood water (medium) ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8162| dl RoomDataTiles_0076.
 RoomDataTiles_0076:
 |1F9CC5| db $F3, $0C ; Floors and Layout
@@ -2945,6 +3002,7 @@ RoomDataTiles_0076:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 02 | West 12; DOORTYPE 02 | West 16; DOORTYPE 02 | North 06; DOORTYPE 16 | North 06, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8522| dl RoomDataDoors_0076.
 RoomDataDoors_0076:
 |1F9E35| db $92, $02 ; DOORTYPE 02 | West 12
@@ -2955,6 +3013,7 @@ RoomDataDoors_0076:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E3, $10. Layer 1 has 83 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (bottom, convex) ▛, Corner (top, convex) ▜, Waterfall face (long), Waterfall face (empty), Corner (bottom, convex) ▜, Wall decors (west) ↕, Wall decors (east) ↕, Pot, Rail ↔, Wall torches (south) ↔, Interroom spiral stairs up (top), Ceiling (large) ⇲, Ceiling ↕. Layer 2 has 56 object records commented as Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Water edge ┏━┛ (concave) ↔, Pot, Water edge ┗━┓ (concave) ↔, Water grate (north), Blocks ↔, Chest, Wall (top, west) ↕, Wall (top, east) ↕, Waterfall face (long), Waterfall face (empty), Normal south door graphics. The bytes after the layer 2 terminator have 17 object records commented as Layer 2 mask (large) ⇲, Normal south door graphics, Intraroom stairs north (separate layers). The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8132| dl RoomDataTiles_0066.
 RoomDataTiles_0066:
 |1F9E3F| db $E3, $10 ; Floors and Layout
@@ -3120,6 +3179,7 @@ RoomDataTiles_0066:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 08 | North 16; DOORTYPE 40 | South 12; DOORTYPE 16 | South 12; DOORTYPE 40 | North 12, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84F2| dl RoomDataDoors_0066.
 RoomDataDoors_0066:
 |1FA01B| db $B0, $08 ; DOORTYPE 08 | North 16
@@ -3130,6 +3190,7 @@ RoomDataDoors_0066:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $F1, $10. Layer 1 has 85 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Corner (top, convex) ▜, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Corner (top, convex) ▛, Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◢ (top), Diagonal wall B ◥ (top), Corner (bottom, concave) ▛, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Boss entrance, Pot, Interroom spiral stairs down (top), Water ladder (north), Rail ↔, Rail ↕, Water grate (west), Water grate (east), Floor 3 ⇲| { 08, 2E }, Floor 3 ⇲| { 08, 34 }, Floor 3 ⇲| { 18, 2E }, Floor 3 ⇲| { 18, 34 }, Floor 3 ⇲| { 28, 2E }, Floor 3 ⇲| { 28, 34 }, Ceiling (large) ⇲, Ceiling ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◢, Diagonal ceiling A ◥, Ceiling ↔. Layer 2 has 12 object records commented as Layer 2 swim mask ⇲, Heavy current water ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8042| dl RoomDataTiles_0016.
 RoomDataTiles_0016:
 |1FA025| db $F1, $10 ; Floors and Layout
@@ -3236,6 +3297,7 @@ RoomDataTiles_0016:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 2E | North 0E; DOORTYPE 1C | North 0C; DOORTYPE 00 | North 10; DOORTYPE 00 | North 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8402| dl RoomDataDoors_0016.
 RoomDataDoors_0016:
 |1FA150| db $70, $2E ; DOORTYPE 2E | North 0E
@@ -3246,6 +3308,7 @@ RoomDataDoors_0016:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 16 object records commented as Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Waterfall face (short), Wall torches (west) ↕, Wall torches (east) ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8012| dl RoomDataTiles_0006.
 RoomDataTiles_0006:
 |1FA15A| db $E1, $00 ; Floors and Layout
@@ -3271,6 +3334,7 @@ RoomDataTiles_0006:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83D2| dl RoomDataDoors_0006.
 RoomDataDoors_0006:
 |1FA192| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -3296,6 +3360,7 @@ RoomDataDoors_Orphan:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $10. Layer 1 has 63 object records commented as Thick rail ↕, Statues ↔, Interroom spiral stairs down (top), Pressure plate, Table / Rock ⇲| { 0A, 0F }, Pot, Table / Rock ⇲| { 1E, 0F }, Table / Rock ⇲| { 32, 0F }, Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▟, Corner (top, convex) ▛, Large decor, Tall torches ↔, Ceiling ↕, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80DE| dl RoomDataTiles_004A.
 RoomDataTiles_004A:
 |1FA1A2| db $E1, $10 ; Floors and Layout
@@ -3368,6 +3433,7 @@ RoomDataTiles_004A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 door records, commented as DOORTYPE 18 | North 0C; DOORTYPE 18 | North 10; DOORTYPE 1C | North 02; DOORTYPE 00 | North 0E; DOORTYPE 0A | South 0E, then the end marker $FF, $FF.
 ; The pointer table entry is |1F849E| dl RoomDataDoors_004A.
 RoomDataDoors_004A:
 |1FA267| db $60, $18 ; DOORTYPE 18 | North 0C
@@ -3379,6 +3445,7 @@ RoomDataDoors_004A:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $1C. Layer 1 has 118 object records commented as Bombable floor, Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▜, Corner (top, convex) ▙, Corner (top, concave) ▙, Wall (top, south) ↔, Wall (top, west) ↕, Corner (top, convex) ▜, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Wall columns (south) ↔, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Corner (bottom, concave) ▙, Wall (bottom, west) ↕, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Long rail ↕, Rail ↕, Rail ↔, Layer 2 pit mask (large) ⇲, Interroom spiral stairs down (top), Medusa head, Blocks ↔, Chest, Intraroom stairs north (merged layers), Ceiling (large) ⇲, Ceiling ↕, Ceiling ↔. Layer 2 has 8 object records commented as Floor 2 ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80AE| dl RoomDataTiles_003A.
 RoomDataTiles_003A:
 |1FA273| db $81, $1C ; Floors and Layout
@@ -3514,6 +3581,7 @@ RoomDataTiles_003A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 1C | South 0E; DOORTYPE 00 | North 00; DOORTYPE 00 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F846E| dl RoomDataDoors_003A.
 RoomDataDoors_003A:
 |1FA3F5| db $71, $1C ; DOORTYPE 1C | South 0E
@@ -3523,6 +3591,7 @@ RoomDataDoors_003A:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $51, $1C. Layer 1 has 132 object records commented as Corner (bottom, concave) ▛, Wall (bottom, west) ↕, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Corner (bottom, convex) ▛, Corner (bottom, convex) ▜, Layer 2 pit mask (large) ⇲, Floor 7 ⇲, Corner (bottom, concave) ▜, Wall (bottom, north) ↔, Deep wall (west) ↕, Deep wall (north) ↔, Deep corner (concave) ▛, Deep wall (south) ↔, Deep corner (concave) ▙, Deep wall (east) ↕, Deep corner (concave) ▟, Deep corner (convex) ▛, Deep corner (convex) ▜, Deep corner (concave) ▜, Jump ledge (east) ↕, Layer 2 pit mask (medium) ⇲, Jump ledge (north) ↔, Rail ↕, Long rail ↔, Jump ledge (south) ↔, Arrow tile ↓, Rail ↔, Arrow tile →, Pit edge ━━━ (north) ↔, Pit edge ━━━ (south) ↔, Pit edge (east) ↕, Pit edge ━━┓ (north) ↔, Pit edge ━━┛ (south) ↔, Pit edge (west) ↕, Block, Orange pegs ↔, Blue pegs ↕, Intraroom stairs north (merged layers), Intraroom stairs south (merged layers), Floor 1 ⇲, Wall (top, east) ↕, Arrow tile ↑, Pot, Chest. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F807E| dl RoomDataTiles_002A.
 RoomDataTiles_002A:
 |1FA3FD| db $51, $1C ; Floors and Layout
@@ -3665,6 +3734,7 @@ RoomDataTiles_002A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 18 | North 04; DOORTYPE 1C | North 00; DOORTYPE 2E | East 10; DOORTYPE 02 | East 14; DOORTYPE 00 | South 0C; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F843E| dl RoomDataDoors_002A.
 RoomDataDoors_002A:
 |1FA594| db $20, $18 ; DOORTYPE 18 | North 04
@@ -3677,6 +3747,7 @@ RoomDataDoors_002A:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $0C. Layer 1 has 66 object records commented as Bombable floor, Corner (top, concave) ▛, Wall (top, west) ↕, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Deep wall (west) ↕, Deep wall (south) ↔, Deep corner (concave) ▙, Deep wall (east) ↕, Deep corner (concave) ▟, Layer 2 pit mask (large) ⇲, Rail ↕, Pot, Floor 1 ⇲, Rail ↔, Interroom spiral stairs down (top), Big chest, Carpet ↔, Carpet trim ↔, Carpet trim ↕, Chest, Wall flair (north) ↔, Thick rail ↕, Statues ↔, Carpet ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F804E| dl RoomDataTiles_001A.
 RoomDataTiles_001A:
 |1FA5A2| db $E1, $0C ; Floors and Layout
@@ -3752,6 +3823,7 @@ RoomDataTiles_001A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 1C | North 10; DOORTYPE 1C | West 00; DOORTYPE 2E | West 02; DOORTYPE 1C | South 0C; DOORTYPE 00 | West 0C; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F840E| dl RoomDataDoors_001A.
 RoomDataDoors_001A:
 |1FA670| db $80, $1C ; DOORTYPE 1C | North 10
@@ -3764,6 +3836,7 @@ RoomDataDoors_001A:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $26, $1C. Layer 1 has 58 object records commented as Floor 2 ⇲, Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, north) ↔, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Corner (bottom, concave) ▛, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Interroom spiral stairs up (top), Intraroom stairs north (merged layers), Carpet ↔, Carpet trim ↔, Carpet trim ↕, Chest, Rail ↔, Rail ↕, Pot, Wall flair (west) ↕, Blocks ↔, Warp tile, Ceiling (large) ⇲, Ceiling ↔, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F801E| dl RoomDataTiles_000A.
 RoomDataTiles_000A:
 |1FA67E| db $26, $1C ; Floors and Layout
@@ -3831,6 +3904,7 @@ RoomDataTiles_000A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 20 | North 02, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83DE| dl RoomDataDoors_000A.
 RoomDataDoors_000A:
 |1FA734| db $10, $20 ; DOORTYPE 20 | North 02
@@ -3838,6 +3912,7 @@ RoomDataDoors_000A:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $04. Layer 1 has 44 object records commented as Diagonal wall B ◣ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Boss entrance, Rupee floor ⇲, 9 blue rupees, Thick rail ↕, Carpet ↔, Carpet ↕, Carpet trim ↕, Carpet trim ↔, Rail ↔, Rail ↕, Interroom spiral stairs up (top), Chest, Warp tile (disabled), Diagonal ceiling A ◣, Diagonal ceiling A ◢. Layer 2 has 1 object record commented as Lamp cones. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F813E| dl RoomDataTiles_006A.
 RoomDataTiles_006A:
 |1FA738| db $E2, $04 ; Floors and Layout
@@ -3892,6 +3967,7 @@ RoomDataTiles_006A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 1E | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84FE| dl RoomDataDoors_006A.
 RoomDataDoors_006A:
 |1FA7C7| db $20, $1E ; DOORTYPE 1E | North 04
@@ -3899,6 +3975,7 @@ RoomDataDoors_006A:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E9, $00. Layer 1 has 6 object records commented as Spike blocks ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F810E| dl RoomDataTiles_005A.
 RoomDataTiles_005A:
 |1FA7CB| db $E9, $00 ; Floors and Layout
@@ -3914,6 +3991,7 @@ RoomDataTiles_005A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84CE| dl RoomDataDoors_005A.
 RoomDataDoors_005A:
 |1FA7E5| db $81, $18 ; DOORTYPE 18 | South 10
@@ -3921,6 +3999,7 @@ RoomDataDoors_005A:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $14. Layer 1 has 72 object records commented as Bombable floor, Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Wall (top, north) ↔, Corner (top, concave) ▛, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, concave) ▜, Corner (top, convex) ▟, Corner (top, convex) ▙, Carpet ↕, Carpet trim ↕, Pot, Wall flair (west) ↕, Wall flair (east) ↕, Wall columns (north) ↔, Wall columns (south) ↔, Wall decors (west) ↕, Wall decors (east) ↕, Telepathy tile, Carpet ↔, Carpet trim ↔, Blocks ↔, Block, Warp tile (disabled), Warp tile, Wall crack (north), Wall torches (north) ↔, Wall torches (south) ↔, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Ceiling ↕, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80E1| dl RoomDataTiles_004B.
 RoomDataTiles_004B:
 |1FA7E9| db $E2, $14 ; Floors and Layout
@@ -4002,6 +4081,7 @@ RoomDataTiles_004B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | North 00; DOORTYPE 28 | North 0C; DOORTYPE 28 | North 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84A1| dl RoomDataDoors_004B.
 RoomDataDoors_004B:
 |1FA8C9| db $00, $18 ; DOORTYPE 18 | North 00
@@ -4011,6 +4091,7 @@ RoomDataDoors_004B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $04. Layer 1 has 87 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▟, Corner (top, convex) ▛, Conveyor upwards ⇲, Conveyor downwards ⇲, Interroom straight stairs up (north, top), Ceiling (large) ⇲, Ceiling ↔, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80B1| dl RoomDataTiles_003B.
 RoomDataTiles_003B:
 |1FA8D1| db $E2, $04 ; Floors and Layout
@@ -4107,6 +4188,7 @@ RoomDataTiles_003B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8471| dl RoomDataDoors_003B.
 RoomDataDoors_003B:
 |1FA9DE| db $61, $00 ; DOORTYPE 00 | South 0C
@@ -4114,6 +4196,7 @@ RoomDataDoors_003B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $51, $0C. Layer 1 has 63 object records commented as Floor 2 ⇲, Corner (bottom, concave) ▛, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, convex) ▙, Wall (bottom, north) ↔, Wall (bottom, west) ↕, Corner (bottom, convex) ▟, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Pot, Rail ↕, Intraroom stairs north (merged layers), Rail ↔, Statues ↔, Large decor, Hammer peg, Carpet ↔, Carpet trim ↔, Carpet trim ↕, Chest, Interroom straight stairs down (south, top), Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8081| dl RoomDataTiles_002B.
 RoomDataTiles_002B:
 |1FA9E2| db $51, $0C ; Floors and Layout
@@ -4186,6 +4269,7 @@ RoomDataTiles_002B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 2E | West 10; DOORTYPE 2E | West 04; DOORTYPE 18 | North 00; DOORTYPE 02 | West 08, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8441| dl RoomDataDoors_002B.
 RoomDataDoors_002B:
 |1FAAA7| db $82, $2E ; DOORTYPE 2E | West 10
@@ -4196,6 +4280,7 @@ RoomDataDoors_002B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E9, $18. Layer 1 has 39 object records commented as Wall (top, west) ↕, Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▟, Corner (top, convex) ▙, Corner (top, convex) ▛, Carpet ↕, Carpet trim ↕, Pot, Orange pegs ↕, Large decor, Fairy statue, Interroom stairs B (down), Ceiling ↔, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has 1 object record commented as Moving wall (east) ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8051| dl RoomDataTiles_001B.
 RoomDataTiles_001B:
 |1FAAB1| db $E9, $18 ; Floors and Layout
@@ -4245,6 +4330,7 @@ RoomDataTiles_001B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 36 | North 0C; DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8411| dl RoomDataDoors_001B.
 RoomDataDoors_001B:
 |1FAB31| db $60, $36 ; DOORTYPE 36 | North 0C
@@ -4253,6 +4339,7 @@ RoomDataDoors_001B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $00. Layer 1 has 58 object records commented as Wall (top, south) ↔, Hammer peg, Interroom stairs (up), Pot, Blue pegs ↕, Wall (top, east) ↕, Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, north) ↔, Blocks ↔, Warp tile, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Ceiling ↔, Corner (top, concave) ▛, Corner (top, concave) ▜, Corner (top, concave) ▙, Corner (top, concave) ▟, Corner (top, convex) ▛, Ceiling (large) ⇲, Ceiling ↕, Orange pegs ↕. Layer 2 has 1 object record commented as Lamp cones. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8021| dl RoomDataTiles_000B.
 RoomDataTiles_000B:
 |1FAB37| db $E2, $00 ; Floors and Layout
@@ -4321,6 +4408,7 @@ RoomDataTiles_000B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 36 | North 0C; DOORTYPE 38 | West 10; DOORTYPE 1C | West 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83E1| dl RoomDataDoors_000B.
 RoomDataDoors_000B:
 |1FABF0| db $60, $36 ; DOORTYPE 36 | North 0C
@@ -4330,6 +4418,7 @@ RoomDataDoors_000B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 65 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Rail ↕, Rail ↔, Chest, Ceiling (large) ⇲. Layer 2 has 1 object record commented as Lamp cones. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F804B| dl RoomDataTiles_0019.
 RoomDataTiles_0019:
 |1FABF8| db $E1, $1C ; Floors and Layout
@@ -4405,6 +4494,7 @@ RoomDataTiles_0019:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 2E | East 0E; DOORTYPE 1C | East 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F840B| dl RoomDataDoors_0019.
 RoomDataDoors_0019:
 |1FACC6| db $73, $2E ; DOORTYPE 2E | East 0E
@@ -4413,6 +4503,7 @@ RoomDataDoors_0019:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $00. Layer 1 has 27 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Wall columns (north) ↔, Wall columns (south) ↔, Interroom spiral stairs up (top), Pot, Chest, Medusa head, Tall torches ↔, Warp tile, Warp tile (disabled), Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F801B| dl RoomDataTiles_0009.
 RoomDataTiles_0009:
 |1FACCC| db $E2, $00 ; Floors and Layout
@@ -4449,6 +4540,7 @@ RoomDataTiles_0009:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F83DB| dl RoomDataDoors_0009.
 RoomDataDoors_0009:
 |1FAD25| db $FF, $FF ; End
@@ -4618,6 +4710,7 @@ RoomDataDoors_Zarby90:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 48 object records commented as Wall (top, west) ↕, Corner (top, concave) ▛, Corner (top, concave) ▙, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall (top, south) ↔, Corner (top, convex) ▛, Layer 2 pit mask (medium) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Block, Wall flair (north) ↔, Wall torches (north) ↔, Interroom spiral stairs down (top), Ceiling (large) ⇲, Ceiling ↕, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81C8| dl RoomDataTiles_0098.
 RoomDataTiles_0098:
 |1FAEC3| db $E1, $1C ; Floors and Layout
@@ -4675,6 +4768,7 @@ RoomDataTiles_0098:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 0A | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8588| dl RoomDataDoors_0098.
 RoomDataDoors_0098:
 |1FAF5B| db $61, $0A ; DOORTYPE 0A | South 0C
@@ -4682,6 +4776,7 @@ RoomDataDoors_0098:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 37 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, concave) ▜, Wall (top, north) ↔, Corner (top, convex) ▙, Wall (top, east) ↕, Corner (top, convex) ▛, Wall decors (west) ↕, Wall decors (east) ↕, Rail ↕, Rail ↔, Wall torches (north) ↔, Interroom spiral stairs up (top), Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8276| dl RoomDataTiles_00D2.
 RoomDataTiles_00D2:
 |1FAF5F| db $E1, $1C ; Floors and Layout
@@ -4728,6 +4823,7 @@ RoomDataTiles_00D2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8636| dl RoomDataDoors_00D2.
 RoomDataDoors_00D2:
 |1FAFD6| db $20, $18 ; DOORTYPE 18 | North 04
@@ -4735,6 +4831,7 @@ RoomDataDoors_00D2:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $1C. Layer 1 has 38 object records commented as Wall (bottom, west) ↕, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Rail ↔, Rail ↕, Block, Wall torches (south) ↔, Thick rail ↕, Chest, Intraroom stairs north (separate layers), Intraroom stairs south (separate layers). Layer 2 has 22 object records commented as Thick rail ↕, Thick rail ↔, Blue pegs ↔, Long rail ↔, Rail ↕, Pot, Rail ↔. The bytes after the layer 2 terminator have 27 object records commented as Layer 2 mask (large) ⇲, Carpet ↕, Pot, Blue pegs ↔, Rail ↔, Medusa head, Long rail ↕, Rail ↕. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8246| dl RoomDataTiles_00C2.
 RoomDataTiles_00C2:
 |1FAFDA| db $61, $1C ; Floors and Layout
@@ -4831,6 +4928,7 @@ RoomDataTiles_00C2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 door records, commented as DOORTYPE 1C | East 0C; DOORTYPE 1C | West 04; DOORTYPE 00 | North 00; DOORTYPE 00 | West 00; DOORTYPE 00 | East 0E; DOORTYPE 00 | South 10; DOORTYPE 00 | East 10; DOORTYPE 00 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8606| dl RoomDataDoors_00C2.
 RoomDataDoors_00C2:
 |1FB0E7| db $63, $1C ; DOORTYPE 1C | East 0C
@@ -4845,6 +4943,7 @@ RoomDataDoors_00C2:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $D1, $00. Layer 1 has 39 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Wall (top, west) ↕, Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, east) ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Wall crack (south), Rail ↔, Wall torches (north) ↔, Medusa head, Spiked floor ⇲, Chest, Blue pegs ↔, Large decor, Wall flair (west) ↕, Floor 2 ⇲, Wall decors (north) ↔, Conveyor leftwards ⇲, Conveyor rightwards ⇲, Conveyor downwards ⇲, Conveyor upwards ⇲, Block, 4-way shooter block. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8243| dl RoomDataTiles_00C1.
 RoomDataTiles_00C1:
 |1FB0F9| db $D1, $00 ; Floors and Layout
@@ -4893,6 +4992,7 @@ RoomDataTiles_00C1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 door records, commented as DOORTYPE 1C | West 10; DOORTYPE 1C | East 10; DOORTYPE 36 | West 0C; DOORTYPE 36 | North 0C; DOORTYPE 00 | South 0C; DOORTYPE 00 | East 0C; DOORTYPE 00 | North 04; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8603| dl RoomDataDoors_00C1.
 RoomDataDoors_00C1:
 |1FB176| db $82, $1C ; DOORTYPE 1C | West 10
@@ -4907,6 +5007,7 @@ RoomDataDoors_00C1:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 67 object records commented as Interroom spiral stairs up (top), Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Warp tile, Wall (bottom, west) ↕, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Layer 2 pit mask (medium) ⇲, Deep wall (north) ↔, Deep corner (concave) ▛, Deep corner (concave) ▜, Deep wall (west) ↕, Deep corner (concave) ▙, Deep wall (south) ↔, Deep corner (concave) ▟, Deep wall (east) ↕, Rail ↕, Rail ↔, Chest, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Thick rail ↕, Wall flair (west) ↕, Wall flair (south) ↔, Conveyor leftwards ⇲, 4-way shooter block, Pot, Thick rail ↔, Wall torches (north) ↔, Pit ⇲, Wall decors (west) ↕, Wall decors (east) ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8273| dl RoomDataTiles_00D1.
 RoomDataTiles_00D1:
 |1FB188| db $E1, $00 ; Floors and Layout
@@ -4983,6 +5084,7 @@ RoomDataTiles_00D1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 38 | West 10; DOORTYPE 00 | North 00; DOORTYPE 00 | North 04; DOORTYPE 00 | North 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8633| dl RoomDataDoors_00D1.
 RoomDataDoors_00D1:
 |1FB259| db $82, $38 ; DOORTYPE 38 | West 10
@@ -4993,6 +5095,7 @@ RoomDataDoors_00D1:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $08. Layer 1 has 52 object records commented as Diagonal wall B ◤ (top), Wall (top, west) ↕, Diagonal wall B ◥ (top), Wall (top, east) ↕, Diagonal wall B ◣ (top), Diagonal wall B ◢ (top), Interroom spiral stairs down (top), Pit ⇲, Rail ↔, Wall torches (south) ↔, Carpet ↕, Wall torches (north) ↔, Blocks ↕, Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, concave) ▙, Telepathy tile, Carpet ↔, Spike blocks ⇲, Ceiling (large) ⇲, Ceiling ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◥, Diagonal ceiling A ◣, Diagonal ceiling A ◢. Layer 2 has 1 object record commented as Moving wall (east) ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81C5| dl RoomDataTiles_0097.
 RoomDataTiles_0097:
 |1FB263| db $E1, $08 ; Floors and Layout
@@ -5055,6 +5158,7 @@ RoomDataTiles_0097:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 00 | West 10; DOORTYPE 00 | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8585| dl RoomDataDoors_0097.
 RoomDataDoors_0097:
 |1FB30A| db $82, $00 ; DOORTYPE 00 | West 10
@@ -5063,6 +5167,7 @@ RoomDataDoors_0097:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $08. Layer 1 has 53 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Warp tile, Wall torches (north) ↔, Warp tile (disabled), Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Pot, Orange pegs ↔, Spiked floor ⇲, Wall flair (west) ↕, Medusa head, 4-way shooter block, Rail ↔, Rail ↕, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8213| dl RoomDataTiles_00B1.
 RoomDataTiles_00B1:
 |1FB310| db $E1, $08 ; Floors and Layout
@@ -5125,6 +5230,7 @@ RoomDataTiles_00B1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 1E | North 0C; DOORTYPE 1C | North 04; DOORTYPE 00 | South 10; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85D3| dl RoomDataDoors_00B1.
 RoomDataDoors_00B1:
 |1FB3B7| db $60, $1E ; DOORTYPE 1E | North 0C
@@ -5135,6 +5241,7 @@ RoomDataDoors_00B1:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $18. Layer 1 has 54 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, convex) ▙, Corner (bottom, convex) ▟, Wall (bottom, west) ↕, Wall torches (south) ↔, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Rail ↕, Intraroom stairs north (separate layers), Wall torches (north) ↔, Wall flair (north) ↔, Thick rail ↔, Thick rail ↕, Tall torches ↔, Wall (top, west) ↕, Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Diagonal wall B ◣ (top), Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Diagonal wall B ◢ (top), Ceiling (large) ⇲, Ceiling ↕, Diagonal ceiling A ◣, Diagonal ceiling A ◢. Layer 2 has 12 object records commented as Pot, Spiked floor ⇲, Warp tile (disabled), Wall (top, north) ↔, Wall (top, south) ↔. The bytes after the layer 2 terminator have 10 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8216| dl RoomDataTiles_00B2.
 RoomDataTiles_00B2:
 |1FB3C1| db $61, $18 ; Floors and Layout
@@ -5220,6 +5327,7 @@ RoomDataTiles_00B2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 door records, commented as DOORTYPE 1E | North 02; DOORTYPE 38 | West 10; DOORTYPE 36 | North 10; DOORTYPE 40 | East 12; DOORTYPE 00 | North 04; DOORTYPE 00 | South 0C; DOORTYPE 00 | South 10; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85D6| dl RoomDataDoors_00B2.
 RoomDataDoors_00B2:
 |1FB4AD| db $10, $1E ; DOORTYPE 1E | North 02
@@ -5234,6 +5342,7 @@ RoomDataDoors_00B2:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $04. Layer 1 has 43 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Rail ↔, Intraroom stairs south (separate layers), Big chest, Rail ↕, Blocks ↔, Layer 2 pit mask (medium) ⇲, Layer 2 pit mask (large) ⇲, Blue pegs ↔, Blue pegs ↕, Chest, Spiked floor ⇲, Medusa head. Layer 2 has 4 object records commented as Wall (top, west) ↕, Wall (top, east) ↕, Floor 7 ⇲. The bytes after the layer 2 terminator have 8 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8249| dl RoomDataTiles_00C3.
 RoomDataTiles_00C3:
 |1FB4BF| db $E1, $04 ; Floors and Layout
@@ -5298,6 +5407,7 @@ RoomDataTiles_00C3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 door records, commented as DOORTYPE 1C | West 00; DOORTYPE 38 | West 0C; DOORTYPE 38 | West 0E; DOORTYPE 36 | West 10; DOORTYPE 00 | North 00; DOORTYPE 00 | West 02; DOORTYPE 00 | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8609| dl RoomDataDoors_00C3.
 RoomDataDoors_00C3:
 |1FB56C| db $02, $1C ; DOORTYPE 1C | West 00
@@ -5311,6 +5421,7 @@ RoomDataDoors_00C3:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $08. Layer 1 has 24 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Intraroom stairs north (separate layers), Wall torches (north) ↔, Wall torches (south) ↔, Wall flair (east) ↕, Pot, Wall flair (north) ↔, Wall flair (south) ↔, Thick rail ↕, Rail ↔, Spiked floor ⇲, 4-way shooter block, Chest. Layer 2 has 2 object records commented as Wall (top, north) ↔, Wall (top, south) ↔. The bytes after the layer 2 terminator have 6 object records commented as Carpet ↕, Rail ↔, Rail ↕, Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8219| dl RoomDataTiles_00B3.
 RoomDataTiles_00B3:
 |1FB57C| db $61, $08 ; Floors and Layout
@@ -5352,6 +5463,7 @@ RoomDataTiles_00B3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 door records, commented as DOORTYPE 1C | North 0C; DOORTYPE 40 | West 06; DOORTYPE 00 | North 00; DOORTYPE 00 | West 04; DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85D9| dl RoomDataDoors_00B3.
 RoomDataDoors_00B3:
 |1FB5E4| db $60, $1C ; DOORTYPE 1C | North 0C
@@ -5363,6 +5475,7 @@ RoomDataDoors_00B3:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $04. Layer 1 has 36 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Corner (bottom, concave) ▙, Wall (bottom, west) ↕, Layer 2 pit mask (large) ⇲, Deep wall (west) ↕, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (east) ↕, Deep corner (concave) ▟, Deep wall (south) ↔, Deep corner (concave) ▙, Wall torches (south) ↔, Wall torches (west) ↕, Ceiling (large) ⇲, Rail ↔, Long rail ↕. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81E9| dl RoomDataTiles_00A3.
 RoomDataTiles_00A3:
 |1FB5F0| db $E1, $04 ; Floors and Layout
@@ -5409,6 +5522,7 @@ RoomDataTiles_00A3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 00 | West 02; DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85A9| dl RoomDataDoors_00A3.
 RoomDataDoors_00A3:
 |1FB667| db $12, $00 ; DOORTYPE 00 | West 02
@@ -5417,6 +5531,7 @@ RoomDataDoors_00A3:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $1C. Layer 1 has 26 object records commented as Wall (bottom, west) ↕, Corner (bottom, concave) ▛, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Corner (bottom, concave) ▜, Wall (bottom, north) ↔, Long rail ↔, Rail ↔, Block, Wall torches (north) ↔, Pot, Intraroom stairs south (separate layers). Layer 2 has 34 object records commented as Layer 2 pit mask (large) ⇲, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (east) ↕, Deep corner (concave) ▟, Deep wall (south) ↔, Deep wall (west) ↕, Deep corner (concave) ▙, Interroom spiral stairs down (bottom), Floor 10 ⇲, Chest. The bytes after the layer 2 terminator have 16 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81E6| dl RoomDataTiles_00A2.
 RoomDataTiles_00A2:
 |1FB66D| db $61, $1C ; Floors and Layout
@@ -5502,6 +5617,7 @@ RoomDataTiles_00A2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 1C | South 0E; DOORTYPE 00 | West 02; DOORTYPE 00 | East 0E; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85A6| dl RoomDataDoors_00A2.
 RoomDataDoors_00A2:
 |1FB759| db $71, $1C ; DOORTYPE 1C | South 0E
@@ -5512,6 +5628,7 @@ RoomDataDoors_00A2:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 70 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Wall (top, west) ↕, Wall (top, south) ↔, Wall (top, east) ↕, Corner (top, concave) ▟, Corner (top, convex) ▛, Corner (top, convex) ▜, Corner (top, concave) ▙, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▛, Wall decors (north) ↔, Wall flair (east) ↕, Wall torches (east) ↕, Wall torches (south) ↔, Spiked floor ⇲, Blue pegs ↔, Blue pegs ↕, Thick rail ↔, Thick rail ↕, Pot, Medusa head, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81E3| dl RoomDataTiles_00A1.
 RoomDataTiles_00A1:
 |1FB763| db $E1, $1C ; Floors and Layout
@@ -5591,6 +5708,7 @@ RoomDataTiles_00A1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 1C | South 10; DOORTYPE 00 | East 0E, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85A3| dl RoomDataDoors_00A1.
 RoomDataDoors_00A1:
 |1FB83D| db $81, $1C ; DOORTYPE 1C | South 10
@@ -5599,6 +5717,7 @@ RoomDataDoors_00A1:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $18. Layer 1 has 49 object records commented as Diagonal wall B ◤ (top), Wall (top, west) ↕, Corner (top, concave) ▙, Diagonal wall B ◥ (top), Wall (top, east) ↕, Corner (top, concave) ▟, Interroom spiral stairs up (top), Wall torches (north) ↔, Pot, Rail ↔, Block, Big gray block, Medusa head, Rupee floor ⇲, 9 blue rupees, Corner (top, concave) ▛, Corner (top, concave) ▜, Ceiling (large) ⇲, Diagonal ceiling A ◤, Diagonal ceiling A ◥. Layer 2 has 1 object record commented as Lamp cones. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81B9| dl RoomDataTiles_0093.
 RoomDataTiles_0093:
 |1FB843| db $E2, $18 ; Floors and Layout
@@ -5658,6 +5777,7 @@ RoomDataTiles_0093:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 38 | North 0C; DOORTYPE 1C | North 10; DOORTYPE 00 | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8579| dl RoomDataDoors_0093.
 RoomDataDoors_0093:
 |1FB8E1| db $60, $38 ; DOORTYPE 38 | North 0C
@@ -5667,6 +5787,7 @@ RoomDataDoors_0093:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $08. Layer 1 has 45 object records commented as Rupee floor ⇲, 9 blue rupees, Medusa head, Thick rail ↔, Orange pegs ↕, Blue pegs ↕, Layer 2 pit mask (large) ⇲, Layer 2 pit mask (medium) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Pit edge ━━━ (south) ↔, Pit edge ━━━ (north) ↔, Conveyor rightwards ⇲, Conveyor downwards ⇲, Conveyor leftwards ⇲, Conveyor upwards ⇲, Rail ↔, Block, 4-way shooter block, Rail ↕, Pot. Layer 2 has 1 object record commented as Lamp cones. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81B6| dl RoomDataTiles_0092.
 RoomDataTiles_0092:
 |1FB8E9| db $E2, $08 ; Floors and Layout
@@ -5722,6 +5843,7 @@ RoomDataTiles_0092:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 door records, commented as DOORTYPE 2E | West 0C; DOORTYPE 2E | North 0C; DOORTYPE 00 | West 04; DOORTYPE 00 | West 10; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8576| dl RoomDataDoors_0092.
 RoomDataDoors_0092:
 |1FB97B| db $62, $2E ; DOORTYPE 2E | West 0C
@@ -5733,6 +5855,7 @@ RoomDataDoors_0092:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $04. Layer 1 has 29 object records commented as Diagonal wall B ◣ (top), Wall (top, west) ↕, Diagonal wall B ◢ (top), Wall (top, east) ↕, Corner (top, convex) ▛, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, convex) ▟, Interroom spiral stairs up (top), Pot, Block, Medusa head, Tall torches ↔, Ceiling (large) ⇲, Ceiling ↔, Diagonal ceiling A ◣, Diagonal ceiling A ◢. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81B3| dl RoomDataTiles_0091.
 RoomDataTiles_0091:
 |1FB987| db $E2, $04 ; Floors and Layout
@@ -5771,6 +5894,7 @@ RoomDataTiles_0091:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8573| dl RoomDataDoors_0091.
 RoomDataDoors_0091:
 |1FB9E6| db $83, $00 ; DOORTYPE 00 | East 10
@@ -5778,6 +5902,7 @@ RoomDataDoors_0091:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 55 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Wall (top, west) ↕, Diagonal wall B ◥ (top), Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, south) ↔, Diagonal wall B ◢ (top), Corner (top, convex) ▛, Corner (top, convex) ▜, Pit ⇲, Interroom spiral stairs down (top), Tall torches ↔, Medusa head, Orange pegs ↕, Boss entrance, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Ceiling (large) ⇲, Ceiling ↔, Intraroom stairs north (merged layers). Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81E0| dl RoomDataTiles_00A0.
 RoomDataTiles_00A0:
 |1FB9EA| db $E1, $1C ; Floors and Layout
@@ -5843,6 +5968,7 @@ RoomDataTiles_00A0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 1E | North 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85A0| dl RoomDataDoors_00A0.
 RoomDataDoors_00A0:
 |1FBA9A| db $00, $1E ; DOORTYPE 1E | North 00
@@ -5850,6 +5976,7 @@ RoomDataDoors_00A0:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 3 object records commented as Wall torches (south) ↔, Vitreous goo damage. Layer 2 has 1 object record commented as Vitreous goo graphics. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81B0| dl RoomDataTiles_0090.
 RoomDataTiles_0090:
 |1FBA9E| db $E1, $00 ; Floors and Layout
@@ -5863,6 +5990,7 @@ RoomDataTiles_0090:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8570| dl RoomDataDoors_0090.
 RoomDataDoors_0090:
 |1FBAB2| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -5870,6 +5998,7 @@ RoomDataDoors_0090:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $08. Layer 1 has 48 object records commented as Pot, Block, Spike blocks ⇲, Drapes (north) ↔, Drapes (west) ↕, Thick rail ↕, Star tile (disabled), Star tile (enabled), Pit, Thick rail ↔, Drapes (east) ↕, Pit ⇲, Blocks ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8102| dl RoomDataTiles_0056.
 RoomDataTiles_0056:
 |1FBAB6| db $E1, $08 ; Floors and Layout
@@ -5927,6 +6056,7 @@ RoomDataTiles_0056:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 1C | North 0C; DOORTYPE 0A | South 0C; DOORTYPE 00 | West 10; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84C2| dl RoomDataDoors_0056.
 RoomDataDoors_0056:
 |1FBB4E| db $60, $1C ; DOORTYPE 1C | North 0C
@@ -5937,6 +6067,7 @@ RoomDataDoors_0056:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 38 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Pot, Thick rail ↕, Thick rail ↔, Chest, Rail ↕, Statues ↔, Blocks ↔, Drapes (east) ↕, Drapes (west) ↕, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8105| dl RoomDataTiles_0057.
 RoomDataTiles_0057:
 |1FBB58| db $E1, $00 ; Floors and Layout
@@ -5984,6 +6115,7 @@ RoomDataTiles_0057:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 2E | West 0C; DOORTYPE 36 | North 0C; DOORTYPE 1C | East 10; DOORTYPE 0A | South 0C; DOORTYPE 00 | West 04; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84C5| dl RoomDataDoors_0057.
 RoomDataDoors_0057:
 |1FBBD2| db $62, $2E ; DOORTYPE 2E | West 0C
@@ -5996,6 +6128,7 @@ RoomDataDoors_0057:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $08. Layer 1 has 90 object records commented as Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Wall (top, west) ↕, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▛, Corner (top, concave) ▟, Corner (top, convex) ▛, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▜, Pit, Wall crack (south), Rail ↕, Pot, Pit ⇲, Thick rail ↕, Thick rail ↔, Statues ↔, Big chest, Drapes (north) ↔, Wall decors (north) ↔, Drapes (east) ↕, Spike blocks ⇲, Star tile (enabled), Star tile (disabled), Chest, Ceiling (large) ⇲, Ceiling ↔, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8108| dl RoomDataTiles_0058.
 RoomDataTiles_0058:
 |1FBBE0| db $E1, $08 ; Floors and Layout
@@ -6095,6 +6228,7 @@ RoomDataTiles_0058:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 30 | North 00; DOORTYPE 1C | West 04; DOORTYPE 1C | South 10; DOORTYPE 2E | West 0C; DOORTYPE 0A | South 0C; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84C8| dl RoomDataDoors_0058.
 RoomDataDoors_0058:
 |1FBCF6| db $00, $30 ; DOORTYPE 30 | North 00
@@ -6107,6 +6241,7 @@ RoomDataDoors_0058:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $04. Layer 1 has 89 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◥ (top), Wall (top, west) ↕, Wall (top, east) ↕, Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▜, Corner (top, convex) ▙, Drapes (north) ↔, Wall decors (north) ↔, Wall decors (south) ↔, Layer 2 pit mask (large) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Pit edge ━━┛ (south) ↔, Pit edge ━━┓ (north) ↔, Pit edge ┗━━ (south) ↔, Pit edge ┏━━ (north) ↔, Pot, Block, Chest, Drapes (west) ↕, Drapes (east) ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◥, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8135| dl RoomDataTiles_0067.
 RoomDataTiles_0067:
 |1FBD04| db $E1, $04 ; Floors and Layout
@@ -6205,6 +6340,7 @@ RoomDataTiles_0067:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 00 | North 04; DOORTYPE 00 | West 10; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84F5| dl RoomDataDoors_0067.
 RoomDataDoors_0067:
 |1FBE17| db $20, $00 ; DOORTYPE 00 | North 04
@@ -6214,6 +6350,7 @@ RoomDataDoors_0067:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 73 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Diagonal wall B ◤ (top), Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Diagonal wall B ◢ (top), Corner (top, convex) ▜, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Corner (top, concave) ▜, Spike blocks ⇲, Pot, Thick rail ↕, Chest, Block, Blocks ↕, Drapes (west) ↕, Drapes (north) ↔, Wall decors (north) ↔, Ceiling (large) ⇲, Diagonal ceiling A ◤, Diagonal ceiling A ◢, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8138| dl RoomDataTiles_0068.
 RoomDataTiles_0068:
 |1FBE1F| db $E1, $1C ; Floors and Layout
@@ -6296,6 +6433,7 @@ RoomDataTiles_0068:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | West 04; DOORTYPE 1C | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84F8| dl RoomDataDoors_0068.
 RoomDataDoors_0068:
 |1FBF02| db $22, $18 ; DOORTYPE 18 | West 04
@@ -6304,6 +6442,7 @@ RoomDataDoors_0068:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $51, $04. Layer 1 has 43 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Long rail ↕, Rail ↕, Rail ↔, Block, Intraroom stairs north (separate layers), Intraroom stairs south (separate layers), Pot, Drapes (north) ↔. Layer 2 has 22 object records commented as Wall (top, north) ↔, Wall (top, south) ↔, Thick rail ↔, Thick rail ↕, Chest, Pot. The bytes after the layer 2 terminator have 12 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F810B| dl RoomDataTiles_0059.
 RoomDataTiles_0059:
 |1FBF08| db $51, $04 ; Floors and Layout
@@ -6390,6 +6529,7 @@ RoomDataTiles_0059:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 1C | North 00; DOORTYPE 0A | South 0C; DOORTYPE 40 | West 12; DOORTYPE 40 | West 16, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84CB| dl RoomDataDoors_0059.
 RoomDataDoors_0059:
 |1FBFF7| db $00, $1C ; DOORTYPE 1C | North 00
@@ -6400,6 +6540,7 @@ RoomDataDoors_0059:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $08. Layer 1 has 97 object records commented as Drapes (north) ↔, Drapes (west) ↕, Drapes (east) ↕, Block, Tall torches ↔, Floor 1 ⇲, Pit, Pot, Star tile (enabled), Star tile (disabled), Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Corner (top, concave) ▙, Corner (top, convex) ▜, Pit ⇲, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80DB| dl RoomDataTiles_0049.
 RoomDataTiles_0049:
 |1FC001| db $E1, $08 ; Floors and Layout
@@ -6506,6 +6647,7 @@ RoomDataTiles_0049:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 32 | North 00; DOORTYPE 36 | West 0C; DOORTYPE 1C | South 0C; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F849B| dl RoomDataDoors_0049.
 RoomDataDoors_0049:
 |1FC12C| db $00, $32 ; DOORTYPE 32 | North 00
@@ -6516,6 +6658,7 @@ RoomDataDoors_0049:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $18. Layer 1 has 22 object records commented as Diagonal wall B ◣ (top), Wall (top, west) ↕, Diagonal wall B ◥ (top), Wall (top, east) ↕, Drapes (north) ↔, Pot, Spike blocks ⇲, Drapes (west) ↕, Corner (top, concave) ▜, Corner (top, concave) ▟, Thick rail ↕, Pit ⇲, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80AB| dl RoomDataTiles_0039.
 RoomDataTiles_0039:
 |1FC136| db $81, $18 ; Floors and Layout
@@ -6547,6 +6690,7 @@ RoomDataTiles_0039:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | South 0C; DOORTYPE 1C | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F846B| dl RoomDataDoors_0039.
 RoomDataDoors_0039:
 |1FC180| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -6555,6 +6699,7 @@ RoomDataDoors_0039:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E5, $00. Layer 1 has 10 object records commented as Spike blocks ⇲. Layer 2 has 16 object records commented as Conveyor floor ⇲. The bytes after the layer 2 terminator have 6 object records commented as Layer 2 mask (large) ⇲, Block. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F807B| dl RoomDataTiles_0029.
 RoomDataTiles_0029:
 |1FC186| db $E5, $00 ; Floors and Layout
@@ -6596,12 +6741,14 @@ RoomDataTiles_0029:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F843B| dl RoomDataDoors_0029.
 RoomDataDoors_0029:
 |1FC1EE| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $18. Layer 1 has 43 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, convex) ▛, Corner (top, concave) ▙, Wall (top, west) ↕, Interroom spiral stairs down (top), Telepathy tile, Wall decors (north) ↔, Large decor, Icy floor B ⇲| { 08, 2B }, Icy floor B ⇲| { 12, 2B }, Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, east) ↕, Ceiling (large) ⇲, Ceiling ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Freezor hole. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F802A| dl RoomDataTiles_000E.
 RoomDataTiles_000E:
 |1FC1F0| db $E1, $18 ; Floors and Layout
@@ -6654,6 +6801,7 @@ RoomDataTiles_000E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 22 | North 0C; DOORTYPE 18 | West 10; DOORTYPE 0A | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83EA| dl RoomDataDoors_000E.
 RoomDataDoors_000E:
 |1FC279| db $60, $22 ; DOORTYPE 22 | North 0C
@@ -6663,6 +6811,7 @@ RoomDataDoors_000E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $00. Layer 1 has 71 object records commented as Bombable floor, Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Wall (top, south) ↔, Corner (top, concave) ▜, Corner (top, convex) ▙, Interroom spiral stairs up (top), Wall flair (west) ↕, Wall flair (south) ↔, Pressure plate, Corner (top, concave) ▙, Corner (top, convex) ▜, Block, Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Thick rail ↔, Thick rail ↕, Pot, Blue pegs ↔, Orange pegs ↔, Ceiling (large) ⇲, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F805A| dl RoomDataTiles_001E.
 RoomDataTiles_001E:
 |1FC281| db $81, $00 ; Floors and Layout
@@ -6743,6 +6892,7 @@ RoomDataTiles_001E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 18 | East 10; DOORTYPE 18 | West 10; DOORTYPE 36 | North 10; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F841A| dl RoomDataDoors_001E.
 RoomDataDoors_001E:
 |1FC35E| db $83, $18 ; DOORTYPE 18 | East 10
@@ -6753,6 +6903,7 @@ RoomDataDoors_001E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $18. Layer 1 has 21 object records commented as Icy floor B ⇲| { 05, 27 }, Icy floor B ⇲| { 13, 27 }, Icy floor B ⇲| { 05, 37 }, Icy floor B ⇲| { 13, 37 }, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Thick rail ↔, Thick rail ↕, Pot, Chest, Interroom stairs (down), Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F805D| dl RoomDataTiles_001F.
 RoomDataTiles_001F:
 |1FC368| db $E1, $18 ; Floors and Layout
@@ -6783,6 +6934,7 @@ RoomDataTiles_001F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | West 04; DOORTYPE 38 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F841D| dl RoomDataDoors_001F.
 RoomDataDoors_001F:
 |1FC3AF| db $22, $18 ; DOORTYPE 18 | West 04
@@ -6791,6 +6943,7 @@ RoomDataDoors_001F:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 9 object records commented as Icy floor B ⇲| { 25, 07 }, Icy floor B ⇲| { 33, 07 }, Icy floor B ⇲| { 25, 17 }, Icy floor B ⇲| { 33, 17 }, Chest, Thick rail ↕, Thick rail ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F808A| dl RoomDataTiles_002E.
 RoomDataTiles_002E:
 |1FC3B5| db $E1, $00 ; Floors and Layout
@@ -6809,6 +6962,7 @@ RoomDataTiles_002E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 00 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F844A| dl RoomDataDoors_002E.
 RoomDataDoors_002E:
 |1FC3D8| db $20, $00 ; DOORTYPE 00 | North 04
@@ -6816,6 +6970,7 @@ RoomDataDoors_002E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $14. Layer 1 has 28 object records commented as Wall columns (north) ↔, Wall columns (south) ↔, Telepathy tile, Fake bombable floor, Spike blocks ⇲, Babasu hole (north), Babasu hole (south), Thick rail ↔, Pot, Thick rail ↕. Layer 2 has 8 object records commented as Conveyor floor ⇲. The bytes after the layer 2 terminator have 18 object records commented as Layer 2 mask (large) ⇲, Spike blocks ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80BA| dl RoomDataTiles_003E.
 RoomDataTiles_003E:
 |1FC3DC| db $E1, $14 ; Floors and Layout
@@ -6879,6 +7034,7 @@ RoomDataTiles_003E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | North 10; DOORTYPE 1C | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F847A| dl RoomDataDoors_003E.
 RoomDataDoors_003E:
 |1FC486| db $80, $18 ; DOORTYPE 18 | North 10
@@ -6887,6 +7043,7 @@ RoomDataDoors_003E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $18. Layer 1 has 45 object records commented as Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Wall (top, west) ↕, Corner (top, convex) ▟, Corner (top, concave) ▛, Corner (top, convex) ▛, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▙, Large decor, Interroom stairs (up), Pot, Chest, Hammer peg, Big gray block, Interroom spiral stairs down (top), Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80BD| dl RoomDataTiles_003F.
 RoomDataTiles_003F:
 |1FC48C| db $E1, $18 ; Floors and Layout
@@ -6941,6 +7098,7 @@ RoomDataTiles_003F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F847D| dl RoomDataDoors_003F.
 RoomDataDoors_003F:
 |1FC51B| db $82, $18 ; DOORTYPE 18 | West 10
@@ -6948,6 +7106,7 @@ RoomDataDoors_003F:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $14. Layer 1 has 49 object records commented as Pit ⇲, Layer 2 pit mask (large) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Layer 2 pit mask (medium) ⇲, Pit edge ━━━ (south) ↔, Pit edge ━━┛ (south) ↔, Pit edge ┏━━ (north) ↔, Block, Orange pegs ↕, Pot, Corner (top, concave) ▛, Corner (top, concave) ▙, Wall (top, north) ↔, Corner (top, concave) ▜, Corner (top, convex) ▜, Wall (top, south) ↔, Wall (top, west) ↕, Pressure plate, Interroom spiral stairs down (top), Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80EA| dl RoomDataTiles_004E.
 RoomDataTiles_004E:
 |1FC51F| db $E1, $14 ; Floors and Layout
@@ -7006,6 +7165,7 @@ RoomDataTiles_004E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | West 0C; DOORTYPE 1C | North 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84AA| dl RoomDataDoors_004E.
 RoomDataDoors_004E:
 |1FC5BA| db $62, $18 ; DOORTYPE 18 | West 0C
@@ -7014,6 +7174,7 @@ RoomDataDoors_004E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $00. Layer 1 has 80 object records commented as Icy floor A ⇲, Spike blocks ⇲, Block, Interroom stairs (down), Thick rail ↕, Blocks ↕, Corner (top, concave) ▛, Wall (top, west) ↕, Wall (top, north) ↔, Corner (top, convex) ▟, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, concave) ▙, Corner (top, convex) ▜, Corner (top, convex) ▛, Floor 1 ⇲, Blocks ↔, Pot, Medusa head, Ceiling (large) ⇲, Ceiling ↕, Thick rail ↔, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F811A| dl RoomDataTiles_005E.
 RoomDataTiles_005E:
 |1FC5C0| db $81, $00 ; Floors and Layout
@@ -7103,6 +7264,7 @@ RoomDataTiles_005E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 1C | East 10; DOORTYPE 38 | North 10; DOORTYPE 00 | South 10; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84DA| dl RoomDataDoors_005E.
 RoomDataDoors_005E:
 |1FC6B8| db $83, $1C ; DOORTYPE 1C | East 10
@@ -7113,6 +7275,7 @@ RoomDataDoors_005E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 16 object records commented as Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Wall (top, west) ↕, Corner (top, convex) ▟, Corner (top, concave) ▛, Ceiling ↕, Wall crack (east), Spiked floor ⇲, Rail ↔, Pot, Chest, Interroom spiral stairs up (top), Interroom spiral stairs down (top). Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F811D| dl RoomDataTiles_005F.
 RoomDataTiles_005F:
 |1FC6C2| db $E1, $00 ; Floors and Layout
@@ -7138,6 +7301,7 @@ RoomDataTiles_005F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 1C | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84DD| dl RoomDataDoors_005F.
 RoomDataDoors_005F:
 |1FC6FA| db $22, $1C ; DOORTYPE 1C | West 04
@@ -7145,6 +7309,7 @@ RoomDataDoors_005F:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 23 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▙, Corner (top, concave) ▟, Icy floor B ⇲| { 26, 0F }, Icy floor B ⇲| { 36, 0F }, Icy floor B ⇲| { 2E, 07 }, Interroom spiral stairs up (top), Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F814A| dl RoomDataTiles_006E.
 RoomDataTiles_006E:
 |1FC6FE| db $E1, $00 ; Floors and Layout
@@ -7177,6 +7342,7 @@ RoomDataTiles_006E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F850A| dl RoomDataDoors_006E.
 RoomDataDoors_006E:
 |1FC74B| db $20, $18 ; DOORTYPE 18 | North 04
@@ -7184,6 +7350,7 @@ RoomDataDoors_006E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $08. Layer 1 has 37 object records commented as Bombable floor, Icy floor A ⇲, Fake bombable floor, Thick rail ↕, Pit ⇲, Interroom stairs (up), Pot, Telepathy tile, Spike blocks ⇲, Block, Chest, Freezor hole, Wall decors (north) ↔, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F817A| dl RoomDataTiles_007E.
 RoomDataTiles_007E:
 |1FC74F| db $81, $08 ; Floors and Layout
@@ -7230,6 +7397,7 @@ RoomDataTiles_007E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 1C | South 10; DOORTYPE 36 | West 10; DOORTYPE 00 | East 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F853A| dl RoomDataDoors_007E.
 RoomDataDoors_007E:
 |1FC7C6| db $81, $1C ; DOORTYPE 1C | South 10
@@ -7239,6 +7407,7 @@ RoomDataDoors_007E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $08. Layer 1 has 27 object records commented as Layer 2 pit mask (large) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge (east) ↕, Pit edge ┗━━ (south) ↔, Layer 2 pit mask (medium) ⇲, Pit edge ┏━━ (north) ↔, Pit edge ┗━┛ (south) ↔, Pit edge ━━┛ (south) ↔, Block, Wall flair (west) ↕, Wall flair (east) ↕, Wall decors (south) ↔, Rail ↔, Thick rail ↕, Interroom spiral stairs up (top). Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F817D| dl RoomDataTiles_007F.
 RoomDataTiles_007F:
 |1FC7CE| db $E1, $08 ; Floors and Layout
@@ -7275,6 +7444,7 @@ RoomDataTiles_007F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | West 00; DOORTYPE 00 | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F853D| dl RoomDataDoors_007F.
 RoomDataDoors_007F:
 |1FC827| db $02, $18 ; DOORTYPE 18 | West 00
@@ -7283,6 +7453,7 @@ RoomDataDoors_007F:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 8 object records commented as Interroom spiral stairs down (top), Wall decors (south) ↔, Pot, Freezor hole, Thick rail ↕, Thick rail ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81AA| dl RoomDataTiles_008E.
 RoomDataTiles_008E:
 |1FC82D| db $E1, $00 ; Floors and Layout
@@ -7300,6 +7471,7 @@ RoomDataTiles_008E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 1C | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F856A| dl RoomDataDoors_008E.
 RoomDataDoors_008E:
 |1FC84D| db $20, $1C ; DOORTYPE 1C | North 04
@@ -7307,6 +7479,7 @@ RoomDataDoors_008E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $00. Layer 1 has 37 object records commented as Interroom spiral stairs down (top), Freezor hole, Wall decors (north) ↔, Wall flair (north) ↔, Wall flair (west) ↕, Orange pegs ↕, Thick rail ↔, Blue pegs ↕, Blocks ↔, Pit ⇲, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall (top, east) ↕, Corner (top, concave) ▟, Corner (top, convex) ▛, Thick rail ↕, Big chest, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81DA| dl RoomDataTiles_009E.
 RoomDataTiles_009E:
 |1FC851| db $81, $00 ; Floors and Layout
@@ -7353,6 +7526,7 @@ RoomDataTiles_009E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 22 | North 04; DOORTYPE 1E | North 10; DOORTYPE 00 | West 10; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F859A| dl RoomDataDoors_009E.
 RoomDataDoors_009E:
 |1FC8C8| db $20, $22 ; DOORTYPE 22 | North 04
@@ -7363,6 +7537,7 @@ RoomDataDoors_009E:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 31 object records commented as Icy floor B ⇲| { 05, 27 }, Icy floor B ⇲| { 13, 27 }, Icy floor B ⇲| { 05, 37 }, Icy floor B ⇲| { 13, 37 }, Wall decors (north) ↔, Wall decors (east) ↕, Babasu hole (north), Babasu hole (south), Blocks ↔, Pot. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81DD| dl RoomDataTiles_009F.
 RoomDataTiles_009F:
 |1FC8D2| db $E1, $00 ; Floors and Layout
@@ -7403,6 +7578,7 @@ RoomDataTiles_009F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | West 04; DOORTYPE 18 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F859D| dl RoomDataDoors_009F.
 RoomDataDoors_009F:
 |1FC937| db $22, $18 ; DOORTYPE 18 | West 04
@@ -7411,6 +7587,7 @@ RoomDataDoors_009F:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 16 object records commented as Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Pot, Wall decors (north) ↔, Chest, Interroom spiral stairs up (top), Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F820A| dl RoomDataTiles_00AE.
 RoomDataTiles_00AE:
 |1FC93D| db $E1, $00 ; Floors and Layout
@@ -7436,6 +7613,7 @@ RoomDataTiles_00AE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 00 | East 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85CA| dl RoomDataDoors_00AE.
 RoomDataDoors_00AE:
 |1FC975| db $63, $00 ; DOORTYPE 00 | East 0C
@@ -7443,6 +7621,7 @@ RoomDataDoors_00AE:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 32 object records commented as Layer 2 pit mask (medium) ⇲, Layer 2 pit mask (large) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━━ (south) ↔, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Pit edge ━━┓ (north) ↔, Pit edge ━━━ (north) ↔, Icy floor B ⇲| { 0C, 08 }, Icy floor B ⇲| { 12, 08 }, Block, Icy floor B ⇲| { 08, 14 }, Icy floor B ⇲| { 06, 0E }, Icy floor B ⇲| { 06, 10 }. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F820D| dl RoomDataTiles_00AF.
 RoomDataTiles_00AF:
 |1FC979| db $E1, $00 ; Floors and Layout
@@ -7484,6 +7663,7 @@ RoomDataTiles_00AF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 00 | North 00; DOORTYPE 00 | West 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85CD| dl RoomDataDoors_00AF.
 RoomDataDoors_00AF:
 |1FC9E1| db $00, $00 ; DOORTYPE 00 | North 00
@@ -7492,6 +7672,7 @@ RoomDataDoors_00AF:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $0C. Layer 1 has 19 object records commented as Pot, Interroom spiral stairs up (top), Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Large brazier, Warp tile (disabled), Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢, Freezor hole, Wall decors (north) ↔, Wall columns (north) ↔, Wall columns (south) ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F823A| dl RoomDataTiles_00BE.
 RoomDataTiles_00BE:
 |1FC9E7| db $E1, $0C ; Floors and Layout
@@ -7520,6 +7701,7 @@ RoomDataTiles_00BE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | South 10; DOORTYPE 1C | East 10; DOORTYPE 00 | North 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85FA| dl RoomDataDoors_00BE.
 RoomDataDoors_00BE:
 |1FCA28| db $81, $18 ; DOORTYPE 18 | South 10
@@ -7530,6 +7712,7 @@ RoomDataDoors_00BE:
 ;===================================================================================================
 
 RoomDataTiles_004F:
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 27 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Blue pegs ↔, Pot, Icy floor B ⇲| { 28, 0A }, Icy floor B ⇲| { 28, 14 }, Large decor, Warp tile, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entries are |1F80ED| dl RoomDataTiles_004F and |1F823D| dl RoomDataTiles_00BF.
 RoomDataTiles_00BF:
 |1FCA30| db $E1, $00 ; Floors and Layout
@@ -7567,6 +7750,7 @@ RoomDataTiles_00BF:
 ;---------------------------------------------------------------------------------------------------
 
 RoomDataDoors_004F:
+; Data. 1 door record, commented as DOORTYPE 1C | West 04, then the end marker $FF, $FF.
 ; The pointer table entries are |1F84AD| dl RoomDataDoors_004F and |1F85FD| dl RoomDataDoors_00BF.
 RoomDataDoors_00BF:
 |1FCA89| db $22, $1C ; DOORTYPE 1C | West 04
@@ -7574,6 +7758,7 @@ RoomDataDoors_00BF:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $00. Layer 1 has 24 object records commented as Corner (top, convex) ▛, Wall (top, east) ↕, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▜, Wall (top, west) ↕, Corner (top, concave) ▙, Rail ↕, Pot, Statues ↔, Big gray block, Hammer peg, Large decor, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F826A| dl RoomDataTiles_00CE.
 RoomDataTiles_00CE:
 |1FCA8D| db $81, $00 ; Floors and Layout
@@ -7607,6 +7792,7 @@ RoomDataTiles_00CE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F862A| dl RoomDataDoors_00CE.
 RoomDataDoors_00CE:
 |1FCADD| db $20, $18 ; DOORTYPE 18 | North 04
@@ -7614,6 +7800,7 @@ RoomDataDoors_00CE:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E4, $00. Layer 1 has no object record. Layer 2 has 1 object record commented as Kholdstare's shell. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F829A| dl RoomDataTiles_00DE.
 RoomDataTiles_00DE:
 |1FCAE1| db $E4, $00 ; Floors and Layout
@@ -7624,12 +7811,14 @@ RoomDataTiles_00DE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F865A| dl RoomDataDoors_00DE.
 RoomDataDoors_00DE:
 |1FCAEC| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $1C. Layer 1 has 101 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Wall (top, west) ↕, Diagonal ceiling A ◥, Diagonal wall B ◥ (top), Wall (top, east) ↕, Corner (top, concave) ▜, Wall (top, north) ↔, Diagonal wall B ◢ (top), Interroom spiral stairs down (top), Floor 7 ⇲, Layer 2 pit mask (large) ⇲, Layer 2 pit mask (medium) ⇲, Long rail ↕, Rail ↔, Rail ↕, Wall columns (north) ↔, Wall torches (north) ↔, Wall decors (north) ↔, Wall columns (west) ↕, Wall torches (west) ↕, Wall columns (east) ↕, Wall torches (east) ↕, Wall columns (south) ↔, Wall torches (south) ↔, Wall decors (south) ↔, Long rail ↔, Pit edge ━━━ (south) ↔, Pit edge (east) ↕, Pit edge ━━┛ (south) ↔, Pit edge ━━┓ (north) ↔, Pit edge ━━━ (north) ↔, Pit edge (west) ↕, Pit edge ┏━━ (north) ↔, Pit edge ┗━━ (south) ↔, Pit edge ┏━┓ E (north) ↔, Pit edge ┗━┛ (south) ↔, Intraroom stairs north (merged layers), Wall (bottom, south) ↔, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◢, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8015| dl RoomDataTiles_0007.
 RoomDataTiles_0007:
 |1FCAEE| db $81, $1C ; Floors and Layout
@@ -7740,12 +7929,14 @@ RoomDataTiles_0007:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F83D5| dl RoomDataDoors_0007.
 RoomDataDoors_0007:
 |1FCC25| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $1C. Layer 1 has 86 object records commented as Corner (top, concave) ▛, Diagonal ceiling A ◤, Diagonal wall B ◤ (top), Wall (top, west) ↕, Wall (top, north) ↔, Diagonal wall B ◣ (top), Corner (top, concave) ▜, Diagonal ceiling A ◥, Diagonal wall B ◥ (top), Wall (top, east) ↕, Diagonal wall B ◢ (top), Wall columns (north) ↔, Wall decors (north) ↔, Wall crack (north), Pit ⇲, Rail ↔, Rail ↕, Layer 2 pit mask (medium) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge (east) ↕, Pit edge ┗━┛ (south) ↔, Wall crack (west), Pit, Block, Warp tile (disabled), Star tile (enabled), Layer 2 pit mask (large) ⇲, Pit edge ┏━━ (north) ↔, Pit edge ━━┛ (south) ↔, Orange pegs ↕, Orange pegs ↔, Pot, Boss entrance, Wall columns (east) ↕, Wall crack (east), Wall columns (south) ↔, Interroom spiral stairs up (top), Interroom spiral stairs down (top), Ceiling (large) ⇲, Ceiling ↕, Ceiling ↔, Diagonal ceiling A ◣, Diagonal ceiling A ◢. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8045| dl RoomDataTiles_0017.
 RoomDataTiles_0017:
 |1FCC27| db $81, $1C ; Floors and Layout
@@ -7841,12 +8032,14 @@ RoomDataTiles_0017:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F8405| dl RoomDataDoors_0017.
 RoomDataDoors_0017:
 |1FCD31| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $1C. Layer 1 has 103 object records commented as Corner (top, concave) ▛, Diagonal ceiling A ◤, Diagonal wall B ◤ (top), Wall (top, west) ↕, Wall (top, north) ↔, Diagonal wall B ◣ (top), Corner (top, concave) ▜, Diagonal ceiling A ◥, Diagonal wall B ◥ (top), Wall (top, east) ↕, Diagonal wall B ◢ (top), Wall decors (north) ↔, Wall torches (north) ↔, Wall columns (west) ↕, Wall torches (west) ↕, Wall columns (east) ↕, Wall torches (east) ↕, Wall columns (south) ↔, Wall torches (south) ↔, Layer 2 pit mask (medium) ⇲, Pit edge ┏━┓ E (north) ↔, Rail ↕, Pit edge ━━━ (north) ↔, Floor 1 ⇲, Thick rail ↕, Thick rail ↔, Big chest, Star tile (enabled), Pit, Large brazier, Tall torches ↔, Rail ↔, Pot, Large decor, Telepathy tile, Chest, Star tile (disabled), Interroom spiral stairs up (top), Interroom spiral stairs down (top), Ceiling (large) ⇲, Ceiling ↕, Diagonal ceiling A ◣, Diagonal ceiling A ◢. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8075| dl RoomDataTiles_0027.
 RoomDataTiles_0027:
 |1FCD33| db $81, $1C ; Floors and Layout
@@ -7959,12 +8152,14 @@ RoomDataTiles_0027:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F8435| dl RoomDataDoors_0027.
 RoomDataDoors_0027:
 |1FCE70| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $18. Layer 1 has 71 object records commented as Diagonal wall B ◤ (top), Wall (top, west) ↕, Corner (top, concave) ▜, Diagonal ceiling A ◥, Diagonal wall B ◥ (top), Wall (top, east) ↕, Wall (top, north) ↔, Corner (top, concave) ▛, Diagonal ceiling A ◤, Ceiling ↔, Ceiling (large) ⇲, Diagonal wall B ◢ (top), Diagonal wall B ◣ (top), Wall torches (north) ↔, Wall columns (north) ↔, Thick rail ↕, Blue pegs ↔, Star tile (disabled), Star tile (enabled), Large brazier, Wall torches (south) ↔, Interroom spiral stairs up (top), Interroom spiral stairs down (top), Pit, Wall columns (east) ↕, Wall columns (west) ↕, Rail ↕, Pit ⇲, Pot, Diagonal ceiling A ◣, Diagonal ceiling A ◢, Blue pegs ↕, Orange pegs ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8093| dl RoomDataTiles_0031.
 RoomDataTiles_0031:
 |1FCE72| db $81, $18 ; Floors and Layout
@@ -8045,6 +8240,7 @@ RoomDataTiles_0031:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 1E | North 0C; DOORTYPE 36 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8453| dl RoomDataDoors_0031.
 RoomDataDoors_0031:
 |1FCF4F| db $60, $1E ; DOORTYPE 1E | North 0C
@@ -8053,6 +8249,7 @@ RoomDataDoors_0031:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $22, $1C. Layer 1 has 29 object records commented as Diagonal wall B ◤ (top), Wall (top, west) ↕, Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Wall (top, east) ↕, Diagonal wall B ◢ (top), Diagonal wall B ◤ (bottom), Diagonal wall B ◣ (bottom), Wall (bottom, west) ↕, Wall (bottom, north) ↔, Diagonal wall B ◥ (bottom), Diagonal wall B ◢ (bottom), Wall (bottom, east) ↕, Wall (bottom, south) ↔, Wall torches (north) ↔, Wall decors (north) ↔, Wall decors (south) ↔, Wall torches (west) ↕, Wall torches (east) ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢. Layer 2 has 81 object records commented as Large brazier, Small torch (lit), Large decor, Diagonal ceiling A ◢, Diagonal ceiling A ◥, Diagonal ceiling A ◣, Diagonal ceiling A ◤, Diagonal wall B ◢ (top), Wall (top, south) ↔, Chest platform (tall) ⇲, Platform stairs ↔, Chest, Telepathy tile, Rail ↔, Rail ↕, Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◤ (top), Wall (top, north) ↔, Wall (top, east) ↕, Wall (top, west) ↕, Ceiling (large) ⇲, Ceiling ↕, Blue pegs ↔, Orange pegs ↔, Blue pegs ↕, Orange pegs ↕, Interroom spiral stairs up (top), Interroom spiral stairs down (top), Interroom spiral stairs down (bottom). The bytes after the layer 2 terminator have 21 object records commented as Diagonal layer 2 mask B ◢, Diagonal layer 2 mask B ◥, Diagonal layer 2 mask B ◣, Diagonal layer 2 mask B ◤, Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8165| dl RoomDataTiles_0077.
 RoomDataTiles_0077:
 |1FCF55| db $22, $1C ; Floors and Layout
@@ -8193,6 +8390,7 @@ RoomDataTiles_0077:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 26 | North 06; DOORTYPE 0C | South 14, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8525| dl RoomDataDoors_0077.
 RoomDataDoors_0077:
 |1FD0E6| db $30, $26 ; DOORTYPE 26 | North 06
@@ -8201,6 +8399,7 @@ RoomDataDoors_0077:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $ED, $00. Layer 1 has 65 object records commented as Diagonal wall B ◤ (top), Wall (top, west) ↕, Diagonal wall B ◥ (top), Wall (top, east) ↕, Wall (top, north) ↔, Corner (top, concave) ▜, Diagonal ceiling A ◥, Diagonal ceiling A ◤, Ceiling ↔, Ceiling (large) ⇲, Wall columns (west) ↕, Interroom spiral stairs up (top), Wall columns (east) ↕, Pot, Rail ↕, Rail ↔, Orange pegs ↕, Blue pegs ↕, Orange pegs ↔, Wall columns (south) ↔, Wall columns (north) ↔, Wall torches (north) ↔, Wall torches (south) ↔, Tall torches ↔, Carpet ↔, Carpet trim ↔, Carpet trim ↕, Chest. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8195| dl RoomDataTiles_0087.
 RoomDataTiles_0087:
 |1FD0EC| db $ED, $00 ; Floors and Layout
@@ -8275,6 +8474,7 @@ RoomDataTiles_0087:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 38 | West 0C; DOORTYPE 00 | North 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8555| dl RoomDataDoors_0087.
 RoomDataDoors_0087:
 |1FD1B7| db $62, $38 ; DOORTYPE 38 | West 0C
@@ -8283,6 +8483,7 @@ RoomDataDoors_0087:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $10. Layer 1 has 18 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Water floor ⇲, Water edge ┏━┓ (concave) ↔, Water edge (west) ↕, Water edge ┗━┛ (concave) ↔, Water edge (east) ↕, Warp tile, Ceiling ↕, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81F5| dl RoomDataTiles_00A7.
 RoomDataTiles_00A7:
 |1FD1BD| db $E2, $10 ; Floors and Layout
@@ -8310,12 +8511,14 @@ RoomDataTiles_00A7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F85B5| dl RoomDataDoors_00A7.
 RoomDataDoors_00A7:
 |1FD1FB| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $1C. Layer 1 has 71 object records commented as Wall (bottom, north) ↔, Wall (bottom, west) ↕, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Corner (bottom, concave) ▛, Corner (bottom, convex) ▟, Corner (bottom, convex) ▙, Corner (bottom, convex) ▜, Corner (bottom, convex) ▛, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Rail ↔, Rail ↕, Jump ledge (south) ↔, Long rail ↕, Jump ledge (east) ↕, Jump ledge (west) ↕, Pot, Intraroom stairs north (separate layers), Intraroom stairs south (separate layers). Layer 2 has 28 object records commented as Wall (top, north) ↔, Wall (top, west) ↕, Wall (top, east) ↕, Wall (top, south) ↔, Pot, Carpet ↔, Carpet trim ↔, Carpet trim ↕, Chest, Large decor. The bytes after the layer 2 terminator have 22 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8291| dl RoomDataTiles_00DB.
 RoomDataTiles_00DB:
 |1FD1FD| db $61, $1C ; Floors and Layout
@@ -8446,6 +8649,7 @@ RoomDataTiles_00DB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | East 0E; DOORTYPE 0A | South 0E, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8651| dl RoomDataDoors_00DB.
 RoomDataDoors_00DB:
 |1FD370| db $73, $18 ; DOORTYPE 18 | East 0E
@@ -8454,6 +8658,7 @@ RoomDataDoors_00DB:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $1C. Layer 1 has 78 object records commented as Wall (bottom, west) ↕, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Corner (bottom, convex) ▙, Corner (bottom, convex) ▟, Corner (bottom, convex) ▜, Corner (bottom, convex) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Jump ledge (south) ↔, Rail ↔, Rail ↕, Jump ledge (west) ↕, Long rail ↕, Jump ledge (north) ↔, Jump ledge (east) ↕, Pot, Carpet trim ↔, Carpet ↔, Chest, Intraroom stairs south (separate layers). Layer 2 has 17 object records commented as Wall (top, west) ↕, Wall (top, east) ↕, Wall (top, north) ↔, Wall (top, south) ↔, Large decor. The bytes after the layer 2 terminator have 18 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8294| dl RoomDataTiles_00DC.
 RoomDataTiles_00DC:
 |1FD376| db $61, $1C ; Floors and Layout
@@ -8576,6 +8781,7 @@ RoomDataTiles_00DC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 00 | West 02, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8654| dl RoomDataDoors_00DC.
 RoomDataDoors_00DC:
 |1FD4D1| db $12, $00 ; DOORTYPE 00 | West 02
@@ -8583,6 +8789,7 @@ RoomDataDoors_00DC:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $1C. Layer 1 has 72 object records commented as Wall (bottom, north) ↔, Corner (bottom, concave) ▛, Wall (bottom, west) ↕, Corner (bottom, convex) ▛, Wall (bottom, south) ↔, Corner (bottom, convex) ▜, Corner (bottom, concave) ▙, Corner (bottom, convex) ▙, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Rail ↔, Rail ↕, Jump ledge (west) ↕, Jump ledge (east) ↕, Long rail ↕, Jump ledge (north) ↔, Jump ledge (south) ↔, Intraroom stairs north (separate layers), Pot, Carpet ↔, Carpet trim ↔, Chest. Layer 2 has 19 object records commented as Wall (top, north) ↔, Wall (top, south) ↔, Wall (top, east) ↕, Wall (top, west) ↕, Large decor. The bytes after the layer 2 terminator have 22 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8261| dl RoomDataTiles_00CB.
 RoomDataTiles_00CB:
 |1FD4D5| db $61, $1C ; Floors and Layout
@@ -8705,6 +8912,7 @@ RoomDataTiles_00CB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 28 | East 0E, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8621| dl RoomDataDoors_00CB.
 RoomDataDoors_00CB:
 |1FD630| db $73, $28 ; DOORTYPE 28 | East 0E
@@ -8712,6 +8920,7 @@ RoomDataDoors_00CB:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $61, $1C. Layer 1 has 67 object records commented as Wall (bottom, north) ↔, Corner (bottom, convex) ▜, Corner (bottom, convex) ▛, Wall (bottom, south) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, convex) ▟, Corner (bottom, convex) ▙, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Corner (bottom, concave) ▟, Rail ↕, Long rail ↕, Rail ↔, Jump ledge (east) ↕, Jump ledge (north) ↔, Jump ledge (south) ↔, Pot, Intraroom stairs north (separate layers), Intraroom stairs south (separate layers). Layer 2 has 20 object records commented as Wall (top, north) ↔, Wall (top, east) ↕, Wall (top, west) ↕, Wall (top, south) ↔, Large decor. The bytes after the layer 2 terminator have 22 object records commented as Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8264| dl RoomDataTiles_00CC.
 RoomDataTiles_00CC:
 |1FD634| db $61, $1C ; Floors and Layout
@@ -8830,6 +9039,7 @@ RoomDataTiles_00CC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 1E | North 04; DOORTYPE 2E | North 00; DOORTYPE 28 | West 02, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8624| dl RoomDataDoors_00CC.
 RoomDataDoors_00CC:
 |1FD783| db $20, $1E ; DOORTYPE 1E | North 04
@@ -8839,6 +9049,7 @@ RoomDataDoors_00CC:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $0C. Layer 1 has 71 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Statues ↔, Carpet trim ↔, Conveyor downwards ⇲, Spike blocks ⇲, Blue pegs ↕, Orange pegs ↕, Thick rail ↔, Thick rail ↕, Conveyor upwards ⇲, Carpet trim ↕, Ceiling ↕, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have 1 object record commented as Carpet trim ↔. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8231| dl RoomDataTiles_00BB.
 RoomDataTiles_00BB:
 |1FD78B| db $E1, $0C ; Floors and Layout
@@ -8920,6 +9131,7 @@ RoomDataTiles_00BB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 00 | North 00; DOORTYPE 00 | West 0C; DOORTYPE 00 | West 10; DOORTYPE 00 | North 10; DOORTYPE 00 | East 0C; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85F1| dl RoomDataDoors_00BB.
 RoomDataDoors_00BB:
 |1FD86B| db $00, $00 ; DOORTYPE 00 | North 00
@@ -8932,6 +9144,7 @@ RoomDataDoors_00BB:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $ED, $08. Layer 1 has 81 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Conveyor rightwards ⇲, Conveyor upwards ⇲, Conveyor downwards ⇲, Conveyor leftwards ⇲, Pot, Carpet trim ↔, Carpet trim ↕, Interroom spiral stairs down (top), Pit ⇲, Blocks ↔, Rail ↕, Rail ↔, Wall columns (north) ↔, Carpet ↕, Tall torches ↔, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8234| dl RoomDataTiles_00BC.
 RoomDataTiles_00BC:
 |1FD879| db $ED, $08 ; Floors and Layout
@@ -9022,6 +9235,7 @@ RoomDataTiles_00BC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 door records, commented as DOORTYPE 1C | West 10; DOORTYPE 1C | South 10; DOORTYPE 18 | West 0C; DOORTYPE 2E | South 0C; DOORTYPE 00 | West 00; DOORTYPE 00 | West 04; DOORTYPE 00 | North 0C; DOORTYPE 00 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85F4| dl RoomDataDoors_00BC.
 RoomDataDoors_00BC:
 |1FD974| db $82, $1C ; DOORTYPE 1C | West 10
@@ -9036,6 +9250,7 @@ RoomDataDoors_00BC:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E9, $00. Layer 1 has 9 object records commented as Blue pegs ↕, Orange pegs ↕, Pot, Interroom spiral stairs up (top). Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8201| dl RoomDataTiles_00AB.
 RoomDataTiles_00AB:
 |1FD986| db $E9, $00 ; Floors and Layout
@@ -9054,6 +9269,7 @@ RoomDataTiles_00AB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 20 | North 0C; DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85C1| dl RoomDataDoors_00AB.
 RoomDataDoors_00AB:
 |1FD9A9| db $60, $20 ; DOORTYPE 20 | North 0C
@@ -9062,6 +9278,7 @@ RoomDataDoors_00AB:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E9, $00. Layer 1 has 10 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, west) ↕, Wall (top, east) ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢. Layer 2 has 1 object record commented as Floor sunlight. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8204| dl RoomDataTiles_00AC.
 RoomDataTiles_00AC:
 |1FD9AF| db $E9, $00 ; Floors and Layout
@@ -9082,6 +9299,7 @@ RoomDataTiles_00AC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85C4| dl RoomDataDoors_00AC.
 RoomDataDoors_00AC:
 |1FD9D8| db $81, $18 ; DOORTYPE 18 | South 10
@@ -9089,6 +9307,7 @@ RoomDataDoors_00AC:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $18. Layer 1 has 34 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◣ (top), Wall (top, west) ↕, Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Floor 1 ⇲, Pot, Table / Rock ⇲| { 06, 2E }, Table / Rock ⇲| { 10, 34 }, Telepathy tile, Orange pegs ↕, Interroom spiral stairs down (top), Fake bombable floor, Blue pegs ↕, Wall decors (north) ↔, Wall decors (south) ↔, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Ceiling (large) ⇲. Layer 2 has 3 object records commented as Window sunlight. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F812C| dl RoomDataTiles_0064.
 RoomDataTiles_0064:
 |1FD9DC| db $E1, $18 ; Floors and Layout
@@ -9135,6 +9354,7 @@ RoomDataTiles_0064:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 38 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84EC| dl RoomDataDoors_0064.
 RoomDataDoors_0064:
 |1FDA53| db $82, $38 ; DOORTYPE 38 | West 10
@@ -9142,6 +9362,7 @@ RoomDataDoors_0064:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $18. Layer 1 has 30 object records commented as Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, south) ↔, Corner (top, concave) ▟, Floor 1 ⇲, Diagonal wall B ◥ (top), Diagonal wall B ◢ (top), Wall (top, east) ↕, Bombable floor, Wall decors (north) ↔, Wall decors (south) ↔, Fake bombable floor, Chest, Table / Rock ⇲| { 29, 34 }, Thick rail ↕, Pot, Table / Rock ⇲| { 31, 34 }, Rail ↔, Ceiling (large) ⇲, Diagonal ceiling A ◥, Diagonal ceiling A ◢. Layer 2 has 4 object records commented as Window sunlight. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F812F| dl RoomDataTiles_0065.
 RoomDataTiles_0065:
 |1FDA57| db $E1, $18 ; Floors and Layout
@@ -9185,6 +9406,7 @@ RoomDataTiles_0065:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84EF| dl RoomDataDoors_0065.
 RoomDataDoors_0065:
 |1FDAC5| db $82, $00 ; DOORTYPE 00 | West 10
@@ -9192,6 +9414,7 @@ RoomDataDoors_0065:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E3, $08. Layer 1 has 83 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Wall (bottom, east) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Layer 2 pit mask (large) ⇲, Deep wall (west) ↕, Deep corner (concave) ▛, Deep wall (north) ↔, Deep wall (east) ↕, Deep corner (concave) ▜, Deep corner (concave) ▙, Deep wall (south) ↔, Deep corner (concave) ▟, Rail ↔, Conveyor upwards ⇲, Conveyor leftwards ⇲, Conveyor rightwards ⇲, Conveyor downwards ⇲, Big gray block, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Pit ⇲, Statues ↔, Thick rail ↕, Hammer peg, Big chest. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80CC| dl RoomDataTiles_0044.
 RoomDataTiles_0044:
 |1FDAC9| db $E3, $08 ; Floors and Layout
@@ -9285,6 +9508,7 @@ RoomDataTiles_0044:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 38 | West 0C; DOORTYPE 1C | West 10; DOORTYPE 00 | East 0C; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F848C| dl RoomDataDoors_0044.
 RoomDataDoors_0044:
 |1FDBCD| db $62, $38 ; DOORTYPE 38 | West 0C
@@ -9295,6 +9519,7 @@ RoomDataDoors_0044:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E3, $08. Layer 1 has 66 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▟, Interroom spiral stairs up (top), Big gray block, Blocks ↕, Pot, Large decor, Conveyor downwards ⇲, Carpet trim ↔, Large brazier, Wall torches (east) ↕, Wall torches (west) ↕, Table / Rock ⇲| { 2A, 34 }, Chest, Rail ↔, Big key lock, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has 3 object records commented as Prison cell. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80CF| dl RoomDataTiles_0045.
 RoomDataTiles_0045:
 |1FDBD7| db $E3, $08 ; Floors and Layout
@@ -9373,6 +9598,7 @@ RoomDataTiles_0045:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 18 | West 00; DOORTYPE 00 | North 0C; DOORTYPE 00 | West 04; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F848F| dl RoomDataDoors_0045.
 RoomDataDoors_0045:
 |1FDCAE| db $02, $18 ; DOORTYPE 18 | West 00
@@ -9383,6 +9609,7 @@ RoomDataDoors_0045:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $D1, $00. Layer 1 has 48 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Wall (top, north) ↔, Wall (top, south) ↔, Floor 1 ⇲, Blocks ↕, Blue pegs ↔, Orange pegs ↔, Chest, Block, Interroom spiral stairs down (top), Large decor, Pot, Floor 2 ⇲, Spiked floor ⇲, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8222| dl RoomDataTiles_00B6.
 RoomDataTiles_00B6:
 |1FDCB8| db $D1, $00 ; Floors and Layout
@@ -9440,6 +9667,7 @@ RoomDataTiles_00B6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 door records, commented as DOORTYPE 22 | North 00; DOORTYPE 36 | North 10; DOORTYPE 1C | South 0C; DOORTYPE 1C | North 0C; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85E2| dl RoomDataDoors_00B6.
 RoomDataDoors_00B6:
 |1FDD50| db $00, $22 ; DOORTYPE 22 | North 00
@@ -9451,6 +9679,7 @@ RoomDataDoors_00B6:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $04. Layer 1 has 35 object records commented as Diagonal wall B ◤ (top), Diagonal wall B ◥ (top), Wall (top, west) ↕, Wall (top, east) ↕, Diagonal wall B ◣ (top), Diagonal wall B ◢ (top), Pot, Chest, Rail ↔, Blocks ↔, Diagonal ceiling A ◤, Diagonal ceiling A ◥, Diagonal ceiling A ◣, Diagonal ceiling A ◢. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8225| dl RoomDataTiles_00B7.
 RoomDataTiles_00B7:
 |1FDD5C| db $E1, $04 ; Floors and Layout
@@ -9495,6 +9724,7 @@ RoomDataTiles_00B7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85E5| dl RoomDataDoors_00B7.
 RoomDataDoors_00B7:
 |1FDDCD| db $61, $00 ; DOORTYPE 00 | South 0C
@@ -9502,6 +9732,7 @@ RoomDataDoors_00B7:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 129 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (west) ↕, Deep corner (concave) ▙, Deep wall (south) ↔, Deep corner (concave) ▟, Deep wall (east) ↕, Layer 2 pit mask (large) ⇲, Somaria path ↔, Somaria path ↕, Somaria path corner ┏, Somaria path intersection ┳, Somaria path corner ┓, Somaria path intersection ┣, Somaria path intersection ╋, Somaria path intersection ┫, Somaria path corner ┗, Somaria path intersection ┻, Somaria path corner ┛, Somaria path 2-way endpoint, Floor 1 ⇲, Wall (top, north) ↔, Rail ↕, Rail ↔, Pit edge ━━━ (north) ↔, Wall (top, east) ↕, Pit edge (east) ↕, Wall (top, south) ↔, Pit edge ━━━ (south) ↔, Wall (top, west) ↕, Pit edge (west) ↕, Pot. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8252| dl RoomDataTiles_00C6.
 RoomDataTiles_00C6:
 |1FDDD1| db $E1, $1C ; Floors and Layout
@@ -9640,6 +9871,7 @@ RoomDataTiles_00C6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 1C | North 00; DOORTYPE 00 | North 04; DOORTYPE 00 | East 0C; DOORTYPE 00 | East 10; DOORTYPE 00 | South 0C; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8612| dl RoomDataDoors_00C6.
 RoomDataDoors_00C6:
 |1FDF5C| db $00, $1C ; DOORTYPE 1C | North 00
@@ -9652,6 +9884,7 @@ RoomDataDoors_00C6:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 101 object records commented as Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Wall (bottom, west) ↕, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (east) ↕, Deep corner (concave) ▟, Deep wall (south) ↔, Deep corner (concave) ▙, Deep wall (west) ↕, Layer 2 pit mask (large) ⇲, Pit edge ━━━ (south) ↔, Pit edge (east) ↕, Pit edge ━━━ (north) ↔, Pit edge (west) ↕, Somaria path ↔, Somaria path ↕, Somaria path corner ┏, Somaria path corner ┗, Somaria path corner ┓, Somaria path corner ┛, Somaria path intersection ╋, Somaria path intersection ┻, Somaria path crossover, Somaria path 2-way endpoint, Floor 1 ⇲, Wall (top, west) ↕, Wall (top, north) ↔, Rail ↕, Rail ↔, Pot, Wall torches (north) ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8255| dl RoomDataTiles_00C7.
 RoomDataTiles_00C7:
 |1FDF6A| db $E1, $1C ; Floors and Layout
@@ -9762,6 +9995,7 @@ RoomDataTiles_00C7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | North 00; DOORTYPE 00 | West 00; DOORTYPE 00 | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8615| dl RoomDataDoors_00C7.
 RoomDataDoors_00C7:
 |1FE0A1| db $00, $18 ; DOORTYPE 18 | North 00
@@ -9771,6 +10005,7 @@ RoomDataDoors_00C7:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $04. Layer 1 has 94 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, concave) ▜, Corner (top, convex) ▙, Wall (top, east) ↕, Spiked floor ⇲, Carpet trim ↕, Carpet trim ↔, Pot, Chest, Medusa head, Corner (top, convex) ▜, Corner (top, convex) ▛, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (west) ↕, Deep corner (concave) ▙, Deep wall (south) ↔, Deep corner (concave) ▟, Deep wall (east) ↕, Layer 2 pit mask (large) ⇲, Floor 1 ⇲, Pit edge ┏━┓ E (north) ↔, Rail ↕, Somaria path ↕, Telepathy tile, Somaria path endpoint, Pit edge ┗━┛ (south) ↔, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8282| dl RoomDataTiles_00D6.
 RoomDataTiles_00D6:
 |1FE0A9| db $E1, $04 ; Floors and Layout
@@ -9874,6 +10109,7 @@ RoomDataTiles_00D6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 1A | North 00; DOORTYPE 0A | South 10; DOORTYPE 00 | North 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8642| dl RoomDataDoors_00D6.
 RoomDataDoors_00D6:
 |1FE1CB| db $00, $1A ; DOORTYPE 1A | North 00
@@ -9883,6 +10119,7 @@ RoomDataDoors_00D6:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 43 object records commented as Rupee floor ⇲, Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, west) ↕, Wall (top, east) ↕, Corner (top, concave) ▟, Blocks ↔, Orange pegs ↔, Blue pegs ↕, Chest, Rail ↕, Pot, 9 blue rupees, Rail ↔, Large decor, Interroom spiral stairs down (top), Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F800C| dl RoomDataTiles_0004.
 RoomDataTiles_0004:
 |1FE1D3| db $E1, $00 ; Floors and Layout
@@ -9935,6 +10172,7 @@ RoomDataTiles_0004:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 door records, commented as DOORTYPE 22 | North 00; DOORTYPE 28 | North 0C; DOORTYPE 28 | West 10; DOORTYPE 36 | North 10; DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83CC| dl RoomDataDoors_0004.
 RoomDataDoors_0004:
 |1FE25C| db $00, $22 ; DOORTYPE 22 | North 00
@@ -9946,6 +10184,7 @@ RoomDataDoors_0004:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $04. Layer 1 has 15 object records commented as Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, concave) ▜, Corner (top, concave) ▙, Rail ↔, Blue pegs ↔, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8039| dl RoomDataTiles_0013.
 RoomDataTiles_0013:
 |1FE268| db $E1, $04 ; Floors and Layout
@@ -9970,6 +10209,7 @@ RoomDataTiles_0013:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 1C | East 10; DOORTYPE 00 | East 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83F9| dl RoomDataDoors_0013.
 RoomDataDoors_0013:
 |1FE29D| db $83, $1C ; DOORTYPE 1C | East 10
@@ -9978,6 +10218,7 @@ RoomDataDoors_0013:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $B1, $1C. Layer 1 has 135 object records commented as Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Wall (bottom, west) ↕, Corner (bottom, concave) ▛, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (east) ↕, Deep corner (concave) ▟, Deep wall (south) ↔, Deep corner (concave) ▙, Deep wall (west) ↕, Layer 2 pit mask (large) ⇲, Floor 1 ⇲, Wall (top, north) ↔, Rail ↕, Rail ↔, Corner (top, concave) ▜, Wall (top, east) ↕, Wall (top, south) ↔, Wall (top, west) ↕, Chest, Pipe end (east), Pipe end (south), Pipe end (west), Pipe end (north), Pipe path ↔, Pipe path ↕, Pipe corner ▜, Pipe crossover, Pipe corner ▙, Pipe corner ▛, Pipe corner ▟. Layer 2 has 12 object records commented as Floor 2 ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F803C| dl RoomDataTiles_0014.
 RoomDataTiles_0014:
 |1FE2A3| db $B1, $1C ; Floors and Layout
@@ -10134,6 +10375,7 @@ RoomDataTiles_0014:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 door records, commented as DOORTYPE 1C | South 10; DOORTYPE 1C | West 04; DOORTYPE 00 | North 00; DOORTYPE 00 | West 00; DOORTYPE 00 | South 0C; DOORTYPE 00 | East 0C; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83FC| dl RoomDataDoors_0014.
 RoomDataDoors_0014:
 |1FE464| db $81, $1C ; DOORTYPE 1C | South 10
@@ -10147,6 +10389,7 @@ RoomDataDoors_0014:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $51, $1C. Layer 1 has 86 object records commented as Corner (top, concave) ▛, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▜, Corner (bottom, convex) ▟, Wall (bottom, north) ↔, Corner (bottom, concave) ▛, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, convex) ▜, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (bottom, convex) ▛, Corner (bottom, concave) ▜, Corner (bottom, convex) ▙, Corner (top, convex) ▜, Wall (top, west) ↕, Pot, Interroom spiral stairs up (top), Intraroom stairs north (separate layers), Intraroom stairs south (separate layers), Ceiling (large) ⇲, Floor 3 ⇲| { 34, 18 }, Floor 3 ⇲| { 1A, 26 }, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have 64 object records commented as Layer 2 mask (large) ⇲, Pipe path ↕, Pipe path ↔, Pipe end (south), Pipe end (north), Pipe end (west), Pipe corner ▙, Pipe corner ▜, Pipe-rock intersection ◗, Pipe corner ▛, Pipe-rock intersection ⯊, Pipe-rock intersection ◖, Pipe corner ▟, Pipe crossover, Pipe-rock intersection ⯋, Rail ↕, Rail ↔. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F803F| dl RoomDataTiles_0015.
 RoomDataTiles_0015:
 |1FE474| db $51, $1C ; Floors and Layout
@@ -10306,6 +10549,7 @@ RoomDataTiles_0015:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 18 | West 04; DOORTYPE 00 | West 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83FF| dl RoomDataDoors_0015.
 RoomDataDoors_0015:
 |1FE63E| db $22, $18 ; DOORTYPE 18 | West 04
@@ -10314,6 +10558,7 @@ RoomDataDoors_0015:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 54 object records commented as Pot, Medusa head, Rail ↕, Rail ↔, Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, convex) ▜, Big chest, Layer 2 pit mask (medium) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Somaria path endpoint, Ceiling (large) ⇲, Ceiling ↔, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F806C| dl RoomDataTiles_0024.
 RoomDataTiles_0024:
 |1FE644| db $E1, $00 ; Floors and Layout
@@ -10377,6 +10622,7 @@ RoomDataTiles_0024:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 door records, commented as DOORTYPE 1E | North 04; DOORTYPE 38 | West 0C; DOORTYPE 38 | North 0C; DOORTYPE 38 | North 10; DOORTYPE 0A | South 10; DOORTYPE 00 | North 00; DOORTYPE 00 | West 04; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F842C| dl RoomDataDoors_0024.
 RoomDataDoors_0024:
 |1FE6EE| db $20, $1E ; DOORTYPE 1E | North 04
@@ -10391,6 +10637,7 @@ RoomDataDoors_0024:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 18 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Wall (top, east) ↕, Floor 1 ⇲, Spike blocks ⇲. Layer 2 has 1 object record commented as Trinexx's shell. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81EC| dl RoomDataTiles_00A4.
 RoomDataTiles_00A4:
 |1FE700| db $E1, $00 ; Floors and Layout
@@ -10419,6 +10666,7 @@ RoomDataTiles_00A4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85AC| dl RoomDataDoors_00A4.
 RoomDataDoors_00A4:
 |1FE741| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -10426,6 +10674,7 @@ RoomDataDoors_00A4:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $1C. Layer 1 has 61 object records commented as Wall (top, north) ↔, Wall (bottom, north) ↔, Deep wall (north) ↔, Wall (top, south) ↔, Wall (bottom, south) ↔, Deep wall (south) ↔, Layer 2 pit mask (large) ⇲, Somaria path endpoint, Somaria path ↕, Pit edge ┏━┓ E (north) ↔, Boss entrance, Rail ↕, Wall torches (north) ↔, Floor 1 ⇲, Interroom straight stairs up (south, top), Pot, Pit edge ┗━┛ (south) ↔, Rail ↔, Tall torches ↔. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F821C| dl RoomDataTiles_00B4.
 RoomDataTiles_00B4:
 |1FE745| db $E2, $1C ; Floors and Layout
@@ -10497,6 +10746,7 @@ RoomDataTiles_00B4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 1E | North 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85DC| dl RoomDataDoors_00B4.
 RoomDataDoors_00B4:
 |1FE807| db $00, $1E ; DOORTYPE 1E | North 00
@@ -10504,6 +10754,7 @@ RoomDataDoors_00B4:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $1C. Layer 1 has 190 object records commented as Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Wall (bottom, west) ↕, Corner (bottom, concave) ▛, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (east) ↕, Deep corner (concave) ▟, Deep wall (south) ↔, Deep corner (concave) ▙, Deep wall (west) ↕, Layer 2 pit mask (large) ⇲, Somaria path ↕, Somaria path ↔, Somaria path endpoint, Somaria path corner ┏, Somaria path intersection ┣, Somaria path corner ┗, Somaria path intersection ┻, Somaria path intersection ┳, Somaria path intersection ┫, Somaria path crossover, Somaria path intersection ╋, Somaria path corner ┛, Somaria path corner ┓. Layer 2 has 2 object records commented as Layer 2 mask (full), Lamp cones. The bytes after the layer 2 terminator have 60 object records commented as Floor 1 ⇲, Wall (top, north) ↔, Interroom spiral stairs up (top), Pit edge ┏━┓ E (north) ↔, Rail ↕, Corner (top, concave) ▜, Wall (top, east) ↕, Rail ↔, Pot, Pit edge (east) ↕, Pit edge ━━━ (south) ↔, Pit edge ━━━ (north) ↔, Pit edge (west) ↕, Medusa head, Corner (top, concave) ▟, Wall (top, south) ↔, Pit edge ┗━┛ (south) ↔. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F821F| dl RoomDataTiles_00B5.
 RoomDataTiles_00B5:
 |1FE80B| db $E2, $1C ; Floors and Layout
@@ -10765,6 +11016,7 @@ RoomDataTiles_00B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85DF| dl RoomDataDoors_00B5.
 RoomDataDoors_00B5:
 |1FEB07| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -10772,6 +11024,7 @@ RoomDataDoors_00B5:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $1C. Layer 1 has 100 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Interroom straight stairs down (north, top), Block, Blocks ↕, Blocks ↔, Blue pegs ↔, Blue pegs ↕, Orange pegs ↕, Orange pegs ↔, Pot, Ceiling ↔, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F824C| dl RoomDataTiles_00C4.
 RoomDataTiles_00C4:
 |1FEB0B| db $E2, $1C ; Floors and Layout
@@ -10881,6 +11134,7 @@ RoomDataTiles_00C4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 1C | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F860C| dl RoomDataDoors_00C4.
 RoomDataDoors_00C4:
 |1FEC3F| db $83, $1C ; DOORTYPE 1C | East 10
@@ -10888,6 +11142,7 @@ RoomDataDoors_00C4:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $04. Layer 1 has 50 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (west) ↕, Layer 2 pit mask (medium) ⇲, Deep corner (concave) ▙, Deep wall (south) ↔, Deep wall (east) ↕, Deep corner (concave) ▟, Layer 2 pit mask (large) ⇲, Floor 1 ⇲, Wall (top, north) ↔, Wall (top, west) ↕, Rail ↕, Pit edge (east) ↕, Pit edge (west) ↕, Pit edge ━━┓ (north) ↔, Pit edge ┗━┛ (south) ↔, Pit edge ┗━━ (south) ↔, Rail ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F824F| dl RoomDataTiles_00C5.
 RoomDataTiles_00C5:
 |1FEC43| db $E2, $04 ; Floors and Layout
@@ -10947,6 +11202,7 @@ RoomDataTiles_00C5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 1C | West 04; DOORTYPE 00 | North 00; DOORTYPE 00 | South 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F860F| dl RoomDataDoors_00C5.
 RoomDataDoors_00C5:
 |1FECE1| db $22, $1C ; DOORTYPE 1C | West 04
@@ -10956,6 +11212,7 @@ RoomDataDoors_00C5:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 21 object records commented as Wall (top, north) ↔, Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Corner (top, concave) ▜, Wall (top, south) ↔, Corner (top, concave) ▟, Corner (top, convex) ▛, Wall (top, east) ↕, Pot, Ceiling ↔, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8069| dl RoomDataTiles_0023.
 RoomDataTiles_0023:
 |1FECE9| db $E1, $00 ; Floors and Layout
@@ -10986,6 +11243,7 @@ RoomDataTiles_0023:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 2A | South 10; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8429| dl RoomDataDoors_0023.
 RoomDataDoors_0023:
 |1FED30| db $81, $2A ; DOORTYPE 2A | South 10
@@ -10994,6 +11252,7 @@ RoomDataDoors_0023:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $04. Layer 1 has 86 object records commented as Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, convex) ▜, Wall (top, west) ↕, Corner (top, concave) ▟, Wall (top, east) ↕, Corner (top, convex) ▛, Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Wall (bottom, west) ↕, Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (bottom, concave) ▜, Deep wall (north) ↔, Deep wall (west) ↕, Deep corner (concave) ▛, Deep corner (concave) ▙, Layer 2 pit mask (large) ⇲, Deep wall (south) ↔, Deep wall (east) ↕, Deep corner (concave) ▟, Deep corner (concave) ▜, Rail ↕, Pit edge (east) ↕, Pit edge ━━┛ (south) ↔, Pit edge ━━┓ (north) ↔, Pit edge (west) ↕, Pit edge ┏━━ (north) ↔, Pit edge ┗━━ (south) ↔, Rail ↔, Chest, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F827F| dl RoomDataTiles_00D5.
 RoomDataTiles_00D5:
 |1FED36| db $E2, $04 ; Floors and Layout
@@ -11089,6 +11348,7 @@ RoomDataTiles_00D5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 2A | South 0C; DOORTYPE 00 | North 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F863F| dl RoomDataDoors_00D5.
 RoomDataDoors_00D5:
 |1FEE40| db $61, $2A ; DOORTYPE 2A | South 0C
@@ -11097,6 +11357,7 @@ RoomDataDoors_00D5:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $62, $1C. Layer 1 has 51 object records commented as Diagonal wall B ◤ (top), Wall (top, west) ↕, Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Wall (top, east) ↕, Diagonal wall B ◢ (top), Diagonal wall B ◤ (bottom), Diagonal wall B ◣ (bottom), Wall (bottom, west) ↕, Wall (bottom, north) ↔, Wall (bottom, east) ↕, Corner (bottom, concave) ▜, Corner (bottom, convex) ▙, Corner (bottom, convex) ▟, Corner (bottom, concave) ▛, Diagonal wall B ◥ (bottom), Diagonal wall B ◢ (bottom), Wall (bottom, south) ↔, Corner (bottom, concave) ▙, Corner (bottom, convex) ▜, Corner (bottom, convex) ▛, Corner (bottom, concave) ▟, Rail ↕, Rail ↔, Interroom spiral stairs up (top), Intraroom stairs north (separate layers), Intraroom stairs south (separate layers), Wall decors (north) ↔, Wall torches (west) ↕, Wall torches (east) ↕, Diagonal ceiling A ◤, Diagonal ceiling A ◣, Diagonal ceiling A ◥, Diagonal ceiling A ◢. Layer 2 has 16 object records commented as Floor 3 ⇲| { 0C, 0B }, Floor 3 ⇲| { 2C, 0B }, Small torch (lit), Floor 3 ⇲| { 18, 14 }, Floor 3 ⇲| { 18, 24 }, Large decor, Interroom spiral stairs down (bottom). The bytes after the layer 2 terminator have 20 object records commented as Diagonal layer 2 mask B ◢, Diagonal layer 2 mask B ◥, Diagonal layer 2 mask B ◣, Diagonal layer 2 mask B ◤, Layer 2 mask (large) ⇲. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8024| dl RoomDataTiles_000C.
 RoomDataTiles_000C:
 |1FEE46| db $62, $1C ; Floors and Layout
@@ -11193,6 +11454,7 @@ RoomDataTiles_000C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 0A | South 0E, then the end marker $FF, $FF.
 ; The pointer table entry is |1F83E4| dl RoomDataDoors_000C.
 RoomDataDoors_000C:
 |1FEF53| db $71, $0A ; DOORTYPE 0A | South 0E
@@ -11200,6 +11462,7 @@ RoomDataDoors_000C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $18. Layer 1 has 68 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Wall (top, west) ↕, Corner (top, convex) ▟, Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, convex) ▙, Corner (top, concave) ▙, Wall (top, south) ↔, Corner (top, concave) ▟, Warp tile (disabled), Conveyor leftwards ⇲, Pit, Star tile (enabled), Conveyor rightwards ⇲, Pot, Wall torches (north) ↔, Wall columns (north) ↔, Wall columns (south) ↔, Star tile (disabled), Conveyor downwards ⇲, Conveyor upwards ⇲, Chest, 4-way shooter block, Blocks ↔, Layer 2 pit mask (large) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Pit edge ━━━ (south) ↔, Pit edge ━━━ (north) ↔, Warp tile, Ceiling (large) ⇲, Ceiling ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8171| dl RoomDataTiles_007B.
 RoomDataTiles_007B:
 |1FEF57| db $E1, $18 ; Floors and Layout
@@ -11277,6 +11540,7 @@ RoomDataTiles_007B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | South 0C; DOORTYPE 1C | East 0C; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8531| dl RoomDataDoors_007B.
 RoomDataDoors_007B:
 |1FF02B| db $61, $18 ; DOORTYPE 18 | South 0C
@@ -11286,6 +11550,7 @@ RoomDataDoors_007B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $0C. Layer 1 has 59 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Wall (bottom, west) ↕, Corner (bottom, concave) ▜, Wall (bottom, east) ↕, Layer 2 pit mask (large) ⇲, Deep wall (north) ↔, Deep wall (west) ↕, Deep corner (concave) ▛, Deep corner (concave) ▜, Deep wall (east) ↕, Layer 2 pit mask (medium) ⇲, Rail ↕, Pot, Blocks ↔, Rail ↔, Wall columns (north) ↔, Wall columns (south) ↔, Large decor, Tall torches ↕, Chest, Fake pressure plates ↔, Pressure plate. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8174| dl RoomDataTiles_007C.
 RoomDataTiles_007C:
 |1FF033| db $E1, $0C ; Floors and Layout
@@ -11355,6 +11620,7 @@ RoomDataTiles_007C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 30 | North 04; DOORTYPE 2E | East 10; DOORTYPE 1C | West 00; DOORTYPE 00 | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8534| dl RoomDataDoors_007C.
 RoomDataDoors_007C:
 |1FF0EF| db $20, $30 ; DOORTYPE 30 | North 04
@@ -11365,6 +11631,7 @@ RoomDataDoors_007C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $18. Layer 1 has 89 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, west) ↕, Corner (top, concave) ▙, Blocks ↔, Blocks ↕, Long rail ↔, Rail ↔, Rail ↕, Pot, Chest, Layer 2 pit mask (large) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Warp tile (disabled), Warp tile, 4-way shooter block, Ceiling ↔, Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8177| dl RoomDataTiles_007D.
 RoomDataTiles_007D:
 |1FF0F9| db $E1, $18 ; Floors and Layout
@@ -11463,6 +11730,7 @@ RoomDataTiles_007D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | South 10; DOORTYPE 2E | West 04; DOORTYPE 1C | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8537| dl RoomDataDoors_007D.
 RoomDataDoors_007D:
 |1FF20C| db $81, $18 ; DOORTYPE 18 | South 10
@@ -11472,6 +11740,7 @@ RoomDataDoors_007D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $0C. Layer 1 has 97 object records commented as Layer 2 pit mask (large) ⇲, Layer 2 pit mask (medium) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━━ (south) ↔, Pit edge ┏━━ (north) ↔, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Pit edge ━━┓ (north) ↔, Pit edge ━━┛ (south) ↔, Pit edge ━━━ (north) ↔, Pit edge ━━━ (south) ↔, Blocks ↔, Thick rail ↕, Thick rail ↔, Blue pegs ↔, Pot, Conveyor rightwards ⇲, Conveyor downwards ⇲, Conveyor leftwards ⇲, Conveyor upwards ⇲, Hammer peg, Star tile (enabled), Pit, Star tile (disabled), Chest. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81A1| dl RoomDataTiles_008B.
 RoomDataTiles_008B:
 |1FF214| db $E1, $0C ; Floors and Layout
@@ -11578,6 +11847,7 @@ RoomDataTiles_008B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 door records, commented as DOORTYPE 36 | West 0C; DOORTYPE 1C | West 10; DOORTYPE 00 | East 0C; DOORTYPE 00 | South 0C; DOORTYPE 00 | North 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8561| dl RoomDataDoors_008B.
 RoomDataDoors_008B:
 |1FF33F| db $62, $36 ; DOORTYPE 36 | West 0C
@@ -11589,6 +11859,7 @@ RoomDataDoors_008B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $81, $00. Layer 1 has 52 object records commented as Bombable floor, Interroom spiral stairs up (top), Wall columns (north) ↔, Tall torches ↔, Blocks ↔, Spike blocks ⇲, Pot, Rail ↔, Rail ↕, Interroom spiral stairs down (top), Big chest, Block, Chest, Fake bombable floor, Blocks ↕, Large decor. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81A4| dl RoomDataTiles_008C.
 RoomDataTiles_008C:
 |1FF34B| db $81, $00 ; Floors and Layout
@@ -11650,6 +11921,7 @@ RoomDataTiles_008C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 door records, commented as DOORTYPE 18 | East 0C; DOORTYPE 38 | North 0C; DOORTYPE 1C | West 0C; DOORTYPE 00 | West 00; DOORTYPE 00 | South 0C; DOORTYPE 00 | South 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8564| dl RoomDataDoors_008C.
 RoomDataDoors_008C:
 |1FF3EF| db $63, $18 ; DOORTYPE 18 | East 0C
@@ -11662,6 +11934,7 @@ RoomDataDoors_008C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $08. Layer 1 has 73 object records commented as Corner (top, concave) ▟, Wall (top, south) ↔, Corner (top, convex) ▛, Wall (top, east) ↕, Corner (top, convex) ▙, Wall (top, north) ↔, Corner (top, concave) ▜, Corner (top, concave) ▛, Corner (top, convex) ▟, Wall (top, west) ↕, Corner (top, convex) ▜, Corner (top, concave) ▙, Tiled floor ⇲, 4-way shooter block, Chest, Blocks ↔, Blocks ↕, Pot, Conveyor rightwards ⇲, Carpet trim ↕, Carpet trim ↔, Wall torches (south) ↔, Wall torches (north) ↔, Conveyor leftwards ⇲, Conveyor upwards ⇲, Layer 2 pit mask (large) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Rail ↔, Rail ↕, Medusa head, Ceiling ↔, Ceiling (large) ⇲, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81A7| dl RoomDataTiles_008D.
 RoomDataTiles_008D:
 |1FF3FD| db $E1, $08 ; Floors and Layout
@@ -11744,6 +12017,7 @@ RoomDataTiles_008D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 door records, commented as DOORTYPE 18 | South 10; DOORTYPE 1C | West 0C; DOORTYPE 00 | West 00; DOORTYPE 00 | North 04; DOORTYPE 00 | West 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8567| dl RoomDataDoors_008D.
 RoomDataDoors_008D:
 |1FF4E0| db $81, $18 ; DOORTYPE 18 | South 10
@@ -11755,6 +12029,7 @@ RoomDataDoors_008D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $14. Layer 1 has 58 object records commented as Orange pegs ↕, Blue pegs ↔, 4-way shooter block, Thick rail ↔, Thick rail ↕, Pot, Orange pegs ↔, Rail ↕, Warp tile, Warp tile (disabled), Pit ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81D1| dl RoomDataTiles_009B.
 RoomDataTiles_009B:
 |1FF4EC| db $E1, $14 ; Floors and Layout
@@ -11822,6 +12097,7 @@ RoomDataTiles_009B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 1C | West 0C; DOORTYPE 00 | North 00; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8591| dl RoomDataDoors_009B.
 RoomDataDoors_009B:
 |1FF5A2| db $62, $1C ; DOORTYPE 1C | West 0C
@@ -11831,6 +12107,7 @@ RoomDataDoors_009B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $1C. Layer 1 has 92 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Corner (bottom, concave) ▜, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, convex) ▜, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (bottom, convex) ▛, Deep corner (concave) ▛, Deep wall (north) ↔, Deep corner (concave) ▜, Deep wall (west) ↕, Deep corner (concave) ▙, Deep wall (south) ↔, Deep corner (convex) ▜, Deep corner (concave) ▟, Deep wall (east) ↕, Deep corner (convex) ▛, Layer 2 pit mask (large) ⇲, Floor 1 ⇲, Wall (top, north) ↔, Invisible floor ↕, Invisible floor ↔, Wall decors (north) ↔, Wall columns (south) ↔, Rail ↕, Pot, Blocks ↔, Rail ↔. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81D4| dl RoomDataTiles_009C.
 RoomDataTiles_009C:
 |1FF5AA| db $E1, $1C ; Floors and Layout
@@ -11933,6 +12210,7 @@ RoomDataTiles_009C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 18 | East 10; DOORTYPE 00 | North 00; DOORTYPE 00 | North 04; DOORTYPE 00 | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8594| dl RoomDataDoors_009C.
 RoomDataDoors_009C:
 |1FF6C9| db $83, $18 ; DOORTYPE 18 | East 10
@@ -11943,6 +12221,7 @@ RoomDataDoors_009C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $14. Layer 1 has 34 object records commented as Chest, Blocks ↔, Warp tile, Pot, Orange pegs ↔, Blue pegs ↕, Rail ↕, Conveyor upwards ⇲, Thick rail ↕, Layer 2 pit mask (medium) ⇲, Layer 2 pit mask (large) ⇲, Invisible floor ↔, Warp tile (disabled). Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81D7| dl RoomDataTiles_009D.
 RoomDataTiles_009D:
 |1FF6D3| db $E1, $14 ; Floors and Layout
@@ -11986,6 +12265,7 @@ RoomDataTiles_009D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 00 | North 04; DOORTYPE 00 | West 04; DOORTYPE 00 | West 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8597| dl RoomDataDoors_009D.
 RoomDataDoors_009D:
 |1FF741| db $20, $00 ; DOORTYPE 00 | North 04
@@ -11995,6 +12275,7 @@ RoomDataDoors_009D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E1, $00. Layer 1 has 17 object records commented as Pit ⇲, Chest platform (short) ⇲, Wall decors (north) ↔, Wall decors (west) ↕, Wall decors (east) ↕, Tall torches ↔, Interroom spiral stairs up (top), Icy floor A ⇲, Chest. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8054| dl RoomDataTiles_001C.
 RoomDataTiles_001C:
 |1FF749| db $E1, $00 ; Floors and Layout
@@ -12021,6 +12302,7 @@ RoomDataTiles_001C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 36 | North 10; DOORTYPE 18 | West 10; DOORTYPE 28 | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8414| dl RoomDataDoors_001C.
 RoomDataDoors_001C:
 |1FF784| db $80, $36 ; DOORTYPE 36 | North 10
@@ -12030,6 +12312,7 @@ RoomDataDoors_001C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $18. Layer 1 has 47 object records commented as Corner (top, concave) ▜, Wall (top, east) ↕, Corner (top, concave) ▟, Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, concave) ▙, Interroom spiral stairs down (top), Spiked floor ⇲, Rail ↕, Blue pegs ↔, Orange pegs ↔, Pot, Orange pegs ↕, Blue pegs ↕, Blocks ↔, Thick rail ↔, Carpet ↕, Carpet trim ↕, Large decor, Ceiling ↕. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8141| dl RoomDataTiles_006B.
 RoomDataTiles_006B:
 |1FF78C| db $E2, $18 ; Floors and Layout
@@ -12086,6 +12369,7 @@ RoomDataTiles_006B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 1E | North 04; DOORTYPE 36 | North 10; DOORTYPE 18 | West 10; DOORTYPE 18 | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8501| dl RoomDataDoors_006B.
 RoomDataDoors_006B:
 |1FF821| db $20, $1E ; DOORTYPE 1E | North 04
@@ -12096,6 +12380,7 @@ RoomDataDoors_006B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $62, $04. Layer 1 has 3 object records commented as Intraroom stairs south (separate layers), Wall columns (west) ↕, Wall columns (east) ↕. Layer 2 has 20 object records commented as Corner (top, concave) ▛, Wall (top, north) ↔, Corner (top, concave) ▜, Wall (top, west) ↕, Corner (top, concave) ▙, Wall (top, south) ↔, Wall (top, east) ↕, Corner (top, concave) ▟, Orange pegs ↔, Orange pegs ↕, Pot, Rail ↕. The bytes after the layer 2 terminator have 28 object records commented as Layer 2 mask (large) ⇲, Rail ↔, Rail ↕, Jump ledge (east) ↕, Jump ledge (west) ↕. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8111| dl RoomDataTiles_005B.
 RoomDataTiles_005B:
 |1FF82B| db $62, $04 ; Floors and Layout
@@ -12156,6 +12441,7 @@ RoomDataTiles_005B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 1C | South 10; DOORTYPE 18 | East 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84D1| dl RoomDataDoors_005B.
 RoomDataDoors_005B:
 |1FF8CC| db $81, $1C ; DOORTYPE 1C | South 10
@@ -12164,6 +12450,7 @@ RoomDataDoors_005B:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $18. Layer 1 has 51 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Corner (bottom, concave) ▜, Deep wall (west) ↕, Layer 2 pit mask (large) ⇲, Layer 2 pit mask (medium) ⇲, Deep corner (concave) ▛, Deep corner (concave) ▙, Deep wall (north) ↔, Deep wall (east) ↕, Deep corner (concave) ▟, Deep corner (concave) ▜, Deep wall (south) ↔, Rail ↔, Rail ↕, Wall decors (north) ↔, Interroom spiral stairs up (top), Blocks ↔, Pot. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8114| dl RoomDataTiles_005C.
 RoomDataTiles_005C:
 |1FF8D2| db $E2, $18 ; Floors and Layout
@@ -12225,6 +12512,7 @@ RoomDataTiles_005C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 2E | North 10; DOORTYPE 00 | West 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84D4| dl RoomDataDoors_005C.
 RoomDataDoors_005C:
 |1FF976| db $80, $2E ; DOORTYPE 2E | North 10
@@ -12233,6 +12521,7 @@ RoomDataDoors_005C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $00. Layer 1 has 31 object records commented as Conveyor downwards ⇲, Conveyor leftwards ⇲, Conveyor upwards ⇲, Conveyor rightwards ⇲, Wall columns (north) ↔, Wall columns (south) ↔, Pot, Blocks ↔, Interroom spiral stairs down (top), Spike blocks ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8117| dl RoomDataTiles_005D.
 RoomDataTiles_005D:
 |1FF97C| db $E2, $00 ; Floors and Layout
@@ -12273,6 +12562,7 @@ RoomDataTiles_005D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | North 0C; DOORTYPE 18 | South 0C; DOORTYPE 18 | West 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84D7| dl RoomDataDoors_005D.
 RoomDataDoors_005D:
 |1FF9E1| db $60, $18 ; DOORTYPE 18 | North 0C
@@ -12282,6 +12572,7 @@ RoomDataDoors_005D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $08. Layer 1 has 31 object records commented as Icy floor A ⇲, Floor 1 ⇲, Wall (top, south) ↔, Conveyor upwards ⇲, Conveyor leftwards ⇲, Conveyor downwards ⇲, Conveyor rightwards ⇲, Spike blocks ⇲, Medusa head, Wall (top, west) ↕, Pot. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8147| dl RoomDataTiles_006D.
 RoomDataTiles_006D:
 |1FF9E9| db $E2, $08 ; Floors and Layout
@@ -12322,6 +12613,7 @@ RoomDataTiles_006D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | North 00; DOORTYPE 18 | North 0C; DOORTYPE 18 | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8507| dl RoomDataDoors_006D.
 RoomDataDoors_006D:
 |1FFA4E| db $00, $18 ; DOORTYPE 18 | North 00
@@ -12331,6 +12623,7 @@ RoomDataDoors_006D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $00. Layer 1 has 22 object records commented as Floor 10 ⇲, Medusa head, Wall decors (west) ↕, Carpet ↔, Carpet trim ↔, Large decor, Wall decors (north) ↔, Interroom spiral stairs up (top), Pot. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8144| dl RoomDataTiles_006C.
 RoomDataTiles_006C:
 |1FFA56| db $E2, $00 ; Floors and Layout
@@ -12362,6 +12655,7 @@ RoomDataTiles_006C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 38 | West 10; DOORTYPE 18 | North 0C; DOORTYPE 00 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8504| dl RoomDataDoors_006C.
 RoomDataDoors_006C:
 |1FFAA0| db $82, $38 ; DOORTYPE 38 | West 10
@@ -12371,6 +12665,7 @@ RoomDataDoors_006C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $14. Layer 1 has 68 object records commented as Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Corner (bottom, concave) ▟, Wall (bottom, east) ↕, Corner (bottom, concave) ▜, Wall (bottom, north) ↔, Layer 2 pit mask (medium) ⇲, Layer 2 pit mask (large) ⇲, Deep wall (west) ↕, Deep corner (concave) ▙, Deep wall (south) ↔, Deep corner (concave) ▟, Deep wall (east) ↕, Deep wall (north) ↔, Deep corner (concave) ▜, Rail ↕, Rail ↔, Pit edge ━━━ (south) ↔, Pit edge ━━━ (north) ↔, Pit edge (west) ↕, Wall columns (west) ↕, Wall columns (east) ↕, Pit edge ┏━┓ E (north) ↔, Pit edge ┗━┛ (south) ↔, Pit edge (east) ↕, Wall torches (north) ↔, Wall (top, north) ↔, Wall (top, south) ↔, Invisible floor ↕, Invisible floor ↔, Interroom spiral stairs down (top), Conveyor downwards ⇲, Conveyor upwards ⇲. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81EF| dl RoomDataTiles_00A5.
 RoomDataTiles_00A5:
 |1FFAA8| db $E2, $14 ; Floors and Layout
@@ -12449,6 +12744,7 @@ RoomDataTiles_00A5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 door records, commented as DOORTYPE 18 | North 04; DOORTYPE 38 | North 10; DOORTYPE 38 | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F85AF| dl RoomDataDoors_00A5.
 RoomDataDoors_00A5:
 |1FFB7F| db $20, $18 ; DOORTYPE 18 | North 04
@@ -12458,6 +12754,7 @@ RoomDataDoors_00A5:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $04. Layer 1 has 38 object records commented as Corner (bottom, concave) ▛, Wall (bottom, north) ↔, Wall (bottom, west) ↕, Corner (bottom, concave) ▙, Wall (bottom, south) ↔, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Conveyor upwards ⇲, Conveyor downwards ⇲, Layer 2 pit mask (large) ⇲, Deep corner (concave) ▛, Deep wall (north) ↔, Deep wall (west) ↕, Deep corner (concave) ▙, Deep wall (south) ↔, Deep wall (east) ↕, Deep corner (concave) ▟, Rail ↕, Rail ↔. Layer 2 has 1 object record commented as Layer 2 mask (full). The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81BF| dl RoomDataTiles_0095.
 RoomDataTiles_0095:
 |1FFB87| db $E2, $04 ; Floors and Layout
@@ -12506,6 +12803,7 @@ RoomDataTiles_0095:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 00 | South 10; DOORTYPE 00 | East 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F857F| dl RoomDataDoors_0095.
 RoomDataDoors_0095:
 |1FFC04| db $81, $00 ; DOORTYPE 00 | South 10
@@ -12514,6 +12812,7 @@ RoomDataDoors_0095:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $0C. Layer 1 has 34 object records commented as Wall decors (north) ↔, Pot, Interroom stairs (up), Layer 2 pit mask (large) ⇲, Layer 2 pit mask (medium) ⇲, Pit edge ┏━┓ E (north) ↔, Pit edge (west) ↕, Pit edge (east) ↕, Pit edge ┗━┛ (south) ↔, Wall (top, north) ↔, Blocks ↔. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81C2| dl RoomDataTiles_0096.
 RoomDataTiles_0096:
 |1FFC0A| db $E2, $0C ; Floors and Layout
@@ -12557,6 +12856,7 @@ RoomDataTiles_0096:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 38 | West 10; DOORTYPE 00 | West 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8582| dl RoomDataDoors_0096.
 RoomDataDoors_0096:
 |1FFC78| db $82, $38 ; DOORTYPE 38 | West 10
@@ -12565,6 +12865,7 @@ RoomDataDoors_0096:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $82, $00. Layer 1 has 59 object records commented as Corner (top, concave) ▛, Wall (top, west) ↕, Corner (top, convex) ▟, Wall (top, north) ↔, Conveyor leftwards ⇲, Spiked floor ⇲, Pot, Medusa head, Rail ↔, Rail ↕, Blue pegs ↕, Orange pegs ↔, Orange pegs ↕, Blue pegs ↔, Wall columns (north) ↔, Wall columns (south) ↔, Chest, Wall decors (south) ↔, Layer 2 pit mask (medium) ⇲, Layer 2 pit mask (large) ⇲, Interroom stairs (down), Ceiling (large) ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80B7| dl RoomDataTiles_003D.
 RoomDataTiles_003D:
 |1FFC7E| db $82, $00 ; Floors and Layout
@@ -12633,6 +12934,7 @@ RoomDataTiles_003D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 door records, commented as DOORTYPE 36 | North 10; DOORTYPE 1C | West 0C; DOORTYPE 1C | South 0C; DOORTYPE 2E | North 0C, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8477| dl RoomDataDoors_003D.
 RoomDataDoors_003D:
 |1FFD37| db $80, $36 ; DOORTYPE 36 | North 10
@@ -12643,6 +12945,7 @@ RoomDataDoors_003D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $82, $1C. Layer 1 has 80 object records commented as Diagonal wall B ◤ (top), Wall (top, west) ↕, Diagonal wall B ◣ (top), Diagonal wall B ◥ (top), Wall (top, east) ↕, Wall (bottom, north) ↔, Wall (bottom, west) ↕, Wall (bottom, east) ↕, Corner (bottom, concave) ▟, Wall (bottom, south) ↔, Floor 7 ⇲, Layer 2 pit mask (large) ⇲, Layer 2 pit mask (medium) ⇲, Rail ↔, Rail ↕, Blocks ↔, Pit edge ━━━ (north) ↔, Intraroom stairs south (merged layers), Chest, Pit edge ━━━ (south) ↔, Pit edge (west) ↕, Pit edge (east) ↕, Pit edge ┗━┛ (south) ↔, Pit edge ━━┓ (north) ↔, Pit edge ┏━┓ E (north) ↔, Pit edge ┏━━ (north) ↔, Wall decors (north) ↔, Wall torches (west) ↕, Wall torches (east) ↕, Interroom spiral stairs down (top), Diagonal ceiling A ◤, Diagonal ceiling A ◥, Diagonal ceiling A ◣. Layer 2 has 11 object records commented as Floor 2 ⇲. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80E7| dl RoomDataTiles_004D.
 RoomDataTiles_004D:
 |1FFD41| db $82, $1C ; Floors and Layout
@@ -12743,6 +13046,7 @@ RoomDataTiles_004D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 door records, commented as DOORTYPE 1C | North 00; DOORTYPE 00 | West 04, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84A7| dl RoomDataDoors_004D.
 RoomDataDoors_004D:
 |1FFE5A| db $00, $1C ; DOORTYPE 1C | North 00
@@ -12751,6 +13055,7 @@ RoomDataDoors_004D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $04. Layer 1 has 34 object records commented as Wall decors (north) ↔, Interroom spiral stairs up (top), Icy floor A ⇲, Conveyor downwards ⇲, Conveyor rightwards ⇲, Conveyor leftwards ⇲, Conveyor upwards ⇲, Spiked floor ⇲, Spike blocks ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F80E4| dl RoomDataTiles_004C.
 RoomDataTiles_004C:
 |1FFE60| db $E2, $04 ; Floors and Layout
@@ -12794,6 +13099,7 @@ RoomDataTiles_004C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 18 | East 10, then the end marker $FF, $FF.
 ; The pointer table entry is |1F84A4| dl RoomDataDoors_004C.
 RoomDataDoors_004C:
 |1FFECE| db $83, $18 ; DOORTYPE 18 | East 10
@@ -12801,6 +13107,7 @@ RoomDataDoors_004C:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $10. Layer 1 has 21 object records commented as Interroom spiral stairs down (top), Wall decors (west) ↕, Wall decors (east) ↕, Tall torches ↕, Tall torches ↔, Carpet ↕, Carpet ↔, Carpet trim ↕, Carpet trim ↔, Boss entrance. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F8057| dl RoomDataTiles_001D.
 RoomDataTiles_001D:
 |1FFED2| db $E2, $10 ; Floors and Layout
@@ -12831,6 +13138,7 @@ RoomDataTiles_001D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 door record, commented as DOORTYPE 1E | North 00, then the end marker $FF, $FF.
 ; The pointer table entry is |1F8417| dl RoomDataDoors_001D.
 RoomDataDoors_001D:
 |1FFF19| db $00, $1E ; DOORTYPE 1E | North 00
@@ -12838,6 +13146,7 @@ RoomDataDoors_001D:
 
 ;===================================================================================================
 
+; Data. Floor and layout bytes $E2, $1C. Layer 1 has 13 object records commented as Interroom spiral stairs up (top), Spiked floor ⇲. Layer 2 has no object record. The bytes after the layer 2 terminator have no object record. The commented terminators are $FF, $FF, $FF, $FF, $F0, $FF.
 ; The pointer table entry is |1F81F2| dl RoomDataTiles_00A6.
 RoomDataTiles_00A6:
 |1FFF1D| db $E2, $1C ; Floors and Layout
@@ -12860,6 +13169,7 @@ RoomDataTiles_00A6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A single end marker $FF, $FF, with no door record before it.
 ; The pointer table entry is |1F85B2| dl RoomDataDoors_00A6.
 RoomDataDoors_00A6:
 |1FFF4C| db $FF, $FF ; End

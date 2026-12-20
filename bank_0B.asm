@@ -2,6 +2,7 @@ org $0B8000
 
 ;===================================================================================================
 
+; Data. Command stream of 4 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 1 repeat-byte command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entries are |02F6B1| dl OverworldMap32_Screen00_High, |02F83A| dl OverworldMap32_Screen00_High, |02F83D| dl OverworldMap32_Screen00_High, |02F840| dl OverworldMap32_Screen00_High, |02F843| dl OverworldMap32_Screen00_High, |02F846| dl OverworldMap32_Screen00_High, |02F852| dl OverworldMap32_Screen00_High, |02F855| dl OverworldMap32_Screen00_High, |02F858| dl OverworldMap32_Screen00_High, |02F85B| dl OverworldMap32_Screen00_High, |02F85E| dl OverworldMap32_Screen00_High, |02F861| dl OverworldMap32_Screen00_High, |02F864| dl OverworldMap32_Screen00_High, |02F867| dl OverworldMap32_Screen00_High, |02F879| dl OverworldMap32_Screen00_High, |02F87C| dl OverworldMap32_Screen00_High, |02F87F| dl OverworldMap32_Screen00_High, and |02F882| dl OverworldMap32_Screen00_High.
 OverworldMap32_Screen00_High:
 |0B8000| db $E4, $FF ; EXT Repeat byte
@@ -10,6 +11,7 @@ OverworldMap32_Screen00_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 210 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 1 repeat-byte command, 26 increment-fill commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entries are |02F891| dl OverworldMap32_Screen00_Low, |02FA1A| dl OverworldMap32_Screen00_Low, |02FA1D| dl OverworldMap32_Screen00_Low, |02FA20| dl OverworldMap32_Screen00_Low, |02FA23| dl OverworldMap32_Screen00_Low, |02FA26| dl OverworldMap32_Screen00_Low, |02FA32| dl OverworldMap32_Screen00_Low, |02FA35| dl OverworldMap32_Screen00_Low, |02FA38| dl OverworldMap32_Screen00_Low, |02FA3B| dl OverworldMap32_Screen00_Low, |02FA3E| dl OverworldMap32_Screen00_Low, |02FA41| dl OverworldMap32_Screen00_Low, |02FA44| dl OverworldMap32_Screen00_Low, |02FA47| dl OverworldMap32_Screen00_Low, |02FA59| dl OverworldMap32_Screen00_Low, |02FA5C| dl OverworldMap32_Screen00_Low, |02FA5F| dl OverworldMap32_Screen00_Low, and |02FA62| dl OverworldMap32_Screen00_Low.
 OverworldMap32_Screen00_Low:
 |0B8004| db $62 ; Increment fill
@@ -122,6 +124,7 @@ OverworldMap32_Screen00_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 4 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 1 repeat-byte command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6B4| dl OverworldMap32_Screen01_High.
 OverworldMap32_Screen01_High:
 |0B80D6| db $E4, $FF ; EXT Repeat byte
@@ -130,6 +133,7 @@ OverworldMap32_Screen01_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 232 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 25 raw-block commands, 25 increment-fill commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F894| dl OverworldMap32_Screen01_Low.
 OverworldMap32_Screen01_Low:
 |0B80DA| db $62 ; Increment fill
@@ -251,6 +255,7 @@ OverworldMap32_Screen01_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 118 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 32 repeat-byte commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6B7| dl OverworldMap32_Screen02_High.
 OverworldMap32_Screen02_High:
 |0B81C2| db $28 ; Repeat byte
@@ -363,6 +368,7 @@ OverworldMap32_Screen02_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 222 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 4 repeat-byte commands, 24 increment-fill commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F897| dl OverworldMap32_Screen02_Low.
 OverworldMap32_Screen02_Low:
 |0B8238| db $01 ; Raw block
@@ -480,6 +486,7 @@ OverworldMap32_Screen02_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 42 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 7 raw-block commands, 8 repeat-byte commands, and 1 copy-past command, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6BA| dl OverworldMap32_Screen03_High.
 OverworldMap32_Screen03_High:
 |0B8316| db $E4, $22 ; EXT Repeat byte
@@ -518,6 +525,7 @@ OverworldMap32_Screen03_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 170 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 8 repeat-byte commands, 20 increment-fill commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F89A| dl OverworldMap32_Screen03_Low.
 OverworldMap32_Screen03_Low:
 |0B8340| db $68 ; Increment fill
@@ -625,6 +633,7 @@ OverworldMap32_Screen03_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 118 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 29 repeat-byte commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6BD| dl OverworldMap32_Screen04_High.
 OverworldMap32_Screen04_High:
 |0B83EA| db $22 ; Repeat byte
@@ -727,6 +736,7 @@ OverworldMap32_Screen04_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 174 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 3 repeat-byte commands, and 20 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F89D| dl OverworldMap32_Screen04_Low.
 OverworldMap32_Screen04_Low:
 |0B8460| db $02 ; Raw block
@@ -826,6 +836,7 @@ OverworldMap32_Screen04_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 149 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 30 repeat-byte commands, 5 repeat-word commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6C0| dl OverworldMap32_Screen05_High.
 OverworldMap32_Screen05_High:
 |0B850E| db $26 ; Repeat byte
@@ -948,6 +959,7 @@ OverworldMap32_Screen05_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 206 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 7 repeat-byte commands, 17 increment-fill commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8A0| dl OverworldMap32_Screen05_Low.
 OverworldMap32_Screen05_Low:
 |0B85A3| db $66 ; Increment fill
@@ -1052,6 +1064,7 @@ OverworldMap32_Screen05_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 179 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 28 repeat-byte commands, 5 repeat-word commands, 2 increment-fill commands, and 9 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6C3| dl OverworldMap32_Screen06_High.
 OverworldMap32_Screen06_High:
 |0B8671| db $62 ; Increment fill
@@ -1188,6 +1201,7 @@ OverworldMap32_Screen06_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 235 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 10 repeat-byte commands, 1 repeat-word command, and 12 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8A3| dl OverworldMap32_Screen06_Low.
 OverworldMap32_Screen06_Low:
 |0B8724| db $10 ; Raw block
@@ -1294,6 +1308,7 @@ OverworldMap32_Screen06_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 213 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 32 raw-block commands, 35 repeat-byte commands, 4 repeat-word commands, 2 increment-fill commands, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6C6| dl OverworldMap32_Screen07_High.
 OverworldMap32_Screen07_High:
 |0B880F| db $02 ; Raw block
@@ -1460,6 +1475,7 @@ OverworldMap32_Screen07_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 246 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 9 repeat-byte commands, and 13 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8A6| dl OverworldMap32_Screen07_Low.
 OverworldMap32_Screen07_Low:
 |0B88E4| db $1C ; Raw block
@@ -1563,6 +1579,7 @@ OverworldMap32_Screen07_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 191 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 30 raw-block commands, 37 repeat-byte commands, 1 repeat-word command, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6C9| dl OverworldMap32_Screen08_High.
 OverworldMap32_Screen08_High:
 |0B89DA| db $00 ; Raw block
@@ -1715,6 +1732,7 @@ OverworldMap32_Screen08_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 254 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 12 raw-block commands, 10 increment-fill commands, and 2 copy-past commands, including 3 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8A9| dl OverworldMap32_Screen08_Low.
 OverworldMap32_Screen08_Low:
 |0B8A99| db $00 ; Raw block
@@ -1790,6 +1808,7 @@ OverworldMap32_Screen08_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 165 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 31 repeat-byte commands, 2 repeat-word commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6CC| dl OverworldMap32_Screen09_High.
 OverworldMap32_Screen09_High:
 |0B8B97| db $22 ; Repeat byte
@@ -1917,6 +1936,7 @@ OverworldMap32_Screen09_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 238 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 16 increment-fill commands, and 5 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8AC| dl OverworldMap32_Screen09_Low.
 OverworldMap32_Screen09_Low:
 |0B8C3C| db $0C ; Raw block
@@ -2017,6 +2037,7 @@ OverworldMap32_Screen09_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 210 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 28 repeat-byte commands, 2 repeat-word commands, 1 increment-fill command, and 9 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6D2| dl OverworldMap32_Screen0B_High.
 OverworldMap32_Screen0B_High:
 |0B8D2A| db $04 ; Raw block
@@ -2159,6 +2180,7 @@ OverworldMap32_Screen0B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 236 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 12 repeat-byte commands, 9 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8B2| dl OverworldMap32_Screen0B_Low.
 OverworldMap32_Screen0B_Low:
 |0B8DFC| db $04 ; Raw block
@@ -2262,6 +2284,7 @@ OverworldMap32_Screen0B_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 164 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 28 repeat-byte commands, 2 repeat-word commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6D5| dl OverworldMap32_Screen0C_High.
 OverworldMap32_Screen0C_High:
 |0B8EE8| db $25 ; Repeat byte
@@ -2376,6 +2399,7 @@ OverworldMap32_Screen0C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 233 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 19 repeat-byte commands, 3 increment-fill commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 
 ; The pointer table entry is |02F8B5| dl OverworldMap32_Screen0C_Low.
 OverworldMap32_Screen0C_Low:
@@ -2480,6 +2504,7 @@ OverworldMap32_Screen0C_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 170 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 24 raw-block commands, 28 repeat-byte commands, 1 repeat-word command, and 6 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6D8| dl OverworldMap32_Screen0D_High.
 OverworldMap32_Screen0D_High:
 |0B9075| db $03 ; Raw block
@@ -2605,6 +2630,7 @@ OverworldMap32_Screen0D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 211 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 3 repeat-byte commands, 18 increment-fill commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8B8| dl OverworldMap32_Screen0D_Low.
 OverworldMap32_Screen0D_Low:
 |0B911F| db $05 ; Raw block
@@ -2707,6 +2733,7 @@ OverworldMap32_Screen0D_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 229 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 26 raw-block commands, 22 repeat-byte commands, 1 repeat-word command, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6DB| dl OverworldMap32_Screen0E_High.
 OverworldMap32_Screen0E_High:
 |0B91F2| db $23 ; Repeat byte
@@ -2830,6 +2857,7 @@ OverworldMap32_Screen0E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 253 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 6 repeat-byte commands, 6 increment-fill commands, and 1 copy-past command, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8BB| dl OverworldMap32_Screen0E_Low.
 OverworldMap32_Screen0E_Low:
 |0B92D7| db $00 ; Raw block
@@ -2909,6 +2937,7 @@ OverworldMap32_Screen0E_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 150 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 32 repeat-byte commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6DE| dl OverworldMap32_Screen0F_High.
 OverworldMap32_Screen0F_High:
 |0B93D4| db $24 ; Repeat byte
@@ -3027,6 +3056,7 @@ OverworldMap32_Screen0F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 196 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 4 repeat-byte commands, and 26 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8BE| dl OverworldMap32_Screen0F_Low.
 OverworldMap32_Screen0F_Low:
 |0B946A| db $64 ; Increment fill
@@ -3151,6 +3181,7 @@ OverworldMap32_Screen0F_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 192 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 32 raw-block commands, 33 repeat-byte commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6E1| dl OverworldMap32_Screen10_High.
 OverworldMap32_Screen10_High:
 |0B952E| db $03 ; Raw block
@@ -3293,6 +3324,7 @@ OverworldMap32_Screen10_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 238 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 5 increment-fill commands, and 19 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8C1| dl OverworldMap32_Screen10_Low.
 OverworldMap32_Screen10_Low:
 |0B95EE| db $03 ; Raw block
@@ -3399,6 +3431,7 @@ OverworldMap32_Screen10_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 158 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 22 repeat-byte commands, 1 repeat-word command, and 6 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6EA| dl OverworldMap32_Screen13_High.
 OverworldMap32_Screen13_High:
 |0B96DC| db $01 ; Raw block
@@ -3499,6 +3532,7 @@ OverworldMap32_Screen13_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 206 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 16 raw-block commands, 4 repeat-byte commands, 15 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8CA| dl OverworldMap32_Screen13_Low.
 OverworldMap32_Screen13_Low:
 |0B977A| db $05 ; Raw block
@@ -3590,6 +3624,7 @@ OverworldMap32_Screen13_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 128 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 25 repeat-byte commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6ED| dl OverworldMap32_Screen14_High.
 OverworldMap32_Screen14_High:
 |0B9848| db $23 ; Repeat byte
@@ -3690,6 +3725,7 @@ OverworldMap32_Screen14_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 195 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 6 repeat-byte commands, 1 repeat-word command, and 19 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8CD| dl OverworldMap32_Screen14_Low.
 OverworldMap32_Screen14_Low:
 |0B98C8| db $62 ; Increment fill
@@ -3798,6 +3834,7 @@ OverworldMap32_Screen14_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 218 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 21 repeat-byte commands, 2 repeat-word commands, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6F0| dl OverworldMap32_Screen15_High.
 OverworldMap32_Screen15_High:
 |0B998B| db $03 ; Raw block
@@ -3922,6 +3959,7 @@ OverworldMap32_Screen15_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 242 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 1 repeat-byte command, 1 repeat-word command, 14 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8D0| dl OverworldMap32_Screen15_Low.
 OverworldMap32_Screen15_Low:
 |0B9A65| db $07 ; Raw block
@@ -4011,6 +4049,7 @@ OverworldMap32_Screen15_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 195 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 28 raw-block commands, 27 repeat-byte commands, and 6 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6F3| dl OverworldMap32_Screen16_High.
 OverworldMap32_Screen16_High:
 |0B9B57| db $01 ; Raw block
@@ -4143,6 +4182,7 @@ OverworldMap32_Screen16_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 239 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 2 repeat-byte commands, and 16 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8D3| dl OverworldMap32_Screen16_Low.
 OverworldMap32_Screen16_Low:
 |0B9C1A| db $E0, $32 ; EXT Raw block
@@ -4233,6 +4273,7 @@ OverworldMap32_Screen16_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 168 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 20 repeat-byte commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6F9| dl OverworldMap32_Screen18_High.
 OverworldMap32_Screen18_High:
 |0B9D09| db $22 ; Repeat byte
@@ -4332,6 +4373,7 @@ OverworldMap32_Screen18_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 222 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 4 repeat-byte commands, 15 increment-fill commands, and 9 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8D9| dl OverworldMap32_Screen18_Low.
 OverworldMap32_Screen18_Low:
 |0B9DB1| db $05 ; Raw block
@@ -4445,6 +4487,7 @@ OverworldMap32_Screen18_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 176 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 24 raw-block commands, 21 repeat-byte commands, 2 repeat-word commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6FC| dl OverworldMap32_Screen19_High.
 OverworldMap32_Screen19_High:
 |0B9E8F| db $26 ; Repeat byte
@@ -4558,6 +4601,7 @@ OverworldMap32_Screen19_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 221 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 8 repeat-byte commands, 18 increment-fill commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8DC| dl OverworldMap32_Screen19_Low.
 OverworldMap32_Screen19_Low:
 |0B9F3F| db $62 ; Increment fill
@@ -4667,6 +4711,7 @@ OverworldMap32_Screen19_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 239 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 21 repeat-byte commands, 5 repeat-word commands, 1 increment-fill command, and 9 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F6FF| dl OverworldMap32_Screen1A_High.
 OverworldMap32_Screen1A_High:
 |0BA01C| db $00 ; Raw block
@@ -4804,6 +4849,7 @@ OverworldMap32_Screen1A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 257 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 11 raw-block commands, 1 repeat-word command, 8 increment-fill commands, and 1 copy-past command, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8DF| dl OverworldMap32_Screen1A_Low.
 OverworldMap32_Screen1A_Low:
 |0BA10B| db $05 ; Raw block
@@ -4873,6 +4919,7 @@ OverworldMap32_Screen1A_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 184 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 26 raw-block commands, 32 repeat-byte commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F702| dl OverworldMap32_Screen1B_High.
 OverworldMap32_Screen1B_High:
 |0BA20C| db $03 ; Raw block
@@ -4999,6 +5046,7 @@ OverworldMap32_Screen1B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 230 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 2 repeat-byte commands, 1 repeat-word command, 17 increment-fill commands, and 4 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8E2| dl OverworldMap32_Screen1B_Low.
 OverworldMap32_Screen1B_Low:
 |0BA2C4| db $03 ; Raw block
@@ -5104,6 +5152,7 @@ OverworldMap32_Screen1B_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 187 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 30 raw-block commands, 33 repeat-byte commands, 1 repeat-word command, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F705| dl OverworldMap32_Screen1C_High.
 OverworldMap32_Screen1C_High:
 |0BA3AA| db $03 ; Raw block
@@ -5242,6 +5291,7 @@ OverworldMap32_Screen1C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 229 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 25 raw-block commands, 2 repeat-byte commands, 1 repeat-word command, 22 increment-fill commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8E5| dl OverworldMap32_Screen1C_Low.
 OverworldMap32_Screen1C_Low:
 |0BA465| db $08 ; Raw block
@@ -5362,6 +5412,7 @@ OverworldMap32_Screen1C_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 221 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 24 raw-block commands, 22 repeat-byte commands, 1 increment-fill command, and 6 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F708| dl OverworldMap32_Screen1D_High.
 OverworldMap32_Screen1D_High:
 |0BA54A| db $04 ; Raw block
@@ -5479,6 +5530,7 @@ OverworldMap32_Screen1D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 240 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 3 repeat-byte commands, 13 increment-fill commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8E8| dl OverworldMap32_Screen1D_Low.
 OverworldMap32_Screen1D_Low:
 |0BA627| db $04 ; Raw block
@@ -5572,6 +5624,7 @@ OverworldMap32_Screen1D_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 50 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 7 raw-block commands, 8 repeat-byte commands, and 1 copy-past command, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F70B| dl OverworldMap32_Screen1E_High.
 OverworldMap32_Screen1E_High:
 |0BA717| db $2E ; Repeat byte
@@ -5610,6 +5663,7 @@ OverworldMap32_Screen1E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 211 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 6 repeat-byte commands, 1 repeat-word command, 16 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8EB| dl OverworldMap32_Screen1E_Low.
 OverworldMap32_Screen1E_Low:
 |0BA749| db $00 ; Raw block
@@ -5714,6 +5768,7 @@ OverworldMap32_Screen1E_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 76 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, and 16 repeat-byte commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F70E| dl OverworldMap32_Screen1F_High.
 OverworldMap32_Screen1F_High:
 |0BA81C| db $04 ; Raw block
@@ -5786,6 +5841,7 @@ OverworldMap32_Screen1F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 228 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 5 repeat-byte commands, 15 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8EE| dl OverworldMap32_Screen1F_Low.
 OverworldMap32_Screen1F_Low:
 |0BA868| db $05 ; Raw block
@@ -5885,6 +5941,7 @@ OverworldMap32_Screen1F_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 180 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 20 repeat-byte commands, 2 repeat-word commands, and 10 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F711| dl OverworldMap32_Screen20_High.
 OverworldMap32_Screen20_High:
 |0BA94C| db $09 ; Raw block
@@ -6001,6 +6058,7 @@ OverworldMap32_Screen20_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 212 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 9 repeat-byte commands, 13 increment-fill commands, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8F1| dl OverworldMap32_Screen20_Low.
 OverworldMap32_Screen20_Low:
 |0BAA00| db $09 ; Raw block
@@ -6117,6 +6175,7 @@ OverworldMap32_Screen20_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 175 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 25 repeat-byte commands, 1 repeat-word command, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F714| dl OverworldMap32_Screen21_High.
 OverworldMap32_Screen21_High:
 |0BAAD4| db $07 ; Raw block
@@ -6236,6 +6295,7 @@ OverworldMap32_Screen21_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 230 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 6 repeat-byte commands, 16 increment-fill commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8F4| dl OverworldMap32_Screen21_Low.
 OverworldMap32_Screen21_Low:
 |0BAB83| db $07 ; Raw block
@@ -6347,6 +6407,7 @@ OverworldMap32_Screen21_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 206 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 17 repeat-byte commands, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F717| dl OverworldMap32_Screen22_High.
 OverworldMap32_Screen22_High:
 |0BAC69| db $01 ; Raw block
@@ -6444,6 +6505,7 @@ OverworldMap32_Screen22_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 243 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 15 raw-block commands, 13 increment-fill commands, and 4 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8F7| dl OverworldMap32_Screen22_Low.
 OverworldMap32_Screen22_Low:
 |0BAD37| db $02 ; Raw block
@@ -6530,6 +6592,7 @@ OverworldMap32_Screen22_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 171 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 21 repeat-byte commands, 1 repeat-word command, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F71A| dl OverworldMap32_Screen23_High.
 OverworldMap32_Screen23_High:
 |0BAE2A| db $05 ; Raw block
@@ -6630,6 +6693,7 @@ OverworldMap32_Screen23_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 211 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 11 repeat-byte commands, 8 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8FA| dl OverworldMap32_Screen23_Low.
 OverworldMap32_Screen23_Low:
 |0BAED5| db $18 ; Raw block
@@ -6723,6 +6787,7 @@ OverworldMap32_Screen23_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 196 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 25 raw-block commands, 20 repeat-byte commands, 2 repeat-word commands, 1 increment-fill command, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F71D| dl OverworldMap32_Screen24_High.
 OverworldMap32_Screen24_High:
 |0BAFA8| db $0F ; Raw block
@@ -6834,6 +6899,7 @@ OverworldMap32_Screen24_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 220 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 8 repeat-byte commands, 1 repeat-word command, 8 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F8FD| dl OverworldMap32_Screen24_Low.
 OverworldMap32_Screen24_Low:
 |0BB06C| db $11 ; Raw block
@@ -6924,6 +6990,7 @@ OverworldMap32_Screen24_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 195 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 24 raw-block commands, 18 repeat-byte commands, 6 repeat-word commands, and 13 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F723| dl OverworldMap32_Screen26_High.
 OverworldMap32_Screen26_High:
 |0BB148| db $00 ; Raw block
@@ -7053,6 +7120,7 @@ OverworldMap32_Screen26_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 239 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 15 raw-block commands, 2 repeat-byte commands, 12 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F903| dl OverworldMap32_Screen26_Low.
 OverworldMap32_Screen26_Low:
 |0BB20B| db $01 ; Raw block
@@ -7136,6 +7204,7 @@ OverworldMap32_Screen26_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 217 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 23 repeat-byte commands, 4 repeat-word commands, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F726| dl OverworldMap32_Screen27_High.
 OverworldMap32_Screen27_High:
 |0BB2FA| db $0F ; Raw block
@@ -7269,6 +7338,7 @@ OverworldMap32_Screen27_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 233 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 15 raw-block commands, 4 repeat-byte commands, and 12 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F906| dl OverworldMap32_Screen27_Low.
 OverworldMap32_Screen27_Low:
 |0BB3D3| db $E0, $39 ; EXT Raw block
@@ -7354,6 +7424,7 @@ OverworldMap32_Screen27_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 182 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 21 repeat-byte commands, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F729| dl OverworldMap32_Screen28_High.
 OverworldMap32_Screen28_High:
 |0BB4BC| db $0A ; Raw block
@@ -7463,6 +7534,7 @@ OverworldMap32_Screen28_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 221 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 7 repeat-byte commands, 1 repeat-word command, 10 increment-fill commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F909| dl OverworldMap32_Screen28_Low.
 OverworldMap32_Screen28_Low:
 |0BB572| db $0A ; Raw block
@@ -7565,6 +7637,7 @@ OverworldMap32_Screen28_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 212 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 31 repeat-byte commands, 2 repeat-word commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F72C| dl OverworldMap32_Screen29_High.
 OverworldMap32_Screen29_High:
 |0BB64F| db $06 ; Raw block
@@ -7698,6 +7771,7 @@ OverworldMap32_Screen29_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 232 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 8 repeat-byte commands, and 14 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F90C| dl OverworldMap32_Screen29_Low.
 OverworldMap32_Screen29_Low:
 |0BB723| db $19 ; Raw block
@@ -7798,6 +7872,7 @@ OverworldMap32_Screen29_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 211 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 25 repeat-byte commands, and 2 repeat-word commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F738| dl OverworldMap32_Screen2D_High.
 OverworldMap32_Screen2D_High:
 |0BB80B| db $18 ; Raw block
@@ -7905,6 +7980,7 @@ OverworldMap32_Screen2D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 232 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 7 repeat-byte commands, 1 repeat-word command, and 13 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F918| dl OverworldMap32_Screen2D_Low.
 OverworldMap32_Screen2D_Low:
 |0BB8DE| db $E0, $21 ; EXT Raw block
@@ -7999,6 +8075,7 @@ OverworldMap32_Screen2D_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 106 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 21 repeat-byte commands, 1 repeat-word command, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F741| dl OverworldMap32_Screen30_High.
 OverworldMap32_Screen30_High:
 |0BB9C6| db $26 ; Repeat byte
@@ -8090,6 +8167,7 @@ OverworldMap32_Screen30_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 217 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 9 repeat-byte commands, 19 increment-fill commands, and 6 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F921| dl OverworldMap32_Screen30_Low.
 OverworldMap32_Screen30_Low:
 |0BBA30| db $02 ; Raw block
@@ -8219,6 +8297,7 @@ OverworldMap32_Screen30_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 62 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 12 raw-block commands, 14 repeat-byte commands, and 1 repeat-word command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F744| dl OverworldMap32_Screen31_High.
 OverworldMap32_Screen31_High:
 |0BBB09| db $2F ; Repeat byte
@@ -8279,6 +8358,7 @@ OverworldMap32_Screen31_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 194 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 16 repeat-byte commands, and 4 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F924| dl OverworldMap32_Screen31_Low.
 OverworldMap32_Screen31_Low:
 |0BBB47| db $02 ; Raw block
@@ -8371,6 +8451,7 @@ OverworldMap32_Screen31_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 220 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 25 raw-block commands, 21 repeat-byte commands, 1 repeat-word command, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F747| dl OverworldMap32_Screen32_High.
 OverworldMap32_Screen32_High:
 |0BBC09| db $03 ; Raw block
@@ -8492,6 +8573,7 @@ OverworldMap32_Screen32_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 238 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 6 repeat-byte commands, and 9 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F927| dl OverworldMap32_Screen32_Low.
 OverworldMap32_Screen32_Low:
 |0BBCE5| db $E0, $28 ; EXT Raw block
@@ -8574,6 +8656,7 @@ OverworldMap32_Screen32_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 230 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 15 repeat-byte commands, 1 repeat-word command, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F750| dl OverworldMap32_Screen35_High.
 OverworldMap32_Screen35_High:
 |0BBDD3| db $0D ; Raw block
@@ -8680,6 +8763,7 @@ OverworldMap32_Screen35_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 245 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 12 raw-block commands, 1 repeat-byte command, and 11 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F930| dl OverworldMap32_Screen35_Low.
 OverworldMap32_Screen35_Low:
 |0BBEB9| db $0E ; Raw block
@@ -8754,6 +8838,7 @@ OverworldMap32_Screen35_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 234 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 13 repeat-byte commands, 5 repeat-word commands, 1 increment-fill command, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F753| dl OverworldMap32_Screen36_High.
 OverworldMap32_Screen36_High:
 |0BBFAE| db $17 ; Raw block
@@ -8863,6 +8948,7 @@ OverworldMap32_Screen36_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 260 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 7 raw-block commands, 2 repeat-byte commands, 3 increment-fill commands, and 1 copy-past command, including 3 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F933| dl OverworldMap32_Screen36_Low.
 OverworldMap32_Screen36_Low:
 |0BC098| db $18 ; Raw block
@@ -8922,6 +9008,7 @@ OverworldMap32_Screen36_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 109 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 29 repeat-byte commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F759| dl OverworldMap32_Screen38_High.
 OverworldMap32_Screen38_High:
 |0BC19C| db $02 ; Raw block
@@ -9018,6 +9105,7 @@ OverworldMap32_Screen38_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 164 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 19 repeat-byte commands, 5 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F939| dl OverworldMap32_Screen38_Low.
 OverworldMap32_Screen38_Low:
 |0BC209| db $04 ; Raw block
@@ -9115,6 +9203,7 @@ OverworldMap32_Screen38_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 96 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 24 repeat-byte commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F75C| dl OverworldMap32_Screen39_High.
 OverworldMap32_Screen39_High:
 |0BC2AD| db $2E ; Repeat byte
@@ -9203,6 +9292,7 @@ OverworldMap32_Screen39_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 184 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 29 raw-block commands, 24 repeat-byte commands, 12 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F93C| dl OverworldMap32_Screen39_Low.
 OverworldMap32_Screen39_Low:
 |0BC30D| db $22 ; Repeat byte
@@ -9343,6 +9433,7 @@ OverworldMap32_Screen39_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 226 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 28 raw-block commands, 27 repeat-byte commands, 2 repeat-word commands, 1 increment-fill command, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F75F| dl OverworldMap32_Screen3A_High.
 OverworldMap32_Screen3A_High:
 |0BC3C5| db $00 ; Raw block
@@ -9482,6 +9573,7 @@ OverworldMap32_Screen3A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 246 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 11 raw-block commands, 2 repeat-byte commands, 7 increment-fill commands, and 1 copy-past command, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F93F| dl OverworldMap32_Screen3A_Low.
 OverworldMap32_Screen3A_Low:
 |0BC4A7| db $01 ; Raw block
@@ -9551,6 +9643,7 @@ OverworldMap32_Screen3A_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 232 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 24 repeat-byte commands, 2 repeat-word commands, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F768| dl OverworldMap32_Screen3D_High.
 OverworldMap32_Screen3D_High:
 |0BC59D| db $09 ; Raw block
@@ -9686,6 +9779,7 @@ OverworldMap32_Screen3D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 249 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 15 raw-block commands, 4 repeat-byte commands, 1 repeat-word command, and 11 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F948| dl OverworldMap32_Screen3D_Low.
 OverworldMap32_Screen3D_Low:
 |0BC685| db $09 ; Raw block
@@ -9772,6 +9866,7 @@ OverworldMap32_Screen3D_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 221 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 22 repeat-byte commands, 2 repeat-word commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F76B| dl OverworldMap32_Screen3E_High.
 OverworldMap32_Screen3E_High:
 |0BC77E| db $18 ; Raw block
@@ -9879,6 +9974,7 @@ OverworldMap32_Screen3E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 247 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 10 repeat-byte commands, 7 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F94B| dl OverworldMap32_Screen3E_Low.
 OverworldMap32_Screen3E_Low:
 |0BC85B| db $E0, $42 ; EXT Raw block
@@ -9973,6 +10069,7 @@ OverworldMap32_Screen3E_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 9 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 1 raw-block command, and 2 repeat-byte commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F771| dl OverworldMap32_Screen40_High.
 OverworldMap32_Screen40_High:
 |0BC952| db $E4, $3D ; EXT Repeat byte
@@ -9985,6 +10082,7 @@ OverworldMap32_Screen40_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 209 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 1 repeat-byte command, and 25 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F951| dl OverworldMap32_Screen40_Low.
 OverworldMap32_Screen40_Low:
 |0BC95B| db $62 ; Increment fill
@@ -10097,6 +10195,7 @@ OverworldMap32_Screen40_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 72 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 9 raw-block commands, 15 repeat-byte commands, and 4 repeat-word commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F774| dl OverworldMap32_Screen41_High.
 OverworldMap32_Screen41_High:
 |0BCA2C| db $E4, $39 ; EXT Repeat byte
@@ -10159,6 +10258,7 @@ OverworldMap32_Screen41_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 225 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 24 increment-fill commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F954| dl OverworldMap32_Screen41_Low.
 OverworldMap32_Screen41_Low:
 |0BCA74| db $62 ; Increment fill
@@ -10266,6 +10366,7 @@ OverworldMap32_Screen41_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 137 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 33 repeat-byte commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F777| dl OverworldMap32_Screen42_High.
 OverworldMap32_Screen42_High:
 |0BCB55| db $28 ; Repeat byte
@@ -10386,6 +10487,7 @@ OverworldMap32_Screen42_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 237 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 7 repeat-byte commands, 1 repeat-word command, 19 increment-fill commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F957| dl OverworldMap32_Screen42_Low.
 OverworldMap32_Screen42_Low:
 |0BCBDE| db $01 ; Raw block
@@ -10505,6 +10607,7 @@ OverworldMap32_Screen42_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 132 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 24 repeat-byte commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F77A| dl OverworldMap32_Screen43_High.
 OverworldMap32_Screen43_High:
 |0BCCCB| db $31 ; Repeat byte
@@ -10594,6 +10697,7 @@ OverworldMap32_Screen43_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 184 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 10 repeat-byte commands, 14 increment-fill commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F95A| dl OverworldMap32_Screen43_Low.
 OverworldMap32_Screen43_Low:
 |0BCD4F| db $71 ; Increment fill
@@ -10698,6 +10802,7 @@ OverworldMap32_Screen43_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 154 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 24 repeat-byte commands, 1 repeat-word command, and 4 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F77D| dl OverworldMap32_Screen44_High.
 OverworldMap32_Screen44_High:
 |0BCE07| db $E4, $2C ; EXT Repeat byte
@@ -10797,6 +10902,7 @@ OverworldMap32_Screen44_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 188 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 1 repeat-byte command, 12 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F95D| dl OverworldMap32_Screen44_Low.
 OverworldMap32_Screen44_Low:
 |0BCEA1| db $00 ; Raw block
@@ -10870,6 +10976,7 @@ OverworldMap32_Screen44_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 131 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 28 repeat-byte commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F780| dl OverworldMap32_Screen45_High.
 OverworldMap32_Screen45_High:
 |0BCF5D| db $3B ; Repeat byte
@@ -10982,6 +11089,7 @@ OverworldMap32_Screen45_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 185 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 5 repeat-byte commands, 20 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F960| dl OverworldMap32_Screen45_Low.
 OverworldMap32_Screen45_Low:
 |0BCFE0| db $67 ; Increment fill
@@ -11087,6 +11195,7 @@ OverworldMap32_Screen45_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 190 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 28 raw-block commands, 32 repeat-byte commands, 1 repeat-word command, 1 increment-fill command, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F783| dl OverworldMap32_Screen46_High.
 OverworldMap32_Screen46_High:
 |0BD099| db $22 ; Repeat byte
@@ -11223,6 +11332,7 @@ OverworldMap32_Screen46_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 220 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 26 raw-block commands, 15 repeat-byte commands, 13 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F963| dl OverworldMap32_Screen46_Low.
 OverworldMap32_Screen46_Low:
 |0BD157| db $62 ; Increment fill
@@ -11347,6 +11457,7 @@ OverworldMap32_Screen46_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 198 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 24 raw-block commands, 28 repeat-byte commands, 3 repeat-word commands, 1 increment-fill command, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F786| dl OverworldMap32_Screen47_High.
 OverworldMap32_Screen47_High:
 |0BD233| db $05 ; Raw block
@@ -11480,6 +11591,7 @@ OverworldMap32_Screen47_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 235 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 3 repeat-byte commands, and 12 increment-fill commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F966| dl OverworldMap32_Screen47_Low.
 OverworldMap32_Screen47_Low:
 |0BD2F9| db $05 ; Raw block
@@ -11561,6 +11673,7 @@ OverworldMap32_Screen47_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 185 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 24 raw-block commands, 31 repeat-byte commands, 6 repeat-word commands, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F789| dl OverworldMap32_Screen48_High.
 OverworldMap32_Screen48_High:
 |0BD3E4| db $00 ; Raw block
@@ -11703,6 +11816,7 @@ OverworldMap32_Screen48_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 230 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 17 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F969| dl OverworldMap32_Screen48_Low.
 OverworldMap32_Screen48_Low:
 |0BD49D| db $00 ; Raw block
@@ -11797,6 +11911,7 @@ OverworldMap32_Screen48_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 154 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 34 repeat-byte commands, 3 repeat-word commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F78C| dl OverworldMap32_Screen49_High.
 OverworldMap32_Screen49_High:
 |0BD583| db $22 ; Repeat byte
@@ -11925,6 +12040,7 @@ OverworldMap32_Screen49_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 237 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 26 raw-block commands, 21 increment-fill commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F96C| dl OverworldMap32_Screen49_Low.
 OverworldMap32_Screen49_Low:
 |0BD61D| db $0C ; Raw block
@@ -12043,6 +12159,7 @@ OverworldMap32_Screen49_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 229 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 26 raw-block commands, 28 repeat-byte commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entries are |02F6CF| dl OverworldMap32_Screen0A_High and |02F78F| dl OverworldMap32_Screen0A_High.
 OverworldMap32_Screen0A_High:
 |0BD70A| db $0A ; Raw block
@@ -12168,6 +12285,7 @@ OverworldMap32_Screen0A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 250 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 12 raw-block commands, 3 repeat-byte commands, and 9 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entries are |02F8AF| dl OverworldMap32_Screen0A_Low and |02F96F| dl OverworldMap32_Screen0A_Low.
 OverworldMap32_Screen0A_Low:
 |0BD7EF| db $0A ; Raw block
@@ -12242,6 +12360,7 @@ OverworldMap32_Screen0A_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 215 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 28 raw-block commands, 24 repeat-byte commands, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F792| dl OverworldMap32_Screen4B_High.
 OverworldMap32_Screen4B_High:
 |0BD8E9| db $24 ; Repeat byte
@@ -12371,6 +12490,7 @@ OverworldMap32_Screen4B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 231 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 12 repeat-byte commands, 5 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F972| dl OverworldMap32_Screen4B_Low.
 OverworldMap32_Screen4B_Low:
 |0BD9C0| db $04 ; Raw block
@@ -12463,6 +12583,7 @@ OverworldMap32_Screen4B_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 182 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 27 repeat-byte commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F795| dl OverworldMap32_Screen4C_High.
 OverworldMap32_Screen4C_High:
 |0BDAA7| db $25 ; Repeat byte
@@ -12574,6 +12695,7 @@ OverworldMap32_Screen4C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 237 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 16 repeat-byte commands, 1 increment-fill command, and 5 copy-past commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F975| dl OverworldMap32_Screen4C_Low.
 OverworldMap32_Screen4C_Low:
 |0BDB5D| db $06 ; Raw block
@@ -12665,6 +12787,7 @@ OverworldMap32_Screen4C_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 222 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 28 raw-block commands, 25 repeat-byte commands, 3 repeat-word commands, and 11 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F798| dl OverworldMap32_Screen4D_High.
 OverworldMap32_Screen4D_High:
 |0BDC4A| db $02 ; Raw block
@@ -12808,6 +12931,7 @@ OverworldMap32_Screen4D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 248 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 15 raw-block commands, 2 repeat-byte commands, 11 increment-fill commands, and 3 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F978| dl OverworldMap32_Screen4D_Low.
 OverworldMap32_Screen4D_Low:
 |0BDD28| db $0F ; Raw block
@@ -12892,6 +13016,7 @@ OverworldMap32_Screen4D_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 238 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 19 repeat-byte commands, 1 repeat-word command, 1 increment-fill command, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F79B| dl OverworldMap32_Screen4E_High.
 OverworldMap32_Screen4E_High:
 |0BDE20| db $23 ; Repeat byte
@@ -13010,6 +13135,7 @@ OverworldMap32_Screen4E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 254 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 12 raw-block commands, 6 repeat-byte commands, 4 increment-fill commands, and 1 copy-past command, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F97B| dl OverworldMap32_Screen4E_Low.
 OverworldMap32_Screen4E_Low:
 |0BDF0E| db $00 ; Raw block
@@ -13083,6 +13209,7 @@ OverworldMap32_Screen4E_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 221 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 28 repeat-byte commands, 3 repeat-word commands, and 3 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F79E| dl OverworldMap32_Screen4F_High.
 OverworldMap32_Screen4F_High:
 |0BE00C| db $01 ; Raw block
@@ -13215,6 +13342,7 @@ OverworldMap32_Screen4F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 238 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 4 repeat-byte commands, and 18 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F97E| dl OverworldMap32_Screen4F_Low.
 OverworldMap32_Screen4F_Low:
 |0BE0E9| db $02 ; Raw block
@@ -13321,6 +13449,7 @@ OverworldMap32_Screen4F_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 197 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 31 raw-block commands, 29 repeat-byte commands, 1 repeat-word command, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7A1| dl OverworldMap32_Screen50_High.
 OverworldMap32_Screen50_High:
 |0BE1D7| db $03 ; Raw block
@@ -13458,6 +13587,7 @@ OverworldMap32_Screen50_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 247 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 4 increment-fill commands, and 15 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F981| dl OverworldMap32_Screen50_Low.
 OverworldMap32_Screen50_Low:
 |0BE29C| db $03 ; Raw block
@@ -13552,6 +13682,7 @@ OverworldMap32_Screen50_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 206 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 21 repeat-byte commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entries are |02F6E4| dl OverworldMap32_Screen11_High and |02F7A4| dl OverworldMap32_Screen11_High.
 OverworldMap32_Screen11_High:
 |0BE393| db $2A ; Repeat byte
@@ -13654,6 +13785,7 @@ OverworldMap32_Screen11_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 239 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 18 raw-block commands, 1 repeat-byte command, 1 repeat-word command, 14 increment-fill commands, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entries are |02F8C4| dl OverworldMap32_Screen11_Low and |02F984| dl OverworldMap32_Screen11_Low.
 OverworldMap32_Screen11_Low:
 |0BE461| db $62 ; Increment fill
@@ -13756,6 +13888,7 @@ OverworldMap32_Screen11_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 242 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 14 repeat-byte commands, 1 repeat-word command, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entries are |02F6E7| dl OverworldMap32_Screen12_High and |02F7A7| dl OverworldMap32_Screen12_High.
 OverworldMap32_Screen12_High:
 |0BE550| db $22 ; Repeat byte
@@ -13850,6 +13983,7 @@ OverworldMap32_Screen12_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 257 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 7 raw-block commands, 1 repeat-byte command, 1 repeat-word command, and 4 increment-fill commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entries are |02F8C7| dl OverworldMap32_Screen12_Low and |02F987| dl OverworldMap32_Screen12_Low.
 OverworldMap32_Screen12_Low:
 |0BE642| db $E0, $AC ; EXT Raw block
@@ -13907,6 +14041,7 @@ OverworldMap32_Screen12_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 186 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 23 repeat-byte commands, 1 repeat-word command, and 6 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7AA| dl OverworldMap32_Screen53_High.
 OverworldMap32_Screen53_High:
 |0BE743| db $01 ; Raw block
@@ -14017,6 +14152,7 @@ OverworldMap32_Screen53_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 216 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 9 repeat-byte commands, 10 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F98A| dl OverworldMap32_Screen53_Low.
 OverworldMap32_Screen53_Low:
 |0BE7FD| db $05 ; Raw block
@@ -14108,6 +14244,7 @@ OverworldMap32_Screen53_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 151 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 27 repeat-byte commands, and 2 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7AD| dl OverworldMap32_Screen54_High.
 OverworldMap32_Screen54_High:
 |0BE8D5| db $23 ; Repeat byte
@@ -14218,6 +14355,7 @@ OverworldMap32_Screen54_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 193 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 8 repeat-byte commands, 1 repeat-word command, and 16 increment-fill commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F98D| dl OverworldMap32_Screen54_Low.
 OverworldMap32_Screen54_Low:
 |0BE96C| db $62 ; Increment fill
@@ -14322,6 +14460,7 @@ OverworldMap32_Screen54_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 217 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 21 repeat-byte commands, 2 repeat-word commands, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7B0| dl OverworldMap32_Screen55_High.
 OverworldMap32_Screen55_High:
 |0BEA2D| db $03 ; Raw block
@@ -14447,6 +14586,7 @@ OverworldMap32_Screen55_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 244 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 16 raw-block commands, 1 repeat-byte command, 1 repeat-word command, 12 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F990| dl OverworldMap32_Screen55_Low.
 OverworldMap32_Screen55_Low:
 |0BEB06| db $07 ; Raw block
@@ -14530,6 +14670,7 @@ OverworldMap32_Screen55_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 202 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 28 raw-block commands, 24 repeat-byte commands, and 8 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7B3| dl OverworldMap32_Screen56_High.
 OverworldMap32_Screen56_High:
 |0BEBFA| db $01 ; Raw block
@@ -14658,6 +14799,7 @@ OverworldMap32_Screen56_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 247 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 14 raw-block commands, 2 repeat-byte commands, and 13 increment-fill commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F993| dl OverworldMap32_Screen56_Low.
 OverworldMap32_Screen56_Low:
 |0BECC4| db $E0, $32 ; EXT Raw block
@@ -14738,6 +14880,7 @@ OverworldMap32_Screen56_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 227 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 19 repeat-byte commands, 2 repeat-word commands, and 5 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entries are |02F6F6| dl OverworldMap32_Screen17_High and |02F7B6| dl OverworldMap32_Screen17_High.
 OverworldMap32_Screen17_High:
 |0BEDBB| db $22 ; Repeat byte
@@ -14850,6 +14993,7 @@ OverworldMap32_Screen17_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 242 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 12 raw-block commands, 2 repeat-byte commands, 1 repeat-word command, and 9 increment-fill commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entries are |02F8D6| dl OverworldMap32_Screen17_Low and |02F996| dl OverworldMap32_Screen17_Low.
 OverworldMap32_Screen17_Low:
 |0BEE9E| db $0A ; Raw block
@@ -14923,6 +15067,7 @@ OverworldMap32_Screen17_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 212 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 26 raw-block commands, 23 repeat-byte commands, 1 repeat-word command, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7B9| dl OverworldMap32_Screen58_High.
 OverworldMap32_Screen58_High:
 |0BEF90| db $22 ; Repeat byte
@@ -15047,6 +15192,7 @@ OverworldMap32_Screen58_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 240 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 4 repeat-byte commands, 15 increment-fill commands, and 9 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F999| dl OverworldMap32_Screen58_Low.
 OverworldMap32_Screen58_Low:
 |0BF064| db $05 ; Raw block
@@ -15164,6 +15310,7 @@ OverworldMap32_Screen58_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 190 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 17 raw-block commands, 18 repeat-byte commands, 3 repeat-word commands, and 2 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7BC| dl OverworldMap32_Screen59_High.
 OverworldMap32_Screen59_High:
 |0BF154| db $26 ; Repeat byte
@@ -15258,6 +15405,7 @@ OverworldMap32_Screen59_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 225 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 15 raw-block commands, 6 repeat-byte commands, 16 increment-fill commands, and 1 copy-past command, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F99C| dl OverworldMap32_Screen59_Low.
 OverworldMap32_Screen59_Low:
 |0BF212| db $62 ; Increment fill
@@ -15353,6 +15501,7 @@ OverworldMap32_Screen59_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 237 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 27 raw-block commands, 19 repeat-byte commands, 3 repeat-word commands, 1 increment-fill command, and 15 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7BF| dl OverworldMap32_Screen5A_High.
 OverworldMap32_Screen5A_High:
 |0BF2F3| db $00 ; Raw block
@@ -15492,6 +15641,7 @@ OverworldMap32_Screen5A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 255 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 13 raw-block commands, 10 increment-fill commands, and 4 copy-past commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F99F| dl OverworldMap32_Screen5A_Low.
 OverworldMap32_Screen5A_Low:
 |0BF3E0| db $05 ; Raw block
@@ -15570,6 +15720,7 @@ OverworldMap32_Screen5A_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 59 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 11 raw-block commands, and 12 repeat-byte commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7C2| dl OverworldMap32_Screen5B_High.
 OverworldMap32_Screen5B_High:
 |0BF4DF| db $E4, $4F ; EXT Repeat byte
@@ -15622,6 +15773,7 @@ OverworldMap32_Screen5B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 156 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 2 repeat-byte commands, 18 increment-fill commands, and 10 copy-past commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F9A2| dl OverworldMap32_Screen5B_Low.
 OverworldMap32_Screen5B_Low:
 |0BF51A| db $E4, $2C ; EXT Repeat byte
@@ -15728,6 +15880,7 @@ OverworldMap32_Screen5B_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 68 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 11 raw-block commands, and 11 repeat-byte commands, including 1 expanded command whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7C5| dl OverworldMap32_Screen5C_High.
 OverworldMap32_Screen5C_High:
 |0BF5B6| db $E4, $5C ; EXT Repeat byte
@@ -15778,6 +15931,7 @@ OverworldMap32_Screen5C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 162 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 15 raw-block commands, 4 repeat-byte commands, 9 increment-fill commands, and 9 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F9A5| dl OverworldMap32_Screen5C_Low.
 OverworldMap32_Screen5C_Low:
 |0BF5FA| db $3F ; Repeat byte
@@ -15863,6 +16017,7 @@ OverworldMap32_Screen5C_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 242 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 14 repeat-byte commands, 1 increment-fill command, and 6 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7C8| dl OverworldMap32_Screen5D_High.
 OverworldMap32_Screen5D_High:
 |0BF69C| db $04 ; Raw block
@@ -15961,6 +16116,7 @@ OverworldMap32_Screen5D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 257 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 13 raw-block commands, 2 repeat-byte commands, 7 increment-fill commands, and 3 copy-past commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F9A8| dl OverworldMap32_Screen5D_Low.
 OverworldMap32_Screen5D_Low:
 |0BF78E| db $04 ; Raw block
@@ -16035,6 +16191,7 @@ OverworldMap32_Screen5D_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 58 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 7 raw-block commands, 14 repeat-byte commands, and 2 copy-past commands, including 2 expanded commands whose length uses a second length byte. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7CB| dl OverworldMap32_Screen5E_High.
 OverworldMap32_Screen5E_High:
 |0BF88F| db $23 ; Repeat byte
@@ -16087,6 +16244,7 @@ OverworldMap32_Screen5E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 204 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 26 raw-block commands, 13 repeat-byte commands, 1 repeat-word command, 19 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F9AB| dl OverworldMap32_Screen5E_Low.
 OverworldMap32_Screen5E_Low:
 |0BF8C9| db $00 ; Raw block
@@ -16217,6 +16375,7 @@ OverworldMap32_Screen5E_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 135 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 23 raw-block commands, 21 repeat-byte commands, and 4 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7CE| dl OverworldMap32_Screen5F_High.
 OverworldMap32_Screen5F_High:
 |0BF995| db $03 ; Raw block
@@ -16319,6 +16478,7 @@ OverworldMap32_Screen5F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 215 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 19 raw-block commands, 5 repeat-byte commands, 1 repeat-word command, 13 increment-fill commands, and 1 copy-past command. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F9AE| dl OverworldMap32_Screen5F_Low.
 OverworldMap32_Screen5F_Low:
 |0BFA1C| db $04 ; Raw block
@@ -16413,6 +16573,7 @@ OverworldMap32_Screen5F_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 197 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 18 repeat-byte commands, 2 repeat-word commands, and 10 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7D1| dl OverworldMap32_Screen60_High.
 OverworldMap32_Screen60_High:
 |0BFAF3| db $09 ; Raw block
@@ -16527,6 +16688,7 @@ OverworldMap32_Screen60_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 229 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 21 raw-block commands, 7 repeat-byte commands, 12 increment-fill commands, and 7 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F9B1| dl OverworldMap32_Screen60_Low.
 OverworldMap32_Screen60_Low:
 |0BFBB8| db $09 ; Raw block
@@ -16636,6 +16798,7 @@ OverworldMap32_Screen60_Low:
 
 ;===================================================================================================
 
+; Data. Command stream of 187 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 22 raw-block commands, 21 repeat-byte commands, 1 repeat-word command, and 10 copy-past commands. Cited consumers load this address from OverworldLoad_Map32HPointers with LDA.l OverworldLoad_Map32HPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_High copies those 256 bytes to $7F4000 offsets 1, 3, 5, and so on through offset 511.
 ; The pointer table entry is |02F7D4| dl OverworldMap32_Screen61_High.
 OverworldMap32_Screen61_High:
 |0BFC9D| db $07 ; Raw block
@@ -16752,6 +16915,7 @@ OverworldMap32_Screen61_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command stream of 241 bytes. Decompress_bank02 writes 256 bytes from it and stops at the $FF byte. The stream contains 20 raw-block commands, 4 repeat-byte commands, 14 increment-fill commands, and 5 copy-past commands. Cited consumers load this address from OverworldLoad_Map32LPointers with LDA.l OverworldLoad_Map32LPointers, decompress it into $7F4400, and BlockMoveMap32Chunks_Low copies those 256 bytes to $7F4000 offsets 0, 2, 4, and so on through offset 510.
 ; The pointer table entry is |02F9B4| dl OverworldMap32_Screen61_Low.
 OverworldMap32_Screen61_Low:
 |0BFD58| db $07 ; Raw block
@@ -17098,6 +17262,7 @@ Overworld_SetFixedColAndScroll:
 
 ;===================================================================================================
 
+; Code. Calls SaveDungeonKeys, FullyUpdateRoomFlags, and ResetAllSprites, clears $04AA, stores $11 in $10, clears $11, and clears $14. The body has no RTS or RTL.
 ; The source line is |1EAF06| JSL DragToLastEntrance.
 DragToLastEntrance:
 |0BFFA8| JSL SaveDungeonKeys
@@ -17146,6 +17311,7 @@ ResetSomeThingsAfterDeath:
 
 ;===================================================================================================
 
+; Code. Calls TerminateSelectInteractives, then jumps with JML to ResetLinkProperties_A. The body has no RTS or RTL.
 ; The source line is |029C53| JSL ResetAncillaAndLink.
 ResetAncillaAndLink:
 |0BFFEE| JSL TerminateSelectInteractives

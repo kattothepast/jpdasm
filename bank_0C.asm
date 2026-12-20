@@ -2,6 +2,7 @@ org $0C8000
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C8000| db $01 ; Raw block and whose terminator is |0C80D0| db $FF ; End of Map 62. Command comments in the stream name Raw block, Repeat byte, Copy past, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7D7| dl OverworldMap32_Screen62_High.
 OverworldMap32_Screen62_High:
 |0C8000| db $01 ; Raw block
@@ -94,6 +95,7 @@ OverworldMap32_Screen62_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C80D1| db $02 ; Raw block and whose terminator is |0C81C2| db $FF ; End of Map 62. Command comments in the stream name Raw block, Increment fill, Copy past, EXT Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9B7| dl OverworldMap32_Screen62_Low.
 OverworldMap32_Screen62_Low:
 |0C80D1| db $02 ; Raw block
@@ -183,6 +185,7 @@ OverworldMap32_Screen62_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C81C3| db $04 ; Raw block and whose terminator is |0C8262| db $FF ; End of Map 63. Command comments in the stream name Raw block, Repeat word, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7DA| dl OverworldMap32_Screen63_High.
 OverworldMap32_Screen63_High:
 |0C81C3| db $04 ; Raw block
@@ -282,6 +285,7 @@ OverworldMap32_Screen63_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C8263| db $0C ; Raw block and whose terminator is |0C831E| db $FF ; End of Map 63. Command comments in the stream name Raw block, Increment fill, Repeat word, Repeat byte, Copy past, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9BA| dl OverworldMap32_Screen63_Low.
 OverworldMap32_Screen63_Low:
 |0C8263| db $0C ; Raw block
@@ -369,6 +373,7 @@ OverworldMap32_Screen63_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C831F| db $2B ; Repeat byte and whose terminator is |0C83E3| db $FF ; End of Map 64. Command comments in the stream name Repeat byte, Raw block, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7DD| dl OverworldMap32_Screen64_High.
 OverworldMap32_Screen64_High:
 |0C831F| db $2B ; Repeat byte
@@ -465,6 +470,7 @@ OverworldMap32_Screen64_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C83E4| db $00 ; Raw block and whose terminator is |0C84BA| db $FF ; End of Map 64. Command comments in the stream name Raw block, Increment fill, Repeat word, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9BD| dl OverworldMap32_Screen64_Low.
 OverworldMap32_Screen64_Low:
 |0C83E4| db $00 ; Raw block
@@ -560,6 +566,7 @@ OverworldMap32_Screen64_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C84BB| db $03 ; Raw block and whose terminator is |0C8595| db $FF ; End of Map 25. Command comments in the stream name Raw block, Repeat word, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F720| dl OverworldMap32_Screen25_High and |02F7E0| dl OverworldMap32_Screen25_High.
 OverworldMap32_Screen25_High:
 |0C84BB| db $03 ; Raw block
@@ -693,6 +700,7 @@ OverworldMap32_Screen25_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C8596| db $13 ; Raw block and whose terminator is |0C8686| db $FF ; End of Map 25. Command comments in the stream name Raw block, Increment fill, Repeat byte, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F900| dl OverworldMap32_Screen25_Low and |02F9C0| dl OverworldMap32_Screen25_Low.
 OverworldMap32_Screen25_Low:
 |0C8596| db $13 ; Raw block
@@ -786,6 +794,7 @@ OverworldMap32_Screen25_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C8687| db $27 ; Repeat byte and whose terminator is |0C872E| db $FF ; End of Map 66. Command comments in the stream name Repeat byte, Raw block, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7E3| dl OverworldMap32_Screen66_High.
 OverworldMap32_Screen66_High:
 |0C8687| db $27 ; Repeat byte
@@ -898,6 +907,7 @@ OverworldMap32_Screen66_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C872F| db $01 ; Raw block and whose terminator is |0C8807| db $FF ; End of Map 66. Command comments in the stream name Raw block, Repeat byte, Increment fill, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9C3| dl OverworldMap32_Screen66_Low.
 OverworldMap32_Screen66_Low:
 |0C872F| db $01 ; Raw block
@@ -1000,6 +1010,7 @@ OverworldMap32_Screen66_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C8808| db $15 ; Raw block and whose terminator is |0C88D5| db $FF ; End of Map 67. Command comments in the stream name Raw block, Repeat word, Copy past, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7E6| dl OverworldMap32_Screen67_High.
 OverworldMap32_Screen67_High:
 |0C8808| db $15 ; Raw block
@@ -1136,6 +1147,7 @@ OverworldMap32_Screen67_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C88D6| db $E0, $2B ; EXT Raw block and whose terminator is |0C89C4| db $FF ; End of Map 67. Command comments in the stream name EXT Raw block, Increment fill, Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9C6| dl OverworldMap32_Screen67_Low.
 OverworldMap32_Screen67_Low:
 |0C88D6| db $E0, $2B ; EXT Raw block
@@ -1236,6 +1248,7 @@ OverworldMap32_Screen67_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C89C5| db $0A ; Raw block and whose terminator is |0C8A9C| db $FF ; End of Map 68. Command comments in the stream name Raw block, Copy past, Repeat byte, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7E9| dl OverworldMap32_Screen68_High.
 OverworldMap32_Screen68_High:
 |0C89C5| db $0A ; Raw block
@@ -1334,6 +1347,7 @@ OverworldMap32_Screen68_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C8A9D| db $0A ; Raw block and whose terminator is |0C8B92| db $FF ; End of Map 68. Command comments in the stream name Raw block, Copy past, Increment fill, Repeat byte, EXT Raw block, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9C9| dl OverworldMap32_Screen68_Low.
 OverworldMap32_Screen68_Low:
 |0C8A9D| db $0A ; Raw block
@@ -1422,6 +1436,7 @@ OverworldMap32_Screen68_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C8B93| db $06 ; Raw block and whose terminator is |0C8C6A| db $FF ; End of Map 69. Command comments in the stream name Raw block, Repeat byte, Copy past, Repeat word, Increment fill. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7EC| dl OverworldMap32_Screen69_High.
 OverworldMap32_Screen69_High:
 |0C8B93| db $06 ; Raw block
@@ -1522,6 +1537,7 @@ OverworldMap32_Screen69_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C8C6B| db $E0, $2F ; EXT Raw block and whose terminator is |0C8D63| db $FF ; End of Map 69. Command comments in the stream name EXT Raw block, Increment fill, Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9CC| dl OverworldMap32_Screen69_Low.
 OverworldMap32_Screen69_Low:
 |0C8C6B| db $E0, $2F ; EXT Raw block
@@ -1599,6 +1615,7 @@ OverworldMap32_Screen69_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C8D64| db $05 ; Raw block and whose terminator is |0C8E32| db $FF ; End of Map 2A. Command comments in the stream name Raw block, Copy past, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F72F| dl OverworldMap32_Screen2A_High and |02F7EF| dl OverworldMap32_Screen2A_High.
 OverworldMap32_Screen2A_High:
 |0C8D64| db $05 ; Raw block
@@ -1708,6 +1725,7 @@ OverworldMap32_Screen2A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C8E33| db $05 ; Raw block and whose terminator is |0C8F21| db $FF ; End of Map 2A. Command comments in the stream name Raw block, Copy past, Increment fill, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F90F| dl OverworldMap32_Screen2A_Low and |02F9CF| dl OverworldMap32_Screen2A_Low.
 OverworldMap32_Screen2A_Low:
 |0C8E33| db $05 ; Raw block
@@ -1785,6 +1803,7 @@ OverworldMap32_Screen2A_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C8F22| db $23 ; Repeat byte and whose terminator is |0C9001| db $FF ; End of Map 2B. Command comments in the stream name Repeat byte, Raw block, Copy past, Increment fill, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F732| dl OverworldMap32_Screen2B_High and |02F7F2| dl OverworldMap32_Screen2B_High.
 OverworldMap32_Screen2B_High:
 |0C8F22| db $23 ; Repeat byte
@@ -1905,6 +1924,7 @@ OverworldMap32_Screen2B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C9002| db $09 ; Raw block and whose terminator is |0C90FB| db $FF ; End of Map 2B. Command comments in the stream name Raw block, Copy past, Increment fill, Repeat word, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F912| dl OverworldMap32_Screen2B_Low and |02F9D2| dl OverworldMap32_Screen2B_Low.
 OverworldMap32_Screen2B_Low:
 |0C9002| db $09 ; Raw block
@@ -2004,6 +2024,7 @@ OverworldMap32_Screen2B_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C90FC| db $01 ; Raw block and whose terminator is |0C91E6| db $FF ; End of Map 2C. Command comments in the stream name Raw block, Repeat byte, Copy past, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F735| dl OverworldMap32_Screen2C_High and |02F7F5| dl OverworldMap32_Screen2C_High.
 OverworldMap32_Screen2C_High:
 |0C90FC| db $01 ; Raw block
@@ -2114,6 +2135,7 @@ OverworldMap32_Screen2C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C91E7| db $E0, $20 ; EXT Raw block and whose terminator is |0C92DE| db $FF ; End of Map 2C. Command comments in the stream name EXT Raw block, Increment fill, Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F915| dl OverworldMap32_Screen2C_Low and |02F9D5| dl OverworldMap32_Screen2C_Low.
 OverworldMap32_Screen2C_Low:
 |0C91E7| db $E0, $20 ; EXT Raw block
@@ -2199,6 +2221,7 @@ OverworldMap32_Screen2C_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C92DF| db $04 ; Raw block and whose terminator is |0C93C8| db $FF ; End of Map 6D. Command comments in the stream name Raw block, Repeat word, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F7F8| dl OverworldMap32_Screen6D_High.
 OverworldMap32_Screen6D_High:
 |0C92DF| db $04 ; Raw block
@@ -2305,6 +2328,7 @@ OverworldMap32_Screen6D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C93C9| db $E0, $21 ; EXT Raw block and whose terminator is |0C94C4| db $FF ; End of Map 6D. Command comments in the stream name EXT Raw block, Increment fill, Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9D8| dl OverworldMap32_Screen6D_Low.
 OverworldMap32_Screen6D_Low:
 |0C93C9| db $E0, $21 ; EXT Raw block
@@ -2378,6 +2402,7 @@ OverworldMap32_Screen6D_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C94C5| db $06 ; Raw block and whose terminator is |0C95B5| db $FF ; End of Map 2E. Command comments in the stream name Raw block, Repeat byte, Copy past, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F73B| dl OverworldMap32_Screen2E_High and |02F7FB| dl OverworldMap32_Screen2E_High.
 OverworldMap32_Screen2E_High:
 |0C94C5| db $06 ; Raw block
@@ -2505,6 +2530,7 @@ OverworldMap32_Screen2E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C95B6| db $06 ; Raw block and whose terminator is |0C96B2| db $FF ; End of Map 2E. Command comments in the stream name Raw block, Repeat byte, Increment fill, Copy past, EXT Raw block, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F91B| dl OverworldMap32_Screen2E_Low and |02F9DB| dl OverworldMap32_Screen2E_Low.
 OverworldMap32_Screen2E_Low:
 |0C95B6| db $06 ; Raw block
@@ -2599,6 +2625,7 @@ OverworldMap32_Screen2E_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C96B3| db $22 ; Repeat byte and whose terminator is |0C97A6| db $FF ; End of Map 2F. Command comments in the stream name Repeat byte, Raw block, Copy past, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F73E| dl OverworldMap32_Screen2F_High and |02F7FE| dl OverworldMap32_Screen2F_High.
 OverworldMap32_Screen2F_High:
 |0C96B3| db $22 ; Repeat byte
@@ -2702,6 +2729,7 @@ OverworldMap32_Screen2F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C97A7| db $22 ; Repeat byte and whose terminator is |0C98A4| db $FF ; End of Map 2F. Command comments in the stream name Repeat byte, Raw block, EXT Raw block, Increment fill. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F91E| dl OverworldMap32_Screen2F_Low and |02F9DE| dl OverworldMap32_Screen2F_Low.
 OverworldMap32_Screen2F_Low:
 |0C97A7| db $22 ; Repeat byte
@@ -2772,6 +2800,7 @@ OverworldMap32_Screen2F_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C98A5| db $02 ; Raw block and whose terminator is |0C9962| db $FF ; End of Map 70. Command comments in the stream name Raw block, Repeat byte, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F801| dl OverworldMap32_Screen70_High.
 OverworldMap32_Screen70_High:
 |0C98A5| db $02 ; Raw block
@@ -2880,6 +2909,7 @@ OverworldMap32_Screen70_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C9963| db $02 ; Raw block and whose terminator is |0C9A3C| db $FF ; End of Map 70. Command comments in the stream name Raw block, Repeat byte, Increment fill, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9E1| dl OverworldMap32_Screen70_Low.
 OverworldMap32_Screen70_Low:
 |0C9963| db $02 ; Raw block
@@ -2981,6 +3011,7 @@ OverworldMap32_Screen70_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C9A3D| db $26 ; Repeat byte and whose terminator is |0C9AE8| db $FF ; End of Map 71. Command comments in the stream name Repeat byte, Raw block, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F804| dl OverworldMap32_Screen71_High.
 OverworldMap32_Screen71_High:
 |0C9A3D| db $26 ; Repeat byte
@@ -3107,6 +3138,7 @@ OverworldMap32_Screen71_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C9AE9| db $26 ; Repeat byte and whose terminator is |0C9BB6| db $FF ; End of Map 71. Command comments in the stream name Repeat byte, Raw block, Increment fill, Copy past, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9E4| dl OverworldMap32_Screen71_Low.
 OverworldMap32_Screen71_Low:
 |0C9AE9| db $26 ; Repeat byte
@@ -3198,6 +3230,7 @@ OverworldMap32_Screen71_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C9BB7| db $03 ; Raw block and whose terminator is |0C9CA6| db $FF ; End of Map 72. Command comments in the stream name Raw block, Repeat byte, Copy past, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F807| dl OverworldMap32_Screen72_High.
 OverworldMap32_Screen72_High:
 |0C9BB7| db $03 ; Raw block
@@ -3295,6 +3328,7 @@ OverworldMap32_Screen72_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C9CA7| db $E0, $28 ; EXT Raw block and whose terminator is |0C9DA2| db $FF ; End of Map 72. Command comments in the stream name EXT Raw block, Increment fill, Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9E7| dl OverworldMap32_Screen72_Low.
 OverworldMap32_Screen72_Low:
 |0C9CA7| db $E0, $28 ; EXT Raw block
@@ -3358,6 +3392,7 @@ OverworldMap32_Screen72_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C9DA3| db $0B ; Raw block and whose terminator is |0C9E74| db $FF ; End of Map 33. Command comments in the stream name Raw block, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F74A| dl OverworldMap32_Screen33_High and |02F80A| dl OverworldMap32_Screen33_High.
 OverworldMap32_Screen33_High:
 |0C9DA3| db $0B ; Raw block
@@ -3450,6 +3485,7 @@ OverworldMap32_Screen33_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0C9E75| db $0C ; Raw block and whose terminator is |0C9F63| db $FF ; End of Map 33. Command comments in the stream name Raw block, Repeat byte, Increment fill, EXT Raw block, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F92A| dl OverworldMap32_Screen33_Low and |02F9EA| dl OverworldMap32_Screen33_Low.
 OverworldMap32_Screen33_Low:
 |0C9E75| db $0C ; Raw block
@@ -3530,6 +3566,7 @@ OverworldMap32_Screen33_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0C9F64| db $0A ; Raw block and whose terminator is |0CA037| db $FF ; End of Map 34. Command comments in the stream name Raw block, Repeat word, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F74D| dl OverworldMap32_Screen34_High and |02F80D| dl OverworldMap32_Screen34_High.
 OverworldMap32_Screen34_High:
 |0C9F64| db $0A ; Raw block
@@ -3630,6 +3667,7 @@ OverworldMap32_Screen34_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CA038| db $0A ; Raw block and whose terminator is |0CA120| db $FF ; End of Map 34. Command comments in the stream name Raw block, Repeat word, EXT Raw block, Repeat byte, Increment fill, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F92D| dl OverworldMap32_Screen34_Low and |02F9ED| dl OverworldMap32_Screen34_Low.
 OverworldMap32_Screen34_Low:
 |0CA038| db $0A ; Raw block
@@ -3727,6 +3765,7 @@ OverworldMap32_Screen34_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CA121| db $03 ; Raw block and whose terminator is |0CA214| db $FF ; End of Map 75. Command comments in the stream name Raw block, Repeat byte, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F810| dl OverworldMap32_Screen75_High.
 OverworldMap32_Screen75_High:
 |0CA121| db $03 ; Raw block
@@ -3827,6 +3866,7 @@ OverworldMap32_Screen75_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CA215| db $05 ; Raw block and whose terminator is |0CA317| db $FF ; End of Map 75. Command comments in the stream name Raw block, Repeat byte, EXT Raw block, Increment fill. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9F0| dl OverworldMap32_Screen75_Low.
 OverworldMap32_Screen75_Low:
 |0CA215| db $05 ; Raw block
@@ -3887,6 +3927,7 @@ OverworldMap32_Screen75_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CA318| db $12 ; Raw block and whose terminator is |0CA3CA| db $FF ; End of Map 76. Command comments in the stream name Raw block, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F813| dl OverworldMap32_Screen76_High.
 OverworldMap32_Screen76_High:
 |0CA318| db $12 ; Raw block
@@ -3974,6 +4015,7 @@ OverworldMap32_Screen76_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CA3CB| db $18 ; Raw block and whose terminator is |0CA4A8| db $FF ; End of Map 76. Command comments in the stream name Raw block, Copy past, EXT Raw block, Repeat byte, Increment fill. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9F3| dl OverworldMap32_Screen76_Low.
 OverworldMap32_Screen76_Low:
 |0CA3CB| db $18 ; Raw block
@@ -4057,6 +4099,7 @@ OverworldMap32_Screen76_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CA4A9| db $01 ; Raw block and whose terminator is |0CA59F| db $FF ; End of Map 37. Command comments in the stream name Raw block, Repeat byte, EXT Raw block, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F756| dl OverworldMap32_Screen37_High and |02F816| dl OverworldMap32_Screen37_High.
 OverworldMap32_Screen37_High:
 |0CA4A9| db $01 ; Raw block
@@ -4157,6 +4200,7 @@ OverworldMap32_Screen37_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CA5A0| db $01 ; Raw block and whose terminator is |0CA69E| db $FF ; End of Map 37. Command comments in the stream name Raw block, Repeat byte, EXT Raw block, Increment fill, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F936| dl OverworldMap32_Screen37_Low and |02F9F6| dl OverworldMap32_Screen37_Low.
 OverworldMap32_Screen37_Low:
 |0CA5A0| db $01 ; Raw block
@@ -4221,6 +4265,7 @@ OverworldMap32_Screen37_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CA69F| db $07 ; Raw block and whose terminator is |0CA783| db $FF ; End of Map 78. Command comments in the stream name Raw block, Repeat byte, Copy past, EXT Raw block, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F819| dl OverworldMap32_Screen78_High.
 OverworldMap32_Screen78_High:
 |0CA69F| db $07 ; Raw block
@@ -4313,6 +4358,7 @@ OverworldMap32_Screen78_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CA784| db $07 ; Raw block and whose terminator is |0CA882| db $FF ; End of Map 78. Command comments in the stream name Raw block, Increment fill, EXT Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9F9| dl OverworldMap32_Screen78_Low.
 OverworldMap32_Screen78_Low:
 |0CA784| db $07 ; Raw block
@@ -4380,6 +4426,7 @@ OverworldMap32_Screen78_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CA883| db $08 ; Raw block and whose terminator is |0CA95D| db $FF ; End of Map 79. Command comments in the stream name Raw block, Repeat byte, Copy past, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F81C| dl OverworldMap32_Screen79_High.
 OverworldMap32_Screen79_High:
 |0CA883| db $08 ; Raw block
@@ -4508,6 +4555,7 @@ OverworldMap32_Screen79_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CA95E| db $0A ; Raw block and whose terminator is |0CAA59| db $FF ; End of Map 79. Command comments in the stream name Raw block, Increment fill, Repeat byte, EXT Raw block, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9FC| dl OverworldMap32_Screen79_Low.
 OverworldMap32_Screen79_Low:
 |0CA95E| db $0A ; Raw block
@@ -4584,6 +4632,7 @@ OverworldMap32_Screen79_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CAA5A| db $02 ; Raw block and whose terminator is |0CAB4F| db $FF ; End of Map 7A. Command comments in the stream name Raw block, Repeat byte, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F81F| dl OverworldMap32_Screen7A_High.
 OverworldMap32_Screen7A_High:
 |0CAA5A| db $02 ; Raw block
@@ -4681,6 +4730,7 @@ OverworldMap32_Screen7A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CAB50| db $02 ; Raw block and whose terminator is |0CAC4A| db $FF ; End of Map 7A. Command comments in the stream name Raw block, Repeat byte, Increment fill, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02F9FF| dl OverworldMap32_Screen7A_Low.
 OverworldMap32_Screen7A_Low:
 |0CAB50| db $02 ; Raw block
@@ -4735,6 +4785,7 @@ OverworldMap32_Screen7A_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CAC4B| db $06 ; Raw block and whose terminator is |0CAD35| db $FF ; End of Map 3B. Command comments in the stream name Raw block, Repeat byte, Copy past, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F762| dl OverworldMap32_Screen3B_High and |02F822| dl OverworldMap32_Screen3B_High.
 OverworldMap32_Screen3B_High:
 |0CAC4B| db $06 ; Raw block
@@ -4813,6 +4864,7 @@ OverworldMap32_Screen3B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CAD36| db $06 ; Raw block and whose terminator is |0CAE24| db $FF ; End of Map 3B. Command comments in the stream name Raw block, Repeat byte, Increment fill, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F942| dl OverworldMap32_Screen3B_Low and |02FA02| dl OverworldMap32_Screen3B_Low.
 OverworldMap32_Screen3B_Low:
 |0CAD36| db $06 ; Raw block
@@ -4884,6 +4936,7 @@ OverworldMap32_Screen3B_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CAE25| db $01 ; Raw block and whose terminator is |0CAF11| db $FF ; End of Map 3C. Command comments in the stream name Raw block, Repeat byte, Repeat word, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F765| dl OverworldMap32_Screen3C_High and |02F825| dl OverworldMap32_Screen3C_High.
 OverworldMap32_Screen3C_High:
 |0CAE25| db $01 ; Raw block
@@ -4974,6 +5027,7 @@ OverworldMap32_Screen3C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CAF12| db $01 ; Raw block and whose terminator is |0CB003| db $FF ; End of Map 3C. Command comments in the stream name Raw block, Repeat byte, Repeat word, Increment fill, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F945| dl OverworldMap32_Screen3C_Low and |02FA05| dl OverworldMap32_Screen3C_Low.
 OverworldMap32_Screen3C_Low:
 |0CAF12| db $01 ; Raw block
@@ -5043,6 +5097,7 @@ OverworldMap32_Screen3C_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB004| db $E0, $40 ; EXT Raw block and whose terminator is |0CB0FB| db $FF ; End of Map 7D. Command comments in the stream name EXT Raw block, Repeat word, Raw block, Copy past, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F828| dl OverworldMap32_Screen7D_High.
 OverworldMap32_Screen7D_High:
 |0CB004| db $E0, $40 ; EXT Raw block
@@ -5132,6 +5187,7 @@ OverworldMap32_Screen7D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB0FC| db $E0, $4F ; EXT Raw block and whose terminator is |0CB1FA| db $FF ; End of Map 7D. Command comments in the stream name EXT Raw block, Increment fill, Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA08| dl OverworldMap32_Screen7D_Low.
 OverworldMap32_Screen7D_Low:
 |0CB0FC| db $E0, $4F ; EXT Raw block
@@ -5189,6 +5245,7 @@ OverworldMap32_Screen7D_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB1FB| db $05 ; Raw block and whose terminator is |0CB2D6| db $FF ; End of Map 7E. Command comments in the stream name Raw block, Copy past, Repeat byte, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F82B| dl OverworldMap32_Screen7E_High.
 OverworldMap32_Screen7E_High:
 |0CB1FB| db $05 ; Raw block
@@ -5299,6 +5356,7 @@ OverworldMap32_Screen7E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB2D7| db $13 ; Raw block and whose terminator is |0CB3C2| db $FF ; End of Map 7E. Command comments in the stream name Raw block, Increment fill, EXT Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA0B| dl OverworldMap32_Screen7E_Low.
 OverworldMap32_Screen7E_Low:
 |0CB2D7| db $13 ; Raw block
@@ -5393,6 +5451,7 @@ OverworldMap32_Screen7E_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB3C3| db $E0, $41 ; EXT Raw block and whose terminator is |0CB4B6| db $FF ; End of Map 3F. Command comments in the stream name EXT Raw block, Repeat byte, Raw block, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F76E| dl OverworldMap32_Screen3F_High and |02F82E| dl OverworldMap32_Screen3F_High.
 OverworldMap32_Screen3F_High:
 |0CB3C3| db $E0, $41 ; EXT Raw block
@@ -5489,6 +5548,7 @@ OverworldMap32_Screen3F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB4B7| db $E0, $41 ; EXT Raw block and whose terminator is |0CB5B7| db $FF ; End of Map 3F. Command comments in the stream name EXT Raw block, Increment fill, Repeat byte, Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02F94E| dl OverworldMap32_Screen3F_Low and |02FA0E| dl OverworldMap32_Screen3F_Low.
 OverworldMap32_Screen3F_Low:
 |0CB4B7| db $E0, $41 ; EXT Raw block
@@ -5552,6 +5612,7 @@ OverworldMap32_Screen3F_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB5B8| db $E4, $FF ; EXT Repeat byte and whose terminator is |0CB5BB| db $FF ; End of Map 9E. Command comments in the stream name EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F88B| dl OverworldMap32_Screen9E_High.
 OverworldMap32_Screen9E_High:
 |0CB5B8| db $E4, $FF ; EXT Repeat byte
@@ -5560,6 +5621,7 @@ OverworldMap32_Screen9E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB5BC| db $22 ; Repeat byte and whose terminator is |0CB66A| db $FF ; End of Map 9E. Command comments in the stream name Repeat byte, Raw block, Increment fill, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA6B| dl OverworldMap32_Screen9E_Low.
 OverworldMap32_Screen9E_Low:
 |0CB5BC| db $22 ; Repeat byte
@@ -5700,6 +5762,7 @@ OverworldMap32_Screen9E_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB66B| db $E4, $FF ; EXT Repeat byte and whose terminator is |0CB66E| db $FF ; End of Map 97. Command comments in the stream name EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F876| dl OverworldMap32_Screen97_High and |02F888| dl OverworldMap32_Screen97_High.
 OverworldMap32_Screen97_High:
 |0CB66B| db $E4, $FF ; EXT Repeat byte
@@ -5708,6 +5771,7 @@ OverworldMap32_Screen97_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB66F| db $67 ; Increment fill and whose terminator is |0CB6AD| db $FF ; End of Map 97. Command comments in the stream name Increment fill, Copy past, Raw block, EXT Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02FA56| dl OverworldMap32_Screen97_Low and |02FA68| dl OverworldMap32_Screen97_Low.
 OverworldMap32_Screen97_Low:
 |0CB66F| db $67 ; Increment fill
@@ -5754,6 +5818,7 @@ OverworldMap32_Screen97_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB6AE| db $E4, $B7 ; EXT Repeat byte and whose terminator is |0CB6DF| db $FF ; End of Map 9F. Command comments in the stream name EXT Repeat byte, Raw block, Repeat byte, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F88E| dl OverworldMap32_Screen9F_High.
 OverworldMap32_Screen9F_High:
 |0CB6AE| db $E4, $B7 ; EXT Repeat byte
@@ -5800,6 +5865,7 @@ OverworldMap32_Screen9F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB6E0| db $66 ; Increment fill and whose terminator is |0CB7D8| db $FF ; End of Map 9F. Command comments in the stream name Increment fill, Raw block, Repeat word, EXT Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA6E| dl OverworldMap32_Screen9F_Low.
 OverworldMap32_Screen9F_Low:
 |0CB6E0| db $66 ; Increment fill
@@ -5862,6 +5928,7 @@ OverworldMap32_Screen9F_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB7D9| db $27 ; Repeat byte and whose terminator is |0CB848| db $FF ; End of Map 80. Command comments in the stream name Repeat byte, Raw block, EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F831| dl OverworldMap32_Screen80_High and |02F86D| dl OverworldMap32_Screen80_High.
 OverworldMap32_Screen80_High:
 |0CB7D9| db $27 ; Repeat byte
@@ -5930,6 +5997,7 @@ OverworldMap32_Screen80_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB849| db $01 ; Raw block and whose terminator is |0CB918| db $FF ; End of Map 80. Command comments in the stream name Raw block, Repeat byte, Increment fill. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02FA11| dl OverworldMap32_Screen80_Low and |02FA4D| dl OverworldMap32_Screen80_Low.
 OverworldMap32_Screen80_Low:
 |0CB849| db $01 ; Raw block
@@ -6047,6 +6115,7 @@ OverworldMap32_Screen80_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CB919| db $E4, $2B ; EXT Repeat byte and whose terminator is |0CB9A9| db $FF ; End of Map 81. Command comments in the stream name EXT Repeat byte, Raw block, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F834| dl OverworldMap32_Screen81_High.
 OverworldMap32_Screen81_High:
 |0CB919| db $E4, $2B ; EXT Repeat byte
@@ -6141,6 +6210,7 @@ OverworldMap32_Screen81_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CB9AA| db $62 ; Increment fill and whose terminator is |0CBA85| db $FF ; End of Map 81. Command comments in the stream name Increment fill, Copy past, Raw block, Repeat byte, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA14| dl OverworldMap32_Screen81_Low.
 OverworldMap32_Screen81_Low:
 |0CB9AA| db $62 ; Increment fill
@@ -6239,6 +6309,7 @@ OverworldMap32_Screen81_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CBA86| db $29 ; Repeat byte and whose terminator is |0CBB49| db $FF ; End of Map 82. Command comments in the stream name Repeat byte, Raw block, Copy past, Repeat word. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F837| dl OverworldMap32_Screen82_High.
 OverworldMap32_Screen82_High:
 |0CBA86| db $29 ; Repeat byte
@@ -6368,6 +6439,7 @@ OverworldMap32_Screen82_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CBB4A| db $62 ; Increment fill and whose terminator is |0CBC3E| db $FF ; End of Map 82. Command comments in the stream name Increment fill, Raw block, Repeat byte, EXT Raw block, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA17| dl OverworldMap32_Screen82_Low.
 OverworldMap32_Screen82_Low:
 |0CBB4A| db $62 ; Increment fill
@@ -6447,6 +6519,7 @@ OverworldMap32_Screen82_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CBC3F| db $01 ; Raw block and whose terminator is |0CBD07| db $FF ; End of Map 89. Command comments in the stream name Raw block, Repeat byte, Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F84C| dl OverworldMap32_Screen89_High.
 OverworldMap32_Screen89_High:
 |0CBC3F| db $01 ; Raw block
@@ -6574,6 +6647,7 @@ OverworldMap32_Screen89_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CBD08| db $01 ; Raw block and whose terminator is |0CBDF4| db $FF ; End of Map 89. Command comments in the stream name Raw block, Increment fill, Copy past, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA2C| dl OverworldMap32_Screen89_Low.
 OverworldMap32_Screen89_Low:
 |0CBD08| db $01 ; Raw block
@@ -6672,6 +6746,7 @@ OverworldMap32_Screen89_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CBDF5| db $2B ; Repeat byte and whose terminator is |0CBEA4| db $FF ; End of Map 8A. Command comments in the stream name Repeat byte, Raw block, Copy past, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F84F| dl OverworldMap32_Screen8A_High.
 OverworldMap32_Screen8A_High:
 |0CBDF5| db $2B ; Repeat byte
@@ -6768,6 +6843,7 @@ OverworldMap32_Screen8A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CBEA5| db $00 ; Raw block and whose terminator is |0CBF75| db $FF ; End of Map 8A. Command comments in the stream name Raw block, Increment fill, Repeat byte, EXT Raw block. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA2F| dl OverworldMap32_Screen8A_Low.
 OverworldMap32_Screen8A_Low:
 |0CBEA5| db $00 ; Raw block
@@ -6859,6 +6935,7 @@ OverworldMap32_Screen8A_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CBF76| db $E4, $5F ; EXT Repeat byte and whose terminator is |0CBF7C| db $FF ; End of Map 96. Command comments in the stream name EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F873| dl OverworldMap32_Screen96_High.
 OverworldMap32_Screen96_High:
 |0CBF76| db $E4, $5F ; EXT Repeat byte
@@ -6869,6 +6946,7 @@ OverworldMap32_Screen96_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CBF7D| db $27 ; Repeat byte and whose terminator is |0CBF98| db $FF ; End of Map 96. Command comments in the stream name Repeat byte, Raw block, Increment fill, EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA53| dl OverworldMap32_Screen96_Low.
 OverworldMap32_Screen96_Low:
 |0CBF7D| db $27 ; Repeat byte
@@ -6897,6 +6975,7 @@ OverworldMap32_Screen96_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CBF99| db $E4, $20 ; EXT Repeat byte and whose terminator is |0CBFE2| db $FF ; End of Map 95. Command comments in the stream name EXT Repeat byte, Raw block, Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F870| dl OverworldMap32_Screen95_High.
 OverworldMap32_Screen95_High:
 |0CBF99| db $E4, $20 ; EXT Repeat byte
@@ -6969,6 +7048,7 @@ OverworldMap32_Screen95_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CBFE3| db $67 ; Increment fill and whose terminator is |0CC04A| db $FF ; End of Map 95. Command comments in the stream name Increment fill, Copy past, Raw block, Repeat byte, EXT Copy past. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA50| dl OverworldMap32_Screen95_Low.
 OverworldMap32_Screen95_Low:
 |0CBFE3| db $67 ; Increment fill
@@ -7025,6 +7105,7 @@ OverworldMap32_Screen95_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CC04B| db $E4, $FF ; EXT Repeat byte and whose terminator is |0CC04E| db $FF ; End of Map 9C. Command comments in the stream name EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entry is |02F885| dl OverworldMap32_Screen9C_High.
 OverworldMap32_Screen9C_High:
 |0CC04B| db $E4, $FF ; EXT Repeat byte
@@ -7033,6 +7114,7 @@ OverworldMap32_Screen9C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CC04F| db $E4, $FF ; EXT Repeat byte and whose terminator is |0CC052| db $FF ; End of Map 9C. Command comments in the stream name EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entry is |02FA65| dl OverworldMap32_Screen9C_Low.
 OverworldMap32_Screen9C_Low:
 |0CC04F| db $E4, $FF ; EXT Repeat byte
@@ -7041,6 +7123,7 @@ OverworldMap32_Screen9C_Low:
 
 ;===================================================================================================
 
+; Data. A compressed stream whose first line is |0CC053| db $E4, $FF ; EXT Repeat byte and whose terminator is |0CC056| db $FF ; End of Map 88. Command comments in the stream name EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32HPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_High. A second path loads the same High pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_High.
 ; The pointer table entries are |02F849| dl OverworldMap32_Screen88_High and |02F86A| dl OverworldMap32_Screen88_High.
 OverworldMap32_Screen88_High:
 |0CC053| db $E4, $FF ; EXT Repeat byte
@@ -7049,6 +7132,7 @@ OverworldMap32_Screen88_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. A compressed stream whose first line is |0CC057| db $00 ; Raw block and whose terminator is |0CC0AA| db $FF ; End of Map 88. Command comments in the stream name Raw block, Increment fill, Repeat byte, EXT Repeat byte. Overworld_DecompressAndDrawOneQuadrant loads this pointer from OverworldLoad_Map32LPointers, calls Decompress_bank02, which stops when the byte equals $FF, and then calls BlockMoveMap32Chunks_Low. BlockMoveMap32Chunks_Low sets Y to 0 and branches to .next. A second path loads the same Low pointer table, calls Decompress_bank02, and calls BlockMoveMap32Chunks_Low.
 ; The pointer table entries are |02FA29| dl OverworldMap32_Screen88_Low and |02FA4A| dl OverworldMap32_Screen88_Low.
 OverworldMap32_Screen88_Low:
 |0CC057| db $00 ; Raw block
@@ -7130,6 +7214,7 @@ NULL_0CC0AB:
 
 ;===================================================================================================
 
+; Code. A following jump table. Reads $11. When $11 is at least 4, tests $F6 AND $C0 OR $F4, then AND $D0; a nonzero result jumps to FadeMusicAndResetSRAMMirror. Otherwise JumpTableLong uses the ten dl entries that follow, indexed by $11.
 ; The load table entries are |008099| db ^Module00_Intro, |00807D| db >Module00_Intro, and |008061| db <Module00_Intro.
 Module00_Intro:
 |0CC100| LDA.b $11 ; SUBMODE
@@ -7164,6 +7249,7 @@ Module00_Intro:
 
 ;===================================================================================================
 
+; Code. Stores $80 in $0710, calls EnableForceBlank and Intro_SetupScreen, sets VMAIN to $80 and VMADDR to $27F0, writes $7FFF into $7EC620,X for X from $20 down by 2 while also clearing VMDATA, stores $1FFE in $C8 and $1BFE in $CA, sets $13 to $0F, clears $B0, increments $15 and $11, and queues SFX $0A in $012F. This body has no RTS or RTL.
 ; The pointer table entry is |0CC119| dl Intro_InitialInitialization.
 Intro_InitialInitialization:
 |0CC137| LDA.b #$80
@@ -7216,6 +7302,7 @@ Intro_InitialInitialization:
 
 ;===================================================================================================
 
+; Code. A following jump table. Calls Intro_DisplayLogo, increments $B0, and when the prior $B0 is at least $0C branches to Intro_InitializeMemory_darken. Otherwise JumpTableLong uses the twelve dl entries that follow.
 ; The pointer table entry is |0CC11C| dl Intro_InitializeMemory.
 Intro_InitializeMemory:
 |0CC17C| JSR Intro_DisplayLogo
@@ -7295,6 +7382,7 @@ Intro_Clear1kbBlocksOfWRAM:
 
 ;===================================================================================================
 
+; Code. Decrements $13. If the result is nonzero, branches to .still_darkening. If the result is zero, execution continues into the following label. This body has no RTS or RTL.
 ; The source line is |0CC185| BCS Intro_InitializeMemory_darken.
 Intro_InitializeMemory_darken:
 |0CC204| DEC.b $13
@@ -7302,6 +7390,7 @@ Intro_InitializeMemory_darken:
 
 ;===================================================================================================
 
+; Code. Calls EnableForceBlank and EraseTilemaps_normal, sets OBSEL to $02 and $0AA1 through $0AA4, calls LoadDefaultGraphics, InitializeTilesets, and DecompressAnimatedUnderworldTiles with Y=$5D, writes $7EC00D, $7EC00E, $7EC009, $7EC007, and $7EC00B, clears $8A, $0AB6, $0AB8, $C8 through $CB, and $0AA6, increments $11, then RTL. The same RTL is the .still_darkening target of the preceding label.
 ; The source line is |0CF03E| JSL Intro_InitializeDefaultGFX.
 #Intro_InitializeDefaultGFX:
 |0CC208| JSL EnableForceBlank
@@ -7365,6 +7454,7 @@ Intro_InitializeMemory_darken:
 
 ;===================================================================================================
 
+; Code. Calls Intro_HandleAllTriforceAnimations. If $1A is even, RTL. If $1A is odd, calls ApplyPaletteFilter. If $7EC007 is then zero, stores $20 in $B0 and increments $11, then RTL. If $7EC007 is nonzero and equals $0D, stores $15 in $1C and clears $1D, then RTL. Otherwise RTL.
 ; The pointer table entry is |0CC128| dl Intro_FadeLogoIn.
 Intro_FadeLogoIn:
 |0CC26B| JSL Intro_HandleAllTriforceAnimations
@@ -7401,6 +7491,7 @@ Intro_FadeLogoIn:
 
 ;===================================================================================================
 
+; Code. Calls Intro_HandleAllTriforceAnimations and decrements $B0. If $B0 is still nonzero, RTL. Otherwise stores $01 in $1E13 and $1E1B, increments $11, and RTL.
 ; The pointer table entry is |0CC12B| dl Intro_PopSubtitleCard.
 Intro_PopSubtitleCard:
 |0CC290| JSL Intro_HandleAllTriforceAnimations
@@ -7421,6 +7512,7 @@ Intro_PopSubtitleCard:
 
 ;===================================================================================================
 
+; Code. Calls Intro_HandleAllTriforceAnimations and decrements $B0. If $B0 is still nonzero, RTL. Otherwise stores $14 in $10 and clears $11 and $22, then RTL.
 ; The pointer table entry is |0CC12E| dl Intro_TrianglesBeforeAttract.
 Intro_TrianglesBeforeAttract:
 |0CC2A5| JSL Intro_HandleAllTriforceAnimations
@@ -7439,6 +7531,7 @@ Intro_TrianglesBeforeAttract:
 
 ;===================================================================================================
 
+; Code. Stores $FF in $0128, $15 in $1C, clears $1D and $1B, queues song $F1 in $012C, calls FixedColorBlack, clears $20,X for X from $6E down by 2, writes zero words through $7EF000,X to $7EF400,X for X from 0 to $00FE step 2, sets $10 and $04AA to $01, clears $11, and RTL.
 ; The source line is |0CC110| JMP.w FadeMusicAndResetSRAMMirror.
 ; The source line is |0CF679| JMP.w FadeMusicAndResetSRAMMirror.
 FadeMusicAndResetSRAMMirror:
@@ -7500,6 +7593,7 @@ FadeMusicAndResetSRAMMirror:
 
 ;===================================================================================================
 
+; Code. Stores $08 in $0AA4, calls LoadCommonSprites_long and TriforceInitializePolyhedralModule, stores $01 in $1E10, $1E11, $1E12, and $1E14, clears $1E18 through $1E1A, stores $02 in $1E1C, sets $13 to $0F, increments $11, and RTL.
 ; The pointer table entries are |0CC11F| dl Intro_InitializeTriforcePolyThread and |0CC131| dl Intro_InitializeTriforcePolyThread.
 Intro_InitializeTriforcePolyThread:
 |0CC302| LDA.b #$08
@@ -7533,6 +7627,7 @@ Intro_InitializeTriforcePolyThread:
 
 ;===================================================================================================
 
+; Code. Calls Polyhedral_InitializeThread and LoadTriforceSpritePalette, stores $90 in $FF, $FF in $1F02, $01 in $1F01 and $1F03, $20 in $1F06 through $1F08, $A0 in $1F04, $60 in $1F05, $01 in $012A and $1F00, clears $1E00,X through $1E60,X for X from $0F down to 0, and RTS.
 ; The source line is |0CC30B| JSR TriforceInitializePolyhedralModule.
 ; The source line is |0CC94C| JSR TriforceInitializePolyhedralModule.
 ; The source line is |0CC979| JSR TriforceInitializePolyhedralModule.
@@ -7593,6 +7688,7 @@ TriforceInitializePolyhedralModule:
 
 ;===================================================================================================
 
+; Code. Copies eight words from Palettes_Triforce+0 through Palettes_Triforce+14 into $7EC6A0 through $7EC6AE, sets 8-bit A and X, increments $15, and RTS.
 ; The source line is |0CC339| JSR LoadTriforceSpritePalette.
 ; The source line is |0CCC2D| JSR LoadTriforceSpritePalette.
 LoadTriforceSpritePalette:
@@ -7630,6 +7726,7 @@ LoadTriforceSpritePalette:
 
 ;===================================================================================================
 
+; Code. Saves the data bank, sets it to the program bank, increments $1E0A, calls Intro_AnimateTriforce and Scene_AnimateEverySprite, restores the data bank, and RTL.
 ; The pointer table entries are |0CC122| dl Intro_HandleAllTriforceAnimations, |0CC125| dl Intro_HandleAllTriforceAnimations, and |0CC134| dl Intro_HandleAllTriforceAnimations.
 Intro_HandleAllTriforceAnimations:
 |0CC3D2| PHB
@@ -7647,6 +7744,7 @@ Intro_HandleAllTriforceAnimations:
 
 ;===================================================================================================
 
+; Code. Clears $1E08, stores $08 in $1E09, and calls Scene_AnimateSingleSprite for X from $07 down to 0, then RTS.
 ; The source line is |0CC3DB| JSR Scene_AnimateEverySprite.
 ; The source line is |0CC9A6| JSR Scene_AnimateEverySprite.
 ; The source line is |0CCA9A| JSR Scene_AnimateEverySprite.
@@ -7685,6 +7783,7 @@ Palettes_Triforce:
 
 ;===================================================================================================
 
+; Code. Stores $01 in $012A. If $1F00 is nonzero, RTS. Otherwise calls Intro_AnimateTriforceDanceMoves, stores $01 in $1F00, and RTS.
 ; The source line is |0CC3D8| JSR Intro_AnimateTriforce.
 Intro_AnimateTriforce:
 |0CC403| LDA.b #$01
@@ -7703,6 +7802,7 @@ Intro_AnimateTriforce:
 
 ;===================================================================================================
 
+; Code. A following jump table. Loads $1E00 and JumpTableLocal uses the six dw entries that follow.
 ; The source line is |0CC40D| JSR Intro_AnimateTriforceDanceMoves.
 Intro_AnimateTriforceDanceMoves:
 |0CC416| LDA.w $1E00
@@ -7717,6 +7817,7 @@ Intro_AnimateTriforceDanceMoves:
 
 ;===================================================================================================
 
+; Code. Increments $1E01. If $1E01 equals $40, increments $1E00. On both paths, adds $05 to $1F05, adds $03 to $1F04, and RTS.
 ; The pointer table entry is |0CC41D| dw Intro_TriforceTinyDancers.
 Intro_TriforceTinyDancers:
 |0CC429| INC.w $1E01
@@ -7793,6 +7894,7 @@ Intro_TriforceSpinInwards:
 
 ;===================================================================================================
 
+; Code. Decrements $1E01. If the result is zero, increments $1E00 and RTS. Otherwise adds $05 to $1F05, adds $03 to $1F04, and RTS.
 ; The pointer table entry is |0CC421| dw Intro_TriforceNearingMerge.
 Intro_TriforceNearingMerge:
 |0CC488| DEC.w $1E01
@@ -7819,6 +7921,7 @@ Intro_TriforceNearingMerge:
 
 ;===================================================================================================
 
+; Code. If $1F05 is at least $FA and $1F04 is at least $FC, increments $1E00, stores $20 in $1E01, and RTS. Otherwise adds $05 to $1F05, adds $03 to $1F04, and RTS.
 ; The pointer table entry is |0CC423| dw Intro_MergeTriforceSpin.
 Intro_MergeTriforceSpin:
 |0CC4A4| LDA.w $1F05
@@ -7853,6 +7956,7 @@ Intro_MergeTriforceSpin:
 
 ;===================================================================================================
 
+; Code. Clears $1F05 and $1F04 and decrements $1E01. If $1E01 is still nonzero, RTS. Otherwise increments $1E00, stores $01 in $1E15, $03 in $1E1D and $14, increments $15 and $11, stores $10 in $1C, $05 in $1D, $02 in $99, and $31 in $9A, clears $B0, and RTS.
 ; The pointer table entry is |0CC425| dw Intro_TriforceTerminateSpin.
 Intro_TriforceTerminateSpin:
 |0CC4CE| STZ.w $1F05
@@ -7895,12 +7999,14 @@ Intro_TriforceTerminateSpin:
 
 ;===================================================================================================
 
+; Code. The body is a single RTS.
 ; The pointer table entry is |0CC427| dw Intro_TriforceDoNothing.
 Intro_TriforceDoNothing:
 |0CC501| RTS
 
 ;===================================================================================================
 
+; Code. A following jump table. If $1E10,X is zero, RTS. Otherwise JumpTableLocal uses the three dw entries that follow.
 ; The source line is |0CC3EC| JSR Scene_AnimateSingleSprite.
 Scene_AnimateSingleSprite:
 |0CC502| LDA.w $1E10,X
@@ -7919,6 +8025,7 @@ Scene_AnimateSingleSprite:
 
 ;===================================================================================================
 
+; Code. A following jump table. Loads $1E18,X and JumpTableLocal uses the eight dw entries that follow.
 ; The pointer table entry is |0CC50D| dw InitializeSceneSprite.
 InitializeSceneSprite:
 |0CC512| LDA.w $1E18,X
@@ -7935,6 +8042,7 @@ InitializeSceneSprite:
 
 ;===================================================================================================
 
+; Code. A following jump table and position words. Loads $1E18,X and JumpTableLocal uses the eight dw entries that follow. The six words after that table are the .pos_x_start and .pos_y_start pool of the next label.
 ; The pointer table entry is |0CC50F| dw AnimateSceneSprite.
 AnimateSceneSprite:
 |0CC529| LDA.w $1E18,X
@@ -7967,6 +8075,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Doubles X into Y, copies .pos_x_start,Y and .pos_y_start,Y into $1E30/$1E38 and $1E48/$1E50, adds IntroTriangleSpeedX,X to $1E58,X and IntroTriangleSpeedY,X to $1E60,X, increments $1E10,X, and RTS.
 ; The pointer table entry is |0CC519| dw InitializeSceneSprite_Triangle.
 InitializeSceneSprite_Triangle:
 |0CC54C| TXA
@@ -8001,6 +8110,7 @@ InitializeSceneSprite_Triangle:
 
 ;===================================================================================================
 
+; Code. A following jump table. Calls AnimateSceneSprite_DrawTriangle and AnimateSceneSprite_MoveTriangle, then JumpTableLocal on $1E00 using the six dw entries that follow.
 ; The pointer table entry is |0CC530| dw AnimateSceneSprite_Triangle.
 AnimateSceneSprite_Triangle:
 |0CC57F| JSR AnimateSceneSprite_DrawTriangle
@@ -8018,6 +8128,7 @@ AnimateSceneSprite_Triangle:
 
 ;===================================================================================================
 
+; Data. Three signed bytes, 1, 0, and -1. The first cited load is ungated, reads IntroTriangleSpeedX,X, and adds the byte to $1E58,X. The second cited load runs only when $1E0A AND $1F is zero, reads IntroTriangleSpeedX,X, and adds the byte to $1E58,X. The comment after those three bytes describes the following speed table and is not this data.
 ; The source line is |0CC567| LDA.w IntroTriangleSpeedX,X.
 ; The source line is |0CC5AB| LDA.w IntroTriangleSpeedX,X.
 IntroTriangleSpeedX:
@@ -8087,6 +8198,7 @@ IntroTriangle_MoveIntoPlace:
 
 ;===================================================================================================
 
+; Code. Following object records. Clears $1E58,X and $1E60,X and RTS. The dw/db records after the RTS are the .rightside_objects and .leftside_objects pool used by AnimateSceneSprite_DrawTriangle.
 ; The pointer table entry is |0CC596| dw IntroTriangle_StopMoving.
 IntroTriangle_StopMoving:
 |0CC5D6| STZ.w $1E58,X
@@ -8140,6 +8252,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores $10 in $06 and clears $07. If X equals 2, points $08/$09 at .leftside_objects; otherwise points them at .rightside_objects. Then calls AnimateSceneSprite_AddObjectsToOAMBuffer and RTS.
 ; The source line is |0CC57F| JSR AnimateSceneSprite_DrawTriangle.
 ; The source line is |0CCB02| JSR AnimateSceneSprite_DrawTriangle.
 ; The source line is |0CCC30| JSR AnimateSceneSprite_DrawTriangle.
@@ -8175,6 +8288,7 @@ AnimateSceneSprite_DrawTriangle:
 
 ;===================================================================================================
 
+; Code. Stores $80 in $1E30,X, clears $1E38,X, stores $7E in $1E48,X, clears $1E50,X, increments $1E10,X, and RTS.
 ; The pointer table entry is |0CC51B| dw InitializeSceneSprite_TitleCard.
 InitializeSceneSprite_TitleCard:
 |0CC6FD| LDA.b #$80
@@ -8193,6 +8307,7 @@ InitializeSceneSprite_TitleCard:
 
 ;===================================================================================================
 
+; Code. Following object records. Calls AnimateSceneSprite_DrawTitleCard and RTS. The six dw/db records after the RTS are the .groups pool loaded by that draw routine.
 ; The pointer table entry is |0CC532| dw AnimateSceneSprite_TitleCard.
 AnimateSceneSprite_TitleCard:
 |0CC711| JSR AnimateSceneSprite_DrawTitleCard
@@ -8215,6 +8330,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores $06 in $06, clears $07, points $08/$09 at .groups, calls AnimateSceneSprite_AddObjectsToOAMBuffer, and RTS.
 ; The source line is |0CC711| JSR AnimateSceneSprite_DrawTitleCard.
 AnimateSceneSprite_DrawTitleCard:
 |0CC745| LDA.b #$06
@@ -8233,6 +8349,7 @@ AnimateSceneSprite_DrawTitleCard:
 
 ;===================================================================================================
 
+; Code. Stores $58 in $1E30,X, clears $1E38,X, stores $B8 in $1E48,X, clears $1E50,X, increments $1E10,X, and RTS.
 ; The pointer table entry is |0CC51D| dw InitializeSceneSprite_Copyright.
 InitializeSceneSprite_Copyright:
 |0CC757| LDA.b #$58
@@ -8251,6 +8368,7 @@ InitializeSceneSprite_Copyright:
 
 ;===================================================================================================
 
+; Code. Following object records. Calls AnimateSceneSprite_DrawCopyright and RTS. The ten dw/db records after the RTS are the .groups pool loaded by that draw routine.
 ; The pointer table entry is |0CC534| dw AnimateSceneSprite_Copyright.
 AnimateSceneSprite_Copyright:
 |0CC76B| JSR AnimateSceneSprite_DrawCopyright
@@ -8277,6 +8395,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores $0A in $06, clears $07, points $08/$09 at .groups, calls AnimateSceneSprite_AddObjectsToOAMBuffer, and RTS.
 ; The source line is |0CC76B| JSR AnimateSceneSprite_DrawCopyright.
 AnimateSceneSprite_DrawCopyright:
 |0CC7BF| LDA.b #$0A
@@ -8295,6 +8414,7 @@ AnimateSceneSprite_DrawCopyright:
 
 ;===================================================================================================
 
+; Code. Following tables. Shifts $1E0A right five times, keeps bits 0-1 in Y, stores .position_x,Y in $1E30,X and .position_y,Y in $1E48,X, increments $1E10,X, and RTS. The bytes after the RTS are .position_x, .position_y, and .anim_step.
 ; The pointer table entry is |0CC51F| dw InitializeSceneSprite_Sparkle.
 InitializeSceneSprite_Sparkle:
 |0CC7D1| LDA.w $1E0A
@@ -8335,6 +8455,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Following object records. Calls AnimateSceneSprite_DrawSparkle, stores .anim_step of ($1E0A shifted right twice AND 7) in $1E20,X, stores the matching .position_x and .position_y from $1E0A shifted right five times AND 3, and RTS. The four records after the RTS are the .groups pool.
 ; The pointer table entry is |0CC536| dw AnimateSceneSprite_Sparkle.
 AnimateSceneSprite_Sparkle:
 |0CC7FC| JSR AnimateSceneSprite_DrawSparkle
@@ -8379,6 +8500,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores $01 in $06 and clears $07. If $1E20,X is negative, RTS. Otherwise shifts that byte left three times, adds .groups, points $08/$09 at the result, calls AnimateSceneSprite_AddObjectsToOAMBuffer, and RTS.
 ; The source line is |0CC7FC| JSR AnimateSceneSprite_DrawSparkle.
 AnimateSceneSprite_DrawSparkle:
 |0CC845| LDA.b #$01
@@ -8406,6 +8528,7 @@ AnimateSceneSprite_DrawSparkle:
 
 ;===================================================================================================
 
+; Code. Copies $1E30/$1E38 and $1E48/$1E50 into $00-$03, clears $04 and $05, and for each of $06 records reads a word X offset, a word Y offset, a tile word, and a size byte from ($08). Writes the sums to $0000,X and $0001,X, writes $F0 to $0001,X when the Y sum plus $10 is at least $0100, stores the tile and the size OR the high-X bit, advances the OAM cursor in $1E08, and RTS.
 ; The source line is |0CC6F9| JSR AnimateSceneSprite_AddObjectsToOAMBuffer.
 ; The source line is |0CC753| JSR AnimateSceneSprite_AddObjectsToOAMBuffer.
 ; The source line is |0CC7CD| JSR AnimateSceneSprite_AddObjectsToOAMBuffer.
@@ -8519,6 +8642,7 @@ AnimateSceneSprite_AddObjectsToOAMBuffer:
 
 ;===================================================================================================
 
+; Code. If $1E58,X is nonzero, adds that speed shifted left four times to $1E28,X, then adds the signed high nibble of the speed to the 16-bit position in $1E30,X/$1E38,X. If $1E60,X is zero, RTS. Otherwise does the same for $1E40,X and $1E48,X/$1E50,X, then RTS.
 ; The source line is |0CC582| JSR AnimateSceneSprite_MoveTriangle.
 ; The source line is |0CCB08| JSR AnimateSceneSprite_MoveTriangle.
 ; The source line is |0CCC33| JSR AnimateSceneSprite_MoveTriangle.
@@ -8603,6 +8727,7 @@ AnimateSceneSprite_MoveTriangle:
 
 ;===================================================================================================
 
+; Code. If $1E02 is zero, RTS. Otherwise pulls two bytes from the stack and RTS.
 ; The source line is |0CCB05| JSR AnimateSceneSprite_TerminateTriangle.
 AnimateSceneSprite_TerminateTriangle:
 |0CC93B| LDA.w $1E02
@@ -8616,6 +8741,7 @@ AnimateSceneSprite_TerminateTriangle:
 
 ;===================================================================================================
 
+; Code. Stores $08 in $0AA4, calls LoadCommonSprites_long and TriforceInitializePolyhedralModule, stores $01 in $1E10 through $1E12, stores $04, $05, and $06 in $1E18 through $1E1A, sets $13 to $0F, increments $11, and RTL.
 ; The source line is |029FF7| JSL TriforceRoom_PrepGFXSlotForPoly.
 TriforceRoom_PrepGFXSlotForPoly:
 |0CC943| LDA.b #$08
@@ -8647,6 +8773,7 @@ TriforceRoom_PrepGFXSlotForPoly:
 
 ;===================================================================================================
 
+; Code. Stores $08 in $0AA4, calls LoadCommonSprites_long and TriforceInitializePolyhedralModule, clears $1F02, stores $01 in $1E10 through $1E12, stores $07 in $1E18 through $1E1A, sets $13 to $0F, increments $11, and RTL.
 ; The source line is |0EE659| JSL Credits_InitializePolyhedral.
 Credits_InitializePolyhedral:
 |0CC970| LDA.b #$08
@@ -8680,6 +8807,7 @@ Credits_InitializePolyhedral:
 
 ;===================================================================================================
 
+; Code. A following jump table. Saves the data bank, calls .do_advance and Scene_AnimateEverySprite, restores the data bank, and RTL. .do_advance stores $01 in $012A and $1E02; if $1F00 is nonzero it RTS, otherwise it runs .run_sub, stores $01 in $1F00, clears $1E02, increments $1E0A, and RTS. .run_sub JumpTableLocal on $1E00 using the five dw entries that follow.
 ; The source line is |02A018| JSL AdvancePolyhedral.
 ; The source line is |02A02E| JSL AdvancePolyhedral.
 ; The source line is |02A048| JSL AdvancePolyhedral.
@@ -8733,6 +8861,7 @@ AdvancePolyhedral:
 
 ;===================================================================================================
 
+; Code. Subtracts 2 from $1F02. If the result is at least 2, branches to IntroPolyhedral_MoveGrowRotate. Otherwise clears $1F02, increments $1E00 and $B0, and continues into the following label. This body has no RTS.
 ; The pointer table entry is |0CC9CE| dw IntroPolyhedral_StartUp.
 IntroPolyhedral_StartUp:
 |0CC9D8| LDA.w $1F02
@@ -8750,6 +8879,7 @@ IntroPolyhedral_StartUp:
 
 ;===================================================================================================
 
+; Code. If $B0 is at least $0A, increments $1E00 and stores $05 in $1E61. On both paths, adds $02 to $1F05, adds $01 to $1F04, and RTS.
 ; The pointer table entry is |0CC9D0| dw IntroPolyhedral_MoveGrowRotate.
 IntroPolyhedral_MoveGrowRotate:
 |0CC9ED| LDA.b $B0
@@ -8776,6 +8906,7 @@ IntroPolyhedral_MoveGrowRotate:
 
 ;===================================================================================================
 
+; Code. Stores $C0 in $1E0C and $01 in $1E0D. If $1F02 is less than $80, increments $1F02 and takes the spin path. If $1F02 is at least $80, subtracts $0A from $1F05, keeps the low 7 bits, and if that value is at least $5C and $1F04 minus $0B is at least $DC, clears $1F04 and $1F05, increments $B0 and $1E00, queues SFX $2C, writes $7FFF to $7EC6AE, increments $15, stores $06 in $1E01, and RTS. The spin path adds $05 to $1F05 and $03 to $1F04, then RTS.
 ; The pointer table entry is |0CC9D2| dw IntroPolyhedral_MoveRotate.
 IntroPolyhedral_MoveRotate:
 |0CCA0E| LDA.b #$C0
@@ -8852,6 +8983,7 @@ IntroPolyhedral_MoveRotate:
 
 ;===================================================================================================
 
+; Code. Decrements $1E01. If $1E01 is still nonzero, branches to EXIT_0CCA90. Otherwise copies Palettes_Triforce+14 and +15 into $7EC6AE and $7EC6AF, increments $15 and $1E00, and continues into the following RTS label.
 ; The pointer table entry is |0CC9D4| dw IntroPolyhedral_LockIntoPlace.
 IntroPolyhedral_LockIntoPlace:
 |0CCA73| DEC.w $1E01
@@ -8870,6 +9002,7 @@ IntroPolyhedral_LockIntoPlace:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is a single RTS.
 ; The pointer table entry is |0CC9D6| dw EXIT_0CCA90.
 ; The source line is |0CCA79| BNE EXIT_0CCA90.
 #EXIT_0CCA90:
@@ -8877,6 +9010,7 @@ IntroPolyhedral_LockIntoPlace:
 
 ;===================================================================================================
 
+; Code. Saves the data bank, sets it to the program bank, increments $1E0A, calls CreditsTriangle_HandleRotation and Scene_AnimateEverySprite, restores the data bank, and RTL.
 ; The source line is |0EE76D| JSL Credits_AnimateTheTriangles.
 ; The source line is |0EED6B| JSL Credits_AnimateTheTriangles.
 Credits_AnimateTheTriangles:
@@ -8895,6 +9029,7 @@ Credits_AnimateTheTriangles:
 
 ;===================================================================================================
 
+; Code. Stores $01 in $012A. If $1F00 is nonzero, RTS. Otherwise calls CreditsTriangle_ApplyRotation, stores $01 in $1F00, and RTS.
 ; The source line is |0CCA97| JSR CreditsTriangle_HandleRotation.
 CreditsTriangle_HandleRotation:
 |0CCA9F| LDA.b #$01
@@ -8913,6 +9048,7 @@ CreditsTriangle_HandleRotation:
 
 ;===================================================================================================
 
+; Code. Following tables. Adds $03 to $1F05, adds $01 to $1F04, and RTS. The words and bytes after the RTS are .position_x, .position_y, .speed_x, and .speed_y of the following initializer.
 ; The source line is |0CCAA9| JSR CreditsTriangle_ApplyRotation.
 CreditsTriangle_ApplyRotation:
 |0CCAB2| LDA.w $1F05
@@ -8955,6 +9091,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Doubles X into Y, copies .position_x,Y and .position_y,Y into the 16-bit positions, copies .speed_x,X and .speed_y,X into $1E58,X and $1E60,X, increments $1E10,X, and RTS.
 ; The pointer table entries are |0CC521| dw InitializeSceneSprite_TriforceRoomTriangle, |0CC523| dw InitializeSceneSprite_TriforceRoomTriangle, and |0CC525| dw InitializeSceneSprite_TriforceRoomTriangle.
 InitializeSceneSprite_TriforceRoomTriangle:
 |0CCAD7| TXA
@@ -8985,6 +9122,7 @@ InitializeSceneSprite_TriforceRoomTriangle:
 
 ;===================================================================================================
 
+; Code. A following jump table and speed bytes. Calls AnimateSceneSprite_DrawTriangle, AnimateSceneSprite_TerminateTriangle, and AnimateSceneSprite_MoveTriangle, then JumpTableLocal on $1E00 using the five dw entries that follow. The six bytes after that table are .speed_x and .speed_y of the expand routine.
 ; The pointer table entries are |0CC538| dw AnimateSceneSprite_TriforceRoomTriangle, |0CC53A| dw AnimateSceneSprite_TriforceRoomTriangle, and |0CC53C| dw AnimateSceneSprite_TriforceRoomTriangle.
 AnimateSceneSprite_TriforceRoomTriangle:
 |0CCB02| JSR AnimateSceneSprite_DrawTriangle
@@ -9018,6 +9156,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $1E0A AND 7 is zero, adds .speed_x,X to $1E58,X. Then if $1E0A AND 3 is zero, adds .speed_y,X to $1E60,X. RTS.
 ; The pointer table entry is |0CCB12| dw AnimateTriforceRoomTriangle_Expand.
 AnimateTriforceRoomTriangle_Expand:
 |0CCB22| LDA.w $1E0A
@@ -9044,6 +9183,7 @@ AnimateTriforceRoomTriangle_Expand:
 
 ;===================================================================================================
 
+; Code. Following tables. Clears $1E58,X and $1E60,X and RTS. The bytes after the RTS are the speed, limit, and target tables used by the contract handler.
 ; The pointer table entry is |0CCB14| dw AnimateTriforceRoomTriangle_RotateInPlace.
 AnimateTriforceRoomTriangle_RotateInPlace:
 |0CCB45| STZ.w $1E58,X
@@ -9085,6 +9225,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Following position bytes. If $1E0A AND 3 is zero, calls AnimateTriforceRoomTriangle_HandleContracting. If .target_x,X equals $1E30,X, clears $1E58,X. Then if .target_y,X equals $1E48,X, clears $1E60,X. RTS. The three bytes after the RTS are .position_y of the stopped routine.
 ; The pointer table entry is |0CCB16| dw AnimateTriforceRoomTriangle_Contract.
 AnimateTriforceRoomTriangle_Contract:
 |0CCB5A| LDA.w $1E0A
@@ -9123,6 +9264,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $1E0C OR $1E0D is zero, stores .position_y,X in $1E48,X and RTS. Otherwise subtracts 1 from the 16-bit value in $1E0C/$1E0D and RTS.
 ; The pointer table entries are |0CCB18| dw AnimateTriforceRoomTriangle_Stopped and |0CCB1A| dw AnimateTriforceRoomTriangle_Stopped.
 AnimateTriforceRoomTriangle_Stopped:
 |0CCB7E| LDA.w $1E0C
@@ -9150,6 +9292,7 @@ AnimateTriforceRoomTriangle_Stopped:
 
 ;===================================================================================================
 
+; Code. Following position words. Compares .target_x,X with $1E30,X, adds .speed_positive,X or .speed_negative,X to $1E58,X, and if the sum equals .limit_a or .limit_b replaces it with that limit plus or minus 1. Repeats the same steps for .target_y, $1E48,X, and $1E60,X, then RTS. The six words after the RTS are .position_x and .position_y of the credits initializer.
 ; The source line is |0CCB61| JSR AnimateTriforceRoomTriangle_HandleContracting.
 AnimateTriforceRoomTriangle_HandleContracting:
 |0CCB9F| LDA.w .target_x,X
@@ -9241,6 +9384,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Following speed bytes. Doubles X into Y, copies .position_x,Y and .position_y,Y into the 16-bit positions, increments $1E10,X, and RTS. The six bytes after the RTS are .speed_x and .speed_y of the credits animator.
 ; The pointer table entry is |0CC527| dw InitializeSceneSprite_CreditsTriangle.
 InitializeSceneSprite_CreditsTriangle:
 |0CCC08| TXA
@@ -9281,6 +9425,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Calls LoadTriforceSpritePalette, AnimateSceneSprite_DrawTriangle, and AnimateSceneSprite_MoveTriangle. If $11 is not $24, clears $1E20,X and RTS. If $11 is $24 and $1E20,X equals $50, RTS. Otherwise increments $1E20,X, adds .speed_x,X to $1E58,X and .speed_y,X to $1E60,X, and RTS.
 ; The pointer table entry is |0CC53E| dw AnimateSceneSprite_CreditsTriangle.
 AnimateSceneSprite_CreditsTriangle:
 |0CCC2D| JSR LoadTriforceSpritePalette
@@ -9328,6 +9473,7 @@ UNREACHABLE_0CCC5F:
 
 ;===================================================================================================
 
+; Data. Five bytes $4A, $6A, $8A, $A7, and $C7. The cited load reads FileSelect_FairyY,X. Trailing comments mark the five bytes as File 1, File 2, File 3, Copy, and KILL.
 ; The source line is |0CCE20| LDA.w FileSelect_FairyY,X.
 FileSelect_FairyY:
 |0CCC67| db $4A ; File 1
@@ -9338,6 +9484,7 @@ FileSelect_FairyY:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. A following jump table. Clears $E4, $E5, $EA, and $EB, then JumpTableLong on $11 using the five dl entries that follow.
 ; The load table entries are |00809A| db ^Module01_FileSelect, |00807E| db >Module01_FileSelect, and |008062| db <Module01_FileSelect.
 Module01_FileSelect:
 |0CCC6C| STZ.b $E4
@@ -9356,6 +9503,7 @@ Module01_FileSelect:
 
 ;===================================================================================================
 
+; Code. Calls EnableForceBlank, clears $012A and $1F0C, queues song $0B, increments $11, stores $02 in $0AA9, clears $0AB6, calls PaletteLoad_UnderworldSet and PaletteLoad_OWBG3, stores $01 in $0AB2, calls PaletteLoad_HUD, clears $0202, stores $01 in $0AA4 and $23 in $0AA1, calls LoadDefaultGraphics, InitializeTilesets, and LoadFileSelectGraphics, then for each of three save slots sums $0280 words from $700000,X. If that sum is $5A5A, keeps the slot. If the main sum fails and the $700F00,X sum is $5A5A, copies the backup pages onto the main pages. If both sums fail, writes zeros through the main and backup pages. After the third slot, clears $0D00,X through $0F00,X and JML DecompressEnemyDamageSubclasses.
 ; The pointer table entry is |0CCC7A| dl FileSelect_InitializeGFX.
 FileSelect_InitializeGFX:
 |0CCC89| JSL EnableForceBlank
@@ -9536,6 +9684,7 @@ FileSelect_InitializeGFX:
 
 ;===================================================================================================
 
+; Code. Clears $BF,X for X from 5 down to 0, then continues into the following label. This body has no RTL.
 ; The pointer table entry is |0CCC7D| dl FileSelect_ReInitSaveFlagsAndGraphics.
 FileSelect_ReInitSaveFlagsAndGraphics:
 |0CCD91| LDX.b #$05
@@ -9548,6 +9697,7 @@ FileSelect_ReInitSaveFlagsAndGraphics:
 
 ;===================================================================================================
 
+; Code. Stores $80 in $0710, calls EnableForceBlank, EraseTilemaps_bg3, and PaletteLoadForFileSelect, increments $15 and $11, and RTL.
 ; The pointer table entries are |0CCF53| dl ReinitializeFileSelectGraphics and |0CD365| dl ReinitializeFileSelectGraphics.
 ReinitializeFileSelectGraphics:
 |0CCD98| LDA.b #$80
@@ -9564,6 +9714,7 @@ ReinitializeFileSelectGraphics:
 
 ;===================================================================================================
 
+; Code. Copies $0B9D to $C8, increments $11, stores $06 in $14, and RTL.
 ; The pointer table entry is |0CCC80| dl FileSelect_TriggerStripesAndAdvance.
 FileSelect_TriggerStripesAndAdvance:
 |0CCDAE| LDA.w $0B9D
@@ -9579,6 +9730,7 @@ FileSelect_TriggerStripesAndAdvance:
 
 ;===================================================================================================
 
+; Code. Calls FileSelect_SetUpNamesStripes, stores $0F in $13, clears $0710, and branches to .advance_submodule of the preceding label.
 ; The pointer table entry is |0CCC83| dl FileSelect_TriggerNameStripesAndAdvance.
 #FileSelect_TriggerNameStripesAndAdvance:
 |0CCDBA| JSR FileSelect_SetUpNamesStripes
@@ -9592,6 +9744,7 @@ FileSelect_TriggerStripesAndAdvance:
 
 ;===================================================================================================
 
+; Code. Saves the data bank, calls FileSelect_HandleInput, and jumps to FileSelect_TriggerTheStripes.
 ; The pointer table entry is |0CCC86| dl FileSelect_Main.
 FileSelect_Main:
 |0CCDC6| PHB
@@ -9604,6 +9757,7 @@ FileSelect_Main:
 
 ;===================================================================================================
 
+; Code. Copies FileSelectNamesTilemap-1,X to $1001,X for X from $012D down to 1, restores 8-bit X, and RTS.
 ; The source line is |0CCDBA| JSR FileSelect_SetUpNamesStripes.
 FileSelect_SetUpNamesStripes:
 |0CCDD0| PHB
@@ -9819,6 +9973,7 @@ FileSelect_HandleInput:
 
 ;===================================================================================================
 
+; Code. With X=$0F, stores zero at $001AC0,X, $001AE0,X, $001AB0,X, $001AD0,X, and $001AF0,X, sets the data bank to $7E, copies $0100 bytes from each of $700000,X through $700400,X into $7EF000,Y through $7EF400,Y using the incoming $00 as X, stores 7 in $7EC00D and $7EC013, clears $7EC00F and $7EC015, writes the stripe words at $0219 through $0221, stores $80 in $0204, sets $10 to 5, clears $11, $010E, $0710, and $0AB2, and RTL.
 ; The source line is |09F5FC| JSL CopySaveToWRAM.
 ; The source line is |0CCE8B| BRL CopySaveToWRAM.
 CopySaveToWRAM:
@@ -9915,6 +10070,7 @@ CopySaveToWRAM:
 
 ;===================================================================================================
 
+; Code. A following jump table. Clears $0B9D, then JumpTableLong on $11 using the five dl entries that follow.
 ; The load table entries are |00809B| db ^Module02_CopyFile, |00807F| db >Module02_CopyFile, and |008063| db <Module02_CopyFile.
 Module02_CopyFile:
 |0CCF4A| STZ.w $0B9D
@@ -9930,12 +10086,14 @@ Module02_CopyFile:
 
 ;===================================================================================================
 
+; Code. Loads A with $07 and continues into the following label. This body has no RTL.
 ; The pointer table entry is |0CCF56| dl CopyFile_FindFileIndices.
 CopyFile_FindFileIndices:
 |0CCF62| LDA.b #$07
 
 ;===================================================================================================
 
+; Code. Stores A in $14, increments $11, sets $13 to $0F, clears $0710, then advances X by 2 from $FE until $BF,X is nonzero, stores X shifted right once in $C8, and RTL.
 ; The source line is |0CD373| JMP.w KILLFile_FindFileIndices.
 KILLFile_FindFileIndices:
 |0CCF64| STA.b $14
@@ -9966,6 +10124,7 @@ KILLFile_FindFileIndices:
 
 ;===================================================================================================
 
+; Code. Saves the data bank, calls CopyFile_SelectionAndBlinker. If $11 is not 2, jumps to FileSelect_TriggerTheStripes. If $1A AND $30 is nonzero, jumps there as well. Otherwise calls FilePicker_DeleteHeaderStripe and continues into that stripe routine.
 ; The pointer table entry is |0CCF59| dl CopyFile_ChooseSelection.
 CopyFile_ChooseSelection:
 |0CCF7C| PHB
@@ -9986,6 +10145,7 @@ CopyFile_ChooseSelection:
 
 ;===================================================================================================
 
+; Code. Stores $01 in $14, restores the data bank, and RTL.
 ; The source line is |0CCDCD| JMP.w FileSelect_TriggerTheStripes.
 ; The source line is |0CCF86| BNE FileSelect_TriggerTheStripes.
 ; The source line is |0CCF8C| BNE FileSelect_TriggerTheStripes.
@@ -10004,6 +10164,7 @@ FileSelect_TriggerTheStripes:
 
 ;===================================================================================================
 
+; Code. Saves the data bank, calls CopyFile_TargetSelectionAndBlink. If $11 is not 3, branches to the stripe path. If $1A AND $30 is nonzero, jumps to FileSelect_TriggerTheStripes. Otherwise calls FilePicker_DeleteHeaderStripe and branches to that stripe routine.
 ; The pointer table entry is |0CCF5C| dl CopyFile_ChooseTarget.
 CopyFile_ChooseTarget:
 |0CCF97| PHB
@@ -10027,6 +10188,7 @@ CopyFile_ChooseTarget:
 
 ;===================================================================================================
 
+; Code. Two following words. Saves the data bank, calls CopyFile_HandleConfirmation, and jumps to FileSelect_TriggerTheStripes. The two words after the jump are the .offset table used by FilePicker_DeleteHeaderStripe.
 ; The pointer table entry is |0CCF5F| dl CopyFile_ConfirmSelection.
 CopyFile_ConfirmSelection:
 |0CCFAE| PHB
@@ -10048,6 +10210,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. For X of 2 and 0, writes $0188 seven times starting at $1002 plus .offset,X, then restores 8-bit A and X and RTS.
 ; The source line is |0CCF8E| JSR FilePicker_DeleteHeaderStripe.
 ; The source line is |0CCFA9| JSR FilePicker_DeleteHeaderStripe.
 FilePicker_DeleteHeaderStripe:
@@ -10082,6 +10245,7 @@ FilePicker_DeleteHeaderStripe:
 
 ;===================================================================================================
 
+; Data. Four bytes $47, $67, $87, and $C7. Trailing comments mark them File 1, File 2, File 3, and Exit.
 ; The source line is |0CD089| LDA.w CopyFile_FairyHeight,X.
 CopyFile_FairyHeight:
 |0CCFDB| db $47 ; File 1
@@ -10091,6 +10255,7 @@ CopyFile_FairyHeight:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C24A, 18 bytes, fixed horizontal. The cited load reads CopyFile_CopyToMenuStripe-1,X.
 ; The source line is |0CD0F3| LDA.w CopyFile_CopyToMenuStripe-1,X.
 CopyFile_CopyToMenuStripe:
 |0CCFDF| dw $2561, $1040 ; VRAM $C24A | 18 bytes | Fixed horizontal
@@ -10130,6 +10295,7 @@ CopyFile_CopyToMenuStripe:
 
 ;===================================================================================================
 
+; Data. Two bytes $00 and $0C. The cited load reads CopyFile_TargetStripeOffsetAdjuster,X.
 ; The source line is |0CD102| LDA.w CopyFile_TargetStripeOffsetAdjuster,X.
 CopyFile_TargetStripeOffsetAdjuster:
 |0CD026| db $00 ; File 1
@@ -10137,6 +10303,7 @@ CopyFile_TargetStripeOffsetAdjuster:
 
 ;===================================================================================================
 
+; Data. Three words $002C, $0058, and $0084. The cited load reads CopyFile_NameStripeBufferOffset,Y.
 ; The source line is |0CD053| LDA.w CopyFile_NameStripeBufferOffset,Y.
 CopyFile_NameStripeBufferOffset:
 |0CD028| dw $002C ; File 1
@@ -10353,6 +10520,7 @@ CopyFile_SelectionAndBlinker:
 
 ;===================================================================================================
 
+; Code. Stores $01 in $10 and $11, clears $B0 and $C8, and RTS.
 ; The source line is |0CD0EA| BEQ ReturnToFileSelect.
 ; The source line is |0CD25B| JSR ReturnToFileSelect.
 ; The source line is |0CD2C8| JSR ReturnToFileSelect.
@@ -10376,6 +10544,7 @@ CopyFile_SelectionAndBlinker:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. Header comments give VRAM $C268 and $C2A8 fixed horizontal, then $C58A and $C5CA horizontal. The cited load reads CopyFile_ConfirmationStripes,X.
 ; The source line is |0CD23F| LDA.w CopyFile_ConfirmationStripes,X.
 CopyFile_ConfirmationStripes:
 |0CD12A| dw $3461, $1040 ; VRAM $C268 | 18 bytes | Fixed horizontal
@@ -10396,6 +10565,7 @@ CopyFile_ConfirmationStripes:
 
 ;===================================================================================================
 
+; Data. Three bytes $8C, $8C, and $14. The cited load reads CopyFile_TargetFairyX,X.
 ; The source line is |0CD1F2| LDA.w CopyFile_TargetFairyX,X.
 CopyFile_TargetFairyX:
 |0CD163| db $8C ; 1
@@ -10737,6 +10907,7 @@ CopyFile_HandleConfirmation:
 
 ;===================================================================================================
 
+; Code. Sets the data bank to $70, copies $80 words from $700000,X through $700400,X to the same offsets at Y, restores the data bank, and RTS.
 ; The source line is |0CD2BC| JSR CopyFile_CopyData.
 CopyFile_CopyData:
 |0CD2CE| SEP #$20
@@ -10789,6 +10960,7 @@ CopyFile_CopyData:
 
 ;===================================================================================================
 
+; Data. Four bytes $4A, $6A, $8A, and $C7. Trailing comments mark them File 1, File 2, File 3, and Exit.
 ; The source line is |0CD3C6| LDA.w KILLFile_FairyY,X.
 KILLFile_FairyY:
 |0CD308| db $4A ; File 1
@@ -10826,6 +10998,7 @@ KILL_OK_stripes:
 
 ;===================================================================================================
 
+; Data. Two bytes $00 and $0C. The cited load reads KILL_OK_FileNameStripesAdjustment,X.
 ; The source line is |0CD448| LDA.w KILL_OK_FileNameStripesAdjustment,X.
 KILL_OK_FileNameStripesAdjustment:
 |0CD35D| db $00 ; File 1
@@ -10833,6 +11006,7 @@ KILL_OK_FileNameStripesAdjustment:
 
 ;===================================================================================================
 
+; Code. A following jump table. JumpTableLong on $11 using the four dl entries that follow.
 ; The load table entries are |00809C| db ^Module03_KILLFile, |008080| db >Module03_KILLFile, and |008064| db <Module03_KILLFile.
 Module03_KILLFile:
 |0CD35F| LDA.b $11
@@ -10845,6 +11019,7 @@ Module03_KILLFile:
 
 ;===================================================================================================
 
+; Code. Loads A with $08 and jumps to KILLFile_FindFileIndices.
 ; The pointer table entry is |0CD368| dl KILLFile_SetUp.
 KILLFile_SetUp:
 |0CD371| LDA.b #$08
@@ -10853,6 +11028,7 @@ KILLFile_SetUp:
 
 ;===================================================================================================
 
+; Code. If $C8 is less than 3, stores $C8 in $0B9D. Then calls KILLFile_ChooseTarget and jumps to FileSelect_TriggerTheStripes.
 ; The pointer table entry is |0CD36B| dl KILLFile_HandleSelection.
 KILLFile_HandleSelection:
 |0CD376| PHB
@@ -10872,6 +11048,7 @@ KILLFile_HandleSelection:
 
 ;===================================================================================================
 
+; Code. Saves the data bank, calls KILLFile_VerifyDeletion, and jumps to FileSelect_TriggerTheStripes.
 ; The pointer table entry is |0CD36E| dl KILLFile_HandleConfirmation.
 KILLFile_HandleConfirmation:
 |0CD388| PHB
@@ -11238,6 +11415,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Calls FileSelect_DrawLink and FileSelect_DrawDeaths, writes four name characters from $7003D9,X into the stripe buffer at .name_offset, then writes the constant heart tile $05C0 a count taken from $70036C,X shifted right three times, and RTS. The .name_offset and .hearts_offset tables sit before this label. The bytes after the RTS are pool FileSelect_DrawLink, which is named for a later label and is not this label's data.
 ; The source line is |0CCE0C| JSR FileSelect_CopyNameToStripes.
 ; The source line is |0CD3B2| JSR FileSelect_CopyNameToStripes.
 FileSelect_CopyNameToStripes:
@@ -11374,6 +11552,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Two following character bytes. Loads SaveFileCopyOffsets from $00, writes sword, shield, and body OAM using .offset_y, .oam_offset, and the property tables. If $700359,X minus 1 is negative, hides the sword by storing $F0. If $70035A,X minus 1 is negative, hides the shield the same way. RTS. The two bytes after the RTS are the .char table of FileSelect_DrawFairy.
 ; The source line is |0CD474| JSR FileSelect_DrawLink.
 ; The source line is |0CD519| JSR FileSelect_DrawLink.
 FileSelect_DrawLink:
@@ -11577,6 +11756,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores $00 in $0800 and $01 in $0801, picks .char from bit 3 of $1A, stores the tile in $0802, stores $7E in $0803 and $02 in $0A20, then continues into the following RTS. This body has no RTS of its own.
 ; The source line is |0CCE25| JSR FileSelect_DrawFairy.
 ; The source line is |0CD08E| JSR FileSelect_DrawFairy.
 ; The source line is |0CD1FC| JSR FileSelect_DrawFairy.
@@ -11614,6 +11794,7 @@ FileSelect_DrawFairy:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Following digit tables. The body is RTS, then the .digit_char, .buffer_offset, .digit_position_x, and .digit_position_y tables used by FileSelect_DrawDeaths.
 ; The source line is |0CD6CB| BEQ EXIT_0CD6AC.
 #EXIT_0CD6AC:
 |0CD6AC| RTS
@@ -11653,6 +11834,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $700401,X equals $FFFF, branches to EXIT_0CD6AC. If the count is at least 1000, stores 9 in $02, $04, and $06. Otherwise splits the count into ones, tens, and hundreds. Writes those digits to OAM, skipping leading zero digits, and RTS.
 ; The source line is |0CD477| JSR FileSelect_DrawDeaths.
 ; The source line is |0CD51C| JSR FileSelect_DrawDeaths.
 FileSelect_DrawDeaths:
@@ -11800,6 +11982,7 @@ FileSelect_DrawDeaths:
 
 ;===================================================================================================
 
+; Code. A following jump table. JumpTableLong on $11 using the three dl entries that follow.
 ; The load table entries are |00809D| db ^Module04_NameFile, |008081| db >Module04_NameFile, and |008065| db <Module04_NameFile.
 Module04_NameFile:
 |0CD755| LDA.b $11
@@ -11811,6 +11994,7 @@ Module04_NameFile:
 
 ;===================================================================================================
 
+; Code. Calls ReinitializeFileSelectGraphics, stores $01 in $0128, clears the naming counters, stores $3E in $0B11 and $019C in $0630, writes the save offset from SaveFileCopyOffsets of $C8 doubled into $0200, clears $0100 bytes of each save page at that offset, writes $018C into the four name words at $7003D9,X, and RTL.
 ; The pointer table entry is |0CD75B| dl NameFile_EraseSave.
 NameFile_EraseSave:
 |0CD764| JSL ReinitializeFileSelectGraphics
@@ -11880,6 +12064,7 @@ NameFile_EraseSave:
 
 ;===================================================================================================
 
+; Code. Stores $05 in $14, increments $11, stores $0F in $13, clears $0710, and RTL.
 ; The pointer table entry is |0CD75E| dl NameFile_MakeScreenVisible.
 NameFile_MakeScreenVisible:
 |0CD7D1| LDA.b #$05
@@ -11896,6 +12081,7 @@ NameFile_MakeScreenVisible:
 
 ;===================================================================================================
 
+; Data. A character grid. Trailing comments list kana, latin letters, spaces as $CC, and control tiles. The cited loads read NameFile_CharacterLayout,X.
 ; The source line is |0CDACD| LDA.l NameFile_CharacterLayout,X.
 ; The source line is |0CDC67| LDA.l NameFile_CharacterLayout,X.
 NameFile_CharacterLayout:
@@ -11961,6 +12147,7 @@ NameFile_CharacterLayout:
 
 ;===================================================================================================
 
+; Data. Thirty-two words that start at $019C, step by $10, wrap from $01FC to $000C, and end at $018C. The cited compare reads NameFile_CursorPositionX,X.
 ; The source line is |0CD9E2| CMP.l NameFile_CursorPositionX,X.
 NameFile_CursorPositionX:
 |0CD91F| dw $019C, $01AC, $01BC, $01CC
@@ -11992,6 +12179,7 @@ NameFile_CursorIndexWrapX:
 
 ;===================================================================================================
 
+; Data. Ten bytes $3E through $CE in steps of $10. The cited compare reads NameFile_CursorPositionY,X.
 ; The source line is |0CDA29| CMP.l NameFile_CursorPositionY,X.
 NameFile_CursorPositionY:
 |0CD96B| db $3E, $4E, $5E, $6E
@@ -12023,12 +12211,14 @@ NameFile_YtoXIndexOffset:
 
 ;===================================================================================================
 
+; Data. Four bytes $A8, $B8, $C8, and $D8. The cited load reads NameFile_HeartXPosition,X.
 ; The source line is |0CDA79| LDA.l NameFile_HeartXPosition,X.
 NameFile_HeartXPosition:
 |0CD98F| db $A8, $B8, $C8, $D8
 
 ;===================================================================================================
 
+; Data. Thirteen pairs of signed words, eight pairs of -1 and 1, four pairs of -2 and 2, and one pair of -4 and 4. The cited add reads NameFile_CursorMovement,X.
 ; The source line is |0CDA0B| ADC.l NameFile_CursorMovement,X.
 NameFile_CursorMovement:
 |0CD993| dw  -1,   1
@@ -12523,6 +12713,7 @@ NameFile_CheckForScrollInputX:
 
 ;===================================================================================================
 
+; Code. A following VRAM table. If $F0 AND $0C is zero, clears $CA, copies $02 to $CB, and RTS. Otherwise combines the direction bits with $0B15; equality with $10 or $19 stores the input. Otherwise adds NameFile_CursorIndexMovementY-1,X to $0B15, wraps through NameFile_CursorStickY when the sum equals the boundary, indexes NameFile_CharacterLayout, and if that byte is $FF retries with the saved index. A non-$FF byte increments $0B14. Then copies $02 to $CB and RTS. The four words after the RTS are .vram_position_low of the following draw routine.
 ; The source line is |0CDA32| JSR NameFile_CheckForScrollInputY.
 ; The source line is |0CDA45| JSR NameFile_CheckForScrollInputY.
 NameFile_CheckForScrollInputY:
@@ -12615,6 +12806,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Builds two stripe headers from $6000 OR .vram_position_low,Y, writes the name character from $7003D9,X OR $1C00 and that value plus $10, terminates the stripe with $FF, stores $01 in $14, and RTS.
 ; The source line is |0CDB15| JSR NameFile_DrawSelectedCharacter.
 NameFile_DrawSelectedCharacter:
 |0CDC8A| PHB
@@ -12661,6 +12853,7 @@ NameFile_DrawSelectedCharacter:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $2000, 1920 bytes, fixed horizontal.
 ; The load table entries are |00938F| db ^IntroLogoTilemap, |009386| db >IntroLogoTilemap, and |00937D| db IntroLogoTilemap.
 IntroLogoTilemap:
 |0CDCC7| dw $0010, $7E47 ; VRAM $2000 | 1920 bytes | Fixed horizontal
@@ -12705,6 +12898,7 @@ IntroLogoTilemap:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C0C4, 56 bytes, horizontal.
 ; The load table entries are |009392| db ^FileSelectTilemap, |009389| db >FileSelectTilemap, and |009380| db FileSelectTilemap.
 FileSelectTilemap:
 |0CDDE8| dw $6260, $3700 ; VRAM $C0C4 | 56 bytes | Horizontal
@@ -12739,6 +12933,7 @@ FileSelectTilemap:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C250, 46 bytes, horizontal. FileSelect_SetUpNamesStripes copies this block.
 ; The source line is |0CCDD8| LDA.w FileSelectNamesTilemap-1,X.
 FileSelectNamesTilemap:
 |0CDED1| dw $2861, $2D00 ; VRAM $C250 | 46 bytes | Horizontal
@@ -12775,6 +12970,7 @@ FileSelectNamesTilemap:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C0CE, 34 bytes, horizontal.
 ; The load table entries are |009394| db ^FileSelectKILLFileTilemap, |00938B| db >FileSelectKILLFileTilemap, and |009382| db FileSelectKILLFileTilemap.
 FileSelectKILLFileTilemap:
 |0CDFFE| dw $6760, $2100 ; VRAM $C0CE | 34 bytes | Horizontal
@@ -12850,6 +13046,7 @@ KILLFile_BlankNameStripes:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C0D0, 30 bytes, horizontal.
 ; The load table entries are |009393| db ^FileSelectCopyFileTilemap, |00938A| db >FileSelectCopyFileTilemap, and |009381| db FileSelectCopyFileTilemap.
 FileSelectCopyFileTilemap:
 |0CE224| dw $6860, $1D00 ; VRAM $C0D0 | 30 bytes | Horizontal
@@ -12893,6 +13090,7 @@ FileSelectCopyFileTilemap:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C18A, 14 bytes, horizontal.
 ; The source line is |0CD036| LDA.w CopyFile_HeaderStripe,X.
 CopyFile_HeaderStripe:
 |0CE2D7| dw $C560, $0D00 ; VRAM $C18A | 14 bytes | Horizontal
@@ -12941,6 +13139,7 @@ CopyFile_HeaderStripe:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C1A8, 14 bytes, horizontal.
 ; The source line is |0CD189| LDA.w CopyFile_TargetHeaderStripes,X.
 CopyFile_TargetHeaderStripes:
 |0CE398| dw $D460, $0D00 ; VRAM $C1A8 | 14 bytes | Horizontal
@@ -12969,6 +13168,7 @@ CopyFile_TargetHeaderStripes:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $2000, 384 bytes, fixed horizontal. The four bytes after the terminator are the .object_a and .object_b pool of Intro_DisplayLogo.
 ; The load table entries are |009391| db ^NamePlayerTilemap, |009388| db >NamePlayerTilemap, and |00937F| db NamePlayerTilemap.
 NamePlayerTilemap:
 |0CE415| dw $0010, $7E41 ; VRAM $2000 | 384 bytes | Fixed horizontal
@@ -13299,6 +13499,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. For Y from 3 down to 0, stores $02 in $0A20,Y, writes .object_a,Y to $0800,X, $68 to $0801,X, .object_b,Y to $0802,X, and $32 to $0803,X, then RTS.
 ; The source line is |0CC17C| JSR Intro_DisplayLogo.
 Intro_DisplayLogo:
 |0CECF6| PHB
@@ -13387,6 +13588,7 @@ Module14_Attract:
 
 ;===================================================================================================
 
+; Code. If $13 is nonzero, decrements $13 and RTL. Otherwise calls EnableForceBlank, stores $FF in $0128, clears $012A and $1F0C, increments $22, and RTL.
 ; The pointer table entry is |0CED46| dw Attract_FadeOut.
 Attract_FadeOut:
 |0CED5A| LDA.b $13
@@ -13413,6 +13615,7 @@ Attract_FadeOut:
 
 ;===================================================================================================
 
+; Code. Clears $20,X for X from $50 down to 0, calls EraseTilemaps_normal and TransferAttractPlaques, stores $01 in $0AB2, clears $0AA9, calls PaletteLoad_HUD, stores $02 in $0AA9, calls PaletteLoad_HUD and PaletteLoad_LinkArmorAndGloves, stores $00 in $7EC53A and $38 in $7EC53B, increments $15, stores $14 in $EA, calls Attract_BuildBackgrounds, stores message $0110 in $1CF0, stores $0E9C in $0200, increments $22 three times, calls Attract_SetUpWindowingHDMA, sets $96 through $9E and $99 through $9A, clears WBGLOG and WOBJLOG, stores $C0 in $9B, queues song $06, increments $27, and RTL.
 ; The pointer table entry is |0CED48| dw Attract_Initialize.
 Attract_Initialize:
 |0CED73| LDX.b #$50
@@ -13515,6 +13718,7 @@ Attract_Initialize:
 
 ;===================================================================================================
 
+; Code. If $13 equals $0F, increments $5F and RTS. Otherwise decrements $5E; if $5E is still nonnegative, RTS. Otherwise increments $13, stores $01 in $5E, and RTS.
 ; The source line is |0CF1D3| JSR Attract_FadeInStep.
 ; The source line is |0CF383| JSR Attract_FadeInStep.
 Attract_FadeInStep:
@@ -13540,6 +13744,7 @@ Attract_FadeInStep:
 
 ;===================================================================================================
 
+; Code. If $13 equals $0F, jumps to Attract_FadedSequenceAdvance. Otherwise decrements $5E; if $5E is still nonnegative, RTL. Otherwise increments $13, stores $01 in $5E, and RTL.
 ; The pointer table entry is |0CED4E| dw Attract_FadeInSequence.
 Attract_FadeInSequence:
 |0CEE18| LDA.b $13
@@ -13559,6 +13764,7 @@ Attract_FadeInSequence:
 
 ;===================================================================================================
 
+; Code. If $13 is zero, calls EnableForceBlank and EraseTilemaps_normal and continues into the following label. Otherwise decrements $5E; if $5E is still nonnegative, RTL. Otherwise decrements $13, stores $01 in $5E, and RTL.
 ; The pointer table entries are |0CED4A| dw Attract_FadeOutSequence and |0CED52| dw Attract_FadeOutSequence.
 Attract_FadeOutSequence:
 |0CEE29| LDA.b $13
@@ -13581,6 +13787,7 @@ Attract_FadeOutSequence:
 
 ;===================================================================================================
 
+; Code. Increments $22 and RTL.
 ; The source line is |0CEE1C| BEQ Attract_FadedSequenceAdvance.
 Attract_FadedSequenceAdvance:
 |0CEE40| INC.b $22
@@ -13589,6 +13796,7 @@ Attract_FadedSequenceAdvance:
 
 ;===================================================================================================
 
+; Code. A following jump table. Doubles $23 into X and jumps through the six dw entries that follow.
 ; The pointer table entries are |0CED4C| dw Attract_LoadNewScene and |0CED54| dw Attract_LoadNewScene.
 Attract_LoadNewScene:
 |0CEE43| LDA.b $23
@@ -13609,6 +13817,7 @@ Attract_LoadNewScene:
 
 ;===================================================================================================
 
+; Code. Clears $26, increments $22, clears $13, and RTL.
 ; The pointer table entry is |0CEE4A| dw AttractScene_PolkaDots.
 AttractScene_PolkaDots:
 |0CEE56| STZ.b $26
@@ -13621,6 +13830,7 @@ AttractScene_PolkaDots:
 
 ;===================================================================================================
 
+; Code. Sets BG1SC, BG2SC, $99, $9A, BGMODE, $94, and M7SEL, calls WorldMap_LoadLightWorldMap, stores zoom and scroll words, calls Attract_ControlMapZoom, stores $01 in $25, increments $22, clears $13, and RTL.
 ; The pointer table entry is |0CEE4C| dw AttractScene_WorldMap.
 AttractScene_WorldMap:
 |0CEE5D| LDA.b #$13
@@ -13678,6 +13888,7 @@ AttractScene_WorldMap:
 
 ;===================================================================================================
 
+; Code. Clears HDMAEN and $9B, sets $99 and $9A, stores $0A in $0AA4, calls LoadCommonSprites_long, saves $20 and $22, calls LoadRoomForAttract with A=$74, restores $20 and $22, loads attract palettes, writes $3800 to $7EC53A, sets message $0111, stores $02 in $25, $E0 in $2C, and $C0 in $64, then continues into the following label. This body has no RTL.
 ; The pointer table entry is |0CEE4E| dw AttractScene_ThroneRoom.
 AttractScene_ThroneRoom:
 |0CEEAC| STZ.w HDMAEN
@@ -13762,6 +13973,7 @@ AttractScene_ThroneRoom:
 
 ;===================================================================================================
 
+; Code. Increments $22, clears $13 and $EA, keeps only bit 0 of $011F, $0123, $E3, and $E9, and RTL.
 ; The source line is |0CEFAF| JMP.w AttractScene_AdvanceFromDungeon.
 ; The source line is |0CF032| JMP.w AttractScene_AdvanceFromDungeon.
 AttractScene_AdvanceFromDungeon:
@@ -13790,6 +14002,7 @@ AttractScene_AdvanceFromDungeon:
 
 ;===================================================================================================
 
+; Code. Clears $99 and $9A, saves $20 and $22, calls LoadRoomForAttract with A=$73, restores $20 and $22, loads attract palettes, writes $3800 to $7EC53A, sets message $0112, stores positions and clears timers, stores $FF in $25 and $D0 in $64, and jumps to AttractScene_AdvanceFromDungeon.
 ; The pointer table entry is |0CEE50| dw AttractScene_Prison.
 AttractScene_Prison:
 |0CEF40| STZ.b $99
@@ -13874,6 +14087,7 @@ AttractScene_Prison:
 
 ;===================================================================================================
 
+; Code. Saves $20 and $22, calls LoadRoomForAttract with A=$75, restores $20 and $22, loads altar palettes, writes $3800 to both CGRAM buffers at $7EC33A and $7EC53A, sets message $0113, stores positions and clears timers, stores $C0 in $64, and jumps to AttractScene_AdvanceFromDungeon.
 ; The pointer table entry is |0CEE52| dw AttractScene_AgahnimAltar.
 AttractScene_AgahnimAltar:
 |0CEFB2| REP #$20
@@ -13964,6 +14178,7 @@ AttractScene_AgahnimAltar:
 
 ;===================================================================================================
 
+; Code. Sets 16-bit A and calls Attract_SetUpConclusionHDMA, then continues into the following label. This body has no RTL.
 ; The pointer table entry is |0CEE54| dw AttractScene_EndOfStory.
 AttractScene_EndOfStory:
 |0CF035| REP #$20
@@ -13972,6 +14187,7 @@ AttractScene_EndOfStory:
 
 ;===================================================================================================
 
+; Code. Increments $0710, calls Intro_InitializeDefaultGFX, Intro_LoadAllPalettes_long, and DecompressFontGFX, clears $EA, $063A, $0638, $0120, and $0124, queues song $F1, clears $23 and $10, stores $08 in $11 and $B0, and RTL.
 ; The source line is |09F611| JSL InitializeTriforceIntro.
 InitializeTriforceIntro:
 |0CF03B| INC.w $0710
@@ -14006,6 +14222,7 @@ InitializeTriforceIntro:
 
 ;===================================================================================================
 
+; Code. A following jump table. Doubles $23 into X and jumps through the five dw entries that follow.
 ; The pointer table entries are |0CED50| dw Attract_EnactStory and |0CED56| dw Attract_EnactStory.
 Attract_EnactStory:
 |0CF06C| LDA.b $23
@@ -14025,6 +14242,7 @@ Attract_EnactStory:
 
 ;===================================================================================================
 
+; Code. If $1A AND 3 is zero, increments $0124, $0120, and $0122 and decrements $011E. If $27 is nonzero, calls Attract_BuildNextImageTilemap, clears $27, adds 2 to $26, clears joypad bytes, and calls RenderText. Decrements $0200; if it becomes zero, increments $23 and subtracts 3 from $22. If $0200 is still nonzero and below $18 and odd, decrements $13. RTL.
 ; The pointer table entry is |0CF073| dw AttractDramatize_PolkaDots.
 AttractDramatize_PolkaDots:
 |0CF07D| LDA.b $1A
@@ -14090,6 +14308,7 @@ AttractDramatize_PolkaDots:
 
 ;===================================================================================================
 
+; Code. If $0637 is zero, force-blanks, sets BGMODE and $94 to $09, erases tilemaps, increments $23, subtracts 2 from $22, and RTL. Otherwise, if $0637 is below $0F, decrements $13. Then decrements $25; if $25 is still nonzero, RTL. Otherwise stores $01 in $25, decrements $0637, calls Attract_ControlMapZoom, and RTL. The pointer words and offset bytes after the second RTL are the pool of AttractDramatize_ThroneRoom.
 ; The pointer table entry is |0CF075| dw AttractDramatize_WorldMap.
 AttractDramatize_WorldMap:
 |0CF0CD| LDA.w $0637
@@ -14331,6 +14550,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Clears $2A. If $5F is zero, calls Attract_FadeInStep. Draws the two-object figure at $28=$38. If $25 is below $C0, jumps to AttractDramatize_Agahnim. Otherwise decrements $50, resets it to $0F when it goes negative, draws the kidnapped figure with a jab offset from $50, draws two puppet soldiers, and increments $32. If $32 AND 7 is nonzero, jumps to AttractDramatize_Agahnim. Otherwise, if $33 is $02, $31 is zero, and $32 AND 8 is set, queues SFX $04. Then increments $33 and continues into the following label. This body has no RTL.
 ; The pointer table entry is |0CF079| dw AttractDramatize_Prison.
 AttractDramatize_Prison:
 |0CF1CD| STZ.b $2A
@@ -14460,6 +14680,7 @@ AttractDramatize_Prison:
 
 ;===================================================================================================
 
+; Code. A following jump table. Doubles $60 into X and jumps through the two dw entries that follow.
 ; The source line is |0CF1E3| JMP.w AttractDramatize_Agahnim.
 ; The source line is |0CF24F| BNE AttractDramatize_Agahnim.
 AttractDramatize_Agahnim:
@@ -14476,6 +14697,7 @@ AttractDramatize_Agahnim:
 
 ;===================================================================================================
 
+; Code. Increments $23, subtracts 2 from $22, and RTL.
 ; The source line is |0CF2F9| JMP.w Dramaghanim_AdvanceStory.
 ; The source line is |0CF376| JMP.w Dramaghanim_AdvanceStory.
 Dramaghanim_AdvanceStory:
@@ -14488,6 +14710,7 @@ Dramaghanim_AdvanceStory:
 
 ;===================================================================================================
 
+; Code. If $34 is zero, increments $60. On both paths, decrements $30 when $1A is odd, points the draw pointers at AttractAgahnimOAM step 0, draws five objects, and RTL. The pointer words after the RTL are the pool of Dramaghanim_MoveAndSpin.
 ; The pointer table entry is |0CF273| dw Dramaghanim_WaitForCue.
 Dramaghanim_WaitForCue:
 |0CF27E| LDA.b $34
@@ -14555,6 +14778,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $25 is below $80, calls Attract_DoTextInDungeonScene; if $64 is then nonzero, draws with character-step index 8 and does not decrement $2B. Otherwise sets the step index to 0. On .continue, if $2B is not $6E, decrements $2B and draws. If $2B is $6E and $25 is below $1F and even, decrements $13. Then decrements $25; if $25 becomes zero, jumps to Dramaghanim_AdvanceStory. Otherwise, when $25 is below $C0, raises the step index at the $B8, $B0, and $A0 thresholds, then draws AttractAgahnimOAM, decrementing $30 on an odd $1A, and RTL. The soldier tables and vectors after the RTL are the pool of AttractDramatize_AgahnimAltar.
 ; The pointer table entry is |0CF275| dw Dramaghanim_MoveAndSpin.
 Dramaghanim_MoveAndSpin:
 |0CF2CC| LDA.b $25
@@ -14695,6 +14919,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Following pointer tables. If $5D is nonzero, jumps to Dramaghanim_AdvanceStory. Otherwise calls HandleScreenFlash, fades in when $5F is zero, increments $50 until $FF, maybe queues SFX $2B, JSR through the $60 vector, draws six puppet soldiers, moves $30 toward $60 only when $50 is at least $A0, $30 is not $60, and the $32 countdown reaches zero, draws the maiden and shadow only when $52 is zero, draws Agahnim, and RTL. The pointer tables after the RTL are this routine's pools.
 ; The pointer table entry is |0CF07B| dw AttractDramatize_AgahnimAltar.
 AttractDramatize_AgahnimAltar:
 |0CF372| LDA.b $5D
@@ -14967,6 +15192,7 @@ AttractDramatize_AgahnimAltar:
 
 ;===================================================================================================
 
+; Code. If $61 is zero, RTS. Otherwise increments $60 and RTS.
 ; The pointer table entry is |0CF368| dw Dramagahnim_RaiseTheRoof.
 Dramagahnim_RaiseTheRoof:
 |0CF4CA| LDA.b $61
@@ -14979,6 +15205,7 @@ Dramagahnim_RaiseTheRoof:
 
 ;===================================================================================================
 
+; Data. Two words naming DramagahnimSpellOAM.char_step0 and char_step1. The cited loads read DramagahnimSpellCharPointer,X.
 ; The source line is |0CF4F8| LDA.l DramagahnimSpellCharPointer,X.
 ; The source line is |0CF591| LDA.w DramagahnimSpellCharPointer,X.
 DramagahnimSpellCharPointer:
@@ -14987,6 +15214,7 @@ DramagahnimSpellCharPointer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Two words naming DramagahnimSpellOAM.prop_step0 and prop_step1. The cited loads read DramagahnimSpellPropPointer,X. The eight bytes after those words are the .oam_count pool of Dramagahnim_ReadySpell.
 ; The source line is |0CF4FE| LDA.l DramagahnimSpellPropPointer,X.
 ; The source line is |0CF59A| LDA.w DramagahnimSpellPropPointer,X.
 DramagahnimSpellPropPointer:
@@ -15011,6 +15239,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Selects the spell character and property pointers from bit 1 of $1A shifted right once, draws the .oam_count entry indexed by $51 shifted right once AND 7, and if $51 is zero and $63 is $70 queues SFX $27. If $51 equals $0F, increments $60 and RTS. If $51 equals $06, stores $90 in $0FF9 and queues SFX $2B. Then if $63 is nonzero, decrements $63 and RTS; otherwise increments $51 and RTS. The .oam_count and .index_offset tables after the RTS belong to Dramagahnim_CastSpell. The .oam_count table this routine indexes sits before this label.
 ; The pointer table entry is |0CF36A| dw Dramagahnim_ReadySpell.
 Dramagahnim_ReadySpell:
 |0CF4E1| LDA.b $1A
@@ -15136,6 +15365,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Adds the .index_offset word selected by $51 shifted right once AND 7 to the spell size, offset, character, and property pointers, draws the matching .oam_count objects, and restores the data bank. If $51 is nonzero, decrements $51 and RTS. If $51 is zero, decrements $62; if $62 becomes zero, branches to Dramagahnim_ReadySpell.advance; otherwise RTS. The telebubble tables after the RTS are the pool of Dramagahnim_RealizeWhatJustHappened.
 ; The pointer table entry is |0CF36C| dw Dramagahnim_CastSpell.
 Dramagahnim_CastSpell:
 |0CF562| PHB
@@ -15253,6 +15483,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $51 equals 6, increments $52 and queues SFX $33, leaving A as $33. Then if A equals $40, stores $E0 in $51 and increments $60, leaving A as $E0. If A is below $0F, draws a telebubble using the step selected by A shifted right twice AND 2. Increments $51 and RTS.
 ; The pointer table entry is |0CF36E| dw Dramagahnim_RealizeWhatJustHappened.
 Dramagahnim_RealizeWhatJustHappened:
 |0CF5D8| LDA.b $51
@@ -15325,6 +15556,7 @@ Dramagahnim_RealizeWhatJustHappened:
 
 ;===================================================================================================
 
+; Code. Calls Attract_DoTextInDungeonScene. If $64 is nonzero, RTS. If $51 is below $1F and even, decrements $13. On the $64-zero path, decrements $51; if $51 becomes zero, increments $5D. RTS.
 ; The pointer table entry is |0CF370| dw Dramagahnim_IdleGuiltily.
 Dramagahnim_IdleGuiltily:
 |0CF631| JSR Attract_DoTextInDungeonScene
@@ -15352,6 +15584,7 @@ Dramagahnim_IdleGuiltily:
 
 ;===================================================================================================
 
+; Code. Decrements $13. If $13 is still nonzero, RTL. Otherwise force-blanks, restores BG sizes, calls Attract_SetUpConclusionHDMA, clears zoom and scroll, calls DecompressFontGFX, and jumps to FadeMusicAndResetSRAMMirror. The stripe pointers and sizes after the RTL are the pool of Attract_BuildNextImageTilemap.
 ; The pointer table entry is |0CED58| dw Attract_SkipToFileSelect.
 Attract_SkipToFileSelect:
 |0CF64B| DEC.b $13
@@ -15408,6 +15641,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Uses $26 to load a size word and a stripe pointer, copies words from that pointer into $1002,Y for Y from the size down to 0, stores $01 in $14, and RTS.
 ; The source line is |0CF093| JSR Attract_BuildNextImageTilemap.
 ; The source line is |0CF69D| LDX.b #^Attract_BuildNextImageTilemap.
 Attract_BuildNextImageTilemap:
@@ -15445,6 +15679,7 @@ Attract_BuildNextImageTilemap:
 
 ;===================================================================================================
 
+; Code. Copies $E8 and $E9 to $20 and $21, clears the joypad bytes, calls RenderText, decrements $64 if it is nonzero, and RTS.
 ; The source line is |0CF13A| JSR Attract_DoTextInDungeonScene.
 ; The source line is |0CF2D2| JSR Attract_DoTextInDungeonScene.
 ; The source line is |0CF631| JSR Attract_DoTextInDungeonScene.
@@ -15471,6 +15706,7 @@ Attract_DoTextInDungeonScene:
 
 ;===================================================================================================
 
+; Code. Multiplies $0637 by each word of WorldMapHDMA_ZoomedOut_Part1 for X from $01BE down to 0 and stores the high product word at $1B00,X, then RTS.
 ; The source line is |0CEEA0| JSR Attract_ControlMapZoom.
 ; The source line is |0CF0EB| JSR Attract_ControlMapZoom.
 Attract_ControlMapZoom:
@@ -15517,6 +15753,7 @@ Attract_ControlMapZoom:
 
 ;===================================================================================================
 
+; Data. Sixteen tilemap words. Attract_BuildBackgrounds loads the address of this table and copies words from it into $1006,X.
 ; The source line is |0CF74D| LDA.w #AttractBG1Tiles.
 AttractBG1Tiles:
 |0CF709| dw $01A0, $09A6, $89A5, $01A0
@@ -15526,6 +15763,7 @@ AttractBG1Tiles:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Four tilemap words. Attract_BuildBackgrounds loads the address of this table and copies words from it into $1006,X.
 ; The source line is |0CF786| LDA.w #AttractBG2Tiles.
 ; The source line is |0CF7AE| ADC.w #AttractBG2Tiles.
 AttractBG2Tiles:
@@ -15533,6 +15771,7 @@ AttractBG2Tiles:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets $94, $1C, BG1SC, and BG2SC, fills $1006 from AttractBG1Tiles in 4-word groups and advances the tile pointer by 8 after each $40-byte block until X reaches $0100, stores $1000 in $30, calls Attract_TriggerBGDMA, fills $1006 from AttractBG2Tiles in 2-word groups, stores $0000 in $30, calls Attract_TriggerBGDMA again, and RTS.
 ; The source line is |0CEDAD| JSR Attract_BuildBackgrounds.
 Attract_BuildBackgrounds:
 |0CF731| LDA.b #$09
@@ -15659,6 +15898,7 @@ Attract_BuildBackgrounds:
 
 ;===================================================================================================
 
+; Code. Sets X to 7 and writes the incoming $30 to VMADDR once. Then, while X is nonnegative, sets VMAIN to $80 and DMAs $0100 bytes from $001006 to VMDATA, decrements X, and RTS.
 ; The source line is |0CF77E| JSR Attract_TriggerBGDMA.
 ; The source line is |0CF7BD| JSR Attract_TriggerBGDMA.
 Attract_TriggerBGDMA:
@@ -15695,6 +15935,7 @@ Attract_TriggerBGDMA:
 
 ;===================================================================================================
 
+; Data. Size, offset, character, and property bytes under .king_* and .mantle_* locals. The cited pointer-table entries name those locals.
 ; The pointer table entries are |0CF105| dw AttractOAMData.king_size, |0CF107| dw AttractOAMData.mantle_size, |0CF109| dw AttractOAMData.king_offset_x, |0CF10B| dw AttractOAMData.mantle_offset_x, |0CF10D| dw AttractOAMData.king_offset_y, |0CF10F| dw AttractOAMData.mantle_offset_y, |0CF111| dw AttractOAMData.king_char, |0CF113| dw AttractOAMData.mantle_char, |0CF115| dw AttractOAMData.king_prop, and |0CF117| dw AttractOAMData.mantle_prop.
 AttractOAMData:
 
@@ -15732,6 +15973,7 @@ AttractOAMData:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Size, offset, character-step, and property-step bytes. The cited pointer-table entries name the character and property steps.
 ; The pointer table entries are |0CF2B8| dw AttractAgahnimOAM.char_step0, |0CF2BA| dw AttractAgahnimOAM.char_step1, |0CF2BC| dw AttractAgahnimOAM.char_step2, |0CF2BE| dw AttractAgahnimOAM.char_step3, |0CF2C0| dw AttractAgahnimOAM.char_step4, |0CF2C2| dw AttractAgahnimOAM.prop_step0, |0CF2C4| dw AttractAgahnimOAM.prop_step1, |0CF2C6| dw AttractAgahnimOAM.prop_step2, |0CF2C8| dw AttractAgahnimOAM.prop_step0, |0CF2CA| dw AttractAgahnimOAM.prop_step0, |0CF4BA| dw AttractAgahnimOAM.char_step3, |0CF4BC| dw AttractAgahnimOAM.char_step5, |0CF4BE| dw AttractAgahnimOAM.char_step3, |0CF4C0| dw AttractAgahnimOAM.char_step6, |0CF4C2| dw AttractAgahnimOAM.char_step3, |0CF4C4| dw AttractAgahnimOAM.char_step5, |0CF4C6| dw AttractAgahnimOAM.char_step3, and |0CF4C8| dw AttractAgahnimOAM.char_step4.
 AttractAgahnimOAM:
 
@@ -15780,6 +16022,7 @@ AttractAgahnimOAM:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Size, offset, character, and property bytes. AttractDramatize_AgahnimAltar loads the addresses of these locals.
 ; The pointer table entries are |0CF4B6| dw AttractAltarMaidenOAM.char_step0 and |0CF4B8| dw AttractAltarMaidenOAM.char_step1.
 AttractAltarMaidenOAM:
 
@@ -15803,6 +16046,7 @@ AttractAltarMaidenOAM:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Size, offset, character, and property bytes, including several offset_x steps. AttractDramatize_AgahnimAltar loads the addresses of these locals.
 ; The pointer table entries are |0CF49E| dw AttractAltarMaidenShadowOAM.offset_x_step0, |0CF4A0| dw AttractAltarMaidenShadowOAM.offset_x_step0, |0CF4A2| dw AttractAltarMaidenShadowOAM.offset_x_step1, |0CF4A4| dw AttractAltarMaidenShadowOAM.offset_x_step1, |0CF4A6| dw AttractAltarMaidenShadowOAM.offset_x_step2, |0CF4A8| dw AttractAltarMaidenShadowOAM.offset_x_step2, |0CF4AA| dw AttractAltarMaidenShadowOAM.offset_x_step3, and |0CF4AC| dw AttractAltarMaidenShadowOAM.offset_x_step4.
 AttractAltarMaidenShadowOAM:
 
@@ -15839,6 +16083,7 @@ AttractAltarMaidenShadowOAM:
 
 ;===================================================================================================
 
+; Data. Size, offset, character-step, and property-step bytes. Dramagahnim_ReadySpell and Dramagahnim_CastSpell load the addresses of these locals, and DramagahnimSpellCharPointer and DramagahnimSpellPropPointer name the step tables.
 ; The pointer table entries are |0CF4D1| dw DramagahnimSpellOAM.char_step0, |0CF4D3| dw DramagahnimSpellOAM.char_step1, |0CF4D5| dw DramagahnimSpellOAM.prop_step0, and |0CF4D7| dw DramagahnimSpellOAM.prop_step1.
 DramagahnimSpellOAM:
 
@@ -15890,6 +16135,7 @@ DramagahnimSpellOAM:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Size, offset, character, and property bytes for two steps. Dramagahnim_RealizeWhatJustHappened loads the addresses of these locals through its pointer pool.
 ; The pointer table entries are |0CF5C4| dw AttractTelebubbleOAM.step0_offset_x, |0CF5C6| dw AttractTelebubbleOAM.step1_offset_x, |0CF5C8| dw AttractTelebubbleOAM.step0_offset_y, |0CF5CA| dw AttractTelebubbleOAM.step1_offset_y, |0CF5CC| dw AttractTelebubbleOAM.step0_char, |0CF5CE| dw AttractTelebubbleOAM.step1_char, |0CF5D0| dw AttractTelebubbleOAM.step0_prop, and |0CF5D2| dw AttractTelebubbleOAM.step1_prop.
 AttractTelebubbleOAM:
 
@@ -15924,6 +16170,7 @@ AttractTelebubbleOAM:
 
 ;===================================================================================================
 
+; Code. While Y is nonnegative, writes the size from ($2D),Y to $0A60 of the current $2A slot, writes X and Y from ($02),Y plus $28 and ($04),Y plus $29 into $0900, writes the tile and property from ($06),Y and ($08),Y, increments $2A, decrements Y, and RTS. The four bytes after the RTS are the .head_char, .body_char, .head_prop, and .body_prop pool of Attract_DrawZelda.
 ; The source line is |0CF1AA| JSR Attract_DrawPreloadedSprite.
 ; The source line is |0CF2B4| JSR Attract_DrawPreloadedSprite.
 ; The source line is |0CF34C| JSR Attract_DrawPreloadedSprite.
@@ -15994,6 +16241,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Writes two OAM objects. Both objects use X $60. The head Y is the byte at $28. The body Y is the byte at $28 plus $0A. Uses .head_char, .body_char, .head_prop, and .body_prop, increments $2A twice, and RTS. The bytes after the RTS are the pool of Attract_DrawKidnappedMaiden.
 ; The source line is |0CF1DA| JSR Attract_DrawZelda.
 Attract_DrawZelda:
 |0CF933| LDX.b $2A
@@ -16060,6 +16308,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Writes two OAM objects at $28/$29, choosing body character and Y offsets from bit 0 of $32 shifted right three times, sets size from $40, increments $2A twice, and RTS.
 ; The source line is |0CF205| JSR Attract_DrawKidnappedMaiden.
 Attract_DrawKidnappedMaiden:
 |0CF97B| PHB
@@ -16129,6 +16378,7 @@ Attract_DrawKidnappedMaiden:
 
 ;===================================================================================================
 
+; Data. Two HDMA tables, .table_a and .table_b, and a .settings record whose first bytes are $01 and WH0 and whose pointer is .table_a. Attract_SetUpWindowingHDMA copies .settings and then points DMA7 at .table_b.
 ; The source line is |0CF9F0| LDA.l Attract_WindowingHDMA.settings,X.
 ; The source line is |0CF9FF| LDA.w #Attract_WindowingHDMA.table_b.
 Attract_WindowingHDMA:
@@ -16155,6 +16405,7 @@ Attract_WindowingHDMA:
 
 ;===================================================================================================
 
+; Code. Copies five bytes of Attract_WindowingHDMA.settings to DMA6MODE,X and DMA7MODE,X, then stores Attract_WindowingHDMA.table_b in DMA7ADDRL and WH2 in DMA7PORT, and RTS.
 ; The source line is |0CEDCD| JSR Attract_SetUpWindowingHDMA.
 Attract_SetUpWindowingHDMA:
 |0CF9EE| LDX.b #$04
@@ -16182,6 +16433,7 @@ Attract_SetUpWindowingHDMA:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C2CA, 42 bytes, fixed horizontal. Attract_BuildNextImageTilemap copies this block when $26 selects it.
 ; The pointer table entry is |0CF67D| dw AttractImage0Stripes.
 AttractImage0Stripes:
 |0CFA0D| dw $6561, $2840 ; VRAM $C2CA | 42 bytes | Fixed horizontal
@@ -16212,6 +16464,7 @@ AttractImage0Stripes:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C2CA, 42 bytes, fixed horizontal.
 ; The pointer table entry is |0CF67F| dw AttractImage1Stripes.
 AttractImage1Stripes:
 |0CFAAA| dw $6561, $2840 ; VRAM $C2CA | 42 bytes | Fixed horizontal
@@ -16251,6 +16504,7 @@ AttractImage1Stripes:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C2CA, 42 bytes, fixed horizontal.
 ; The pointer table entry is |0CF681| dw AttractImage2Stripes.
 AttractImage2Stripes:
 |0CFB97| dw $6561, $2840 ; VRAM $C2CA | 42 bytes | Fixed horizontal
@@ -16288,6 +16542,7 @@ AttractImage2Stripes:
 
 ;===================================================================================================
 
+; Data. Stripe records ending in $FF. The first header comments give VRAM $C2CA, 42 bytes, horizontal. The FREE ROM comments after the terminator belong to the following unlabeled gap, not to this stripe block.
 ; The pointer table entry is |0CF683| dw AttractImage3Stripes.
 AttractImage3Stripes:
 |0CFC5E| dw $6561, $2900 ; VRAM $C2CA | 42 bytes | Horizontal
@@ -16348,6 +16603,7 @@ NULL_0CFD67:
 
 ;===================================================================================================
 
+; Data. Forty-one four-byte records. The cited loads read bytes +0 through +3 and store them in $0AB6, $0AAC, $0AAD, and $0AAE. A second cited pair reads only +2 and +3 and stores those bytes in $0AAD and $0AAE.
 ; The source line is |01B625| LDA.l UnderworldPaletteSets+0,X.
 ; The source line is |01B62C| LDA.l UnderworldPaletteSets+1,X.
 ; The source line is |01B633| LDA.l UnderworldPaletteSets+2,X.
@@ -16399,6 +16655,7 @@ UnderworldPaletteSets:
 
 ;===================================================================================================
 
+; Data. Thirty-one four-byte records. OverworldPalettesLoader reads bytes +0, +1, and +2; a negative byte skips the matching store to $0AB4, $0AB5, or $0AB8.
 ; The source line is |0CFF1E| LDA.l OverworldPaletteSet+0,X.
 ; The source line is |0CFF27| LDA.l OverworldPaletteSet+1,X.
 ; The source line is |0CFF30| LDA.l OverworldPaletteSet+2,X.
@@ -16437,6 +16694,7 @@ OverworldPaletteSet:
 
 ;===================================================================================================
 
+; Data. Twenty two-byte records. OverworldPalettesLoader reads both bytes; a negative byte skips the matching store to $0AAD or $0AAE.
 ; The source line is |0CFF3D| LDA.l OverworldSpritesPaletteSet+0,X.
 ; The source line is |0CFF46| LDA.l OverworldSpritesPaletteSet+1,X.
 OverworldSpritesPaletteSet:
@@ -16463,6 +16721,7 @@ OverworldSpritesPaletteSet:
 
 ;===================================================================================================
 
+; Code. Indexes OverworldPaletteSet by A times 4, stores each nonnegative byte in $0AB4, $0AB5, or $0AB8, indexes OverworldSpritesPaletteSet by $00 times 2, stores each nonnegative byte in $0AAD or $0AAE, calls the three overworld BG palette loads and the two sprite aux palette loads, and RTL.
 ; The source line is |0283A3| JSL OverworldPalettesLoader.
 ; The source line is |028568| JSL OverworldPalettesLoader.
 ; The source line is |0285E1| JSL OverworldPalettesLoader.
@@ -16526,6 +16785,7 @@ OverworldPalettesLoader:
 
 ;===================================================================================================
 
+; Code. Sets 16-bit A, loads $0000, and continues into the following label. This body has no RTL.
 ; The source line is |02C2CA| JSL SetBGandFixedColorBlack.
 ; The source line is |02C35F| JSL SetBGandFixedColorBlack.
 ; The source line is |02C397| JSL SetBGandFixedColorBlack.
@@ -16536,6 +16796,7 @@ SetBGandFixedColorBlack:
 
 ;===================================================================================================
 
+; Code. Stores A in $7EC500 and $7EC540, then continues into the following label. This body has no RTL.
 ; The source line is |0CFFC1| BRA SetBGColorMainBuffer.
 SetBGColorMainBuffer:
 |0CFF69| STA.l $7EC500 ; bg color
@@ -16543,6 +16804,7 @@ SetBGColorMainBuffer:
 
 ;===================================================================================================
 
+; Code. Stores A in $7EC300 and $7EC340, sets 8-bit A and X, and continues into the following label. This body has no RTL.
 ; The source line is |0CFFF3| JMP.w SetBGColorCacheOnly.
 SetBGColorCacheOnly:
 |0CFF71| STA.l $7EC300
@@ -16552,6 +16814,7 @@ SetBGColorCacheOnly:
 
 ;===================================================================================================
 
+; Code. Stores $20 in $9C, $40 in $9D, and $80 in $9E, then RTL. The trailing comment on the first load names fixed color #000000.
 ; The source line is |0CC2C8| JSL FixedColorBlack.
 FixedColorBlack:
 |0CFF7B| LDA.b #$20 ; Fixed color RGB: #000000
@@ -16575,6 +16838,7 @@ UNREACHABLE_0CFF88:
 
 ;===================================================================================================
 
+; Code. Starts with color $2669. If $8A is at least $0080 and $A0 equals $0183, $0182, or $0180, the color becomes $19C6; any other $A0 on that path keeps $2669. If $8A is below $0080, the color stays $2669 unless $8A AND $0040 is nonzero, in which case the color becomes $2A32. Then branches to SetBGColorMainBuffer.
 ; The source line is |0283A7| JSL SetOverworldBackgroundColor.
 ; The source line is |02858E| JSL SetOverworldBackgroundColor.
 ; The source line is |02B41A| JSL SetOverworldBackgroundColor.
@@ -16619,6 +16883,7 @@ SetOverworldBackgroundColor:
 
 ;===================================================================================================
 
+; Code. Starts with color $2669. If $8A is at least $0080 and $A0 equals $0183, $0182, or $0180, the color becomes $19C6; any other $A0 on that path keeps $2669. If $8A is below $0080, the color stays $2669 unless $8A AND $0040 is nonzero, in which case the color becomes $2A32. Then jumps to SetBGColorCacheOnly. The FREE ROM comments after the jump belong to the following unlabeled gap.
 ; The source line is |02B2E3| JSL SetOverworldBackgroundColorCacheOnly.
 ; The source line is |02E71B| JSL SetOverworldBackgroundColorCacheOnly.
 ; The source line is |02E817| JSL SetOverworldBackgroundColorCacheOnly.

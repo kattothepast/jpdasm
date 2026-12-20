@@ -319,6 +319,7 @@ LinkPoseData:
 
 ;===================================================================================================
 
+; Data. Fourteen bytes: $00, $00, $00, $40, $40, $48, $C0, then $48, $C0, $48, $C0, $48, $C0, $40. The cited loads use LinkAuxOAMFlip-1,Y after LSR of the aux animation byte, then shift the loaded byte left four times when bit 0 of that aux byte is set, and keep bits $C000.
 ; The source line is |0DA514| LDA.w LinkAuxOAMFlip-1,Y.
 ; The source line is |0DA5A1| LDA.w LinkAuxOAMFlip-1,Y.
 LinkAuxOAMFlip:
@@ -2327,6 +2328,7 @@ LinkAnimationShieldX:
 
 ;===================================================================================================
 
+; Data. Twelve bytes: 16, 16, 17, 17, then four 16s, then four 18s. One cited path adds the byte to the shadow Y coordinate and ORs $FF00 when the byte is at least $80. Other cited adds use the byte without that sign extend.
 ; The source line is |0DA8BB| LDA.w LinkShadowOffsetY,Y.
 ; The source line is |0DA8D7| ADC.w LinkShadowOffsetY,Y.
 ; The source line is |0DAF02| ADC.w LinkShadowOffsetY,Y.
@@ -2337,6 +2339,7 @@ LinkShadowOffsetY:
 
 ;===================================================================================================
 
+; Data. Twelve bytes: 0, 0, -1, 1, then eight zeros. The cited load adds the byte to $00.
 ; The source line is |0DA8DF| ADC.w LinkShadowOffsetX,Y.
 ; The source line is |0DAF0A| ADC.w LinkShadowOffsetX,Y.
 LinkShadowOffsetX:
@@ -3178,6 +3181,7 @@ LinkAnimationDataOffsets:
 
 ;===================================================================================================
 
+; Data. Four words, with body comments up, down, left, right: $0000, $0050, $00A0, $00F0. The cited load indexes the table by $2F and stores the word in $04.
 ; The source line is |079E80| LDA.l LinkAnimationDirectionToTableOffset,X.
 ; The source line is |0DA459| LDA.w LinkAnimationDirectionToTableOffset,X.
 LinkAnimationDirectionToTableOffset:
@@ -3228,6 +3232,7 @@ LinkAnimationAuxOffsets:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Four words, with body comments up, down, left, right: $0000, $000E, $001C, $002A. The cited load indexes the table by $2F and stores the word in $74.
 ; The source line is |0DA454| LDA.w LinkAnimationAuxDirectionToTableOffset,X.
 LinkAnimationAuxDirectionToTableOffset:
 |0DA070| dw $0000 ; up
@@ -3237,6 +3242,7 @@ LinkAnimationAuxDirectionToTableOffset:
 
 ;===================================================================================================
 
+; Data. Twelve bytes: $00, $08, $00, $08, $08, $0C, $14, $08, $08, $00, $00, $00. The matching pointer table names this address. The cited consumer loads the pointer with X=$72, then indexes the chosen table by $04, masks $00FF, and adds $0352.
 ; The pointer table entry is |0DA108| dw Aux1OAMBufferOffsets_SetA.
 Aux1OAMBufferOffsets_SetA:
 |0DA078| db $00, $08, $00, $08
@@ -3252,6 +3258,7 @@ Aux2OAMBufferOffsets_SetA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Twelve bytes: $08, $10, $10, $18, $10, $00, $00, $10, $18, $10, $18, $10. The matching pointer table names this address. The cited consumer loads the pointer with X=$72, then indexes the chosen table by $04, masks $00FF, and adds $0352.
 ; The pointer table entry is |0DA110| dw WeaponOAMBufferOffsets_SetA.
 WeaponOAMBufferOffsets_SetA:
 |0DA090| db $08, $10, $10, $18
@@ -3267,6 +3274,7 @@ ElfOAMBufferOffsets_SetA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Twelve bytes: $1C, $00, $1C, $00, $18, $1C, $0C, $1C, $24, $1C, $08, $08. The matching pointer table names this address. The cited consumer loads the pointer with X=$72, then indexes the chosen table by $04, masks $00FF, and adds $0352.
 ; The pointer table entry is |0DA118| dw ShieldOAMBufferOffsets_SetA.
 ShieldOAMBufferOffsets_SetA:
 |0DA0A8| db $1C, $00, $1C, $00
@@ -3282,6 +3290,7 @@ ShadowOAMBufferOffsets_SetA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Twelve bytes: $14, $1C, $08, $10, $10, $14, $1C, $10, $08, $08, $08, $14. The matching pointer table names this address. The cited consumer loads the pointer with X=$72, then indexes the chosen table by $04, masks $00FF, and adds $0352.
 ; The pointer table entry is |0DA10A| dw Aux1OAMBufferOffsets_SetB.
 Aux1OAMBufferOffsets_SetB:
 |0DA0C0| db $14, $1C, $08, $10
@@ -3297,6 +3306,7 @@ Aux2OAMBufferOffsets_SetB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Twelve bytes: $00, $00, $18, $20, $18, $00, $00, $18, $18, $18, $20, $00. The matching pointer table names this address. The cited consumer loads the pointer with X=$72, then indexes the chosen table by $04, masks $00FF, and adds $0352.
 ; The pointer table entry is |0DA112| dw WeaponOAMBufferOffsets_SetB.
 WeaponOAMBufferOffsets_SetB:
 |0DA0D8| db $00, $00, $18, $20
@@ -3312,6 +3322,7 @@ ElfOAMBufferOffsets_SetB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Twelve bytes: $24, $14, $24, $08, $20, $24, $14, $24, $24, $24, $10, $1C. The matching pointer table names this address. The cited consumer loads the pointer with X=$72, then indexes the chosen table by $04, masks $00FF, and adds $0352.
 ; The pointer table entry is |0DA11A| dw ShieldOAMBufferOffsets_SetB.
 ShieldOAMBufferOffsets_SetB:
 |0DA0F0| db $24, $14, $24, $08
@@ -3327,6 +3338,7 @@ ShadowOAMBufferOffsets_SetB:
 
 ;===================================================================================================
 
+; Data. Two words, the addresses of Aux1OAMBufferOffsets_SetA and Aux1OAMBufferOffsets_SetB. The cited load uses X=$72 and stores the word for a later indexed byte load.
 ; The source line is |0DA4CA| LDA.w Aux1OAMBufferOffsetPointers,X.
 Aux1OAMBufferOffsetPointers:
 |0DA108| dw Aux1OAMBufferOffsets_SetA
@@ -3334,6 +3346,7 @@ Aux1OAMBufferOffsetPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Two words, the addresses of Aux2OAMBufferOffsets_SetA and Aux2OAMBufferOffsets_SetB. The cited load uses X=$72 and stores the word for a later indexed byte load.
 ; The source line is |0DA557| LDA.w Aux2OAMBufferOffsetPointers,X.
 Aux2OAMBufferOffsetPointers:
 |0DA10C| dw Aux2OAMBufferOffsets_SetA
@@ -3341,6 +3354,7 @@ Aux2OAMBufferOffsetPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Two words, the addresses of WeaponOAMBufferOffsets_SetA and WeaponOAMBufferOffsets_SetB. The cited load uses X=$72 and stores the word for a later indexed byte load.
 ; The source line is |0DA6C4| LDA.w WeaponOAMBufferOffsetPointers,X.
 ; The source line is |0DADD3| LDA.w WeaponOAMBufferOffsetPointers,X.
 WeaponOAMBufferOffsetPointers:
@@ -3349,6 +3363,7 @@ WeaponOAMBufferOffsetPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Two words, the addresses of ElfOAMBufferOffsets_SetA and ElfOAMBufferOffsets_SetB. The cited load uses X=$72 and stores the word for a later indexed byte load.
 ; The source line is |0DA94F| LDA.w ElfOAMBufferOffsetPointers,X.
 ElfOAMBufferOffsetPointers:
 |0DA114| dw ElfOAMBufferOffsets_SetA
@@ -3356,6 +3371,7 @@ ElfOAMBufferOffsetPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Two words, the addresses of ShieldOAMBufferOffsets_SetA and ShieldOAMBufferOffsets_SetB. The cited load uses X=$72 and stores the word for a later indexed byte load.
 ; The source line is |0DA7EC| LDA.w ShieldOAMBufferOffsetPointers,X.
 ShieldOAMBufferOffsetPointers:
 |0DA118| dw ShieldOAMBufferOffsets_SetA
@@ -3363,6 +3379,7 @@ ShieldOAMBufferOffsetPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Two words, the addresses of ShadowOAMBufferOffsets_SetA and ShadowOAMBufferOffsets_SetB. The cited loads use X=$72 and store the word for a later indexed byte load.
 ; The source line is |0DA8E8| LDA.w ShadowOAMBufferOffsetPointers,X.
 ; The source line is |0DAA95| LDA.w ShadowOAMBufferOffsetPointers,X.
 ; The source line is |0DAE79| LDA.w ShadowOAMBufferOffsetPointers,X.
@@ -3390,6 +3407,7 @@ LinkObjectPriority:
 
 ;===================================================================================================
 
+; Data. Three bytes with body comments fire rod, ice rod, ice rod: $02, $04, $04. The cited load runs when $0301 AND $05 is nonzero, uses Y=$0307 minus 1, and stores the byte in $0F.
 ; The source line is |0DA69E| LDA.w RodOAMPalette,Y.
 RodOAMPalette:
 |0DA12E| db $02 ; fire rod
@@ -3398,6 +3416,7 @@ RodOAMPalette:
 
 ;===================================================================================================
 
+; Data. Nine bytes: $00, $01, $02 repeating. One cited load indexes the table by $2E and stores the byte in $02. A second cited path replaces X with the loaded byte only when $0354 equals $19.
 ; The source line is |0DA270| LDA.w ClimbingStairsPose,X.
 ; The source line is |0DAFB1| LDA.w ClimbingStairsPose,X.
 ClimbingStairsPose:
@@ -3406,6 +3425,7 @@ ClimbingStairsPose:
 
 ;===================================================================================================
 
+; Data. Eight bytes with body comments rod, hammer, unused, unused, bow, unused, powder, boomerang: $06, $06, $06, $06, $07, $07, $08, $09. The cited load runs only when $0301 is nonzero, after FindMostSignificantBit.
 ; The source line is |0DA3D8| LDY.w ItemsAUseDrawIndex,X.
 ItemsAUseDrawIndex:
 |0DA13A| db $06 ; rod
@@ -3443,6 +3463,7 @@ WeirdGrabIndices:
 
 ;===================================================================================================
 
+; Data. Seven words with body comments falling, lifting item, fast swim, medallions, pull switch, grabbing, sword slash: $0004, $0010, $0012, $0015, $0017, $0018, $0027. The cited compares walk these words against $0354 and branch to DrawLinksWeapon when none match.
 ; The source line is |0DA495| CMP.w AnimationsWithAuxParts,X.
 AnimationsWithAuxParts:
 |0DA150| dw $0004 ; falling
@@ -3455,6 +3476,7 @@ AnimationsWithAuxParts:
 
 ;===================================================================================================
 
+; Data. Twenty-four words. The body comments mark the first and third groups up and down with 0, -2, -3 repeating, and the second and fourth groups as six zeros. The cited load adds the word to $20 and stores the sum back in $20.
 ; The source line is |0DA1C7| LDA.w StraightStairsYOffset,Y.
 StraightStairsYOffset:
 |0DA15E| dw  0, -2, -3,  0, -2, -3 ; up
@@ -4060,6 +4082,7 @@ DrawLink:
 
 ;===================================================================================================
 
+; Code. Stores Y in $0354. When Y is not 5, copies $64 and $65 to $035D and $035E. Indexes the direction offset tables by $2F, writes $0E00 to $0346, and a nonzero $0ABD clears $0346. Compares $0354 against AnimationsWithAuxParts and branches to DrawLinksWeapon when no word matches. On a match, a $FF LinkAnimationAux1 entry skips the first aux object; otherwise that object is written to OAM. A $FF LinkAnimationAux2 entry branches to DrawLinksWeapon; otherwise the second aux object is written. The body has no RTS or RTL. The last instruction is STA.w $0A20,X.
 ; The source line is |0DA220| BRL ContinueDrawingLink.
 ; The source line is |0DA231| BRL ContinueDrawingLink.
 ; The source line is |0DA246| BRL ContinueDrawingLink.
@@ -4370,7 +4393,7 @@ ContinueDrawingLink:
 ; The source line is |0DA49E| BRL DrawLinksWeapon.
 ; The source line is |0DA54E| BRL DrawLinksWeapon.
 DrawLinksWeapon:
-; I can't find any place this bit would be set
+; Checks Link state and weapon flags. Several of those tests branch to .skip_sword_vram, which jumps to DrawLinksShield and does not draw the weapon. On the continue path, the hammer hitbox is set from AttackHitboxY and AttackHitboxX only when $0300 equals 2 and $3D equals $0F; other weapons skip the hitbox when $0301 AND #$05 is nonzero. The continue path then draws the weapon OAM.
 |0DA5CE| LDA.w $0309
 |0DA5D1| AND.w #$0004
 |0DA5D4| BEQ .always_taken
@@ -4694,6 +4717,7 @@ DrawLinksWeapon:
 
 ;===================================================================================================
 
+; Code. A zero $7EF35A, a zero $7EF3C5, or a carry from SetEquipmentVRAMOffsets branches to DrawLinksShadow. Otherwise the routine builds the shield screen position from LinkAnimationShieldY and LinkAnimationShieldX, calls CalculateEquipmentOffsetX, and writes up to three shield OAM objects from ShieldDrawTiles, skipping a $FFFF tile. Palette $06 is used when $0347 is zero; otherwise $0A. The body has no RTS or RTL. The last instruction is SEP #$10.
 ; The source line is |0DA63A| BRL DrawLinksShield.
 DrawLinksShield:
 |0DA780| REP #$30
@@ -4868,6 +4892,7 @@ DrawLinksShield:
 
 ;===================================================================================================
 
+; Code. $4B equal to $0C branches to DrawLinksBody. Otherwise several state tests either draw a foot object or a falling shadow and then branch to DrawLinksBody, or continue to the shadow path. The shadow path adds LinkShadowOffsetY and LinkShadowOffsetX, and a nonzero high byte after the Y add also branches to DrawLinksBody. Otherwise two shadow OAM objects are written, with palette $06 when $0346 is zero. The body has no RTS or RTL. The last instruction is SEP #$30.
 ; The source line is |0DA799| BRL DrawLinksShadow.
 DrawLinksShadow:
 |0DA857| SEP #$30
@@ -5208,6 +5233,7 @@ DrawLinksBody:
 
 ;===================================================================================================
 
+; Code. When $6C is nonzero and the screen position is outside the visible band, or when $11 is zero, $031F is nonzero, and the decremented count is at least 4 and even, or when $4B equals $0C, or $55 is nonzero, does REP #$30, loads $0352, shifts that index twice, TAX, and writes $0101 across six OAM size words at $0A20,X through $0A2A,X. Unless $4B is $0C or the door flag remains set, also clears the shadow size word. When $11 is $12 or $13, restores $21 and $20 from the stack. Returns with RTL.
 ; The source line is |0DA979| BRL FinalizeLinkDraw.
 ; The source line is |0DA9EB| BEQ FinalizeLinkDraw.
 FinalizeLinkDraw:
@@ -5344,7 +5370,7 @@ FinalizeLinkDraw:
 |0DAAC2| RTL
 
 ;===================================================================================================
-; what it says
+; Shifts A left, counting down from 7, and returns when a shift sets the carry, with that bit index in X. If no bit is set, DEX / BPL .shift falls through with X equal to $FF and the routine returns.
 ;===================================================================================================
 ; The source line is |0DA391| JSR FindMostSignificantBit.
 ; The source line is |0DA3D5| JSR FindMostSignificantBit.
@@ -5446,6 +5472,7 @@ WeaponDrawIndex:
 
 ;===================================================================================================
 
+; Data. Ten bytes: $01, $04, $01, $04, $06, $02, $00, $05, $00, $05. The cited load runs on the rod path of SetWeaponVRAMOffsets when $0301 AND $05 is nonzero and the weapon index is at least $1D.
 ; The source line is |0DAB9F| LDY.w RodDrawIndexOffset,X.
 RodDrawIndexOffset:
 |0DAB18| db $01, $04, $01, $04, $06, $02, $00, $05
@@ -5453,6 +5480,7 @@ RodDrawIndexOffset:
 
 ;===================================================================================================
 
+; Data. Seventy-six bytes, each $00 or $02. The cited load uses the weapon animation index as X unless that index is $FF, and stores the byte in $0C.
 ; The source line is |0DAB80| LDA.w WeaponDrawSize,X.
 WeaponDrawSize:
 |0DAB22| db $00
@@ -5534,6 +5562,7 @@ WeaponDrawSize:
 
 ;===================================================================================================
 
+; Code. Loads LinkAnimationWeaponIndex,Y. Index $FF sets carry and returns. Otherwise stores WeaponDrawSize in $0C. An index below $1D writes the draw index into the low byte of $0107. An index of $1D or more writes $0109, and when $0301 AND $05 is nonzero also replaces the draw index from RodDrawIndexOffset after subtracting $1D. The success path clears carry. Both paths return with RTS. The pool after the RTS belongs to SetEquipmentVRAMOffsets.
 ; The source line is |0DA635| JSR SetWeaponVRAMOffsets.
 SetWeaponVRAMOffsets:
 |0DAB6E| REP #$30
@@ -5625,6 +5654,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Clears $0C and loads LinkAnimationShieldIndex,Y. Index $FF sets carry and returns. The pool .shield_id is loaded first. An index whose high bits $00F8 are zero writes $0108 and stores 2 in $0C. Otherwise the routine writes $0109, and when $0301 AND $05 is nonzero replaces the id from .rod_id after subtracting 8. If the low three bits of the stored $0109 word are nonzero, carry is cleared without the $0C store; if those bits are zero, $0C is set to 2. Success clears carry. Both return paths are RTS.
 ; The source line is |0DA794| JSR SetEquipmentVRAMOffsets.
 SetEquipmentVRAMOffsets:
 |0DABE6| REP #$30
@@ -5703,6 +5733,7 @@ SetEquipmentVRAMOffsets:
 
 ;===================================================================================================
 
+; Data. Thirty-six words in four groups .up, .down, .left, .right, each nine entries. Several entries are $FFFF. The bank_0D load indexes the table by Y and skips the draw when the word is $FFFF. The bank_07 load indexes the table by X and compares the low byte with $FF.
 ; The source line is |079EC1| LDA.l SwordSwingTipTile,X.
 ; The source line is |0DAD1A| LDA.w SwordSwingTipTile,Y.
 SwordSwingTipTile:
@@ -5752,6 +5783,7 @@ SwordSwingTipTile:
 
 ;===================================================================================================
 
+; Data. Thirty-six bytes in four groups .up, .down, .left, .right. One bank_0D load adds the byte to $01 and stores the sum in $0B. A later bank_0D load stores the byte in $44. The bank_07 load stores the byte in $44.
 ; The source line is |079ECC| LDA.l SwordSwingTipOffsetY,X.
 ; The source line is |0DAD40| LDA.w SwordSwingTipOffsetY,Y.
 ; The source line is |0DAD50| LDA.w SwordSwingTipOffsetY,Y.
@@ -5802,6 +5834,7 @@ SwordSwingTipOffsetY:
 
 ;===================================================================================================
 
+; Data. Thirty-six bytes in four groups .up, .down, .left, .right. One bank_0D load adds the byte to $00 and stores the sum in $0A. A later bank_0D load stores the byte in $45. The bank_07 load stores the byte in $45.
 ; The source line is |079ED2| LDA.l SwordSwingTipOffsetX,X.
 ; The source line is |0DAD48| LDA.w SwordSwingTipOffsetX,Y.
 ; The source line is |0DAD55| LDA.w SwordSwingTipOffsetX,Y.
@@ -5852,6 +5885,7 @@ SwordSwingTipOffsetX:
 
 ;===================================================================================================
 
+; Code. Saves $0A and Y. A nonzero $5D, sword byte $7EF359 of 0, $FF, or 1, a clear bit $80 of $3A, or $3C at least 9 branches to the restore path. Otherwise indexes SwordSwingTipTile from $2F and $3C. A $FFFF tile restores and returns. Otherwise writes the tile, applies palette $0600 when $0346 is zero, adds SwordSwingTipOffsetY and SwordSwingTipOffsetX, calls CalculateEquipmentOffsetX, and writes one OAM object. The restore path clears $0E, restores Y and $0A, and returns with RTS.
 ; The source line is |0DA6DD| JSR DrawSwordSwingTip.
 DrawSwordSwingTip:
 |0DACD5| LDA.b $0A
@@ -6500,6 +6534,7 @@ UNREACHABLE_0DAFA6:
 
 ;===================================================================================================
 
+; Code. Sign-extends A, adds $22, subtracts $E2, stores bit 0 of the high byte in $03FA, sets the 8-bit accumulator, and returns with RTS.
 ; The source line is |0DA7CB| JSR CalculateEquipmentOffsetX.
 ; The source line is |0DAD5A| JSR CalculateEquipmentOffsetX.
 CalculateEquipmentOffsetX:
@@ -8592,6 +8627,7 @@ SpriteData_Deflection:
 
 ;===================================================================================================
 
+; Code. Calls ResetSpriteProperties, then loads SpriteData_OAMHarm, SpriteData_Health, SpriteData_Hitbox, SpriteData_PrizePack, SpriteData_Deflection, SpriteData_Bump, and SpriteData_TileInteraction by $0E20,X into the sprite fields. $1B zero stores $040A in $0C9A,X; a nonzero $1B stores $048E. The body has no RTL. The last instructions restore the bank and Y.
 ; The source line is |0581AD| JSL LoadSpriteProperties.
 ; The source line is |068180| JSL LoadSpriteProperties.
 ; The source line is |06864D| JSL LoadSpriteProperties.
@@ -8650,6 +8686,7 @@ LoadSpriteProperties:
 
 ;===================================================================================================
 
+; Code. Loads SpriteData_OAMProp,Y for Y=$0E20,X into $0E60,X, stores the low nibble in $0F50,X, and returns with RTL.
 ; The source line is |058F86| JSL GetInitialSpritePalette.
 GetInitialSpritePalette:
 |0DB85C| PHY
@@ -8735,6 +8772,7 @@ ResetSpriteProperties:
 
 ;===================================================================================================
 
+; Data. Sixteen eight-byte records. Body comments name them 0x00 Boomerang through 0x0F Quake. The cited bank_06 load indexes the table by ($0CF2 shifted left 3) OR $02.
 ; The source line is |06EDC6| LDA.l DamageSubclassValue,X.
 DamageSubclassValue:
 |0DB8F1| db $00, $01, $20, $FF, $FC, $FB, $00, $00 ; 0x00 - Boomerang
@@ -9249,6 +9287,7 @@ GetRandomNumber:
 
 ;===================================================================================================
 
+; Code. Loads Y with $00 and branches to AllocateOAMInRegion. The body has no RTS or RTL.
 ; The source line is |0582FE| JSL AllocateOAMInRegionA.
 ; The source line is |068413| JSL AllocateOAMInRegionA.
 ; The source line is |06A73D| JSL AllocateOAMInRegionA.
@@ -9281,6 +9320,7 @@ AllocateOAMInRegionA:
 
 ;===================================================================================================
 
+; Code. Loads Y with $02 and branches to AllocateOAMInRegion. The body has no RTS or RTL.
 ; The source line is |058548| JSL AllocateOAMInRegionB.
 ; The source line is |058D2B| JSL AllocateOAMInRegionB.
 ; The source line is |059076| JSL AllocateOAMInRegionB.
@@ -9315,6 +9355,7 @@ AllocateOAMInRegionB:
 
 ;===================================================================================================
 
+; Code. Loads Y with $04 and branches to AllocateOAMInRegion. The body has no RTS or RTL.
 ; The source line is |03EB76| JSL AllocateOAMInRegionC.
 ; The source line is |058A96| JSL AllocateOAMInRegionC.
 ; The source line is |059080| JSL AllocateOAMInRegionC.
@@ -9339,6 +9380,7 @@ AllocateOAMInRegionC:
 
 ;===================================================================================================
 
+; Code. Loads Y with $06 and branches to AllocateOAMInRegion. The body has no RTS or RTL.
 ; The source line is |06840D| JSL AllocateOAMInRegionD.
 ; The source line is |08834E| JSL AllocateOAMInRegionD.
 ; The source line is |08846B| JSL AllocateOAMInRegionD.
@@ -9354,6 +9396,7 @@ AllocateOAMInRegionD:
 
 ;===================================================================================================
 
+; Code. Loads Y with $08 and branches to AllocateOAMInRegion. The body has no RTS or RTL.
 ; The source line is |088471| JSL AllocateOAMInRegionE.
 ; The source line is |08F927| JSL AllocateOAMInRegionE.
 AllocateOAMInRegionE:
@@ -9362,6 +9405,7 @@ AllocateOAMInRegionE:
 
 ;===================================================================================================
 
+; Code. Loads Y with $0A. The body has no branch and no return; the next label is AllocateOAMInRegion.
 ; The source line is |068407| JSL AllocateOAMInRegionF.
 ; The source line is |088354| JSL AllocateOAMInRegionF.
 ; The source line is |088FB2| JSL AllocateOAMInRegionF.
@@ -9372,6 +9416,7 @@ AllocateOAMInRegionF:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls .execute, restores the bank, and returns with RTL. .execute stores A as the byte count, reads the region cursor $0FE0,Y into $90, and if the cursor plus the count is below .region_end,Y, stores the advanced cursor. Otherwise it advances $0FEC,Y and takes a flicker slot from .flicker_slot. Both paths add $0800 to $90 and set $92 to ($90>>2)+$0A20. The six region ends and the flicker slots are in this body.
 ; The source line is |0DBA82| BRA AllocateOAMInRegion.
 ; The source line is |0DBA86| BRA AllocateOAMInRegion.
 ; The source line is |0DBA8A| BRA AllocateOAMInRegion.
@@ -9491,6 +9536,7 @@ AllocateOAMInRegion:
 
 ;===================================================================================================
 
+; Data. Three bytes with body comments none, left, right: $00, $80, $40. The cited load uses X after CalculateSFXPan chooses 0, 1, or 2.
 ; The source line is |0DBBC2| LDA.l SFXPanFlags,X.
 SFXPanFlags:
 |0DBB5B| db $00 ; none
@@ -9499,6 +9545,7 @@ SFXPanFlags:
 
 ;===================================================================================================
 
+; Code. Packs $0C18,X as the high byte and $0C04,X as the low byte, then branches to CalculateSFXPan. The body has no RTS or RTL.
 ; The source line is |088038| JSL CalculateAncillaSFXPan.
 ; The source line is |09834C| JSL CalculateAncillaSFXPan.
 ; The source line is |098357| JSL CalculateAncillaSFXPan.
@@ -9515,6 +9562,7 @@ CalculateAncillaSFXPan:
 
 ;===================================================================================================
 
+; Code. Packs $23 as the high byte and $22 as the low byte, then branches to CalculateSFXPan. The body has no RTS or RTL.
 ; The source line is |06814C| JSL CalculateLinkSFXPan.
 ; The source line is |06F6C6| JSL CalculateLinkSFXPan.
 ; The source line is |078039| JSL CalculateLinkSFXPan.
@@ -9551,6 +9599,7 @@ CalculateLinkSFXPan:
 
 ;===================================================================================================
 
+; Code. If $012D is already nonzero, restores Y and returns with RTL. Otherwise calls ApplySpriteSFXPanning and stores the result in $012D, then restores Y and returns with RTL.
 ; The source line is |05E501| JSL QueueSpriteSFX1WithPan.
 ; The source line is |05FB20| JSL QueueSpriteSFX1WithPan.
 ; The source line is |1DA3EF| JSL QueueSpriteSFX1WithPan.
@@ -9570,6 +9619,7 @@ QueueSpriteSFX1WithPan:
 
 ;===================================================================================================
 
+; Code. If $012E is already nonzero, restores Y and returns with RTL. Otherwise calls ApplySpriteSFXPanning and stores the result in $012E, then restores Y and returns with RTL.
 ; The source line is |058246| JSL QueueSpriteSFX2WithPan.
 ; The source line is |059720| JSL QueueSpriteSFX2WithPan.
 ; The source line is |059B42| JSL QueueSpriteSFX2WithPan.
@@ -9684,6 +9734,7 @@ QueueSpriteSFX2WithPan:
 
 ;===================================================================================================
 
+; Code. If $012F is already nonzero, restores Y and returns with RTL. Otherwise calls ApplySpriteSFXPanning and stores the result in $012F, then restores Y and returns with RTL.
 ; The source line is |0580FE| JSL QueueSpriteSFX3WithPan.
 ; The source line is |058FD3| JSL QueueSpriteSFX3WithPan.
 ; The source line is |059225| JSL QueueSpriteSFX3WithPan.
@@ -9788,6 +9839,7 @@ QueueSpriteSFX3WithPan:
 
 ;===================================================================================================
 
+; Code. Saves A in $0D, calls CalculateSpriteSFXPan, ORs the saved value, and returns with RTS.
 ; The source line is |0DBB74| JSR ApplySpriteSFXPanning.
 ; The source line is |0DBB82| JSR ApplySpriteSFXPanning.
 ; The source line is |0DBB90| JSR ApplySpriteSFXPanning.
@@ -9801,6 +9853,7 @@ ApplySpriteSFXPanning:
 
 ;===================================================================================================
 
+; Code. Loads $0D30,X as the high byte and $0D10,X as the low byte. The body has no branch and no return; the next label is CalculateSFXPan.
 ; The source line is |06E0FC| JSL CalculateSpriteSFXPan.
 ; The source line is |06EE9C| JSL CalculateSpriteSFXPan.
 ; The source line is |06F362| JSL CalculateSpriteSFXPan.
@@ -9816,6 +9869,7 @@ CalculateSpriteSFXPan:
 
 ;===================================================================================================
 
+; Code. Subtracts $E2 and $0050 from the packed X coordinate. Index X is 0 when the result is below $0050. Otherwise X is 1, and if the result is not negative X becomes 2. Loads SFXPanFlags,X and returns with RTL. The pool after the RTL belongs to CalculateArbitrarySFXPan.
 ; The source line is |0DBB65| BRA CalculateSFXPan.
 ; The source line is |0DBB6C| BRA CalculateSFXPan.
 CalculateSFXPan:
@@ -9863,6 +9917,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Subtracts $E2 from A, shifts A right five times, loads .bits,X, restores X, and returns with RTL. The eight pan bytes $80, $80, $80, $00, $00, $40, $40, $40 sit in the pool before this label.
 ; The source line is |01D1D8| JSL CalculateArbitrarySFXPan.
 ; The source line is |01F450| JSL CalculateArbitrarySFXPan.
 ; The source line is |09BC48| JSL CalculateArbitrarySFXPan.
@@ -9975,6 +10030,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $0DC0,X is negative, calls GetScreenCoordinates_long and returns with RTL. Otherwise indexes .oam_groups by $0DC0,X times 16, draws 2 objects with TabulatedSpriteDraw, and returns with RTL.
 ; The source line is |1E9C6B| JSL SpriteDraw_Babasu.
 SpriteDraw_Babasu:
 |0DBD20| PHB
@@ -10062,6 +10118,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes .oam_groups by $0DC0,X times 24, draws 3 objects with TabulatedSpriteDraw, and returns with RTL.
 ; The source line is |1E9D5C| JSL SpriteDraw_Wizzrobe.
 SpriteDraw_Wizzrobe:
 |0DBE06| PHB
@@ -10118,6 +10175,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes .oam_groups by $0DE0,X times 16, draws 2 objects with TabulatedSpriteDraw, and returns with RTL.
 ; The source line is |1E9D20| JSL SpriteDraw_WizzrobeBeam.
 SpriteDraw_WizzrobeBeam:
 |0DBE68| PHB
@@ -10209,6 +10267,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. When $0DC0,X equals 7, draws 8 objects from .oam_groups_melting. Otherwise indexes .oam_groups_mobile by $0DC0,X times 32 and draws 4 objects. Both paths call TabulatedSpriteDraw and return with RTL.
 ; The source line is |1E981D| JSL SpriteDraw_Freezor.
 SpriteDraw_Freezor:
 |0DBFA6| PHB
@@ -10327,6 +10386,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes .oam_groups by $0DC0,X times 24 and draws 3 objects. When $0F00,X is zero, rewrites the head character and flip from .head_char and .head_flip, adding 4 to the index when $0E00,X is at least 1, then draws the shadow. When $0F00,X is nonzero, the head rewrite and the shadow call are skipped. Returns with RTL.
 ; The source line is |1E920B| JSL SpriteDraw_Zazak.
 SpriteDraw_Zazak:
 |0DC0A6| PHB
@@ -10468,6 +10528,7 @@ endpool
 
 ;===================================================================================================
 
+; Code. Calls GetScreenCoordinates_long and returns with RTL.
 ; The source line is |0DC21F| BNE SpriteDontDraw_Stalfos.
 SpriteDontDraw_Stalfos:
 |0DC217| JSL GetScreenCoordinates_long
@@ -10476,6 +10537,7 @@ SpriteDontDraw_Stalfos:
 
 ;===================================================================================================
 
+; Code. A nonzero $0E10,X branches to SpriteDontDraw_Stalfos. Otherwise indexes .oam_groups by $0DC0,X times 24 and draws 3 objects. The head rewrite from .head_char and .prop is skipped when $0DC0,X is at least 8 or $0F00,X is nonzero. Then draws the shadow and returns with RTL. .prop after the RTL is part of this body.
 ; The source line is |1E914B| JSL SpriteDraw_Stalfos.
 ; The source line is |1E9202| JSL SpriteDraw_Stalfos.
 SpriteDraw_Stalfos:
@@ -10546,6 +10608,7 @@ SpriteDraw_Stalfos:
 
 ;===================================================================================================
 
+; Code. $0F20,X at least 1 sets $05 to $1000; otherwise $05 is 0. A nonzero $1B reads the underworld tile from $7F2000; a zero $1B calls ReadOverworldTileType. Stores the tile in $0FA5, loads GeneralizedProjectileTileInteraction for that tile, compares it with $01, and returns with RTL. The carry and zero flags are those of that compare.
 ; The source line is |05C1BF| JSL CheckTileSolidity.
 CheckTileSolidity:
 |0DC26E| LDA.w $0F20,X
@@ -10641,6 +10704,7 @@ CheckTileSolidity:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls .main, restores the bank, and returns with RTL. .main jumps through JumpTableLocal on $0E80,X to FluteDad, ThiefHideoutGuy, or BlindsHutGuy. The body has no RTS of its own after the jump table.
 ; The source line is |06C0BF| JSL Sprite_29_Adult.
 Sprite_29_Adult:
 |0DC2D1| PHB
@@ -10665,6 +10729,7 @@ Sprite_29_Adult:
 
 ;===================================================================================================
 
+; Code. Draws with SpriteDraw_BlindsHutGuy, calls CheckIfActive_bank0D, BehaveAsBarrier, and TrackBodyToHead, clears $0EB0,X, and offers message $0170. Carry set from ShowSolicitedMessage stores A in $0DE0,X and $0EB0,X. Returns with RTS.
 ; The pointer table entry is |0DC2E4| dw BlindsHutGuy.
 BlindsHutGuy:
 |0DC2E6| JSR SpriteDraw_BlindsHutGuy
@@ -10688,6 +10753,7 @@ BlindsHutGuy:
 
 ;===================================================================================================
 
+; Code. When $1A AND $03 is zero, stores 2 in $0DC0,X, takes the direction toward Link, replaces direction 3 with 2, and stores it in $0EB0,X. Then stores $0F in $0F50,X, allocates deferred OAM, draws SpriteDraw_Thief, calls CheckIfActive_bank0D and BehaveAsBarrier, offers message $016F, stores 2 in $0DC0,X again, and returns with RTS.
 ; The pointer table entry is |0DC2E2| dw ThiefHideoutGuy.
 ThiefHideoutGuy:
 |0DC308| LDA.b $1A
@@ -10728,6 +10794,7 @@ ThiefHideoutGuy:
 
 ;===================================================================================================
 
+; Code. Draws SpriteDraw_FluteDad, calls CheckIfActive_bank0D and BehaveAsBarrier. $1A below $30 stores 2 in $0DC0,X; otherwise shifts $1A with ASL A and ROL A and stores bit 0 of that result, which is the original bit 7 of $1A. If $0D80,X is zero and $7EF34C is below 2, offers message $009F and returns. If the flute byte is at least 2, offers $00A2; carry clear requires $0202 equal to $0D, bit $40 of $F0, and a hit from CheckDamageToLink_same_layer_long before showing $00A0, incrementing $0D80,X, and storing 2 in $0DC0,X. A nonzero $0D80,X offers $00A1 and stores 2 in $0DC0,X. Every exit is RTS.
 ; The pointer table entry is |0DC2E0| dw FluteDad.
 FluteDad:
 |0DC343| JSR SpriteDraw_FluteDad
@@ -10828,6 +10895,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 2, indexes .oam_groups by $0DC0,X times 16, calls TabulatedSpriteDraw.player_deferred and DrawSpriteShadow_long, and returns with RTS.
 ; The source line is |0DC343| JSR SpriteDraw_FluteDad.
 SpriteDraw_FluteDad:
 |0DC3E1| LDA.b #$02
@@ -10893,6 +10961,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 2, indexes .oam_groups by (($0DE0,X<<1)+$0DC0,X) times 16, calls TabulatedSpriteDraw.player_deferred and DrawSpriteShadow_long, and returns with RTS.
 ; The source line is |0DC2E6| JSR SpriteDraw_BlindsHutGuy.
 SpriteDraw_BlindsHutGuy:
 |0DC481| LDA.b #$02
@@ -10923,6 +10992,7 @@ SpriteDraw_BlindsHutGuy:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls .main, restores the bank, and returns with RTL. .main draws SpriteDraw_SweepingLady, calls CheckIfActive_bank0D, offers message $00A3, calls BehaveAsBarrier, stores bit 0 of $1A shifted right 4 in $0DC0,X, and returns with RTS.
 ; The source line is |06C0C4| JSL Sprite_2A_SweepingLady.
 Sprite_2A_SweepingLady:
 |0DC4A5| PHB
@@ -10974,6 +11044,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 2, indexes .oam_groups by $0DC0,X times 16, calls TabulatedSpriteDraw.player_deferred and DrawSpriteShadow_long, and returns with RTS.
 ; The source line is |0DC4AD| JSR SpriteDraw_SweepingLady.
 SpriteDraw_SweepingLady:
 |0DC4EB| LDA.b #$02
@@ -10999,6 +11070,7 @@ SpriteDraw_SweepingLady:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls .main, restores the bank, and returns with RTL. .main draws SpriteDraw_Lumberjack and calls CheckIfActive_bank0D. Proximity Y=0 without carry aborts movement, clears $5E, and cancels the dash. Talking requires CheckIfLinkIsBusy clear, proximity Y=2, and bit $80 of $F6. The message index is bit 0 of the X compare plus 2 when $7EF359 is at least 2; the message comes from .message_low and .message_high. Then stores bit 0 of $1A shifted right 5 in $0DC0,X and returns with RTS. The four message bytes are in this body.
 ; The source line is |06C0C9| JSL Sprite_2C_Lumberjacks.
 Sprite_2C_Lumberjacks:
 |0DC50B| PHB
@@ -11121,6 +11193,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Compares $0FD8 minus $22 plus .boundary_x_lower,Y against .boundary_x_higher,Y, and if that compare is below the higher bound, compares $0FDA minus $20 plus .boundary_y_lower,Y against .boundary_y_higher,Y. Both the inside and outside results reach SEP #$30 and RTS, leaving the last compare's carry. The boundary tables are in the pool before this label.
 ; The source line is |0DC523| JSR CheckProximityToBumpkin.
 ; The source line is |0DC53C| JSR CheckProximityToBumpkin.
 CheckProximityToBumpkin:
@@ -11197,6 +11270,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 11, indexes .oam_groups by $0DC0,X times 88, calls TabulatedSpriteDraw.preset_quantity, and returns with RTS.
 ; The source line is |0DC51B| JSR SpriteDraw_Lumberjack.
 SpriteDraw_Lumberjack:
 |0DC6BA| LDA.b #$0B
@@ -11286,6 +11360,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 3, indexes .oam_groups by $0DC0,X times 24, calls TabulatedSpriteDraw.player_deferred and DrawSpriteShadow_long, and returns with RTS.
 ; The source line is |0DC6E6| JSR SpriteDraw_NecklessMan.
 SpriteDraw_NecklessMan:
 |0DC737| LDA.b #$03
@@ -11314,6 +11389,7 @@ SpriteDraw_NecklessMan:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls .main, restores the bank, and returns with RTL. .main jumps through JumpTableLocal on $0E80,X to FortuneTeller or SmithyBlockade.
 ; The source line is |06C0CE| JSL Sprite_31_FortuneTeller.
 Sprite_31_FortuneTeller:
 |0DC75A| PHB
@@ -11360,6 +11436,7 @@ SmithyBlockade:
 
 ;===================================================================================================
 
+; Code. Draws SpriteDraw_FortuneTeller, calls CheckIfActive_bank0D, extracts bit 6 of $7EF3CA into A, and jumps through JumpTableLocal to FortuneTeller_LightWorld or FortuneTeller_DarkWorld.
 ; The pointer table entry is |0DC769| dw FortuneTeller.
 FortuneTeller:
 |0DC783| JSR SpriteDraw_FortuneTeller
@@ -11378,6 +11455,7 @@ FortuneTeller:
 
 ;===================================================================================================
 
+; Code. Jumps through JumpTableLocal on $0D80,X. The eight table words are FortuneTeller_LightWorld_PrecognizantResponse, Reject, OfferReading, HandleResponse, PerformPseudoScience, DemandPayment, TakeMoney, and DoNothing. The body has no RTS.
 ; The pointer table entry is |0DC796| dw FortuneTeller_LightWorld.
 FortuneTeller_LightWorld:
 |0DC79A| LDA.w $0D80,X
@@ -11394,6 +11472,7 @@ FortuneTeller_LightWorld:
 
 ;===================================================================================================
 
+; Data. Four words: 10, 15, 20, 30. The cited compares test $7EF360 against the word, and the take-money paths subtract it from $7EF360.
 ; The source line is |0DC7CD| CMP.w FortunePrices,Y.
 ; The source line is |0DC968| LDA.w FortunePrices,Y.
 ; The source line is |0DC978| SBC.w FortunePrices,Y.
@@ -11405,6 +11484,7 @@ FortunePrices:
 
 ;===================================================================================================
 
+; Code. Clears $0DC0,X, stores (random AND 3) shifted left once in $0D90,X, and compares $7EF360 with FortunePrices,Y. Carry set stores 2 in $0D80,X. Carry clear increments $0D80,X. Both paths return with RTS.
 ; The pointer table entry is |0DC7A1| dw FortuneTeller_LightWorld_PrecognizantResponse.
 FortuneTeller_LightWorld_PrecognizantResponse:
 |0DC7B9| STZ.w $0DC0,X
@@ -11436,6 +11516,7 @@ FortuneTeller_LightWorld_PrecognizantResponse:
 
 ;===================================================================================================
 
+; Code. Offers message $00F0 and returns with RTS.
 ; The pointer table entry is |0DC7A3| dw FortuneTeller_LightWorld_Reject.
 FortuneTeller_LightWorld_Reject:
 |0DC7DE| LDA.b #$F0 ; MESSAGE 00F0
@@ -11446,6 +11527,7 @@ FortuneTeller_LightWorld_Reject:
 
 ;===================================================================================================
 
+; Code. Offers message $00F1. Carry set increments $0D80,X, stores $FF in $0DF0,X, and stores 1 in $02E4. Carry clear returns without those stores. Returns with RTS.
 ; The pointer table entry is |0DC7A5| dw FortuneTeller_LightWorld_OfferReading.
 FortuneTeller_LightWorld_OfferReading:
 |0DC7E7| LDA.b #$F1 ; MESSAGE 00F1
@@ -11466,6 +11548,7 @@ FortuneTeller_LightWorld_OfferReading:
 
 ;===================================================================================================
 
+; Code. A nonzero $1CE8 stores 2 in $0D80,X, clears $02E4, and returns. Otherwise a zero $0DF0,X increments $0D80,X, then stores bit 0 of $1A shifted right 4 in $0DC0,X and returns with RTS.
 ; The pointer table entry is |0DC7A7| dw FortuneTeller_LightWorld_HandleResponse.
 FortuneTeller_LightWorld_HandleResponse:
 |0DC7FF| LDA.w $1CE8
@@ -11500,6 +11583,7 @@ FortuneTeller_LightWorld_HandleResponse:
 
 ;===================================================================================================
 
+; Data. Sixteen low bytes with message comments $E8 through $EF and $F4 through $FB, and sixteen high bytes of $00. The cited loads combine FortuneTellerMessage.low,Y and FortuneTellerMessage.high,Y into the message id.
 ; The source line is |0DC93D| LDA.w FortuneTellerMessage.low,Y.
 ; The source line is |0DC941| LDA.w FortuneTellerMessage.high,Y.
 FortuneTellerMessage:
@@ -11542,6 +11626,7 @@ FortuneTellerMessage:
 
 ;===================================================================================================
 
+; Code. Clears $0DC0,X, increments $0D80,X, and clears $03. If $7EF3C7 is below 3, clears $00 and $01 and jumps to FortuneTeller_DisplayMessage. Otherwise it walks missing progress: book $7EF34E, wisdom bit of $7EF374, powder $7EF344 below 2, flippers $7EF356, pearl $7EF357, $7EF3C5 below 3, magic upgrade $7EF37B, bombos $7EF347, purple-chest bits of $7EF3C9, cape $7EF352, fat-fairy bit of $7EF2DB, and sword $7EF359 below 4. Each missing check calls FortuneTeller_PrepareNextMessage with the next index; carry set or the early JMP path leaves through FortuneTeller_DisplayMessage. After index $0E the body calls PrepareNextMessage with $0F. The body has no RTS; the last instruction is that call.
 ; The pointer table entries are |0DC7A9| dw FortuneTeller_PerformPseudoScience and |0DC99D| dw FortuneTeller_PerformPseudoScience.
 FortuneTeller_PerformPseudoScience:
 |0DC841| STZ.w $0DC0,X
@@ -11718,6 +11803,7 @@ FortuneTeller_PerformPseudoScience:
 
 ;===================================================================================================
 
+; Code. XORs bit $40 of $7EF3C6 and stores it back, uses that bit to index $0000, then shows the message from FortuneTellerMessage.low and .high and returns with RTS.
 ; The source line is |0DC855| JMP.w FortuneTeller_DisplayMessage.
 ; The source line is |0DC865| JMP.w FortuneTeller_DisplayMessage.
 ; The source line is |0DC877| JMP.w FortuneTeller_DisplayMessage.
@@ -11761,6 +11847,7 @@ FortuneTeller_DisplayMessage:
 
 ;===================================================================================================
 
+; Code. Stores A at $0000 plus $03. Increments that index. Carry is set when the incremented index is at least 2; otherwise the index is stored back in $03. Returns with RTS.
 ; The source line is |0DC860| JSR FortuneTeller_PrepareNextMessage.
 ; The source line is |0DC872| JSR FortuneTeller_PrepareNextMessage.
 ; The source line is |0DC884| JSR FortuneTeller_PrepareNextMessage.
@@ -11792,6 +11879,7 @@ FortuneTeller_PrepareNextMessage:
 
 ;===================================================================================================
 
+; Code. Clears $0DC0,X, sets 16-bit mode, clears $00, $02, $04, and $06, loads FortunePrices indexed by $0D90,X, and jumps to FortuneTeller_DemandPayment. The body has no RTS.
 ; The pointer table entry is |0DC7AB| dw FortuneTeller_LightWorld_DemandPayment.
 FortuneTeller_LightWorld_DemandPayment:
 |0DC958| STZ.w $0DC0,X
@@ -11810,6 +11898,7 @@ FortuneTeller_LightWorld_DemandPayment:
 
 ;===================================================================================================
 
+; Code. Subtracts FortunePrices indexed by $0D90,X from $7EF360, increments $0D80,X, stores $A0 in $7EF372, and clears $02E4. The body has no RTS; the next label is FortuneTeller_LightWorld_DoNothing.
 ; The pointer table entry is |0DC7AD| dw FortuneTeller_LightWorld_TakeMoney.
 FortuneTeller_LightWorld_TakeMoney:
 |0DC96E| LDY.w $0D90,X
@@ -11832,12 +11921,14 @@ FortuneTeller_LightWorld_TakeMoney:
 
 ;===================================================================================================
 
+; Code. Returns with RTS.
 ; The pointer table entry is |0DC7AF| dw FortuneTeller_LightWorld_DoNothing.
 FortuneTeller_LightWorld_DoNothing:
 |0DC98D| RTS
 
 ;===================================================================================================
 
+; Code. Jumps through JumpTableLocal on $0D80,X. The eight table words are FortuneTeller_DarkWorld_PrecognizantResponse, Reject, OfferReading, HandleResponse, PerformPseudoScience, DemandPayment, TakeMoney, and DoNothing. The body has no RTS.
 ; The pointer table entry is |0DC798| dw FortuneTeller_DarkWorld.
 FortuneTeller_DarkWorld:
 |0DC98E| LDA.w $0D80,X
@@ -11854,6 +11945,7 @@ FortuneTeller_DarkWorld:
 
 ;===================================================================================================
 
+; Code. Clears $0DC0,X, stores (random AND 3) shifted left once in $0D90,X, and compares $7EF360 with FortunePrices,Y. Carry set stores 2 in $0D80,X. Carry clear increments $0D80,X. Both paths return with RTS.
 ; The pointer table entry is |0DC995| dw FortuneTeller_DarkWorld_PrecognizantResponse.
 FortuneTeller_DarkWorld_PrecognizantResponse:
 |0DC9A5| STZ.w $0DC0,X
@@ -11885,6 +11977,7 @@ FortuneTeller_DarkWorld_PrecognizantResponse:
 
 ;===================================================================================================
 
+; Code. Offers message $00F0 and returns with RTS.
 ; The pointer table entry is |0DC997| dw FortuneTeller_DarkWorld_Reject.
 FortuneTeller_DarkWorld_Reject:
 |0DC9CA| LDA.b #$F0 ; MESSAGE 00F0
@@ -11895,6 +11988,7 @@ FortuneTeller_DarkWorld_Reject:
 
 ;===================================================================================================
 
+; Code. Offers message $00F1. Carry set increments $0D80,X, stores $FF in $0DF0,X, and stores 1 in $02E4. Carry clear returns without those stores. Returns with RTS.
 ; The pointer table entry is |0DC999| dw FortuneTeller_DarkWorld_OfferReading.
 FortuneTeller_DarkWorld_OfferReading:
 |0DC9D3| LDA.b #$F1 ; MESSAGE 00F1
@@ -11915,6 +12009,7 @@ FortuneTeller_DarkWorld_OfferReading:
 
 ;===================================================================================================
 
+; Code. A nonzero $1CE8 stores 2 in $0D80,X, clears $02E4, and returns. Otherwise stores bit 0 of $1A shifted right 4 in $0DC0,X, and a zero $0DF0,X increments $0D80,X. Returns with RTS.
 ; The pointer table entry is |0DC99B| dw FortuneTeller_DarkWorld_HandleResponse.
 FortuneTeller_DarkWorld_HandleResponse:
 |0DC9EB| LDA.w $1CE8
@@ -11946,6 +12041,7 @@ FortuneTeller_DarkWorld_HandleResponse:
 
 ;===================================================================================================
 
+; Code. Sets 16-bit mode, clears $00, $02, $04, and $06, and loads FortunePrices indexed by $0D90,X into A. The body has no jump and no return; the next label is FortuneTeller_DemandPayment, whose first compare uses that A.
 ; The pointer table entry is |0DC99F| dw FortuneTeller_DarkWorld_DemandPayment.
 FortuneTeller_DarkWorld_DemandPayment:
 |0DCA0D| REP #$20
@@ -11961,6 +12057,7 @@ FortuneTeller_DarkWorld_DemandPayment:
 
 ;===================================================================================================
 
+; Code. Counts the price in A by repeated subtraction: $2710 into an unstored ten-thousands count, $0064 into $06, $0064 into $04, and $000A into $02, leaving the ones in $00. The body comment on the $0064 subtract says the value should be 1000. Packs the digits into $1CF2 and $1CF3, shows message $00F2, increments $0D80,X, and returns with RTS.
 ; The source line is |0DC96B| JMP.w FortuneTeller_DemandPayment.
 FortuneTeller_DemandPayment:
 
@@ -12042,6 +12139,7 @@ FortuneTeller_DemandPayment:
 
 ;===================================================================================================
 
+; Code. Subtracts FortunePrices indexed by $0D90,X from $7EF360, increments $0D80,X, stores $A0 in $7EF372, and clears $02E4. The body has no RTS; the next label is FortuneTeller_DarkWorld_DoNothing.
 ; The pointer table entry is |0DC9A1| dw FortuneTeller_DarkWorld_TakeMoney.
 FortuneTeller_DarkWorld_TakeMoney:
 |0DCA71| LDY.w $0D90,X
@@ -12064,6 +12162,7 @@ FortuneTeller_DarkWorld_TakeMoney:
 
 ;===================================================================================================
 
+; Code. Returns with RTS.
 ; The pointer table entry is |0DC9A3| dw FortuneTeller_DarkWorld_DoNothing.
 FortuneTeller_DarkWorld_DoNothing:
 |0DCA90| RTS
@@ -12097,6 +12196,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Takes bit 6 of $7EF3CA, combines it with $0DC0,X to index .oam_groups, draws 3 objects with TabulatedSpriteDraw, and returns with RTS.
 ; The source line is |0DC783| JSR SpriteDraw_FortuneTeller.
 SpriteDraw_FortuneTeller:
 |0DCAF1| LDA.l $7EF3CA
@@ -12131,6 +12231,7 @@ SpriteDraw_FortuneTeller:
 
 ;===================================================================================================
 
+; Code. Spawns sprite $31. Stores $00, $01, $02, and $03 into the new sprite's X low, X high, Y low, and Y high. Stores 1 in $0E80,Y, 0 in $0F60,Y, and 1 in $0BA0,Y. Returns with RTL. The spawn result is not tested in this body.
 ; The source line is |068A94| JSL SpawnDumbBarrierSprite.
 ; The source line is |068ACB| JSL SpawnDumbBarrierSprite.
 SpawnDumbBarrierSprite:
@@ -12162,6 +12263,7 @@ SpawnDumbBarrierSprite:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls .main, restores the bank, and returns with RTL. .main draws SpriteDraw_RaceGameLady, calls CheckIfActive_bank0D, TrackBodyToHead, and GetDirectionTowardsLink_long, stores the direction XORed with 3 in $0EB0,X, and jumps through JumpTableLocal on $0D80,X to RaceGameLady_Idle, FireStarterPistol, or TimeRun.
 ; The source line is |06C0D3| JSL Sprite_2F_RaceGameLady.
 Sprite_2F_RaceGameLady:
 |0DCB44| PHB
@@ -12197,6 +12299,7 @@ Sprite_2F_RaceGameLady:
 
 ;===================================================================================================
 
+; Code. If $0D10,X is at least $22, offers message $00CE and returns. Otherwise offers message $00CA. Carry clear returns. Carry set stores A in $0EB0,X and $0DE0,X, increments $0D80,X, clears $7FFE00 through $7FFE03, $0D90,X, and $0ABF, and returns with RTS.
 ; The pointer table entry is |0DCB68| dw RaceGameLady_Idle.
 RaceGameLady_Idle:
 |0DCB6E| LDA.w $0D10,X
@@ -12235,6 +12338,7 @@ RaceGameLady_Idle:
 
 ;===================================================================================================
 
+; Code. Increments $0D90,X. If the result is not $3F, returns. Otherwise clears $0D90,X and increments the 32-bit counter at $7FFE00, carrying into $7FFE02 when the low word wraps. Returns with RTS.
 ; The pointer table entry is |0DCB6C| dw RaceGameLady_TimeRun.
 RaceGameLady_TimeRun:
 |0DCBAA| INC.w $0D90,X
@@ -12265,6 +12369,7 @@ RaceGameLady_TimeRun:
 
 ;===================================================================================================
 
+; Code. Queues SFX3 $07 with pan, increments $0D80,X, and returns with RTS.
 ; The pointer table entry is |0DCB6A| dw RaceGameLady_FireStarterPistol.
 RaceGameLady_FireStarterPistol:
 |0DCBD0| LDA.b #$07 ; SFX3.07
@@ -12276,6 +12381,7 @@ RaceGameLady_FireStarterPistol:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls .main, restores the bank, and returns with RTL. .main draws SpriteDraw_YoungGamer, calls CheckIfActive_bank0D and TrackBodyToHead, clears $0EB0,X, calls BehaveAsBarrier, and stores bit 0 of $1A shifted right 3 in $0DC0,X. A nonzero $0ABF offers message $00CE and returns. Otherwise jumps through JumpTableLocal on $0D80,X to VerifyRun, MakeModDecision, RejectRun, AcceptRun, or IdleInDiscord.
 ; The source line is |06C0D8| JSL Sprite_30_RaceGameGuy.
 Sprite_30_RaceGameGuy:
 |0DCBDA| PHB
@@ -12329,6 +12435,7 @@ Sprite_30_RaceGameGuy:
 
 ;===================================================================================================
 
+; Code. Copies $7FFE00 and $7FFE02 to $7FFE04 and $7FFE06, converts the copied low word by subtracting 6000, 600, 60, and 10, packs the digits into $1CF2 and $1CF3, and offers message $00C9. Carry set stores A in $0DE0,X and $0EB0,X and increments $0D80,X. Returns with RTS.
 ; The pointer table entry is |0DCC0A| dw RaceGameGuy_VerifyRun.
 RaceGameGuy_VerifyRun:
 |0DCC1D| REP #$20
@@ -12431,6 +12538,7 @@ RaceGameGuy_VerifyRun:
 
 ;===================================================================================================
 
+; Code. Increments $0D80,X. Bit $40 of $7EF280 indexed by $8A set increments $0D80,X twice, shows message $00CD, and returns. Otherwise a nonzero $7FFE05, or $7FFE04 at least $10, shows message $00CC, stores A in $0EB0,X and $0DE0,X, and returns. Otherwise increments $0D80,X, shows message $00CB, stores A in those two fields, and returns with RTS.
 ; The pointer table entry is |0DCC0C| dw RaceGameGuy_MakeModDecision.
 RaceGameGuy_MakeModDecision:
 |0DCC97| INC.w $0D80,X
@@ -12493,6 +12601,7 @@ RaceGameGuy_MakeModDecision:
 
 ;===================================================================================================
 
+; Code. Offers message $00CC. Carry set stores A in $0EB0,X and $0DE0,X. Returns with RTS.
 ; The pointer table entry is |0DCC0E| dw RaceGameGuy_RejectRun.
 RaceGameGuy_RejectRun:
 |0DCCE4| LDA.b #$CC ; MESSAGE 00CC
@@ -12508,6 +12617,7 @@ RaceGameGuy_RejectRun:
 
 ;===================================================================================================
 
+; Code. Offers message $00CB. Carry set stores A in $0EB0,X and $0DE0,X. Returns with RTS.
 ; The pointer table entry is |0DCC10| dw RaceGameGuy_AcceptRun.
 RaceGameGuy_AcceptRun:
 |0DCCF5| LDA.b #$CB ; MESSAGE 00CB
@@ -12523,6 +12633,7 @@ RaceGameGuy_AcceptRun:
 
 ;===================================================================================================
 
+; Code. Offers message $00CD. Carry set stores A in $0EB0,X and $0DE0,X. Returns with RTS.
 ; The pointer table entry is |0DCC12| dw RaceGameGuy_IdleInDiscord.
 RaceGameGuy_IdleInDiscord:
 |0DCD06| LDA.b #$CD ; MESSAGE 00CD
@@ -12577,6 +12688,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 2, indexes .oam_groups by (($0DE0,X<<1)+$0DC0,X) times 16, calls TabulatedSpriteDraw.player_deferred and DrawSpriteShadow_long, and returns with RTL.
 ; The source line is |0DCBE2| JSL SpriteDraw_YoungGamer.
 ; The source line is |1EF078| JSL SpriteDraw_YoungGamer.
 SpriteDraw_YoungGamer:
@@ -12664,6 +12776,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 2, loads .gfx_offset for (($0DE0,X<<1)+$0DC0,X) into $0AE8 and $0AEA, indexes .oam_groups, calls TabulatedSpriteDraw.player_deferred, and returns with RTL. No shadow call is in this body.
 ; The source line is |05EC9E| JSL SpriteDraw_Maiden.
 ; The source line is |1ECE1C| JSL SpriteDraw_Maiden.
 ; The source line is |1EE8B0| JSL SpriteDraw_Maiden.
@@ -12755,6 +12868,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes .oam_groups by (($0DE0,X<<1)+$0DC0,X) times 16, sets the draw count to 2, calls TabulatedSpriteDraw.player_deferred and DrawSpriteShadow_long, and returns with RTL.
 ; The source line is |05DCEB| JSL SpriteDraw_Priest.
 ; The source line is |1EEAE1| JSL SpriteDraw_Priest.
 SpriteDraw_Priest:
@@ -12822,6 +12936,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Allocates $10 OAM bytes in region B, indexes .oam_groups by (($0DE0,X<<1)+$0DC0,X) times 32, draws 4 objects with TabulatedSpriteDraw, and returns with RTL.
 ; The source line is |06AF60| JSL SpriteDraw_FluteKid.
 SpriteDraw_FluteKid:
 |0DCFC9| PHB
@@ -12880,6 +12995,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 2, indexes .oam_groups by $0DC0,X times 16, calls TabulatedSpriteDraw.player_deferred, and returns with RTL.
 ; The source line is |06B048| JSL SpriteDraw_Stumpy.
 SpriteDraw_Stumpy:
 |0DD030| PHB
@@ -12954,6 +13070,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores $14 in $0F50,X, indexes .oam_groups by $0DC0,X times 32, draws 4 objects with TabulatedSpriteDraw, and returns with RTL.
 ; The source line is |05F2B2| JSL SpriteDraw_MedallionTabletDebris.
 SpriteDraw_MedallionTabletDebris:
 |0DD110| PHB
@@ -13023,6 +13140,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes .oam_groups by $0DC0,X times 32, sets the draw count to 4, calls TabulatedSpriteDraw.player_deferred, and returns with RTL.
 ; The source line is |05F30C| JSL SpriteDraw_MedallionTablet.
 SpriteDraw_MedallionTablet:
 |0DD1D2| PHB
@@ -13148,6 +13266,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Allocates $18 OAM bytes in region B. Indexes .oam_groups from $0DE0,X and $0DC0,X and draws 6 objects. Stores .source_1 and .source_2 in $0107 and $0108. The shadow is drawn unless $0DE0,X is 0 or 3. Returns with RTL.
 ; The source line is |05DE2C| JSL SpriteDraw_Uncle.
 SpriteDraw_Uncle:
 |0DD381| PHB
@@ -13246,6 +13365,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the draw count to 6, indexes .oam_groups by $0DC0,X times 48, calls TabulatedSpriteDraw.player_deferred, and returns with RTL.
 ; The source line is |06B954| JSL SpriteDraw_SickKid.
 SpriteDraw_SickKid:
 |0DD46B| PHB
@@ -13280,6 +13400,7 @@ SpriteDraw_SickKid:
 
 ;===================================================================================================
 
+; Code. Treats the sprite as inactive when $0DD0,X is not 9, $0FC1 is nonzero, or $11 is nonzero. Otherwise a negative $0CAA,X or a zero $0F00,X is active. The inactive path pulls two return bytes and then returns with RTS, so control leaves the caller. The active path returns with RTS to the caller.
 ; The source line is |0DC2E9| JSR CheckIfActive_bank0D.
 ; The source line is |0DC32E| JSR CheckIfActive_bank0D.
 ; The source line is |0DC346| JSR CheckIfActive_bank0D.
@@ -13367,6 +13488,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes .oam_groups by $0DC0,X times 16, draws 2 objects with TabulatedSpriteDraw, draws the shadow, and returns with RTL.
 ; The source line is |1E8E47| JSL SpriteDraw_Zirro.
 SpriteDraw_Zirro:
 |0DD55C| PHB
@@ -13432,6 +13554,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. A zero $0DF0,X clears $0DD0,X. Then shifts that timer right twice, indexes .oam_groups, draws 3 objects with TabulatedSpriteDraw, and returns with RTL.
 ; The source line is |1E8E14| JSL SpriteDraw_ZirroBomb.
 SpriteDraw_ZirroBomb:
 |0DD5F6| PHB
@@ -13592,6 +13715,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Calls SpriteDraw_PikitTongue, saves the first two OAM bytes at $90 into $0FB5 and $0FB6, indexes .oam_groups by $0DC0,X times 16, advances $90 by $18 and $92 by 6, and draws 2 objects. Temporarily subtracts 6 from $0E40,X, draws the shadow, restores $0E40,X, calls SpriteDraw_PikitLoot, and returns with RTL.
 ; The source line is |1E8DCD| JSL SpriteDraw_Pikit.
 SpriteDraw_Pikit:
 |0DD6D6| PHB
@@ -13663,6 +13787,7 @@ SpriteDraw_Pikit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Returns with RTS. The cited branches from SpriteDraw_PikitTongue reach this return when $0D80,X is not 2 or $0F00,X is nonzero.
 ; The source line is |0DD73F| BNE EXIT_0DD729.
 ; The source line is |0DD744| BNE EXIT_0DD729.
 #EXIT_0DD729:
@@ -13682,6 +13807,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. $0D80,X other than 2, or a nonzero $0F00,X, branches to EXIT_0DD729. Otherwise writes two tongue endpoints into the OAM buffer at $90, then four middle objects whose offsets are the absolute $0D90,X and $0DA0,X scaled by .multipliers through the multiply registers, with the sign restored after ASL. Character and flip come from .tongue_char and .tongue_flip. Corrects 5 OAM entries and returns with RTS. .multipliers is in this body.
 ; The source line is |0DD6D9| JSR SpriteDraw_PikitTongue.
 SpriteDraw_PikitTongue:
 |0DD73A| LDA.w $0D80,X
@@ -13849,6 +13975,7 @@ SpriteDraw_PikitTongue:
 
 ;===================================================================================================
 
+; Code. Three NOP instructions, then RTS. The cited calls wait for the multiply result.
 ; The source line is |0DD7AD| JSR ThreeNOP.
 ; The source line is |0DD7CB| JSR ThreeNOP.
 ThreeNOP:
@@ -13894,6 +14021,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. A zero $0ED0,X returns immediately. Otherwise decrements A from that load; a result of 3 loads $0E30,X, adds 2, and stores that sum at $02. Allocates $10 OAM bytes in region C and writes four loot objects from .loot_offset_x, .loot_offset_y, .loot_char, and .loot_prop, then corrects 4 OAM entries and returns with RTS.
 ; The source line is |0DD724| JSR SpriteDraw_PikitLoot.
 SpriteDraw_PikitLoot:
 |0DD848| LDA.w $0ED0,X
@@ -14026,6 +14154,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. GetScreenCoordinates_long carry set skips the draw and returns with RTL. Otherwise writes one extra OAM object from .offset_x, .offset_y, .char, and .flip, hiding it with Y $F0 when the adjusted Y plus $10 is at least $0100. Then indexes .oam_groups by $0DC0,X times 32, advances $90 by 4 and increments $92, draws 4 objects, and returns with RTL.
 ; The source line is |1E9518| JSL SpriteDraw_Kholdstare.
 SpriteDraw_Kholdstare:
 |0DD97F| PHB
@@ -14131,6 +14260,7 @@ SpriteDraw_Kholdstare:
 
 ;===================================================================================================
 
+; Code. Queues SFX3 $19, then tries to spawn sprite $55 in a limited slot. A negative spawn result skips the setup and returns with RTL, with Y still holding the spawn result. Otherwise places the new sprite at X+4 and Y+4 minus the height, sets OAM flags, $0F50, $0F60, $0E90, and $0E40, aims speed $20 toward Link, sets timers $14 and $10, clears $0BE0, stores $48 in $0CAA, and returns with RTL. Y on return is the new sprite index.
 ; The source line is |0587B2| JSL ShootFireball.
 ; The source line is |059807| JSL ShootFireball.
 ; The source line is |1DA4A4| JSL ShootFireball.
@@ -14262,6 +14392,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Defers OAM to the player, gets screen coordinates, and writes three OAM objects from .offset_x, .offset_y, .char, .prop, and .size, indexed by $0DC0,X times 3. Draws the shadow and returns with RTL. GetScreenCoordinates_long carry is not tested in this body.
 ; The source line is |05821F| JSL SpriteDraw_ArcheryGameHost.
 SpriteDraw_ArcheryGameHost:
 |0DDAB4| PHB
@@ -14350,6 +14481,7 @@ NULL_0DDB07:
 
 ;===================================================================================================
 
+; Data. Four eight-byte tables. .bombs_bcd is $10 through $50, .bombs_hex is 10 through 50, .arrows_bcd is $30 through $70, and .arrows_hex is 30 through 70. The refill compares use the hex tables indexed by the capacity bytes. Other cited loads read the bcd and hex tables from bank_06 and bank_1E.
 ; The source line is |06C6BA| LDA.l CapacityUpgrades.bombs_bcd,X.
 ; The source line is |06C73D| LDA.l CapacityUpgrades.arrows_bcd,X.
 ; The source line is |0DDC30| CMP.w CapacityUpgrades.bombs_hex,Y.
@@ -14372,6 +14504,7 @@ CapacityUpgrades:
 
 ;===================================================================================================
 
+; Data. Twenty-one bytes: eight $09, then seven $11 and one $19, then five $19. The cited compare uses the byte indexed by $7EF36C shifted right 3 against $7EF36D.
 ; The source line is |0DDC8C| CMP.w HeartBeepThresholds,X.
 HeartBeepThresholds:
 |0DDB60| db $09, $09, $09, $09, $09, $09, $09, $09
@@ -14380,6 +14513,7 @@ HeartBeepThresholds:
 
 ;===================================================================================================
 
+; Code. Saves the bank. A zero $0200 branches to RefillLogic. A nonzero $0200 restores the bank and returns with RTL.
 ; The source line is |00F83A| JSL HandleItemRefills.
 ; The source line is |0282F0| JSL HandleItemRefills.
 ; The source line is |028758| JSL HandleItemRefills.
@@ -14401,6 +14535,7 @@ HandleItemRefills:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls SearchForEquippedItem, UpdateHUD, and RebuildHUD, clears $0200, restores the bank, and returns with RTL.
 ; The source line is |05E4F2| JSL RefreshItemIcon.
 ; The source line is |05FBD7| JSL RefreshItemIcon.
 ; The source line is |06C82E| JSL RefreshItemIcon.
@@ -14431,6 +14566,7 @@ RefreshItemIcon:
 
 ;===================================================================================================
 
+; Code. Transfers magic from $7EF373 into $7EF36E, capping at $80, and queues SFX2 $2D every four frames when $012E is free. Steps the displayed rupee count $7EF362 toward $7EF360, clamping at 0 and 999, and queues SFX2 $29 from the $0CFD timer when $012E is free. Transfers bombs and arrows from $7EF375 and $7EF376 up to the capacity tables, and when arrows appear on a bow whose low bit is set, increments $7EF340 and calls RefreshItemIcon. Below the HeartBeepThresholds value, queues SFX2 $2B every 32 frames unless a cutscene or heal is active. While $7EF372 is nonzero and $020A is zero, adds 8 to $7EF36D, caps at $7EF36C, queues SFX3 $0D when $012F is free, and starts the heart animation. Both endings update the HUD buffer, increment $16, restore the bank, and return with RTL. The active refill path also calls AnimateHeartRefill.
 ; The source line is |0DDB7B| BEQ RefillLogic.
 RefillLogic:
 |0DDB92| LDA.l $7EF373 ; check magic refill
@@ -14694,6 +14830,7 @@ RefillLogic:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls HandleItemMenu, restores the bank, and returns with RTL.
 ; The load table entries are |00F88F| db ^Module0E_01_ItemMenu, |00F883| db >Module0E_01_ItemMenu, and |00F877| db Module0E_01_ItemMenu.
 Module0E_01_ItemMenu:
 |0DDD2A| PHB
@@ -14708,6 +14845,7 @@ Module0E_01_ItemMenu:
 
 ;===================================================================================================
 
+; Code. Calls UpdateEquippedItem and returns with RTL.
 ; The source line is |0280B4| JSL UpdateEquippedItem_long.
 ; The source line is |02812A| JSL UpdateEquippedItem_long.
 UpdateEquippedItem_long:
@@ -14717,6 +14855,7 @@ UpdateEquippedItem_long:
 
 ;===================================================================================================
 
+; Code. Increments $0206 and jumps through JumpTableLocal on $0200. The thirteen table words, with body comments 0x00 through 0x0C, are ItemMenu_ClearTilemap, Initialize, Open, NextMode, YItemSelection, UpdateHUD, ItemMenu_Close, BottleMenu_Go, BottleMenu_Initialize, Open, BottleMenu, Close, and RestoreMenu. The body has no RTS.
 ; The source line is |0DDD2D| JSR HandleItemMenu.
 HandleItemMenu:
 |0DDD36| INC.w $0206
@@ -15096,6 +15235,7 @@ LookForMenuItem_Left:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Calls FindNextMenuItem and CheckForHavingItem, and branches back to the start while carry is clear. Returns with RTS when carry is set.
 ; The source line is |0DDE32| JSR LookForMenuItem_Right.
 ; The source line is |0DDE8D| JSR LookForMenuItem_Right.
 ; The source line is |0DDEE8| BCC LookForMenuItem_Right.
@@ -15112,6 +15252,7 @@ LookForMenuItem_Right:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Calls FindPreviousMenuItem five times, then CheckForHavingItem, and branches back while carry is clear. Returns with RTS when carry is set.
 ; The source line is |0DDEFD| BCC LookForMenuItem_Up.
 ; The source line is |0DDF4F| JSR LookForMenuItem_Up.
 LookForMenuItem_Up:
@@ -15128,6 +15269,7 @@ LookForMenuItem_Up:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Calls FindNextMenuItem five times, then CheckForHavingItem, and branches back while carry is clear. Returns with RTS when carry is set.
 ; The source line is |0DDF12| BCC LookForMenuItem_Down.
 ; The source line is |0DDF5A| JSR LookForMenuItem_Down.
 LookForMenuItem_Down:
@@ -15265,6 +15407,7 @@ ItemMenu_YItemSelection:
 
 ;===================================================================================================
 
+; Code. Increments $0200 and calls RebuildHUD_update. The body has no RTS; the next label is UpdateEquippedItem.
 ; The pointer table entry is |0DDD4A| dw UpdateHUD.
 UpdateHUD:
 |0DDFA9| INC.w $0200
@@ -15273,6 +15416,7 @@ UpdateHUD:
 
 ;===================================================================================================
 
+; Code. Loads MenuToEquipID indexed by $0202 into $0303 and returns with RTS.
 ; The source line is |0DDD32| JSR UpdateEquippedItem.
 UpdateEquippedItem:
 |0DDFAF| LDX.w $0202
@@ -15350,6 +15494,7 @@ BottleMenu_Go:
 
 ;===================================================================================================
 
+; Code. Writes $207F across ten tilemap words at $12EA plus ($0205 times 64), increments $0205, and when $0205 reaches $13 increments $0200 and stores $11 in $0205. Then stores 1 in $17 and $22 in $0116 and returns with RTS.
 ; The pointer table entry is |0DDD50| dw BottleMenu_Initialize.
 BottleMenu_Initialize:
 |0DE002| REP #$30
@@ -15425,6 +15570,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Copies .border_tile_top into $12FC plus the row offset from $0205, copies .border_tile_row into $133C, and copies .border_tile_bottom into $176A. Decrements $0205 and increments $0200 when the decremented value is negative. Stores 1 in $17 and $22 in $0116 and returns with RTS. The border tables are in the pool before this label.
 ; The pointer table entry is |0DDD52| dw BottleMenu_Open.
 BottleMenu_Open:
 |0DE08C| REP #$30
@@ -15508,6 +15654,7 @@ BottleMenu_Open:
 
 ;===================================================================================================
 
+; Code. Increments $0207. Bit $10 of $F4 stores SFX3 $12, sets $0200 to 5, and continues. Otherwise bits $01 and $02 move the menu cursor left or right, redraw the Y items, increment $0200, clear $0205, and return. The continue path calls UpdateBottleMenu and returns unless up or down was pressed. Up or down walks $7EF35C until a nonzero bottle is found, wrapping the index with AND 3. A new index is stored in $7EF34F plus 1, with SFX3 $20. The same index leaves $7EF34F unchanged. Returns with RTS.
 ; The pointer table entry is |0DDD54| dw BottleMenu.
 BottleMenu:
 |0DE0DF| INC.w $0207
@@ -15636,6 +15783,7 @@ BottleMenu:
 
 ;===================================================================================================
 
+; Data. Four words: $0088, $0188, $0288, $0388. The cited loads index the table by ($7EF34F minus 1) shifted left once.
 ; The source line is |0DE26D| LDA.w BottleMenuCursorPosition,Y.
 ; The source line is |0DF0A0| LDA.w BottleMenuCursorPosition,Y.
 BottleMenuCursorPosition:
@@ -15646,7 +15794,7 @@ BottleMenuCursorPosition:
 
 ;===================================================================================================
 
-; Bottle 1
+; Fills the menu tile buffers with tile $24F5, writes the bottle tiles and bottle names, stores $01 in $17, and returns. The bottle names are written only when $0207 AND #$0010 is nonzero and $7EF34F is nonzero.
 ; Bottle 2
 ; Bottle 3
 ; Bottle 4
@@ -15891,6 +16039,7 @@ UpdateBottleMenu:
 
 ;===================================================================================================
 
+; Code. Writes $207F across ten tilemap words at $12EA plus ($0205 times 64), increments $0205, and increments $0200 when $0205 reaches $13. Stores 1 in $17 and $22 in $0116 and returns with RTS.
 ; The pointer table entry is |0DDD56| dw BottleMenu_Close.
 BottleMenu_Close:
 |0DE2FD| REP #$30
@@ -15942,6 +16091,7 @@ BottleMenu_Close:
 
 ;===================================================================================================
 
+; Code. Calls DrawProgressWindow, DrawMoonPearl, REPandSEP30, GetPaletteMask with A=1, DrawEquipmentWindow, DrawShieldIcon, DrawMailIcon, DrawMapAndBigKey, and DrawCompass. Stores 4 in $0200, 1 in $17, and $22 in $0116, and returns with RTS.
 ; The pointer table entry is |0DDD58| dw BottleMenu_RestoreMenu.
 BottleMenu_RestoreMenu:
 |0DE346| JSR DrawProgressWindow
@@ -15972,6 +16122,7 @@ BottleMenu_RestoreMenu:
 
 ;===================================================================================================
 
+; Code. Indexes four words at ($04) by $02 times 8 and writes them to $0000,X, $0002,X, $0040,X, and $0042,X, where X is $00. Returns with RTS.
 ; The source line is |0DE1D5| JSR DrawMenuIcon.
 ; The source line is |0DE1EB| JSR DrawMenuIcon.
 ; The source line is |0DE201| JSR DrawMenuIcon.
@@ -16050,6 +16201,7 @@ DrawMenuIcon:
 
 ;===================================================================================================
 
+; Code. Calls SearchForEquippedItem and returns with RTL.
 ; The source line is |0280AC| JSL SearchForEquippedItem_long.
 ; The source line is |028122| JSL SearchForEquippedItem_long.
 SearchForEquippedItem_long:
@@ -16059,6 +16211,7 @@ SearchForEquippedItem_long:
 
 ;===================================================================================================
 
+; Code. ORs $7EF340 with $7EF341 through $7EF353. A zero result clears $0202, $0203, and $0204 and returns. Otherwise, if $0202 is zero, stores 1 in $0202. Then CheckForHavingItem carry set returns; carry clear jumps to LookForMenuItem_Right.
 ; The source line is |0DDB82| JSR SearchForEquippedItem.
 ; The source line is |0DDDAB| JSR SearchForEquippedItem.
 ; The source line is |0DE395| JSR SearchForEquippedItem.
@@ -16102,6 +16255,7 @@ SearchForEquippedItem:
 
 ;===================================================================================================
 
+; Code. Starts X at $E3. A nonzero A replaces X with $FF. Stores X in $01 and $FF in $00, and returns with RTS.
 ; The source line is |0DDDB0| JSR GetPaletteMask.
 ; The source line is |0DDDB8| JSR GetPaletteMask.
 ; The source line is |0DDDC0| JSR GetPaletteMask.
@@ -16550,6 +16704,7 @@ DrawYItems:
 
 ;===================================================================================================
 
+; Code. Writes a masked $3CFB border and $3CFC and $3CF9 edges into the item box tilemap, fills the interior with $24F5, and returns with RTS. The mask is $00.
 ; The source line is |0DDDBB| JSR DrawEquippedItemBox.
 DrawEquippedItemBox:
 |0DE647| REP #$30
@@ -16631,6 +16786,7 @@ DrawEquippedItemBox:
 
 ;===================================================================================================
 
+; Code. Fills the ability tilemap with $24F5. Loads $7EF378 as a word and keeps the high byte, which tip symbols name ABILITY at $7EF379. For each set bit, copies ten words from AbilityText.main_jumble into the tilemap. Then draws the $24FB border and the fixed tiles at $1584, $15C4, $1546, and $1548, and returns with RTS.
 ; The source line is |0DDDC3| JSR DrawAbilityText.
 DrawAbilityText:
 |0DE6B6| REP #$30
@@ -16810,6 +16966,7 @@ DrawAbilityText:
 
 ;===================================================================================================
 
+; Code. Draws the gloves, boots, and flippers icons from $7EF354, $7EF355, and $7EF356. A zero gloves byte skips the lift text. Gloves equal to 1 calls SetLiftText with 0; any other nonzero gloves byte calls SetLiftText with 1. Returns with RTS.
 ; The source line is |0DDDC6| JSR DrawAbilityIcons.
 DrawAbilityIcons:
 |0DE7B7| REP #$30
@@ -16981,6 +17138,7 @@ PendantsWindow:
 
 ;===================================================================================================
 
+; Data. Nine rows of ten tile words. The cited loads copy CrystalsWindow.row0 through row8 into the tilemap at $12EA and the following rows.
 ; The source line is |0DEA67| LDA.w CrystalsWindow.row0,X.
 ; The source line is |0DEA6D| LDA.w CrystalsWindow.row1,X.
 ; The source line is |0DEA73| LDA.w CrystalsWindow.row2,X.
@@ -17042,6 +17200,7 @@ DrawProgressWindow:
 
 ;===================================================================================================
 
+; Code. Copies PendantsWindow rows into $12EA and the following tilemap rows. Draws the red pendant from bit 0 of $7EF374, the blue pendant from bit 1, and the green pendant from bit 2, using DrawMenuIcon. Returns with RTS.
 ; The source line is |0DE9CE| BCC DrawPendantsWindow.
 DrawPendantsWindow:
 |0DE9D3| REP #$30
@@ -17139,6 +17298,7 @@ DrawPendantsWindow:
 
 ;===================================================================================================
 
+; Code. Copies CrystalsWindow rows into $12EA and the following tilemap rows. For each set bit of $7EF37A, writes crystal tiles $2D44 and $2D45 at the matching position. The body comments name the missing-crystal labels 6, 1, 5, 7, 2, 4, and 3. Returns with RTS.
 ; The source line is |0DE9D0| JMP.w DrawCrystalsWindow.
 DrawCrystalsWindow:
 |0DEA62| REP #$30
@@ -17591,6 +17751,7 @@ DrawEquippedYItem:
 
 ;===================================================================================================
 
+; Code. Draws the pearl icon from $7EF357 at tilemap offset $16E0 and returns with RTS.
 ; The source line is |0DDDCC| JSR DrawMoonPearl.
 ; The source line is |0DE349| JSR DrawMoonPearl.
 DrawMoonPearl:
@@ -17625,6 +17786,7 @@ REPandSEP30:
 
 ;===================================================================================================
 
+; Data. Eight tile words: $2479, $247A, $247B, $247C, $248C, $24F5, $24F5, $24F5. The cited copies write them to $15AC and the following equipment label row.
 ; The source line is |0DEDB7| LDA.w EQUIPMENT,X.
 EQUIPMENT:
 |0DED09| dw $2479, $247A, $247B, $247C
@@ -17632,6 +17794,7 @@ EQUIPMENT:
 
 ;===================================================================================================
 
+; Data. Eight tile words: $2469 through $246F and $24F5. The cited copies write them to $16AC and the following dungeon-item label row.
 ; The source line is |0DEDBF| LDA.w DUNGEONITEM,X.
 DUNGEONITEM:
 |0DED19| dw $2469, $246A, $246B, $246C
@@ -17824,6 +17987,7 @@ DrawEquipmentWindow:
 
 ;===================================================================================================
 
+; Code. Draws the shield icon from $7EF35A at tilemap offset $15F2 and returns with RTS.
 ; The source line is |0DDDDA| JSR DrawShieldIcon.
 ; The source line is |0DE357| JSR DrawShieldIcon.
 DrawShieldIcon:
@@ -17847,6 +18011,7 @@ DrawShieldIcon:
 
 ;===================================================================================================
 
+; Code. Draws the mail icon from $7EF35B at tilemap offset $15F8 and returns with RTS.
 ; The source line is |0DDDDD| JSR DrawMailIcon.
 ; The source line is |0DE35A| JSR DrawMailIcon.
 DrawMailIcon:
@@ -17870,6 +18035,7 @@ DrawMailIcon:
 
 ;===================================================================================================
 
+; Code. When $040C is not $FF and the matching big-key bit of $7EF366 is set, calls CheckForDungeonPrize and draws ItemIcons.big_key with index 1 plus $02. When $040C is not $FF and the matching map bit of $7EF368 is set, draws ItemIcons.map with index 1. Returns with RTS.
 ; The source line is |0DDDE0| JSR DrawMapAndBigKey.
 ; The source line is |0DE35D| JSR DrawMapAndBigKey.
 DrawMapAndBigKey:
@@ -17954,6 +18120,7 @@ DrawMapAndBigKey:
 
 ;===================================================================================================
 
+; Code. Jumps through JumpTableLocal on $040C shifted right once. The fourteen table words, with body comments, select NoPrizeHad, CheckForBow, CheckForGloves, CheckForHookshot, CheckForHammer, CheckForSomaria, CheckForFireRod, CheckForBlueMail, CheckForMoonPearl, CheckForTitansMitt, CheckForMirrorShield, or CheckForRedMail. The body has no RTS.
 ; The source line is |0DEE70| JSR CheckForDungeonPrize.
 CheckForDungeonPrize:
 |0DEEB6| SEP #$30
@@ -17979,6 +18146,7 @@ CheckForDungeonPrize:
 
 ;===================================================================================================
 
+; Code. Clears $02 and $03 and returns with RTS.
 ; The pointer table entries are |0DEEC0| dw NoPrizeHad, |0DEEC2| dw NoPrizeHad, and |0DEEC8| dw NoPrizeHad.
 NoPrizeHad:
 |0DEEDC| STZ.b $02
@@ -17988,12 +18156,14 @@ NoPrizeHad:
 
 ;===================================================================================================
 
+; Code. Loads $7EF340. The body has no branch and no return; the next label is CheckThePrize, whose BEQ uses the zero flag from this load.
 ; The pointer table entry is |0DEEC4| dw CheckForBow.
 CheckForBow:
 |0DEEE1| LDA.l $7EF340
 
 ;===================================================================================================
 
+; Code. Branches to NoPrizeHad when the zero flag is set. The body has no return; a clear zero flag continues into HaveThePrize.
 ; The source line is |0DEEF2| BRA CheckThePrize.
 ; The source line is |0DEEF8| BRA CheckThePrize.
 ; The source line is |0DEEFE| BRA CheckThePrize.
@@ -18007,6 +18177,7 @@ CheckThePrize:
 
 ;===================================================================================================
 
+; Code. Stores 1 in $02, clears $03, and returns with RTS.
 ; The source line is |0DEF25| BEQ HaveThePrize.
 ; The source line is |0DEF32| BEQ HaveThePrize.
 HaveThePrize:
@@ -18018,6 +18189,7 @@ HaveThePrize:
 
 ;===================================================================================================
 
+; Code. Loads $7EF354 and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEEC6| dw CheckForGloves.
 CheckForGloves:
 |0DEEEE| LDA.l $7EF354
@@ -18025,6 +18197,7 @@ CheckForGloves:
 
 ;===================================================================================================
 
+; Code. Loads $7EF342 and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEECA| dw CheckForHookshot.
 CheckForHookshot:
 |0DEEF4| LDA.l $7EF342
@@ -18032,6 +18205,7 @@ CheckForHookshot:
 
 ;===================================================================================================
 
+; Code. Loads $7EF34B and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEECC| dw CheckForHammer.
 CheckForHammer:
 |0DEEFA| LDA.l $7EF34B
@@ -18039,6 +18213,7 @@ CheckForHammer:
 
 ;===================================================================================================
 
+; Code. Loads $7EF350 and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEECE| dw CheckForSomaria.
 CheckForSomaria:
 |0DEF00| LDA.l $7EF350
@@ -18046,6 +18221,7 @@ CheckForSomaria:
 
 ;===================================================================================================
 
+; Code. Loads $7EF345 and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEED0| dw CheckForFireRod.
 CheckForFireRod:
 |0DEF06| LDA.l $7EF345
@@ -18053,6 +18229,7 @@ CheckForFireRod:
 
 ;===================================================================================================
 
+; Code. Loads $7EF35B and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEED2| dw CheckForBlueMail.
 CheckForBlueMail:
 |0DEF0C| LDA.l $7EF35B
@@ -18060,6 +18237,7 @@ CheckForBlueMail:
 
 ;===================================================================================================
 
+; Code. Loads $7EF357 and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEED4| dw CheckForMoonPearl.
 CheckForMoonPearl:
 |0DEF12| LDA.l $7EF357
@@ -18067,6 +18245,7 @@ CheckForMoonPearl:
 
 ;===================================================================================================
 
+; Code. Loads $7EF354, decrements A, and branches to CheckThePrize. The body has no return.
 ; The pointer table entry is |0DEED6| dw CheckForTitansMitt.
 CheckForTitansMitt:
 |0DEF18| LDA.l $7EF354
@@ -18075,6 +18254,7 @@ CheckForTitansMitt:
 
 ;===================================================================================================
 
+; Code. Loads $7EF35A. Value $03 branches to HaveThePrize. Any other value clears $02 and $03 and returns with RTS.
 ; The pointer table entry is |0DEED8| dw CheckForMirrorShield.
 CheckForMirrorShield:
 |0DEF1F| LDA.l $7EF35A
@@ -18088,6 +18268,7 @@ CheckForMirrorShield:
 
 ;===================================================================================================
 
+; Code. Loads $7EF35B. Value $02 branches to HaveThePrize. Any other value clears $02 and $03 and returns with RTS.
 ; The pointer table entry is |0DEEDA| dw CheckForRedMail.
 CheckForRedMail:
 |0DEF2C| LDA.l $7EF35B
@@ -18101,6 +18282,7 @@ CheckForRedMail:
 
 ;===================================================================================================
 
+; Code. When $040C is not $FF and the matching compass bit of $7EF364 is set, draws ItemIcons.compass with index 1 at tilemap offset $16F2. Returns with RTS.
 ; The source line is |0DDDE3| JSR DrawCompass.
 ; The source line is |0DE360| JSR DrawCompass.
 DrawCompass:
@@ -18397,6 +18579,7 @@ DrawBottleSubmenu:
 
 ;===================================================================================================
 
+; Code. Repeatedly subtracts PowersOfTen, starting at 100 and then 10, counting each digit in $03 and $04, and stores the remainder in $05. Then converts the three digits: $7F stays $7F, and every other digit is ORed with $90. Returns with RTS.
 ; The source line is |0DFC7B| JSR HexToDec.
 ; The source line is |0DFCAB| JSR HexToDec.
 ; The source line is |0DFCCF| JSR HexToDec.
@@ -18487,6 +18670,7 @@ FullyRefillHealth:
 
 ;===================================================================================================
 
+; Code. Points $00 at $7EC768 and decrements $0208. A nonzero result clears carry and returns. Otherwise computes the heart tile index from $7EF36D, writes the HeartFlipTiles word for $0209, advances $0209 modulo 4, and when $0209 wraps calls RebuildHUD and clears $020A. Clears carry and returns with RTS.
 ; The source line is |0DDD11| JSR AnimateHeartRefill.
 AnimateHeartRefill:
 |0DF14F| SEP #$30
@@ -18596,6 +18780,7 @@ FullyRefillMagic:
 
 ;===================================================================================================
 
+; Data. Twenty pairs of eight tile words. Body comments name the pairs bow, boomerang, hookshot, bombs, mushroom, fire rod, ice rod, bombos, ether, quake, lamp, magic hammer, shovel, bug net, book of mudora, mushroom, cane of somaria, cane of byrna, magic cape, and letter. The cited loads copy ItemMenuNameText_YItems+$00,X and +$10,X.
 ; The source line is |0DECD1| LDA.w ItemMenuNameText_YItems+$00,X.
 ; The source line is |0DECD7| LDA.w ItemMenuNameText_YItems+$10,X.
 ItemMenuNameText_YItems:
@@ -18661,6 +18846,7 @@ ItemMenuNameText_YItems:
 
 ;===================================================================================================
 
+; Data. Eight pairs of eight tile words. Body comments name mushroom, bottle, life potion, magic potion, life and magic, fairy, bee, and golden bee. The cited loads copy ItemMenuNameText_Bottles+$00,X and +$10,X.
 ; The source line is |0DE2DC| LDA.w ItemMenuNameText_Bottles+$00,X.
 ; The source line is |0DE2E2| LDA.w ItemMenuNameText_Bottles+$10,X.
 ; The source line is |0DEBD6| LDA.w ItemMenuNameText_Bottles+$00,X.
@@ -18692,6 +18878,7 @@ ItemMenuNameText_Bottles:
 
 ;===================================================================================================
 
+; Data. Two rows of eight tile words. Body comments read まほうのこな and magic powder. The cited loads copy ItemMenuNameText_Powder+$00,X and +$10,X.
 ; The source line is |0DEC0D| LDA.w ItemMenuNameText_Powder+$00,X.
 ; The source line is |0DEC13| LDA.w ItemMenuNameText_Powder+$10,X.
 ItemMenuNameText_Powder:
@@ -18700,6 +18887,7 @@ ItemMenuNameText_Powder:
 
 ;===================================================================================================
 
+; Data. Two copies of the same eight-word pair. Body comments read オカリナ and ocarina. The cited loads copy ItemMenuNameText_Flute+$00,X and +$10,X.
 ; The source line is |0DEC7B| LDA.w ItemMenuNameText_Flute+$00,X.
 ; The source line is |0DEC81| LDA.w ItemMenuNameText_Flute+$10,X.
 ItemMenuNameText_Flute:
@@ -18711,6 +18899,7 @@ ItemMenuNameText_Flute:
 
 ;===================================================================================================
 
+; Data. Two pairs of eight tile words. Body comments name magic mirror and triforce. The cited loads copy ItemMenuNameText_Mirror+$00,X and +$10,X.
 ; The source line is |0DEC44| LDA.w ItemMenuNameText_Mirror+$00,X.
 ; The source line is |0DEC4A| LDA.w ItemMenuNameText_Mirror+$10,X.
 ItemMenuNameText_Mirror:
@@ -18722,6 +18911,7 @@ ItemMenuNameText_Mirror:
 
 ;===================================================================================================
 
+; Data. Three pairs of eight tile words. Body comments name bow and arrows, bow, and bow and silver arrows. The cited loads copy ItemMenuNameText_Bow+$00,X and +$10,X.
 ; The source line is |0DECB1| LDA.w ItemMenuNameText_Bow+$00,X.
 ; The source line is |0DECB7| LDA.w ItemMenuNameText_Bow+$10,X.
 ItemMenuNameText_Bow:
@@ -18736,6 +18926,7 @@ ItemMenuNameText_Bow:
 
 ;===================================================================================================
 
+; Data. Four-word menu icons grouped by local labels, with body comments naming each state: bows, booms, hook, bombs, powder, fire rod, ice rod, bombos, ether, quake, lamp, hammer, flute, net, book, bottles, somaria, byrna, cape, mirror, gloves, boots, flippers, pearl, unused nothing, sword, shield, mail, compass, big key, map, three pendants, white glove, and heart pieces. The cited loads pass these addresses to DrawMenuIcon, or index them while updating the HUD item tiles.
 ; The pointer table entries are |0DFAB3| dw ItemIcons.bows, |0DFAB5| dw ItemIcons.booms, |0DFAB7| dw ItemIcons.hook, |0DFAB9| dw ItemIcons.bombs, |0DFABB| dw ItemIcons.powder, |0DFABD| dw ItemIcons.fire_rod, |0DFABF| dw ItemIcons.ice_rod, |0DFAC1| dw ItemIcons.bombos, |0DFAC3| dw ItemIcons.ether, |0DFAC5| dw ItemIcons.quake, |0DFAC7| dw ItemIcons.lamp, |0DFAC9| dw ItemIcons.hammer, |0DFACB| dw ItemIcons.flute, |0DFACD| dw ItemIcons.net, |0DFACF| dw ItemIcons.book, |0DFAD1| dw ItemIcons.bottles, |0DFAD3| dw ItemIcons.somaria, |0DFAD5| dw ItemIcons.byrna, |0DFAD7| dw ItemIcons.cape, |0DFAD9| dw ItemIcons.mirror, |0DFADB| dw ItemIcons.gloves, |0DFADD| dw ItemIcons.boots, |0DFADF| dw ItemIcons.flippers, |0DFAE1| dw ItemIcons.pearl, |0DFAE3| dw ItemIcons.unused_nothing, |0DFAE5| dw ItemIcons.sword, |0DFAE7| dw ItemIcons.shield, |0DFAE9| dw ItemIcons.mail, |0DFAEB| dw ItemIcons.bottles, |0DFAED| dw ItemIcons.bottles, |0DFAEF| dw ItemIcons.bottles, |0DFAF1| dw ItemIcons.bottles, and |0DFAF3| dw ItemIcons.white_glove.
 ItemIcons:
 
@@ -18910,6 +19101,7 @@ ItemIcons:
 
 ;===================================================================================================
 
+; Data. Tile words for ability labels. .lifts holds lift 2 and lift 3. .main_jumble holds lift 1, read, talk, nothing, pull, run, swim, and pray. The cited loads copy those words into the ability tilemap.
 ; The source line is |0DE6F6| LDA.w AbilityText.main_jumble+0,X.
 ; The source line is |0DE6FC| LDA.w AbilityText.main_jumble+2,X.
 ; The source line is |0DE702| LDA.w AbilityText.main_jumble+4,X.
@@ -18968,6 +19160,7 @@ AbilityText:
 
 ;===================================================================================================
 
+; Data. Two words: 10 and 100. The cited compares and subtracts in HexToDec use PowersOfTen,Y.
 ; The source line is |0DF102| CMP.w PowersOfTen,Y.
 ; The source line is |0DF108| SBC.w PowersOfTen,Y.
 PowersOfTen:
@@ -18976,6 +19169,7 @@ PowersOfTen:
 
 ;===================================================================================================
 
+; Data. Three words, each $24A2. The cited pointer setup loads this address before drawing full hearts.
 ; The source line is |0DFBB6| LDA.b #FullHeartTiles.
 ; The source line is |0DFBBA| LDA.b #>FullHeartTiles.
 ; The source line is |0DFBBE| LDA.b #^FullHeartTiles.
@@ -18984,6 +19178,7 @@ FullHeartTiles:
 
 ;===================================================================================================
 
+; Data. Three words: $24A2, $24A1, $24A0. The cited pointer setup loads this address before drawing partial hearts.
 ; The source line is |0DFBE2| LDA.b #HeartTiles.
 ; The source line is |0DFBE6| LDA.b #>HeartTiles.
 ; The source line is |0DFBEA| LDA.b #^HeartTiles.
@@ -18992,6 +19187,7 @@ HeartTiles:
 
 ;===================================================================================================
 
+; Data. Four words: $24A3, $24A4, $24A3, $24A0. The cited loads in AnimateHeartRefill write one word from this table.
 ; The source line is |0DF191| LDA.l HeartFlipTiles+0,X.
 ; The source line is |0DF198| LDA.l HeartFlipTiles+1,X.
 HeartFlipTiles:
@@ -18999,12 +19195,14 @@ HeartFlipTiles:
 
 ;===================================================================================================
 
+; Data. Four bytes, each $01. The cited load in AnimateHeartRefill stores AllOnes,X into $0208.
 ; The source line is |0DF187| LDA.l AllOnes,X.
 AllOnes:
 |0DFA31| db $01, $01, $01, $01
 
 ;===================================================================================================
 
+; Data. Thirty bytes. Body comments map menu indices 0x00 through 0x14 to equip ids, and a later comment marks 0x15 through 0x1D unused. The cited load indexes the table by $0202 and stores the byte in $0303.
 ; The source line is |0DDFB2| LDA.l MenuToEquipID,X.
 MenuToEquipID:
 |0DFA35| db $00 ; 0x00 - Nothing
@@ -19043,6 +19241,7 @@ MenuToEquipID:
 
 ;===================================================================================================
 
+; Code. Returns with RTL without changing $1D when $7EF34A is zero, $7EC005 is zero, $0458 is nonzero, or $045A is nonzero. Otherwise increments $0458, and if $0414 is not 2 stores 1 in $1D. Returns with RTL.
 ; The source line is |028A0A| JSL RestoreTorchBackground.
 ; The source line is |029056| JSL RestoreTorchBackground.
 ; The source line is |0293DB| JSL RestoreTorchBackground.
@@ -19075,6 +19274,7 @@ RestoreTorchBackground:
 
 ;===================================================================================================
 
+; Code. Saves the bank, calls RebuildHUD, restores the bank, and returns with RTL.
 ; The source line is |07A1A4| JSL RebuildHUD_long.
 ; The source line is |07A1CF| JSL RebuildHUD_long.
 ; The source line is |07A205| JSL RebuildHUD_long.
@@ -19093,6 +19293,7 @@ RebuildHUD_long:
 
 ;===================================================================================================
 
+; Code. Stores 0 in $7EC017 and loads A with $FF. The body has no store of the key count and no return; the next instruction, under RebuildHUD_Keys, stores A in $7EF36F.
 ; The source line is |029C9C| JSL RebuildHUD_HideKeys.
 ; The source line is |029E64| JSL RebuildHUD_HideKeys.
 RebuildHUD_HideKeys:
@@ -19103,6 +19304,7 @@ RebuildHUD_HideKeys:
 
 ;===================================================================================================
 
+; Code. Stores A in $7EF36F. The body has no RTS or RTL. The following label is RebuildHUD_long2.
 ; The source line is |02816A| JSL RebuildHUD_Keys.
 ; The source line is |029A35| JSL RebuildHUD_Keys.
 RebuildHUD_Keys:
@@ -19147,6 +19349,7 @@ RebuildHUD:
 
 ;===================================================================================================
 
+; Code. Saves the bank and calls UpdateHUDBuffer, restores the bank, increments $16, and returns with RTS.
 ; The source line is |0DDFAC| JSR RebuildHUD_update.
 #RebuildHUD_update:
 |0DFAA5| REP #$30
@@ -19168,6 +19371,7 @@ RebuildHUD:
 
 ;===================================================================================================
 
+; Data. Thirty-three words pointing at ItemIcons groups, from bows through bottles, gloves, boots, flippers, pearl, unused nothing, sword, shield, mail, four more bottle pointers, and white glove. The bank_0D load indexes the table by ($0202 minus 1) times 2. The bank_0E loads use the current item index X, shifted left once, with no $0202 subtract.
 ; The source line is |0DFB87| LDA.w ItemIconPointers,X.
 ; The source line is |0EF7FF| LDA.l ItemIconPointers+0,X.
 ; The source line is |0EF805| LDA.l ItemIconPointers+1,X.
@@ -19218,6 +19422,7 @@ ItemIconPointers:
 
 ;===================================================================================================
 
+; Data. Twenty words, five columns and four rows of tilemap offsets from $11C8 through $1420. The cited loads index the table by the menu cursor.
 ; The source line is |0DE248| LDY.w MenuCursorPositions,X.
 ; The source line is |0DEB45| LDY.w MenuCursorPositions,X.
 ; The source line is |0DF07B| LDY.w MenuCursorPositions,X.
@@ -19229,6 +19434,7 @@ MenuCursorPositions:
 
 ;===================================================================================================
 
+; Code. When $7EF340 is nonzero, rewrites the bow status from the arrow count and the bow level, storing 1 through 4, and writes silver-arrow HUD digits when the bow byte is at least 3. Then, if $0202 is nonzero, loads the item level, forces 1 for bombs, and for the bottle slot loads the selected bottle contents. Copies four icon words from ItemIconPointers into $7EC74A, $7EC74C, $7EC78A, and $7EC78C. Returns with RTS. A zero $0202 returns without the icon copy.
 ; The source line is |0DFBB1| JSR UpdateHUDBuffer_update_item.
 UpdateHUDBuffer_update_item:
 |0DFB1D| SEP #$30
@@ -19348,12 +19554,14 @@ UpdateHUDBuffer_update_item:
 
 ;===================================================================================================
 
+; Code. Calls UpdateHUDBuffer_update_item. The body has no RTS; the next label is #UpdateHUDBuffer_skip_item.
 ; The source line is |0DFAAA| JSR UpdateHUDBuffer.
 UpdateHUDBuffer:
 |0DFBB1| JSR UpdateHUDBuffer_update_item
 
 ;===================================================================================================
 
+; Code. Points the heart draw at FullHeartTiles and $7EC768, sets the heart counters from $7EF36C, and calls UpdateHearts. Then points at HeartTiles. When $7EF36C differs from $7EF36D, subtracts 4 and compares again; both the equal path and the unequal path continue at the store of ($7EF36D plus 3) AND $00FC, then call UpdateHearts again. The body has no RTS; the next label is #UpdateHUDBuffer_skip_hearts.
 ; The source line is |0DDD21| JSR UpdateHUDBuffer_skip_item.
 #UpdateHUDBuffer_skip_item:
 |0DFBB4| SEP #$30
@@ -19712,6 +19920,7 @@ UNREACHABLE_0DFD1A:
 
 ;===================================================================================================
 
+; Code. While $00 is at least 8, subtracts 8 and calls DrawSingleHeart with Y=4 for a full heart, advancing X by 2. A remainder of 5 or more branches to DrawSingleHeart with Y=4. A remainder of 1 through 4 branches to DrawSingleHeart with Y=2. A remainder below 1 returns with RTS. The branches to DrawSingleHeart do not return to this routine.
 ; The source line is |0DFBDD| JSR UpdateHearts.
 ; The source line is |0DFC26| JSR UpdateHearts.
 UpdateHearts:
@@ -19754,6 +19963,7 @@ UpdateHearts:
 
 ;===================================================================================================
 
+; Code. When X is at least $14, sets X to 0 and adds $40 to the destination pointer $07. Copies the word at [$0A],Y to [$07] using X as the destination index, and returns with RTS.
 ; The source line is |0DFDDD| JSR DrawSingleHeart.
 ; The source line is |0DFDEC| BRA DrawSingleHeart.
 ; The source line is |0DFDF6| BRA DrawSingleHeart.
@@ -19779,6 +19989,7 @@ DrawSingleHeart:
 
 ;===================================================================================================
 
+; Data. Seventeen rows of four HUD tile words, from an empty gauge through the filled gauge. The cited loads copy MagicGaugeTiles+0,X through +6,X.
 ; The source line is |0DFC5B| LDA.w MagicGaugeTiles+0,X.
 ; The source line is |0DFC62| LDA.w MagicGaugeTiles+2,X.
 ; The source line is |0DFC69| LDA.w MagicGaugeTiles+4,X.
@@ -19804,6 +20015,7 @@ MagicGaugeTiles:
 
 ;===================================================================================================
 
+; Data. HUD tile words from $0DFE97 through $0DFFDF. The cited RebuildHUD move uses LDA.w #$0149, LDX.w #HUDTemplate, and MVN into $7EC700.
 ; The source line is |0DFA96| LDX.w #HUDTemplate.
 ; The source line is |0DFA9C| MVN ^HUDTemplate, $7E.
 HUDTemplate:

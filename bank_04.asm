@@ -2,6 +2,7 @@ org $048000
 
 ;===================================================================================================
 
+; Data. 2208 six-byte records. Each trailing comment lists four reconstructed values. The cited loads read bytes +0 through +5 of a record indexed by X. Bytes +0 through +3 are stored as the low bytes of four words, and bytes +4 and +5 are split into the high nibble and the low nibble of those words at $7F4420 through $7F4427.
 ; The source line is |02F48F| LDA.l Map32_BottomLeft+0,X.
 ; The source line is |02F496| LDA.l Map32_BottomLeft+1,X.
 ; The source line is |02F49D| LDA.l Map32_BottomLeft+2,X.
@@ -2220,6 +2221,7 @@ Map32_BottomLeft:
 
 ;===================================================================================================
 
+; Data. 2208 six-byte records. Each trailing comment lists four reconstructed values. The cited loads read bytes +0 through +5 of a record indexed by X. Bytes +0 through +3 are stored as the low bytes of four words, and bytes +4 and +5 are split into the high nibble and the low nibble of those words at $7F4430 through $7F4437.
 ; The source line is |02F4CF| LDA.l Map32_BottomRight+0,X.
 ; The source line is |02F4D6| LDA.l Map32_BottomRight+1,X.
 ; The source line is |02F4DD| LDA.l Map32_BottomRight+2,X.
@@ -4438,6 +4440,7 @@ Map32_BottomRight:
 
 ;===================================================================================================
 
+; Code. Compares A with $0DBF and with $0DC3. On either match it returns with RTL. Otherwise it stores A at $7EFA00 indexed by $04AC, stores the incoming X at $7EF800 under the same index, advances $04AC by 2, restores X and A, and returns with RTL. The body comments name $0DBF as MAP16.0DBF cut grass and $0DC3 as MAP16.0DC3 dirt patch.
 ; The source line is |02EC62| JSL MemorizeMap16Change.
 ; The source line is |02EC73| JSL MemorizeMap16Change.
 ; The source line is |02EC84| JSL MemorizeMap16Change.
@@ -4477,6 +4480,7 @@ MemorizeMap16Change:
 
 ;===================================================================================================
 
+; Data. Three words, $0826, $05A0, and $081A. HandlePegPuzzles loads one word at the indexed offset and compares it with the byte at $00 after $8A equals $0007, $7EF287 bit $0020 is clear, and $04C8 is not $FFFF. The index starts from $04C8, advances by 2 after a match, and is checked against $0006.
 ; The source line is |04E7C1| LDA.l TRPegLocations,X.
 TRPegLocations:
 |04E7A1| dw $0826, $05A0, $081A
@@ -4663,6 +4667,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets 16-bit A, X, and Y with REP #$31, calls GetMap16Object, loads Map16Definitions,X, masks that word with $01FF, and walks four pool entries starting at X=$0008. Each step subtracts 2 from X. BMI .exit restores 8-bit widths and returns with RTL. A mismatch against .tile_type,X loops on .check_next_tile. A mismatch of $8A against .screen_id,X loops on .check_next_screen. On a match it stores .special_id,X to $A0, stores .direction,X to $67, $0410, and $0416, shifts that direction until a set bit appears and stores the index to $0418 and $069C, sets $11 to $17 and $10 to $0B, restores 8-bit widths, and returns with RTL. Tip symbols name $8A as OWSCR.
 ; The source line is |02A925| JSL CheckForSpecialOverworldTrigger.
 CheckForSpecialOverworldTrigger:
 |04E889| REP #$31
@@ -4727,6 +4732,7 @@ CheckForSpecialOverworldTrigger:
 
 ;===================================================================================================
 
+; Code. Adds $000C to $20, stores that sum, subtracts $0708, masks with $070A, shifts left three times, and keeps the result in $06. Adds $0008 to $22, shifts right three times, subtracts $070C, masks with $070E, adds $06, copies the index to Y and X, loads $7E2000,X, shifts that value left three times into X, and returns with RTS. Tip symbols name $20 as POSY, $22 as POSX, and $7E2000 as TMAPA.
 ; The source line is |04E88B| JSR GetMap16Object.
 ; The source line is |04E925| JSR GetMap16Object.
 GetMap16Object:
@@ -4794,6 +4800,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Restores 8-bit A, X, and Y with SEP #$30 and returns with RTL.
 ; The source line is |04E938| BMI EXIT_04E920.
 #EXIT_04E920:
 |04E920| SEP #$30
@@ -4802,6 +4809,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets 16-bit A, X, and Y with REP #$31, calls GetMap16Object, loads Map16Definitions,X, masks that word with $01FF, and walks three pool entries starting at X=$0006. Each step subtracts 2 from X. BMI EXIT_04E920 leaves through the shared exit that restores 8-bit widths and returns with RTL. A mismatch against .tile_type,X loops on .check_next_tile. A mismatch of $8A against .screen_id,X loops on .check_next_screen. On a match it restores 8-bit widths, stores .direction,X to $67, shifts that direction until a set bit appears and stores the index to $0418, shifts the same direction again and stores the index to $069C, sets $11 to $24, clears $B0 and $A0, and returns with RTL. Tip symbols name $8A as OWSCR.
 ; The source line is |02AA82| JSL CheckForReturnTrigger.
 CheckForReturnTrigger:
 |04E923| REP #$31
@@ -4883,6 +4891,7 @@ NULL_04E96F:
 
 ;===================================================================================================
 
+; Data. Nineteen 24-bit pointers. ApplyRoomHolesOverlay loads the pointer only when $BA is zero. When $BA is zero, it multiplies $04BA by 3 and loads the high and low bytes of the entry at that index into $B8 and $B7, then calls DrawRoomOverlay.
 ; The source line is |01B850| LDA.l OverlayDataPointers+1,X.
 ; The source line is |01B856| LDA.l OverlayDataPointers+0,X.
 OverlayDataPointers:
@@ -4908,6 +4917,7 @@ OverlayDataPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 14 three-byte records, then $FF, $FF. Trailing comments name object ids $A4. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9A0| dl OverlayData_00.
 OverlayData_00:
 |04E9D9| db $AC, $38, $A4 ; 0x0A4: Pit ⇲ | { 2B, 0E } | Size: 00
@@ -4928,6 +4938,7 @@ OverlayData_00:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 13 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9A3| dl OverlayData_01.
 OverlayData_01:
 |04EA05| db $58, $58, $A4 ; 0x0A4: Pit ⇲ | { 16, 16 } | Size: 00
@@ -4947,6 +4958,7 @@ OverlayData_01:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 13 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9A6| dl OverlayData_02.
 OverlayData_02:
 |04EA2E| db $B8, $80, $A4 ; 0x0A4: Pit ⇲ | { 2E, 20 } | Size: 00
@@ -4966,6 +4978,7 @@ OverlayData_02:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 13 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9A9| dl OverlayData_03.
 OverlayData_03:
 |04EA57| db $B8, $38, $A4 ; 0x0A4: Pit ⇲ | { 2E, 0E } | Size: 00
@@ -4985,6 +4998,7 @@ OverlayData_03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 13 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9AC| dl OverlayData_04.
 OverlayData_04:
 |04EA80| db $A0, $70, $A4 ; 0x0A4: Pit ⇲ | { 28, 1C } | Size: 00
@@ -5004,6 +5018,7 @@ OverlayData_04:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. One three-byte record, then $FF, $FF. Trailing comments name object ids $A4. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9AF| dl OverlayData_05.
 OverlayData_05:
 |04EAA9| db $78, $78, $A4 ; 0x0A4: Pit ⇲ | { 1E, 1E } | Size: 00
@@ -5011,6 +5026,7 @@ OverlayData_05:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 17 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9B2| dl OverlayData_06.
 OverlayData_06:
 |04EAAE| db $28, $9C, $A4 ; 0x0A4: Pit ⇲ | { 0A, 27 } | Size: 00
@@ -5034,6 +5050,7 @@ OverlayData_06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 17 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9B5| dl OverlayData_07.
 OverlayData_07:
 |04EAE3| db $28, $AC, $A4 ; 0x0A4: Pit ⇲ | { 0A, 2B } | Size: 00
@@ -5057,6 +5074,7 @@ OverlayData_07:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9B8| dl OverlayData_08.
 OverlayData_08:
 |04EB18| db $30, $68, $A4 ; 0x0A4: Pit ⇲ | { 0C, 1A } | Size: 00
@@ -5068,6 +5086,7 @@ OverlayData_08:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9BB| dl OverlayData_09.
 OverlayData_09:
 |04EB29| db $30, $78, $A4 ; 0x0A4: Pit ⇲ | { 0C, 1E } | Size: 00
@@ -5079,6 +5098,7 @@ OverlayData_09:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9BE| dl OverlayData_0A.
 OverlayData_0A:
 |04EB3A| db $78, $58, $A4 ; 0x0A4: Pit ⇲ | { 1E, 16 } | Size: 00
@@ -5087,6 +5107,7 @@ OverlayData_0A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9C1| dl OverlayData_0B.
 OverlayData_0B:
 |04EB42| db $78, $38, $A4 ; 0x0A4: Pit ⇲ | { 1E, 0E } | Size: 00
@@ -5095,6 +5116,7 @@ OverlayData_0B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 12 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9C4| dl OverlayData_0C.
 OverlayData_0C:
 |04EB4A| db $28, $B0, $A4 ; 0x0A4: Pit ⇲ | { 0A, 2C } | Size: 00
@@ -5113,6 +5135,7 @@ OverlayData_0C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 12 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9C7| dl OverlayData_0D.
 OverlayData_0D:
 |04EB70| db $40, $B0, $A4 ; 0x0A4: Pit ⇲ | { 10, 2C } | Size: 00
@@ -5131,6 +5154,7 @@ OverlayData_0D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 9 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9CA| dl OverlayData_0E.
 OverlayData_0E:
 |04EB96| db $30, $48, $A4 ; 0x0A4: Pit ⇲ | { 0C, 12 } | Size: 00
@@ -5146,6 +5170,7 @@ OverlayData_0E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 9 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9CD| dl OverlayData_0F.
 OverlayData_0F:
 |04EBB3| db $68, $38, $A4 ; 0x0A4: Pit ⇲ | { 1A, 0E } | Size: 00
@@ -5161,6 +5186,7 @@ OverlayData_0F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9D0| dl OverlayData_10.
 OverlayData_10:
 |04EBD0| db $98, $30, $A4 ; 0x0A4: Pit ⇲ | { 26, 0C } | Size: 00
@@ -5173,6 +5199,7 @@ OverlayData_10:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 three-byte records, then $FF, $FF. Trailing comments name object ids $A4, $C7. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9D3| dl OverlayData_11.
 OverlayData_11:
 |04EBE4| db $98, $30, $C7 ; 0x0C7: Floor 4 ⇲ | { 26, 0C } | Size: 00
@@ -5185,6 +5212,7 @@ OverlayData_11:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 three-byte records, then $FF, $FF. Trailing comments name object ids $A4. The pointer-table entry selects this stream. DrawRoomOverlay reads each record until $FFFF: a third byte of $A4 draws hole tiles, and any other third byte draws solid floor tiles.
 ; The pointer table entry is |04E9D6| dl OverlayData_12.
 OverlayData_12:
 |04EBF8| db $20, $20, $A4 ; 0x0A4: Pit ⇲ | { 08, 08 } | Size: 00
@@ -5198,6 +5226,7 @@ OverlayData_12:
 
 ;===================================================================================================
 
+; Data. Eight 24-bit pointers. The cited consumer reads one room-stream byte, shifts it right twice, multiplies the result by 3, and loads the high and low bytes of the entry at that index into $B8 and $B7, then calls RoomDraw_DrawAllObjects.
 ; The source line is |018826| LDA.l RoomLayoutPointers+1,X.
 ; The source line is |01882C| LDA.l RoomLayoutPointers+0,X.
 RoomLayoutPointers:
@@ -5212,6 +5241,7 @@ RoomLayoutPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 34 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC0F| dl RoomLayout_00.
 RoomLayout_00:
 |04EC27| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5252,6 +5282,7 @@ RoomLayout_00:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 21 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC12| dl RoomLayout_01.
 RoomLayout_01:
 |04EC8F| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5279,6 +5310,7 @@ RoomLayout_01:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 30 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC15| dl RoomLayout_02.
 RoomLayout_02:
 |04ECD0| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5315,6 +5347,7 @@ RoomLayout_02:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 30 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC18| dl RoomLayout_03.
 RoomLayout_03:
 |04ED2C| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5351,6 +5384,7 @@ RoomLayout_03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 22 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC1B| dl RoomLayout_04.
 RoomLayout_04:
 |04ED88| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5379,6 +5413,7 @@ RoomLayout_04:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 30 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC1E| dl RoomLayout_05.
 RoomLayout_05:
 |04EDCC| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5415,6 +5450,7 @@ RoomLayout_05:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 30 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC21| dl RoomLayout_06.
 RoomLayout_06:
 |04EE28| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5451,6 +5487,7 @@ RoomLayout_06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 13 object records, then $FF, $FF. Trailing comments name walls, ceilings, and corners. Wall and ceiling comments include coordinates and Size:. Corner comments include a coordinate pair and no size. The pointer-table entry selects this stream. The cited consumer stores the pointer and calls RoomDraw_DrawAllObjects. That reader stops on $FFFF, and a $FFF0 word switches it to door entries.
 ; The pointer table entry is |04EC24| dl RoomLayout_07.
 RoomLayout_07:
 |04EE84| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
@@ -5470,6 +5507,7 @@ RoomLayout_07:
 
 ;===================================================================================================
 
+; Data. Five three-byte records, then $FF, $FF. Each record's trailing comment names object $0C9 flood water (medium), a coordinate pair, and a size. Both cited sites write this table's bank to $B9, pass the table address to RoomTag_OperateWaterFlooring, and that routine reads three-byte records until $FFFF.
 ; The source line is |019C24| LDA.w #^WaterOverlayData.
 ; The source line is |019C29| LDA.w #WaterOverlayData.
 ; The source line is |01CBAC| LDA.w #^WaterOverlayData.
@@ -5673,6 +5711,7 @@ LightableTorches:
 
 ;===================================================================================================
 
+; Data. Two 60-byte blocks. Each byte's trailing comment names a save offset from $x340 through $x37B. InitializeSaveFile copies 30 words from this table at Y into $700340,X. Y starts at $003C, and a gated path sets Y to $0000 before the copy.
 ; The source line is |0CDB41| LDA.b #^DefaultSaveFileItems.
 ; The source line is |0CDBAB| LDA.w DefaultSaveFileItems,Y.
 DefaultSaveFileItems:
@@ -5804,6 +5843,7 @@ DefaultSaveFileItems:
 
 ;===================================================================================================
 
+; Data. 320 sixteen-bit pointers. 131 of the entries have a trailing comment that says shared. LoadRoomHeader doubles $A0, loads the word at that index, stores it to $0D, stores this table's bank to $0F, and then reads bytes through [$0D] starting at Y=$0000. Tip symbols name $A0 as ROOM.
 ; The source line is |01B5DC| LDA.l RoomHeaderPointers,X.
 ; The source line is |01B5E6| LDA.b #^RoomHeaderPointers.
 RoomHeaderPointers:
@@ -11012,6 +11052,7 @@ NULL_04FCDD:
 
 ;===================================================================================================
 
+; Data. A compressed byte stream. Trailing comments name Repeat byte, Repeat word, Raw block, Copy past, and EXT Repeat byte commands, and the stream ends at $FF. DecompressEnemyDamageSubclasses writes this address into $C8, $C9, and $CA and then calls Decompress_bank02.
 ; The source line is |02FBE1| LDA.b #EnemyDamageCompressed.
 ; The source line is |02FBE5| LDA.b #>EnemyDamageCompressed.
 ; The source line is |02FBE9| LDA.b #^EnemyDamageCompressed.

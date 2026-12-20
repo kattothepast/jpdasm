@@ -957,6 +957,7 @@ DrawObjects:
 
 ;===================================================================================================
 
+; Data. Four words naming RoomDraw_Door_North, RoomDraw_Door_South, RoomDraw_Door_West, and RoomDraw_Door_East. LDA.l DoorDrawRoutines,X loads one of those words.
 ; The source line is |01892F| LDA.l DoorDrawRoutines,X.
 DoorDrawRoutines:
 |0186F0| dw RoomDraw_Door_North
@@ -966,6 +967,7 @@ DoorDrawRoutines:
 
 ;===================================================================================================
 
+; Data. Twenty-two long pointers. .upper_layer holds eleven longs based at $7E2000, and .lower_layer holds eleven longs based at $7E4000. The cited loads read those longs.
 ; The source line is |018854| LDA.l RoomData_TilemapPointers.lower_layer+1,X.
 ; The source line is |018869| LDA.l RoomData_TilemapPointers.upper_layer+1,X.
 ; The source line is |0189DF| LDA.l RoomData_TilemapPointers.lower_layer+0,X.
@@ -1299,6 +1301,7 @@ LoadAndBuildRoom:
 
 ;===================================================================================================
 
+; Code. Clears $B2 and $B4, reads a word from [$B7],Y. $FFFF returns. $FFF0 advances $BA by 2 and then reads door words until $FFFF, calling RoomDraw_DoorObject. Other words call RoomDraw_RoomObject. Returns with RTS.
 ; The source line is |018834| JSR RoomDraw_DrawAllObjects.
 ; The source line is |01884A| JSR RoomDraw_DrawAllObjects.
 ; The source line is |01885F| JSR RoomDraw_DrawAllObjects.
@@ -1350,6 +1353,7 @@ RoomDraw_DrawAllObjects:
 
 ;===================================================================================================
 
+; Code. Takes the high nibble of the door word into $02, stores the high byte in $0A and $04, indexes DoorDrawRoutines with the low two bits, and jumps through the loaded word at $000E. This window has no RTS.
 ; The source line is |01890D| JSR RoomDraw_DoorObject.
 RoomDraw_DoorObject:
 |018916| AND.w #$00F0
@@ -1379,6 +1383,7 @@ RoomDraw_DoorObject:
 
 ;===================================================================================================
 
+; Code. Selects subtype 2 when the low byte AND $FC equals $FC, otherwise reads the next stream bytes, stores size bits in $B2 and $B4, indexes DrawObjects type1, type2, or type3 routine and data-offset tables, and jumps through the loaded routine word. This window has no RTS.
 ; The source line is |0188F8| JSR RoomDraw_RoomObject.
 RoomDraw_RoomObject:
 |01893C| SEP #$20
@@ -1510,6 +1515,7 @@ RoomDraw_RoomObject:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX #$001E; LDA RoomData_TilemapPointers.lower_layer+0,X; STA $BF,X; LDA RoomData_TilemapPointers.lower_layer+1,X; STA $C0,X; DEX; DEX; DEX; BPL .next_pointer_a; LDY $BA; INC $BA; STZ $0C; LDA [$B7],Y; PHA; AND #$00F0; STA $0490; TAX; JSR RoomDraw_FloorChunks; LDX #$001E; LDA RoomData_TilemapPointers.upper_layer+1,X; STA $C0,X; DEX; DEX; DEX; BPL .next_pointer_b; STZ $0C; PLA; AND #$000F; ASL A; ASL A; ASL A; ASL A; STA $046A; TAX. Transfers to RoomDraw_FloorChunks. This window has no RTS or RTL.
 ; The source line is |01880F| JSR RoomDraw_DrawFloors.
 RoomDraw_DrawFloors:
 |0189DC| LDX.w #$001E
@@ -1573,6 +1579,7 @@ RoomDraw_DrawFloors:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY $0C; LDA RoomQuadrantDataOffset,Y; TAY; LDA #$0008; STA $0E; LDA #$0008; JSR RoomDraw_A_Many32x32Blocks; ADC #$01C0; TAY; DEC $0E; BNE .next_square; INC $0C; INC $0C; LDA $0C; CMP #$0008; BNE .next_super; RTS. Transfers to RoomDraw_A_Many32x32Blocks. Returns with RTS.
 ; The source line is |018A00| JSR RoomDraw_FloorChunks.
 ; The source line is |01A25A| JMP.w RoomDraw_FloorChunks.
 RoomDraw_FloorChunks:
@@ -1607,6 +1614,7 @@ RoomDraw_FloorChunks:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0A; LDA #$0002; STA $04; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; LDA RoomDrawObjectData+6,X; STA [$C8],Y; LDA RoomDrawObjectData+8,X; STA [$CB],Y; LDA RoomDrawObjectData+10,X; STA [$CE],Y; LDA RoomDrawObjectData+12,X; STA [$D1],Y; LDA RoomDrawObjectData+14,X; STA [$D4],Y; TYA; CLC; ADC #$0100; TAY; DEC $04; BNE .next_block; TYA; SEC; SBC #$01F8; TAY; DEC $0A; BNE .next_set; CLC; RTS. Returns with RTS.
 ; The source line is |018A2D| JSR RoomDraw_A_Many32x32Blocks.
 ; The source line is |018FAB| JSR RoomDraw_A_Many32x32Blocks.
 ; The source line is |0195DE| JSR RoomDraw_A_Many32x32Blocks.
@@ -1666,6 +1674,7 @@ RoomDraw_A_Many32x32Blocks:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to15or26; LDA #$0100; JMP RoomDraw_Downwards4x2VariableSpacing. Transfers to RoomDraw_GetSize_1to15or26, RoomDraw_Downwards4x2VariableSpacing. This window has no RTS or RTL.
 ; The pointer table entries are |0182C2| dw RoomDraw_Downwards4x2_1to15or26, |0182C4| dw RoomDraw_Downwards4x2_1to15or26, |018320| dw RoomDraw_Downwards4x2_1to15or26, and |018322| dw RoomDraw_Downwards4x2_1to15or26.
 RoomDraw_Downwards4x2_1to15or26:
 |018A89| JSR RoomDraw_GetSize_1to15or26
@@ -1675,6 +1684,7 @@ RoomDraw_Downwards4x2_1to15or26:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to15or26; STX $0A; LDA #$0002; JSR RoomDraw_Nx4; LDX $0A; DEC $B2; BNE .next. Transfers to RoomDraw_GetSize_1to15or26, RoomDraw_Nx4. This window has no RTS or RTL.
 ; The pointer table entries are |018202| dw RoomDraw_Rightwards2x4_1to15or26, |018204| dw RoomDraw_Rightwards2x4_1to15or26, |01836C| dw RoomDraw_Rightwards2x4_1to15or26, and |01836E| dw RoomDraw_Rightwards2x4_1to15or26.
 RoomDraw_Rightwards2x4_1to15or26:
 |018A92| JSR RoomDraw_GetSize_1to15or26
@@ -1692,12 +1702,14 @@ RoomDraw_Rightwards2x4_1to15or26:
 
 ;===================================================================================================
 
+; Code. The body is RTS.
 ; The pointer table entries are |0182A8| dw RoomDraw_Nothing_B, |0182E4| dw RoomDraw_Nothing_B, |0182FC| dw RoomDraw_Nothing_B, |01832E| dw RoomDraw_Nothing_B, |018330| dw RoomDraw_Nothing_B, |018332| dw RoomDraw_Nothing_B, |018334| dw RoomDraw_Nothing_B, |018336| dw RoomDraw_Nothing_B, |018338| dw RoomDraw_Nothing_B, |01833A| dw RoomDraw_Nothing_B, |01833C| dw RoomDraw_Nothing_B, |01833E| dw RoomDraw_Nothing_B, |01835A| dw RoomDraw_Nothing_B, |01835C| dw RoomDraw_Nothing_B, |01835E| dw RoomDraw_Nothing_B, |01837C| dw RoomDraw_Nothing_B, |01837E| dw RoomDraw_Nothing_B, |0183D2| dw RoomDraw_Nothing_B, |0183D4| dw RoomDraw_Nothing_B, |0183D6| dw RoomDraw_Nothing_B, |0183D8| dw RoomDraw_Nothing_B, |0183DA| dw RoomDraw_Nothing_B, |0183DC| dw RoomDraw_Nothing_B, |0183DE| dw RoomDraw_Nothing_B, |0183E0| dw RoomDraw_Nothing_B, |0183E2| dw RoomDraw_Nothing_B, |0183E4| dw RoomDraw_Nothing_B, |0183E6| dw RoomDraw_Nothing_B, |0183E8| dw RoomDraw_Nothing_B, |0183EA| dw RoomDraw_Nothing_B, |0183EC| dw RoomDraw_Nothing_B, |0183EE| dw RoomDraw_Nothing_B, and |0186EE| dw RoomDraw_Nothing_B.
 RoomDraw_Nothing_B:
 |018AA3| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXA; TYX; TAY; JSR RoomDraw_GetSize_1to16; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E4002,X; STA $7E2002,X; LDA RoomDrawObjectData+4,Y; STA $7E4004,X; STA $7E2004,X; LDA RoomDrawObjectData+6,Y; STA $7E4006,X; STA $7E2006,X; LDA RoomDrawObjectData+8,Y; STA $7E4080,X; STA $7E2080,X; LDA RoomDrawObjectData+10,Y; STA $7E4082,X; STA $7E2082,X; LDA RoomDrawObjectData+12,Y; STA $7E4084,X; STA $7E2084,X; LDA RoomDrawObjectData+14,Y; STA $7E4086,X; STA $7E2086,X; TXA; CLC; ADC #$0100; TAX; DEC $B2; BNE .next_row; RTS. Transfers to RoomDraw_GetSize_1to16. Returns with RTS.
 ; The pointer table entries are |0182C6| dw RoomDraw_Downwards4x2_1to16_BothBG and |0182C8| dw RoomDraw_Downwards4x2_1to16_BothBG.
 RoomDraw_Downwards4x2_1to16_BothBG:
 |018AA4| TXA
@@ -1751,6 +1763,7 @@ RoomDraw_Downwards4x2_1to16_BothBG:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXA; TYX; TAY; JSR RoomDraw_GetSize_1to16; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E4180,X; STA $7E2180,X; LDA RoomDrawObjectData+8,Y; STA $7E4002,X; STA $7E2002,X; LDA RoomDrawObjectData+10,Y; STA $7E4082,X; STA $7E2082,X; LDA RoomDrawObjectData+12,Y; STA $7E4102,X; STA $7E2102,X; LDA RoomDrawObjectData+14,Y; STA $7E4182,X; STA $7E2182,X; INX; INX; INX; INX; DEC $B2; BNE .next_row; RTS. Transfers to RoomDraw_GetSize_1to16. Returns with RTS.
 ; The pointer table entries are |018206| dw RoomDraw_Rightwards2x4_1to16 and |018208| dw RoomDraw_Rightwards2x4_1to16.
 RoomDraw_Rightwards2x4_1to16:
 |018B0D| TXA
@@ -1804,6 +1817,7 @@ RoomDraw_Rightwards2x4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; BRA RoomDraw_Downwards2x2_1to15or32.next. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards2x2_1to15or32.next. This window has no RTS or RTL.
 ; The pointer table entries are |0182CE| dw RoomDraw_Downwards2x2_1to16, |0182D0| dw RoomDraw_Downwards2x2_1to16, and |0182FA| dw RoomDraw_Downwards2x2_1to16.
 RoomDraw_Downwards2x2_1to16:
 |018B74| JSR RoomDraw_GetSize_1to16
@@ -1812,6 +1826,7 @@ RoomDraw_Downwards2x2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; BRA RoomDraw_Rightwards2x2_1to15or32.next. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Rightwards2x2_1to15or32.next. This window has no RTS or RTL.
 ; The pointer table entries are |01820E| dw RoomDraw_Rightwards2x2_1to16, |018210| dw RoomDraw_Rightwards2x2_1to16, and |0182A6| dw RoomDraw_Rightwards2x2_1to16.
 RoomDraw_Rightwards2x2_1to16:
 |018B79| JSR RoomDraw_GetSize_1to16
@@ -1820,6 +1835,7 @@ RoomDraw_Rightwards2x2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to15or32; JSR RoomDraw_Downwards2x2; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to15or32, RoomDraw_Downwards2x2. Returns with RTS.
 ; The pointer table entries are |0182C0| dw RoomDraw_Downwards2x2_1to15or32, |018324| dw RoomDraw_Downwards2x2_1to15or32, and |018326| dw RoomDraw_Downwards2x2_1to15or32.
 RoomDraw_Downwards2x2_1to15or32:
 |018B7E| JSR RoomDraw_GetSize_1to15or32
@@ -1834,6 +1850,7 @@ RoomDraw_Downwards2x2_1to15or32:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to15or32; JSR RoomDraw_Rightwards2x2; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to15or32, RoomDraw_Rightwards2x2. Returns with RTS.
 ; The pointer table entries are |018200| dw RoomDraw_Rightwards2x2_1to15or32, |018370| dw RoomDraw_Rightwards2x2_1to15or32, and |018372| dw RoomDraw_Rightwards2x2_1to15or32.
 RoomDraw_Rightwards2x2_1to15or32:
 |018B89| JSR RoomDraw_GetSize_1to15or32
@@ -1848,6 +1865,7 @@ RoomDraw_Rightwards2x2_1to15or32:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INC $B2; INC $B4; LDA $B2; STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; STA [$C2],Y; STA [$C5],Y; STA [$C8],Y; STA [$CB],Y; STA [$CE],Y; STA [$D1],Y; STA [$D4],Y; TYA; CLC; ADC #$0100; TAY; LDA RoomDrawObjectData+0,X; STA [$BF],Y; STA [$C2],Y; STA [$C5],Y; STA [$C8],Y; STA [$CB],Y; STA [$CE],Y; STA [$D1],Y; STA [$D4],Y; TYA; SEC; SBC #$00F8; TAY; DEC $0A; BNE .next_square; LDA $08; CLC; ADC #$0200; STA $08; TAY; DEC $B4; BNE .next_super_square; RTS. Returns with RTS.
 ; The pointer table entries are |018380| dw RoomDraw_4x4BlocksIn4x4SuperSquare and |018384| dw RoomDraw_4x4BlocksIn4x4SuperSquare.
 RoomDraw_4x4BlocksIn4x4SuperSquare:
 |018B94| INC.b $B2
@@ -1905,6 +1923,7 @@ RoomDraw_4x4BlocksIn4x4SuperSquare:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; JSR RoomDraw_Repeated1x1_CachedCount; ADC #$0080; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. Returns with RTS.
 ; The pointer table entry is |018340| dw RoomDraw_DiagonalCeilingTopLeftA.
 RoomDraw_DiagonalCeilingTopLeftA:
 |018BE0| LDA.w #$0004
@@ -1924,6 +1943,7 @@ RoomDraw_DiagonalCeilingTopLeftA:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; INC $B4; LDA $B4; JSR RoomDraw_Repeated1x1; ADC #$0080; STA $08; TAY; INC $B4; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1. Returns with RTS.
 ; The pointer table entry is |018342| dw RoomDraw_DiagonalCeilingBottomLeftA.
 RoomDraw_DiagonalCeilingBottomLeftA:
 |018BF4| LDA.w #$0004
@@ -1949,6 +1969,7 @@ RoomDraw_DiagonalCeilingBottomLeftA:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; JSR RoomDraw_Repeated1x1_CachedCount; ADC #$0082; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. Returns with RTS.
 ; The pointer table entry is |018344| dw RoomDraw_DiagonalCeilingTopRightA.
 RoomDraw_DiagonalCeilingTopRightA:
 |018C0E| LDA.w #$0004
@@ -1968,6 +1989,7 @@ RoomDraw_DiagonalCeilingTopRightA:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; JSR RoomDraw_Repeated1x1_CachedCount; SEC; SBC #$007E; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. Returns with RTS.
 ; The pointer table entry is |018346| dw RoomDraw_DiagonalCeilingBottomRightA.
 RoomDraw_DiagonalCeilingBottomRightA:
 |018C22| LDA.w #$0004
@@ -1988,6 +2010,7 @@ RoomDraw_DiagonalCeilingBottomRightA:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; STX $0A; LDA #$0002; JSR RoomDraw_Nx4; TYA; CLC; ADC #$0008; TAY; LDX $0A; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4. Returns with RTS.
 ; The pointer table entries are |01820A| dw RoomDraw_Rightwards2x4spaced4_1to16_BothBG and |01820C| dw RoomDraw_Rightwards2x4spaced4_1to16_BothBG.
 RoomDraw_Rightwards2x4spaced4_1to16_BothBG:
 |018C37| JSR RoomDraw_GetSize_1to16
@@ -2012,6 +2035,7 @@ RoomDraw_Rightwards2x4spaced4_1to16_BothBG:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDA #$0300; JMP RoomDraw_Downwards4x2VariableSpacing. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards4x2VariableSpacing. This window has no RTS or RTL.
 ; The pointer table entries are |0182CA| dw RoomDraw_DownwardsDecor4x2spaced4_1to16 and |0182CC| dw RoomDraw_DownwardsDecor4x2spaced4_1to16.
 RoomDraw_DownwardsDecor4x2spaced4_1to16:
 |018C4F| JSR RoomDraw_GetSize_1to16
@@ -2021,6 +2045,7 @@ RoomDraw_DownwardsDecor4x2spaced4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0007; JSR RoomDraw_GetSize_1to16_timesA; JMP RoomDraw_DrawDiagonalAcute_start. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_DrawDiagonalAcute_start. This window has no RTS or RTL.
 ; The pointer table entries are |018212| dw RoomDraw_DiagonalAcute_1to16, |018218| dw RoomDraw_DiagonalAcute_1to16, |01821A| dw RoomDraw_DiagonalAcute_1to16, |018220| dw RoomDraw_DiagonalAcute_1to16, |018222| dw RoomDraw_DiagonalAcute_1to16, and |018228| dw RoomDraw_DiagonalAcute_1to16.
 RoomDraw_DiagonalAcute_1to16:
 |018C58| LDA.w #$0007
@@ -2030,6 +2055,7 @@ RoomDraw_DiagonalAcute_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0007; JSR RoomDraw_GetSize_1to16_timesA; JMP RoomDraw_DrawDiagonalGrave_start. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_DrawDiagonalGrave_start. This window has no RTS or RTL.
 ; The pointer table entries are |018214| dw RoomDraw_DiagonalGrave_1to16, |018216| dw RoomDraw_DiagonalGrave_1to16, |01821C| dw RoomDraw_DiagonalGrave_1to16, |01821E| dw RoomDraw_DiagonalGrave_1to16, |018224| dw RoomDraw_DiagonalGrave_1to16, and |018226| dw RoomDraw_DiagonalGrave_1to16.
 RoomDraw_DiagonalGrave_1to16:
 |018C61| LDA.w #$0007
@@ -2039,6 +2065,7 @@ RoomDraw_DiagonalGrave_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXA; TYX; TAY; LDA #$0006; JSR RoomDraw_GetSize_1to16_timesA; LDA #$FF82; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E4180,X; STA $7E2180,X; LDA RoomDrawObjectData+8,Y; STA $7E4200,X; STA $7E2200,X; TXA; CLC; ADC $0E; TAX; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entries are |01822A| dw RoomDraw_DiagonalAcute_1to16_BothBG, |018230| dw RoomDraw_DiagonalAcute_1to16_BothBG, |018232| dw RoomDraw_DiagonalAcute_1to16_BothBG, |018238| dw RoomDraw_DiagonalAcute_1to16_BothBG, |01823A| dw RoomDraw_DiagonalAcute_1to16_BothBG, and |018240| dw RoomDraw_DiagonalAcute_1to16_BothBG.
 RoomDraw_DiagonalAcute_1to16_BothBG:
 |018C6A| TXA
@@ -2086,6 +2113,7 @@ RoomDraw_DiagonalAcute_1to16_BothBG:
 
 ;===================================================================================================
 
+; Code. Swaps X and Y, loads A with $0006, calls RoomDraw_GetSize_1to16_timesA, loads A with $0082, and branches to local .next_bg. This window has no RTS.
 ; The pointer table entries are |01822C| dw RoomDraw_DiagonalGrave_1to16_BothBG, |01822E| dw RoomDraw_DiagonalGrave_1to16_BothBG, |018234| dw RoomDraw_DiagonalGrave_1to16_BothBG, |018236| dw RoomDraw_DiagonalGrave_1to16_BothBG, |01823C| dw RoomDraw_DiagonalGrave_1to16_BothBG, and |01823E| dw RoomDraw_DiagonalGrave_1to16_BothBG.
 #RoomDraw_DiagonalGrave_1to16_BothBG:
 |018CB9| TXA
@@ -2101,6 +2129,7 @@ RoomDraw_DiagonalAcute_1to16_BothBG:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $B2; CLC; ADC #$0004; STA $B2; STA $0A; INC $B4; JSR RoomDraw_ChestPlatformHorizontalWallWithCorners; STX $0006; LDA $08; STA $04; CLC; ADC #$0180; STA $08; LDA $B4; STA $0E; LDA $B2; STA $0A; LDY $08; LDX $06; JSR RoomDraw_ChestPlatformVerticalWall; TXA; CLC; ADC #$000C; TAX; TYA; CLC; ADC #$0006; TAY; JSR RoomDraw_Rightwards2x2; DEC $0A; BNE .next_horizontal_carpet; TXA; CLC; ADC #$0008; TAX; JSR RoomDraw_ChestPlatformVerticalWall; LDA $08; CLC; ADC #$0100; STA $08; DEC $0E; BNE .next_vertical_wall; TXA; CLC; ADC #$000C; TAX; LDY $08; LDA $B2; STA $0A; JSR RoomDraw_ChestPlatformHorizontalWallWithCorners; LDA #$FF80; SEC; SBC #$0080; DEC $B4; BNE .looking_for_bottom; CLC; ADC $08; INC $B2; INC $B2; ASL $B2; CLC; ADC $B2; TAY; LDX #RoomDrawObjectData.obj0590; JMP RoomDraw_Rightwards2x2. Transfers to RoomDraw_ChestPlatformHorizontalWallWithCorners, RoomDraw_ChestPlatformVerticalWall, RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The pointer table entry is |018382| dw RoomDraw_ClosedChestPlatform.
 RoomDraw_ClosedChestPlatform:
 |018CC7| LDA.b $B2
@@ -2206,6 +2235,7 @@ RoomDraw_ClosedChestPlatform:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_ChestPlatformCorner; LDA #$0002; JSR RoomDraw_1x3N_rightwards; TXA; SEC; SBC #$000C; TAX; DEC $0A; BNE .next; JMP RoomDraw_ChestPlatformCorner_advance_from_A. Transfers to RoomDraw_ChestPlatformCorner, RoomDraw_1x3N_rightwards, RoomDraw_ChestPlatformCorner_advance_from_A. This window has no RTS or RTL.
 ; The source line is |018CD3| JSR RoomDraw_ChestPlatformHorizontalWallWithCorners.
 ; The source line is |018D26| JSR RoomDraw_ChestPlatformHorizontalWallWithCorners.
 RoomDraw_ChestPlatformHorizontalWallWithCorners:
@@ -2227,6 +2257,7 @@ RoomDraw_ChestPlatformHorizontalWallWithCorners:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $B2; ASL A; ASL A; ORA $B4; ASL A; INC A; STA $B2; LDA #$0002; JSR RoomDraw_1x3N_rightwards; TXA; SEC; SBC #$0006; TAX; LDA #$0001; JSR RoomDraw_1x3N_rightwards; DEC $B2; BNE .next_set; LDA #$0001. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entry is |018242| dw RoomDraw_Rightwards1x2_1to16_plus2.
 RoomDraw_Rightwards1x2_1to16_plus2:
 |018D5D| LDA.b $B2
@@ -2258,6 +2289,7 @@ RoomDraw_Rightwards1x2_1to16_plus2:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; TXA; CLC; ADC #$0006; TAX; INY; INY; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |018D4D| JSR RoomDraw_1x3N_rightwards.
 ; The source line is |018D6A| JSR RoomDraw_1x3N_rightwards.
 ; The source line is |018D76| JSR RoomDraw_1x3N_rightwards.
@@ -2312,6 +2344,7 @@ RoomDraw_1x3N_rightwards:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INC $B2; INC $B4; LDA $B2; STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; STA [$C2],Y; STA [$C5],Y; STA [$CB],Y; STA [$CE],Y; STA [$D1],Y; TYA; CLC; ADC #$0100; TAY; LDA RoomDrawObjectData+0,X; STA [$BF],Y; STA [$C2],Y; STA [$C5],Y; TYA; SEC; SBC #$00FA; TAY; DEC $0A; BNE .next_square; LDA $08; CLC; ADC #$0180; STA $08; TAY; DEC $B4; BNE .next_super_square; RTS. Returns with RTS.
 ; The pointer table entries are |018386| dw RoomDraw_3x3FloorIn4x4SuperSquare and |0183AE| dw RoomDraw_3x3FloorIn4x4SuperSquare.
 RoomDraw_3x3FloorIn4x4SuperSquare:
 |018D9E| INC.b $B2
@@ -2362,6 +2395,7 @@ RoomDraw_3x3FloorIn4x4SuperSquare:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; STA $B4; STA $0E; PHY; JSR RoomDraw_Repeated1x1_CachedCount; STA $0C; ADC #$0080; STA $08; TAY; DEC $0E; BNE .next_pit_square; PLY; STY $08; LDA #$0002; STA $0E; LDX #RoomDrawObjectData.obj063C; LDA $B2; DEC A; DEC A; STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; INY; INY; DEC $0A; BNE .next_vertical_edge; LDA RoomDrawObjectData+4,X; STA [$C2],Y; TXA; CLC; ADC #$0006; TAX; LDY $0C; DEC $0E; BNE .next_verticals_row; LDA $08; CLC; ADC #$0080; LDY $B2; DEY; STY $B4; DEC $B4; INC A; INC A; DEY; BNE .advance_A; STA $0C; LDA #$0002; STA $0E; LDA $08; CLC; ADC #$0080; TAY; LDX #RoomDrawObjectData.obj0648; LDA $B4; STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; TYA; CLC; ADC #$0080; TAY; DEC $0A; BNE .next_horizontal_edge; INX; INX; LDY $0C; DEC $0E; BNE .next_horizontal_row; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. Returns with RTS.
 ; The pointer table entry is |018348| dw RoomDraw_BigHole4x4_1to16.
 RoomDraw_BigHole4x4_1to16:
 |018DDC| LDA.w #$0004
@@ -2490,6 +2524,7 @@ RoomDraw_BigHole4x4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; JSR RoomDraw_Repeated1x1_CachedCount; ADC #$0080; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. Returns with RTS.
 ; The pointer table entries are |01834A| dw RoomDraw_DiagonalCeilingTopLeftB and |018352| dw RoomDraw_DiagonalCeilingTopLeftB.
 RoomDraw_DiagonalCeilingTopLeftB:
 |018E67| LDA.w #$0004
@@ -2509,6 +2544,7 @@ RoomDraw_DiagonalCeilingTopLeftB:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; INC $B4; LDA $B4; JSR RoomDraw_Repeated1x1; ADC #$0080; STA $08; TAY; INC $B4; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1. Returns with RTS.
 ; The pointer table entries are |01834C| dw RoomDraw_DiagonalCeilingBottomLeftB and |018354| dw RoomDraw_DiagonalCeilingBottomLeftB.
 RoomDraw_DiagonalCeilingBottomLeftB:
 |018E7B| LDA.w #$0004
@@ -2533,6 +2569,7 @@ RoomDraw_DiagonalCeilingBottomLeftB:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; JSR RoomDraw_Repeated1x1_CachedCount; ADC #$0082; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. Returns with RTS.
 ; The pointer table entries are |01834E| dw RoomDraw_DiagonalCeilingTopRightB and |018356| dw RoomDraw_DiagonalCeilingTopRightB.
 RoomDraw_DiagonalCeilingTopRightB:
 |018E95| LDA.w #$0004
@@ -2552,6 +2589,7 @@ RoomDraw_DiagonalCeilingTopRightB:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; JSR RoomDraw_Repeated1x1_CachedCount; SEC; SBC #$007E; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. Returns with RTS.
 ; The pointer table entries are |018350| dw RoomDraw_DiagonalCeilingBottomRightB and |018358| dw RoomDraw_DiagonalCeilingBottomRightB.
 RoomDraw_DiagonalCeilingBottomRightB:
 |018EA9| LDA.w #$0004
@@ -2572,6 +2610,7 @@ RoomDraw_DiagonalCeilingBottomRightB:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0015; BRA RoomDraw_DownwardsHasEdge1x1_1to16. Transfers to RoomDraw_DownwardsHasEdge1x1_1to16. This window has no RTS or RTL.
 ; The pointer table entry is |018314| dw RoomDraw_DownwardsHasEdge1x1_1to16_plus23.
 RoomDraw_DownwardsHasEdge1x1_1to16_plus23:
 |018EBE| LDA.w #$0015
@@ -2579,12 +2618,14 @@ RoomDraw_DownwardsHasEdge1x1_1to16_plus23:
 
 ;===================================================================================================
 
+; Code. Loads A with $0002. This window does not return.
 ; The pointer table entry is |0182D2| dw RoomDraw_DownwardsHasEdge1x1_1to16_plus3.
 RoomDraw_DownwardsHasEdge1x1_1to16_plus3:
 |018EC3| LDA.w #$0002
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16_timesA; LDA #$00E3; JSR RoomDraw_SmallRailCorner; BCC .next; LDA RoomDrawObjectData+0,X; STA [$BF],Y; TYA; CLC; ADC #$0080; TAY; LDA RoomDrawObjectData+2,X; STA [$BF],Y; DEC $B2; BNE .next; LDA RoomDrawObjectData+4,X; STA [$CB],Y; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_SmallRailCorner. Returns with RTS.
 ; The source line is |018EC1| BRA RoomDraw_DownwardsHasEdge1x1_1to16.
 RoomDraw_DownwardsHasEdge1x1_1to16:
 |018EC6| JSR RoomDraw_GetSize_1to16_timesA
@@ -2616,6 +2657,7 @@ RoomDraw_DownwardsHasEdge1x1_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0015; BRA RoomDraw_RightwardsHasEdge1x1_1to16. Transfers to RoomDraw_RightwardsHasEdge1x1_1to16. This window has no RTS or RTL.
 ; The pointer table entry is |0182BE| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus23.
 RoomDraw_RightwardsHasEdge1x1_1to16_plus23:
 |018EEB| LDA.w #$0015
@@ -2623,12 +2665,14 @@ RoomDraw_RightwardsHasEdge1x1_1to16_plus23:
 
 ;===================================================================================================
 
+; Code. Loads A with $0002. This window does not return.
 ; The pointer table entry is |018244| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus3.
 RoomDraw_RightwardsHasEdge1x1_1to16_plus3:
 |018EF0| LDA.w #$0002
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16_timesA; LDA #$00E2; JSR RoomDraw_SmallRailCorner; BCC .no_corner_needed; LDA RoomDrawObjectData+0,X; STA [$BF],Y; JSR RoomDraw_Repeated1x1_AdvanceWithCachedCount; LDA RoomDrawObjectData+2,X; STA [$BF],Y; RTS. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_SmallRailCorner, RoomDraw_Repeated1x1_AdvanceWithCachedCount. Returns with RTS.
 ; The source line is |018EEE| BRA RoomDraw_RightwardsHasEdge1x1_1to16.
 RoomDraw_RightwardsHasEdge1x1_1to16:
 |018EF3| JSR RoomDraw_GetSize_1to16_timesA
@@ -2650,6 +2694,7 @@ RoomDraw_RightwardsHasEdge1x1_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_Downwards2x2; TXA; CLC; ADC #$0008; TAX; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; INX; INX; INX; INX. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards2x2. This window has no RTS or RTL.
 ; The pointer table entry is |018310| dw RoomDraw_DownwardsBigRail3x1_1to16plus5.
 RoomDraw_DownwardsBigRail3x1_1to16plus5:
 |018F0C| JSR RoomDraw_GetSize_1to16
@@ -2682,6 +2727,7 @@ RoomDraw_DownwardsBigRail3x1_1to16plus5:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0002; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |0184AA| dw RoomDraw_Single2x3Pillar, |0184B2| dw RoomDraw_Single2x3Pillar, and |0184BC| dw RoomDraw_Single2x3Pillar.
 RoomDraw_Single2x3Pillar:
 |018F30| LDA.w #$0002
@@ -2689,6 +2735,7 @@ RoomDraw_Single2x3Pillar:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; INC $B2; LDA #$0002; JSR RoomDraw_1x3N_rightwards; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; INY; INY; DEC $B2; BNE .next; INX; INX; INX; INX; INX; INX; LDA #$0002; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_GetSize_1to16, RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entry is |0182BA| dw RoomDraw_RightwardsBigRail1x3_1to16plus5.
 RoomDraw_RightwardsBigRail1x3_1to16plus5:
 |018F36| JSR RoomDraw_GetSize_1to16
@@ -2727,6 +2774,7 @@ RoomDraw_RightwardsBigRail1x3_1to16plus5:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDA #$01DB; JSR RoomDraw_SmallRailCorner; BCC .no_corner_needed; CMP #$01A6; BEQ .no_corner_needed; CMP #$01DD; BEQ .no_corner_needed; CMP #$01FC; BEQ .no_corner_needed; LDA RoomDrawObjectData+0,X; STA [$BF],Y; JSR RoomDraw_Repeated1x1_AdvanceWithCachedCount; LDA RoomDrawObjectData+2,X; STA [$BF],Y; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_SmallRailCorner, RoomDraw_Repeated1x1_AdvanceWithCachedCount. Returns with RTS.
 ; The pointer table entries are |018246| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018248| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01824A| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01824C| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01824E| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018250| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018252| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018254| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018256| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018258| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01825A| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01825C| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01827E| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018280| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018282| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018284| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018286| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018288| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01828A| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01828C| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018366| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, and |018368| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2.
 RoomDraw_RightwardsHasEdge1x1_1to16_plus2:
 |018F62| JSR RoomDraw_GetSize_1to16
@@ -2757,6 +2805,7 @@ RoomDraw_RightwardsHasEdge1x1_1to16_plus2:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDA RoomDrawObjectData+0,X; STA [$BF],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16. Returns with RTS.
 ; The pointer table entries are |0182D4| dw RoomDraw_DownwardsEdge1x1_1to16, |0182D6| dw RoomDraw_DownwardsEdge1x1_1to16, |0182F2| dw RoomDraw_DownwardsEdge1x1_1to16, |0182F4| dw RoomDraw_DownwardsEdge1x1_1to16, |01831A| dw RoomDraw_DownwardsEdge1x1_1to16, and |01831C| dw RoomDraw_DownwardsEdge1x1_1to16.
 RoomDraw_DownwardsEdge1x1_1to16:
 |018F8A| JSR RoomDraw_GetSize_1to16
@@ -2777,6 +2826,7 @@ RoomDraw_DownwardsEdge1x1_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0490; BRA RoomDraw_4x4FloorIn4x4SuperSquare. Transfers to RoomDraw_4x4FloorIn4x4SuperSquare. This window has no RTS or RTL.
 ; The pointer table entry is |0183B6| dw RoomDraw_4x4FloorTwoIn4x4SuperSquare.
 RoomDraw_4x4FloorTwoIn4x4SuperSquare:
 |018F9D| LDX.w $0490
@@ -2784,12 +2834,14 @@ RoomDraw_4x4FloorTwoIn4x4SuperSquare:
 
 ;===================================================================================================
 
+; Code. Loads X from $046A. This window does not return.
 ; The pointer table entry is |018388| dw RoomDraw_4x4FloorOneIn4x4SuperSquare.
 RoomDraw_4x4FloorOneIn4x4SuperSquare:
 |018FA2| LDX.w $046A
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INC $B2; INC $B4; LDA $B2; JSR RoomDraw_A_Many32x32Blocks; LDA $08; CLC; ADC #$0200; STA $08; TAY; DEC $B4; BNE .next; RTS. Transfers to RoomDraw_A_Many32x32Blocks. Returns with RTS.
 ; The pointer table entries are |01838A| dw RoomDraw_4x4FloorIn4x4SuperSquare, |01838C| dw RoomDraw_4x4FloorIn4x4SuperSquare, |01838E| dw RoomDraw_4x4FloorIn4x4SuperSquare, |018390| dw RoomDraw_4x4FloorIn4x4SuperSquare, |018392| dw RoomDraw_4x4FloorIn4x4SuperSquare, |018394| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183A2| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183A4| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183B2| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183BE| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C0| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C2| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C4| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C6| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C8| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183CA| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183CC| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183CE| dw RoomDraw_4x4FloorIn4x4SuperSquare, and |0183D0| dw RoomDraw_4x4FloorIn4x4SuperSquare.
 RoomDraw_4x4FloorIn4x4SuperSquare:
 |018FA5| INC.b $B2
@@ -2813,12 +2865,14 @@ RoomDraw_4x4FloorIn4x4SuperSquare:
 
 ;===================================================================================================
 
+; Code. The body is RTS.
 ; The pointer table entries are |01839E| dw RoomDraw_Nothing_D and |0183A0| dw RoomDraw_Nothing_D.
 RoomDraw_Nothing_D:
 |018FBC| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$000A; JSR RoomDraw_GetSize_1to16_timesA; LDA RoomDrawObjectData+0,X; STA $0E; INX; INX; LDA [$BF],Y; AND #$03FF; CMP #$00E2; BEQ .skip_corner; JSR .draw_corner; INX; INX; INX; INX; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA $0E; STA [$CB],Y; INY; INY; DEC $B2; BNE .next; INX; INX; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA $0E; STA [$CB],Y; STA [$CE],Y; INY; INY; INY; INY; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entry is |01825E| dw RoomDraw_RightwardsTopCorners1x2_1to16_plus13.
 RoomDraw_RightwardsTopCorners1x2_1to16_plus13:
 |018FBD| LDA.w #$000A
@@ -2881,6 +2935,7 @@ RoomDraw_RightwardsTopCorners1x2_1to16_plus13:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$000A; JSR RoomDraw_GetSize_1to16_timesA; LDA RoomDrawObjectData+0,X; STA $0E; INX; INX; LDA [$CB],Y; AND #$03FF; CMP #$00E2; BEQ .skip_corner; JSR .draw_corner; INX; INX; INX; INX; LDA $0E; STA [$BF],Y; LDA RoomDrawObjectData+0,X; STA [$CB],Y; INY; INY; DEC $B2; BNE .next; INX; INX; LDA $0E; STA [$BF],Y; STA [$C2],Y; LDA RoomDrawObjectData+0,X; STA [$CB],Y; LDA RoomDrawObjectData+2,X; STA [$CE],Y; INY; INY; INY; INY; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entry is |018260| dw RoomDraw_RightwardsBottomCorners1x2_1to16_plus13.
 RoomDraw_RightwardsBottomCorners1x2_1to16_plus13:
 |019001| LDA.w #$000A
@@ -2943,6 +2998,7 @@ RoomDraw_RightwardsBottomCorners1x2_1to16_plus13:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$000A; JSR RoomDraw_GetSize_1to16_timesA; LDA RoomDrawObjectData+0,X; STA $0E; INX; INX; LDA [$BF],Y; AND #$03FF; CMP #$00E3; BEQ .skip_corner; JSR .draw_corner; INX; INX; INX; INX; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA $0E; STA [$C2],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; INX; INX; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA $0E; STA [$C2],Y; STA [$CE],Y; TYA; CLC; ADC #$0100; TAY; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entry is |0182D8| dw RoomDraw_DownwardsLeftCorners2x1_1to16_plus12.
 RoomDraw_DownwardsLeftCorners2x1_1to16_plus12:
 |019045| LDA.w #$000A
@@ -3007,6 +3063,7 @@ RoomDraw_DownwardsLeftCorners2x1_1to16_plus12:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$000A; JSR RoomDraw_GetSize_1to16_timesA; LDA RoomDrawObjectData+0,X; STA $0E; INX; INX; LDA [$C2],Y; AND #$03FF; CMP #$00E3; BEQ .skip_corner; JSR .draw_corner; INX; INX; INX; INX; LDA $0E; STA [$BF],Y; LDA RoomDrawObjectData+0,X; STA [$C2],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; INX; INX; LDA $0E; STA [$BF],Y; STA [$CB],Y; LDA RoomDrawObjectData+0,X; STA [$C2],Y; LDA RoomDrawObjectData+2,X; STA [$CE],Y; TYA; CLC; ADC #$0100; TAY; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entry is |0182DA| dw RoomDraw_DownwardsRightCorners2x1_1to16_plus12.
 RoomDraw_DownwardsRightCorners2x1_1to16_plus12:
 |01908F| LDA.w #$000A
@@ -3071,6 +3128,7 @@ RoomDraw_DownwardsRightCorners2x1_1to16_plus12:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0008; JSR RoomDraw_GetSize_1to16_timesA; JMP RoomDraw_Repeated1x1_CachedCount. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. This window has no RTS or RTL.
 ; The pointer table entries are |018360| dw RoomDraw_RightwardsEdge1x1_1to16plus7 and |018362| dw RoomDraw_RightwardsEdge1x1_1to16plus7.
 RoomDraw_RightwardsEdge1x1_1to16plus7:
 |0190D9| LDA.w #$0008
@@ -3080,6 +3138,7 @@ RoomDraw_RightwardsEdge1x1_1to16plus7:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0008; JSR RoomDraw_GetSize_1to16_timesA; LDA RoomDrawObjectData+0,X; STA [$BF],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entries are |018316| dw RoomDraw_DownwardsEdge1x1_1to16plus7 and |018318| dw RoomDraw_DownwardsEdge1x1_1to16plus7.
 RoomDraw_DownwardsEdge1x1_1to16plus7:
 |0190E2| LDA.w #$0008
@@ -3101,12 +3160,14 @@ RoomDraw_DownwardsEdge1x1_1to16plus7:
 
 ;===================================================================================================
 
+; Code. The body is RTS.
 ; The pointer table entries are |018262| dw RoomDraw_Nothing_A, |018264| dw RoomDraw_Nothing_A, |0182DC| dw RoomDraw_Nothing_A, and |0182DE| dw RoomDraw_Nothing_A.
 RoomDraw_Nothing_A:
 |0190F8| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0A; JSR RoomDraw_GetSize_1to16; LDX $0A; JSR RoomDraw_4x4; LDA $08; CLC; ADC #$0200; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_4x4. Returns with RTS.
 ; The pointer table entries are |0182E0| dw RoomDraw_DownwardsFloor4x4_1to16 and |018328| dw RoomDraw_DownwardsFloor4x4_1to16.
 RoomDraw_DownwardsFloor4x4_1to16:
 |0190F9| STX.b $0A
@@ -3131,6 +3192,7 @@ RoomDraw_DownwardsFloor4x4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0A; JSR RoomDraw_GetSize_1to16; LDX $0A; JSR RoomDraw_4x4; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_4x4. Returns with RTS.
 ; The pointer table entries are |018266| dw RoomDraw_Rightwards4x4_1to16, |018364| dw RoomDraw_Rightwards4x4_1to16, and |018374| dw RoomDraw_Rightwards4x4_1to16.
 RoomDraw_Rightwards4x4_1to16:
 |019111| STX.b $0A
@@ -3149,6 +3211,7 @@ RoomDraw_Rightwards4x4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; LDA RoomDrawObjectData+0,X; STA [$BF],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entry is |0182E2| dw RoomDraw_Downwards1x1Solid_1to16_plus3.
 RoomDraw_Downwards1x1Solid_1to16_plus3:
 |019120| LDA.w #$0004
@@ -3170,6 +3233,7 @@ RoomDraw_Downwards1x1Solid_1to16_plus3:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_GetSize_1to16_timesA; JMP RoomDraw_Repeated1x1_CachedCount. Transfers to RoomDraw_GetSize_1to16_timesA, RoomDraw_Repeated1x1_CachedCount. This window has no RTS or RTL.
 ; The pointer table entry is |018268| dw RoomDraw_Rightwards1x1Solid_1to16_plus3.
 RoomDraw_Rightwards1x1Solid_1to16_plus3:
 |019136| LDA.w #$0004
@@ -3242,12 +3306,14 @@ RoomDraw_DoorSwitcherer:
 
 ;===================================================================================================
 
+; Code. The body is RTS.
 ; The pointer table entries are |018396| dw RoomDraw_Nothing_E and |018398| dw RoomDraw_Nothing_E.
 RoomDraw_Nothing_E:
 |01918F| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_CheckIfWallIsMoved; BCS .continue; RTS; INC $0428; LDA $B2; ASL A; TAY; LDA MovingWallDirection,Y; PHA; ASL A; ADC #$0004; STA $0E; LDA $B4; ASL A; STA $041E; TAY; LDA MovingWallObjectCount,Y; STA $0C; TAY; LDA $08; DEC A; DEC A; DEY; BNE .adjust_A; PHA; STA $06; LDX #RoomDrawObjectData.obj03D8; LDA $0E; STA $0A; LDY $06; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; TYA; CLC; ADC #$0080; TAY; DEC $0A; BNE .next_fill; LDA RoomDrawObjectData+4,X; STA [$CB],Y; INC $06; INC $06; DEC $0C; BNE .next_row; PLA; DEC A; DEC A; STA $06; TAY; JSR FillMovingWallReplacementBuffer; LDY $08; LDX #RoomDrawObjectData.obj072A; JSR RoomDraw_ChestPlatformCorner; PLA; STA $0E; LDA $08; CLC; ADC #$0180; TAY; JSR RoomDraw_ChestPlatformVerticalWall; TYA; CLC; ADC #$0100; TAY; DEC $0E; BNE .next_vertical. Transfers to RoomDraw_CheckIfWallIsMoved, FillMovingWallReplacementBuffer, RoomDraw_ChestPlatformCorner, RoomDraw_ChestPlatformVerticalWall. Returns with RTS.
 ; The pointer table entry is |01839A| dw RoomDraw_MovingWallWest.
 RoomDraw_MovingWallWest:
 |019190| JSR RoomDraw_CheckIfWallIsMoved
@@ -3365,12 +3431,14 @@ RoomDraw_MovingWallWest:
 
 ;===================================================================================================
 
+; Code. Transfers X to A. This window does not return.
 ; The source line is |01924B| JSR RoomDraw_ChestPlatformCorner_advance_from_X.
 RoomDraw_ChestPlatformCorner_advance_from_X:
 |019210| TXA
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: CLC; ADC #$000C; TAX. This window has no RTS or RTL.
 ; The source line is |018D5A| JMP.w RoomDraw_ChestPlatformCorner_advance_from_A.
 RoomDraw_ChestPlatformCorner_advance_from_A:
 |019211| CLC
@@ -3379,6 +3447,7 @@ RoomDraw_ChestPlatformCorner_advance_from_A:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0003; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The source line is |018D47| JSR RoomDraw_ChestPlatformCorner.
 ; The source line is |0191F6| JSR RoomDraw_ChestPlatformCorner.
 ; The source line is |01922A| JSR RoomDraw_ChestPlatformCorner.
@@ -3389,6 +3458,7 @@ RoomDraw_ChestPlatformCorner:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_CheckIfWallIsMoved; BCS .continue; RTS; INC $0428; LDY $08; LDX #RoomDrawObjectData.obj075A; JSR RoomDraw_ChestPlatformCorner; LDA $B2; ASL A; TAY; LDA MovingWallDirection,Y; STA $0E; PHA; LDA $08; CLC; ADC #$0180; TAY; JSR RoomDraw_ChestPlatformVerticalWall; TYA; CLC; ADC #$0100; TAY; DEC $0E; BNE .next_vertical; JSR RoomDraw_ChestPlatformCorner_advance_from_X; PLA; ASL A; ADC #$0004; STA $0E; LDA $B4; ASL A; STA $041E; TAY; LDA MovingWallObjectCount,Y; STA $0C; LDA $08; CLC; ADC #$0006; STA $06; LDX #RoomDrawObjectData.obj03D8; LDA $0E; STA $0A; LDY $06; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; TYA; CLC; ADC #$0080; TAY; DEC $0A; BNE .next_horizontal; LDA RoomDrawObjectData+4,X; STA [$CB],Y; INC $06; INC $06; DEC $0C; BNE .next_row; LDY $06; JMP FillMovingWallReplacementBuffer. Transfers to RoomDraw_CheckIfWallIsMoved, RoomDraw_ChestPlatformCorner, RoomDraw_ChestPlatformVerticalWall, RoomDraw_ChestPlatformCorner_advance_from_X, FillMovingWallReplacementBuffer. Returns with RTS.
 ; The pointer table entry is |01839C| dw RoomDraw_MovingWallEast.
 RoomDraw_MovingWallEast:
 |01921C| JSR RoomDraw_CheckIfWallIsMoved
@@ -3494,6 +3564,7 @@ RoomDraw_MovingWallEast:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $041C; STZ $041A; SEP #$30; LDX #$00; TXY; LDA $AE; CMP #$1C; BCC .not_moving_wall_tag; CMP #$20; BCC .has_moving_wall_tag; LDY #$02; INX; LDA $AF; CMP #$1C; BCC .draw_wall; CMP #$20; BCS .draw_wall; LDA $0403; AND DoorFlagMasks-1,Y; BEQ .draw_wall; STZ $046C; STZ $AE,X; STZ $0414; REP #$31; RTS; REP #$30; SEC; RTS. Returns with RTS.
 ; The pointer table entries are |0183A6| dw RoomDraw_CheckIfWallIsMoved, |0183A8| dw RoomDraw_CheckIfWallIsMoved, |0183AA| dw RoomDraw_CheckIfWallIsMoved, and |0183AC| dw RoomDraw_CheckIfWallIsMoved.
 RoomDraw_CheckIfWallIsMoved:
 |019298| STZ.w $041C
@@ -3545,6 +3616,7 @@ RoomDraw_CheckIfWallIsMoved:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX #$007E; LDA #$01EC; STA $7EC880,X; DEX; DEX; BPL .set_next; LDA $06; AND #$003F; LSR A; STA $0A; TYA; AND #$0040; BEQ .upper_layer; LDA #$0400; TSB $0A; LDA $0A; ORA #$1000; STA $042A; RTS. Returns with RTS.
 ; The source line is |0191EE| JSR FillMovingWallReplacementBuffer.
 ; The source line is |019295| JMP.w FillMovingWallReplacementBuffer.
 FillMovingWallReplacementBuffer:
@@ -3581,6 +3653,7 @@ FillMovingWallReplacementBuffer:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; STX $0A; LDX $0A; JSR RoomDraw_4x4; INY; INY; INY; INY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_4x4. Returns with RTS.
 ; The pointer table entries are |01826C| dw RoomDraw_RightwardsDecor4x4spaced2_1to16 and |01826E| dw RoomDraw_RightwardsDecor4x4spaced2_1to16.
 RoomDraw_RightwardsDecor4x4spaced2_1to16:
 |0192FB| JSR RoomDraw_GetSize_1to16
@@ -3603,6 +3676,7 @@ RoomDraw_RightwardsDecor4x4spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; STX $0A; LDX $0A; JSR RoomDraw_4x4; TYA; CLC; ADC #$02F8; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_4x4. Returns with RTS.
 ; The pointer table entries are |0182E6| dw RoomDraw_DownwardsDecor4x4spaced2_1to16 and |0182E8| dw RoomDraw_DownwardsDecor4x4spaced2_1to16.
 RoomDraw_DownwardsDecor4x4spaced2_1to16:
 |01930E| JSR RoomDraw_GetSize_1to16
@@ -3625,6 +3699,7 @@ RoomDraw_DownwardsDecor4x4spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDX #RoomDrawObjectData.obj0E26; LDA #$0002; JSR RoomDraw_1x3N_rightwards; INY; INY; INY; INY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_1x3N_rightwards. Returns with RTS.
 ; The pointer table entry is |018270| dw RoomDraw_RightwardsStatue2x3spaced2_1to16.
 RoomDraw_RightwardsStatue2x3spaced2_1to16:
 |019323| JSR RoomDraw_GetSize_1to16
@@ -3646,6 +3721,7 @@ RoomDraw_RightwardsStatue2x3spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_Rightwards2x2; INY; INY; INY; INY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Rightwards2x2. Returns with RTS.
 ; The pointer table entries are |0182BC| dw RoomDraw_RightwardsBlock2x2spaced2_1to16 and |018376| dw RoomDraw_RightwardsBlock2x2spaced2_1to16.
 RoomDraw_RightwardsBlock2x2spaced2_1to16:
 |019338| JSR RoomDraw_GetSize_1to16
@@ -3665,6 +3741,7 @@ RoomDraw_RightwardsBlock2x2spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_Downwards2x2; CLC; ADC #$0100; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards2x2. Returns with RTS.
 ; The pointer table entry is |018312| dw RoomDraw_DownwardsBlock2x2spaced2_1to16.
 RoomDraw_DownwardsBlock2x2spaced2_1to16:
 |019347| JSR RoomDraw_GetSize_1to16
@@ -3683,6 +3760,7 @@ RoomDraw_DownwardsBlock2x2spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; STX $0C; LDX $0C; LDA #$0002; JSR RoomDraw_Nx4; TYA; CLC; ADC #$02FC; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4. Returns with RTS.
 ; The pointer table entries are |0182EA| dw RoomDraw_DownwardsPillar2x4spaced2_1to16 and |01830E| dw RoomDraw_DownwardsPillar2x4spaced2_1to16.
 RoomDraw_DownwardsPillar2x4spaced2_1to16:
 |019357| JSR RoomDraw_GetSize_1to16
@@ -3706,6 +3784,7 @@ RoomDraw_DownwardsPillar2x4spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; STX $0C; LDX $0C; LDA #$0002; JSR RoomDraw_Nx4; TYA; CLC; ADC #$0008; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4. Returns with RTS.
 ; The pointer table entries are |018272| dw RoomDraw_RightwardsPillar2x4spaced4_1to16 and |01827A| dw RoomDraw_RightwardsPillar2x4spaced4_1to16.
 RoomDraw_RightwardsPillar2x4spaced4_1to16:
 |01936F| JSR RoomDraw_GetSize_1to16
@@ -3729,6 +3808,7 @@ RoomDraw_RightwardsPillar2x4spaced4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0A; JSR RoomDraw_GetSize_1to16; LDX $0A; LDA #$0004; JSR RoomDraw_1x3N_rightwards; TYA; CLC; ADC #$0008; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_1x3N_rightwards. Returns with RTS.
 ; The pointer table entries are |018274| dw RoomDraw_RightwardsDecor4x3spaced4_1to16 and |018276| dw RoomDraw_RightwardsDecor4x3spaced4_1to16.
 RoomDraw_RightwardsDecor4x3spaced4_1to16:
 |019387| STX.b $0A
@@ -3752,6 +3832,7 @@ RoomDraw_RightwardsDecor4x3spaced4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0A; JSR RoomDraw_GetSize_1to16; LDX $0A; LDA #$0003; JSR RoomDraw_Nx4; TYA; CLC; ADC #$03FA; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4. Returns with RTS.
 ; The pointer table entries are |0182EC| dw RoomDraw_DownwardsDecor3x4spaced4_1to16 and |0182EE| dw RoomDraw_DownwardsDecor3x4spaced4_1to16.
 RoomDraw_DownwardsDecor3x4spaced4_1to16:
 |01939F| STX.b $0A
@@ -3775,6 +3856,7 @@ RoomDraw_DownwardsDecor3x4spaced4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDX #RoomDrawObjectData.obj08CA; JSR RoomDraw_Downwards2x2; CLC; ADC #$0200; TAY; TXA; CLC; ADC #$0008; TAX; JSR RoomDraw_Downwards2x2; LDA $08; CLC; ADC #$0008; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards2x2. Returns with RTS.
 ; The pointer table entry is |018278| dw RoomDraw_RightwardsDoubled2x2spaced2_1to16.
 RoomDraw_RightwardsDoubled2x2spaced2_1to16:
 |0193B7| JSR RoomDraw_GetSize_1to16
@@ -3808,6 +3890,7 @@ RoomDraw_RightwardsDoubled2x2spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INC $B2; ASL $B4; INC $B4; JSR .draw_rock_segment; INX; INX; INX; INX; INX; INX; INX; INX; JSR .draw_rock_segment; DEC $B4; BNE .next_rock; JSR .draw_rock_segment_with_advance; INX; INX; INX; INX; INX; INX; INX; INX; LDA $B2; STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; INY; INY; INY; INY; DEC $0E; BNE .next_rock_sub; LDA RoomDrawObjectData+6,X; STA [$C2],Y; LDA $08; CLC; ADC #$0080; STA $08; TAY; RTS. Returns with RTS.
 ; The pointer table entry is |0183BA| dw RoomDraw_TableRock4x4_1to16.
 RoomDraw_TableRock4x4_1to16:
 |0193DC| INC.b $B2
@@ -3888,6 +3971,7 @@ RoomDraw_TableRock4x4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INC $B2; INC $B4; LDA $B2; STA $0E; JSR RoomDraw_Rightwards2x2; DEC $0E; BNE .next; LDA $08; CLC; ADC #$0100; STA $08; TAY; DEC $B4; BNE .next_super; RTS. Transfers to RoomDraw_Rightwards2x2. Returns with RTS.
 ; The pointer table entry is |0183BC| dw RoomDraw_Spike2x2In4x4SuperSquare.
 RoomDraw_Spike2x2In4x4SuperSquare:
 |019429| INC.b $B2
@@ -3917,6 +4001,7 @@ RoomDraw_Spike2x2In4x4SuperSquare:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_Downwards2x2; CLC; ADC #$0600; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards2x2. Returns with RTS.
 ; The pointer table entries are |0182F0| dw RoomDraw_DownwardsDecor2x2spaced12_1to16 and |0182F6| dw RoomDraw_DownwardsDecor2x2spaced12_1to16.
 RoomDraw_DownwardsDecor2x2spaced12_1to16:
 |019446| JSR RoomDraw_GetSize_1to16
@@ -3935,6 +4020,7 @@ RoomDraw_DownwardsDecor2x2spaced12_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_Downwards2x2; CLC; ADC #$FF1C; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards2x2. Returns with RTS.
 ; The pointer table entries are |01827C| dw RoomDraw_RightwardsDecor2x2spaced12_1to16 and |018296| dw RoomDraw_RightwardsDecor2x2spaced12_1to16.
 RoomDraw_RightwardsDecor2x2spaced12_1to16:
 |019456| JSR RoomDraw_GetSize_1to16
@@ -3953,6 +4039,7 @@ RoomDraw_RightwardsDecor2x2spaced12_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; ASL $B2; JSR RoomDraw_1x5; TXA; CLC; ADC #$000A; TAX; INY; INY; JSR RoomDraw_1x5; INY; INY; DEC $B2; BNE .next; TXA; CLC; ADC #$000A; TAX; JMP RoomDraw_1x5. Transfers to RoomDraw_GetSize_1to16, RoomDraw_1x5. This window has no RTS or RTL.
 ; The pointer table entry is |01828E| dw RoomDraw_Waterfall47.
 RoomDraw_Waterfall47:
 |019466| JSR RoomDraw_GetSize_1to16
@@ -3987,6 +4074,7 @@ RoomDraw_Waterfall47:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; ASL $B2; LDA #$0001; JSR RoomDraw_1x3N_rightwards; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; INY; INY; DEC $B2; BNE .next; INX; INX; INX; INX; INX; INX; LDA #$0001; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_GetSize_1to16, RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entry is |018290| dw RoomDraw_Waterfall48.
 RoomDraw_Waterfall48:
 |019488| JSR RoomDraw_GetSize_1to16
@@ -4024,6 +4112,7 @@ RoomDraw_Waterfall48:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDA #$0008; JMP RoomDraw_Downwards4x2VariableSpacing. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards4x2VariableSpacing. This window has no RTS or RTL.
 ; The pointer table entries are |018292| dw RoomDraw_RightwardsFloorTile4x2_1to16 and |018294| dw RoomDraw_RightwardsFloorTile4x2_1to16.
 RoomDraw_RightwardsFloorTile4x2_1to16:
 |0194B4| JSR RoomDraw_GetSize_1to16
@@ -4033,6 +4122,7 @@ RoomDraw_RightwardsFloorTile4x2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; ASL $B2; JSR RoomDraw_1x3; INY; INY; TXA; CLC; ADC #$0006; TAX; JSR RoomDraw_1x3; INY; INY; DEC $B2; BNE .next; TXA; CLC; ADC #$0006; TAX; JMP RoomDraw_1x3. Transfers to RoomDraw_GetSize_1to16, RoomDraw_1x3. This window has no RTS or RTL.
 ; The pointer table entry is |018298| dw RoomDraw_RightwardsBar4x3_1to16.
 RoomDraw_RightwardsBar4x3_1to16:
 |0194BD| JSR RoomDraw_GetSize_1to16
@@ -4067,6 +4157,7 @@ RoomDraw_RightwardsBar4x3_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDA #$0001; JSR RoomDraw_Nx4; LDA #$0002; JSR RoomDraw_Nx4; TXA; SEC; SBC #$0010; TAX; DEC $B2; BNE .next; TXA; CLC; ADC #$0010; TAX; JMP RoomDraw_RightwardShelfEnd. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4, RoomDraw_RightwardShelfEnd. This window has no RTS or RTL.
 ; The pointer table entries are |01829A| dw RoomDraw_RightwardsShelf4x4_1to16, |01829C| dw RoomDraw_RightwardsShelf4x4_1to16, and |01829E| dw RoomDraw_RightwardsShelf4x4_1to16.
 RoomDraw_RightwardsShelf4x4_1to16:
 |0194DF| JSR RoomDraw_GetSize_1to16
@@ -4095,6 +4186,7 @@ RoomDraw_RightwardsShelf4x4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $B2; ASL A; TAX; LDA WaterOverlayHDMAPositionOffset,X; STA $B2; LDA WaterOverlayHDMASize,X; STA $0686; LDA $B4; ASL A; TAX; LDA WaterOverlayHDMAPositionOffset,X; STA $B4; LDA WaterOverlayHDMASize,X; STA $0684; SEC; SBC #$0018; STA $0688; TYA; AND #$007E; ASL A; ASL A; STA $0680; LDA $B2; ASL A; ASL A; ASL A; ASL A; CLC; ADC $062C; CLC; ADC $0680; STA $0680; TYA; AND #$1F80; LSR A; LSR A; LSR A; LSR A; STA $0682; LDA $B4; ASL A; ASL A; ASL A; ASL A; CLC; ADC $062E; CLC; ADC $0682; STA $0682; SEP #$30; LDA $0403; AND DoorFlagMasks+1; BEQ .no_water; STZ $AF; STZ $0414; REP #$30; LDA $0442; STA $0440; LDA $0444; STA $0448; STZ $0444; STZ $0442; LDA $04AE; STA $049E; STZ $04AE; LDA $B2; DEC A; ASL A; ASL A; STA $0E; LDA $08; ADC $0E; STA $08; LDA $B4; DEC A; XBA; STA $0E; LDA $08; ADC $0E; TAX. This window has no RTS or RTL.
 ; The pointer table entry is |0183B0| dw RoomDraw_WaterOverlayA8x8_1to16.
 RoomDraw_WaterOverlayA8x8_1to16:
 |019501| LDA.b $B2
@@ -4212,6 +4304,7 @@ RoomDraw_WaterOverlayA8x8_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY #RoomDrawObjectData.obj1438; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2002,X; LDA RoomDrawObjectData+4,Y; STA $7E2004,X; LDA RoomDrawObjectData+6,Y; STA $7E2006,X; TYA; CLC; ADC #$0008; TAY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next_floor; RTS; REP #$30; LDX #RoomDrawObjectData.obj0110; LDY $08; LDA $B2; JSR RoomDraw_A_Many32x32Blocks; LDA $08; CLC; ADC #$0200; STA $08; TAY; DEC $B4; BNE .next_chunk; RTS. Transfers to RoomDraw_A_Many32x32Blocks. Returns with RTS.
 ; The source line is |01CAFB| JSR DrawFloorDrain.
 #DrawFloorDrain:
 |0195A0| LDY.w #RoomDrawObjectData.obj1438
@@ -4273,6 +4366,7 @@ RoomDraw_WaterOverlayA8x8_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $B2; ASL A; TAX; LDA WaterOverlayHDMAPositionOffset,X; STA $B2; LDA WaterOverlayHDMASize,X; SEC; SBC #$0018; STA $0686; LDA $B4; ASL A; TAX; LDA WaterOverlayHDMAPositionOffset,X; STA $B4; LDA WaterOverlayHDMASize,X; SEC; SBC #$0008; STA $0688; SEC; SBC #$0018; STA $0684; STZ $068A; TYA; AND #$007E; ASL A; ASL A; STA $0680; LDA $B2; ASL A; ASL A; ASL A; ASL A; CLC; ADC $062C; CLC; ADC $0680; STA $0680; TYA; AND #$1F80; LSR A; LSR A; LSR A; LSR A; STA $0682; LDA $B4; ASL A; ASL A; ASL A; ASL A; CLC; ADC $062E; CLC; ADC $0682; SEC; SBC #$0008; STA $0682; SEP #$30; LDA $0403; AND DoorFlagMasks+1; BEQ .not_filled; STZ $AF; BRA .continue; REP #$30; LDA $0442; STA $0440; LDA $0444; STA $0448; STZ $0444; STZ $0442; LDA $04AE; STA $049E; STZ $04AE; STZ $0414; REP #$30; LDA $B4; ASL A; TAX; LDA WaterOverlayObjectCount,X; STA $04; LDX #RoomDrawObjectData.obj0110; LDY $08; LDA $B2; STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; LDA RoomDrawObjectData+6,X; STA [$C8],Y; LDA RoomDrawObjectData+8,X; STA [$CB],Y; LDA RoomDrawObjectData+10,X; STA [$CE],Y; LDA RoomDrawObjectData+12,X; STA [$D1],Y; LDA RoomDrawObjectData+14,X; STA [$D4],Y; INY; INY; INY; INY; INY; INY; INY; INY; DEC $0A; BNE .next_tile; LDA $08; CLC; ADC #$0100; STA $08; DEC $04; BNE .next_chunk; RTS. Returns with RTS.
 ; The pointer table entry is |0183B4| dw RoomDraw_WaterOverlayB8x8_1to16.
 RoomDraw_WaterOverlayB8x8_1to16:
 |0195EF| LDA.b $B2
@@ -4453,6 +4547,7 @@ RoomDraw_WaterOverlayB8x8_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; INC $B2; JMP RoomDraw_Repeated1x1_CachedCount. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Repeated1x1_CachedCount. This window has no RTS or RTL.
 ; The pointer table entry is |0182A0| dw RoomDraw_RightwardsLine1x1_1to16plus1.
 RoomDraw_RightwardsLine1x1_1to16plus1:
 |0196DC| JSR RoomDraw_GetSize_1to16
@@ -4463,6 +4558,7 @@ RoomDraw_RightwardsLine1x1_1to16plus1:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; INC $B2; LDA RoomDrawObjectData+0,X; STA [$BF],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16. Returns with RTS.
 ; The pointer table entry is |0182F8| dw RoomDraw_DownwardsLine1x1_1to16plus1.
 RoomDraw_DownwardsLine1x1_1to16plus1:
 |0196E4| JSR RoomDraw_GetSize_1to16
@@ -4485,6 +4581,7 @@ RoomDraw_DownwardsLine1x1_1to16plus1:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDA #$0018; JMP RoomDraw_Downwards4x2VariableSpacing. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Downwards4x2VariableSpacing. This window has no RTS or RTL.
 ; The pointer table entries are |0182AA| dw RoomDraw_RightwardsDecor4x2spaced8_1to16 and |0182AC| dw RoomDraw_RightwardsDecor4x2spaced8_1to16.
 RoomDraw_RightwardsDecor4x2spaced8_1to16:
 |0196F9| JSR RoomDraw_GetSize_1to16
@@ -4494,6 +4591,7 @@ RoomDraw_RightwardsDecor4x2spaced8_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0A; JSR RoomDraw_GetSize_1to16; LDX $0A; LDA #$0002; JSR RoomDraw_Nx4; TYA; CLC; ADC #$05FC; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4. Returns with RTS.
 ; The pointer table entries are |0182FE| dw RoomDraw_DownwardsDecor2x4spaced8_1to16 and |018300| dw RoomDraw_DownwardsDecor2x4spaced8_1to16.
 RoomDraw_DownwardsDecor2x4spaced8_1to16:
 |019702| STX.b $0A
@@ -4518,12 +4616,14 @@ RoomDraw_DownwardsDecor2x4spaced8_1to16:
 
 ;===================================================================================================
 
+; Code. The body is RTS.
 ; The pointer table entries are |0182AE| dw RoomDraw_Nothing_C, |0182B0| dw RoomDraw_Nothing_C, |0182B2| dw RoomDraw_Nothing_C, and |0182B4| dw RoomDraw_Nothing_C.
 RoomDraw_Nothing_C:
 |01971A| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0A; JSR RoomDraw_GetSize_1to16; LDX $0A; LDA #$0003; JSR RoomDraw_Nx4; TYA; CLC; ADC #$02FA; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4. Returns with RTS.
 ; The pointer table entries are |018302| dw RoomDraw_DownwardsDecor3x4spaced2_1to16, |018304| dw RoomDraw_DownwardsDecor3x4spaced2_1to16, |018306| dw RoomDraw_DownwardsDecor3x4spaced2_1to16, and |018308| dw RoomDraw_DownwardsDecor3x4spaced2_1to16.
 RoomDraw_DownwardsDecor3x4spaced2_1to16:
 |01971B| STX.b $0A
@@ -4548,6 +4648,7 @@ RoomDraw_DownwardsDecor3x4spaced2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; TAY; TYX; LDY #RoomDrawObjectData.obj0AB4; INC $B2; LDA $B4; ASL A; CLC; ADC #$0005; STA $B4; JSR .draw_segment; DEC $B4; BNE .next_segment; INY; INY; JSR .draw_segment; INY; INY; PHX; LDA $B2; STA $0A; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+6,Y; STA $7E2002,X; INX; INX; DEC $0A; BNE .next_fill_a; LDA RoomDrawObjectData+12,Y; STA $7E2002,X; LDA RoomDrawObjectData+18,Y; STA $7E2004,X; STA $7E2006,X; STA $7E2008,X; STA $7E200A,X; LDA $B2; STA $0A; LDA RoomDrawObjectData+24,Y; STA $7E200C,X; LDA RoomDrawObjectData+30,Y; STA $7E200E,X; INX; INX; DEC $0A; BNE .next_fill_b; LDA RoomDrawObjectData+36,Y; STA $7E200E,X; PLA; CLC; ADC #$0080; TAX; RTS. Returns with RTS.
 ; The pointer table entry is |0183B8| dw RoomDraw_OpenChestPlatform.
 RoomDraw_OpenChestPlatform:
 |019733| LDA.b $BF
@@ -4655,6 +4756,7 @@ RoomDraw_OpenChestPlatform:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0002; JSR RoomDraw_GetSize_1to16_timesA; ASL $B2; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$CB],Y; LDA RoomDrawObjectData+6,X; STA [$CE],Y; TYA; CLC; ADC #$0080; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16_timesA. Returns with RTS.
 ; The pointer table entry is |01831E| dw RoomDraw_DownwardsBar2x5_1to16.
 RoomDraw_DownwardsBar2x5_1to16:
 |0197B5| LDA.w #$0002
@@ -4687,6 +4789,7 @@ RoomDraw_DownwardsBar2x5_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDX #RoomDrawObjectData.obj0B16; LDA #$0002; JSR RoomDraw_Nx4; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_Nx4. Returns with RTS.
 ; The pointer table entry is |01836A| dw RoomDraw_Weird2x4_1_to_16.
 RoomDraw_Weird2x4_1_to_16:
 |0197DC| JSR RoomDraw_GetSize_1to16
@@ -4703,12 +4806,14 @@ RoomDraw_Weird2x4_1_to_16:
 
 ;===================================================================================================
 
+; Code. Loads A with $0004. This window does not return.
 ; The pointer table entries are |018470| dw RoomDraw_4x4, |018472| dw RoomDraw_4x4, |018474| dw RoomDraw_4x4, |018476| dw RoomDraw_4x4, |018478| dw RoomDraw_4x4, |01847A| dw RoomDraw_4x4, |01847C| dw RoomDraw_4x4, |01847E| dw RoomDraw_4x4, |0184A8| dw RoomDraw_4x4, |0184B8| dw RoomDraw_4x4, |0184BA| dw RoomDraw_4x4, |0184C2| dw RoomDraw_4x4, |018680| dw RoomDraw_4x4, |0186BC| dw RoomDraw_4x4, |0186C6| dw RoomDraw_4x4, and |0186E4| dw RoomDraw_4x4.
 RoomDraw_4x4:
 |0197ED| LDA.w #$0004
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; LDA RoomDrawObjectData+6,X; STA [$DA],Y; TXA; CLC; ADC #$0008; TAX; INY; INY; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |018A9A| JSR RoomDraw_Nx4.
 ; The source line is |018C3F| JSR RoomDraw_Nx4.
 ; The source line is |019361| JSR RoomDraw_Nx4.
@@ -4756,6 +4861,7 @@ RoomDraw_Nx4:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXA; TYX; TAY; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E4180,X; STA $7E2180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The pointer table entries are |018480| dw RoomDraw_4x4Corner_BothBG, |018482| dw RoomDraw_4x4Corner_BothBG, |018484| dw RoomDraw_4x4Corner_BothBG, |018486| dw RoomDraw_4x4Corner_BothBG, |018488| dw RoomDraw_4x4Corner_BothBG, |01848A| dw RoomDraw_4x4Corner_BothBG, |01848C| dw RoomDraw_4x4Corner_BothBG, and |01848E| dw RoomDraw_4x4Corner_BothBG.
 RoomDraw_4x4Corner_BothBG:
 |019813| TXA
@@ -4801,6 +4907,7 @@ RoomDraw_4x4Corner_BothBG:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXA; TYX; TAY; LDA #$0003; BRA RoomDraw_4x4Corner_BothBG.set_count. Transfers to RoomDraw_4x4Corner_BothBG.set_count. This window has no RTS or RTL.
 ; The pointer table entries are |018490| dw RoomDraw_WeirdCornerBottom_BothBG, |018492| dw RoomDraw_WeirdCornerBottom_BothBG, |018494| dw RoomDraw_WeirdCornerBottom_BothBG, and |018496| dw RoomDraw_WeirdCornerBottom_BothBG.
 RoomDraw_WeirdCornerBottom_BothBG:
 |019854| TXA
@@ -4812,6 +4919,7 @@ RoomDraw_WeirdCornerBottom_BothBG:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXA; TYX; TAY; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; STA $7E2100,X; TYA; CLC; ADC #$0006; TAY; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The pointer table entries are |018498| dw RoomDraw_WeirdCornerTop_BothBG, |01849A| dw RoomDraw_WeirdCornerTop_BothBG, |01849C| dw RoomDraw_WeirdCornerTop_BothBG, and |01849E| dw RoomDraw_WeirdCornerTop_BothBG.
 RoomDraw_WeirdCornerTop_BothBG:
 |01985C| TXA
@@ -4849,12 +4957,14 @@ RoomDraw_WeirdCornerTop_BothBG:
 
 ;===================================================================================================
 
+; Code. Increments $045A. This window does not return.
 ; The pointer table entry is |0184B0| dw RoomDraw_LitTorch.
 RoomDraw_LitTorch:
 |019892| INC.w $045A
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$C2],Y; LDA RoomDrawObjectData+6,X; STA [$CE],Y; INY; INY; INY; INY; RTS. Returns with RTS.
 ; The pointer table entries are |0184A0| dw RoomDraw_Rightwards2x2, |0184A2| dw RoomDraw_Rightwards2x2, |0184A4| dw RoomDraw_Rightwards2x2, |0184A6| dw RoomDraw_Rightwards2x2, |0184BE| dw RoomDraw_Rightwards2x2, |0184C6| dw RoomDraw_Rightwards2x2, |0184D8| dw RoomDraw_Rightwards2x2, |018610| dw RoomDraw_Rightwards2x2, |018612| dw RoomDraw_Rightwards2x2, |018616| dw RoomDraw_Rightwards2x2, |018634| dw RoomDraw_Rightwards2x2, |018636| dw RoomDraw_Rightwards2x2, |018638| dw RoomDraw_Rightwards2x2, |01863A| dw RoomDraw_Rightwards2x2, |01866C| dw RoomDraw_Rightwards2x2, |01866E| dw RoomDraw_Rightwards2x2, |018670| dw RoomDraw_Rightwards2x2, |018672| dw RoomDraw_Rightwards2x2, |018674| dw RoomDraw_Rightwards2x2, |018676| dw RoomDraw_Rightwards2x2, |018678| dw RoomDraw_Rightwards2x2, |01867A| dw RoomDraw_Rightwards2x2, |01867C| dw RoomDraw_Rightwards2x2, |018682| dw RoomDraw_Rightwards2x2, |018684| dw RoomDraw_Rightwards2x2, |01868E| dw RoomDraw_Rightwards2x2, |018692| dw RoomDraw_Rightwards2x2, |018694| dw RoomDraw_Rightwards2x2, |018696| dw RoomDraw_Rightwards2x2, |01869C| dw RoomDraw_Rightwards2x2, |01869E| dw RoomDraw_Rightwards2x2, |0186A0| dw RoomDraw_Rightwards2x2, |0186A2| dw RoomDraw_Rightwards2x2, |0186AC| dw RoomDraw_Rightwards2x2, |0186AE| dw RoomDraw_Rightwards2x2, |0186B6| dw RoomDraw_Rightwards2x2, |0186B8| dw RoomDraw_Rightwards2x2, |0186BA| dw RoomDraw_Rightwards2x2, |0186DA| dw RoomDraw_Rightwards2x2, |0186E8| dw RoomDraw_Rightwards2x2, |0186EA| dw RoomDraw_Rightwards2x2, and |0186EC| dw RoomDraw_Rightwards2x2.
 RoomDraw_Rightwards2x2:
 |019895| LDA.w RoomDrawObjectData+0,X
@@ -4878,6 +4988,7 @@ RoomDraw_Rightwards2x2:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0498; TYA; STA $06E0,X; LDA $0402; AND RoomFlagMask,X; BNE .lock_opened; INX; INX; STX $0498; LDX #RoomDrawObjectData.obj1494; BRA RoomDraw_Rightwards2x2; STZ $06E0,X; INX; INX; STX $0498. Transfers to RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The pointer table entry is |018620| dw RoomDraw_BigKeyLock.
 RoomDraw_BigKeyLock:
 |0198AE| LDX.w $0498
@@ -4905,6 +5016,7 @@ RoomDraw_BigKeyLock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |0198D8| BEQ EXIT_0198CF.
 ; The source line is |01994D| BEQ EXIT_0198CF.
 #EXIT_0198CF:
@@ -5009,6 +5121,7 @@ RoomDraw_Chest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $06E0,X; INX; INX; STX $0496; STX $0498; LDY #$FF00; LDX #$0000; LDA $AE; AND #$00FF; CMP #$0027; BEQ .tag_1_invisible; CMP #$003C; BEQ .tag_1_invisible; CMP #$003E; BEQ .tag_1_invisible; CMP #$0029; BCC .tag_1_not_invisible; CMP #$0033; BCC .tag_1_invisible; LDA $AF; AND #$00FF; CMP #$0027; BEQ .tag_2_invisible; CMP #$003C; BEQ .tag_2_invisible; CMP #$003E; BEQ .tag_2_invisible; CMP #$0029; BCC .tag_2_not_invisible; CMP #$0033; BCS .tag_2_not_invisible; LDY #$00FF; INX; INX; TYA; AND $AE; STA $AE; LDY $08; LDX #RoomDrawObjectData.obj14A4. This window has no RTS or RTL.
 ; The source line is |0198F5| BNE RoomDraw_Chest_opened.
 RoomDraw_Chest_opened:
 |01995C| STZ.w $06E0,X
@@ -5076,12 +5189,14 @@ RoomDraw_Chest_opened:
 
 ;===================================================================================================
 
+; Code. The body is JMP RoomDraw_Rightwards2x2. This window does not return.
 ; The pointer table entry is |018624| dw RoomDraw_OpenChest.
 RoomDraw_OpenChest:
 |0199B8| JMP.w RoomDraw_Rightwards2x2
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0496; TYA; ORA #$8000; STA $06E0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$A000; STA $06E0,X; LDA $0402; AND RoomFlagMask,X; BNE RoomDraw_BigChest_opened; INX; INX; STX $0496; STX $0498; LDX #RoomDrawObjectData.obj14AC. This window has no RTS or RTL.
 ; The pointer table entry is |018652| dw RoomDraw_BigChest.
 RoomDraw_BigChest:
 |0199BB| LDX.w $0496
@@ -5112,6 +5227,7 @@ RoomDraw_BigChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |0184B6| dw RoomDraw_TableRock4x3, |0184EA| dw RoomDraw_TableRock4x3, |018618| dw RoomDraw_TableRock4x3, |01868C| dw RoomDraw_TableRock4x3, |0186BE| dw RoomDraw_TableRock4x3, |0186C0| dw RoomDraw_TableRock4x3, |0186C8| dw RoomDraw_TableRock4x3, |0186CA| dw RoomDraw_TableRock4x3, and |0186E2| dw RoomDraw_TableRock4x3.
 RoomDraw_TableRock4x3:
 |0199E6| LDA.w #$0004
@@ -5119,6 +5235,7 @@ RoomDraw_TableRock4x3:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0003; JMP RoomDraw_Nx4. Transfers to RoomDraw_Nx4. This window has no RTS or RTL.
 ; The pointer table entries are |0186C2| dw RoomDraw_SolidWallDecor3x4, |0186C4| dw RoomDraw_SolidWallDecor3x4, |0186CC| dw RoomDraw_SolidWallDecor3x4, and |0186CE| dw RoomDraw_SolidWallDecor3x4.
 RoomDraw_SolidWallDecor3x4:
 |0199EC| LDA.w #$0003
@@ -5126,6 +5243,7 @@ RoomDraw_SolidWallDecor3x4:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $06E0,X; INX; INX; STX $0496; STX $0498; LDX #RoomDrawObjectData.obj14C4. This window has no RTS or RTL.
 ; The source line is |0199D9| BNE RoomDraw_BigChest_opened.
 RoomDraw_BigChest_opened:
 |0199F2| STZ.w $06E0,X
@@ -5139,6 +5257,7 @@ RoomDraw_BigChest_opened:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entry is |018654| dw RoomDraw_OpenBigChest.
 RoomDraw_OpenBigChest:
 |019A00| LDA.w #$0004
@@ -5146,6 +5265,7 @@ RoomDraw_OpenBigChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0008; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |018686| dw RoomDraw_BigWallDecor, |0186DC| dw RoomDraw_BigWallDecor, and |0186DE| dw RoomDraw_BigWallDecor.
 RoomDraw_BigWallDecor:
 |019A06| LDA.w #$0008
@@ -5153,6 +5273,7 @@ RoomDraw_BigWallDecor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0006; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |0184EC| dw RoomDraw_Utility6x3, |01868A| dw RoomDraw_Utility6x3, and |0186AA| dw RoomDraw_Utility6x3.
 RoomDraw_Utility6x3:
 |019A0C| LDA.w #$0006
@@ -5160,6 +5281,7 @@ RoomDraw_Utility6x3:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXY; LDA $BF; CMP #$4000; BNE .upper_layer; LDA $08; ORA #$2000; STA $08; LDX $08; LDA #$0008; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; LDA RoomDrawObjectData+8,Y; STA $7E2200,X; LDA RoomDrawObjectData+10,Y; STA $7E2280,X; LDA RoomDrawObjectData+12,Y; STA $7E2300,X; TYA; CLC; ADC #$000E; TAY; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The pointer table entry is |0184EE| dw RoomDraw_MagicBatAltar.
 RoomDraw_MagicBatAltar:
 |019A12| TXY
@@ -5217,6 +5339,7 @@ RoomDraw_MagicBatAltar:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY #RoomDrawObjectData.obj1F92; LDA #$0006; JMP RoomDraw_SomeBigDecors. Transfers to RoomDraw_SomeBigDecors. This window has no RTS or RTL.
 ; The pointer table entry is |018688| dw RoomDraw_SmithyFurnace.
 RoomDraw_SmithyFurnace:
 |019A66| LDY.w #RoomDrawObjectData.obj1F92
@@ -5225,6 +5348,7 @@ RoomDraw_SmithyFurnace:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $0432; TYA; LSR A; STA $06A0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; LSR A; STA $06A0,X; INX; INX; STX $0432; PLX. This window has no RTS or RTL.
 ; The pointer table entry is |0184AE| dw RoomDraw_EnabledStarSwitch.
 RoomDraw_EnabledStarSwitch:
 |019A6F| PHX
@@ -5253,12 +5377,14 @@ RoomDraw_EnabledStarSwitch:
 
 ;===================================================================================================
 
+; Code. The body is JMP RoomDraw_Downwards2x2. This window does not return.
 ; The pointer table entries are |0184AC| dw RoomDraw_Single2x2 and |018690| dw RoomDraw_Single2x2.
 RoomDraw_Single2x2:
 |019A8D| JMP.w RoomDraw_Downwards2x2
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_1x3N_rightwards; LDA $08; CLC; ADC #$0180; TAY; LDA #$0004; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |018664| dw RoomDraw_VerticalTurtleRockPipe and |018666| dw RoomDraw_VerticalTurtleRockPipe.
 RoomDraw_VerticalTurtleRockPipe:
 |019A90| LDA.w #$0004
@@ -5274,6 +5400,7 @@ RoomDraw_VerticalTurtleRockPipe:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0006; JMP RoomDraw_Nx4. Transfers to RoomDraw_Nx4. This window has no RTS or RTL.
 ; The pointer table entries are |018668| dw RoomDraw_HorizontalTurtleRockPipe, |01866A| dw RoomDraw_HorizontalTurtleRockPipe, and |0186A8| dw RoomDraw_HorizontalTurtleRockPipe.
 RoomDraw_HorizontalTurtleRockPipe:
 |019AA3| LDA.w #$0006
@@ -5329,6 +5456,7 @@ RoomDraw_RupeeFloor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0005; STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; LDA RoomDrawObjectData+6,X; STA [$C8],Y; TXA; CLC; ADC #$0008; TAX; TYA; CLC; ADC #$0080; TAY; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The pointer table entries are |0184B4| dw RoomDraw_Bed4x5 and |0184C0| dw RoomDraw_Bed4x5.
 RoomDraw_Bed4x5:
 |019AEE| LDA.w #$0005
@@ -5371,6 +5499,7 @@ UNREACHABLE_019B18:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $AF; AND #$00FF; CMP #$001B; BNE .continue; LDA $A0; ASL A; TAX; LDA $7EF000,X; AND #$0100; BNE .continue; JMP RoomDraw_WaterLadderNorth; LDX $0444; TYA; LSR A; STA $06B8,X; INX; INX; STX $0444; LDX #RoomDrawObjectData.obj1108. Transfers to RoomDraw_WaterLadderNorth. This window has no RTS or RTL.
 ; The pointer table entry is |0184DA| dw RoomDraw_WaterLadderNorth_TagCheck.
 RoomDraw_WaterLadderNorth_TagCheck:
 |019B1E| LDA.b $AF
@@ -5405,6 +5534,7 @@ RoomDraw_WaterLadderNorth_TagCheck:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0001; STA $B2; JMP RoomDraw_Downwards4x2VariableSpacing. Transfers to RoomDraw_Downwards4x2VariableSpacing. This window has no RTS or RTL.
 ; The pointer table entry is |0184C4| dw RoomDraw_PortraitOfMario.
 RoomDraw_PortraitOfMario:
 |019B48| LDA.w #$0001
@@ -5414,6 +5544,7 @@ RoomDraw_PortraitOfMario:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0006; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |0184C8| dw RoomDraw_DrawRightwards3x6, |01865C| dw RoomDraw_DrawRightwards3x6, and |01865E| dw RoomDraw_DrawRightwards3x6.
 RoomDraw_DrawRightwards3x6:
 |019B50| LDA.w #$0006
@@ -5421,6 +5552,7 @@ RoomDraw_DrawRightwards3x6:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TXY; LDX $08; LDA #$0006; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E2008,X; STA $7E2010,X; STA $7E201C,X; STA $7E2024,X; STA $7E202C,X; ORA #$4000; STA $7E2002,X; STA $7E200A,X; STA $7E2012,X; STA $7E201E,X; STA $7E2026,X; STA $7E202E,X; LDA RoomDrawObjectData+12,Y; STA $7E2004,X; STA $7E200C,X; STA $7E2020,X; STA $7E2028,X; ORA #$4000; STA $7E2006,X; STA $7E200E,X; STA $7E2022,X; STA $7E202A,X; INY; INY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next; TYA; CLC; ADC #$000C; TAX; LDA $08; CLC; ADC #$0014; TAY; LDA #$0004; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entry is |0184E8| dw RoomDraw_SanctuaryWall.
 RoomDraw_SanctuaryWall:
 |019B56| TXY
@@ -5487,6 +5619,7 @@ RoomDraw_SanctuaryWall:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; LDA RoomDrawObjectData+6,X; STA [$CB],Y; LDA RoomDrawObjectData+8,X; STA [$CE],Y; LDA RoomDrawObjectData+10,X; STA [$D1],Y; RTS. Returns with RTS.
 ; The pointer table entries are |018658| dw RoomDraw_ChestPlatformVerticalWall, |01865A| dw RoomDraw_ChestPlatformVerticalWall, |018660| dw RoomDraw_ChestPlatformVerticalWall, and |018662| dw RoomDraw_ChestPlatformVerticalWall.
 RoomDraw_ChestPlatformVerticalWall:
 |019BD9| LDA.w RoomDrawObjectData+0,X
@@ -5511,6 +5644,7 @@ RoomDraw_ChestPlatformVerticalWall:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0402; AND #$0800; BNE .draw_water; LDA #$000A; JSR RoomDraw_Nx4; LDA #$000F; STA $0470; LDA $08; STA $0472; RTS; LDX #RoomDrawObjectData.obj13E8; LDA #$000A; JSR RoomDraw_Nx4; LDA $B7; PHA; LDA $B8; PHA; LDA $BA; PHA; LDA #^WaterOverlayData; STA $B9; LDA #WaterOverlayData; JSR RoomTag_OperateWaterFlooring; REP #$30; PLA; STA $BA; PLA; STA $B8; PLA; STA $B7; RTS. Transfers to RoomDraw_Nx4, RoomTag_OperateWaterFlooring. Returns with RTS.
 ; The pointer table entry is |0184DE| dw RoomDraw_DamFloodGate.
 RoomDraw_DamFloodGate:
 |019BF8| LDA.w $0402
@@ -5565,12 +5699,14 @@ RoomDraw_DamFloodGate:
 
 ;===================================================================================================
 
+; Code. Increments $03F4. This window does not return.
 ; The pointer table entries are |0185F6| dw RoomDraw_SomariaLine_increment_count and |01860C| dw RoomDraw_SomariaLine_increment_count.
 RoomDraw_SomariaLine_increment_count:
 |019C3B| INC.w $03F4
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; RTS. Returns with RTS.
 ; The pointer table entries are |0185F8| dw RoomDraw_SomariaLine, |0185FA| dw RoomDraw_SomariaLine, |0185FC| dw RoomDraw_SomariaLine, |0185FE| dw RoomDraw_SomariaLine, |018600| dw RoomDraw_SomariaLine, |018602| dw RoomDraw_SomariaLine, |018604| dw RoomDraw_SomariaLine, |018606| dw RoomDraw_SomariaLine, |018608| dw RoomDraw_SomariaLine, and |01860E| dw RoomDraw_SomariaLine.
 RoomDraw_SomariaLine:
 |019C3E| LDA.w RoomDrawObjectData+0,X
@@ -5580,6 +5716,7 @@ RoomDraw_SomariaLine:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TYX; LDA $BF; CMP #$4000; BNE .upper_layer; TXA; ORA #$2000; TAX; PHX; LDY #RoomDrawObjectData.obj1488; LDA #$0005; STA $0C; LDA RoomDrawObjectData+2,Y; STA $7E2004,X; STA $7E2012,X; LDA RoomDrawObjectData+4,Y; STA $7E2084,X; ORA #$4000; STA $7E2092,X; LDA RoomDrawObjectData+8,Y; STA $7E2104,X; ORA #$4000; STA $7E2112,X; LDA RoomDrawObjectData+10,Y; STA $7E2184,X; ORA #$4000; STA $7E2192,X; INX; INX; DEC $0C; BNE .next; PLX; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; ORA #$4000; STA $7E201E,X; LDA RoomDrawObjectData+2,Y; STA $7E2002,X; STA $7E200E,X; STA $7E2010,X; STA $7E201C,X; LDA RoomDrawObjectData+6,Y; STA $7E2102,X; ORA #$4000; STA $7E211C,X; RTS. Returns with RTS.
 ; The pointer table entries are |01860A| dw RoomDraw_PrisonCell and |01861E| dw RoomDraw_PrisonCell.
 RoomDraw_PrisonCell:
 |019C44| TYX
@@ -5657,6 +5794,7 @@ RoomDraw_PrisonCell:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; LDA #$0002; JSR RoomDraw_1x3N_rightwards; DEC $B2; BEQ .skip; PHX; LDA #$0002; JSR RoomDraw_1x3N_rightwards; PLX; DEC $B2; BNE .next; TXA; CLC; ADC #$000C; TAX; LDA #$0002; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_GetSize_1to16, RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |0182A2| dw RoomDraw_RightwardsCannonHole4x3_1to16, |0182A4| dw RoomDraw_RightwardsCannonHole4x3_1to16, |0182B6| dw RoomDraw_RightwardsCannonHole4x3_1to16, and |0182B8| dw RoomDraw_RightwardsCannonHole4x3_1to16.
 RoomDraw_RightwardsCannonHole4x3_1to16:
 |019CC6| JSR RoomDraw_GetSize_1to16
@@ -5691,6 +5829,7 @@ RoomDraw_RightwardsCannonHole4x3_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR .draw_segment; DEC $B2; BEQ .skip; PHX; JSR .draw_segment; PLX; DEC $B2; BNE .next_segment; TXA; CLC; ADC #$000C; TAX; LDA #$0002; STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; INX; INX; INX; INX; INX; INX; TYA; CLC; ADC #$0080; TAY; DEC $0A; BNE .next_segment_part; RTS. Transfers to RoomDraw_GetSize_1to16. Returns with RTS.
 ; The pointer table entries are |01830A| dw RoomDraw_DownwardsCannonHole3x4_1to16 and |01830C| dw RoomDraw_DownwardsCannonHole3x4_1to16.
 RoomDraw_DownwardsCannonHole3x4_1to16:
 |019CEB| JSR RoomDraw_GetSize_1to16
@@ -5750,6 +5889,7 @@ RoomDraw_DownwardsCannonHole3x4_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $AF; AND #$00FF; CMP #$001B; BNE .no_water_tag; LDA $A0; ASL A; TAX; LDA $7EF000,X; AND #$0100; BNE RoomDraw_SpittingWaterFace; LDX #RoomDrawObjectData.obj1614; SEP #$20; LDA #$19; CMP $AF; BNE .still_no_water_tag; LDA $0403; AND DoorFlagMasks+1; BNE RoomDraw_SpittingWaterFace; REP #$20; STY $047C; LDA #$0003; BRA RoomDraw_WaterHoldingObject. Transfers to RoomDraw_WaterHoldingObject. This window has no RTS or RTL.
 ; The pointer table entry is |0185F0| dw RoomDraw_EmptyWaterFace.
 RoomDraw_EmptyWaterFace:
 |019D29| LDA.b $AF
@@ -5790,6 +5930,7 @@ RoomDraw_EmptyWaterFace:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; LDX #RoomDrawObjectData.obj162C; LDA #$0005; BRA RoomDraw_WaterHoldingObject. Transfers to RoomDraw_WaterHoldingObject. This window has no RTS or RTL.
 ; The pointer table entry is |0185F2| dw RoomDraw_SpittingWaterFace.
 RoomDraw_SpittingWaterFace:
 |019D5D| REP #$20
@@ -5801,6 +5942,7 @@ RoomDraw_SpittingWaterFace:
 
 ;===================================================================================================
 
+; Code. Loads A with $0007 and branches to RoomDraw_WaterHoldingObject. This window does not return.
 ; The pointer table entry is |0185F4| dw RoomDraw_DrenchingWaterFace.
 RoomDraw_DrenchingWaterFace:
 |019D67| LDA.w #$0007
@@ -5816,6 +5958,7 @@ RoomDraw_TableBowl:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; LDA RoomDrawObjectData+6,X; STA [$C8],Y; TXA; CLC; ADC #$0008; TAX; TYA; CLC; ADC #$0080; TAY; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |019D5B| BRA RoomDraw_WaterHoldingObject.
 ; The source line is |019D65| BRA RoomDraw_WaterHoldingObject.
 ; The source line is |019D6A| BRA RoomDraw_WaterHoldingObject.
@@ -5852,6 +5995,7 @@ RoomDraw_WaterHoldingObject:
 
 ;===================================================================================================
 
+; Code. Shifts $0402 left. If the carry is set, branches to EXIT_019DD8. Otherwise loads Y with RoomDrawObjectData.obj1DFA and A with $000A. This window does not return.
 ; The pointer table entry is |01861A| dw RoomDraw_KholdstareShell.
 RoomDraw_KholdstareShell:
 |019D96| LDA.w $0402
@@ -5863,6 +6007,7 @@ RoomDraw_KholdstareShell:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0A; LDA $BF; CMP #$4000; BNE .upper_layer; LDA $08; ORA #$2000; STA $08; LDA #$0008; STA $0C; LDA $0A; STA $0E; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; INY; INY; INX; INX; DEC $0E; BNE .next; LDA $08; CLC; ADC #$0080; STA $08; DEC $0C; BNE .next_super. This window has no RTS or RTL.
 ; The source line is |019A6C| JMP.w RoomDraw_SomeBigDecors.
 ; The source line is |019DE3| BRA RoomDraw_SomeBigDecors.
 ; The source line is |01A9E1| JMP.w RoomDraw_SomeBigDecors.
@@ -5913,6 +6058,7 @@ RoomDraw_SomeBigDecors:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |019D9A| BCS EXIT_019DD8.
 ; The source line is |019DDD| BCS EXIT_019DD8.
 #EXIT_019DD8:
@@ -5920,6 +6066,7 @@ RoomDraw_SomeBigDecors:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0402; ASL A; BCS EXIT_019DD8; TXY; LDA #$000A; BRA RoomDraw_SomeBigDecors. Transfers to RoomDraw_SomeBigDecors. This window has no RTS or RTL.
 ; The pointer table entry is |0186D4| dw RoomDraw_TrinexxShell.
 RoomDraw_TrinexxShell:
 |019DD9| LDA.w $0402
@@ -5933,6 +6080,7 @@ RoomDraw_TrinexxShell:
 
 ;===================================================================================================
 
+; Code. Calls RoomDraw_SingleLampCone three times with Y set to RoomDrawObjectData.obj16DC, obj17F6, and obj1914 and A set to $0514, $0554, and $1514, then loads Y with RoomDrawObjectData.obj1A2A and A with $1554. This window does not return.
 ; The pointer table entry is |018644| dw RoomDraw_LampCones.
 RoomDraw_LampCones:
 |019DE5| LDY.w #RoomDrawObjectData.obj16DC
@@ -5952,6 +6100,7 @@ RoomDraw_LampCones:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $00; LDA #$000C; STA $02; LDA #$000C; STA $0C; LDX $00; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; INY; INY; INX; INX; DEC $0C; BNE .next; LDA $00; CLC; ADC #$0080; STA $00; DEC $02; BNE .next_super; RTS. Returns with RTS.
 ; The source line is |019DEB| JSR RoomDraw_SingleLampCone.
 ; The source line is |019DF4| JSR RoomDraw_SingleLampCone.
 ; The source line is |019DFD| JSR RoomDraw_SingleLampCone.
@@ -5992,6 +6141,7 @@ RoomDraw_SingleLampCone:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$000E; STA $0E; LDY #RoomDrawObjectData.obj1B4A; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; ORA #$4000; STA $7E201A,X; LDA RoomDrawObjectData+28,Y; STA $7E2002,X; STA $7E2004,X; EOR #$4000; STA $7E2016,X; STA $7E2018,X; LDA RoomDrawObjectData+56,Y; STA $7E2006,X; EOR #$4000; STA $7E2014,X; LDA RoomDrawObjectData+84,Y; STA $7E2008,X; EOR #$4000; STA $7E2012,X; LDA RoomDrawObjectData+112,Y; STA $7E200A,X; EOR #$4000; STA $7E2010,X; LDA RoomDrawObjectData+140,Y; STA $7E200C,X; EOR #$4000; STA $7E200E,X; TXA; CLC; ADC #$0080; TAX; INY; INY; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The pointer table entry is |01864A| dw RoomDraw_AgahnimsAltar.
 RoomDraw_AgahnimsAltar:
 |019E30| LDA.w #$000E
@@ -6054,6 +6204,7 @@ RoomDraw_AgahnimsAltar:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0006; STA $0E; LDY #RoomDrawObjectData.obj1BF2; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E220E,X; STA $7E221A,X; STA $7E2226,X; LDA RoomDrawObjectData+2,Y; STA $7E228E,X; STA $7E229A,X; STA $7E22A6,X; LDA RoomDrawObjectData+4,Y; STA $7E230E,X; STA $7E231A,X; STA $7E2326,X; LDA RoomDrawObjectData+6,Y; STA $7E238E,X; STA $7E239A,X; STA $7E23A6,X; INY; INY; INY; INY; INY; INY; INY; INY; INX; INX; DEC $0E; BNE .next_a; LDA #$0005; STA $0E; LDY #RoomDrawObjectData.obj1C22; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2504,X; STA $7E2486,X; STA $7E2408,X; STA $7E238A,X; STA $7E230C,X; STA $7E228E,X; STA $7E2210,X; ORA #$4000; STA $7E222E,X; STA $7E22B0,X; STA $7E2332,X; STA $7E23B4,X; STA $7E2436,X; STA $7E24B8,X; STA $7E253A,X; INY; INY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next_b; LDA #$0006; STA $0E; LDY #RoomDrawObjectData.obj1C2C; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2584,X; STA $7E2884,X; STA $7E2B84,X; ORA #$4000; STA $7E25BA,X; STA $7E28BA,X; STA $7E2BBA,X; LDA RoomDrawObjectData+2,Y; STA $7E2586,X; STA $7E2886,X; STA $7E2B86,X; ORA #$4000; STA $7E25B8,X; STA $7E28B8,X; STA $7E2BB8,X; LDA RoomDrawObjectData+4,Y; STA $7E2588,X; STA $7E2888,X; STA $7E2B88,X; ORA #$4000; STA $7E25B6,X; STA $7E28B6,X; STA $7E2BB6,X; LDA RoomDrawObjectData+6,Y; STA $7E258A,X; STA $7E288A,X; STA $7E2B8A,X; ORA #$4000; STA $7E25B4,X; STA $7E28B4,X; STA $7E2BB4,X; INY; INY; INY; INY; INY; INY; INY; INY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BEQ .done_c; JMP .next_c; LDA #$0006; STA $0E; LDY #RoomDrawObjectData.obj1C5C; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2498,X; STA $7E24A4,X; LDA RoomDrawObjectData+12,Y; STA $7E2518,X; STA $7E2524,X; INY; INY; INX; INX; DEC $0E; BNE .next_d; LDA #$0006; STA $0E; LDY #RoomDrawObjectData.obj1C74; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E270E,X; STA $7E2A0E,X; LDA RoomDrawObjectData+2,Y; STA $7E2710,X; STA $7E2A10,X; INY; INY; INY; INY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next_e; LDA #$0005; STA $0E; LDY #RoomDrawObjectData.obj1C8C; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E248E,X; LDA RoomDrawObjectData+2,Y; STA $7E250E,X; LDA RoomDrawObjectData+4,Y; STA $7E258E,X; LDA RoomDrawObjectData+6,Y; STA $7E260E,X; LDA RoomDrawObjectData+8,Y; STA $7E268E,X; TYA; CLC; ADC #$000A; TAY; INX; INX; DEC $0E; BNE .next_f; LDA #$0004; STA $0E; LDX $08; LDA $7E2E1C,X; ORA #$2000; STA $7E2E1C,X; LDA $7E2E9C,X; ORA #$2000; STA $7E2E9C,X; INX; INX; DEC $0E; BNE .next_g; RTS. Returns with RTS.
 ; The pointer table entry is |01864C| dw RoomDraw_AgahnimsWindows.
 RoomDraw_AgahnimsWindows:
 |019EA3| LDA.w #$0006
@@ -6322,6 +6473,7 @@ RoomDraw_AgahnimsWindows:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0006; STA $0E; LDY #RoomDrawObjectData.obj202E; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2002,X; STA $7E2004,X; STA $7E2082,X; STA $7E2084,X; LDA RoomDrawObjectData+2,Y; STA $7E2102,X; ORA #$4000; STA $7E2104,X; INX; INX; INX; INX; DEC $0E; BNE .next_a; LDA #$0003; STA $0E; LDX $08; LDA RoomDrawObjectData+4,Y; STA $7E2180,X; STA $7E2184,X; STA $7E2194,X; STA $7E2198,X; ORA #$4000; STA $7E2182,X; STA $7E2186,X; STA $7E2196,X; STA $7E219A,X; LDA RoomDrawObjectData+10,Y; STA $7E2188,X; STA $7E218C,X; STA $7E2190,X; ORA #$4000; STA $7E218A,X; STA $7E218E,X; STA $7E2192,X; INY; INY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next_b; LDX $08; LDA RoomDrawObjectData+10,Y; STA $7E2000,X; STA $7E2080,X; ORA #$4000; STA $7E201A,X; STA $7E209A,X; LDA RoomDrawObjectData+12,Y; STA $7E2100,X; ORA #$4000; STA $7E211A,X; LDA #$0004; STA $0E; LDY #RoomDrawObjectData.obj202E; LDX $08; LDA RoomDrawObjectData+20,Y; STA $7E2506,X; EOR #$4000; STA $7E2514,X; LDA RoomDrawObjectData+28,Y; STA $7E2508,X; EOR #$4000; STA $7E2512,X; LDA RoomDrawObjectData+36,Y; STA $7E250A,X; EOR #$4000; STA $7E2510,X; LDA RoomDrawObjectData+44,Y; STA $7E250C,X; EOR #$4000; STA $7E250E,X; INY; INY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next_c; RTS. Returns with RTS.
 ; The pointer table entry is |018698| dw RoomDraw_FortuneTellerRoom.
 RoomDraw_FortuneTellerRoom:
 |01A095| LDA.w #$0006
@@ -6458,6 +6610,7 @@ RoomDraw_FortuneTellerRoom:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0003; STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; LDA RoomDrawObjectData+6,X; STA [$CB],Y; LDA RoomDrawObjectData+8,X; STA [$CE],Y; LDA RoomDrawObjectData+10,X; STA [$D1],Y; TYA; CLC; ADC #$0080; TAY; DEC $0E; BNE .next; LDA RoomDrawObjectData+12,X; STA [$CB],Y; LDA RoomDrawObjectData+14,X; STA [$CE],Y; LDA RoomDrawObjectData+16,X; STA [$D1],Y; RTS. Returns with RTS.
 ; The pointer table entries are |01869A| dw RoomDraw_Utility3x5 and |0186A6| dw RoomDraw_Utility3x5.
 RoomDraw_Utility3x5:
 |01A194| LDA.w #$0003
@@ -6507,6 +6660,7 @@ RoomDraw_Utility3x5:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY #RoomDrawObjectData.obj20F6; LDX $08; LDA #$0016; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; LDA RoomDrawObjectData+6,Y; STA $7E4180,X; LDA RoomDrawObjectData+8,Y; STA $7E4200,X; LDA RoomDrawObjectData+10,Y; STA $7E4280,X; LDA RoomDrawObjectData+12,Y; STA $7E4300,X; LDA RoomDrawObjectData+14,Y; STA $7E4380,X; LDA RoomDrawObjectData+16,Y; STA $7E4400,X; LDA RoomDrawObjectData+18,Y; STA $7E4480,X; LDA RoomDrawObjectData+20,Y; STA $7E4500,X; TYA; CLC; ADC #$0016; TAY; INX; INX; DEC $0E; BNE .next_a; LDY #RoomDrawObjectData.obj22DA; LDX $08; LDA #$0003; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4592,X; LDA RoomDrawObjectData+6,Y; STA $7E4612,X; INY; INY; INX; INX; DEC $0E; BNE .next_b; RTS. Returns with RTS.
 ; The pointer table entry is |0186B4| dw RoomDraw_VitreousGooGraphics.
 RoomDraw_VitreousGooGraphics:
 |01A1D1| LDY.w #RoomDrawObjectData.obj20F6
@@ -6588,6 +6742,7 @@ RoomDraw_VitreousGooGraphics:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $0C; LDX #RoomDrawObjectData.obj00E0; JMP RoomDraw_FloorChunks. Transfers to RoomDraw_FloorChunks. This window has no RTS or RTL.
 ; The pointer table entry is |0186D6| dw RoomDraw_BG2MaskFull.
 RoomDraw_BG2MaskFull:
 |01A255| STZ.b $0C
@@ -6597,6 +6752,7 @@ RoomDraw_BG2MaskFull:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $043C; TYA; LSR A; STA $06B8,X; INX; INX; STX $043C; BRA RoomDraw_AutoStairsNorthMultiMain. Transfers to RoomDraw_AutoStairsNorthMultiMain. This window has no RTS or RTL.
 ; The pointer table entry is |0184D0| dw RoomDraw_AutoStairsNorthMultiLayerEG0.
 RoomDraw_AutoStairsNorthMultiLayerEG0:
 |01A25D| PHX
@@ -6615,6 +6771,7 @@ RoomDraw_AutoStairsNorthMultiLayerEG0:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $043E; TYA; LSR A; STA $06B8,X; INX; INX; STX $043E. This window has no RTS or RTL.
 ; The pointer table entry is |0184D2| dw RoomDraw_AutoStairsNorthMultiLayer.
 RoomDraw_AutoStairsNorthMultiLayer:
 |01A26D| PHX
@@ -6631,6 +6788,7 @@ RoomDraw_AutoStairsNorthMultiLayer:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0446; STX $0448; TYX; PLY; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; STA $7E4100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; STA $7E4180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |01A26B| BRA RoomDraw_AutoStairsNorthMultiMain.
 RoomDraw_AutoStairsNorthMultiMain:
 |01A27B| STX.w $0446
@@ -6677,6 +6835,7 @@ RoomDraw_AutoStairsNorthMultiMain:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $0414; LDX #RoomDrawObjectData.obj10C8. This window has no RTS or RTL.
 ; The source line is |01A2F4| BEQ AutoStairsNorthMergedStart.
 AutoStairsNorthMergedStart:
 |01A2C1| STZ.w $0414
@@ -6685,6 +6844,7 @@ AutoStairsNorthMergedStart:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $0440; TYA; LSR A; STA $06B8,X; INX; INX; STX $0440; STX $0446; STX $0448; PLX; JMP RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |0184D4| dw RoomDraw_AutoStairsNorthMergedLayer.
 RoomDraw_AutoStairsNorthMergedLayer:
 |01A2C7| PHX
@@ -6743,6 +6903,7 @@ RoomDraw_AutoStairsNorthWater:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $049A; TYA; LSR A; STA $06B8,X; INX; INX; STX $049A; BRA RoomDraw_AutoStairsSouthMultiMain. Transfers to RoomDraw_AutoStairsSouthMultiMain. This window has no RTS or RTL.
 ; The pointer table entry is |018626| dw RoomDraw_AutoStairsSouthMultiLayerEG0.
 RoomDraw_AutoStairsSouthMultiLayerEG0:
 |01A30C| PHX
@@ -6761,6 +6922,7 @@ RoomDraw_AutoStairsSouthMultiLayerEG0:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $049C; TYA; LSR A; STA $06EC,X; INX; INX; STX $049C. This window has no RTS or RTL.
 ; The pointer table entry is |018628| dw RoomDraw_AutoStairsSouthMultiLayer.
 RoomDraw_AutoStairsSouthMultiLayer:
 |01A31C| PHX
@@ -6777,6 +6939,7 @@ RoomDraw_AutoStairsSouthMultiLayer:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TYX; PLY; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; STA $7E4100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; STA $7E4180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |01A31A| BRA RoomDraw_AutoStairsSouthMultiMain.
 RoomDraw_AutoStairsSouthMultiMain:
 |01A32A| TYX
@@ -6818,6 +6981,7 @@ RoomDraw_AutoStairsSouthMultiMain:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $0414; PLX. This window has no RTS or RTL.
 ; The source line is |01A396| BEQ BecomeNormalSouthStairs.
 BecomeNormalSouthStairs:
 |01A36A| STZ.w $0414
@@ -6826,6 +6990,7 @@ BecomeNormalSouthStairs:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $049E; TYA; LSR A; STA $06EC,X; INX; INX; STX $049E; PLX; JMP RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |01862A| dw RoomDraw_AutoStairsSouthMergedLayers.
 RoomDraw_AutoStairsSouthMergedLayers:
 |01A36E| PHX
@@ -6846,6 +7011,7 @@ RoomDraw_AutoStairsSouthMergedLayers:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDA $AF; AND #$00FF; CMP #$001B; BNE .not_dam_gate; LDA $A0; ASL A; TAX; LDA $7EF000,X; AND #$0100; BEQ BecomeNormalSouthStairs; LDA #$6202; STA $99; LDX $04AE; TYA; LSR A; STA $06EC,X; INX; INX; STX $04AE; PLX; JMP RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |018656| dw RoomDraw_AutoStairsSouthWater.
 RoomDraw_AutoStairsSouthWater:
 |01A380| PHX
@@ -6885,6 +7051,7 @@ RoomDraw_AutoStairsSouthWater:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0446; TYA; LSR A; STA $06B8,X; INX; INX; STX $0446; STX $0448; TYX; LDY #RoomDrawObjectData.obj1108; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E2002,X; STA $7E4002,X; LDA RoomDrawObjectData+4,Y; STA $7E2004,X; STA $7E4004,X; LDA RoomDrawObjectData+6,Y; STA $7E2006,X; STA $7E4006,X; LDA RoomDrawObjectData+8,Y; STA $7E2080,X; STA $7E4080,X; LDA RoomDrawObjectData+10,Y; STA $7E2082,X; STA $7E4082,X; LDA RoomDrawObjectData+12,Y; STA $7E2084,X; STA $7E4084,X; LDA RoomDrawObjectData+14,Y; STA $7E2086,X; STA $7E4086,X; RTS. Returns with RTS.
 ; The pointer table entry is |0184DC| dw RoomDraw_WaterLadderNorth.
 RoomDraw_WaterLadderNorth:
 |01A3AE| LDX.w $0446
@@ -6939,6 +7106,7 @@ RoomDraw_WaterLadderNorth:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0438; TYA; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $0438; STX $047E; STX $0482; STX $04A2; STX $04A4; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; LDX #RoomDrawObjectData.obj1088; JMP RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |0184CA| dw RoomDraw_InterRoomFatStairsUp.
 RoomDraw_InterRoomFatStairsUp:
 |01A41B| LDX.w $0438
@@ -6981,6 +7149,7 @@ RoomDraw_InterRoomFatStairsUp:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $043A; TYA; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; LDX #RoomDrawObjectData.obj10A8; JMP RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |0184CC| dw RoomDraw_InterRoomFatStairsDownA.
 RoomDraw_InterRoomFatStairsDownA:
 |01A458| LDX.w $043A
@@ -7050,6 +7219,7 @@ RoomDraw_InterRoomFatStairsDownB:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $047E; TYA; SEC; SBC #$0080; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; SEC; SBC #$0080; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $047E; STX $0482; STX $04A2; STX $04A4; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; LDX #RoomDrawObjectData.obj1148; BRA RoomDraw_SpiralStairsUpper. Transfers to RoomDraw_SpiralStairsUpper. This window has no RTS or RTL.
 ; The pointer table entry is |0184E0| dw RoomDraw_SpiralStairsGoingUpUpper.
 RoomDraw_SpiralStairsGoingUpUpper:
 |01A4B4| LDX.w $047E
@@ -7094,6 +7264,7 @@ RoomDraw_SpiralStairsGoingUpUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0482; TYA; SEC; SBC #$0080; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; SEC; SBC #$0080; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $0482; STX $04A2; STX $04A4; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; LDX #RoomDrawObjectData.obj1178; BRA RoomDraw_SpiralStairsGoingDownLower_continue. Transfers to RoomDraw_SpiralStairsGoingDownLower_continue. This window has no RTS or RTL.
 ; The pointer table entry is |0184E4| dw RoomDraw_SpiralStairsGoingUpLower.
 RoomDraw_SpiralStairsGoingUpLower:
 |01A4F5| LDX.w $0482
@@ -7137,6 +7308,7 @@ RoomDraw_SpiralStairsGoingUpLower:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0480; TYA; SEC; SBC #$0080; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; SEC; SBC #$0080; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $0480; STX $0484; STX $04A6; STX $04A8; LDX #RoomDrawObjectData.obj1160. This window has no RTS or RTL.
 ; The pointer table entry is |0184E2| dw RoomDraw_SpiralStairsGoingDownUpper.
 RoomDraw_SpiralStairsGoingDownUpper:
 |01A533| LDX.w $0480
@@ -7172,6 +7344,7 @@ RoomDraw_SpiralStairsGoingDownUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_1x3N_rightwards; LDX $08; DEX; DEX; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E200A,X; ORA #$2000; STA $7E200A,X; RTS. Transfers to RoomDraw_1x3N_rightwards. Returns with RTS.
 ; The source line is |01A4F3| BRA RoomDraw_SpiralStairsUpper.
 RoomDraw_SpiralStairsUpper:
 |01A563| LDA.w #$0004
@@ -7193,6 +7366,7 @@ RoomDraw_SpiralStairsUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0484; TYA; SEC; SBC #$0080; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; SEC; SBC #$0080; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $0484; STX $04A6; STX $04A8; LDX #RoomDrawObjectData.obj1190. This window has no RTS or RTL.
 ; The pointer table entry is |0184E6| dw RoomDraw_SpiralStairsGoingDownLower.
 RoomDraw_SpiralStairsGoingDownLower:
 |01A584| LDX.w $0484
@@ -7227,6 +7401,7 @@ RoomDraw_SpiralStairsGoingDownLower:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA #$0004; JSR RoomDraw_1x3N_rightwards; LDX $08; DEX; DEX; LDA $7E4000,X; ORA #$2000; STA $7E4000,X; LDA $7E400A,X; ORA #$2000; STA $7E400A,X; RTS. Transfers to RoomDraw_1x3N_rightwards. Returns with RTS.
 ; The source line is |01A531| BRA RoomDraw_SpiralStairsGoingDownLower_continue.
 #RoomDraw_SpiralStairsGoingDownLower_continue:
 |01A5B1| LDA.w #$0004
@@ -7248,6 +7423,7 @@ RoomDraw_SpiralStairsGoingDownLower:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A2; TYA; LSR A; STA $06B0,X; INX; INX; STX $04A2; STX $04A4; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; BRA RoomDraw_StraightInterroomStairsUpper. Transfers to RoomDraw_StraightInterroomStairsUpper. This window has no RTS or RTL.
 ; The pointer table entry is |01862C| dw RoomDraw_StraightInterroomStairsGoingUpNorthUpper.
 RoomDraw_StraightInterroomStairsGoingUpNorthUpper:
 |01A5D2| PHX
@@ -7276,6 +7452,7 @@ RoomDraw_StraightInterroomStairsGoingUpNorthUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A6; TYA; LSR A; STA $06B0,X; INX; INX; STX $04A6; STX $04A8; BRA RoomDraw_StraightInterroomStairsUpper. Transfers to RoomDraw_StraightInterroomStairsUpper. This window has no RTS or RTL.
 ; The pointer table entry is |01862E| dw RoomDraw_StraightInterroomStairsGoingDownNorthUpper.
 RoomDraw_StraightInterroomStairsGoingDownNorthUpper:
 |01A5F4| PHX
@@ -7295,6 +7472,7 @@ RoomDraw_StraightInterroomStairsGoingDownNorthUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A4; TYA; LSR A; STA $06B0,X; INX; INX; STX $04A4; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; BRA RoomDraw_StraightInterroomStairsUpper. Transfers to RoomDraw_StraightInterroomStairsUpper. This window has no RTS or RTL.
 ; The pointer table entry is |018630| dw RoomDraw_StraightInterroomStairsGoingUpSouthUpper.
 RoomDraw_StraightInterroomStairsGoingUpSouthUpper:
 |01A607| PHX
@@ -7320,6 +7498,7 @@ RoomDraw_StraightInterroomStairsGoingUpSouthUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A8; TYA; LSR A; STA $06B0,X; INX; INX; STX $04A8. This window has no RTS or RTL.
 ; The pointer table entry is |018632| dw RoomDraw_StraightInterroomStairsGoingDownSouthUpper.
 RoomDraw_StraightInterroomStairsGoingDownSouthUpper:
 |01A626| PHX
@@ -7336,6 +7515,7 @@ RoomDraw_StraightInterroomStairsGoingDownSouthUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TYX; PLY; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |01A5F2| BRA RoomDraw_StraightInterroomStairsUpper.
 ; The source line is |01A605| BRA RoomDraw_StraightInterroomStairsUpper.
 ; The source line is |01A624| BRA RoomDraw_StraightInterroomStairsUpper.
@@ -7375,6 +7555,7 @@ RoomDraw_StraightInterroomStairsUpper:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A2; TYA; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $04A2; STX $04A4; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; BRA RoomDraw_StraightInterroomStairsLower. Transfers to RoomDraw_StraightInterroomStairsLower. This window has no RTS or RTL.
 ; The pointer table entry is |01863C| dw RoomDraw_StraightInterroomStairsGoingUpNorthLower.
 RoomDraw_StraightInterroomStairsGoingUpNorthLower:
 |01A664| PHX
@@ -7413,6 +7594,7 @@ RoomDraw_StraightInterroomStairsGoingUpNorthLower:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A6; TYA; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $04A6; STX $04A8. This window has no RTS or RTL.
 ; The pointer table entry is |01863E| dw RoomDraw_StraightInterroomStairsGoingDownNorthLower.
 RoomDraw_StraightInterroomStairsGoingDownNorthLower:
 |01A695| PHX
@@ -7440,6 +7622,7 @@ RoomDraw_StraightInterroomStairsGoingDownNorthLower:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TYX; PLY; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; LDA RoomDrawObjectData+6,Y; STA $7E4180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; LDA $08; SEC; SBC #$0200. This window has no RTS or RTL.
 ; The source line is |01A693| BRA RoomDraw_StraightInterroomStairsLower.
 RoomDraw_StraightInterroomStairsLower:
 |01A6B5| TYX
@@ -7482,6 +7665,7 @@ RoomDraw_StraightInterroomStairsLower:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TAX; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2080,X; ORA #$2000; STA $7E2080,X; LDA $7E2100,X; ORA #$2000; STA $7E2100,X; LDA $7E2180,X; ORA #$2000; STA $7E2180,X; RTS. Returns with RTS.
 ; The source line is |01A7A0| JMP.w StraightInterroomStairsLower_finish_up.
 StraightInterroomStairsLower_finish_up:
 |01A6EE| TAX
@@ -7506,6 +7690,7 @@ StraightInterroomStairsLower_finish_up:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A4; TYA; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $04A4; STX $043A; STX $0480; STX $0484; STX $04A6; STX $04A8; BRA StraightInterroomStairsLower_continue. Transfers to StraightInterroomStairsLower_continue. This window has no RTS or RTL.
 ; The pointer table entry is |018640| dw RoomDraw_StraightInterroomStairsGoingUpSouthLower.
 RoomDraw_StraightInterroomStairsGoingUpSouthLower:
 |01A71C| PHX
@@ -7543,6 +7728,7 @@ RoomDraw_StraightInterroomStairsGoingUpSouthLower:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $04A8; TYA; LSR A; STA $06B0,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; LSR A; STA $06B0,X; INX; INX; STX $04A8. This window has no RTS or RTL.
 ; The pointer table entry is |018642| dw RoomDraw_StraightInterroomStairsGoingDownSouthLower.
 RoomDraw_StraightInterroomStairsGoingDownSouthLower:
 |01A74A| PHX
@@ -7569,6 +7755,7 @@ RoomDraw_StraightInterroomStairsGoingDownSouthLower:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TYX; PLY; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; STA $7E4180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; LDA $08; CLC; ADC #$0200; JMP StraightInterroomStairsLower_finish_up. Transfers to StraightInterroomStairsLower_finish_up. This window has no RTS or RTL.
 ; The source line is |01A748| BRA StraightInterroomStairsLower_continue.
 StraightInterroomStairsLower_continue:
 |01A767| TYX
@@ -7613,6 +7800,7 @@ StraightInterroomStairsLower_continue:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0003; JSR RoomDraw_1x3N_rightwards; LDA $08; CLC; ADC #$0180; TAY; LDA #$0003; JMP RoomDraw_1x3N_rightwards. Transfers to RoomDraw_1x3N_rightwards. This window has no RTS or RTL.
 ; The pointer table entries are |0186B0| dw RoomDraw_ArcheryGameTargetDoor and |0186B2| dw RoomDraw_ArcheryGameTargetDoor.
 RoomDraw_ArcheryGameTargetDoor:
 |01A7A3| LDA.w #$0003
@@ -7628,6 +7816,7 @@ RoomDraw_ArcheryGameTargetDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_4x4; LDA $08; CLC; ADC #$0100; TAY; LDX #RoomDrawObjectData.obj2376; JSR RoomDraw_4x4; LDA $08; CLC; ADC #$0300; TAY; LDX #RoomDrawObjectData.obj2396; JMP RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |0186D0| dw RoomDraw_LightBeamOnFloor.
 RoomDraw_LightBeamOnFloor:
 |01A7B6| JSR RoomDraw_4x4
@@ -7650,6 +7839,7 @@ RoomDraw_LightBeamOnFloor:
 
 ;===================================================================================================
 
+; Code. Loads $7EF0CA and tests bit $0100. If that bit is clear, branches to EXIT_01A7EF. This window does not return.
 ; The pointer table entry is |0186D2| dw RoomDraw_BigLightBeamOnFloor.
 RoomDraw_BigLightBeamOnFloor:
 |01A7D3| LDA.l $7EF0CA
@@ -7658,6 +7848,7 @@ RoomDraw_BigLightBeamOnFloor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_4x4; JSR RoomDraw_4x4; LDA $08; CLC; ADC #$0200; TAY; JSR RoomDraw_4x4; JSR RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |0186D8| dw RoomDraw_FloorLight.
 RoomDraw_FloorLight:
 |01A7DC| JSR RoomDraw_4x4
@@ -7673,12 +7864,14 @@ RoomDraw_FloorLight:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01A7DA| BEQ EXIT_01A7EF.
 #EXIT_01A7EF:
 |01A7EF| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_4x4; LDA $08; CLC; ADC #$01FC; TAY; PHX; JSR RoomDraw_4x4; PLX; LDA $08; CLC; ADC #$0204; TAY; JMP RoomDraw_4x4. Transfers to RoomDraw_4x4. This window has no RTS or RTL.
 ; The pointer table entry is |0186E0| dw RoomDraw_GanonTriforceFloorDecor.
 RoomDraw_GanonTriforceFloorDecor:
 |01A7F0| JSR RoomDraw_4x4
@@ -7703,6 +7896,7 @@ RoomDraw_GanonTriforceFloorDecor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0005; JSR RoomDraw_A_Many32x32Blocks; LDA $08; CLC; ADC #$0200; TAY; LDA #$0005; JMP RoomDraw_A_Many32x32Blocks. Transfers to RoomDraw_A_Many32x32Blocks. This window has no RTS or RTL.
 ; The pointer table entry is |0186E6| dw RoomDraw_VitreousGooDamage.
 RoomDraw_VitreousGooDamage:
 |01A809| LDA.w #$0005
@@ -7718,6 +7912,7 @@ RoomDraw_VitreousGooDamage:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY DoorTilemapPositions_NorthWall,X; STY $08; CMP #$0030; BNE .not_exploding_wall; JMP RoomDraw_Door_ExplodingWall; CMP #$0016; BNE .not_to_layer2_door; TYA; SEC; SBC #$00FE; JMP RoomDraw_MarkLayerToggleDoor; CMP #$0032; BNE .not_curtain_door; JMP RoomDraw_NorthCurtainDoor; CMP #$0006; BNE .not_lower_layer_door_1; JMP RoomDraw_MakeDoorHighPriorityLowerLayer_North; CMP #$0014; BNE .not_dungeon_swap_door; TYA; SEC; SBC #$00FE; JMP RoomDraw_MarkDungeonToggleDoor; CMP #$0002; BNE .not_lower_layer_door_2; TYA; AND #$F07F; JSR MakeDoorPartsHighPriority_Vertical; JMP RoomDraw_NormalRangedDoors_North; CMP #$0012; BNE .not_exit_modifier; LDX $19E0; TYA; STA $19E2,X; INX; INX; STX $19E0; RTS; CMP #$0008; BNE .not_waterfall_door; JSR RoomDraw_NormalRangedDoors_North; BRA RoomDraw_ChangeTilemapAddressToLowerLayer; CMP #$0020; BEQ .key_stairs; CMP #$0022; BEQ .key_stairs; CMP #$0024; BEQ .key_stairs; CMP #$0026; BNE .not_key_stairs; LDX $0460; LDA #$0000; STA $19C0,X; TYA; STA $19A0,X; TXA; LSR A; XBA; ORA $04; STA $1980,X; TXA; AND #$000F; TAY; LDA BitMasks,Y; LDY $08; AND $068C; BEQ .not_open; INX; INX; STX $0460; RTS; LDA $04; CMP #$0024; BCC RoomDraw_OneSidedShutters_North; STY $08; LDX $0460; LDA #$0000; JSR FlagDoorsAndGetFinalType; LDA DoorGFXDataOffset_North,Y; TAY; LDX $08; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; TYA; CLC; ADC #$0006; TAY; INX; INX; DEC $0E; BNE .next. Transfers to RoomDraw_Door_ExplodingWall, RoomDraw_MarkLayerToggleDoor, RoomDraw_NorthCurtainDoor, RoomDraw_MakeDoorHighPriorityLowerLayer_North, RoomDraw_MarkDungeonToggleDoor, MakeDoorPartsHighPriority_Vertical, RoomDraw_NormalRangedDoors_North, RoomDraw_ChangeTilemapAddressToLowerLayer. Returns with RTS.
 ; The pointer table entry is |0186F0| dw RoomDraw_Door_North.
 RoomDraw_Door_North:
 |01A81C| LDY.w DoorTilemapPositions_NorthWall,X
@@ -7897,6 +8092,7 @@ RoomDraw_Door_North:
 
 ;===================================================================================================
 
+; Code. Loads X from $0460, ORs $199E,X with $2000, stores it back, and returns with RTS. The same window then compares A with $0040 and branches to RoomDraw_NormalRangedDoors_North or jumps to RoomDraw_HighRangeDoor_North.
 ; The source line is |01A87C| BRA RoomDraw_ChangeTilemapAddressToLowerLayer.
 ; The source line is |01AA7D| JMP.w RoomDraw_ChangeTilemapAddressToLowerLayer.
 ; The source line is |01AB14| JMP.w RoomDraw_ChangeTilemapAddressToLowerLayer.
@@ -7920,6 +8116,7 @@ RoomDraw_Door_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $02; CPX #$000C; BCC RoomDraw_OneSidedShutters_North; PHY; LDA $0460; PHA; ORA #$0010; STA $0460; LDY DoorTilemapPositions_NorthMiddle,X; LDA $04; JSR RoomDraw_CheckIfLowerLayerDoors_Vertical; PLA; STA $0460; PLY; LDA $04; STA $0A. Transfers to RoomDraw_CheckIfLowerLayerDoors_Vertical. This window has no RTS or RTL.
 ; The source line is |01A85F| JMP.w RoomDraw_NormalRangedDoors_North.
 ; The source line is |01A879| JSR RoomDraw_NormalRangedDoors_North.
 ; The source line is |01A90A| BCC RoomDraw_NormalRangedDoors_North.
@@ -7951,6 +8148,7 @@ RoomDraw_NormalRangedDoors_North:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0000; JSR FlagDoorsAndGetFinalType; BCC .exit; LDA #$0018; CPY #$0036; BEQ .onesided_shutter; LDA #$0000; CPY #$0038; BNE .not_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDX DoorGFXDataOffset_North,Y; LDY $08; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; TXA; CLC; ADC #$0006; TAX; INY; INY; DEC $0E; BNE .next; RTS. Transfers to FlagDoorsAndGetFinalType. Returns with RTS.
 ; The source line is |01A8C1| BCC RoomDraw_OneSidedShutters_North.
 ; The source line is |01A914| BCC RoomDraw_OneSidedShutters_North.
 RoomDraw_OneSidedShutters_North:
@@ -8078,6 +8276,7 @@ RoomDraw_Door_South:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: CMP #$000A; BNE .not_fancy_dungeon_exit; LDX $0460; LDA #$0001; JSR FlagDoorsAndGetFinalType; LDA $08; SEC; SBC #$0206; STA $08; LDY #RoomDrawObjectData.obj2656; LDA #$000A; JMP RoomDraw_SomeBigDecors; CMP #$000C; BNE .not_lower_layer_fancy_dungeon_exit; TYA; ORA #$2000; STA $08; TAY; LDX $0460; LDA #$0001; JSR FlagDoorsAndGetFinalType; LDA $08; SEC; SBC #$0206; STA $08; LDY #RoomDrawObjectData.obj2656; LDA #$000A; JSR RoomDraw_SomeBigDecors; LDA $08; SEC; SBC #$2080; TAX; LDY #$000A; LDA $7E4000,X; ORA #$2000; STA $7E2000,X; INX; INX; DEY; BNE .next; RTS; CMP #$000E; BEQ RoomDraw_CaveExitLight; CMP #$0010; BNE RoomDraw_CheckIfExitDoor. Transfers to FlagDoorsAndGetFinalType, RoomDraw_SomeBigDecors. Returns with RTS.
 ; The source line is |01A9C0| BCC RoomDraw_NormalRangedDoors_South.
 ; The source line is |01AA64| BRA RoomDraw_NormalRangedDoors_South.next.
 RoomDraw_NormalRangedDoors_South:
@@ -8155,6 +8354,7 @@ RoomDraw_NormalRangedDoors_South:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TYA; CLC; ADC #$0200; JSR MakeDoorPartsHighPriority_Vertical. Transfers to MakeDoorPartsHighPriority_Vertical. This window has no RTS or RTL.
 ; The source line is |01AA58| JSR RoomDraw_HighPriorityExitLight.
 RoomDraw_HighPriorityExitLight:
 |01AA2F| TYA
@@ -8164,6 +8364,7 @@ RoomDraw_HighPriorityExitLight:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0460; LDA #$0001; JSR FlagDoorsAndGetFinalType; LDY $08; LDX #RoomDrawObjectData.obj26F6; LDA #$000A; JMP RoomDraw_4x4. Transfers to FlagDoorsAndGetFinalType, RoomDraw_4x4. This window has no RTS or RTL.
 ; The source line is |01AA28| BEQ RoomDraw_CaveExitLight.
 RoomDraw_CaveExitLight:
 |01AA37| LDX.w $0460
@@ -8178,6 +8379,7 @@ RoomDraw_CaveExitLight:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: CMP #$0004; BNE RoomDraw_CheckIfLowerLayerDoors_Vertical; TYA; PHY; ORA #$2000; STA $08; TAY; JSR RoomDraw_HighPriorityExitLight; PLA; CLC; ADC #$0180; TAX; LDY #$0004; BRA RoomDraw_NormalRangedDoors_South.next. Transfers to RoomDraw_HighPriorityExitLight, RoomDraw_NormalRangedDoors_South.next. This window has no RTS or RTL.
 ; The source line is |01AA2D| BNE RoomDraw_CheckIfExitDoor.
 RoomDraw_CheckIfExitDoor:
 |01AA4B| CMP.w #$0004 ; DOORTYPE 04
@@ -8203,6 +8405,7 @@ RoomDraw_CheckIfExitDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: CMP #$0002; BNE .not_lower_layer; TYA; CLC; ADC #$0200; JSR MakeDoorPartsHighPriority_Vertical; BRA RoomDraw_OneSidedShutters_South; CMP #$0008; BNE RoomDraw_OneSidedShutters_South; JSR RoomDraw_OneSidedShutters_South; JMP RoomDraw_ChangeTilemapAddressToLowerLayer. Transfers to MakeDoorPartsHighPriority_Vertical, RoomDraw_OneSidedShutters_South, RoomDraw_ChangeTilemapAddressToLowerLayer. This window has no RTS or RTL.
 ; The source line is |01A926| JSR RoomDraw_CheckIfLowerLayerDoors_Vertical.
 ; The source line is |01AA4E| BNE RoomDraw_CheckIfLowerLayerDoors_Vertical.
 RoomDraw_CheckIfLowerLayerDoors_Vertical:
@@ -8227,6 +8430,7 @@ RoomDraw_CheckIfLowerLayerDoors_Vertical:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0001; JSR FlagDoorsAndGetFinalType; BCC .exit; LDA #$0000; CPY #$001E; BEQ .onesided_shutter_or_big_key_door; CPY #$0036; BEQ .onesided_shutter_or_big_key_door; LDA #$0018; CPY #$0038; BNE .not_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDX DoorGFXDataOffset_South,Y; LDY $08; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,X; STA [$CB],Y; LDA RoomDrawObjectData+2,X; STA [$D7],Y; LDA RoomDrawObjectData+4,X; STA [$DA],Y; TXA; CLC; ADC #$0006; TAX; INY; INY; DEC $0E; BNE .next; RTS. Transfers to FlagDoorsAndGetFinalType. Returns with RTS.
 ; The source line is |01AA73| BRA RoomDraw_OneSidedShutters_South.
 ; The source line is |01AA78| BNE RoomDraw_OneSidedShutters_South.
 ; The source line is |01AA7A| JSR RoomDraw_OneSidedShutters_South.
@@ -8359,6 +8563,7 @@ RoomDraw_Door_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $02; CPX #$000C; BCC .not_middle_door; PHY; LDA $0460; PHA; ORA #$0010; STA $0460; LDY DoorTilemapPositions_WestMiddle,X; LDA $04; JSR RoomDraw_NormalRangedDoors_East; PLA; STA $0460; PLY; LDA $04; STA $0A; STY $08; LDX $0460; LDA #$0002; JSR FlagDoorsAndGetFinalType; BCC .exit; LDA #$0018; CPY #$0036; BEQ .onesided_shutter; LDA #$0000; CPY #$0038; BNE .not_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDX DoorGFXDataOffset_West,Y; LDY $08; LDA #$0003; STA $0E. Transfers to RoomDraw_NormalRangedDoors_East, FlagDoorsAndGetFinalType. This window has no RTS or RTL.
 ; The source line is |01AB0A| BRA RoomDraw_NormalRangedDoors_West.
 ; The source line is |01AB11| JSR RoomDraw_NormalRangedDoors_West.
 ; The source line is |01AB1A| BCC RoomDraw_NormalRangedDoors_West.
@@ -8427,6 +8632,7 @@ RoomDraw_NormalRangedDoors_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; LDA RoomDrawObjectData+6,X; STA [$DA],Y; TXA; CLC; ADC #$0008; TAX; INY; INY; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |019181| JSR RoomDraw_DrawUnreachableDoorSwitcher.
 #RoomDraw_DrawUnreachableDoorSwitcher:
 .next
@@ -8503,6 +8709,7 @@ RoomDraw_Door_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: CMP #$0002; BNE .not_lower_layer_door_2; TYA; CLC; ADC #$0008; JSR MakeDoorPartsHighPriority_Horizontal; BRA .not_lower_layer_door_2; CMP #$0008; BNE RoomDraw_OneSidedShutters_East; JSR RoomDraw_OneSidedShutters_East; JMP RoomDraw_ChangeTilemapAddressToLowerLayer. Transfers to MakeDoorPartsHighPriority_Horizontal, RoomDraw_OneSidedShutters_East, RoomDraw_ChangeTilemapAddressToLowerLayer. This window has no RTS or RTL.
 ; The source line is |01AB36| JSR RoomDraw_NormalRangedDoors_East.
 ; The source line is |01ABC3| BCC RoomDraw_NormalRangedDoors_East.
 RoomDraw_NormalRangedDoors_East:
@@ -8528,6 +8735,7 @@ RoomDraw_NormalRangedDoors_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0003; JSR FlagDoorsAndGetFinalType; BCC EXIT_01AC3A; LDA #$0000; CPY #$0036; BEQ .onesided_shutter; LDA #$0018; CPY #$0038; BNE .not_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDX DoorGFXDataOffset_East,Y; LDY $08; INY; INY; LDA #$0003; STA $0E. Transfers to FlagDoorsAndGetFinalType. This window has no RTS or RTL.
 ; The source line is |01ABDA| BNE RoomDraw_OneSidedShutters_East.
 ; The source line is |01ABDC| JSR RoomDraw_OneSidedShutters_East.
 RoomDraw_OneSidedShutters_East:
@@ -8568,6 +8776,7 @@ RoomDraw_OneSidedShutters_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; LDA RoomDrawObjectData+6,X; STA [$DA],Y; TXA; CLC; ADC #$0008; TAX; INY; INY; DEC $0E; BNE .next. This window has no RTS or RTL.
 ; The source line is |019165| JSR DrawUnusedDoorSwitchObject.
 DrawUnusedDoorSwitchObject:
 .next
@@ -8596,12 +8805,14 @@ DrawUnusedDoorSwitchObject:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01ABED| BCC EXIT_01AC3A.
 #EXIT_01AC3A:
 |01AC3A| RTS
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0000; JSR FlagDoorsAndGetFinalType; BCC .not_open; LDX DoorGFXDataOffset_North,Y; BRA .draw_open; LDY $08; LDX #RoomDrawObjectData.obj078A; JMP RoomDraw_4x4; LDY $08; JSR RoomDraw_4x4; RTS. Transfers to FlagDoorsAndGetFinalType, RoomDraw_4x4. Returns with RTS.
 ; The source line is |01A83B| JMP.w RoomDraw_NorthCurtainDoor.
 RoomDraw_NorthCurtainDoor:
 |01AC3B| STY.b $08
@@ -8629,6 +8840,7 @@ RoomDraw_NorthCurtainDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0460; STZ $19C0,X; TXA; LSR A; XBA; ORA #$0030; STA $1980,X; INX; INX; STX $0460; RTS. Returns with RTS.
 ; The source line is |01AC95| BEQ ExplodingWallNotOpen.
 ExplodingWallNotOpen:
 |01AC5B| LDX.w $0460
@@ -8649,6 +8861,7 @@ ExplodingWallNotOpen:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY ExplodingWallTilemapPosition,X; STY $08; LDX $0460; LDA $08; CLC; ADC #$0014; STA $19A0,X; TXA; LSR A; XBA; ORA #$0030; STA $1980,X; TXA; AND #$000F; TAY; LDA $068C; AND BitMasks,Y; BEQ ExplodingWallNotOpen; SEP #$30; LDX #$00; LDA $AE; CMP #$20; BEQ .delete_tag; CMP #$25; BEQ .delete_tag; CMP #$28; BEQ .delete_tag; INX; STZ $AE,X; REP #$30; LDA $08; PHA; LDA $A7; ORA #$0002; STA $A7; LDA $0452; ORA #$0100; STA $0452; LDY #$0054; LDX DoorGFXDataOffset_South,Y; JSR RoomDraw_ExplodingWallSegment; PLA; CLC; ADC #$0300; STA $08; INC $0460; INC $0460; LDA $FC; ORA #$0200; STA $FC; LDY #$0054; LDX DoorGFXDataOffset_North,Y. Transfers to RoomDraw_ExplodingWallSegment. This window has no RTS or RTL.
 ; The source line is |01A826| JMP.w RoomDraw_Door_ExplodingWall.
 RoomDraw_Door_ExplodingWall:
 |01AC70| LDY.w ExplodingWallTilemapPosition,X
@@ -8730,6 +8943,7 @@ RoomDraw_Door_ExplodingWall:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0012; STA $B2; LDY $08; JSR RoomDraw_ExplodingWallColumn; LDA $08; CLC; ADC #$0004; STA $08; TXA; CLC; ADC #$000C; TAX; PHX; TXY; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E2080,X; STA $7E2100,X; STA $7E2180,X; STA $7E2200,X; STA $7E2280,X; INX; INX; DEC $B2; BNE .next; TXY; PLX; INX; INX. Transfers to RoomDraw_ExplodingWallColumn. This window has no RTS or RTL.
 ; The source line is |01ACC7| JSR RoomDraw_ExplodingWallSegment.
 RoomDraw_ExplodingWallSegment:
 |01ACE4| LDA.w #$0012
@@ -8782,6 +8996,7 @@ RoomDraw_ExplodingWallSegment:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0006; STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+12,X; STA [$C2],Y; INX; INX; TYA; CLC; ADC #$0080; TAY; DEC $0A; BNE .next; RTS. Returns with RTS.
 ; The source line is |01ACEB| JSR RoomDraw_ExplodingWallColumn.
 RoomDraw_ExplodingWallColumn:
 |01AD25| LDA.w #$0006
@@ -8809,6 +9024,7 @@ RoomDraw_ExplodingWallColumn:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $02; CPX #$000C; BCC RoomDraw_OneSidedLowerShutters_North; LDA $04; CMP #$0046; BEQ RoomDraw_OneSidedLowerShutters_North; PHY; LDA $0460; PHA; ORA #$0010; STA $0460; LDY DoorTilemapPositions_NorthMiddle,X; JSR RoomDraw_OneSidedLowerShutters_South; PLA; STA $0460; PLY. Transfers to RoomDraw_OneSidedLowerShutters_South. This window has no RTS or RTL.
 ; The source line is |01A90C| JMP.w RoomDraw_HighRangeDoor_North.
 RoomDraw_HighRangeDoor_North:
 |01AD41| LDX.b $02
@@ -8837,6 +9053,7 @@ RoomDraw_HighRangeDoor_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0000; JSR FlagDoorsAndGetFinalType; LDA #$0044; CPY #$0048; BEQ .lower_layer_onesided_shutter; LDA #$0040; CPY #$004A; BNE .not_lower_layer_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDA DoorGFXDataOffset_North,Y; TAY; LDX $08; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; TYA; CLC; ADC #$0006; TAY; INX; INX; DEC $0E; BNE .next; LDA $04; CMP #$0046; BEQ .is_teleport_door; LDA $08; JSR RoomDraw_MakeDoorHighPriority_North; LDX $0460; LDA $199E,X; ORA #$2000; STA $199E,X; RTS. Transfers to FlagDoorsAndGetFinalType, RoomDraw_MakeDoorHighPriority_North. Returns with RTS.
 ; The source line is |01AD46| BCC RoomDraw_OneSidedLowerShutters_North.
 ; The source line is |01AD4D| BEQ RoomDraw_OneSidedLowerShutters_North.
 RoomDraw_OneSidedLowerShutters_North:
@@ -8917,6 +9134,7 @@ RoomDraw_OneSidedLowerShutters_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0001; JSR FlagDoorsAndGetFinalType; LDA #$0040; CPY #$0048; BEQ .lower_layer_onesided_shutter; LDA #$0044; CPY #$004A; BNE .not_lower_layer_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDA DoorGFXDataOffset_South,Y; TAY; LDX $08; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4080,X; LDA RoomDrawObjectData+2,Y; STA $7E4100,X; LDA RoomDrawObjectData+4,Y; STA $7E2180,X; TYA; CLC; ADC #$0006; TAY; INX; INX; DEC $0E; BNE .next; LDA $08; CLC; ADC #$0200; JSR RoomDraw_MakeDoorHighPriority_South; LDX $0460; LDA $199E,X; ORA #$2000; STA $199E,X; RTS. Transfers to FlagDoorsAndGetFinalType, RoomDraw_MakeDoorHighPriority_South. Returns with RTS.
 ; The source line is |01A9C2| JMP.w RoomDraw_OneSidedLowerShutters_South.
 ; The source line is |01AD5D| JSR RoomDraw_OneSidedLowerShutters_South.
 RoomDraw_OneSidedLowerShutters_South:
@@ -8993,6 +9211,7 @@ RoomDraw_OneSidedLowerShutters_South:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $02; CPX #$000C; BCC RoomDraw_OneSidedLowerShutters_West; PHY; LDA $0460; PHA; ORA #$0010; STA $0460; LDY DoorTilemapPositions_WestMiddle,X; JSR RoomDraw_OneSidedLowerShutters_East; PLA; STA $0460; PLY. Transfers to RoomDraw_OneSidedLowerShutters_East. This window has no RTS or RTL.
 ; The source line is |01AB1C| JMP.w RoomDraw_HighRangeDoor_West.
 RoomDraw_HighRangeDoor_West:
 |01AE40| LDX.b $02
@@ -9017,6 +9236,7 @@ RoomDraw_HighRangeDoor_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0002; JSR FlagDoorsAndGetFinalType; LDA #$0044; CPY #$0048; BEQ .lower_layer_onesided_shutter; LDA #$0040; CPY #$004A; BNE .not_lower_layer_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDA DoorGFXDataOffset_West,Y; TAY; LDX $08; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; LDA #$0002; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E4080,X; LDA RoomDrawObjectData+4,Y; STA $7E4100,X; LDA RoomDrawObjectData+6,Y; STA $7E4180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; LDA $08; JSR RoomDraw_MakeDoorHighPriority_West; LDX $0460; LDA $199E,X; ORA #$2000; STA $199E,X; RTS. Transfers to FlagDoorsAndGetFinalType, RoomDraw_MakeDoorHighPriority_West. Returns with RTS.
 ; The source line is |01AE45| BCC RoomDraw_OneSidedLowerShutters_West.
 RoomDraw_OneSidedLowerShutters_West:
 |01AE5D| STY.b $08
@@ -9116,6 +9336,7 @@ RoomDraw_OneSidedLowerShutters_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $08; LDX $0460; LDA #$0003; JSR FlagDoorsAndGetFinalType; LDA #$0040; CPY #$0048; BEQ .lower_layer_onesided_shutter; LDA #$0044; CPY #$004A; BNE .not_lower_layer_onesided_shutter; STA $0E; LDA $197E,X; AND #$FF00; ORA $0E; STA $197E,X; LDY $0E; LDA DoorGFXDataOffset_East,Y; TAY; LDX $08; LDA #$0002; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E4002,X; LDA RoomDrawObjectData+2,Y; STA $7E4082,X; LDA RoomDrawObjectData+4,Y; STA $7E4102,X; LDA RoomDrawObjectData+6,Y; STA $7E4182,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; LDA RoomDrawObjectData+0,Y; STA $7E2002,X; LDA RoomDrawObjectData+2,Y; STA $7E2082,X; LDA RoomDrawObjectData+4,Y; STA $7E2102,X; LDA RoomDrawObjectData+6,Y; STA $7E2182,X; LDA $08; CLC; ADC #$0008; JSR RoomDraw_MakeDoorHighPriority_East; LDX $0460; LDA $199E,X; ORA #$2000; STA $199E,X; RTS. Transfers to FlagDoorsAndGetFinalType, RoomDraw_MakeDoorHighPriority_East. Returns with RTS.
 ; The source line is |01ABC5| JMP.w RoomDraw_OneSidedLowerShutters_East.
 ; The source line is |01AE55| JSR RoomDraw_OneSidedLowerShutters_East.
 RoomDraw_OneSidedLowerShutters_East:
@@ -9206,6 +9427,7 @@ RoomDraw_OneSidedLowerShutters_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0000; JSR FlagDoorsAndGetFinalType; LDA $08; CLC; ADC #$0080. Transfers to FlagDoorsAndGetFinalType. This window has no RTS or RTL.
 ; The source line is |01A843| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_North.
 RoomDraw_MakeDoorHighPriorityLowerLayer_North:
 |01AF7F| LDA.w #$0000
@@ -9217,6 +9439,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $02; AND #$F07F; TAX; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2002,X; ORA #$2000; STA $7E2002,X; LDA $7E2004,X; ORA #$2000; STA $7E2004,X; LDA $7E2006,X; ORA #$2000; STA $7E2006,X; TXA; CLC; ADC #$0080; TAX; CPX $02; BNE .next; RTS. Returns with RTS.
 ; The source line is |01ADC4| JSR RoomDraw_MakeDoorHighPriority_North.
 RoomDraw_MakeDoorHighPriority_North:
 |01AF8B| STA.b $02
@@ -9253,6 +9476,7 @@ RoomDraw_MakeDoorHighPriority_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0001; JSR FlagDoorsAndGetFinalType; LDA $08; CLC; ADC #$0100. Transfers to FlagDoorsAndGetFinalType. This window has no RTS or RTL.
 ; The source line is |01A99B| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_South.
 RoomDraw_MakeDoorHighPriorityLowerLayer_South:
 |01AFC8| LDA.w #$0001
@@ -9264,6 +9488,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_South:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TAX; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2002,X; ORA #$2000; STA $7E2002,X; LDA $7E2004,X; ORA #$2000; STA $7E2004,X; LDA $7E2006,X; ORA #$2000; STA $7E2006,X; TXA; CLC; ADC #$0080; TAX; AND #$0F80; BNE .next; RTS. Returns with RTS.
 ; The source line is |01AE30| JSR RoomDraw_MakeDoorHighPriority_South.
 RoomDraw_MakeDoorHighPriority_South:
 |01AFD4| TAX
@@ -9297,6 +9522,7 @@ RoomDraw_MakeDoorHighPriority_South:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0002; JSR FlagDoorsAndGetFinalType; LDA $08; INC A; INC A. Transfers to FlagDoorsAndGetFinalType. This window has no RTS or RTL.
 ; The source line is |01AAEE| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_West.
 RoomDraw_MakeDoorHighPriorityLowerLayer_West:
 |01B00D| LDA.w #$0002
@@ -9308,6 +9534,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $02; AND #$FFC0; TAX; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2080,X; ORA #$2000; STA $7E2080,X; LDA $7E2100,X; ORA #$2000; STA $7E2100,X; LDA $7E2180,X; ORA #$2000; STA $7E2180,X; INX; INX; CPX $02; BNE .next; RTS. Returns with RTS.
 ; The source line is |01AEE0| JSR RoomDraw_MakeDoorHighPriority_West.
 RoomDraw_MakeDoorHighPriority_West:
 |01B017| STA.b $02
@@ -9341,6 +9568,7 @@ RoomDraw_MakeDoorHighPriority_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0003; JSR FlagDoorsAndGetFinalType; LDA $08; CLC; ADC #$0004. Transfers to FlagDoorsAndGetFinalType. This window has no RTS or RTL.
 ; The source line is |01ABB0| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_East.
 RoomDraw_MakeDoorHighPriorityLowerLayer_East:
 |01B050| LDA.w #$0003
@@ -9352,6 +9580,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TAX; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2080,X; ORA #$2000; STA $7E2080,X; LDA $7E2100,X; ORA #$2000; STA $7E2100,X; LDA $7E2180,X; ORA #$2000; STA $7E2180,X; INX; INX; TXA; AND #$003F; BNE .next; RTS. Returns with RTS.
 ; The source line is |01AF6F| JSR RoomDraw_MakeDoorHighPriority_East.
 RoomDraw_MakeDoorHighPriority_East:
 |01B05C| TAX
@@ -9384,6 +9613,7 @@ RoomDraw_MakeDoorHighPriority_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0450; LSR A; STA $06D0,X; INX; INX; STX $0450; RTS. Returns with RTS.
 ; The source line is |01A850| JMP.w RoomDraw_MarkDungeonToggleDoor.
 ; The source line is |01A9A8| JMP.w RoomDraw_MarkDungeonToggleDoor.
 ; The source line is |01AAFB| JMP.w RoomDraw_MarkDungeonToggleDoor.
@@ -9402,6 +9632,7 @@ RoomDraw_MarkDungeonToggleDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $044E; LSR A; STA $06C0,X; INX; INX; STX $044E; RTS. Returns with RTS.
 ; The source line is |01A833| JMP.w RoomDraw_MarkLayerToggleDoor.
 ; The source line is |01A993| JMP.w RoomDraw_MarkLayerToggleDoor.
 ; The source line is |01AAE6| JMP.w RoomDraw_MarkLayerToggleDoor.
@@ -9420,6 +9651,7 @@ RoomDraw_MarkLayerToggleDoor:
 
 ;===================================================================================================
 
+; Code. Loads A with $0001. This window does not return.
 ; The source line is |018AA7| JSR RoomDraw_GetSize_1to16.
 ; The source line is |018B10| JSR RoomDraw_GetSize_1to16.
 ; The source line is |018B74| JSR RoomDraw_GetSize_1to16.
@@ -9466,6 +9698,7 @@ RoomDraw_GetSize_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0E; LDA $B2; ASL A; ASL A; ORA $B4; ADC $0E; STA $B2; STZ $B4; RTS. Returns with RTS.
 ; The source line is |018BE3| JSR RoomDraw_GetSize_1to16_timesA.
 ; The source line is |018BF7| JSR RoomDraw_GetSize_1to16_timesA.
 ; The source line is |018C11| JSR RoomDraw_GetSize_1to16_timesA.
@@ -9506,6 +9739,7 @@ RoomDraw_GetSize_1to16_timesA:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $B2; ASL A; ASL A; ORA $B4; BNE .nonzero; LDA #$001A; STA $B2; RTS. Returns with RTS.
 ; The source line is |018A89| JSR RoomDraw_GetSize_1to15or26.
 ; The source line is |018A92| JSR RoomDraw_GetSize_1to15or26.
 RoomDraw_GetSize_1to15or26:
@@ -9524,6 +9758,7 @@ RoomDraw_GetSize_1to15or26:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $B2; ASL A; ASL A; ORA $B4; BNE .nonzero; LDA #$0020; STA $B2; RTS. Returns with RTS.
 ; The source line is |018B7E| JSR RoomDraw_GetSize_1to15or32.
 ; The source line is |018B89| JSR RoomDraw_GetSize_1to15or32.
 RoomDraw_GetSize_1to15or32:
@@ -9542,6 +9777,7 @@ RoomDraw_GetSize_1to15or32:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $19C0,X; TYA; STA $19A0,X; TXA; LSR A; XBA; ORA $04; STA $1980,X; TXA; AND #$000F; TAY; CPY #$0008; BCS .dont_flag_door_open; LDA $068C; AND BitMasks,Y; BEQ .dont_flag_door_open; LDA $1980,X; AND #$00FF; CMP #$0018; BEQ .is_shutter_door; CMP #$0044; BNE .not_shutter_door; LDA $0468; BNE .dont_flag_door_open; PHX; LDX $04; LDA DoorwayReplacementDoorGFX,X; STA $0A; PLX; LDA $1980,X; AND #$00FF; CMP #$0018; BEQ .dont_flag_door_open; CMP #$0044; BEQ .dont_flag_door_open; CMP #$001A; BCC .dont_flag_door_open; CMP #$0040; BEQ .dont_flag_door_open; CMP #$0046; BEQ .dont_flag_door_open; LDA $0400; ORA BitMasks,X; STA $0400; LDY $0A; INX; INX; STX $0460; CPY #$0032; BEQ FAIL_01B18F; CPY #$0008; BEQ FAIL_01B18F; LDA $04; CMP #$001A; BNE .no_extra_flagging_needed; LDA $2F; AND #$00FF; STA $0A; DEX; DEX; TXA; XBA; STA $0436; LDA $00; AND #$0003; ASL A; ORA $0436; STA $0436; AND #$00FF; CMP $0A; BNE .flag_shutter_door; EOR #$0002; CMP $0A; BEQ FAIL_01B18F; LDA $068C; ORA BitMasks,X; STA $068C; LDY #$0000; SEC; RTS. Returns with RTS.
 ; The source line is |01A8CB| JSR FlagDoorsAndGetFinalType.
 ; The source line is |01A93A| JSR FlagDoorsAndGetFinalType.
 ; The source line is |01A9D0| JSR FlagDoorsAndGetFinalType.
@@ -9726,6 +9962,7 @@ UNREACHABLE_01B19E:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TAX; LDA #$0007; STA $0E; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2002,X; ORA #$2000; STA $7E2002,X; LDA $7E2004,X; ORA #$2000; STA $7E2004,X; LDA $7E2006,X; ORA #$2000; STA $7E2006,X; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |01A85C| JSR MakeDoorPartsHighPriority_Vertical.
 ; The source line is |01AA34| JSR MakeDoorPartsHighPriority_Vertical.
 ; The source line is |01AA70| JSR MakeDoorPartsHighPriority_Vertical.
@@ -9776,6 +10013,7 @@ UNREACHABLE_01B1E1:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: TAX; LDA #$0005; STA $0E; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2080,X; ORA #$2000; STA $7E2080,X; LDA $7E2100,X; ORA #$2000; STA $7E2100,X; LDA $7E2180,X; ORA #$2000; STA $7E2180,X; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |01AB07| JSR MakeDoorPartsHighPriority_Horizontal.
 ; The source line is |01ABD2| JSR MakeDoorPartsHighPriority_Horizontal.
 ; The source line is |01B1E5| BRA MakeDoorPartsHighPriority_Horizontal.continue.
@@ -9814,6 +10052,7 @@ MakeDoorPartsHighPriority_Horizontal:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0E; LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$C2],Y; LDA RoomDrawObjectData+4,X; STA [$C5],Y; LDA RoomDrawObjectData+6,X; STA [$C8],Y; LDA RoomDrawObjectData+8,X; STA [$CB],Y; LDA RoomDrawObjectData+10,X; STA [$CE],Y; LDA RoomDrawObjectData+12,X; STA [$D1],Y; LDA RoomDrawObjectData+14,X; STA [$D4],Y; TYA; CLC; ADC $0E; TAY; DEC $B2; BNE .next; RTS. Returns with RTS.
 ; The source line is |018A8F| JMP.w RoomDraw_Downwards4x2VariableSpacing.
 ; The source line is |018C55| JMP.w RoomDraw_Downwards4x2VariableSpacing.
 ; The source line is |0194BA| JMP.w RoomDraw_Downwards4x2VariableSpacing.
@@ -9900,6 +10139,7 @@ UNREACHABLE_01B264:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; LDA RoomDrawObjectData+6,X; STA [$DA],Y; LDA RoomDrawObjectData+8,X; STA [$DD],Y; RTS. Returns with RTS.
 ; The source line is |01946B| JSR RoomDraw_1x5.
 ; The source line is |019476| JSR RoomDraw_1x5.
 ; The source line is |019485| JMP.w RoomDraw_1x5.
@@ -9925,6 +10165,7 @@ RoomDraw_1x5:
 
 ;===================================================================================================
 
+; Code. Calls RoomDraw_1x5, then adds $0082 to Y. This window has no RTS or RTL.
 RoomDraw_DrawDiagonalGrave:
 .next
 |01B293| JSR RoomDraw_1x5
@@ -9936,6 +10177,7 @@ RoomDraw_DrawDiagonalGrave:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: DEC $B2; BNE .next; RTS. Returns with RTS.
 ; The source line is |018C67| JMP.w RoomDraw_DrawDiagonalGrave_start.
 #RoomDraw_DrawDiagonalGrave_start:
 |01B29C| DEC.b $B2
@@ -9945,6 +10187,7 @@ RoomDraw_DrawDiagonalGrave:
 
 ;===================================================================================================
 
+; Code. Calls RoomDraw_1x5, then subtracts $007E from Y. This window has no RTS or RTL.
 RoomDraw_DrawDiagonalAcute:
 .next
 |01B2A1| JSR RoomDraw_1x5
@@ -9956,6 +10199,7 @@ RoomDraw_DrawDiagonalAcute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: DEC $B2; BNE .next; RTS. Returns with RTS.
 ; The source line is |018C5E| JMP.w RoomDraw_DrawDiagonalAcute_start.
 #RoomDraw_DrawDiagonalAcute_start:
 |01B2AA| DEC.b $B2
@@ -9965,6 +10209,7 @@ RoomDraw_DrawDiagonalAcute:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$C2],Y; LDA RoomDrawObjectData+6,X; STA [$CE],Y; TYA; CLC; ADC #$0100; TAY; RTS. Returns with RTS.
 ; The source line is |018B81| JSR RoomDraw_Downwards2x2.
 ; The source line is |018F0F| JSR RoomDraw_Downwards2x2.
 ; The source line is |01934A| JSR RoomDraw_Downwards2x2.
@@ -9996,6 +10241,7 @@ RoomDraw_Downwards2x2:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INX; INX; INY; INY. This window has no RTS or RTL.
 ; The source line is |018F03| JSR RoomDraw_Repeated1x1_AdvanceWithCachedCount.
 ; The source line is |018F81| JSR RoomDraw_Repeated1x1_AdvanceWithCachedCount.
 RoomDraw_Repeated1x1_AdvanceWithCachedCount:
@@ -10007,6 +10253,7 @@ RoomDraw_Repeated1x1_AdvanceWithCachedCount:
 
 ;===================================================================================================
 
+; Code. Loads A from $B2. This window does not return.
 ; The source line is |018BE6| JSR RoomDraw_Repeated1x1_CachedCount.
 ; The source line is |018C14| JSR RoomDraw_Repeated1x1_CachedCount.
 ; The source line is |018C28| JSR RoomDraw_Repeated1x1_CachedCount.
@@ -10022,6 +10269,7 @@ RoomDraw_Repeated1x1_CachedCount:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0A; LDA RoomDrawObjectData+0,X; STA [$BF],Y; INY; INY; DEC $0A; BNE .next; LDA $08; CLC; RTS. Returns with RTS.
 ; The source line is |018BFE| JSR RoomDraw_Repeated1x1.
 ; The source line is |018E85| JSR RoomDraw_Repeated1x1.
 RoomDraw_Repeated1x1:
@@ -10045,6 +10293,7 @@ RoomDraw_Repeated1x1:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; LDA RoomDrawObjectData+6,X; STA [$DA],Y; RTS. Returns with RTS.
 ; The source line is |0194FE| JMP.w RoomDraw_RightwardShelfEnd.
 RoomDraw_RightwardShelfEnd:
 |01B2E1| LDA.w RoomDrawObjectData+0,X
@@ -10063,6 +10312,7 @@ RoomDraw_RightwardShelfEnd:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,X; STA [$BF],Y; LDA RoomDrawObjectData+2,X; STA [$CB],Y; LDA RoomDrawObjectData+4,X; STA [$D7],Y; RTS. Returns with RTS.
 ; The source line is |0194C2| JSR RoomDraw_1x3.
 ; The source line is |0194CD| JSR RoomDraw_1x3.
 ; The source line is |0194DC| JMP.w RoomDraw_1x3.
@@ -10080,6 +10330,7 @@ RoomDraw_1x3:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$1010; BRA DrawBigGraySegment. Transfers to DrawBigGraySegment. This window has no RTS or RTL.
 ; The pointer table entry is |018646| dw RoomDraw_WeirdGloveRequiredPot.
 RoomDraw_WeirdGloveRequiredPot:
 |01B306| LDA.w #$1010
@@ -10087,6 +10338,7 @@ RoomDraw_WeirdGloveRequiredPot:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$1212; BRA DrawBigGraySegment. Transfers to DrawBigGraySegment. This window has no RTS or RTL.
 ; The pointer table entry is |018650| dw RoomDraw_WeirdUglyPot.
 RoomDraw_WeirdUglyPot:
 |01B30B| LDA.w #$1212
@@ -10094,6 +10346,7 @@ RoomDraw_WeirdUglyPot:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $08; LDX #RoomDrawObjectData.obj0E62; LDA #$2020; JSR DrawBigGraySegment; LDX #RoomDrawObjectData.obj0E6A; LDA #$2121; JSR DrawBigGraySegment; LDA $08; CLC; ADC #$0100; TAY; LDX #RoomDrawObjectData.obj0E72; LDA #$2222; JSR DrawBigGraySegment; LDX #RoomDrawObjectData.obj0E7A; LDA #$2323. Transfers to DrawBigGraySegment. This window has no RTS or RTL.
 ; The pointer table entry is |018648| dw RoomDraw_BigGrayRock.
 RoomDraw_BigGrayRock:
 |01B310| STY.b $08
@@ -10120,6 +10373,7 @@ RoomDraw_BigGrayRock:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $042C; STA $0500,X; INC $042C; INC $042C; LDA $BA; STA $0520,X; TYA; STA $0540,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; STA $0540,X; LDA [$BF],Y; STA $0560,X; LDA [$CB],Y; STA $0580,X; LDA [$C2],Y; STA $05A0,X; LDA [$CE],Y; STA $05C0,X; PLX; JMP RoomDraw_Rightwards2x2. Transfers to RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The source line is |01B309| BRA DrawBigGraySegment.
 ; The source line is |01B30E| BRA DrawBigGraySegment.
 ; The source line is |01B318| JSR DrawBigGraySegment.
@@ -10168,6 +10422,7 @@ DrawBigGraySegment:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_SinglePot; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_SinglePot. Returns with RTS.
 ; The pointer table entry is |018378| dw RoomDraw_RightwardsPots2x2_1to16.
 RoomDraw_RightwardsPots2x2_1to16:
 |01B376| JSR RoomDraw_GetSize_1to16
@@ -10182,6 +10437,7 @@ RoomDraw_RightwardsPots2x2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_SinglePot; LDA $08; CLC; ADC #$0100; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_SinglePot. Returns with RTS.
 ; The pointer table entry is |01832A| dw RoomDraw_DownwardsPots2x2_1to16.
 RoomDraw_DownwardsPots2x2_1to16:
 |01B381| JSR RoomDraw_GetSize_1to16
@@ -10203,6 +10459,7 @@ RoomDraw_DownwardsPots2x2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $042C; INC $042C; INC $042C; LDA #$1111; STA $0500,X; LDA $BA; STA $0520,X; TYA; STA $0540,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; STA $0540,X; LDA #$0D0E; STA $0560,X; LDA #$0D1E; STA $0580,X; LDA #$4D0E; STA $05A0,X; LDA #$4D1E; STA $05C0,X; PLX; LDA $7EF3CA; BEQ .light_world; LDX #RoomDrawObjectData.obj0E92; JMP RoomDraw_Rightwards2x2. Transfers to RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The pointer table entry is |01864E| dw RoomDraw_SinglePot.
 RoomDraw_SinglePot:
 |01B395| PHX
@@ -10254,6 +10511,7 @@ RoomDraw_SinglePot:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $A0; CMP #$0065; BNE .not_open_tt_attic; LDA $0402; AND #$1000; BEQ .not_open_tt_attic; STZ $B2; STZ $B4; LDX #RoomDrawObjectData.obj05AA; JMP RoomDraw_BigHole4x4_1to16; STY $08; LDA #RoomDrawObjectData.obj05BA; STA $0E; LDX #RoomDrawObjectData.obj0220; LDA #$3030; JSR .draw_segment; LDX #RoomDrawObjectData.obj0228; LDA #$3131; JSR .draw_segment; LDA $08; CLC; ADC #$0100; TAY; LDX #RoomDrawObjectData.obj0230; LDA #$3232; JSR .draw_segment; LDX #RoomDrawObjectData.obj0238; LDA #$3333; PHX; LDX $042C; STA $0500,X; INC $042C; INC $042C; LDA $BA; STA $0520,X; TYA; STA $0540,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; STA $0540,X; PHY; LDY $0E; LDA RoomDrawObjectData+0,Y; STA $0560,X; LDA RoomDrawObjectData+2,Y; STA $0580,X; LDA RoomDrawObjectData+4,Y; STA $05A0,X; LDA RoomDrawObjectData+6,Y; STA $05C0,X; TYA; CLC; ADC #$0008; STA $0E; PLY; PLX; JMP RoomDraw_Rightwards2x2. Transfers to RoomDraw_BigHole4x4_1to16, RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The pointer table entry is |01867E| dw RoomDraw_BombableFloor.
 RoomDraw_BombableFloor:
 |01B3E1| LDA.b $A0
@@ -10353,6 +10611,7 @@ RoomDraw_BombableFloor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_HammerPegSingle; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_HammerPegSingle. Returns with RTS.
 ; The pointer table entry is |01837A| dw RoomDraw_RightwardsHammerPegs2x2_1to16.
 RoomDraw_RightwardsHammerPegs2x2_1to16:
 |01B474| JSR RoomDraw_GetSize_1to16
@@ -10367,6 +10626,7 @@ RoomDraw_RightwardsHammerPegs2x2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR RoomDraw_GetSize_1to16; JSR RoomDraw_HammerPegSingle; LDA $08; CLC; ADC #$0100; STA $08; TAY; DEC $B2; BNE .next; RTS. Transfers to RoomDraw_GetSize_1to16, RoomDraw_HammerPegSingle. Returns with RTS.
 ; The pointer table entry is |01832C| dw RoomDraw_DownwardsHammerPegs2x2_1to16.
 RoomDraw_DownwardsHammerPegs2x2_1to16:
 |01B47F| JSR RoomDraw_GetSize_1to16
@@ -10388,6 +10648,7 @@ RoomDraw_DownwardsHammerPegs2x2_1to16:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHX; LDX $042C; INC $042C; INC $042C; LDA #$4040; STA $0500,X; LDA $BA; STA $0520,X; TYA; STA $0540,X; LDA $BF; CMP #$4000; BNE .upper_layer; TYA; ORA #$2000; STA $0540,X; LDA #$19D8; STA $0560,X; LDA #$19D9; STA $0580,X; LDA #$59D8; STA $05A0,X; LDA #$59D9; STA $05C0,X; PLX; JMP RoomDraw_Rightwards2x2. Transfers to RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The pointer table entry is |01861C| dw RoomDraw_HammerPegSingle.
 RoomDraw_HammerPegSingle:
 |01B493| PHX
@@ -10433,6 +10694,7 @@ RoomDraw_HammerPegSingle:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $042C; INC $042C; INC $042C; STZ $0500,X; LDA $BA; STA $0520,X; TYA; STA $0540,X; AND #$3FFF; TAY; LDA [$BF],Y; STA $0560,X; LDA [$CB],Y; STA $0580,X; LDA [$C2],Y; STA $05A0,X; LDA [$CE],Y; STA $05C0,X; LDX #RoomDrawObjectData.obj0E52; JMP RoomDraw_Rightwards2x2. Transfers to RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The source line is |01888A| JSR RoomDraw_PushableBlock.
 RoomDraw_PushableBlock:
 |01B4D6| LDX.w $042C
@@ -10468,6 +10730,7 @@ RoomDraw_PushableBlock:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY $042E; STA $0540,Y; DEX; DEX; TXA; STA $0520,Y; INC $042E; INC $042E; LDX #RoomDrawObjectData.obj0EC2; LDA $08; ASL A; BCC .dont_tally; LDX #RoomDrawObjectData.obj0ECA; LDA $045A; CMP #$0003; BCS .dont_tally; INC $045A; STX $0C; LDA $08; AND #$3FFF; TAY; JMP RoomDraw_Rightwards2x2. Transfers to RoomDraw_Rightwards2x2. This window has no RTS or RTL.
 ; The source line is |0188D3| JSR RoomDraw_LightableTorch.
 RoomDraw_LightableTorch:
 |01B509| LDY.w $042E
@@ -10909,12 +11172,14 @@ LoadRoomHeader:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01B767| BEQ EXIT_01B758.
 #EXIT_01B758:
 |01B758| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $04; JSR LoadAdjacentRoomDoors; LDY #$0000; LDA $1110,Y; CMP #$FFFF; BEQ EXIT_01B758; STA $02; LDX $04; AND #$00FF; CMP PartnerDoorSelfLocation,X; BEQ .match; INX; INX; CMP PartnerDoorSelfLocation,X; BEQ .match; INX; INX; CMP PartnerDoorSelfLocation,X; BEQ .match; INX; INX; CMP PartnerDoorSelfLocation,X; BEQ .match; INX; INX; CMP PartnerDoorSelfLocation,X; BEQ .match; INX; INX; CMP PartnerDoorSelfLocation,X; BNE .no_match; LDA PartnerDoorLocation,X; STA $00; LDX #$0000; LDA $19A0,X; AND #$00FF; CMP $00; BEQ .matching_partner; INX; INX; CPX #$0010; BNE .try_next; BRA .no_match; LDA $19A0,X; AND #$FF00; CMP #$3000; BEQ .no_match; CMP #$4400; BEQ .shutter; CMP #$1800; BNE .not_shutter; LDA $0E; CMP $A2; BNE .no_match; STZ $0468; BRA .open_door; LDA $1100; AND BitMasks,Y; BEQ .no_match; LDA $068C; ORA BitMasks,X; STA $068C; INY; INY; CPY #$0010; BEQ EXIT_01B7EE; JMP .next_door. Transfers to LoadAdjacentRoomDoors. This window has no RTS or RTL.
 ; The source line is |01B723| JSR CheckAdjacentRoomsForOpenDoors.
 ; The source line is |01B732| JSR CheckAdjacentRoomsForOpenDoors.
 ; The source line is |01B741| JSR CheckAdjacentRoomsForOpenDoors.
@@ -11029,6 +11294,7 @@ CheckAdjacentRoomsForOpenDoors:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01B7E9| BEQ EXIT_01B7EE.
 ; The source line is |01B820| BEQ EXIT_01B7EE.
 #EXIT_01B7EE:
@@ -11036,6 +11302,7 @@ CheckAdjacentRoomsForOpenDoors:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $0E; TXA; ASL A; CLC; ADC $0E; TAX; LDA RoomData_DoorDataPointers+1,X; STA $B8; LDA RoomData_DoorDataPointers+0,X; STA $B7; LDA $0E; ASL A; TAX; LDA $7EF000,X; AND #$F000; ORA #$0F00; STA $1100; LDX #$0000; TXY; LDA [$B7],Y; STA $1110,X; CMP #$FFFF; BEQ EXIT_01B7EE; AND #$FF00; CMP #$4000; BEQ .default; CMP #$0200; BCS .not_default; LDA $1100; ORA BitMasks,X; STA $1100; INY; INY; INX; INX; BRA .next_door. This window has no RTS or RTL.
 ; The source line is |01B75B| JSR LoadAdjacentRoomDoors.
 LoadAdjacentRoomDoors:
 |01B7EF| STX.b $0E
@@ -11096,6 +11363,7 @@ LoadAdjacentRoomDoors:
 
 ;===================================================================================================
 
+; Code. If $BA is zero, indexes OverlayDataPointers by $04BA times 3, loads the long into $B7 and $B8, calls DrawRoomOverlay, and clears $BA. Then walks words from [$B7],Y until $FFFF, calls PrepNextTilemapUpdateDMA and ApplyOverlayStamp, writes $FFFF at $1100,Y, sets $18, clears $11, and returns with RTL. The same window holds pool LoadNextObjectAttributeSet .vectors: six words naming LoadBasicObjectAttributes, LoadBasicObjectAttributes_partial, LoadComplexObjectAttributes, LoadDoorObjectAttributes, InitializePegAttributes, and EXIT_01B966.
 ; The source line is |028B07| JSL ApplyRoomHolesOverlay.
 ApplyRoomHolesOverlay:
 |01B83E| REP #$30
@@ -11202,6 +11470,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA $0200; ASL A; TAX; JSR (.vectors,X); SEP #$30; RTL. Transfers to (.vectors,X). Returns with RTL.
 ; The source line is |028942| JSL LoadNextObjectAttributeSet.
 ; The source line is |028B1C| JSL LoadNextObjectAttributeSet.
 ; The source line is |028D33| JSL LoadNextObjectAttributeSet.
@@ -11221,6 +11490,7 @@ LoadNextObjectAttributeSet:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; STZ $B2; STZ $B4; LDA #$1000; STA $00; JSR LoadBasicObjectAttributes_full; SEP #$30; JSR LoadComplexObjectAttributes; JSR LoadDoorObjectAttributes; LDA $7EC172; BEQ .dont_flip; JSL FlipCrystalPegAttributes; STZ $0200; RTL. Transfers to LoadBasicObjectAttributes_full, LoadComplexObjectAttributes, LoadDoorObjectAttributes, FlipCrystalPegAttributes. Returns with RTL.
 ; The source line is |028187| JSL LoadEveryObjectAttributeSet.
 ; The source line is |029A90| JSL LoadEveryObjectAttributeSet.
 LoadEveryObjectAttributeSet:
@@ -11251,6 +11521,7 @@ LoadEveryObjectAttributeSet:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; INC $0200; STZ $B2; STZ $B4. This window has no RTS or RTL.
 ; The pointer table entry is |01B8A8| dw LoadBasicObjectAttributes.
 LoadBasicObjectAttributes:
 |01B8E3| REP #$20
@@ -11262,6 +11533,7 @@ LoadBasicObjectAttributes:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; LDA #$0040; STA $00. This window has no RTS or RTL.
 ; The pointer table entry is |01B8AA| dw LoadBasicObjectAttributes_partial.
 LoadBasicObjectAttributes_partial:
 |01B8EC| REP #$20
@@ -11271,6 +11543,7 @@ LoadBasicObjectAttributes_partial:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHB; LDX #$7E; PHX; PLB; REP #$10; LDX $B2; LDA $7E2002,X; AND #$03FF; TAY; LDA $7EFE00,Y; STA $04; LDA $7E2000,X; AND #$03FF; TAY; SEP #$20; LDA $7EFE00,Y; CMP #$10; BCC .dont_flip_a; CMP #$1C; BCS .dont_flip_a; LDA $7E2001,X; ASL A; ROL A; ROL A; AND #$03; ORA $7EFE00,Y; STA $02; LDA $04; CMP #$10; BCC .dont_flip_b; CMP #$1C; BCS .dont_flip_b; LDA $7E2003,X; ASL A; ROL A; ROL A; AND #$03; ORA $04; XBA; LDA $02; REP #$21; LDX $B4; STA $7F2000,X; INX; INX; STX $B4; LDA $B2; ADC #$0004; STA $B2; DEC $00; BNE .next; LDA $B4; CMP #$2000; BNE .more_to_go; INC $7E0200; PLB. This window has no RTS or RTL.
 ; The source line is |01B8CA| JSR LoadBasicObjectAttributes_full.
 LoadBasicObjectAttributes_full:
 |01B8F3| PHB
@@ -11367,6 +11640,7 @@ LoadBasicObjectAttributes_full:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The pointer table entry is |01B8B2| dw EXIT_01B966.
 #EXIT_01B966:
 |01B966| RTS
@@ -12090,6 +12364,7 @@ LoadComplexObjectAttributes:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $06E0,Y; BEQ .to_next; AND #$7FFF; LSR A; TAX; LDA $00; STA $7F2000,X; STA $7F2040,X; LDA $06E0,Y; ASL A; BCC .to_next; LSR A; STA $06E0,Y; LDA $00; STA $7F2042,X; STA $7F2080,X; STA $7F2082,X; LDA $00; CLC; ADC #$0101; STA $00; INY; INY; CPY $0496; BNE .next; RTS. Returns with RTS.
 ; The source line is |01BCFE| JSR SetChestAttributes.
 SetChestAttributes:
 .next
@@ -12131,6 +12406,7 @@ SetChestAttributes:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDY #$0000; LDA $19A0,Y; BEQ .skip; JSR LoadSingleDoorAttribute; INY; INY; CPY #$0020; BNE .next; JSR LoadSingleDoorTileType; JSR ChangeDoorToSwitch; INC $0200; RTS. Transfers to LoadSingleDoorAttribute, LoadSingleDoorTileType, ChangeDoorToSwitch. Returns with RTS.
 ; The pointer table entry is |01B8AE| dw LoadDoorObjectAttributes.
 LoadDoorObjectAttributes:
 |01BE17| REP #$30
@@ -12160,6 +12436,7 @@ LoadDoorObjectAttributes:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $1980,Y; AND #$00FE; STA $02; BEQ .apply_doorway; CMP #$0006; BEQ .apply_doorway; CMP #$0012; BEQ .apply_doorway; CMP #$000A; BEQ .apply_doorway; CMP #$000C; BEQ .exit_or_lower_layer; CMP #$000E; BEQ .apply_doorway; CMP #$0010; BEQ .exit_or_lower_layer; CMP #$0004; BEQ .exit_or_lower_layer; CMP #$0002; BEQ .exit_or_lower_layer; CMP #$0008; BNE .not_exit_or_lower_layer; JMP AddFullLongDoorwayProps; CMP #$0030; BNE .not_exploding_wall; JMP EXIT_01BFB2; CMP #$0040; BCC .normalish_doors; JMP AddDoorwayPropsForDoorType40Plus; CMP #$0018; BEQ .shutter_door; CMP #$0044; BEQ .shutter_door; TYA; AND #$000F; BRA .check_door_mask; TYA; AND #$00FF; TAX; LDA $068C; AND BitMasks,X; BNE .apply_doorway; SEP #$20; TYA; LSR A; ORA #$F0; STA $00; STA $01; REP #$20; LDA $19A0,Y; LSR A; TAX; LDA $00; STA $7F2041,X; STA $7F2081,X. Transfers to AddFullLongDoorwayProps, EXIT_01BFB2, AddDoorwayPropsForDoorType40Plus. This window has no RTS or RTL.
 ; The source line is |01BE21| JSR LoadSingleDoorAttribute.
 ; The source line is |01D51A| JSR LoadSingleDoorAttribute.
 ; The source line is |01FA94| JSR LoadSingleDoorAttribute.
@@ -12258,6 +12535,7 @@ LoadSingleDoorAttribute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: RTS; LDX $02; CPX #$0020; BCC .has_doorway; CPX #$0028; BCC EXIT_01BEB7; LDA DoorwayTileProperties,X; STA $00; LDA $19C0,Y; AND #$0003; BNE .not_north_door; LDA $19A0,Y; CMP $19E2; BEQ .is_entrance; CMP $19E4; BEQ .is_entrance; CMP $19E6; BEQ .is_entrance; CMP $19E8; BNE .not_entrance; LDX #$8E8E; STX $00; LSR A; AND #$783F; TAX; LDA $00; STA $7F2001,X; STA $7F2041,X; STA $7F2081,X; STA $7F20C1,X; STA $7F2101,X; STA $7F2141,X; STA $7F2181,X; LDA #$0000; STA $7F21C1,X; RTS; CMP #$0001; BNE .not_south_door; LDA $19A0,Y; CPX #$000A; BEQ .is_entrance_b; CPX #$000E; BEQ .is_entrance_b; CMP $19E2; BEQ .is_entrance_b; CMP $19E4; BEQ .is_entrance_b; CMP $19E6; BEQ .is_entrance_b; CMP $19E8; BNE .not_entrance_b; LDX #$8E8E; STX $00; LSR A; TAX; LDA $00; STA $7F2041,X; STA $7F2081,X; STA $7F20C1,X; STA $7F2101,X; STA $7F2141,X; RTS; CMP #$0002; BNE .not_west_door; LDA $19A0,Y; LSR A; AND #$FFE0; TAX; LDA $00; CLC; ADC #$0101; STA $7F2040,X; STA $7F2042,X; STA $7F2080,X; STA $7F2082,X; AND #$00FF; STA $7F2044,X; STA $7F2084,X; RTS; LDA $19A0,Y; LSR A; TAX; LDA $00; CLC; ADC #$0101; STA $7F2042,X; STA $7F2044,X; STA $7F2082,X; STA $7F2084,X; AND #$FF00; STA $7F2040,X; STA $7F2080,X; RTS. Returns with RTS.
 ; The source line is |01BEC2| BCC EXIT_01BEB7.
 #EXIT_01BEB7:
 |01BEB7| RTS
@@ -12406,6 +12684,7 @@ LoadSingleDoorAttribute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01BE74| JMP.w EXIT_01BFB2.
 #EXIT_01BFB2:
 |01BFB2| RTS
@@ -12427,6 +12706,7 @@ UNREACHABLE_01BFB3:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $19C0,Y; AND #$0002; BNE .horizontal; LDA $19A0,Y; LSR A; TAX; LDA #$000C; STA $00; LDA #$0102; STA $7F2000,X; LDA #$0000; STA $7F2002,X; STA $7F2004,X; STA $7F2006,X; STA $7F2008,X; STA $7F200A,X; STA $7F200C,X; STA $7F200E,X; STA $7F2010,X; STA $7F2012,X; LDA #$0201; STA $7F2014,X; TXA; CLC; ADC #$0040; TAX; DEC $00; BNE .vertical_next; RTS; LDA $19A0,Y; LSR A; TAX; LDA #$0005; STA $00; LDA #$0101; STA $7F2000,X; STA $7F2540,X; LDA #$0202; STA $7F2040,X; STA $7F2500,X; LDA #$0000; STA $7F2080,X; STA $7F20C0,X; STA $7F2100,X; STA $7F2140,X; STA $7F2180,X; STA $7F21C0,X; STA $7F2200,X; STA $7F2240,X; STA $7F2280,X; STA $7F22C0,X; STA $7F2300,X; STA $7F2340,X; STA $7F2380,X; STA $7F23C0,X; STA $7F2400,X; STA $7F2440,X; STA $7F2480,X; STA $7F24C0,X; INX; INX; DEC $00; BNE .horizontal_next; RTS. Returns with RTS.
 ; The source line is |01BFBE| BNE LoadBlastWallAttribute.
 ; The source line is |01D72A| JSR LoadBlastWallAttribute.
 LoadBlastWallAttribute:
@@ -12566,6 +12846,7 @@ AddDoorwayPropsForDoorType40Plus:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $02; LDA DoorwayTileProperties,X; STA $00; LDA $19C0,Y; AND #$0003; BNE .not_north_door; LDA $19A0,Y; LSR A; AND #$783F; TAX; LDA $00; STA $7F2001,X; STA $7F2041,X; STA $7F2081,X; STA $7F20C1,X; STA $7F2101,X; STA $7F2141,X; STA $7F2181,X; STA $7F21C1,X; STA $7F2201,X; STA $7F2241,X; RTS; CMP #$0001; BNE .not_south_door; CPX #$000C; BEQ .is_entrance; CPX #$0010; BEQ .is_entrance; CPX #$0004; BEQ .is_entrance; LDA $19A0,Y; AND #$1FFF; CMP $19E2; BEQ .is_entrance; CMP $19E4; BEQ .is_entrance; CMP $19E6; BEQ .is_entrance; CMP $19E8; BNE .not_entrance; LDX #$8E8E; STX $00; LDA $19A0,Y; LSR A; CLC; ADC #$0040; TAX; LDA $00; STA $7F2001,X; STA $7F2041,X; STA $7F2081,X; STA $7F20C1,X; STA $7F2101,X; STA $7F2141,X; STA $7F2181,X; STA $7F21C1,X; RTS; CMP #$0002; BNE .not_west_door; LDA $19A0,Y; LSR A; AND #$FFE0; TAX; LDA $00; CLC; ADC #$0101; STA $7F2040,X; STA $7F2042,X; STA $7F2044,X; STA $7F2046,X; STA $7F2080,X; STA $7F2082,X; STA $7F2084,X; STA $7F2086,X; RTS; LDA $19A0,Y; LSR A; INC A; TAX; LDA $00; CLC; ADC #$0101; STA $7F2040,X; STA $7F2042,X; STA $7F2044,X; STA $7F2046,X; STA $7F2080,X; STA $7F2082,X; STA $7F2084,X; STA $7F2086,X; RTS. Returns with RTS.
 ; The source line is |01BE6C| JMP.w AddFullLongDoorwayProps.
 ; The source line is |01C088| BEQ AddFullLongDoorwayProps.
 ; The source line is |01C08D| BEQ AddFullLongDoorwayProps.
@@ -12777,6 +13058,7 @@ ChangeDoorToSwitch:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INC $0200; LDA $7EC172; BEQ .exit; JSL FlipCrystalPegAttributes; RTS. Transfers to FlipCrystalPegAttributes. Returns with RTS.
 ; The pointer table entry is |01B8B0| dw InitializePegAttributes.
 InitializePegAttributes:
 |01C21C| INC.w $0200
@@ -12791,6 +13073,7 @@ InitializePegAttributes:
 
 ;===================================================================================================
 
+; Code. Walks $7F2000, $7F2800, $7F3000, and $7F3800. Bytes $66 and $67 are exclusive-ored with $01 and stored back. Returns with RTL. The same window holds pool HandleRoomTags .vectors, words naming RoomTag handlers with trailing index comments from 0x00.
 ; The source line is |01B8DB| JSL FlipCrystalPegAttributes.
 ; The source line is |01C225| JSL FlipCrystalPegAttributes.
 ; The source line is |0296A4| JSL FlipCrystalPegAttributes.
@@ -12992,12 +13275,14 @@ LayerOfDestination:
 
 ;===================================================================================================
 
+; Code. Pulls A from the stack. This window does not return.
 ; The source line is |01C38B| BNE RoomTag_DirtyExit.
 RoomTag_DirtyExit:
 |01C325| PLA
 
 ;===================================================================================================
 
+; Code. Sets 8-bit A and index registers with SEP #$30. This window does not return.
 ; The source line is |01C330| BEQ RoomTag_FastExit.
 ; The source line is |01C37D| BNE RoomTag_FastExit.
 ; The source line is |01C39A| BRA RoomTag_FastExit.
@@ -13006,12 +13291,14 @@ RoomTag_FastExit:
 
 ;===================================================================================================
 
+; Code. The body is RTS.
 ; The pointer table entry is |01C27D| dw RoomTag_Nothing.
 RoomTag_Nothing:
 |01C328| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; LDA $67; AND #$000C; BEQ RoomTag_FastExit; STA $02; TAY; LDA $20; CLC; ADC StaircaseFinder.offset_y,Y; AND #$01F8; ASL A; ASL A; ASL A; STA $00; LDA $22; AND #$01F8; LSR A; LSR A; LSR A; ORA $00; LDX $EE; BEQ .upper_layer; ORA #$1000; REP #$10; TAX; PHX; LDY $02; CPY #$0004; BNE .going_up; CLC; ADC #$0080; TAX; SEP #$20; LDA $7F2000,X; PLX; CMP #$26; BEQ .stairs_edge; CMP #$38; BEQ .stairs_edge; CMP #$39; BEQ .stairs_edge; CMP #$5E; BEQ .stairs_edge; CMP #$5F; BNE RoomTag_FastExit; PHA; STA $0E; LDA $7F2040,X; TAY; AND #$F8; CMP #$30; BNE RoomTag_DirtyExit; LDA $0308; BPL .not_carrying; PLA; REP #$20; LDA $0FC4; STA $20; BRA RoomTag_FastExit; REP #$20; STY $0462; LDA $A0; STA $A2; SEP #$30; JSL FullyUpdateRoomFlags; SEP #$30; LDA $0E; CMP #$38; BEQ .is_edge; CMP #$39; BNE .continue; LDX #$20; STX $0464; CMP #$38; BNE .not_north; JSL HandleEdgeTransitionMovementNorth; BRA .continue; JSL HandleEdgeTransitionMovementSouth; LDA $0462; AND #$03; TAX; LDA $7EC001,X; STA $A0; LDA $063D,X; STA $048A; LDX #$02; LDA $EE; BNE .set_layer; LDX #$00; LDA $0476; BEQ .set_layer; LDX #$02; STX $0492; STZ $B0; STZ $48; STZ $3D; STZ $3A; STZ $3C; LDA $50; AND #$FE; STA $50; LDX #$06; PLA; CMP #$26; BEQ .set_submodule_and_sfx; LDX #$12; CMP #$38; BEQ .set_submodule_only; LDX #$13; CMP #$39; BEQ .set_submodule_only; JSL AnimateStairClimbAndSFX; LDX #$0E; STX $11; RTS; STX $11; JSL ResetPushTimer; RTS; STX $11; LDY #$16; LDA $048A; CMP #$34; BCC .use_sfx16; LDY #$18; STY $012E; RTS. Transfers to RoomTag_FastExit, FullyUpdateRoomFlags, HandleEdgeTransitionMovementNorth, HandleEdgeTransitionMovementSouth, AnimateStairClimbAndSFX, ResetPushTimer. Returns with RTS.
 ; The source line is |01C304| JSR DetectStaircase.
 DetectStaircase:
 |01C329| REP #$20
@@ -13242,6 +13529,7 @@ DetectStaircase:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $23; LSR A; BCC RoomTag_NorthTrigger; RTS. Returns with RTS.
 ; The pointer table entries are |01C27F| dw RoomTag_NorthWestTrigger, |01C293| dw RoomTag_NorthWestTrigger, and |01C2CF| dw RoomTag_NorthWestTrigger.
 RoomTag_NorthWestTrigger:
 |01C432| LDA.b $23
@@ -13252,6 +13540,7 @@ RoomTag_NorthWestTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $23; LSR A; BCS RoomTag_NorthTrigger; RTS. Returns with RTS.
 ; The pointer table entries are |01C281| dw RoomTag_NorthEastTrigger, |01C295| dw RoomTag_NorthEastTrigger, and |01C2D1| dw RoomTag_NorthEastTrigger.
 RoomTag_NorthEastTrigger:
 |01C438| LDA.b $23
@@ -13262,6 +13551,7 @@ RoomTag_NorthEastTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $23; LSR A; BCC RoomTag_SouthTrigger; RTS. Returns with RTS.
 ; The pointer table entries are |01C283| dw RoomTag_SouthWestTrigger, |01C297| dw RoomTag_SouthWestTrigger, and |01C2D3| dw RoomTag_SouthWestTrigger.
 RoomTag_SouthWestTrigger:
 |01C43E| LDA.b $23
@@ -13272,6 +13562,7 @@ RoomTag_SouthWestTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $23; LSR A; BCS RoomTag_SouthTrigger; RTS. Returns with RTS.
 ; The pointer table entries are |01C285| dw RoomTag_SouthEastTrigger, |01C299| dw RoomTag_SouthEastTrigger, and |01C2D5| dw RoomTag_SouthEastTrigger.
 RoomTag_SouthEastTrigger:
 |01C444| LDA.b $23
@@ -13282,6 +13573,7 @@ RoomTag_SouthEastTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $23; LSR A; BCC RoomTag_QuadrantTrigger; RTS. Returns with RTS.
 ; The pointer table entries are |01C287| dw RoomTag_WestTrigger, |01C29B| dw RoomTag_WestTrigger, and |01C2D7| dw RoomTag_WestTrigger.
 RoomTag_WestTrigger:
 |01C44A| LDA.b $23
@@ -13292,6 +13584,7 @@ RoomTag_WestTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $23; LSR A; BCS RoomTag_QuadrantTrigger; RTS. Returns with RTS.
 ; The pointer table entries are |01C289| dw RoomTag_EastTrigger, |01C29D| dw RoomTag_EastTrigger, and |01C2D9| dw RoomTag_EastTrigger.
 RoomTag_EastTrigger:
 |01C450| LDA.b $23
@@ -13302,6 +13595,7 @@ RoomTag_EastTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $21; LSR A; BCC RoomTag_QuadrantTrigger. This window has no RTS or RTL.
 ; The pointer table entries are |01C28B| dw RoomTag_NorthTrigger, |01C29F| dw RoomTag_NorthTrigger, and |01C2DB| dw RoomTag_NorthTrigger.
 RoomTag_NorthTrigger:
 |01C456| LDA.b $21
@@ -13310,12 +13604,14 @@ RoomTag_NorthTrigger:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01C45F| BCC EXIT_01C45B.
 #EXIT_01C45B:
 |01C45B| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $21; LSR A; BCC EXIT_01C45B. This window has no RTS or RTL.
 ; The pointer table entries are |01C28D| dw RoomTag_SouthTrigger, |01C2A1| dw RoomTag_SouthTrigger, and |01C2DD| dw RoomTag_SouthTrigger.
 RoomTag_SouthTrigger:
 |01C45C| LDA.b $21
@@ -13324,6 +13620,7 @@ RoomTag_SouthTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0E; LDA $AE,X; CMP #$0B; BCC RoomTag_OperateKillDoor; CMP #$29; BCC RoomTag_OperateBlockDoor. This window has no RTS or RTL.
 ; The pointer table entries are |01C28F| dw RoomTag_QuadrantTrigger, |01C2A3| dw RoomTag_QuadrantTrigger, and |01C2DF| dw RoomTag_QuadrantTrigger.
 RoomTag_QuadrantTrigger:
 |01C461| LDX.b $0E
@@ -13337,6 +13634,7 @@ RoomTag_QuadrantTrigger:
 
 ;===================================================================================================
 
+; Code. JSL CheckIfScreenIsClear. If carry is clear, branches to RTS. Otherwise JSR RoomTag_OperateChestReveal and returns with RTS.
 RoomTag_OperateKillChest:
 |01C46D| JSL CheckIfScreenIsClear
 |01C471| BCC .exit
@@ -13348,6 +13646,7 @@ RoomTag_OperateKillChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0641; EOR #$01; CMP $0468; BEQ .exit; STA $0468; LDA #$25; STA $012F; LDA #$05; STA $11; REP #$20; STZ $068E; STZ $0690; SEP #$30; RTS. Returns with RTS.
 ; The source line is |01C46B| BCC RoomTag_OperateBlockDoor.
 RoomTag_OperateBlockDoor:
 |01C477| LDA.w $0641
@@ -13375,6 +13674,7 @@ RoomTag_OperateBlockDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSL CheckIfScreenIsClear; BCC .exit. Transfers to CheckIfScreenIsClear. This window has no RTS or RTL.
 ; The source line is |01C467| BCC RoomTag_OperateKillDoor.
 RoomTag_OperateKillDoor:
 |01C498| JSL CheckIfScreenIsClear
@@ -13382,6 +13682,7 @@ RoomTag_OperateKillDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDX #$0000; CPX $0468; BEQ .exit; STZ $0468; STZ $068E; STZ $0690; SEP #$30; LDA #$1B; STA $012F; LDA #$05; STA $11; SEP #$30; RTS. Returns with RTS.
 ; The source line is |01C4D9| BCS RoomTag_OperateShutters.
 #RoomTag_OperateShutters:
 |01C49E| REP #$30
@@ -13410,6 +13711,7 @@ RoomTag_OperateKillDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0E; LDA $AE,X; CMP #$0A; BEQ RoomTag_FullRoomKillCheck; JSL CheckIfRoomIsClear; BCC EXIT_01C4D0; JSR RoomTag_OperateChestReveal. Transfers to CheckIfRoomIsClear, RoomTag_OperateChestReveal. This window has no RTS or RTL.
 ; The pointer table entries are |01C291| dw RoomTag_RoomTrigger and |01C2E1| dw RoomTag_RoomTrigger.
 RoomTag_RoomTrigger:
 |01C4BF| LDX.b $0E
@@ -13425,6 +13727,7 @@ RoomTag_RoomTrigger:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. SEP #$30 and RTS.
 ; The source line is |01C4CB| BCC EXIT_01C4D0.
 ; The source line is |01C4D7| BCC EXIT_01C4D0.
 ; The source line is |01C4DF| BCC EXIT_01C4D0.
@@ -13435,6 +13738,7 @@ RoomTag_RoomTrigger:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSL CheckIfRoomIsClear; BCC EXIT_01C4D0; BCS RoomTag_OperateShutters. Transfers to CheckIfRoomIsClear. This window has no RTS or RTL.
 ; The source line is |01C4C5| BEQ RoomTag_FullRoomKillCheck.
 RoomTag_FullRoomKillCheck:
 |01C4D3| JSL CheckIfRoomIsClear
@@ -13443,6 +13747,7 @@ RoomTag_FullRoomKillCheck:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSL CheckIfRoomIsClear; BCC EXIT_01C4D0; STZ $0FFC; STZ $AF; RTS. Transfers to CheckIfRoomIsClear. Returns with RTS.
 ; The pointer table entry is |01C2FB| dw RoomTag_RekillableBoss.
 RoomTag_RekillableBoss:
 |01C4DB| JSL CheckIfRoomIsClear
@@ -13456,6 +13761,7 @@ RoomTag_RekillableBoss:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0642; BEQ .exit; REP #$30; LDX #$0000; CPX $0468; BEQ .exit; STX $0468; STZ $068E; STZ $0690; SEP #$30; LDA #$05; STA $11; SEP #$30; RTS. Returns with RTS.
 ; The pointer table entry is |01C2A5| dw RoomTag_PullSwitchDoor.
 RoomTag_PullSwitchDoor:
 |01C4E7| LDA.w $0642
@@ -13484,6 +13790,7 @@ RoomTag_PullSwitchDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $040C; LSR A; TAX; LDA $7EF3CA; BNE .dark_world; LDA $7EF374; AND RoomTagPrizeChecks,X; BEQ .exit; BRA .open_door; LDA $7EF37A; AND RoomTagPrizeChecks,X; BEQ .exit; REP #$30; STZ $0468; STZ $068E; STZ $0690; SEP #$30; LDA #$05; STA $11; LDX $0E; STZ $AE,X; SEP #$30; RTS. Returns with RTS.
 ; The pointer table entry is |01C2A7| dw RoomTag_PrizeTriggerDoor.
 RoomTag_PrizeTriggerDoor:
 |01C508| LDA.w $040C
@@ -13525,6 +13832,7 @@ RoomTag_PrizeTriggerDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDA #$0005; LDX #$FFFE; INX; INX; CPX $0478; BEQ .match; CMP $0500,X; BNE .next_check; LDX $0466; CPX #$FFFF; BNE .fail; LDX #$0000; LDA $0646; AND #$00FF; BNE .fail; LDA $0642; AND #$00FF; BNE .fail; JSR CheckForFloorSwitchHeld; LDX #$0000; BCS .fail; INX; CPX $0468; BEQ .exit; STX $0468; STZ $068E; STZ $0690; SEP #$30; CPX #$00; BNE .no_sfx; LDA #$25; STA $012F; LDA #$05; STA $11; SEP #$30; RTS. Transfers to CheckForFloorSwitchHeld. Returns with RTS.
 ; The pointer table entry is |01C2A9| dw RoomTag_SwitchTrigger_HoldDoor.
 RoomTag_SwitchTrigger_HoldDoor:
 |01C541| REP #$30
@@ -13591,6 +13899,7 @@ RoomTag_SwitchTrigger_HoldDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDA $0430; BNE .close; JSR CheckForFloorSwitchPress; BCC .exit; STZ $068E; STZ $0690; SEP #$30; LDA #$25; STA $012F; LDA #$05; JSR PushPressurePlate; LDA $0468; EOR #$01; STA $0468; INC $0430; BRA .exit; JSR CheckForFloorSwitchPress; BCS .exit; STZ $0430; SEP #$30; RTS. Transfers to CheckForFloorSwitchPress, PushPressurePlate. Returns with RTS.
 ; The pointer table entry is |01C2AB| dw RoomTag_SwitchTrigger_ToggleDoor.
 RoomTag_SwitchTrigger_ToggleDoor:
 |01C599| REP #$30
@@ -13709,6 +14018,7 @@ PushPressurePlate:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDX #$0000; STX $00; LDA $0540,X; ASL A; BCC .skip; INC $00; INX; INX; CPX #$0020; BNE .next; LDX #$0001; LDA $00; CMP #$0004; BCC .not_enough_torches; DEX; CPX $0468; BEQ .fail; STX $0468; STZ $068E; STZ $0690; SEP #$30; LDA #$1B; STA $012F; LDA #$05; STA $11; SEP #$30; RTS. Returns with RTS.
 ; The pointer table entry is |01C2E3| dw RoomTag_TorchPuzzleDoor.
 RoomTag_TorchPuzzleDoor:
 |01C629| REP #$30
@@ -13763,6 +14073,7 @@ RoomTag_TorchPuzzleDoor:
 
 ;===================================================================================================
 
+; Data. Five words: $0004, $0006, $0000, $0000, and $0002. LDA.l ExplodingWallExplosionMovement,X loads the indexed word and STA.l $7F001C stores it.
 ; The source line is |01C6B7| LDA.l ExplodingWallExplosionMovement,X.
 ExplodingWallExplosionMovement:
 |01C666| dw $0004
@@ -13782,6 +14093,7 @@ ExplodingWallTilemapOffset:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; JSR CheckForFloorSwitchPress; BCC EXIT_01C6F9; REP #$30; BRA RoomTag_RunExplodingWall. Transfers to CheckForFloorSwitchPress, RoomTag_RunExplodingWall. This window has no RTS or RTL.
 ; The pointer table entry is |01C2BD| dw RoomTag_Switch_ExplodingWall.
 RoomTag_Switch_ExplodingWall:
 |01C67A| REP #$30
@@ -13795,6 +14107,7 @@ RoomTag_Switch_ExplodingWall:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0642; BEQ EXIT_01C6F9; REP #$30. This window has no RTS or RTL.
 ; The pointer table entry is |01C2CD| dw RoomTag_PullSwitchExplodingWall.
 RoomTag_PullSwitchExplodingWall:
 |01C685| LDA.w $0642
@@ -13804,6 +14117,7 @@ RoomTag_PullSwitchExplodingWall:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY #$FFFE; INY; INY; LDA $1980,Y; AND #$00FE; CMP #$0030; BNE .next; STY $0456; LDA $21; AND #$0001; INC A; ASL A; ASL A; TAX; LDA $19C0,Y; AND #$0002; BEQ .run_check; LDA $23; AND #$0001; ASL A; TAX; LDA ExplodingWallExplosionMovement,X; STA $7F001C; LDA $19A0,Y; CLC; ADC ExplodingWallTilemapOffset,X; TAY; AND #$007E; ASL A; ASL A; CLC; ADC $062C; STA $7F001A; TYA; AND #$1F80; LSR A; LSR A; LSR A; LSR A; CLC; ADC $062E; STA $7F0018; SEP #$30; LDA #$1B; STA $012F; LDA #$01; STA $0454; LDX $0E; STZ $AE,X; JSL AncillaAdd_BlastWall. Transfers to AncillaAdd_BlastWall. This window has no RTS or RTL.
 ; The source line is |01C683| BRA RoomTag_RunExplodingWall.
 RoomTag_RunExplodingWall:
 |01C68C| LDY.w #$FFFE
@@ -13882,6 +14196,7 @@ RoomTag_RunExplodingWall:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. SEP #$30 and RTS. The same window holds pool RoomTag_GetHeartForPrize .prizes, thirteen bytes with trailing place comments including Sewers, Hyrule Castle, and Eastern Palace.
 ; The source line is |01C67F| BCC EXIT_01C6F9.
 ; The source line is |01C688| BEQ EXIT_01C6F9.
 #EXIT_01C6F9:
@@ -13912,6 +14227,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA $0403; AND #$80; BEQ .exit; LDA $040C; LSR A; TAX; LDA $7EF3CA; BNE .dark_world; LDA $7EF374; AND RoomTagPrizeChecks,X; BNE .delete_tag; BRA .spawn_prize; LDA $7EF37A; AND RoomTagPrizeChecks,X; BNE .delete_tag; LDA #$80; STA $04C2; LDA $0E; PHA; LDA $040C; LSR A; TAX; LDA .prizes,X; JSL SpawnFallingDungeonPrize; PLA; STA $0E; LDX $0E; STZ $AE,X; RTS. Transfers to SpawnFallingDungeonPrize. Returns with RTS.
 ; The pointer table entry is |01C2C7| dw RoomTag_GetHeartForPrize.
 RoomTag_GetHeartForPrize:
 |01C709| LDA.w $0403
@@ -13961,6 +14277,7 @@ RoomTag_GetHeartForPrize:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $7EF2DB; AND #$20; BNE .exit; LDA $0403; ASL A; BCC .exit; JSL RevertTranslucencySwap; STZ $AE; JSL PrepareDungeonExitFromBossFight; RTS. Transfers to RevertTranslucencySwap, PrepareDungeonExitFromBossFight. Returns with RTS.
 ; The pointer table entry is |01C2ED| dw RoomTag_Agahnim.
 RoomTag_Agahnim:
 |01C74E| LDA.l $7EF2DB
@@ -13982,6 +14299,7 @@ RoomTag_Agahnim:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX #$0F; LDA $0DD0,X; CMP #$04; BEQ .exit; LDA $0F60,X; AND #$40; BNE .skip; LDA $0DD0,X; BNE .exit; DEX; BPL .next_sprite; LDA $5D; CMP #$01; BEQ .exit; LDA #$1A; STA $02E4; STA $11; STZ $B0; STZ $AE; LDA #$01; STA $03EF; STZ $3A; STZ $3C; LDA #$64; STA $C8; LDA #$03; STA $C9; RTS. Returns with RTS.
 ; The pointer table entry is |01C2F7| dw RoomTag_GanonDoor.
 RoomTag_GanonDoor:
 |01C767| LDX.b #$0F
@@ -14032,6 +14350,7 @@ RoomTag_GanonDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $23; LSR A; BCC EXIT_01C7C1; LDA $21; LSR A; BCC EXIT_01C7C1; LDA $0E; PHA; JSL CheckIfScreenIsClear; BCC .fail; LDA #$1B; STA $012F; PLX; STZ $AE,X; RTS; PLA. Transfers to CheckIfScreenIsClear. Returns with RTS.
 ; The pointer table entry is |01C2C9| dw RoomTag_KillRoomBlock.
 RoomTag_KillRoomBlock:
 |01C7A2| LDA.b $23
@@ -14061,12 +14380,14 @@ RoomTag_KillRoomBlock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets 8-bit A and index registers with SEP #$30. This window does not return.
 ; The source line is |01C7D6| BCC EXIT_01C7BF.
 #EXIT_01C7BF:
 |01C7BF| SEP #$30
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01C7A5| BCC EXIT_01C7C1.
 ; The source line is |01C7AA| BCC EXIT_01C7C1.
 ; The source line is |01C7CF| BNE EXIT_01C7C1.
@@ -14075,6 +14396,7 @@ RoomTag_KillRoomBlock:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $14; BNE .exit; LDA $0641; BNE RoomTag_OperateChestReveal; RTS. Returns with RTS.
 ; The pointer table entry is |01C2F5| dw RoomTag_PushBlockForChest.
 RoomTag_PushBlockForChest:
 |01C7C2| LDA.b $14
@@ -14088,6 +14410,7 @@ RoomTag_PushBlockForChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $031F; BNE EXIT_01C7C1; REP #$30; JSR CheckForFloorSwitchPress; BCC EXIT_01C7BF. Transfers to CheckForFloorSwitchPress. This window has no RTS or RTL.
 ; The pointer table entry is |01C2CB| dw RoomTag_TriggerChest.
 RoomTag_TriggerChest:
 |01C7CC| LDA.w $031F
@@ -14100,6 +14423,7 @@ RoomTag_TriggerChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: SEP #$30; LDX $0E; STZ $AE,X; REP #$30; STZ $1000; STZ $0200; LDA #$5858; STA $0C; LDX $0200; LDA $06E0,X; AND #$3FFF; TAX; LDY #RoomDrawObjectData.obj149C; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $02; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; STA $04; LDA RoomDrawObjectData+4,Y; STA $7E2002,X; STA $06; LDA RoomDrawObjectData+6,Y; STA $7E2082,X; STA $08; LDY $0200; LDA $06E0,Y; AND #$3FFF; LSR A; TAX; LDA $0C; STA $7F2000,X; STA $7F2040,X; CLC; ADC #$0101; STA $0C; LDX $1000; LDA #$0000; JSR BuildChestStripes; STA $1002,X; LDA #$0080; JSR BuildChestStripes; STA $1008,X; LDA #$0002; JSR BuildChestStripes; STA $100E,X; LDA #$0082; JSR BuildChestStripes; STA $1014,X; LDA $02; STA $1006,X; LDA $04; STA $100C,X; LDA $06; STA $1012,X; LDA $08; STA $1018,X; LDA #$0100; STA $1004,X; STA $100A,X; STA $1010,X; STA $1016,X; LDA #$FFFF; STA $101A,X; TXA; CLC; ADC #$0018; STA $1000; LDA $0200; INC A; INC A; STA $0200; CMP $0496; BEQ .done; JMP .next_tile; STZ $0200; SEP #$30; LDA #$1A; STA $012F; LDA #$01; STA $14; RTS. Transfers to BuildChestStripes. Returns with RTS.
 ; The source line is |01C473| JSR RoomTag_OperateChestReveal.
 ; The source line is |01C4CD| JSR RoomTag_OperateChestReveal.
 ; The source line is |01C7C9| BNE RoomTag_OperateChestReveal.
@@ -14241,6 +14565,7 @@ RoomTag_OperateChestReveal:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDX #$0000; STX $00; LDA $0540,X; ASL A; BCC .skip; INC $00; INX; INX; CPX #$0020; BNE .next; LDX #$0001; LDA $00; CMP #$0004; BCC .exit; JSR RoomTag_OperateChestReveal; SEP #$30; RTS. Transfers to RoomTag_OperateChestReveal. Returns with RTS.
 ; The pointer table entry is |01C2F9| dw RoomTag_TorchPuzzleChest.
 RoomTag_TorchPuzzleChest:
 |01C8AE| REP #$30
@@ -14276,6 +14601,7 @@ RoomTag_TorchPuzzleChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; LDA $041A; BNE .move_wall; JSR RoomTag_MovingWallTorchesCheck; BRA .continue; LDY #$01; STY $0FC1; JSR RoomTag_MovingWallShakeItUp; LDA #$FFFF; JSR MoveTheWallALittle; STA $0312; LDA $0422; SEC; SBC $0312; STA $0422; CLC; ADC $E2; STA $E0; LDA $0312; BEQ .exit; LDX $041E; LDA $0422; CMP MovingWallEastBoundaries,X; BCS .dont_advance; JSR AdvanceGiganticWallMode; LDA $0422; CMP MovingWallEastBoundaries,X; BCS .dont_advance; LDX #$1B; STX $012F; LDX #$05; STX $012D; LDX $0E; LDY #$00; STY $AE,X; STY $02E4; STY $0FC1; STZ $011A; STZ $011B; STZ $011C; STZ $011D; LDX #$05; STX $17; LDA #$0000; SEC; SBC $0422; STA $00; AND #$01F8; LSR A; LSR A; LSR A; STA $00; LDA $042A; SEC; SBC $00; AND #$141F; STA $0116; SEP #$20; RTS. Transfers to RoomTag_MovingWallTorchesCheck, RoomTag_MovingWallShakeItUp, MoveTheWallALittle, AdvanceGiganticWallMode. Returns with RTS.
 ; The pointer table entry is |01C2B5| dw RoomTag_MovingWall_East.
 RoomTag_MovingWall_East:
 |01C8D4| REP #$20
@@ -14384,6 +14710,7 @@ CutsceneShake_Y:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. One word line, -1 and 1. The indexed loads store the word in $011C.
 ; The source line is |01C977| LDA.l CutsceneShake_X,X.
 ; The source line is |1BCCEA| LDA.l CutsceneShake_X,X.
 ; The source line is |1BCE38| LDA.l CutsceneShake_X,X.
@@ -14392,6 +14719,7 @@ CutsceneShake_X:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $1A; AND #$0001; ASL A; TAX; LDA CutsceneShake_Y,X; STA $011A; LDA CutsceneShake_X,X; STA $011C; LDX $0E; LDY $AE,X; BNE .exit; STZ $011A; STZ $011C; RTS. Returns with RTS.
 ; The source line is |01C8E5| JSR RoomTag_MovingWallShakeItUp.
 ; The source line is |01C99C| JSR RoomTag_MovingWallShakeItUp.
 RoomTag_MovingWallShakeItUp:
@@ -14419,6 +14747,7 @@ RoomTag_MovingWallShakeItUp:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; LDA $041A; BNE .move_wall; JSR RoomTag_MovingWallTorchesCheck; BRA .continue; LDY #$01; STY $0FC1; JSR RoomTag_MovingWallShakeItUp; LDA #$0001; JSR MoveTheWallALittle; STA $0312; CLC; ADC $0422; STA $0422; CLC; ADC $E2; STA $E0; LDA $0312; BEQ .exit; LDX $041E; LDA $0422; CMP MovingWallWestBoundaries,X; BCC .dont_advance; JSR AdvanceGiganticWallMode; LDA $0422; CMP MovingWallWestBoundaries,X; BCC .dont_advance; LDX #$1B; STX $012F; LDX #$05; STX $012D; LDX $0E; LDY #$00; STY $AE,X; STY $02E4; STY $0FC1; STZ $011A; STZ $011B; STZ $011C; STZ $011D; LDX #$05; STX $17; LDA $0422; AND #$01F8; LSR A; LSR A; LSR A; STA $00; LDA $042A; CLC; ADC $00; STA $0116; AND #$1020; BEQ .exit; EOR #$0420; STA $0116; SEP #$20; RTS. Transfers to RoomTag_MovingWallTorchesCheck, RoomTag_MovingWallShakeItUp, MoveTheWallALittle, AdvanceGiganticWallMode. Returns with RTS.
 ; The pointer table entry is |01C2B7| dw RoomTag_MovingWall_West.
 RoomTag_MovingWall_West:
 |01C98B| REP #$20
@@ -14519,6 +14848,7 @@ RoomTag_MovingWall_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$10; LDA $0642; AND #$00FF; BNE .succeed; LDX #$0000; STX $00; LDA $0540,X; ASL A; BCC .skip; INC $00; INX; INX; CPX #$0020; BNE .next; LDA $00; CMP #$0004; BCC .fail; INC $041A; STZ $0642; SEP #$20; LDA $0E; ASL A; TAX; LDA $0403; ORA DoorFlagMasks-1,X; STA $0403; LDA #$07; STA $012D; LDA #$01; STA $02E4; STA $0FC1; REP #$20; LDA #$0000; SEP #$10; RTS. Returns with RTS.
 ; The pointer table entries are |01C2B9| dw RoomTag_MovingWallTorchesCheck and |01C2BB| dw RoomTag_MovingWallTorchesCheck.
 RoomTag_MovingWallTorchesCheck:
 |01CA17| REP #$10
@@ -14582,6 +14912,7 @@ RoomTag_MovingWallTorchesCheck:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$2200; CLC; ADC $041C; STA $041C; ROL A; AND #$0001; RTS. Returns with RTS.
 ; The source line is |01C8EB| JSR MoveTheWallALittle.
 ; The source line is |01C9A2| JSR MoveTheWallALittle.
 MoveTheWallALittle:
@@ -14597,6 +14928,7 @@ MoveTheWallALittle:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0E; LDY $AE,X; CPY #$20; BCS .bomb_wall; LDX #$00; STX $046C; LDX #$16; STX $1C; LDX $041E; CPY #$20; BCS EXIT_01CA93; TXA; CLC; ADC #$0008; TAX. This window has no RTS or RTL.
 ; The source line is |01C910| JSR AdvanceGiganticWallMode.
 ; The source line is |01C9C4| JSR AdvanceGiganticWallMode.
 AdvanceGiganticWallMode:
@@ -14625,6 +14957,7 @@ AdvanceGiganticWallMode:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01CA8B| BCS EXIT_01CA93.
 ; The source line is |01CA97| BEQ EXIT_01CA93.
 #EXIT_01CA93:
@@ -14632,6 +14965,7 @@ AdvanceGiganticWallMode:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0642; BEQ EXIT_01CA93; LDA #$03; STA $96; STZ $97; STZ $98; LDA #$16; STA $1E; LDA #$01; STA $1F; LDA #$01; STA $0424; JSL AdjustWaterHDMAWindow; LDA #$0B; STA $11; LDA #$00; STA $7EC007; STA $7EC009; LDA #$1F; STA $7EC00B; INC $15; LDA #$00; STA $AF; LDA $0403; ORA DoorFlagMasks+1; STA $0403; STZ $0642; REP #$30; LDA $0682; AND #$01FF; SEC; SBC #$0010; ASL A; ASL A; ASL A; ASL A; STA $08; LDA $0680; AND #$01FF; SEC; SBC #$0010; LSR A; LSR A; TSB $08; LDX $08; JSR DrawFloorDrain; JSR ForceFreshTilemapDMA; LDY $0C; LDA #$FFFF; STA $1100,Y; SEP #$30; LDA #$1B; STA $012F; LDA #$2E; STA $012E; LDA #$01; STA $18. Transfers to AdjustWaterHDMAWindow, DrawFloorDrain, ForceFreshTilemapDMA. This window has no RTS or RTL.
 ; The pointer table entry is |01C2AD| dw RoomTag_WaterOff.
 RoomTag_WaterOff:
 |01CA94| LDA.w $0642
@@ -14723,12 +15057,14 @@ RoomTag_WaterOff:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01CB1D| BEQ EXIT_01CB19.
 #EXIT_01CB19:
 |01CB19| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0642; BEQ EXIT_01CB19; LDA #$1B; STA $012F; LDA #$2F; STA $012E; LDA #$0C; STA $11; STZ $B0; LDA #$01; STA $0424; LDA #$00; STA $AF; LDA $0403; ORA DoorFlagMasks+1; STA $0403; STZ $0642; STZ $045C. This window has no RTS or RTL.
 ; The pointer table entry is |01C2AF| dw RoomTag_WaterOn.
 RoomTag_WaterOn:
 |01CB1A| LDA.w $0642
@@ -14760,6 +15096,7 @@ RoomTag_WaterOn:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTS.
 ; The source line is |01CB50| BNE EXIT_01CB48.
 ; The source line is |01CB55| BEQ EXIT_01CB48.
 #EXIT_01CB48:
@@ -14895,12 +15232,14 @@ RoomTag_WaterGate:
 
 ;===================================================================================================
 
+; Code. The body is RTS.
 ; The pointer table entry is |01C2B3| dw RoomTag_DamGate.
 RoomTag_DamGate:
 |01CBFF| RTS
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$01; BRA RoomTag_TriggerHoles. Transfers to RoomTag_TriggerHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2BF| dw RoomTag_Holes0.
 RoomTag_Holes0:
 |01CC00| LDA.b #$01
@@ -14908,6 +15247,7 @@ RoomTag_Holes0:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$03; BRA RoomTag_TriggerHoles. Transfers to RoomTag_TriggerHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2C3| dw RoomTag_Holes1.
 RoomTag_Holes1:
 |01CC04| LDA.b #$03
@@ -14915,6 +15255,7 @@ RoomTag_Holes1:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$06; BRA RoomTag_TriggerHoles. Transfers to RoomTag_TriggerHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2E5| dw RoomTag_Holes3.
 RoomTag_Holes3:
 |01CC08| LDA.b #$06
@@ -14922,6 +15263,7 @@ RoomTag_Holes3:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$08; BRA RoomTag_TriggerHoles. Transfers to RoomTag_TriggerHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2E7| dw RoomTag_Holes4.
 RoomTag_Holes4:
 |01CC0C| LDA.b #$08
@@ -14929,6 +15271,7 @@ RoomTag_Holes4:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0A; BRA RoomTag_TriggerHoles. Transfers to RoomTag_TriggerHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2E9| dw RoomTag_Holes5.
 RoomTag_Holes5:
 |01CC10| LDA.b #$0A
@@ -14936,6 +15279,7 @@ RoomTag_Holes5:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0C; BRA RoomTag_TriggerHoles. Transfers to RoomTag_TriggerHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2EB| dw RoomTag_Holes6.
 RoomTag_Holes6:
 |01CC14| LDA.b #$0C
@@ -14943,6 +15287,7 @@ RoomTag_Holes6:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0E; BRA RoomTag_TriggerHoles. Transfers to RoomTag_TriggerHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2EF| dw RoomTag_Holes7.
 RoomTag_Holes7:
 |01CC18| LDA.b #$0E
@@ -14950,12 +15295,14 @@ RoomTag_Holes7:
 
 ;===================================================================================================
 
+; Code. Loads A with $10. This window does not return.
 ; The pointer table entry is |01C2F1| dw RoomTag_Holes8.
 RoomTag_Holes8:
 |01CC1C| LDA.b #$10
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $0A; LDY $04BA; BNE .dont_copy; STA $04BA; REP #$30; JSR CheckForFloorSwitchHeld; BCC .exit; SEP #$30; TYA; CLC; ADC $0A; CMP $04BA; BEQ .exit; STA $04BA; STZ $BA; STZ $BB; STZ $B0; LDA #$1B; STA $012F; LDA #$03; STA $11; LDA $04BC; EOR #$01; STA $04BC; JSL ToggleStarTileGraphics; SEP #$30; RTS. Transfers to CheckForFloorSwitchHeld, ToggleStarTileGraphics. Returns with RTS.
 ; The source line is |01CC02| BRA RoomTag_TriggerHoles.
 ; The source line is |01CC06| BRA RoomTag_TriggerHoles.
 ; The source line is |01CC0A| BRA RoomTag_TriggerHoles.
@@ -15010,6 +15357,7 @@ RoomTag_TriggerHoles:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$10; LDY #$0000; BRA RoomTag_OperateChestHoles. Transfers to RoomTag_OperateChestHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2C1| dw RoomTag_ChestHoles0.
 RoomTag_ChestHoles0:
 |01CC5B| REP #$10
@@ -15019,6 +15367,7 @@ RoomTag_ChestHoles0:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$10; LDY #$0012. This window has no RTS or RTL.
 ; The pointer table entry is |01C2F3| dw RoomTag_ChestHoles8.
 RoomTag_ChestHoles8:
 |01CC62| REP #$10
@@ -15027,6 +15376,7 @@ RoomTag_ChestHoles8:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0403; AND #$01; BEQ EXIT_01CC86. This window has no RTS or RTL.
 ; The source line is |01CC60| BRA RoomTag_OperateChestHoles.
 RoomTag_OperateChestHoles:
 |01CC67| LDA.w $0403
@@ -15035,6 +15385,7 @@ RoomTag_OperateChestHoles:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STY $04BA; SEP #$30; STZ $BA; STZ $BB; STZ $B0; LDA #$1B; STA $012F; LDA #$03; STA $11; LDX $0E; STZ $AE,X. This window has no RTS or RTL.
 ; The source line is |01CC93| BRA RoomTag_TriggerChestHoles.
 RoomTag_TriggerChestHoles:
 |01CC6E| STY.w $04BA
@@ -15056,6 +15407,7 @@ RoomTag_TriggerChestHoles:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. SEP #$30 and RTS.
 ; The source line is |01CC6C| BEQ EXIT_01CC86.
 ; The source line is |01CC8E| BCC EXIT_01CC86.
 #EXIT_01CC86:
@@ -15065,6 +15417,7 @@ RoomTag_TriggerChestHoles:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; JSR CheckForFloorSwitchHeld; BCC EXIT_01CC86; LDY #$0005; BRA RoomTag_TriggerChestHoles. Transfers to CheckForFloorSwitchHeld, RoomTag_TriggerChestHoles. This window has no RTS or RTL.
 ; The pointer table entry is |01C2C5| dw RoomTag_Holes2.
 RoomTag_Holes2:
 |01CC89| REP #$30
@@ -15077,6 +15430,7 @@ RoomTag_Holes2:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $B7; STZ $BA; STZ $B2; STZ $B4; LDY $BA; LDA [$B7],Y; CMP #$FFFF; BNE .continue; SEP #$30; RTS; STA $00; SEP #$20; AND #$FC; STA $08; LDA $00; AND #$03; INC A; STA $B2; LDA $01; AND #$03; INC A; STA $B4; INY; INY; INY; STY $BA; LDA $01; LSR A; LSR A; LSR A; ROR $08; STA $09; REP #$20; LDX $08; LDY #RoomDrawObjectData.obj0110; LDA $B2; STA $0A; LDA #$0002; STA $04; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; LDA RoomDrawObjectData+2,Y; STA $7E4002,X; LDA RoomDrawObjectData+4,Y; STA $7E4004,X; LDA RoomDrawObjectData+6,Y; STA $7E4006,X; LDA RoomDrawObjectData+8,Y; STA $7E4080,X; LDA RoomDrawObjectData+10,Y; STA $7E4082,X; LDA RoomDrawObjectData+12,Y; STA $7E4084,X; LDA RoomDrawObjectData+14,Y; STA $7E4086,X; TXA; CLC; ADC #$0100; TAX; DEC $04; BNE .next_tile; TXA; SEC; SBC #$01F8; TAX; DEC $0A; BNE .next_tile_row; LDA $08; CLC; ADC #$0200; STA $08; TAX; DEC $B4; BNE .next_tile_group; JMP .next_object. Returns with RTS.
 ; The source line is |019C2C| JSR RoomTag_OperateWaterFlooring.
 ; The source line is |01CBB4| JSR RoomTag_OperateWaterFlooring.
 RoomTag_OperateWaterFlooring:
@@ -15203,6 +15557,7 @@ RoomTag_OperateWaterFlooring:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $02E4; AND #$00FF; BNE RoomTagFail; LDA $4D; AND #$00FF; BNE RoomTagFail; JSR GetLinksTilemapOffset; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$2424; BEQ .check_tile; TXA; CLC; ADC #$0040; TAX; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$2424; BEQ .check_tile; INC $00; LDX $00; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$2424; BEQ .check_tile; TXA; CLC; ADC #$0040; TAX; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$2424; BNE RoomTagFail; CMP $7F2040,X; BNE RoomTagFail; STA $0C; STX $04B6; SEC; RTS. Transfers to GetLinksTilemapOffset. Returns with RTS.
 ; The source line is |01C5A0| JSR CheckForFloorSwitchPress.
 ; The source line is |01C5C4| JSR CheckForFloorSwitchPress.
 ; The source line is |01C67C| JSR CheckForFloorSwitchPress.
@@ -15275,6 +15630,7 @@ CheckForFloorSwitchPress:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: STZ $04B6; CLC; RTS. Returns with RTS.
 ; The source line is |01CD3F| BNE RoomTagFail.
 ; The source line is |01CD46| BNE RoomTagFail.
 ; The source line is |01CD91| BNE RoomTagFail.
@@ -15290,6 +15646,7 @@ RoomTagFail:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $22; CLC; ADC #$FFFF; AND #$01F8; LSR A; LSR A; LSR A; STA $00; LDA $20; CLC; ADC #$000E; AND #$01F8; ASL A; ASL A; ASL A; ORA $00; LDX $EE; BEQ .upper_layer; ORA #$1000; STA $00; TAX; RTS. Returns with RTS.
 ; The source line is |01CD48| JSR GetLinksTilemapOffset.
 ; The source line is |01CDDB| JSR GetLinksTilemapOffset.
 GetLinksTilemapOffset:
@@ -15325,6 +15682,7 @@ GetLinksTilemapOffset:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $02E4; AND #$00FF; BNE RoomTagFail; LDA $4D; AND #$00FF; BNE RoomTagFail; JSR GetLinksTilemapOffset; LDY #$0000; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$3A3A; BEQ .check_tile; INY; CMP #$3B3B; BEQ .check_tile; TXA; CLC; ADC #$0040; TAX; LDY #$0000; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$3A3A; BEQ .check_tile; INY; CMP #$3B3B; BEQ .check_tile; INC $00; LDX $00; LDY #$0000; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$3A3A; BEQ .check_tile; INY; CMP #$3B3B; BEQ .check_tile; TXA; CLC; ADC #$0040; TAX; LDY #$0000; LDA $7F2000,X; CMP #$2323; BEQ .check_tile; CMP #$3A3A; BEQ .check_tile; CMP #$3B3B; BNE .fail; INY; CMP $7F2040,X; BNE .fail; STA $0C; STX $04B6; SEC; RTS; STZ $04B6; CLC; RTS. Transfers to GetLinksTilemapOffset. Returns with RTS.
 ; The source line is |01C570| JSR CheckForFloorSwitchHeld.
 ; The source line is |01CC2A| JSR CheckForFloorSwitchHeld.
 ; The source line is |01CC8B| JSR CheckForFloorSwitchHeld.
@@ -15439,6 +15797,7 @@ CheckForFloorSwitchHeld:
 
 ;===================================================================================================
 
+; Data. Four words: $0002, $0000, $0006, and $0004. CMP.l CorrespondingDoorOpeningDirection,X compares $2F with the indexed word.
 ; The source line is |01D007| CMP.l CorrespondingDoorOpeningDirection,X.
 CorrespondingDoorOpeningDirection:
 |01CE5C| dw $0002
@@ -15448,6 +15807,7 @@ CorrespondingDoorOpeningDirection:
 
 ;===================================================================================================
 
+; Data. Four words: $07EA, $080A, $080A, and $082A. LDA.l VineDoorGFXOffset,X loads the indexed word into A, then TAY.
 ; The source line is |01D154| LDA.l VineDoorGFXOffset,X.
 VineDoorGFXOffset:
 |01CE64| dw $07EA
@@ -15457,6 +15817,7 @@ VineDoorGFXOffset:
 
 ;===================================================================================================
 
+; Data. Four bytes: $00, $00, $80, and $40. LDA.l DoorOpenSFXPan,X loads the indexed byte, ORs it with $00, and stores the result in $012F.
 ; The source line is |01CF84| LDA.l DoorOpenSFXPan,X.
 DoorOpenSFXPan:
 |01CE6C| db $00
@@ -15466,6 +15827,7 @@ DoorOpenSFXPan:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $1A; AND #$03; BNE .ignore_checks; LDA $0112; BNE .ignore_checks; LDX #$00; LDA $04F0,X; BEQ .skip; DEC $04F0,X; BNE .skip; PHX; TXA; ORA #$C0; STA $0333; JSL ExtinguishTorch; PLX; INX; CPX #$10; BNE .next; LDA $02E4; BEQ .not_cutscene; JMP DontOpenDoor; REP #$21; LDA $2F; AND #$00FF; STA $08; TAY; LDA $20; ADC StaircaseFinder.offset_y,Y; AND #$01F8; ASL A; ASL A; ASL A; STA $00; LDA $22; CLC; ADC StaircaseFinder.offset_x,Y; AND #$01F8; LSR A; LSR A; LSR A; ORA $00; LDX $EE; BEQ .upper_layer; ORA #$1000; REP #$10; TAX; LDA $7F2000,X; AND #$00F0; CMP #$00F0; BEQ .some_sorta_door; TXA; CLC; ADC StaircaseFinder.index_offset,Y; TAX; LDA $7F2000,X; AND #$00F0; CMP #$00F0; BNE .reset_missing_key_message_flag; LDA $7F2000,X; AND #$000F; ASL A; TAY; STY $0694; LDA $19C0,Y; AND #$0003; ASL A; CMP $08; BNE .reset_missing_key_message_flag; LDA $1980,Y; AND #$00FE; CMP #$0028; BEQ OperateDashBashWall; CMP #$001C; BEQ .is_key_door; CMP #$001E; BNE .not_big_key_door; STZ $0690; STX $068E; LDY $040C; LDA $7EF366; AND BitMasks,Y; BNE .have_big_key; LDA $04B8; BNE .proceed_to_not_open_door; INC $04B8; LDA #$0078; STA $1CF0; SEP #$30; JSL PrepAndDisplayMessage; REP #$30; JMP DontOpenDoor; STZ $04B8; JMP DontOpenDoor; CMP #$001C; BCC .proceed_to_not_open_door; CMP #$002C; BCS .proceed_to_not_open_door; CMP #$002A; BEQ .proceed_to_not_open_door; LDA $7EF36F; AND #$00FF; BEQ .proceed_to_not_open_door; LDA $7EF36F; DEC A; STA $7EF36F; STZ $0690; STX $068E; SEP #$30; LDA #$04; STA $11; LDA #$14; STA $00; LDX $0694; LDA $19C0,X; AND #$03; TAX; LDA DoorOpenSFXPan,X; ORA $00; STA $012F; RTL. Transfers to ExtinguishTorch, DontOpenDoor, PrepAndDisplayMessage. Returns with RTL.
 ; The source line is |0286CF| JSL ProcessTorchesAndDoors.
 ProcessTorchesAndDoors:
 |01CE70| LDA.b $1A
@@ -15678,6 +16040,7 @@ ProcessTorchesAndDoors:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0372; AND #$00FF; BEQ DontOpenDoor; LDA $02F1; CMP #$003F; BCS DontOpenDoor; STX $068E; SEP #$30; STY $00; JSL AncillaAdd_DoorDebris; BCS .skip_ancilla; LDY $00; LDA $19C0,Y; AND #$03; STA $03BE,X; TXA; ASL A; TAX; REP #$20; LDA $19A0,Y; AND #$007E; ASL A; ASL A; CLC; ADC $062C; STA $03B6,X; LDA $19A0,Y; AND #$1F80; LSR A; LSR A; LSR A; LSR A; CLC; ADC $062E; STA $03BA,X; SEP #$30; LDA #$1B; STA $012F; LDA #$09; STA $11; JSL RepelDash_long. Transfers to AncillaAdd_DoorDebris, RepelDash_long. This window has no RTS or RTL.
 ; The source line is |01CF0D| BEQ OperateDashBashWall.
 OperateDashBashWall:
 |01CF8E| LDA.w $0372
@@ -15746,6 +16109,7 @@ OperateDashBashWall:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTL.
 ; The source line is |01D057| BCC EXIT_01CFE9.
 ; The source line is |01D05D| BNE EXIT_01CFE9.
 #EXIT_01CFE9:
@@ -16119,6 +16483,7 @@ SlashSwordAgainstVinesAndDoors:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY $0C; LDA #$FFFF; STA $1100,Y; SEP #$30; LDA #$01; STA $18; RTL. Returns with RTL.
 ; The source line is |01F3A2| JMP.w RoomDraw_CloseStripes.
 ; The source line is |01F580| JMP.w RoomDraw_CloseStripes.
 ; The source line is |01F5CC| JMP.w RoomDraw_CloseStripes.
@@ -16137,6 +16502,7 @@ RoomDraw_CloseStripes:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $10; CMP #$07; BEQ FindBombableUnderworldThings; JML FindBombableOverworldThings. Transfers to FindBombableOverworldThings. This window has no RTS or RTL.
 ; The source line is |089793| JSL FindBombableThings.
 ; The source line is |08F282| JSL FindBombableThings.
 FindBombableThings:
@@ -16148,6 +16514,7 @@ FindBombableThings:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: STZ $0F; REP #$30; LDA $00; AND #$01F8; ASL A; ASL A; ASL A; STA $04; LDA $02; AND #$01F8; LSR A; LSR A; LSR A; ORA $04; SEC; SBC #$0082; TAX; LDY #$0002; LDA $7F2000,X; AND #$00FF; CMP #$0062; BEQ .bombable_floor; AND #$00F0; CMP #$00F0; BEQ .is_door; INX; INX; LDA $7F2000,X; AND #$00FF; CMP #$0062; BEQ .bombable_floor; AND #$00F0; CMP #$00F0; BEQ .is_door; INX; INX; LDA $7F2000,X; AND #$00FF; CMP #$0062; BEQ .bombable_floor; AND #$00F0; CMP #$00F0; BEQ .is_door; TXA; CLC; ADC #$007C; TAX; DEY; BPL .next_check; BMI .exit; JMP BlowOpenBombableFloor; LDA $7F2000,X; AND #$000F; ASL A; TAY; LDA $1980,Y; AND #$00FE; CMP #$0028; BEQ .bombable_door; CMP #$002A; BEQ .bombable_door; CMP #$002E; BNE .exit; STX $068E; LDA $0E; ASL A; TAX; LDA $19A0,Y; AND #$007E; ASL A; ASL A; CLC; ADC $062C; STA $03B6,X; LDA $19A0,Y; AND #$1F80; LSR A; LSR A; LSR A; LSR A; CLC; ADC $062E; STA $03BA,X; SEP #$20; LDX $0E; LDA $19C0,Y; AND #$03; STA $03BE,X; LDA #$1B; STA $012F; LDA #$09; STA $11; SEP #$30; RTL. Transfers to BlowOpenBombableFloor. Returns with RTL.
 ; The source line is |01D1F6| BEQ FindBombableUnderworldThings.
 FindBombableUnderworldThings:
 |01D1FC| STZ.b $0F
@@ -16289,6 +16656,7 @@ FindBombableUnderworldThings:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $A0; CMP #$0065; BNE .not_tt_attic; LDA $0402; ORA #$1000; STA $0402; LDA #$0000; JSL DrawLightenedThievesAtticHole; SEP #$30; LDA #$1B; STA $012F; RTL. Transfers to DrawLightenedThievesAtticHole. Returns with RTL.
 ; The source line is |01D267| JMP.w BlowOpenBombableFloor.
 BlowOpenBombableFloor:
 |01D2C7| LDA.b $A0
@@ -16312,6 +16680,7 @@ BlowOpenBombableFloor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $19A0,Y; STX $08; STY $0460; STY $0694; LDA $19C0,Y; AND #$0003; BNE .not_north_door; JMP DoorStep1_North; CMP #$0001; BNE .not_south_door; JMP DoorStep1_South; CMP #$0002; BNE .not_west_door; JMP DoorStep1_West; JMP DoorStep1_East. Transfers to DoorStep1_North, DoorStep1_South, DoorStep1_West, DoorStep1_East. This window has no RTS or RTL.
 ; The source line is |01D4BA| JSR DrawDoorOpening_Step1.
 DrawDoorOpening_Step1:
 |01D2E6| LDX.w $19A0,Y
@@ -16343,6 +16712,7 @@ DrawDoorOpening_Step1:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $19A0,Y; STX $08; STY $0460; STY $0694; LDA $19C0,Y; AND #$0003; BNE .not_north_door; JMP GetDoorDrawDataIndex_North_clean_door_index; CMP #$0001; BNE .not_south_door; JMP GetDoorDrawDataIndex_South_clean_door_index; CMP #$0002; BNE .not_west_door; JMP GetDoorDrawDataIndex_West_clean_door_index; JMP GetDoorDrawDataIndex_East_clean_door_index. Transfers to GetDoorDrawDataIndex_North_clean_door_index, GetDoorDrawDataIndex_South_clean_door_index, GetDoorDrawDataIndex_West_clean_door_index, GetDoorDrawDataIndex_East_clean_door_index. This window has no RTS or RTL.
 ; The source line is |01D421| JSR DrawShutterDoorSteps.
 DrawShutterDoorSteps:
 |01D30F| LDX.w $19A0,Y
@@ -16374,6 +16744,7 @@ DrawShutterDoorSteps:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $19A0,Y; STX $08; STY $0460; STY $04; STY $0694; LDA $19C0,Y; AND #$0003; BNE .not_north_door; JMP DrawDoorToTilemap_North; CMP #$0001; BNE .not_south_door; JMP DrawDoorToTilemap_South; CMP #$0002; BNE .not_west_door; JMP DrawDoorToTilemap_West; JMP DrawDoorToTilemap_East. Transfers to DrawDoorToTilemap_North, DrawDoorToTilemap_South, DrawDoorToTilemap_West, DrawDoorToTilemap_East. This window has no RTS or RTL.
 ; The source line is |01D032| JSR DrawEyeWatchDoor.
 DrawEyeWatchDoor:
 |01D338| LDX.w $19A0,Y
@@ -16406,6 +16777,7 @@ DrawEyeWatchDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $19A0,Y; STX $08; STY $0460; STY $0694; JMP ClearDoorCurtainsFromTilemap. Transfers to ClearDoorCurtainsFromTilemap. This window has no RTS or RTL.
 ; The source line is |01D1C5| JSR IndexAndClearCurtainDoor.
 IndexAndClearCurtainDoor:
 |01D363| LDX.w $19A0,Y
@@ -16418,6 +16790,7 @@ IndexAndClearCurtainDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $045E; STZ $0C; STZ $0690; LDY $0456; STY $0460; LDX $19A0,Y; DEX; DEX; STX $08; TXA; STA $19A0,Y; JMP ClearExplodingWallFromTilemap. Transfers to ClearExplodingWallFromTilemap. This window has no RTS or RTL.
 ; The source line is |01D6CF| JSR IndexAndClearExplodingWall.
 IndexAndClearExplodingWall:
 |01D371| STZ.w $045E
@@ -16439,6 +16812,7 @@ IndexAndClearExplodingWall:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; STZ $0C; INC $0690; LDA $0690; LDY $0468; BNE .shutters_down; INY; INY; CMP #$0004; BEQ .advance_animation; INY; INY; CMP #$0008; BEQ .advance_animation; JMP .finalize_timer; LDY #$0002; CMP #$0004; BEQ .advance_animation; DEY; DEY; CMP #$0008; BNE .dont_advance_animation; STY $0692; LDY #$0000; STY $068E; LDA $1980,Y; AND #$00FE; CMP #$0044; BEQ .is_shutter; CMP #$0018; BNE .skip_this_door; LDA $0468; BNE .closing; LDA $068C; AND BitMasks,Y; BNE .skip_this_door; LDA $0690; CMP #$0008; BNE .skip_sfx; PHY; SEP #$30; LDA #$15; STA $012F; REP #$30; PLY; LDA $068C; ORA BitMasks,Y; BRA .flag_door; LDA $068C; AND BitMasks,Y; BEQ .skip_this_door; LDA $0690; CMP #$0008; BNE .skip_sfx; PHY; SEP #$30; LDA #$16; STA $012F; REP #$30; PLY; LDA $068C; AND BitMasksInverted,Y; STA $068C; JSR DrawShutterDoorSteps; JSR PrepNextTilemapUpdateDMA; LDA $0690; CMP #$0008; BNE .skip_this_door; LDY $068E; JSR LoadSingleDoorTileType_from_parameter; LDY $068E; INY; INY; CPY #$0018; BEQ .done; JMP .next_door; LDY $0C; BEQ .no_stripes; LDA #$FFFF; STA $1100,Y; SEP #$30; LDA #$01; STA $18; STA $0710; SEP #$20; LDA $0690; CMP #$10; BNE .exit; SEP #$20; STZ $11; STZ $18; SEP #$30; RTL. Transfers to DrawShutterDoorSteps, PrepNextTilemapUpdateDMA, LoadSingleDoorTileType_from_parameter. Returns with RTL.
 ; The source line is |0288A2| JSL OperateShutterDoors.
 ; The source line is |028B11| JSL OperateShutterDoors.
 OperateShutterDoors:
@@ -16610,6 +16984,7 @@ OperateShutterDoors:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDA #$0010; STA $0690; LDY #$0004; BRA .continue. This window has no RTS or RTL.
 ; The source line is |028F11| JSL OpenCrackedDoor.
 OpenCrackedDoor:
 |01D467| REP #$30
@@ -16622,6 +16997,7 @@ OpenCrackedDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDY #$0002; INC $0690; LDA $0690; CMP #$0004; BEQ .draw_part_1; INY; INY; CMP #$000C; BNE .no_drawing; LDX $068E; LDA $7F2000,X; AND #$0007; ASL A; TAX; LDA $068C; ORA BitMasks,X; STA $068C; LDA $0400; ORA BitMasks,X; STA $0400; STY $0692; STZ $0C; LDX $068E; LDA $7F2000,X; AND #$000F; ASL A; TAY; JSR DrawDoorOpening_Step1; JSR PrepNextTilemapUpdateDMA; LDY $0C; LDA #$FFFF; STA $1100,Y; SEP #$30; LDA #$15; STA $012F; LDA #$01; STA $18; REP #$30; LDA $0690; CMP #$0010; BNE .exit; JSR LoadSingleDoorTileType_from_wram_index; LDX $068E; LDA $7F2000,X; AND #$00FF; CMP #$00F0; BCC .reset_submodule; AND #$000F; ASL A; TAY; LDA $1980,Y; AND #$00FF; CMP #$0020; BCC .reset_submodule; CMP #$0028; BCS .reset_submodule; JSR DrawOpenKeyStairs; SEP #$20; STZ $11; SEP #$30; RTL. Transfers to DrawDoorOpening_Step1, PrepNextTilemapUpdateDMA, LoadSingleDoorTileType_from_wram_index, DrawOpenKeyStairs. Returns with RTL.
 ; The source line is |028B0C| JSL UnlockKeyDoor.
 #UnlockKeyDoor:
 |01D474| REP #$30
@@ -16732,6 +17108,7 @@ OpenCrackedDoor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $068E; LDA $7F2000,X; AND #$000F; ASL A; TAY. This window has no RTS or RTL.
 ; The source line is |01D4DD| JSR LoadSingleDoorTileType_from_wram_index.
 LoadSingleDoorTileType_from_wram_index:
 |01D50E| LDX.w $068E
@@ -16743,6 +17120,7 @@ LoadSingleDoorTileType_from_wram_index:
 
 ;===================================================================================================
 
+; Code. The body is JSR LoadSingleDoorAttribute. This window does not return.
 ; The source line is |01D03B| JSR LoadSingleDoorTileType_from_parameter.
 ; The source line is |01D1CB| JSR LoadSingleDoorTileType_from_parameter.
 ; The source line is |01D432| JSR LoadSingleDoorTileType_from_parameter.
@@ -16751,6 +17129,7 @@ LoadSingleDoorTileType_from_parameter:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $044E; BEQ .done_layer_toggles; LDY #$0000; LDX $06C0,Y; LDA $7F2000,X; AND #$00F0; CMP #$0080; BNE .skip_layer_toggle; LDA $7F2000,X; ORA #$1010; STA $7F2000,X; STA $7F2040,X; INY; INY; CPY $044E; BNE .next_layer_toggle; BRA .done_layer_toggles; LDA $7F3000,X; ORA #$1010; STA $7F3000,X; STA $7F3040,X; INY; INY; CPY $044E; BNE .next_layer_toggle; LDX $0450; BEQ .exit; LDY #$0000; LDX $06D0,Y; LDA $7F2000,X; AND #$00F0; CMP #$0080; BNE .skip_dungeon_toggle; LDA $7F2000,X; ORA #$2020; STA $7F2000,X; STA $7F2040,X; INY; INY; CPY $0450; BNE .next_dungeon_toggle; BRA .exit; LDA $7F3000,X; ORA #$2020; STA $7F3000,X; STA $7F3040,X; INY; INY; CPY $0450; BNE .next_dungeon_toggle; RTS. Returns with RTS.
 ; The source line is |01BE2B| JSR LoadSingleDoorTileType.
 LoadSingleDoorTileType:
 |01D51D| LDX.w $044E
@@ -16835,6 +17214,7 @@ LoadSingleDoorTileType:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$3030; STA $00; LDY #$0000; LDX $0438; BEQ .skip_a; LDA $00; CLC; ADC #$0101; STA $00; INY; INY; CPY $0438; BNE .next_a; CPY $047E; BEQ .skip_b; LDX $06B0,Y; LDA #$5E5E; STA $7F2001,X; LDA $00; STA $7F2041,X; CLC; ADC #$0101; STA $00; LDA #$0000; STA $7F2081,X; STA $7F20C1,X; INY; INY; CPY $047E; BNE .next_b; CPY $0482; BEQ .skip_c; LDX $06B0,Y; LDA #$5F5F; STA $7F2001,X; LDA $00; STA $7F2041,X; CLC; ADC #$0101; STA $00; LDA #$0000; STA $7F2081,X; STA $7F20C1,X; INY; INY; CPY $0482; BNE .next_c; CPY $04A2; BEQ .skip_d; LDA $00; CLC; ADC #$0101; STA $00; INY; INY; CPY $04A2; BNE .next_d; CPY $04A4; BEQ .skip_e; LDA $00; CLC; ADC #$0101; STA $00; INY; INY; CPY $04A4; BNE .next_e; LDA $00; AND #$0707; ORA #$3434; STA $00; CPY $043A; BEQ .skip_f; LDA $00; CLC; ADC #$0101; STA $00; INY; INY; CPY $043A; BNE .next_f; CPY $0480; BEQ .skip_g; LDX $06B0,Y; LDA #$5E5E; STA $7F2001,X; LDA $00; STA $7F2041,X; CLC; ADC #$0101; STA $00; LDA #$0000; STA $7F2081,X; STA $7F20C1,X; INY; INY; CPY $0480; BNE .next_g; CPY $0484; BEQ .exit; LDX $06B0,Y; LDA #$5F5F; STA $7F2001,X; LDA $00; STA $7F2041,X; CLC; ADC #$0101; STA $00; LDA #$0000; STA $7F2081,X; STA $7F20C1,X; INY; INY; CPY $0484; BNE .next_h; RTS. Returns with RTS.
 ; The source line is |01D504| JSR DrawOpenKeyStairs.
 DrawOpenKeyStairs:
 |01D5A8| LDA.w #$3030 ; TILETYPE 30
@@ -17029,6 +17409,7 @@ DrawOpenKeyStairs:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$06; STA $02E4; STA $0FC1; CMP $7F0000; BNE .exit; REP #$30; JSR IndexAndClearExplodingWall; JSR ClearAndStripeExplodingWall; LDA #$FFFF; STA $1100,Y; STA $0710; INC $0454; INC $0454; LDA $0454; CMP #$0015; BNE .trigger_transfer; LDY $0456; LDA $068C; ORA BitMasks,Y; STA $068C; LDA $0400; ORA BitMasks,Y; STA $0400; LDX #$0001; LDA $19C0,Y; LDY #$0100; AND #$0002; BEQ .not_horizontal_door; LDY #$0001; DEX; TYA; ORA $0452; STA $0452; LDA $A6,X; ORA #$0002; STA $A6,X; LDA $A6; STA $7EC19C; LDY $0456; JSR LoadBlastWallAttribute; STZ $0454; STZ $0456; SEP #$30; JSL FullyUpdateRoomFlags; STZ $02E4; STZ $0FC1; SEP #$30; LDA #$03; STA $18; RTL. Transfers to IndexAndClearExplodingWall, ClearAndStripeExplodingWall, LoadBlastWallAttribute, FullyUpdateRoomFlags. Returns with RTL.
 ; The source line is |0286D8| JSL ClearAwayExplodingWall.
 ClearAwayExplodingWall:
 |01D6BF| LDA.b #$06
@@ -17216,6 +17597,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA $0500,Y; BEQ .to_next; CMP #$0001; BNE .no_hole; JSR RoomDraw_16x16Single; LDX $0474; LDA $0540,Y; CLC; ADC .offset,X; STA $0540,Y; BRA .advance_block_ai; CMP #$0002; BNE .skip_interaction; SEP #$30; JSL PushBlock_Slide; REP #$30; LDY $042C; LDA $0500,Y; CMP #$0003; BNE .to_next; JSR PushBlock_CheckForPit; BRA .advance_block_ai; CMP #$0004; BNE .to_next; SEP #$30; JSL PushBlock_HandleFalling; BRA .to_next; LDX $042C; INC $0500,X; INC $042C; INC $042C. Transfers to RoomDraw_16x16Single, PushBlock_Slide, PushBlock_CheckForPit, PushBlock_HandleFalling. This window has no RTS or RTL.
 ; The source line is |01D821| BNE PushBlock_Main.
 PushBlock_Main:
 |01D7C6| LDA.w $0500,Y
@@ -17282,6 +17664,7 @@ PushBlock_Main:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDY $042C; CPY $0478; BNE PushBlock_Main; SEP #$30; RTL. Returns with RTL.
 ; The source line is |00F815| JSL PushBlock_Handler.
 ; The source line is |0286B4| JSL PushBlock_Handler.
 PushBlock_Handler:
@@ -17297,6 +17680,7 @@ PushBlock_Handler:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $1000; LDA $0560,Y; STA $1006,X; LDA $0580,Y; STA $100C,X; LDA $05A0,Y; STA $1012,X; LDA $05C0,Y; STA $1018,X; LDA $0540,Y; AND #$3FFF; TAX; LDA $0560,Y; STA $7E2000,X; LDA $0580,Y; STA $7E2080,X; LDA $05A0,Y; STA $7E2002,X; LDA $05C0,Y; STA $7E2082,X; AND #$03FF; TAX; LDA $7EFE00,X; AND #$00FF; STA $00; STA $01; LDA $0540,Y; AND #$3FFF; LSR A; TAX; LDA $00. This window has no RTS or RTL.
 ; The source line is |01D7D0| JSR RoomDraw_16x16Single.
 ; The source line is |01DA4C| JSR RoomDraw_16x16Single.
 ; The source line is |01DA7C| JSR RoomDraw_16x16Single.
@@ -17353,6 +17737,7 @@ RoomDraw_16x16Single:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $7F2000,X; STA $7F2040,X; LDX $1000; LDA #$0000; JSR RoomDraw_16x16SingleTileStripe; STA $1002,X; LDA #$0080; JSR RoomDraw_16x16SingleTileStripe; STA $1008,X; LDA #$0002; JSR RoomDraw_16x16SingleTileStripe; STA $100E,X; LDA #$0082; JSR RoomDraw_16x16SingleTileStripe; STA $1014,X; LDA #$0100; STA $1004,X; STA $100A,X; STA $1010,X; STA $1016,X; LDA #$FFFF; STA $101A,X; TXA; CLC; ADC #$0018; STA $1000; SEP #$20; LDA #$01; STA $14; REP #$30; RTS. Transfers to RoomDraw_16x16SingleTileStripe. Returns with RTS.
 ; The source line is |01D967| JMP.w RoomDraw_16x16Single_stripe_inited.
 RoomDraw_16x16Single_stripe_inited:
 |01D87D| STA.l $7F2000,X
@@ -17405,6 +17790,7 @@ RoomDraw_16x16Single_stripe_inited:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0540,Y; AND #$4000; BNE .upper_layer; LDA $0641; EOR #$0001; STA $0641; LDA $0540,Y; AND #$3FFF; LSR A; TAX; LDA $7F2000,X; AND #$00FF; CMP #$0020; BEQ .play_sfx_and_done; PHA; PHY; PHX; LDX $1000; LDA #$0922; STA $1006,X; INC A; STA $1012,X; LDA #$0932; STA $100C,X; INC A; STA $1018,X; LDA $0540,Y; AND #$3FFF; TAX; LDA #$0922; STA $7E2000,X; INC A; STA $7E2002,X; LDA #$0932; STA $7E2080,X; INC A; STA $7E2082,X; SEP #$20; STY $72; LDX #$0001; LDA $05FC,X; DEC A; ASL A; CMP $72; BEQ .this_block; LDX #$0000; STZ $05FC,X; REP #$20; PLX; PLY; PLA; CMP #$0023; BNE .go_negative; LDA $0468; EOR #$0001; STA $0466; LDA #$0004; BRA .proceed; LDA #$FFFF; STA $0500,Y; LDA #$2727; JMP RoomDraw_16x16Single_stripe_inited; SEP #$20; LDA #$20; STA $012E; REP #$20; LDY $042C; LDX $0520,Y; LDA $7EC000; AND #$00FF; STA $7EF940,X; LDA $0540,Y; STA $7EF942,X; RTS. Transfers to RoomDraw_16x16Single_stripe_inited. Returns with RTS.
 ; The source line is |01D7FB| JSR PushBlock_CheckForPit.
 PushBlock_CheckForPit:
 |01D8D2| LDA.w $0540,Y
@@ -17535,6 +17921,7 @@ PushBlock_CheckForPit:
 
 ;===================================================================================================
 
+; Code. Adds A to the masked $0540,Y tilemap offset and packs the result into a VRAM address returned in A, then RTS. The same window holds pool HandleUnderworldLiftables TestAndIDLiftableObject tables: .offset_y, .offset_x, .unused, and .category, with trailing comments up, down, left, right, hammer pegs, and pots.
 ; The source line is |01D88B| JSR RoomDraw_16x16SingleTileStripe.
 ; The source line is |01D894| JSR RoomDraw_16x16SingleTileStripe.
 ; The source line is |01D89D| JSR RoomDraw_16x16SingleTileStripe.
@@ -17609,6 +17996,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: REP #$30; LDA $2F; AND #$00FF; TAX; LDA $20; CLC; ADC .offset_y,X; STA $00; STA $C8; AND #$01F8; ASL A; ASL A; ASL A; STA $06; LDA $22; CLC; ADC .offset_x,X; STA $02; STA $CA; AND #$01F8; LSR A; LSR A; LSR A; TSB $06; LDA $EE; AND #$00FF; BEQ .upper_layer; LDA $06; ORA #$1000; STA $06; LDX $06; LDA $7F2000,X; AND #$000F; ASL A; TAY; LDA $0500,Y; AND #$F0F0; CMP #$1010; BNE .check_if_hole; LDA $0500,Y; PHA; STY $042C; LDA $0540,Y; JSR RevealPotItem; LDY $042C; JSR RoomDraw_16x16Single; PLA; AND #$000F; ASL A; TAX; LDA .category,X; STA $06; BRA .finish_up; CMP #$2020; BNE FAIL_01DAB4; LDA $0500,Y; AND #$000F; ASL A; STA $00; TYA; SEC; SBC $00. Transfers to RevealPotItem, RoomDraw_16x16Single. This window has no RTS or RTL.
 ; The source line is |07B134| JSL HandleUnderworldLiftables.
 ; The source line is |07B22D| JSL HandleUnderworldLiftables.
 HandleUnderworldLiftables:
@@ -17703,6 +18091,7 @@ HandleUnderworldLiftables:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $042C; PHA; TAY; PHY; LDA $0540,Y; JSR RevealPotItem; PLY; JSR RoomDraw_16x16Single; INC $042C; INC $042C; LDY $042C; JSR RoomDraw_16x16Single; INC $042C; INC $042C; LDY $042C; JSR RoomDraw_16x16Single; INC $042C; INC $042C; LDY $042C; JSR RoomDraw_16x16Single; LDA #$5555; STA $06; PLA; STA $042C; JSR GetFullCoordinatesForObject; LDA $06; SEP #$30; RTL. Transfers to RevealPotItem, RoomDraw_16x16Single, GetFullCoordinatesForObject. Returns with RTL.
 ; The source line is |01D2DA| JSL DrawLightenedThievesAtticHole.
 #DrawLightenedThievesAtticHole:
 |01DA6F| STA.w $042C
@@ -18226,12 +18615,14 @@ RoomData_PotItems_Pointers:
 RoomData_PotItems_Room0000:
 RoomData_PotItems_Room0001:
 RoomData_PotItems_Room0002:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DB67| dw RoomData_PotItems_Room0000, |01DB69| dw RoomData_PotItems_Room0001, |01DB6B| dw RoomData_PotItems_Room0002, and |01DB6D| dw RoomData_PotItems_Room0003.
 RoomData_PotItems_Room0003:
 |01DDE7| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Bomb. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB6F| dw RoomData_PotItems_Room0004.
 RoomData_PotItems_Room0004:
 |01DDE9| dw $13CC : db $0A ; Bomb         xyz:{ 0x130, 0x130, U }
@@ -18242,12 +18633,14 @@ RoomData_PotItems_Room0004:
 RoomData_PotItems_Room0005:
 RoomData_PotItems_Room0006:
 RoomData_PotItems_Room0007:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DB71| dw RoomData_PotItems_Room0005, |01DB73| dw RoomData_PotItems_Room0006, |01DB75| dw RoomData_PotItems_Room0007, and |01DB77| dw RoomData_PotItems_Room0008.
 RoomData_PotItems_Room0008:
 |01DDEF| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Green rupee, Heart, Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB79| dw RoomData_PotItems_Room0009.
 RoomData_PotItems_Room0009:
 |01DDF1| dw $040C : db $01 ; Green rupee  xyz:{ 0x030, 0x040, U }
@@ -18257,6 +18650,7 @@ RoomData_PotItems_Room0009:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Heart, Switch, Bomb, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB7B| dw RoomData_PotItems_Room000A.
 RoomData_PotItems_Room000A:
 |01DDFC| dw $0860 : db $0B ; Heart        xyz:{ 0x180, 0x080, U }
@@ -18268,6 +18662,7 @@ RoomData_PotItems_Room000A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Bomb. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB7D| dw RoomData_PotItems_Room000B.
 RoomData_PotItems_Room000B:
 |01DE0D| dw $03CA : db $0A ; Bomb         xyz:{ 0x128, 0x030, U }
@@ -18279,12 +18674,14 @@ RoomData_PotItems_Room000C:
 RoomData_PotItems_Room000D:
 RoomData_PotItems_Room000E:
 RoomData_PotItems_Room000F:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DB7F| dw RoomData_PotItems_Room000C, |01DB81| dw RoomData_PotItems_Room000D, |01DB83| dw RoomData_PotItems_Room000E, |01DB85| dw RoomData_PotItems_Room000F, and |01DB87| dw RoomData_PotItems_Room0010.
 RoomData_PotItems_Room0010:
 |01DE13| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB89| dw RoomData_PotItems_Room0011.
 RoomData_PotItems_Room0011:
 |01DE15| dw $0F90 : db $0B ; Heart        xyz:{ 0x040, 0x0F0, U }
@@ -18296,12 +18693,14 @@ RoomData_PotItems_Room0011:
 
 RoomData_PotItems_Room0012:
 RoomData_PotItems_Room0013:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DB8B| dw RoomData_PotItems_Room0012, |01DB8D| dw RoomData_PotItems_Room0013, and |01DB8F| dw RoomData_PotItems_Room0014.
 RoomData_PotItems_Room0014:
 |01DE21| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 9 records of one word followed by one byte. Trailing comments name Bomb, Small magic, Heart, 5 arrows, Green rupee, Blue rupee, Full magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB91| dw RoomData_PotItems_Room0015.
 RoomData_PotItems_Room0015:
 |01DE23| dw $0460 : db $0A ; Bomb         xyz:{ 0x180, 0x040, U }
@@ -18317,6 +18716,7 @@ RoomData_PotItems_Room0015:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 9 records of one word followed by one byte. Trailing comments name Heart, Small magic, 5 arrows, Bomb, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB93| dw RoomData_PotItems_Room0016.
 RoomData_PotItems_Room0016:
 |01DE40| dw $03BC : db $0B ; Heart        xyz:{ 0x0F0, 0x030, U }
@@ -18332,6 +18732,7 @@ RoomData_PotItems_Room0016:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 12 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB95| dw RoomData_PotItems_Room0017.
 RoomData_PotItems_Room0017:
 |01DE5D| dw $0D64 : db $0B ; Heart        xyz:{ 0x190, 0x0D0, U }
@@ -18350,12 +18751,14 @@ RoomData_PotItems_Room0017:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0018:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DB97| dw RoomData_PotItems_Room0018 and |01DB99| dw RoomData_PotItems_Room0019.
 RoomData_PotItems_Room0019:
 |01DE81| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Bomb. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB9B| dw RoomData_PotItems_Room001A.
 RoomData_PotItems_Room001A:
 |01DE83| dw $051C : db $0A ; Bomb         xyz:{ 0x070, 0x050, U }
@@ -18366,6 +18769,7 @@ RoomData_PotItems_Room001A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DB9D| dw RoomData_PotItems_Room001B.
 RoomData_PotItems_Room001B:
 |01DE91| dw $1714 : db $09 ; 5 arrows     xyz:{ 0x050, 0x170, U }
@@ -18374,12 +18778,14 @@ RoomData_PotItems_Room001B:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room001C:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DB9F| dw RoomData_PotItems_Room001C and |01DBA1| dw RoomData_PotItems_Room001D.
 RoomData_PotItems_Room001D:
 |01DE97| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Bomb. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBA3| dw RoomData_PotItems_Room001E.
 RoomData_PotItems_Room001E:
 |01DE99| dw $0954 : db $0A ; Bomb         xyz:{ 0x150, 0x090, U }
@@ -18387,18 +18793,21 @@ RoomData_PotItems_Room001E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Switch. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBA5| dw RoomData_PotItems_Room001F.
 RoomData_PotItems_Room001F:
 |01DE9E| dw $191C : db $88 ; Switch       xyz:{ 0x070, 0x190, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBA7| dw RoomData_PotItems_Room0020.
 RoomData_PotItems_Room0020:
 |01DEA1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Small magic, Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBA9| dw RoomData_PotItems_Room0021.
 RoomData_PotItems_Room0021:
 |01DEA3| dw $18A8 : db $0C ; Small magic  xyz:{ 0x0A0, 0x180, U }
@@ -18407,12 +18816,14 @@ RoomData_PotItems_Room0021:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBAB| dw RoomData_PotItems_Room0022.
 RoomData_PotItems_Room0022:
 |01DEAC| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Green rupee, Heart, Bomb. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBAD| dw RoomData_PotItems_Room0023.
 RoomData_PotItems_Room0023:
 |01DEAE| dw $1A56 : db $01 ; Green rupee  xyz:{ 0x158, 0x1A0, U }
@@ -18424,6 +18835,7 @@ RoomData_PotItems_Room0023:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Blue rupee, Heart, Small magic, Green rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBAF| dw RoomData_PotItems_Room0024.
 RoomData_PotItems_Room0024:
 |01DEBF| dw $040C : db $07 ; Blue rupee   xyz:{ 0x030, 0x040, U }
@@ -18433,12 +18845,14 @@ RoomData_PotItems_Room0024:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBB1| dw RoomData_PotItems_Room0025.
 RoomData_PotItems_Room0025:
 |01DECB| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Bomb, Small magic, Switch, Blue rupee, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBB3| dw RoomData_PotItems_Room0026.
 RoomData_PotItems_Room0026:
 |01DECD| dw $041C : db $0A ; Bomb         xyz:{ 0x070, 0x040, U }
@@ -18450,6 +18864,7 @@ RoomData_PotItems_Room0026:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name Bomb, Heart, Green rupee, Blue rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBB5| dw RoomData_PotItems_Room0027.
 RoomData_PotItems_Room0027:
 |01DEDE| dw $14A6 : db $0A ; Bomb         xyz:{ 0x098, 0x140, U }
@@ -18462,12 +18877,14 @@ RoomData_PotItems_Room0027:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0028:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DBB7| dw RoomData_PotItems_Room0028 and |01DBB9| dw RoomData_PotItems_Room0029.
 RoomData_PotItems_Room0029:
 |01DEF0| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Green rupee, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBBB| dw RoomData_PotItems_Room002A.
 RoomData_PotItems_Room002A:
 |01DEF2| dw $0C50 : db $01 ; Green rupee  xyz:{ 0x140, 0x0C0, U }
@@ -18476,6 +18893,7 @@ RoomData_PotItems_Room002A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 10 records of one word followed by one byte. Trailing comments name Heart, Switch, Bomb, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBBD| dw RoomData_PotItems_Room002B.
 RoomData_PotItems_Room002B:
 |01DEFA| dw $0510 : db $0B ; Heart        xyz:{ 0x040, 0x050, U }
@@ -18492,6 +18910,7 @@ RoomData_PotItems_Room002B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBBF| dw RoomData_PotItems_Room002C.
 RoomData_PotItems_Room002C:
 |01DF1A| dw $186C : db $0B ; Heart        xyz:{ 0x1B0, 0x180, U }
@@ -18500,12 +18919,14 @@ RoomData_PotItems_Room002C:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room002D:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DBC1| dw RoomData_PotItems_Room002D and |01DBC3| dw RoomData_PotItems_Room002E.
 RoomData_PotItems_Room002E:
 |01DF20| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Heart, Blue rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBC5| dw RoomData_PotItems_Room002F.
 RoomData_PotItems_Room002F:
 |01DF22| dw $071C : db $0B ; Heart        xyz:{ 0x070, 0x070, U }
@@ -18519,12 +18940,14 @@ RoomData_PotItems_Room002F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBC7| dw RoomData_PotItems_Room0030.
 RoomData_PotItems_Room0030:
 |01DF3A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Bomb. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBC9| dw RoomData_PotItems_Room0031.
 RoomData_PotItems_Room0031:
 |01DF3C| dw $1C5C : db $0A ; Bomb         xyz:{ 0x170, 0x1C0, U }
@@ -18532,18 +18955,21 @@ RoomData_PotItems_Room0031:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBCB| dw RoomData_PotItems_Room0032.
 RoomData_PotItems_Room0032:
 |01DF41| dw $0D1C : db $0C ; Small magic  xyz:{ 0x070, 0x0D0, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBCD| dw RoomData_PotItems_Room0033.
 RoomData_PotItems_Room0033:
 |01DF44| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Blue rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBCF| dw RoomData_PotItems_Room0034.
 RoomData_PotItems_Room0034:
 |01DF46| dw $084E : db $07 ; Blue rupee   xyz:{ 0x138, 0x080, U }
@@ -18552,6 +18978,7 @@ RoomData_PotItems_Room0034:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 9 records of one word followed by one byte. Trailing comments name Small key, Blue rupee, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBD1| dw RoomData_PotItems_Room0035.
 RoomData_PotItems_Room0035:
 |01DF4E| dw $063C : db $08 ; Small key    xyz:{ 0x0F0, 0x060, U }
@@ -18567,6 +18994,7 @@ RoomData_PotItems_Room0035:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Bomb, Blue rupee, Heart, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBD3| dw RoomData_PotItems_Room0036.
 RoomData_PotItems_Room0036:
 |01DF6B| dw $046C : db $0A ; Bomb         xyz:{ 0x1B0, 0x040, U }
@@ -18577,6 +19005,7 @@ RoomData_PotItems_Room0036:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBD5| dw RoomData_PotItems_Room0037.
 RoomData_PotItems_Room0037:
 |01DF79| dw $063C : db $08 ; Small key    xyz:{ 0x0F0, 0x060, U }
@@ -18584,6 +19013,7 @@ RoomData_PotItems_Room0037:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Bomb, Blue rupee, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBD7| dw RoomData_PotItems_Room0038.
 RoomData_PotItems_Room0038:
 |01DF7E| dw $0CA4 : db $0A ; Bomb         xyz:{ 0x090, 0x0C0, U }
@@ -18594,6 +19024,7 @@ RoomData_PotItems_Room0038:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, Small magic, 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBD9| dw RoomData_PotItems_Room0039.
 RoomData_PotItems_Room0039:
 |01DF8C| dw $140C : db $0B ; Heart        xyz:{ 0x030, 0x140, U }
@@ -18604,12 +19035,14 @@ RoomData_PotItems_Room0039:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room003A:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DBDB| dw RoomData_PotItems_Room003A and |01DBDD| dw RoomData_PotItems_Room003B.
 RoomData_PotItems_Room003B:
 |01DF98| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Small magic, Blue rupee, Green rupee, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBDF| dw RoomData_PotItems_Room003C.
 RoomData_PotItems_Room003C:
 |01DF9A| dw $0818 : db $0C ; Small magic  xyz:{ 0x060, 0x080, U }
@@ -18623,6 +19056,7 @@ RoomData_PotItems_Room003C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Bomb, Heart, 5 arrows, Blue rupee, Full magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBE1| dw RoomData_PotItems_Room003D.
 RoomData_PotItems_Room003D:
 |01DFB1| dw $0C4C : db $0A ; Bomb         xyz:{ 0x130, 0x0C0, U }
@@ -18636,6 +19070,7 @@ RoomData_PotItems_Room003D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Bomb, Small magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBE3| dw RoomData_PotItems_Room003E.
 RoomData_PotItems_Room003E:
 |01DFC8| dw $0660 : db $0A ; Bomb         xyz:{ 0x180, 0x060, U }
@@ -18646,6 +19081,7 @@ RoomData_PotItems_Room003E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Green rupee, Bomb, Switch, Heart, Small key. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBE5| dw RoomData_PotItems_Room003F.
 RoomData_PotItems_Room003F:
 |01DFD6| dw $190C : db $01 ; Green rupee  xyz:{ 0x030, 0x190, U }
@@ -18658,12 +19094,14 @@ RoomData_PotItems_Room003F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBE7| dw RoomData_PotItems_Room0040.
 RoomData_PotItems_Room0040:
 |01DFEB| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, Green rupee, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBE9| dw RoomData_PotItems_Room0041.
 RoomData_PotItems_Room0041:
 |01DFED| dw $0A64 : db $0B ; Heart        xyz:{ 0x190, 0x0A0, U }
@@ -18673,12 +19111,14 @@ RoomData_PotItems_Room0041:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBEB| dw RoomData_PotItems_Room0042.
 RoomData_PotItems_Room0042:
 |01DFF9| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name 5 arrows, Small magic, Heart, Small key. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBED| dw RoomData_PotItems_Room0043.
 RoomData_PotItems_Room0043:
 |01DFFB| dw $0442 : db $09 ; 5 arrows     xyz:{ 0x108, 0x040, U }
@@ -18689,12 +19129,14 @@ RoomData_PotItems_Room0043:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBEF| dw RoomData_PotItems_Room0044.
 RoomData_PotItems_Room0044:
 |01E00A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name 5 arrows, Heart, Small magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBF1| dw RoomData_PotItems_Room0045.
 RoomData_PotItems_Room0045:
 |01E00C| dw $040C : db $09 ; 5 arrows     xyz:{ 0x030, 0x040, U }
@@ -18706,6 +19148,7 @@ RoomData_PotItems_Room0045:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBF3| dw RoomData_PotItems_Room0046.
 RoomData_PotItems_Room0046:
 |01E01D| dw $0560 : db $0B ; Heart        xyz:{ 0x180, 0x050, U }
@@ -18714,12 +19157,14 @@ RoomData_PotItems_Room0046:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0047:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DBF5| dw RoomData_PotItems_Room0047 and |01DBF7| dw RoomData_PotItems_Room0048.
 RoomData_PotItems_Room0048:
 |01E023| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name Small magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBF9| dw RoomData_PotItems_Room0049.
 RoomData_PotItems_Room0049:
 |01E025| dw $0F68 : db $0C ; Small magic  xyz:{ 0x1A0, 0x0F0, U }
@@ -18732,6 +19177,7 @@ RoomData_PotItems_Room0049:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 10 records of one word followed by one byte. Trailing comments name Switch, Bomb, Heart, Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBFB| dw RoomData_PotItems_Room004A.
 RoomData_PotItems_Room004A:
 |01E039| dw $050E : db $88 ; Switch       xyz:{ 0x038, 0x050, U }
@@ -18748,6 +19194,7 @@ RoomData_PotItems_Room004A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name 5 arrows, Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DBFD| dw RoomData_PotItems_Room004B.
 RoomData_PotItems_Room004B:
 |01E059| dw $0614 : db $09 ; 5 arrows     xyz:{ 0x050, 0x060, U }
@@ -18756,12 +19203,14 @@ RoomData_PotItems_Room004B:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room004C:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DBFF| dw RoomData_PotItems_Room004C and |01DC01| dw RoomData_PotItems_Room004D.
 RoomData_PotItems_Room004D:
 |01E05F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Switch, Heart, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC03| dw RoomData_PotItems_Room004E.
 RoomData_PotItems_Room004E:
 |01E061| dw $0B8C : db $88 ; Switch       xyz:{ 0x030, 0x0B0, U }
@@ -18770,23 +19219,27 @@ RoomData_PotItems_Room004E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC05| dw RoomData_PotItems_Room004F.
 RoomData_PotItems_Room004F:
 |01E06A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC07| dw RoomData_PotItems_Room0050.
 RoomData_PotItems_Room0050:
 |01E06C| dw $2660 : db $0B ; Heart        xyz:{ 0x180, 0x060, L }
 |01E06F| dw $2664 : db $0B ; Heart        xyz:{ 0x190, 0x060, L }
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC09| dw RoomData_PotItems_Room0051.
 RoomData_PotItems_Room0051:
 |01E072| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC0B| dw RoomData_PotItems_Room0052.
 RoomData_PotItems_Room0052:
 |01E074| dw $038A : db $0B ; Heart        xyz:{ 0x028, 0x030, U }
@@ -18795,6 +19248,7 @@ RoomData_PotItems_Room0052:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, Small magic, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC0D| dw RoomData_PotItems_Room0053.
 RoomData_PotItems_Room0053:
 |01E07C| dw $0B5C : db $0B ; Heart        xyz:{ 0x170, 0x0B0, U }
@@ -18805,6 +19259,7 @@ RoomData_PotItems_Room0053:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Blue rupee, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC0F| dw RoomData_PotItems_Room0054.
 RoomData_PotItems_Room0054:
 |01E08A| dw $19BA : db $07 ; Blue rupee   xyz:{ 0x0E8, 0x190, U }
@@ -18815,6 +19270,7 @@ RoomData_PotItems_Room0054:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Small magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC11| dw RoomData_PotItems_Room0055.
 RoomData_PotItems_Room0055:
 |01E098| dw $18E6 : db $0C ; Small magic  xyz:{ 0x198, 0x180, U }
@@ -18823,6 +19279,7 @@ RoomData_PotItems_Room0055:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 11 records of one word followed by one byte. Trailing comments name Small magic, Heart, Blue rupee, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC13| dw RoomData_PotItems_Room0056.
 RoomData_PotItems_Room0056:
 |01E0A0| dw $0614 : db $0C ; Small magic  xyz:{ 0x050, 0x060, U }
@@ -18840,6 +19297,7 @@ RoomData_PotItems_Room0056:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Full magic, Small magic, Bomb, Blue rupee, Heart, Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC15| dw RoomData_PotItems_Room0057.
 RoomData_PotItems_Room0057:
 |01E0C3| dw $075C : db $0D ; Full magic   xyz:{ 0x170, 0x070, U }
@@ -18854,6 +19312,7 @@ RoomData_PotItems_Room0057:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Bomb, Small magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC17| dw RoomData_PotItems_Room0058.
 RoomData_PotItems_Room0058:
 |01E0DD| dw $0560 : db $0A ; Bomb         xyz:{ 0x180, 0x050, U }
@@ -18868,18 +19327,21 @@ RoomData_PotItems_Room0058:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC19| dw RoomData_PotItems_Room0059.
 RoomData_PotItems_Room0059:
 |01E0F7| dw $2B1A : db $0B ; Heart        xyz:{ 0x068, 0x0B0, L }
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC1B| dw RoomData_PotItems_Room005A.
 RoomData_PotItems_Room005A:
 |01E0FA| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC1D| dw RoomData_PotItems_Room005B.
 RoomData_PotItems_Room005B:
 |01E0FC| dw $25DE : db $88 ; Switch       xyz:{ 0x178, 0x050, L }
@@ -18887,6 +19349,7 @@ RoomData_PotItems_Room005B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Bomb, Full magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC1F| dw RoomData_PotItems_Room005C.
 RoomData_PotItems_Room005C:
 |01E101| dw $165E : db $0A ; Bomb         xyz:{ 0x178, 0x160, U }
@@ -18895,6 +19358,7 @@ RoomData_PotItems_Room005C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Bomb, Blue rupee, Green rupee, 5 arrows, Small magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC21| dw RoomData_PotItems_Room005D.
 RoomData_PotItems_Room005D:
 |01E109| dw $0510 : db $0A ; Bomb         xyz:{ 0x040, 0x050, U }
@@ -18909,6 +19373,7 @@ RoomData_PotItems_Room005D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Small magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC23| dw RoomData_PotItems_Room005E.
 RoomData_PotItems_Room005E:
 |01E123| dw $045C : db $0C ; Small magic  xyz:{ 0x170, 0x040, U }
@@ -18919,6 +19384,7 @@ RoomData_PotItems_Room005E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC25| dw RoomData_PotItems_Room005F.
 RoomData_PotItems_Room005F:
 |01E131| dw $1B2C : db $88 ; Switch       xyz:{ 0x0B0, 0x1B0, U }
@@ -18926,6 +19392,7 @@ RoomData_PotItems_Room005F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC27| dw RoomData_PotItems_Room0060.
 RoomData_PotItems_Room0060:
 |01E136| dw $044C : db $0B ; Heart        xyz:{ 0x130, 0x040, U }
@@ -18933,12 +19400,14 @@ RoomData_PotItems_Room0060:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC29| dw RoomData_PotItems_Room0061.
 RoomData_PotItems_Room0061:
 |01E13C| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC2B| dw RoomData_PotItems_Room0062.
 RoomData_PotItems_Room0062:
 |01E13E| dw $15D0 : db $0B ; Heart        xyz:{ 0x140, 0x150, U }
@@ -18946,6 +19415,7 @@ RoomData_PotItems_Room0062:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC2D| dw RoomData_PotItems_Room0063.
 RoomData_PotItems_Room0063:
 |01E143| dw $0830 : db $0B ; Heart        xyz:{ 0x0C0, 0x080, U }
@@ -18954,6 +19424,7 @@ RoomData_PotItems_Room0063:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Bomb, Small magic, Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC2F| dw RoomData_PotItems_Room0064.
 RoomData_PotItems_Room0064:
 |01E14B| dw $160C : db $0A ; Bomb         xyz:{ 0x030, 0x160, U }
@@ -18967,6 +19438,7 @@ RoomData_PotItems_Room0064:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Bomb. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC31| dw RoomData_PotItems_Room0065.
 RoomData_PotItems_Room0065:
 |01E162| dw $1C64 : db $0A ; Bomb         xyz:{ 0x190, 0x1C0, U }
@@ -18975,6 +19447,7 @@ RoomData_PotItems_Room0065:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 10 records of one word followed by one byte. Trailing comments name 5 arrows, Bomb, Blue rupee, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC33| dw RoomData_PotItems_Room0066.
 RoomData_PotItems_Room0066:
 |01E16A| dw $2530 : db $09 ; 5 arrows     xyz:{ 0x0C0, 0x050, L }
@@ -18991,6 +19464,7 @@ RoomData_PotItems_Room0066:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name 5 arrows, Small magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC35| dw RoomData_PotItems_Room0067.
 RoomData_PotItems_Room0067:
 |01E18A| dw $070C : db $09 ; 5 arrows     xyz:{ 0x030, 0x070, U }
@@ -19004,6 +19478,7 @@ RoomData_PotItems_Room0067:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Heart, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC37| dw RoomData_PotItems_Room0068.
 RoomData_PotItems_Room0068:
 |01E1A1| dw $0740 : db $0B ; Heart        xyz:{ 0x100, 0x070, U }
@@ -19015,12 +19490,14 @@ RoomData_PotItems_Room0068:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0069:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DC39| dw RoomData_PotItems_Room0069 and |01DC3B| dw RoomData_PotItems_Room006A.
 RoomData_PotItems_Room006A:
 |01E1B0| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, Small magic, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC3D| dw RoomData_PotItems_Room006B.
 RoomData_PotItems_Room006B:
 |01E1B2| dw $051C : db $0B ; Heart        xyz:{ 0x070, 0x050, U }
@@ -19031,6 +19508,7 @@ RoomData_PotItems_Room006B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, 5 arrows, Bomb, Small magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC3F| dw RoomData_PotItems_Room006C.
 RoomData_PotItems_Room006C:
 |01E1C0| dw $0614 : db $0B ; Heart        xyz:{ 0x050, 0x060, U }
@@ -19041,6 +19519,7 @@ RoomData_PotItems_Room006C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC41| dw RoomData_PotItems_Room006D.
 RoomData_PotItems_Room006D:
 |01E1CE| dw $1A1C : db $0B ; Heart        xyz:{ 0x070, 0x1A0, U }
@@ -19054,12 +19533,14 @@ RoomData_PotItems_Room006E:
 RoomData_PotItems_Room006F:
 RoomData_PotItems_Room0070:
 RoomData_PotItems_Room0071:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DC43| dw RoomData_PotItems_Room006E, |01DC45| dw RoomData_PotItems_Room006F, |01DC47| dw RoomData_PotItems_Room0070, |01DC49| dw RoomData_PotItems_Room0071, and |01DC4B| dw RoomData_PotItems_Room0072.
 RoomData_PotItems_Room0072:
 |01E1DA| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 10 records of one word followed by one byte. Trailing comments name 5 arrows, Green rupee, Switch, Blue rupee, Heart, Small magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC4D| dw RoomData_PotItems_Room0073.
 RoomData_PotItems_Room0073:
 |01E1DC| dw $159A : db $09 ; 5 arrows     xyz:{ 0x068, 0x150, U }
@@ -19076,6 +19557,7 @@ RoomData_PotItems_Room0073:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Small magic, Switch, Heart, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC4F| dw RoomData_PotItems_Room0074.
 RoomData_PotItems_Room0074:
 |01E1FC| dw $051E : db $0C ; Small magic  xyz:{ 0x078, 0x050, U }
@@ -19089,6 +19571,7 @@ RoomData_PotItems_Room0074:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Small magic, 5 arrows, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC51| dw RoomData_PotItems_Room0075.
 RoomData_PotItems_Room0075:
 |01E213| dw $1694 : db $0C ; Small magic  xyz:{ 0x050, 0x160, U }
@@ -19098,6 +19581,7 @@ RoomData_PotItems_Room0075:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC53| dw RoomData_PotItems_Room0076.
 RoomData_PotItems_Room0076:
 |01E21E| dw $0C70 : db $0B ; Heart        xyz:{ 0x1C0, 0x0C0, U }
@@ -19109,12 +19593,14 @@ RoomData_PotItems_Room0076:
 RoomData_PotItems_Room0077:
 RoomData_PotItems_Room0078:
 RoomData_PotItems_Room0079:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DC55| dw RoomData_PotItems_Room0077, |01DC57| dw RoomData_PotItems_Room0078, |01DC59| dw RoomData_PotItems_Room0079, and |01DC5B| dw RoomData_PotItems_Room007A.
 RoomData_PotItems_Room007A:
 |01E227| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC5D| dw RoomData_PotItems_Room007B.
 RoomData_PotItems_Room007B:
 |01E229| dw $043C : db $0B ; Heart        xyz:{ 0x0F0, 0x040, U }
@@ -19123,6 +19609,7 @@ RoomData_PotItems_Room007B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC5F| dw RoomData_PotItems_Room007C.
 RoomData_PotItems_Room007C:
 |01E231| dw $041C : db $0B ; Heart        xyz:{ 0x070, 0x040, U }
@@ -19131,6 +19618,7 @@ RoomData_PotItems_Room007C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, 5 arrows, Bomb. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC61| dw RoomData_PotItems_Room007D.
 RoomData_PotItems_Room007D:
 |01E239| dw $0670 : db $0B ; Heart        xyz:{ 0x1C0, 0x060, U }
@@ -19141,6 +19629,7 @@ RoomData_PotItems_Room007D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Heart, Small magic, Switch. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC63| dw RoomData_PotItems_Room007E.
 RoomData_PotItems_Room007E:
 |01E247| dw $0F56 : db $0B ; Heart        xyz:{ 0x158, 0x0F0, U }
@@ -19149,12 +19638,14 @@ RoomData_PotItems_Room007E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC65| dw RoomData_PotItems_Room007F.
 RoomData_PotItems_Room007F:
 |01E250| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC67| dw RoomData_PotItems_Room0080.
 RoomData_PotItems_Room0080:
 |01E252| dw $0430 : db $0B ; Heart        xyz:{ 0x0C0, 0x040, U }
@@ -19163,12 +19654,14 @@ RoomData_PotItems_Room0080:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC69| dw RoomData_PotItems_Room0081.
 RoomData_PotItems_Room0081:
 |01E25B| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC6B| dw RoomData_PotItems_Room0082.
 RoomData_PotItems_Room0082:
 |01E25D| dw $324C : db $0B ; Heart        xyz:{ 0x130, 0x120, L }
@@ -19176,6 +19669,7 @@ RoomData_PotItems_Room0082:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name 5 arrows, Green rupee, Blue rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC6D| dw RoomData_PotItems_Room0083.
 RoomData_PotItems_Room0083:
 |01E262| dw $044C : db $09 ; 5 arrows     xyz:{ 0x130, 0x040, U }
@@ -19186,6 +19680,7 @@ RoomData_PotItems_Room0083:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC6F| dw RoomData_PotItems_Room0084.
 RoomData_PotItems_Room0084:
 |01E270| dw $0718 : db $09 ; 5 arrows     xyz:{ 0x060, 0x070, U }
@@ -19194,6 +19689,7 @@ RoomData_PotItems_Room0084:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart, 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC71| dw RoomData_PotItems_Room0085.
 RoomData_PotItems_Room0085:
 |01E278| dw $1C2C : db $0B ; Heart        xyz:{ 0x0B0, 0x1C0, U }
@@ -19201,12 +19697,14 @@ RoomData_PotItems_Room0085:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC73| dw RoomData_PotItems_Room0086.
 RoomData_PotItems_Room0086:
 |01E27E| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Small magic, Full magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC75| dw RoomData_PotItems_Room0087.
 RoomData_PotItems_Room0087:
 |01E280| dw $144C : db $0C ; Small magic  xyz:{ 0x130, 0x140, U }
@@ -19216,12 +19714,14 @@ RoomData_PotItems_Room0087:
 
 RoomData_PotItems_Room0088:
 RoomData_PotItems_Room0089:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DC77| dw RoomData_PotItems_Room0088, |01DC79| dw RoomData_PotItems_Room0089, and |01DC7B| dw RoomData_PotItems_Room008A.
 RoomData_PotItems_Room008A:
 |01E286| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Small key, Small magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC7D| dw RoomData_PotItems_Room008B.
 RoomData_PotItems_Room008B:
 |01E288| dw $0C70 : db $08 ; Small key    xyz:{ 0x1C0, 0x0C0, U }
@@ -19231,6 +19731,7 @@ RoomData_PotItems_Room008B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Switch, Small magic, Bomb, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC7F| dw RoomData_PotItems_Room008C.
 RoomData_PotItems_Room008C:
 |01E293| dw $0C4C : db $88 ; Switch       xyz:{ 0x130, 0x0C0, U }
@@ -19244,6 +19745,7 @@ RoomData_PotItems_Room008C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Full magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC81| dw RoomData_PotItems_Room008D.
 RoomData_PotItems_Room008D:
 |01E2AA| dw $0ECC : db $0D ; Full magic   xyz:{ 0x130, 0x0E0, U }
@@ -19254,6 +19756,7 @@ RoomData_PotItems_Room008D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC83| dw RoomData_PotItems_Room008E.
 RoomData_PotItems_Room008E:
 |01E2B8| dw $0550 : db $09 ; 5 arrows     xyz:{ 0x140, 0x050, U }
@@ -19261,12 +19764,14 @@ RoomData_PotItems_Room008E:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room008F:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DC85| dw RoomData_PotItems_Room008F and |01DC87| dw RoomData_PotItems_Room0090.
 RoomData_PotItems_Room0090:
 |01E2BB| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC89| dw RoomData_PotItems_Room0091.
 RoomData_PotItems_Room0091:
 |01E2BD| dw $0454 : db $0B ; Heart        xyz:{ 0x150, 0x040, U }
@@ -19274,12 +19779,14 @@ RoomData_PotItems_Room0091:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC8B| dw RoomData_PotItems_Room0092.
 RoomData_PotItems_Room0092:
 |01E2C3| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Switch, Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC8D| dw RoomData_PotItems_Room0093.
 RoomData_PotItems_Room0093:
 |01E2C5| dw $071C : db $88 ; Switch       xyz:{ 0x070, 0x070, U }
@@ -19288,12 +19795,14 @@ RoomData_PotItems_Room0093:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0094:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DC8F| dw RoomData_PotItems_Room0094 and |01DC91| dw RoomData_PotItems_Room0095.
 RoomData_PotItems_Room0095:
 |01E2CB| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Small magic, Heart, Full magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC93| dw RoomData_PotItems_Room0096.
 RoomData_PotItems_Room0096:
 |01E2CD| dw $1120 : db $0C ; Small magic  xyz:{ 0x080, 0x110, U }
@@ -19304,12 +19813,14 @@ RoomData_PotItems_Room0096:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0097:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DC95| dw RoomData_PotItems_Room0097 and |01DC97| dw RoomData_PotItems_Room0098.
 RoomData_PotItems_Room0098:
 |01E2D9| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Small magic, Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC99| dw RoomData_PotItems_Room0099.
 RoomData_PotItems_Room0099:
 |01E2DB| dw $1428 : db $0C ; Small magic  xyz:{ 0x0A0, 0x140, U }
@@ -19317,12 +19828,14 @@ RoomData_PotItems_Room0099:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC9B| dw RoomData_PotItems_Room009A.
 RoomData_PotItems_Room009A:
 |01E2E1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Small magic, Small key. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC9D| dw RoomData_PotItems_Room009B.
 RoomData_PotItems_Room009B:
 |01E2E3| dw $0430 : db $0C ; Small magic  xyz:{ 0x0C0, 0x040, U }
@@ -19331,6 +19844,7 @@ RoomData_PotItems_Room009B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Small magic, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DC9F| dw RoomData_PotItems_Room009C.
 RoomData_PotItems_Room009C:
 |01E2EB| dw $0838 : db $0C ; Small magic  xyz:{ 0x0E0, 0x080, U }
@@ -19339,6 +19853,7 @@ RoomData_PotItems_Room009C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Bomb, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCA1| dw RoomData_PotItems_Room009D.
 RoomData_PotItems_Room009D:
 |01E2F3| dw $044C : db $0A ; Bomb         xyz:{ 0x130, 0x040, U }
@@ -19346,12 +19861,14 @@ RoomData_PotItems_Room009D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCA3| dw RoomData_PotItems_Room009E.
 RoomData_PotItems_Room009E:
 |01E2F9| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Heart, Switch, Small key. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCA5| dw RoomData_PotItems_Room009F.
 RoomData_PotItems_Room009F:
 |01E2FB| dw $138A : db $0B ; Heart        xyz:{ 0x028, 0x130, U }
@@ -19364,12 +19881,14 @@ RoomData_PotItems_Room009F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCA7| dw RoomData_PotItems_Room00A0.
 RoomData_PotItems_Room00A0:
 |01E310| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name Small key, Small magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCA9| dw RoomData_PotItems_Room00A1.
 RoomData_PotItems_Room00A1:
 |01E312| dw $0696 : db $08 ; Small key    xyz:{ 0x058, 0x060, U }
@@ -19382,6 +19901,7 @@ RoomData_PotItems_Room00A1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Full magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCAB| dw RoomData_PotItems_Room00A2.
 RoomData_PotItems_Room00A2:
 |01E326| dw $1C0C : db $0D ; Full magic   xyz:{ 0x030, 0x1C0, U }
@@ -19392,12 +19912,14 @@ RoomData_PotItems_Room00A3:
 RoomData_PotItems_Room00A4:
 RoomData_PotItems_Room00A5:
 RoomData_PotItems_Room00A6:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DCAD| dw RoomData_PotItems_Room00A3, |01DCAF| dw RoomData_PotItems_Room00A4, |01DCB1| dw RoomData_PotItems_Room00A5, |01DCB3| dw RoomData_PotItems_Room00A6, and |01DCB5| dw RoomData_PotItems_Room00A7.
 RoomData_PotItems_Room00A7:
 |01E329| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart, Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCB7| dw RoomData_PotItems_Room00A8.
 RoomData_PotItems_Room00A8:
 |01E32B| dw $138A : db $0B ; Heart        xyz:{ 0x028, 0x130, U }
@@ -19406,6 +19928,7 @@ RoomData_PotItems_Room00A8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name 5 arrows, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCB9| dw RoomData_PotItems_Room00A9.
 RoomData_PotItems_Room00A9:
 |01E333| dw $2B90 : db $09 ; 5 arrows     xyz:{ 0x040, 0x0B0, L }
@@ -19418,6 +19941,7 @@ RoomData_PotItems_Room00A9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Heart, Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCBB| dw RoomData_PotItems_Room00AA.
 RoomData_PotItems_Room00AA:
 |01E347| dw $05D4 : db $0B ; Heart        xyz:{ 0x150, 0x050, U }
@@ -19429,6 +19953,7 @@ RoomData_PotItems_Room00AA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Small key. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCBD| dw RoomData_PotItems_Room00AB.
 RoomData_PotItems_Room00AB:
 |01E358| dw $1814 : db $08 ; Small key    xyz:{ 0x050, 0x180, U }
@@ -19436,24 +19961,28 @@ RoomData_PotItems_Room00AB:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room00AC:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DCBF| dw RoomData_PotItems_Room00AC and |01DCC1| dw RoomData_PotItems_Room00AD.
 RoomData_PotItems_Room00AD:
 |01E35B| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Switch. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCC3| dw RoomData_PotItems_Room00AE.
 RoomData_PotItems_Room00AE:
 |01E35D| dw $0C4C : db $88 ; Switch       xyz:{ 0x130, 0x0C0, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCC5| dw RoomData_PotItems_Room00AF.
 RoomData_PotItems_Room00AF:
 |01E360| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 10 records of one word followed by one byte. Trailing comments name Bomb, Green rupee, Blue rupee, 5 arrows, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCC7| dw RoomData_PotItems_Room00B0.
 RoomData_PotItems_Room00B0:
 |01E362| dw $1514 : db $0A ; Bomb         xyz:{ 0x050, 0x150, U }
@@ -19470,6 +19999,7 @@ RoomData_PotItems_Room00B0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart, Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCC9| dw RoomData_PotItems_Room00B1.
 RoomData_PotItems_Room00B1:
 |01E382| dw $044C : db $0B ; Heart        xyz:{ 0x130, 0x040, U }
@@ -19478,6 +20008,7 @@ RoomData_PotItems_Room00B1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Green rupee, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCCB| dw RoomData_PotItems_Room00B2.
 RoomData_PotItems_Room00B2:
 |01E38A| dw $2830 : db $01 ; Green rupee  xyz:{ 0x0C0, 0x080, L }
@@ -19487,6 +20018,7 @@ RoomData_PotItems_Room00B2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Small key, Small magic, Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCCD| dw RoomData_PotItems_Room00B3.
 RoomData_PotItems_Room00B3:
 |01E395| dw $140C : db $08 ; Small key    xyz:{ 0x030, 0x140, U }
@@ -19496,6 +20028,7 @@ RoomData_PotItems_Room00B3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Full magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCCF| dw RoomData_PotItems_Room00B4.
 RoomData_PotItems_Room00B4:
 |01E3A0| dw $1C2C : db $0D ; Full magic   xyz:{ 0x0B0, 0x1C0, U }
@@ -19504,6 +20037,7 @@ RoomData_PotItems_Room00B4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name Blue rupee, Heart, Switch, Full magic, Bomb. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCD1| dw RoomData_PotItems_Room00B5.
 RoomData_PotItems_Room00B5:
 |01E3A8| dw $0470 : db $07 ; Blue rupee   xyz:{ 0x1C0, 0x040, U }
@@ -19516,6 +20050,7 @@ RoomData_PotItems_Room00B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Full magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCD3| dw RoomData_PotItems_Room00B6.
 RoomData_PotItems_Room00B6:
 |01E3BC| dw $095E : db $0D ; Full magic   xyz:{ 0x178, 0x090, U }
@@ -19523,6 +20058,7 @@ RoomData_PotItems_Room00B6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Small magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCD5| dw RoomData_PotItems_Room00B7.
 RoomData_PotItems_Room00B7:
 |01E3C1| dw $051E : db $0C ; Small magic  xyz:{ 0x078, 0x050, U }
@@ -19530,6 +20066,7 @@ RoomData_PotItems_Room00B7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Switch, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCD7| dw RoomData_PotItems_Room00B8.
 RoomData_PotItems_Room00B8:
 |01E3C6| dw $0D60 : db $88 ; Switch       xyz:{ 0x180, 0x0D0, U }
@@ -19539,6 +20076,7 @@ RoomData_PotItems_Room00B8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Green rupee, Blue rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCD9| dw RoomData_PotItems_Room00B9.
 RoomData_PotItems_Room00B9:
 |01E3D1| dw $125C : db $01 ; Green rupee  xyz:{ 0x170, 0x120, U }
@@ -19549,6 +20087,7 @@ RoomData_PotItems_Room00B9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name Green rupee, Heart, Small key, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCDB| dw RoomData_PotItems_Room00BA.
 RoomData_PotItems_Room00BA:
 |01E3DF| dw $045E : db $01 ; Green rupee  xyz:{ 0x178, 0x040, U }
@@ -19560,12 +20099,14 @@ RoomData_PotItems_Room00BA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCDD| dw RoomData_PotItems_Room00BB.
 RoomData_PotItems_Room00BB:
 |01E3F1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 13 records of one word followed by one byte. Trailing comments name Bomb, Switch, Heart, Small key, Blue rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCDF| dw RoomData_PotItems_Room00BC.
 RoomData_PotItems_Room00BC:
 |01E3F3| dw $038A : db $0A ; Bomb         xyz:{ 0x028, 0x030, U }
@@ -19584,12 +20125,14 @@ RoomData_PotItems_Room00BC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCE1| dw RoomData_PotItems_Room00BD.
 RoomData_PotItems_Room00BD:
 |01E41A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Switch. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCE3| dw RoomData_PotItems_Room00BE.
 RoomData_PotItems_Room00BE:
 |01E41C| dw $195C : db $88 ; Switch       xyz:{ 0x170, 0x190, U }
@@ -19597,6 +20140,7 @@ RoomData_PotItems_Room00BE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name 5 arrows, Heart, Bomb, Small magic. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCE5| dw RoomData_PotItems_Room00BF.
 RoomData_PotItems_Room00BF:
 |01E421| dw $1428 : db $09 ; 5 arrows     xyz:{ 0x0A0, 0x140, U }
@@ -19609,6 +20153,7 @@ RoomData_PotItems_Room00BF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Bomb, Blue rupee, Heart, Green rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCE7| dw RoomData_PotItems_Room00C0.
 RoomData_PotItems_Room00C0:
 |01E435| dw $0A30 : db $0A ; Bomb         xyz:{ 0x0C0, 0x0A0, U }
@@ -19618,12 +20163,14 @@ RoomData_PotItems_Room00C0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCE9| dw RoomData_PotItems_Room00C1.
 RoomData_PotItems_Room00C1:
 |01E441| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Switch, Small magic, Green rupee, 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCEB| dw RoomData_PotItems_Room00C2.
 RoomData_PotItems_Room00C2:
 |01E443| dw $07B4 : db $88 ; Switch       xyz:{ 0x0D0, 0x070, U }
@@ -19633,12 +20180,14 @@ RoomData_PotItems_Room00C2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCED| dw RoomData_PotItems_Room00C3.
 RoomData_PotItems_Room00C3:
 |01E44F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Bomb, Heart, Blue rupee, 5 arrows, Green rupee, Small magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCEF| dw RoomData_PotItems_Room00C4.
 RoomData_PotItems_Room00C4:
 |01E451| dw $0954 : db $0A ; Bomb         xyz:{ 0x150, 0x090, U }
@@ -19652,12 +20201,14 @@ RoomData_PotItems_Room00C4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCF1| dw RoomData_PotItems_Room00C5.
 RoomData_PotItems_Room00C5:
 |01E469| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Full magic, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCF3| dw RoomData_PotItems_Room00C6.
 RoomData_PotItems_Room00C6:
 |01E46B| dw $070C : db $0D ; Full magic   xyz:{ 0x030, 0x070, U }
@@ -19666,6 +20217,7 @@ RoomData_PotItems_Room00C6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, Full magic, Small magic, 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCF5| dw RoomData_PotItems_Room00C7.
 RoomData_PotItems_Room00C7:
 |01E473| dw $0A0C : db $0B ; Heart        xyz:{ 0x030, 0x0A0, U }
@@ -19675,12 +20227,14 @@ RoomData_PotItems_Room00C7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCF7| dw RoomData_PotItems_Room00C8.
 RoomData_PotItems_Room00C8:
 |01E47F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Green rupee, Switch. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCF9| dw RoomData_PotItems_Room00C9.
 RoomData_PotItems_Room00C9:
 |01E481| dw $161E : db $01 ; Green rupee  xyz:{ 0x078, 0x160, U }
@@ -19689,12 +20243,14 @@ RoomData_PotItems_Room00C9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCFB| dw RoomData_PotItems_Room00CA.
 RoomData_PotItems_Room00CA:
 |01E48A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart, Blue rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCFD| dw RoomData_PotItems_Room00CB.
 RoomData_PotItems_Room00CB:
 |01E48C| dw $1058 : db $0B ; Heart        xyz:{ 0x160, 0x100, U }
@@ -19703,6 +20259,7 @@ RoomData_PotItems_Room00CB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Blue rupee, Heart, Bomb. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DCFF| dw RoomData_PotItems_Room00CC.
 RoomData_PotItems_Room00CC:
 |01E494| dw $0424 : db $07 ; Blue rupee   xyz:{ 0x090, 0x040, U }
@@ -19712,12 +20269,14 @@ RoomData_PotItems_Room00CC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD01| dw RoomData_PotItems_Room00CD.
 RoomData_PotItems_Room00CD:
 |01E4A0| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Small magic, Bomb, 5 arrows, Hole. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD03| dw RoomData_PotItems_Room00CE.
 RoomData_PotItems_Room00CE:
 |01E4A2| dw $084C : db $0C ; Small magic  xyz:{ 0x130, 0x080, U }
@@ -19728,12 +20287,14 @@ RoomData_PotItems_Room00CE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD05| dw RoomData_PotItems_Room00CF.
 RoomData_PotItems_Room00CF:
 |01E4B1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Small magic, Green rupee, Heart, Blue rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD07| dw RoomData_PotItems_Room00D0.
 RoomData_PotItems_Room00D0:
 |01E4B3| dw $059E : db $0C ; Small magic  xyz:{ 0x078, 0x050, U }
@@ -19747,6 +20308,7 @@ RoomData_PotItems_Room00D0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Full magic, Green rupee, 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD09| dw RoomData_PotItems_Room00D1.
 RoomData_PotItems_Room00D1:
 |01E4CA| dw $0430 : db $0D ; Full magic   xyz:{ 0x0C0, 0x040, U }
@@ -19760,12 +20322,14 @@ RoomData_PotItems_Room00D1:
 RoomData_PotItems_Room00D2:
 RoomData_PotItems_Room00D3:
 RoomData_PotItems_Room00D4:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD0B| dw RoomData_PotItems_Room00D2, |01DD0D| dw RoomData_PotItems_Room00D3, |01DD0F| dw RoomData_PotItems_Room00D4, and |01DD11| dw RoomData_PotItems_Room00D5.
 RoomData_PotItems_Room00D5:
 |01E4D9| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Full magic, Bomb. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD13| dw RoomData_PotItems_Room00D6.
 RoomData_PotItems_Room00D6:
 |01E4DB| dw $165C : db $0D ; Full magic   xyz:{ 0x170, 0x160, U }
@@ -19773,12 +20337,14 @@ RoomData_PotItems_Room00D6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD15| dw RoomData_PotItems_Room00D7.
 RoomData_PotItems_Room00D7:
 |01E4E1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Heart, 5 arrows. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD17| dw RoomData_PotItems_Room00D8.
 RoomData_PotItems_Room00D8:
 |01E4E3| dw $08CA : db $0B ; Heart        xyz:{ 0x128, 0x080, U }
@@ -19793,6 +20359,7 @@ RoomData_PotItems_Room00D8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name 5 arrows, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD19| dw RoomData_PotItems_Room00D9.
 RoomData_PotItems_Room00D9:
 |01E4FD| dw $145C : db $09 ; 5 arrows     xyz:{ 0x170, 0x140, U }
@@ -19801,6 +20368,7 @@ RoomData_PotItems_Room00D9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name 5 arrows, Switch, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD1B| dw RoomData_PotItems_Room00DA.
 RoomData_PotItems_Room00DA:
 |01E505| dw $1718 : db $09 ; 5 arrows     xyz:{ 0x060, 0x170, U }
@@ -19811,6 +20379,7 @@ RoomData_PotItems_Room00DA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Blue rupee, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD1D| dw RoomData_PotItems_Room00DB.
 RoomData_PotItems_Room00DB:
 |01E513| dw $0470 : db $07 ; Blue rupee   xyz:{ 0x1C0, 0x040, U }
@@ -19819,6 +20388,7 @@ RoomData_PotItems_Room00DB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Blue rupee, Bomb, Heart, 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD1F| dw RoomData_PotItems_Room00DC.
 RoomData_PotItems_Room00DC:
 |01E51B| dw $0438 : db $07 ; Blue rupee   xyz:{ 0x0E0, 0x040, U }
@@ -19830,12 +20400,14 @@ RoomData_PotItems_Room00DC:
 
 RoomData_PotItems_Room00DD:
 RoomData_PotItems_Room00DE:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD21| dw RoomData_PotItems_Room00DD, |01DD23| dw RoomData_PotItems_Room00DE, and |01DD25| dw RoomData_PotItems_Room00DF.
 RoomData_PotItems_Room00DF:
 |01E527| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD27| dw RoomData_PotItems_Room00E0.
 RoomData_PotItems_Room00E0:
 |01E529| dw $0818 : db $0B ; Heart        xyz:{ 0x060, 0x080, U }
@@ -19843,12 +20415,14 @@ RoomData_PotItems_Room00E0:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room00E1:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD29| dw RoomData_PotItems_Room00E1 and |01DD2B| dw RoomData_PotItems_Room00E2.
 RoomData_PotItems_Room00E2:
 |01E52C| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD2D| dw RoomData_PotItems_Room00E3.
 RoomData_PotItems_Room00E3:
 |01E52E| dw $3964 : db $01 ; Green rupee  xyz:{ 0x190, 0x190, L }
@@ -19856,6 +20430,7 @@ RoomData_PotItems_Room00E3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Blue rupee, Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD2F| dw RoomData_PotItems_Room00E4.
 RoomData_PotItems_Room00E4:
 |01E533| dw $0920 : db $07 ; Blue rupee   xyz:{ 0x080, 0x090, U }
@@ -19864,6 +20439,7 @@ RoomData_PotItems_Room00E4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Green rupee, Blue rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD31| dw RoomData_PotItems_Room00E5.
 RoomData_PotItems_Room00E5:
 |01E53B| dw $0430 : db $01 ; Green rupee  xyz:{ 0x0C0, 0x040, U }
@@ -19874,6 +20450,7 @@ RoomData_PotItems_Room00E5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name 5 arrows, Heart, Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD33| dw RoomData_PotItems_Room00E6.
 RoomData_PotItems_Room00E6:
 |01E549| dw $0C6C : db $09 ; 5 arrows     xyz:{ 0x1B0, 0x0C0, U }
@@ -19883,6 +20460,7 @@ RoomData_PotItems_Room00E6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD35| dw RoomData_PotItems_Room00E7.
 RoomData_PotItems_Room00E7:
 |01E554| dw $0544 : db $01 ; Green rupee  xyz:{ 0x110, 0x050, U }
@@ -19891,6 +20469,7 @@ RoomData_PotItems_Room00E7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD37| dw RoomData_PotItems_Room00E8.
 RoomData_PotItems_Room00E8:
 |01E55C| dw $0460 : db $0B ; Heart        xyz:{ 0x180, 0x040, U }
@@ -19898,12 +20477,14 @@ RoomData_PotItems_Room00E8:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room00E9:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD39| dw RoomData_PotItems_Room00E9 and |01DD3B| dw RoomData_PotItems_Room00EA.
 RoomData_PotItems_Room00EA:
 |01E55F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 5 records of one word followed by one byte. Trailing comments name Blue rupee, Small magic, Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD3D| dw RoomData_PotItems_Room00EB.
 RoomData_PotItems_Room00EB:
 |01E561| dw $08CE : db $07 ; Blue rupee   xyz:{ 0x138, 0x080, U }
@@ -19918,12 +20499,14 @@ RoomData_PotItems_Room00EC:
 RoomData_PotItems_Room00ED:
 RoomData_PotItems_Room00EE:
 RoomData_PotItems_Room00EF:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD3F| dw RoomData_PotItems_Room00EC, |01DD41| dw RoomData_PotItems_Room00ED, |01DD43| dw RoomData_PotItems_Room00EE, |01DD45| dw RoomData_PotItems_Room00EF, and |01DD47| dw RoomData_PotItems_Room00F0.
 RoomData_PotItems_Room00F0:
 |01E570| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD49| dw RoomData_PotItems_Room00F1.
 RoomData_PotItems_Room00F1:
 |01E572| dw $0540 : db $0B ; Heart        xyz:{ 0x100, 0x050, U }
@@ -19935,12 +20518,14 @@ RoomData_PotItems_Room00F3:
 RoomData_PotItems_Room00F4:
 RoomData_PotItems_Room00F5:
 RoomData_PotItems_Room00F6:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD4B| dw RoomData_PotItems_Room00F2, |01DD4D| dw RoomData_PotItems_Room00F3, |01DD4F| dw RoomData_PotItems_Room00F4, |01DD51| dw RoomData_PotItems_Room00F5, |01DD53| dw RoomData_PotItems_Room00F6, and |01DD55| dw RoomData_PotItems_Room00F7.
 RoomData_PotItems_Room00F7:
 |01E575| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Full magic. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD57| dw RoomData_PotItems_Room00F8.
 RoomData_PotItems_Room00F8:
 |01E577| dw $0DF2 : db $0D ; Full magic   xyz:{ 0x1C8, 0x0D0, U }
@@ -19950,12 +20535,14 @@ RoomData_PotItems_Room00F8:
 RoomData_PotItems_Room00F9:
 RoomData_PotItems_Room00FA:
 RoomData_PotItems_Room00FB:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD59| dw RoomData_PotItems_Room00F9, |01DD5B| dw RoomData_PotItems_Room00FA, |01DD5D| dw RoomData_PotItems_Room00FB, and |01DD5F| dw RoomData_PotItems_Room00FC.
 RoomData_PotItems_Room00FC:
 |01E57A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Blue rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD61| dw RoomData_PotItems_Room00FD.
 RoomData_PotItems_Room00FD:
 |01E57C| dw $0658 : db $07 ; Blue rupee   xyz:{ 0x160, 0x060, U }
@@ -19965,12 +20552,14 @@ RoomData_PotItems_Room00FD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD63| dw RoomData_PotItems_Room00FE.
 RoomData_PotItems_Room00FE:
 |01E588| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Heart, Green rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD65| dw RoomData_PotItems_Room00FF.
 RoomData_PotItems_Room00FF:
 |01E58A| dw $085C : db $0B ; Heart        xyz:{ 0x170, 0x080, U }
@@ -19979,12 +20568,14 @@ RoomData_PotItems_Room00FF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD67| dw RoomData_PotItems_Room0100.
 RoomData_PotItems_Room0100:
 |01E593| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Heart, Cucco. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD69| dw RoomData_PotItems_Room0101.
 RoomData_PotItems_Room0101:
 |01E595| dw $140C : db $0B ; Heart        xyz:{ 0x030, 0x140, U }
@@ -19994,6 +20585,7 @@ RoomData_PotItems_Room0101:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD6B| dw RoomData_PotItems_Room0102.
 RoomData_PotItems_Room0102:
 |01E5A0| dw $1392 : db $0B ; Heart        xyz:{ 0x048, 0x130, U }
@@ -20002,6 +20594,7 @@ RoomData_PotItems_Room0102:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Cucco, Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD6D| dw RoomData_PotItems_Room0103.
 RoomData_PotItems_Room0103:
 |01E5A8| dw $078C : db $0E ; Cucco        xyz:{ 0x030, 0x070, U }
@@ -20010,6 +20603,7 @@ RoomData_PotItems_Room0103:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD6F| dw RoomData_PotItems_Room0104.
 RoomData_PotItems_Room0104:
 |01E5B0| dw $15CA : db $0B ; Heart        xyz:{ 0x128, 0x150, U }
@@ -20019,6 +20613,7 @@ RoomData_PotItems_Room0104:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 3 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD71| dw RoomData_PotItems_Room0105.
 RoomData_PotItems_Room0105:
 |01E5BB| dw $141E : db $0B ; Heart        xyz:{ 0x078, 0x140, U }
@@ -20027,12 +20622,14 @@ RoomData_PotItems_Room0105:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD73| dw RoomData_PotItems_Room0106.
 RoomData_PotItems_Room0106:
 |01E5C4| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 7 records of one word followed by one byte. Trailing comments name Bomb, 5 arrows, Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD75| dw RoomData_PotItems_Room0107.
 RoomData_PotItems_Room0107:
 |01E5C6| dw $17D6 : db $0A ; Bomb         xyz:{ 0x158, 0x170, U }
@@ -20046,6 +20643,7 @@ RoomData_PotItems_Room0107:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Cucco. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD77| dw RoomData_PotItems_Room0108.
 RoomData_PotItems_Room0108:
 |01E5DD| dw $13A6 : db $0E ; Cucco        xyz:{ 0x098, 0x130, U }
@@ -20054,12 +20652,14 @@ RoomData_PotItems_Room0108:
 
 RoomData_PotItems_Room0109:
 RoomData_PotItems_Room010A:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD79| dw RoomData_PotItems_Room0109, |01DD7B| dw RoomData_PotItems_Room010A, and |01DD7D| dw RoomData_PotItems_Room010B.
 RoomData_PotItems_Room010B:
 |01E5E0| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 1 record of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD7F| dw RoomData_PotItems_Room010C.
 RoomData_PotItems_Room010C:
 |01E5E2| dw $0E58 : db $0B ; Heart        xyz:{ 0x160, 0x0E0, U }
@@ -20072,12 +20672,14 @@ RoomData_PotItems_Room010F:
 RoomData_PotItems_Room0110:
 RoomData_PotItems_Room0111:
 RoomData_PotItems_Room0112:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD81| dw RoomData_PotItems_Room010D, |01DD83| dw RoomData_PotItems_Room010E, |01DD85| dw RoomData_PotItems_Room010F, |01DD87| dw RoomData_PotItems_Room0110, |01DD89| dw RoomData_PotItems_Room0111, |01DD8B| dw RoomData_PotItems_Room0112, and |01DD8D| dw RoomData_PotItems_Room0113.
 RoomData_PotItems_Room0113:
 |01E5E5| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name Heart, Bomb, 5 arrows. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD8F| dw RoomData_PotItems_Room0114.
 RoomData_PotItems_Room0114:
 |01E5E7| dw $045C : db $0B ; Heart        xyz:{ 0x170, 0x040, U }
@@ -20090,12 +20692,14 @@ RoomData_PotItems_Room0114:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0115:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DD91| dw RoomData_PotItems_Room0115 and |01DD93| dw RoomData_PotItems_Room0116.
 RoomData_PotItems_Room0116:
 |01E5F9| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD95| dw RoomData_PotItems_Room0117.
 RoomData_PotItems_Room0117:
 |01E5FB| dw $038A : db $0B ; Heart        xyz:{ 0x028, 0x030, U }
@@ -20109,12 +20713,14 @@ RoomData_PotItems_Room0117:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD97| dw RoomData_PotItems_Room0118.
 RoomData_PotItems_Room0118:
 |01E613| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart, Green rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD99| dw RoomData_PotItems_Room0119.
 RoomData_PotItems_Room0119:
 |01E615| dw $1C2C : db $0B ; Heart        xyz:{ 0x0B0, 0x1C0, U }
@@ -20125,6 +20731,7 @@ RoomData_PotItems_Room0119:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 4 records of one word followed by one byte. Trailing comments name Heart. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD9B| dw RoomData_PotItems_Room011A.
 RoomData_PotItems_Room011A:
 |01E623| dw $0AD6 : db $0B ; Heart        xyz:{ 0x158, 0x0A0, U }
@@ -20135,6 +20742,7 @@ RoomData_PotItems_Room011A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 13 records of one word followed by one byte. Trailing comments name Heart, Bomb. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD9D| dw RoomData_PotItems_Room011B.
 RoomData_PotItems_Room011B:
 |01E631| dw $3618 : db $0B ; Heart        xyz:{ 0x060, 0x160, L }
@@ -20153,12 +20761,14 @@ RoomData_PotItems_Room011B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DD9F| dw RoomData_PotItems_Room011C.
 RoomData_PotItems_Room011C:
 |01E658| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 6 records of one word followed by one byte. Trailing comments name Blue rupee. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DDA1| dw RoomData_PotItems_Room011D.
 RoomData_PotItems_Room011D:
 |01E65A| dw $063C : db $07 ; Blue rupee   xyz:{ 0x0F0, 0x060, U }
@@ -20170,12 +20780,14 @@ RoomData_PotItems_Room011D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DDA3| dw RoomData_PotItems_Room011E.
 RoomData_PotItems_Room011E:
 |01E66C| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 2 records of one word followed by one byte. Trailing comments name Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DDA5| dw RoomData_PotItems_Room011F.
 RoomData_PotItems_Room011F:
 |01E66E| dw $1CAE : db $0B ; Heart        xyz:{ 0x0B8, 0x1C0, U }
@@ -20186,12 +20798,14 @@ RoomData_PotItems_Room011F:
 RoomData_PotItems_Room0120:
 RoomData_PotItems_Room0121:
 RoomData_PotItems_Room0122:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DDA7| dw RoomData_PotItems_Room0120, |01DDA9| dw RoomData_PotItems_Room0121, |01DDAB| dw RoomData_PotItems_Room0122, and |01DDAD| dw RoomData_PotItems_Room0123.
 RoomData_PotItems_Room0123:
 |01E674| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 10 records of one word followed by one byte. Trailing comments name Blue rupee. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DDAF| dw RoomData_PotItems_Room0124.
 RoomData_PotItems_Room0124:
 |01E676| dw $1414 : db $07 ; Blue rupee   xyz:{ 0x050, 0x140, U }
@@ -20208,6 +20822,7 @@ RoomData_PotItems_Room0124:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 8 records of one word followed by one byte. Trailing comments name Blue rupee, Heart. This window has no $FFFF terminator word. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entry is |01DDB1| dw RoomData_PotItems_Room0125.
 RoomData_PotItems_Room0125:
 |01E696| dw $1918 : db $07 ; Blue rupee   xyz:{ 0x060, 0x190, U }
@@ -20246,12 +20861,14 @@ RoomData_PotItems_Room013B:
 RoomData_PotItems_Room013C:
 RoomData_PotItems_Room013D:
 RoomData_PotItems_Room013E:
+; Data. This window holds a terminator and no word-and-byte record. The list ends with word $FFFF. RevealPotItem loads a pointer from RoomData_PotItems_Pointers, reads each word, exits on $FFFF, masks the word with $7FFF, and reads the following byte.
 ; The pointer table entries are |01DDB3| dw RoomData_PotItems_Room0126, |01DDB5| dw RoomData_PotItems_Room0127, |01DDB7| dw RoomData_PotItems_Room0128, |01DDB9| dw RoomData_PotItems_Room0129, |01DDBB| dw RoomData_PotItems_Room012A, |01DDBD| dw RoomData_PotItems_Room012B, |01DDBF| dw RoomData_PotItems_Room012C, |01DDC1| dw RoomData_PotItems_Room012D, |01DDC3| dw RoomData_PotItems_Room012E, |01DDC5| dw RoomData_PotItems_Room012F, |01DDC7| dw RoomData_PotItems_Room0130, |01DDC9| dw RoomData_PotItems_Room0131, |01DDCB| dw RoomData_PotItems_Room0132, |01DDCD| dw RoomData_PotItems_Room0133, |01DDCF| dw RoomData_PotItems_Room0134, |01DDD1| dw RoomData_PotItems_Room0135, |01DDD3| dw RoomData_PotItems_Room0136, |01DDD5| dw RoomData_PotItems_Room0137, |01DDD7| dw RoomData_PotItems_Room0138, |01DDD9| dw RoomData_PotItems_Room0139, |01DDDB| dw RoomData_PotItems_Room013A, |01DDDD| dw RoomData_PotItems_Room013B, |01DDDF| dw RoomData_PotItems_Room013C, |01DDE1| dw RoomData_PotItems_Room013D, |01DDE3| dw RoomData_PotItems_Room013E, and |01DDE5| dw RoomData_PotItems_Room013F.
 RoomData_PotItems_Room013F:
 |01E6AE| dw $FFFF
 
 ;===================================================================================================
 
+; Code. Indexes RoomData_PotItems_Pointers by $A0, walks three-byte records until $FFFF, matches the masked word to $04, and uses the following byte. Returns with RTS. The same window holds pool UpdateTilemapWithCommonObject .replacement_tiles, ten words naming RoomDrawObjectData objects with trailing comments Floor, Spike, Pit, and others.
 ; The source line is |01DA46| JSR RevealPotItem.
 ; The source line is |01DA78| JSR RevealPotItem.
 ; The source line is |01DB1F| JSR RevealPotItem.
@@ -20653,6 +21270,7 @@ UpdateTilemapWithCommonObject:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHB; LDA #^RoomDrawObjectData; PHA; PLB; REP #$30; LDA $00; AND #$01F8; ASL A; ASL A; ASL A; STA $06; LDA $02; AND #$01F8; LSR A; LSR A; LSR A; ORA $06; ASL A; STA $06; LDX $1000; LDA #$190F; STA $1006,X; STA $100C,X; LDX $06; STA $7E2000,X; STA $7E2080,X; AND #$03FF; TAX; LDA $7EFE00,X; AND #$00FF; STA $08; STA $09; LDA $06; LSR A; TAX; LDA $08; STA $7F2000,X; STA $7F2040,X; LDX $1000; LDA #$0000; JSR .draw_half; STA $1002,X; LDA #$0080; JSR .draw_half; STA $1008,X; LDA #$0100; STA $1004,X; STA $100A,X; LDA #$FFFF; STA $100E,X; TXA; CLC; ADC #$0018; STA $1000; SEP #$30; LDA $0403; ORA #$10; STA $0403; LDA #$01; STA $14; PLB; RTL; CLC; ADC $06; STA $0C; AND #$0040; LSR A; LSR A; LSR A; LSR A; XBA; STA $08; LDA $0C; AND #$303F; LSR A; ORA $08; STA $08; LDA $0C; AND #$0F80; LSR A; LSR A; ORA $08; XBA; RTS. Returns with RTL/RTS.
 ; The source line is |07BB8E| JSL DeleteRupeeTile.
 ; The source line is |07C61B| JSL DeleteRupeeTile.
 DeleteRupeeTile:
@@ -20961,6 +21579,7 @@ RoomData_ChestItems:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: PHB; LDX #^RoomDrawObjectData; PHX; PLB; CMP #$63; BNE OpenItemChest; JMP OpenMiniGameChest. Transfers to OpenMiniGameChest. This window has no RTS or RTL.
 ; The source line is |07B56E| JSL OpenChestForItem.
 ; The source line is |07BB08| JSL OpenChestForItem.
 OpenChestForItem:
@@ -21265,6 +21884,7 @@ OpenItemChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0402; ORA RoomFlagMask,Y; STA $0402; STX $08; LDA #$0004; STA $0E; LDY #RoomDrawObjectData.obj14C4; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; INY; INY; INY; INY; INY; INY; INX; INX; DEC $0E; BNE .next_column; LDA $0C; PHA; JSR ForceFreshTilemapDMA; LDY $0C; LDA #$FFFF; STA $1100,Y; PLA; STA $0C; PLY; LDA $06E0,Y; AND #$7FFF; PHA; INC A; INC A; STA $72; PLA; LSR A; TAX; LDA #$2727; STA $7F2000,X; STA $7F2002,X; STA $7F2040,X; STA $7F2042,X; STA $7F2080,X; STA $7F2082,X; SEP #$31; PLB; JSL FullyUpdateRoomFlags; LDA #$0E; STA $012F; LDA #$01; STA $18; STA $0B9E; SEC; RTL. Transfers to ForceFreshTilemapDMA, FullyUpdateRoomFlags. Returns with RTL.
 ; The source line is |01EC23| JMP.w OpenBigChest.
 OpenBigChest:
 |01ED03| LDA.w $0402
@@ -21363,6 +21983,7 @@ OpenBigChest:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $C8; REP #$20; LDA #$0160; BRA .show_message. This window has no RTS or RTL.
 ; The source line is |01EDB0| BEQ OpenMiniGameChestFail.
 OpenMiniGameChestFail:
 |01ED87| STA.b $C8
@@ -21374,6 +21995,7 @@ OpenMiniGameChestFail:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: REP #$20; LDA #$0161; STA $1CF0; SEP #$20; JSL PrepAndDisplayMessage; PLB; CLC; RTL. Transfers to PrepAndDisplayMessage. Returns with RTL.
 ; The source line is |01EDAC| BEQ NoMinigameCredits.
 #NoMinigameCredits:
 |01ED90| REP #$20
@@ -21397,6 +22019,7 @@ OpenMiniGameChestFail:
 
 ;===================================================================================================
 
+; Data. Eight bytes. Trailing comments name ITEMGET 40 - 100 RUPEES, ITEMGET 41 - 50 RUPEES, ITEMGET 34 - 1 RUPEE, ITEMGET 42 - HEART, ITEMGET 43 - ARROW, ITEMGET 44 - 10 ARROWS, ITEMGET 27 - BOMB, and ITEMGET 17 - HEART PIECE. LDA.l VoOChestGamePrizes,X loads one byte.
 ; The source line is |01EEBF| LDA.l VoOChestGamePrizes,X.
 VoOChestGamePrizes:
 |01EDA1| db $40 ; ITEMGET 40 - 100 RUPEES
@@ -21410,6 +22033,7 @@ VoOChestGamePrizes:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA $04C4; BEQ NoMinigameCredits; CMP #$FF; BEQ OpenMiniGameChestFail; DEC $04C4; REP #$30; LDA $20; SEC; SBC #$0004; STA $00; AND #$01F8; ASL A; ASL A; ASL A; STA $06; LDA $22; CLC; ADC #$0007; STA $02; AND #$01F8; LSR A; LSR A; LSR A; ORA $06; TAX; LDA $7F2000,X; CMP #$6363; BEQ .indeed_minigame_chest; DEX; LDA $7F2000,X; CMP #$6363; BEQ .indeed_minigame_chest; INX; INX; LDA #$0202; STA $7F2000,X; STA $7F2040,X; TXA; ASL A; STA $72; CLC; ADC #$0100; TAX; STA $0C; LDY #RoomDrawObjectData.obj14A4; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $02; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; STA $04; LDA RoomDrawObjectData+4,Y; STA $7E2002,X; STA $06; LDA RoomDrawObjectData+6,Y; STA $7E2082,X; STA $08; LDX $1000; LDA $0C; JSR BuildChestStripes; STA $1002,X; LDA $0C; CLC; ADC #$0080; JSR BuildChestStripes; STA $1008,X; LDA $0C; CLC; ADC #$0002; JSR BuildChestStripes; STA $100E,X; LDA $0C; CLC; ADC #$0082; JSR BuildChestStripes; STA $1014,X; LDA $02; STA $1006,X; LDA $04; STA $100C,X; LDA $06; STA $1012,X; LDA $08; STA $1018,X; LDA #$0100; STA $1004,X; STA $100A,X; STA $1010,X; STA $1016,X; LDA #$FFFF; STA $101A,X; TXA; CLC; ADC #$0018; STA $1000; SEP #$31; LDA $A0; BEQ OpenMiniGameChest_HighStake; CMP #$18; BEQ OpenMiniGameChest_LowStake. Transfers to BuildChestStripes. This window has no RTS or RTL.
 ; The source line is |01EB6D| JMP.w OpenMiniGameChest.
 OpenMiniGameChest:
 |01EDA9| LDA.w $04C4
@@ -21567,6 +22191,7 @@ OpenMiniGameChest:
 
 ;===================================================================================================
 
+; Code. Calls GetRandomNumber, masks A with $07, and copies A to X. If X is at least $02 and equals $C8, increments X and masks it with $07. If X is $07 and bit $40 of $0403 is clear, sets that bit; if the bit is already set, sets X to $00. Then LDA.l VoOChestGamePrizes,X. This window has no RTS or RTL.
 OpenMiniGameChest_VoO:
 |01EE94| JSL GetRandomNumber
 |01EE98| AND.b #$07
@@ -21605,6 +22230,7 @@ OpenMiniGameChest_VoO:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STX $C8; STA $0C; STZ $0D; LDA #$01; STA $14; LDA #$0E; STA $012F; PLB; SEC; RTL. Returns with RTL.
 ; The source line is |01EF0B| BRA FinalizeChestGamePrize.
 FinalizeChestGamePrize:
 |01EEC3| STX.b $C8
@@ -21626,6 +22252,7 @@ FinalizeChestGamePrize:
 
 ;===================================================================================================
 
+; Data. Thirty-two bytes in .high_stakes and .low_stakes. Trailing comments name ITEMGET 47 - 20 RUPEES GREEN, ITEMGET 34 - 1 RUPEE, ITEMGET 46 - 300 RUPEES, and ITEMGET 41 - 50 RUPEES. LDA.l OtherChestGamePrizes,X loads one byte.
 ; The source line is |01EF07| LDA.l OtherChestGamePrizes,X.
 OtherChestGamePrizes:
 
@@ -21669,6 +22296,7 @@ OtherChestGamePrizes:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSL GetRandomNumber; AND #$0F; BRA .set_prize. Transfers to GetRandomNumber. This window has no RTS or RTL.
 ; The source line is |01EE8E| BEQ OpenMiniGameChest_HighStake.
 OpenMiniGameChest_HighStake:
 |01EEF5| JSL GetRandomNumber
@@ -21678,6 +22306,7 @@ OpenMiniGameChest_HighStake:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSL GetRandomNumber; AND #$0F; CLC; ADC #$10; TAX; LDA OtherChestGamePrizes,X; BRA FinalizeChestGamePrize. Transfers to GetRandomNumber, FinalizeChestGamePrize. This window has no RTS or RTL.
 ; The source line is |01EE92| BEQ OpenMiniGameChest_LowStake.
 #OpenMiniGameChest_LowStake:
 |01EEFD| JSL GetRandomNumber
@@ -21696,6 +22325,7 @@ OpenMiniGameChest_HighStake:
 
 ;===================================================================================================
 
+; Code. Adds $06E0,Y to A and packs the tilemap offset into a stripe address returned in A, then RTS. The same window holds pool IncrementallyDrainSwampPool .window_direction, four word lines of $FFFF and $0001.
 ; The source line is |01C83D| JSR BuildChestStripes.
 ; The source line is |01C846| JSR BuildChestStripes.
 ; The source line is |01C84F| JSR BuildChestStripes.
@@ -21752,7 +22382,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
-; vertical window
+; On the eighth step of $0424, it adds the signed word from .window_direction to $0684 and $0686 and calls AdjustWaterHDMAWindow. That add and that call run only when $0684 does not equal $0688. When $0684 equals $0688, the finish path does not clear $0684 or $0686.
 ; horizontal window
 ; The pointer table entry is |028F3A| dl IncrementallyDrainSwampPool.
 IncrementallyDrainSwampPool:
@@ -21874,6 +22504,7 @@ IncrementallyDrainSwampPool:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDX #$0000; LDY #RoomDrawObjectData.obj01E0; LDA RoomDrawObjectData+0,Y; STA $7E4000,X; STA $7E4200,X; STA $7E4400,X; STA $7E4600,X; STA $7E4800,X; STA $7E4A00,X; STA $7E4C00,X; STA $7E4E00,X; STA $7E5000,X; STA $7E5200,X; STA $7E5400,X; STA $7E5600,X; STA $7E5800,X; STA $7E5A00,X; STA $7E5C00,X; STA $7E5E00,X; INX; INX; CPX #$0200; BNE .next; SEP #$30; STZ $045C; INC $B0; RTL. Returns with RTL.
 ; The pointer table entry is |028F3D| dl DeleteSwampPoolWaterOverlay.
 DeleteSwampPoolWaterOverlay:
 |01EFEA| REP #$30
@@ -21919,6 +22550,7 @@ DeleteSwampPoolWaterOverlay:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSL BuildBG1QuadrantForUpload; LDA $045C; CLC; ADC #$04; STA $045C; INC $B0; LDA $B0; CMP #$06; BNE .exit; STZ $045C; STZ $B0; STZ $11; RTL. Transfers to BuildBG1QuadrantForUpload. Returns with RTL.
 ; The pointer table entries are |01F079| dw FloodSwampWater_PrepTilemap, |01F07B| dw FloodSwampWater_PrepTilemap, |01F07D| dw FloodSwampWater_PrepTilemap, |01F07F| dw FloodSwampWater_PrepTilemap, |028F40| dl FloodSwampWater_PrepTilemap, |028F43| dl FloodSwampWater_PrepTilemap, |028F46| dl FloodSwampWater_PrepTilemap, and |028F49| dl FloodSwampWater_PrepTilemap.
 FloodSwampWater_PrepTilemap:
 |01F044| JSL BuildBG1QuadrantForUpload
@@ -21944,6 +22576,7 @@ FloodSwampWater_PrepTilemap:
 
 ;===================================================================================================
 
+; Data. Twelve words in .tub_fill, .floor_flood, and .flood_width, each group ending $FFFF or using $0001 and $0002. The cited ADC.l lines add an indexed word. The same window then holds pool FloodSwampWater .vectors, twelve words naming FloodSwampWater_PrepTilemap, FloodSwampWater_VomitWater, FloodSwampWater_SpillToFloor, FloodSwampWater_CoverFloor, and FloodSwampWater_RiseInLevel.
 ; The source line is |01F1A3| ADC.l WaterDrainSpeed.flood_width,X.
 ; The source line is |01F1AE| ADC.l WaterDrainSpeed.floor_flood,X.
 ; The source line is |01F1F8| ADC.l WaterDrainSpeed.tub_fill,X.
@@ -21990,6 +22623,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA $B0; ASL A; TAX; JMP (.vectors,X). Transfers to (.vectors,X). This window has no RTS or RTL.
 ; The source line is |028F4C| JSL FloodSwampWater.
 FloodSwampWater:
 |01F091| LDA.b $B0
@@ -22000,12 +22634,14 @@ FloodSwampWater:
 
 ;===================================================================================================
 
+; Code. The body is RTL.
 ; The source line is |01F09C| BNE EXIT_01F098.
 #EXIT_01F098:
 |01F098| RTL
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: DEC $0424; BNE EXIT_01F098; LDA #$04; STA $0424; INC $B0; LDA $B0; SEC; SBC #$04; STA $0E; STZ $0F; REP #$30; LDA #$0008; STA $0686; STZ $068A; LDA #$0030; STA $0684; LDA #RoomDrawObjectData.obj1654; CLC; ADC #$0010; TAY. This window has no RTS or RTL.
 ; The pointer table entries are |01F081| dw FloodSwampWater_VomitWater, |01F083| dw FloodSwampWater_VomitWater, |01F085| dw FloodSwampWater_VomitWater, |01F087| dw FloodSwampWater_VomitWater, and |01F089| dw FloodSwampWater_VomitWater.
 FloodSwampWater_VomitWater:
 |01F099| DEC.w $0424
@@ -22039,6 +22675,7 @@ FloodSwampWater_VomitWater:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $047C; CLC; ADC #$0100; STA $08; TAX; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2002,X; LDA RoomDrawObjectData+4,Y; STA $7E2004,X; LDA RoomDrawObjectData+6,Y; STA $7E2006,X; TYA; CLC; ADC #$0008; TAY; TXA; CLC; ADC #$0080; TAX; DEC $0E; BNE .next_draw; LDA #$0004; STA $0A; LDY #$0000; LDX $08; TXA; AND #$0040; LSR A; LSR A; LSR A; LSR A; XBA; STA $00; TXA; AND #$303F; LSR A; ORA $00; STA $00; TXA; AND #$0F80; LSR A; LSR A; ORA $00; XBA; STA $1002,Y; LDA #$0980; STA $1004,Y; LDA $7E2000,X; STA $1006,Y; LDA $7E2080,X; STA $1008,Y; LDA $7E2100,X; STA $100A,Y; LDA $7E2180,X; STA $100C,Y; LDA $7E2200,X; STA $100E,Y; INC $08; INC $08; TYA; CLC; ADC #$000E; TAY; DEC $0A; BNE .next_tilemap_update; LDA #$FFFF; STA $1002,Y; SEP #$30; LDA #$01; STA $14; RTL. Returns with RTL.
 ; The source line is |01F225| JSL AdjustWaterVomit.
 AdjustWaterVomit:
 |01F0C7| LDA.w $047C
@@ -22183,6 +22820,7 @@ FloodSwampWater_SpillToFloor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0424; AND #$03; ASL A; TAX; REP #$20; LDA #$0688; SEC; SBC $E8; SEC; SBC #$0024; STA $00; LDA $0686; CLC; ADC WaterDrainSpeed.flood_width,X; STA $0686; LDA $068A; CLC; ADC WaterDrainSpeed.floor_flood,X; STA $068A; CMP $00; BCC .still_filling; SEP #$20; LDA #$07; STA $0414; INC $B0; REP #$30; INC $0424; LDA #$0688; SEC; SBC $E8; SEC; SBC $0684; STA $0674; CLC; ADC $068A; STA $0A; JSL AdjustWaterHDMAWindow_Horizontal; RTL. Transfers to AdjustWaterHDMAWindow_Horizontal. Returns with RTL.
 ; The pointer table entry is |01F08D| dw FloodSwampWater_CoverFloor.
 FloodSwampWater_CoverFloor:
 |01F18A| LDA.w $0424
@@ -22243,6 +22881,7 @@ FloodSwampWater_CoverFloor:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0424; AND #$07; BNE .dont_step; LDA $0424; AND #$0C; LSR; TAX; REP #$20; LDA $0684; CMP $0688; BEQ .not_done; CLC; ADC WaterDrainSpeed.tub_fill,X; STA $0684; LDA $0686; CLC; ADC WaterDrainSpeed.tub_fill,X; STA $0686; REP #$10; LDY #RoomDrawObjectData.obj16B4; LDA $0688; SEC; SBC $0684; BEQ .adjust_mouth_spill; CMP #$0008; BNE .dont_adjust_mouth_spill; LDY #RoomDrawObjectData.obj168C; LDA #$0005; STA $0E; JSL AdjustWaterVomit; SEP #$30; SEP #$30; INC $0424; JSL AdjustWaterHDMAWindow; RTL; REP #$30; STZ $1E; LDX $0440; BEQ .skip_a; LDY #$0000; LDX $06B8,Y; LDA #$0003; STA $7F2000,X; XBA; STA $7F2002,X; LDA #$0A03; STA $7F3000,X; XBA; STA $7F3002,X; LDA #$0808; STA $7F2040,X; STA $7F2042,X; STA $7F3040,X; STA $7F3042,X; STA $7F3080,X; STA $7F3082,X; STA $7F30C0,X; STA $7F30C2,X; INY; INY; CPY $0440; BNE .next_a; LDX $049E; BEQ .skip_b; LDY #$0000; LDX $06EC,Y; LDA #$0003; STA $7F20C0,X; XBA; STA $7F20C2,X; LDA #$0A03; STA $7F30C0,X; XBA; STA $7F30C2,X; LDA #$0808; STA $7F2080,X; STA $7F2082,X; STA $7F3000,X; STA $7F3002,X; STA $7F3040,X; STA $7F3042,X; STA $7F3080,X; STA $7F3082,X; INY; INY; CPY $049E; BNE .next_b; STZ $11; STZ $B0; RTL. Transfers to AdjustWaterVomit, AdjustWaterHDMAWindow. Returns with RTL.
 ; The pointer table entry is |01F08F| dw FloodSwampWater_RiseInLevel.
 FloodSwampWater_RiseInLevel:
 |01F1DF| LDA.w $0424
@@ -22406,6 +23045,7 @@ UNREACHABLE_01F2D8:
 
 ;===================================================================================================
 
+; Data. Five words: $FFF8, $12F8, $1348, $1398, and $13E8. LDA.l FloodGateTileOffsets,X loads the indexed word. The same window then holds pool FloodDam .vectors, six words naming FloodDam_PrepTiles_init, FloodDam_PrepTiles, FloodDam_Expand, and FloodDam_Fill.
 ; The source line is |01F347| LDA.l FloodGateTileOffsets,X.
 FloodGateTileOffsets:
 |01F2E6| dw $FFF8
@@ -22430,6 +23070,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: JSL PrepDamFloodHDMA; LDA $B0; ASL A; TAX; JMP (.vectors,X). Transfers to PrepDamFloodHDMA, (.vectors,X). This window has no RTS or RTL.
 ; The source line is |028F51| JSL FloodDam.
 FloodDam:
 |01F2FC| JSL PrepDamFloodHDMA
@@ -22442,6 +23083,7 @@ FloodDam:
 
 ;===================================================================================================
 
+; Code. SEP #$30 and RTL.
 ; The source line is |01F333| BNE EXIT_01F307.
 #EXIT_01F307:
 |01F307| SEP #$30
@@ -22450,6 +23092,7 @@ FloodDam:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: INC $0470; LDA $0470; LSR A; STA $0686; SEC; SBC #$08; STA $00; LDA $0678; STA $0676; LDA $067A; CLC; ADC #$01; STA $067A; CLC; ADC $00; STA $0684; LDA $0470; AND #$0F; BNE EXIT_01F307; LDA $0470; CMP #$40; BNE .dont_advance; INC $B0; REP #$30; LDA $0470; LSR A; LSR A; LSR A; TAX; LDA FloodGateTileOffsets,X; TAY; LDX $0472; STX $08; LDA #$000A; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; STZ $0C; LDA #$0003; STA $0E; LDA $08; PHA; LDA #$0004; STA $0A; LDY $0C; LDA #$0881; STA $06; JSR FinalizeTranslucentOverlayStripes; PLA; CLC; ADC #$0006; STA $08; DEC $0E; BNE .add_next_stripe; JMP RoomDraw_CloseStripes. Transfers to FinalizeTranslucentOverlayStripes, RoomDraw_CloseStripes. This window has no RTS or RTL.
 ; The pointer table entry is |01F2F8| dw FloodDam_Expand.
 FloodDam_Expand:
 |01F30A| INC.w $0470
@@ -22563,12 +23206,14 @@ FloodDam_Expand:
 
 ;===================================================================================================
 
+; Code. Clears $045C. This window does not return.
 ; The pointer table entry is |01F2F0| dw FloodDam_PrepTiles_init.
 FloodDam_PrepTiles_init:
 |01F3A5| STZ.w $045C
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $0418; JSL BuildBG1QuadrantForUpload; LDA $045C; CLC; ADC #$04; STA $045C; INC $B0; RTL. Transfers to BuildBG1QuadrantForUpload. Returns with RTL.
 ; The pointer table entries are |01F2F2| dw FloodDam_PrepTiles, |01F2F4| dw FloodDam_PrepTiles, and |01F2F6| dw FloodDam_PrepTiles.
 FloodDam_PrepTiles:
 |01F3A8| STZ.w $0418
@@ -22586,6 +23231,7 @@ FloodDam_PrepTiles:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: INC $0684; LDA $0684; CLC; ADC $0676; CMP #$E1; BCC .exit; STZ $045C; STZ $11; STZ $B0; STZ $1E; STZ $1F; JSL IrisSpotlight_ResetTable; RTL. Transfers to IrisSpotlight_ResetTable. Returns with RTL.
 ; The pointer table entry is |01F2FA| dw FloodDam_Fill.
 FloodDam_Fill:
 |01F3BB| INC.w $0684
@@ -22780,6 +23426,7 @@ LightTorch:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSL AssertTranslucencySwap; LDA #$C0; STA $0333; BRA ExtinguishTorch. Transfers to AssertTranslucencySwap, ExtinguishTorch. This window has no RTS or RTL.
 ; The source line is |1D8F1F| JSL ExtinguishGanonTorch_adjust_translucency.
 ExtinguishGanonTorch_adjust_translucency:
 |01F494| JSL AssertTranslucencySwap
@@ -22791,6 +23438,7 @@ ExtinguishGanonTorch_adjust_translucency:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$C1; STA $0333. This window has no RTS or RTL.
 ; The source line is |1D8F17| JSL ExtinguishGanonTorch.
 ExtinguishGanonTorch:
 |01F49F| LDA.b #$C1
@@ -22798,6 +23446,7 @@ ExtinguishGanonTorch:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$C0; STA $08; STZ $09; PHA; PHB; LDA #^RoomDrawObjectData; PHA; PLB; REP #$30; LDA $0333; AND #$000F; ASL A; CLC; ADC $0478; TAY; LDA $0520,Y; AND #$00FF; TAX; LDA $0540,Y; ASL A; LSR A; STA $0540,Y; STA $7EFB40,X; AND #$3FFF; TAX; STX $08; LDY #RoomDrawObjectData.obj0EC2; JSR AdjustTorchLightingChange; LDY $0C; LDA #$FFFF; STA $1100,Y; SEP #$30; PLB; LDA #$01; STA $18; LDA $7EC005; BEQ .no_subscreen_changes; LDA $045A; BEQ .no_subscreen_changes; DEC A; STA $045A; CMP #$03; BCS .no_subscreen_changes; CMP #$00; BNE .only_fixed_color; LDA #$01; STA $1D; LDX $045A; LDA RoomEffectFixedColors,X; STA $7EC017; LDA #$0A; STA $11; STZ $B0; LDA $0333; AND #$0F; TAX; PLA; STZ $04F0,X; STZ $0333; RTL. Transfers to AdjustTorchLightingChange. Returns with RTL.
 ; The source line is |01CE8E| JSL ExtinguishTorch.
 ; The source line is |01F49D| BRA ExtinguishTorch.
 ExtinguishTorch:
@@ -22901,6 +23550,7 @@ ExtinguishTorch:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; LDA $0462; AND #$0003; ASL A; TAY; LDA $06B0,Y; ASL A; SEC; SBC #$0008; TAX; STX $048C; STX $08; PHX; LDY #$0004; LDA $7E2000,X; ORA #$2000; STA $7E2000,X; LDA $7E2080,X; ORA #$2000; STA $7E2080,X; LDA $7E2100,X; ORA #$2000; STA $7E2100,X; LDA $7E2180,X; ORA #$2000; STA $7E2180,X; INX; INX; DEY; BPL .next; JSR ForceFreshTilemapDMA; PLA; CLC; ADC #$0008; STA $08; JSR PrepNextTilemapUpdateDMA; JMP RoomDraw_CloseStripes. Transfers to ForceFreshTilemapDMA, PrepNextTilemapUpdateDMA, RoomDraw_CloseStripes. This window has no RTS or RTL.
 ; The source line is |0290C6| JSL MakeNearbyWallsHighPriority_Entering.
 MakeNearbyWallsHighPriority_Entering:
 |01F526| REP #$30
@@ -22963,6 +23613,7 @@ MakeNearbyWallsHighPriority_Entering:
 
 ;===================================================================================================
 
+; Code. Loads X from $048C and clears bit $2000 on the words at $7E2000,X, $7E2080,X, $7E2100,X, and $7E2180,X, advancing X by 2 while Y counts down from 4. Then calls ForceFreshTilemapDMA, adds $0008 to the saved X, calls PrepNextTilemapUpdateDMA, and jumps to RoomDraw_CloseStripes. The same window holds pool OpenTriforceDoor .tile_offset, four words naming RoomDrawObjectData.obj2556, obj2596, obj25D6, and obj2616.
 ; The source line is |029100| JSL MakeNearbyWallsLowPriority.
 MakeNearbyWallsLowPriority:
 |01F583| REP #$30
@@ -23026,6 +23677,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTL.
 ; The source line is |01F5E5| BNE EXIT_01F5D7.
 ; The source line is |01F5E9| BNE EXIT_01F5D7.
 ; The source line is |01F5FE| BNE EXIT_01F5D7.
@@ -23034,6 +23686,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA #$01; STA $02E4; LDA $C8; ORA $C9; BEQ .delay_sfx; DEC $C8; BNE EXIT_01F5D7; DEC $C9; BNE EXIT_01F5D7; LDA #$15; STA $012D; STZ $03EF; STZ $50; STZ $02E4; INC $B0; LDA $B0; AND #$03; BNE EXIT_01F5D7; REP #$30; LDA $B0; SEC; SBC #$0004; LSR A; TAX; LDA .tile_offset,X; TAY; LDX #$0000; LDA RoomDrawObjectData+0,Y; STA $7E21D8,X; LDA RoomDrawObjectData+2,Y; STA $7E2258,X; LDA RoomDrawObjectData+4,Y; STA $7E22D8,X; LDA RoomDrawObjectData+6,Y; STA $7E2358,X; TYA; CLC; ADC #$0008; TAY; INX; INX; CPX #$0010; BNE .next_draw; LDA #$0008; STA $0A; LDA #$0881; STA $06; LDX #$01D8; STX $08; STZ $0C; LDY $0C; JSR FinalizeTranslucentOverlayStripes; LDY $0C; LDA #$FFFF; STA $1100,Y; LDA $B0; CMP #$0010; BNE .finished; LDA #$0202; STA $7F216C; STA $7F21AC; LDA #$0200; STA $7F2172; STA $7F21B2; LDX #$0000; LDA #$0000; STA $7F202D,X; STA $7F206D,X; STA $7F20AD,X; STA $7F20ED,X; STA $7F212D,X; STA $7F216D,X; STA $7F21AD,X; INX; INX; CPX #$0006; BNE .next_tilemap_update; LDA #$FFC0; STA $0600; SEP #$20; STZ $11; STZ $B0; SEP #$30; LDA #$01; STA $18; RTL. Transfers to FinalizeTranslucentOverlayStripes. Returns with RTL.
 ; The source line is |029811| JSL OpenTriforceDoor.
 OpenTriforceDoor:
 |01F5D8| LDA.b #$01
@@ -23290,6 +23943,7 @@ UNREACHABLE_01F6B2:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2002,X; LDA RoomDrawObjectData+6,Y; STA $7E2082,X. This window has no RTS or RTL.
 ; The source line is |01F43F| JSR AdjustTorchLightingChange.
 ; The source line is |01F4DA| JSR AdjustTorchLightingChange.
 AdjustTorchLightingChange:
@@ -23307,6 +23961,7 @@ AdjustTorchLightingChange:
 
 ;===================================================================================================
 
+; Code. Clears $0C. This window does not return.
 ; The source line is |01CAFE| JSR ForceFreshTilemapDMA.
 ; The source line is |01ED3A| JSR ForceFreshTilemapDMA.
 ; The source line is |01F573| JSR ForceFreshTilemapDMA.
@@ -23316,6 +23971,7 @@ ForceFreshTilemapDMA:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0004; STA $0A; LDY $0C; LDA #$0880; STA $06; LDA $08; AND #$003F; CMP #$003A; BCC FinalizeTranslucentOverlayStripes; INC $06. This window has no RTS or RTL.
 ; The source line is |01B88E| JSR PrepNextTilemapUpdateDMA.
 ; The source line is |01D035| JSR PrepNextTilemapUpdateDMA.
 ; The source line is |01D1CE| JSR PrepNextTilemapUpdateDMA.
@@ -23345,6 +24001,7 @@ PrepNextTilemapUpdateDMA:
 
 ;===================================================================================================
 
+; Code. Packs $08 into a stripe header, writes stripe records, stores the end index in $0C, and returns with RTS. The same window holds pool ClearAndStripeExplodingWall .offset, sixteen words from $0004 through $0020 and from $0100 through $0800.
 ; The source line is |01F394| JSR FinalizeTranslucentOverlayStripes.
 ; The source line is |01F64E| JSR FinalizeTranslucentOverlayStripes.
 ; The source line is |01F776| BCC FinalizeTranslucentOverlayStripes.
@@ -23445,6 +24102,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Routine. Instructions: LDA #$0080; STA $06; STZ $0E; LDA $0454; CLC; ADC #$0003; STA $0A; SEC; SBC #$0006; CMP #$0002; BMI .no_adjust; STA $02; INC $0E; LDA #$0003; STA $0A; LDY $0C; LDX $0460; LDA $19C0,X; AND #$0002; BNE .next; INC $06; LDX $08; TXA; AND #$0040; LSR A; LSR A; LSR A; LSR A; XBA; STA $00; TXA; AND #$303F; LSR A; ORA $00; STA $00; TXA; AND #$0F80; LSR A; LSR A; ORA $00; STA $1100,Y; PHA; LDA $7E2000,X; STA $1104,Y; LDA $06; ORA #$0A00; STA $1102,Y; LDA $06; ORA #$0E00; STA $1110,Y; PLA; CLC; ADC #$04A0; STA $110E,Y; LDA $7E2080,X; STA $1106,Y; LDA $7E2100,X; STA $1108,Y; LDA $7E2180,X; STA $110A,Y; LDA $7E2200,X; STA $110C,Y; LDA $7E2280,X; STA $1112,Y; LDA $7E2300,X; STA $1114,Y; LDA $7E2380,X; STA $1116,Y; LDA $7E2400,X; STA $1118,Y; LDA $7E2480,X; STA $111A,Y; LDA $7E2500,X; STA $111C,Y; LDA $7E2580,X; STA $111E,Y; INC $08; INC $08; TYA; CLC; ADC #$0020; TAY; DEC $0A; BEQ .do_more; JMP .next; LDA $0E; BEQ .finished; DEC $0E; LDX $02; LDA $06; LSR A; BCS .dont_move_down; TXA; CLC; ADC #$0010; TAX; LDA .offset-2,X; CLC; ADC $08; STA $08; LDA #$0003; STA $0A; JMP .next; STY $0C; RTS. Returns with RTS.
 ; The source line is |01D6D2| JSR ClearAndStripeExplodingWall.
 ClearAndStripeExplodingWall:
 |01F80F| LDA.w #$0080
@@ -23691,6 +24349,7 @@ UNREACHABLE_01F906:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$30; STZ $B2; STZ $B4; LDY $BA; LDA [$B7],Y; CMP #$FFFF; BEQ .done; STA $00; JSR .draw_chunk; BRA .next; SEP #$30; RTS; SEP #$20; LDA [$B7],Y; AND #$FC; STA $08; INY; INY; LDA [$B7],Y; STA $04; STZ $05; LDA $01; LSR A; LSR A; LSR A; ROR $08; STA $09; INY; STY $BA; REP #$20; LDA $04; LDX $08; CMP #$00A4; BNE .draw_solid_floor; LDY #RoomDrawObjectData.obj05AA; LDA RoomDrawObjectData+0,Y; STA $7E2080,X; STA $7E2082,X; STA $7E2084,X; STA $7E2086,X; STA $7E2100,X; STA $7E2102,X; STA $7E2104,X; STA $7E2106,X; LDY #RoomDrawObjectData.obj063C; LDA RoomDrawObjectData+2,Y; STA $7E2000,X; STA $7E2002,X; STA $7E2004,X; STA $7E2006,X; LDY #RoomDrawObjectData.obj0642; LDA RoomDrawObjectData+2,Y; STA $7E2180,X; STA $7E2182,X; STA $7E2184,X; STA $7E2186,X; RTS; LDY $046A; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E2004,X; STA $7E2100,X; STA $7E2104,X; LDA RoomDrawObjectData+2,Y; STA $7E2002,X; STA $7E2006,X; STA $7E2102,X; STA $7E2106,X; LDA RoomDrawObjectData+8,Y; STA $7E2080,X; STA $7E2084,X; STA $7E2180,X; STA $7E2184,X; LDA RoomDrawObjectData+10,Y; STA $7E2082,X; STA $7E2086,X; STA $7E2182,X; STA $7E2186,X; RTS. Returns with RTS.
 ; The source line is |01B85C| JSR DrawRoomOverlay.
 DrawRoomOverlay:
 .next
@@ -23813,6 +24472,7 @@ DrawRoomOverlay:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; AND #$00FF; STA $04; BRA GetDoorDrawDataIndex_North. Transfers to GetDoorDrawDataIndex_North. This window has no RTS or RTL.
 ; The source line is |01D322| JMP.w GetDoorDrawDataIndex_North_clean_door_index.
 GetDoorDrawDataIndex_North_clean_door_index:
 |01FA48| LDA.w $0460
@@ -23823,6 +24483,7 @@ GetDoorDrawDataIndex_North_clean_door_index:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; PHA; AND #$000F; STA $04; TXA; AND #$1FFF; CMP DoorTilemapPositions_NorthMiddle; BCC .one_sided_door; TXA; SEC; SBC #$0500; STA $08; PHX; LDX $0460; LDA $1980,X; AND #$00FE; CMP #$0042; BCC .upper_layer_door; LDA $08; SEC; SBC #$0300; STA $08; LDA $0460; EOR #$0010; STA $0460; JSR GetDoorDrawDataIndex_South; JSR PrepNextTilemapUpdateDMA; LDY $0460; JSR LoadSingleDoorAttribute; PLX; STX $08; PLA; STA $0460. Transfers to GetDoorDrawDataIndex_South, PrepNextTilemapUpdateDMA, LoadSingleDoorAttribute. This window has no RTS or RTL.
 ; The source line is |01D2F9| JMP.w DoorStep1_North.
 DoorStep1_North:
 |01FA52| LDA.w $0460
@@ -23875,6 +24536,7 @@ DoorStep1_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0460; LDA $1980,X; AND #$00FE; LDX $0692; BEQ DrawDoorToTilemap_North; CPX #$0004; BEQ DrawDoorToTilemap_North; CMP #$0024; BEQ .advance_data_index; CMP #$0026; BEQ .advance_data_index; CMP #$0042; BCC .dont_advance_data_index; INX; INX; INX; INX; CMP #$0018; BEQ .shutter_door; CMP #$0044; BNE .not_shutter_door; INX; INX; LDY DoorAnimGFXDataOffset_North,X; BRA .continue. This window has no RTS or RTL.
 ; The source line is |01FA50| BRA GetDoorDrawDataIndex_North.
 ; The source line is |01FB4C| JSR GetDoorDrawDataIndex_North.
 GetDoorDrawDataIndex_North:
@@ -23922,6 +24584,7 @@ GetDoorDrawDataIndex_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR GetDoorGraphicsIndex; LDY DoorGFXDataOffset_North,X; LDX $0460; LDA $19A0,X; TAX; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; TYA; CLC; ADC #$0006; TAY; INX; INX; DEC $0E; BNE .next_draw; RTS. Transfers to GetDoorGraphicsIndex. Returns with RTS.
 ; The source line is |01D34D| JMP.w DrawDoorToTilemap_North.
 ; The source line is |01FAAA| BEQ DrawDoorToTilemap_North.
 ; The source line is |01FAAF| BEQ DrawDoorToTilemap_North.
@@ -23966,6 +24629,7 @@ GetDoorDrawDataIndex_North:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; AND #$00FF; STA $04; BRA GetDoorDrawDataIndex_South. Transfers to GetDoorDrawDataIndex_South. This window has no RTS or RTL.
 ; The source line is |01D32A| JMP.w GetDoorDrawDataIndex_South_clean_door_index.
 GetDoorDrawDataIndex_South_clean_door_index:
 |01FB09| LDA.w $0460
@@ -23976,6 +24640,7 @@ GetDoorDrawDataIndex_South_clean_door_index:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; PHA; AND #$000F; STA $04; TXA; AND #$1FFF; CMP DoorTilemapPositions_LowerLayerEntrance; BCS .one_sided_door; TXA; CLC; ADC #$0500; STA $08; PHX; LDX $0460; LDA $1980,X; AND #$00FE; CMP #$0042; BCC .upper_layer_door; LDA $08; CLC; ADC #$0300; STA $08; LDA $0460; EOR #$0010; STA $0460; JSR GetDoorDrawDataIndex_North; JSR PrepNextTilemapUpdateDMA; LDY $0460; JSR LoadSingleDoorAttribute; PLX; STX $08; PLA; STA $0460. Transfers to GetDoorDrawDataIndex_North, PrepNextTilemapUpdateDMA, LoadSingleDoorAttribute. This window has no RTS or RTL.
 ; The source line is |01D301| JMP.w DoorStep1_South.
 DoorStep1_South:
 |01FB13| LDA.w $0460
@@ -24028,6 +24693,7 @@ DoorStep1_South:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0460; LDA $1980,X; AND #$00FE; LDX $0692; BEQ DrawDoorToTilemap_South; CPX #$0004; BEQ DrawDoorToTilemap_South; CMP #$0042; BCC .dont_advance_data_index; INX; INX; INX; INX; CMP #$0018; BEQ .shutter_door; CMP #$0044; BNE .not_shutter_door; INX; INX; LDY DoorAnimGFXDataOffset_South,X; BRA .continue. This window has no RTS or RTL.
 ; The source line is |01FA8B| JSR GetDoorDrawDataIndex_South.
 ; The source line is |01FB11| BRA GetDoorDrawDataIndex_South.
 GetDoorDrawDataIndex_South:
@@ -24068,6 +24734,7 @@ GetDoorDrawDataIndex_South:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR GetDoorGraphicsIndex; LDY DoorGFXDataOffset_South,X; LDX $0460; LDA $19A0,X; TAX; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2080,X; LDA RoomDrawObjectData+2,Y; STA $7E2100,X; LDA RoomDrawObjectData+4,Y; STA $7E2180,X; TYA; CLC; ADC #$0006; TAY; INX; INX; DEC $0E; BNE .next_draw; RTS. Transfers to GetDoorGraphicsIndex. Returns with RTS.
 ; The source line is |01D355| JMP.w DrawDoorToTilemap_South.
 ; The source line is |01FB6B| BEQ DrawDoorToTilemap_South.
 ; The source line is |01FB70| BEQ DrawDoorToTilemap_South.
@@ -24110,6 +24777,7 @@ GetDoorDrawDataIndex_South:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; AND #$00FF; STA $04; BRA GetDoorDrawDataIndex_West. Transfers to GetDoorDrawDataIndex_West. This window has no RTS or RTL.
 ; The source line is |01D332| JMP.w GetDoorDrawDataIndex_West_clean_door_index.
 GetDoorDrawDataIndex_West_clean_door_index:
 |01FBC0| LDA.w $0460
@@ -24120,6 +24788,7 @@ GetDoorDrawDataIndex_West_clean_door_index:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; PHA; AND #$000F; STA $04; TXA; AND #$07FF; CMP DoorTilemapPositions_WestMiddle; BCC .one_sided_door; TXA; SEC; SBC #$0010; STA $08; PHX; LDX $0460; LDA $1980,X; AND #$00FE; CMP #$0042; BCC .upper_layer_door; LDA $08; SEC; SBC #$000C; STA $08; LDA $0460; EOR #$0010; STA $0460; JSR GetDoorDrawDataIndex_East; JSR PrepNextTilemapUpdateDMA; LDY $0460; JSR LoadSingleDoorAttribute; PLX; STX $08; PLA; STA $0460. Transfers to GetDoorDrawDataIndex_East, PrepNextTilemapUpdateDMA, LoadSingleDoorAttribute. This window has no RTS or RTL.
 ; The source line is |01D309| JMP.w DoorStep1_West.
 DoorStep1_West:
 |01FBCA| LDA.w $0460
@@ -24172,6 +24841,7 @@ DoorStep1_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0460; LDA $1980,X; AND #$00FE; LDX $0692; BEQ DrawDoorToTilemap_West; CPX #$0004; BEQ DrawDoorToTilemap_West; CMP #$0042; BCC .dont_advance_data_index; INX; INX; INX; INX; CMP #$0018; BEQ .shutter_door; CMP #$0044; BNE .not_shutter_door; INX; INX; LDY DoorAnimGFXDataOffset_West,X; BRA .continue. This window has no RTS or RTL.
 ; The source line is |01FBC8| BRA GetDoorDrawDataIndex_West.
 ; The source line is |01FCC1| JSR GetDoorDrawDataIndex_West.
 GetDoorDrawDataIndex_West:
@@ -24212,6 +24882,7 @@ GetDoorDrawDataIndex_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR GetDoorGraphicsIndex; LDY DoorGFXDataOffset_West,X; LDX $0460; LDA $19A0,X; TAX; LDA #$0003; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next_draw; RTS. Transfers to GetDoorGraphicsIndex. Returns with RTS.
 ; The source line is |01D35D| JMP.w DrawDoorToTilemap_West.
 ; The source line is |01FC22| BEQ DrawDoorToTilemap_West.
 ; The source line is |01FC27| BEQ DrawDoorToTilemap_West.
@@ -24257,6 +24928,7 @@ GetDoorDrawDataIndex_West:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; AND #$00FF; STA $04; BRA GetDoorDrawDataIndex_East. Transfers to GetDoorDrawDataIndex_East. This window has no RTS or RTL.
 ; The source line is |01D335| JMP.w GetDoorDrawDataIndex_East_clean_door_index.
 GetDoorDrawDataIndex_East_clean_door_index:
 |01FC7E| LDA.w $0460
@@ -24267,6 +24939,7 @@ GetDoorDrawDataIndex_East_clean_door_index:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0460; PHA; AND #$000F; STA $04; TXA; AND #$07FF; CMP DoorTilemapPositions_EastWall; BCS .one_sided_door; TXA; CLC; ADC #$0010; STA $08; PHX; LDX $0460; LDA $1980,X; AND #$00FE; CMP #$0042; BCC .upper_layer_door; LDA $08; CLC; ADC #$000C; STA $08; LDA $0460; EOR #$0010; STA $0460; JSR GetDoorDrawDataIndex_West; JSR PrepNextTilemapUpdateDMA; LDY $0460; JSR LoadSingleDoorAttribute; PLX; STX $08; PLA; STA $0460. Transfers to GetDoorDrawDataIndex_West, PrepNextTilemapUpdateDMA, LoadSingleDoorAttribute. This window has no RTS or RTL.
 ; The source line is |01D30C| JMP.w DoorStep1_East.
 DoorStep1_East:
 |01FC88| LDA.w $0460
@@ -24319,6 +24992,7 @@ DoorStep1_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX $0460; LDA $1980,X; AND #$00FE; LDX $0692; BEQ DrawDoorToTilemap_East; CPX #$0004; BEQ DrawDoorToTilemap_East; CMP #$0042; BCC .dont_advance_data_index; INX; INX; INX; INX; CMP #$0018; BEQ .shutter_door; CMP #$0044; BNE .not_shutter_door; INX; INX; LDY DoorAnimGFXDataOffset_East,X; BRA .continue. This window has no RTS or RTL.
 ; The source line is |01FC03| JSR GetDoorDrawDataIndex_East.
 ; The source line is |01FC86| BRA GetDoorDrawDataIndex_East.
 GetDoorDrawDataIndex_East:
@@ -24359,6 +25033,7 @@ GetDoorDrawDataIndex_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: JSR GetDoorGraphicsIndex; LDY DoorGFXDataOffset_East,X; LDX $0460; LDA $19A0,X; TAX; LDA #$0003; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2002,X; LDA RoomDrawObjectData+2,Y; STA $7E2082,X; LDA RoomDrawObjectData+4,Y; STA $7E2102,X; LDA RoomDrawObjectData+6,Y; STA $7E2182,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next_draw; RTS. Transfers to GetDoorGraphicsIndex. Returns with RTS.
 ; The source line is |01D360| JMP.w DrawDoorToTilemap_East.
 ; The source line is |01FCE0| BEQ DrawDoorToTilemap_East.
 ; The source line is |01FCE5| BEQ DrawDoorToTilemap_East.
@@ -24404,6 +25079,7 @@ GetDoorDrawDataIndex_East:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDX #$0056; LDY DoorGFXDataOffset_North,X; LDX $0460; LDA $19A0,X; TAX; LDA #$0004; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; TYA; CLC; ADC #$0008; TAY; INX; INX; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |01D36E| JMP.w ClearDoorCurtainsFromTilemap.
 ClearDoorCurtainsFromTilemap:
 |01FD3C| LDX.w #$0056
@@ -24448,6 +25124,7 @@ ClearDoorCurtainsFromTilemap:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY $0460; LDA $1980,Y; AND #$00FE; TAX; LDY $04; LDA $068C; AND BitMasks,Y; BEQ .exit; LDA DoorwayReplacementDoorGFX,X; TAX; RTS. Returns with RTS.
 ; The source line is |01FAD5| JSR GetDoorGraphicsIndex.
 ; The source line is |01FB8C| JSR GetDoorGraphicsIndex.
 ; The source line is |01FC43| JSR GetDoorGraphicsIndex.
@@ -24473,6 +25150,7 @@ GetDoorGraphicsIndex:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDY #RoomDrawObjectData.obj31EA; JSR ClearExplodingWallFromTilemap_ClearOnePair; LDA $0454; DEC A; STA $0E; BEQ .skip; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; STA $7E2080,X; STA $7E2100,X; STA $7E2180,X; STA $7E2200,X; STA $7E2280,X; STA $7E2300,X; STA $7E2380,X; STA $7E2400,X; STA $7E2480,X; STA $7E2500,X; STA $7E2580,X; INX; INX; DEC $0E; BNE .next; INY; INY. Transfers to ClearExplodingWallFromTilemap_ClearOnePair. This window has no RTS or RTL.
 ; The source line is |01D38A| JMP.w ClearExplodingWallFromTilemap.
 ClearExplodingWallFromTilemap:
 |01FD90| LDY.w #RoomDrawObjectData.obj31EA
@@ -24517,6 +25195,7 @@ ClearExplodingWallFromTilemap:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA #$0002; STA $0E; LDA RoomDrawObjectData+0,Y; STA $7E2000,X; LDA RoomDrawObjectData+2,Y; STA $7E2080,X; LDA RoomDrawObjectData+4,Y; STA $7E2100,X; LDA RoomDrawObjectData+6,Y; STA $7E2180,X; LDA RoomDrawObjectData+8,Y; STA $7E2200,X; LDA RoomDrawObjectData+10,Y; STA $7E2280,X; LDA RoomDrawObjectData+12,Y; STA $7E2300,X; LDA RoomDrawObjectData+14,Y; STA $7E2380,X; LDA RoomDrawObjectData+16,Y; STA $7E2400,X; LDA RoomDrawObjectData+18,Y; STA $7E2480,X; LDA RoomDrawObjectData+20,Y; STA $7E2500,X; LDA RoomDrawObjectData+22,Y; STA $7E2580,X; INX; INX; TYA; CLC; ADC #$0018; TAY; DEC $0E; BNE .next; RTS. Returns with RTS.
 ; The source line is |01FD93| JSR ClearExplodingWallFromTilemap_ClearOnePair.
 ClearExplodingWallFromTilemap_ClearOnePair:
 |01FDD9| LDA.w #$0002
@@ -24574,6 +25253,7 @@ ClearExplodingWallFromTilemap_ClearOnePair:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STA $08; LDA #$0004; STA $0A; LDX $08; LDA $7E2000,X; STA $00; LDA $7E2002,X; STA $02; LDA $7E2004,X; STA $04; LDA $7E2006,X; STA $06; LDX #$0006; LDA $00,X; STZ $00,X; AND #$03FE; CMP #$00EE; BEQ .skip; CMP #$00FE; BEQ .skip; LDA #$0020; STA $00,X; DEX; DEX; BPL .next; LDA $08; LSR A; TAX; SEP #$20; LDA $00; STA $7F2000,X; LDA $02; STA $7F2001,X; LDA $04; STA $7F2002,X; LDA $06; STA $7F2003,X; REP #$20; LDA $08; CLC; ADC #$0080; STA $08; DEC $0A; BNE .next_super; RTS. Returns with RTS.
 ; The source line is |01B892| JSR ApplyOverlayStamp.
 ApplyOverlayStamp:
 |01FE3F| STA.b $08
@@ -24657,6 +25337,7 @@ NULL_01FEAA:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $9C; AND #$1F; CMP $7EC017; BEQ EXIT_01FED1; DEC A; BCS .darkening; INC A; INC A; STA $00. This window has no RTS or RTL.
 ; The source line is |028D37| JSL ApplyGrayscaleFixed_Incremental.
 ; The source line is |028F1A| JSL ApplyGrayscaleFixed_Incremental.
 ; The source line is |028F9E| JSL ApplyGrayscaleFixed_Incremental.
@@ -24698,12 +25379,14 @@ ApplyGrayscaleFixed_Parameterized:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. The body is RTL.
 ; The source line is |01FEB8| BEQ EXIT_01FED1.
 #EXIT_01FED1:
 |01FED1| RTL
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: LDA $0647; BNE .negative; LDA $7EC011; CLC; ADC #$10; CMP #$C0; BNE .set; INC $0647; BRA .set; LDA $7EC011; SEC; SBC #$10; BNE .set. This window has no RTS or RTL.
 ; The source line is |07995F| JSL HandleZapMosaic.
 HandleZapMosaic:
 |01FED2| LDA.w $0647
@@ -24726,6 +25409,7 @@ HandleZapMosaic:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: STZ $0647; STA $7EC011; LDA #$09; STA $94; LDA $7EC011; LSR A; ORA #$03; STA $95; RTL. Returns with RTL.
 ; The source line is |079998| JSL ResetZapMosaic.
 #ResetZapMosaic:
 |01FEF0| STZ.w $0647
@@ -24745,6 +25429,7 @@ HandleZapMosaic:
 
 ;===================================================================================================
 
+; Code. Sets $0476 to $01. If $044A is zero, adds $10 to $A0. If $044A is not $02, sets $EE to $01. $047A is cleared on both paths. Then JML SetAndSaveVisitedQuadrantFlags.
 ; The source line is |0787E2| JSL HandleLayerChange.
 ; The source line is |07BC08| JSL HandleLayerChange.
 ; The source line is |07C6A1| JSL HandleLayerChange.
@@ -24776,6 +25461,7 @@ HandleLayerChange:
 
 ;===================================================================================================
 
+; Code. Routine. Instructions: REP #$20; LDA $E2; STA $7EC180; LDA $E8; STA $7EC182; LDA $20; STA $7EC184; LDA $22; STA $7EC186; LDA $0600; STA $7EC188; LDA $0604; STA $7EC18A; LDA $0608; STA $7EC18C; LDA $060C; STA $7EC18E; LDA $0610; STA $7EC190; LDA $0612; STA $7EC192; LDA $0614; STA $7EC194; LDA $0616; STA $7EC196; LDA $0618; STA $7EC198; LDA $061C; STA $7EC19A; LDA $A6; STA $7EC19C; LDA $A9; STA $7EC19E; SEP #$20; LDA $2F; STA $7EC1A6; LDA $EE; STA $7EC1A7; LDA $0476; STA $7EC1A8; LDA $6C; STA $7EC1A9; LDA $A4; STA $7EC1AA; RTL. Returns with RTL.
 ; The source line is |07F4F2| JSL CacheCameraProperties.
 CacheCameraProperties:
 |01FF28| REP #$20
@@ -24853,6 +25539,7 @@ CacheCameraProperties:
 
 ;===================================================================================================
 
+; Code. If $02E0 is zero and $7EF356 is nonzero, returns with RTL. Otherwise, if $7EF357 is nonzero, clears $02E0. Then sets $4B to $0C, loads A with $2A, and if $1B is nonzero replaces A with $14 and stores it in $11, then RTL.
 ; The source line is |07A9F5| JSL CheckAbilityToSwim.
 ; The source line is |08A86D| JSL CheckAbilityToSwim.
 CheckAbilityToSwim:

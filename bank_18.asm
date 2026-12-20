@@ -231,6 +231,7 @@ org $188000
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat byte, Repeat word, Raw block, Copy past, EXT Raw block, End of GFX D1. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D091| db ^GFX_D1, |00D170| db >GFX_D1, and |00D24F| db <GFX_D1.
 GFX_D1:
 |18829B| db $25 ; Repeat byte
@@ -709,6 +710,7 @@ GFX_D1:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, Copy past, EXT Raw block, End of GFX D2. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D092| db ^GFX_D2, |00D171| db >GFX_D2, and |00D250| db <GFX_D2.
 GFX_D2:
 |18865E| db $02 ; Raw block
@@ -1303,6 +1305,7 @@ GFX_D2:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Copy past, Repeat word, EXT Raw block, Repeat byte, EXT Copy past, End of GFX D3. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D093| db ^GFX_D3, |00D172| db >GFX_D3, and |00D251| db <GFX_D3.
 GFX_D3:
 |188A97| db $17 ; Raw block
@@ -1679,6 +1682,7 @@ GFX_D3:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, Repeat byte, Raw block, Copy past, EXT Copy past, Repeat word, End of GFX D4. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D094| db ^GFX_D4, |00D173| db >GFX_D4, and |00D252| db <GFX_D4.
 GFX_D4:
 |188F0A| db $E4, $2B ; EXT Repeat byte
@@ -2003,6 +2007,7 @@ GFX_D4:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, Copy past, End of GFX D5. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D095| db ^GFX_D5, |00D174| db >GFX_D5, and |00D253| db <GFX_D5.
 GFX_D5:
 |189151| db $05 ; Raw block
@@ -2537,6 +2542,7 @@ GFX_D5:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat word, Repeat byte, Raw block, Copy past, EXT Repeat byte, End of GFX D6. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D096| db ^GFX_D6, |00D175| db >GFX_D6, and |00D254| db <GFX_D6.
 GFX_D6:
 |18941E| db $45 ; Repeat word
@@ -3047,6 +3053,7 @@ GFX_D6:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat byte, Raw block, Copy past, Repeat word, EXT Repeat byte, EXT Raw block, End of GFX D7. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D097| db ^GFX_D7, |00D176| db >GFX_D7, and |00D255| db <GFX_D7.
 GFX_D7:
 |1896CC| db $25 ; Repeat byte
@@ -3255,6 +3262,7 @@ GFX_D7:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat byte, Raw block, Copy past, Repeat word, EXT Repeat byte, EXT Raw block, End of GFX D8. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D098| db ^GFX_D8, |00D177| db >GFX_D8, and |00D256| db <GFX_D8.
 GFX_D8:
 |189939| db $25 ; Repeat byte
@@ -3699,6 +3707,7 @@ GFX_D8:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, Raw block, Repeat word, EXT Raw block, EXT Copy past, Copy past, Repeat byte, End of GFX D9. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D099| db ^GFX_D9, |00D178| db >GFX_D9, and |00D257| db <GFX_D9.
 GFX_D9:
 |189DE7| db $E4, $8F ; EXT Repeat byte
@@ -3905,6 +3914,7 @@ GFX_D9:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat byte, Raw block, Repeat word, EXT Raw block, Increment fill, Copy past, End of GFX DA. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D09A| db ^GFX_DA, |00D179| db >GFX_DA, and |00D258| db <GFX_DA.
 GFX_DA:
 |18A0B4| db $27 ; Repeat byte
@@ -4437,6 +4447,7 @@ GFX_DA:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Copy past, EXT Copy past, End of GFX DB. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D09B| db ^GFX_DB, |00D17A| db >GFX_DB, and |00D259| db <GFX_DB.
 GFX_DB:
 |18A7D9| db $0F ; Raw block
@@ -4462,6 +4473,7 @@ GFX_DB:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat byte, Raw block, Repeat word, Copy past, EXT Raw block, End of GFX DC. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |00D09C| db ^GFX_DC, |00D17B| db >GFX_DC, and |00D25A| db <GFX_DC.
 GFX_DC:
 |18A807| db $22 ; Repeat byte
@@ -6898,6 +6910,7 @@ Module0E_03_02_BrightenMap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Returns with RTL.
 ; The source line is |18BC06| BNE EXIT_18BC0B.
 ; The source line is |18BC0E| BNE EXIT_18BC0B.
 #EXIT_18BC0B:
@@ -7037,6 +7050,7 @@ Module0E_03_00_DarkenAndPrep:
 
 ;===================================================================================================
 
+; Code. Decrements $13. BNE .exit is taken while $13 is nonzero, and that path returns with RTL without restoring registers. When $13 reaches zero, it calls EnableForceBlank, increments $0200, restores $99, $E0, $E2, $E6, and $E8 from $7EC225, $7EC200, $7EC202, $7EC204, and $7EC206, clears $E4 and $EA, restores $011A and $011C from $7EC221 and $7EC223, increments $15, then returns with RTL.
 ; The pointer table entry is |0AE0D6| dl UnderworldMap_RecoverRegisters.
 UnderworldMap_RecoverRegisters:
 |18BCF7| DEC.b $13
@@ -7081,6 +7095,7 @@ UnderworldMap_RecoverRegisters:
 
 ;===================================================================================================
 
+; Code. Calls OrientLampLightCone, increments $13, and compares $13 with #$0F. BNE .exit is taken while $13 is not $0F, and that path returns with RTL. When $13 is $0F, it copies $010C into $10, clears $11, $0200, and $B0, writes #$0F to $13, restores $9B from $7EC229, then returns with RTL.
 ; The pointer table entry is |0AE0DF| dl UnderworldMap_RecoverLightCone.
 UnderworldMap_RecoverLightCone:
 |18BD39| JSL OrientLampLightCone
@@ -7109,6 +7124,7 @@ UnderworldMap_RecoverLightCone:
 
 ;===================================================================================================
 
+; Data. Stripe packets. Trailing comments name VRAM destinations, byte counts, and transfer directions. The body ends with db $FF and the comment end of stripes data. Cited load-table bytes store the bank, high, and low of this address.
 ; The load table entries are |009395| db ^DungeonMap_BG3Tilemap, |00938C| db >DungeonMap_BG3Tilemap, and |009383| db DungeonMap_BG3Tilemap.
 DungeonMap_BG3Tilemap:
 |18BD5C| dw $4260, $0100 ; VRAM $C084 | 2 bytes | Horizontal

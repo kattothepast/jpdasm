@@ -3873,6 +3873,7 @@ NULL_0FF4F0:
 
 ;===================================================================================================
 
+; Data. Twenty-one 16-bit words. LoadUnderworldTileTypes indexes this table with X equal to twice the low byte of $0AA2 and uses the loaded word as Y when it copies custom tile-type bytes.
 ; The source line is |0FFD72| LDA.w CustomTileTypesOffset,X.
 CustomTileTypesOffset:
 |0FF780| dw $0000, $0000, $0000, $0080, $0080, $0100, $0100, $0100
@@ -3881,6 +3882,7 @@ CustomTileTypesOffset:
 
 ;===================================================================================================
 
+; Data. $180 tile-type bytes from $0FF7AA through the byte before CustomUnderworldTileTypes. LoadDefaultTileTypes copies six $40-byte windows from offsets +$000, +$040, +$080, +$0C0, +$100, and +$140 into $7EFE00, $7EFE40, $7EFE80, $7EFEC0, $7EFF00, and $7EFFC0.
 ; The source line is |0FFD2E| LDA.l UnderworldTileTypes+$000,X.
 ; The source line is |0FFD36| LDA.l UnderworldTileTypes+$040,X.
 ; The source line is |0FFD3E| LDA.l UnderworldTileTypes+$080,X.
@@ -4172,6 +4174,7 @@ LoadUnderworldTileTypes:
 
 ;===================================================================================================
 
+; Data. Tile-type bytes indexed by X. The cited loads read OverworldTileTypes,X. One consumer then compares the byte with #$10 and #$1C. Another compares it with #$50, #$52, #$54, and #$58 before a possible store to $012E. A third returns the loaded byte with RTL.
 ; The source line is |00886E| LDA.l OverworldTileTypes,X.
 ; The source line is |1BBEFD| LDA.l OverworldTileTypes,X.
 ; The source line is |1BBF2A| LDA.l OverworldTileTypes,X.

@@ -209,6 +209,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes $10 and loads the module vector bytes from .low,Y, .high,Y, and .bank,Y into $03, $04, and $05, then jumps with JML.w [$0003].
 ; The source line is |008056| JSL RunModule.
 RunModule:
 |0080B5| LDY.b $10 ; MODE
@@ -479,12 +480,14 @@ NoIRQThread:
 
 ;===================================================================================================
 
+; Code. Returns with RTI.
 ; The pointer table entries are |00FFE4| dw Interrupt_Unused, |00FFE8| dw Interrupt_Unused, |00FFF4| dw Interrupt_Unused, |00FFF6| dw Interrupt_Unused, |00FFF8| dw Interrupt_Unused, and |00FFFA| dw Interrupt_Unused.
 Interrupt_Unused:
 |00822C| RTI
 
 ;===================================================================================================
 
+; Code. Calls UpdateIRQGFX, writes $FF to VTIMEL, clears VTIMEH, enables NMI, IRQ, and automatic joypad read, copies the window, color-math, scroll, screen, and brightness bytes into the PPU registers, writes HDMAEN from $9B, swaps the stack with $1F0A, restores B, D, Y, X, and A, and returns with RTI.
 ; The source line is |008149| JMP.w SwitchThread.
 SwitchThread:
 |00822D| JSR UpdateIRQGFX
@@ -686,6 +689,7 @@ IRQ:
 
 ;===================================================================================================
 
+; Code. Sets A to 16-bit, stores $0188 in $02, loads $007F into A, and branches to EraseTilemaps.
 ; The source line is |0CCDA1| JSL EraseTilemaps_bg3.
 ; The source line is |0EE649| JSL EraseTilemaps_bg3.
 EraseTilemaps_bg3:
@@ -700,6 +704,7 @@ EraseTilemaps_bg3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets A to 16-bit, stores $007F in $02, loads $0300 into A, and branches to EraseTilemaps.
 ; The source line is |0AE138| JSL EraseTilemaps_dungeonmap.
 EraseTilemaps_dungeonmap:
 |00833F| REP #$20
@@ -713,6 +718,7 @@ EraseTilemaps_dungeonmap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets A to 16-bit, stores $007F in $02, and loads $01EC into A. The next label is EraseTilemaps.
 ; The source line is |02805F| JSL EraseTilemaps_normal.
 ; The source line is |028492| JSL EraseTilemaps_normal.
 ; The source line is |028506| JSL EraseTilemaps_normal.
@@ -946,6 +952,7 @@ ClearOAMBuffer:
 
 ;===================================================================================================
 
+; Data. One word, $700000. Consumers load SaveFileOffsets,X. SaveGameFile and ParseText_WritePlayerName set X from $701FFE, named SRAMOFF.
 ; The source line is |008954| LDA.l SaveFileOffsets,X.
 ; The source line is |0CDB51| LDA.l SaveFileOffsets,X.
 ; The source line is |0EEFF0| LDA.l SaveFileOffsets,X.
@@ -954,6 +961,7 @@ SaveFileOffsets:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Four words, $700000, $700500, $700A00, and $700F00. symbols_sram.asm names those addresses FILE1MAIN, FILE2MAIN, FILE3MAIN, and FILE1COPY. Consumers load SaveFileCopyOffsets,X and use the word as an SRAM address.
 ; The source line is |09F5F1| LDA.l SaveFileCopyOffsets,X.
 ; The source line is |0CCCD2| LDA.l SaveFileCopyOffsets,X.
 ; The source line is |0CCDF5| LDA.l SaveFileCopyOffsets,X.
@@ -982,6 +990,7 @@ PushblockGfxPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Eight WRAM graphics addresses. The indexed load is stored in $0AC0, and that value plus $0180 is stored in $0AC2. Trailing comments name the eight entries vertical, slash1, left-up, horizontal, up-left, slash2, slash whiff, and slash3.
 ; The source line is |008691| LDA.w SwordGfxPointers,X.
 SwordGfxPointers:
 |00849C| dw $7E9000, $7E9020, $7E9060, $7E91E0 ; vertical, slash1, left-up, horizontal
@@ -989,6 +998,7 @@ SwordGfxPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Three WRAM graphics addresses, $7E9300, $7E9340, and $7E9380. The indexed load is stored in $0AC4, and that value plus $00C0 is stored in $0AC6. Trailing comments name the three entries down, up, and side.
 ; The source line is |0086A1| LDA.w ShieldGfxPointers,X.
 ShieldGfxPointers:
 |0084AC| dw $7E9300 ; down
@@ -997,6 +1007,7 @@ ShieldGfxPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. WRAM graphics addresses, plus a local .offsets table of addends. The indexed load of LinkItemGfxPointers,X is stored in $0AC8, and that value plus LinkItemGfxPointers.offsets,X is stored in $0ACA.
 ; The source line is |0086BC| LDA.w LinkItemGfxPointers,X.
 ; The source line is |0086C4| ADC.w LinkItemGfxPointers.offsets,X.
 LinkItemGfxPointers:
@@ -1050,6 +1061,7 @@ LinkItemGfxPointers:
 
 ;===================================================================================================
 
+; Data. Local tables .step and .offset. The indexed load of RupeeTile.step,X is stored in $7EC013. $7EB280 plus RupeeTile.offset,X is stored in $0AE0, and that value plus $0060 is stored in $0AE2.
 ; The source line is |008736| LDA.w RupeeTile.step,X.
 ; The source line is |008741| ADC.w RupeeTile.offset,X.
 RupeeTile:
@@ -1069,6 +1081,7 @@ RupeeTile:
 
 ;===================================================================================================
 
+; Data. Three words, $7EB340, $7EB400, and $7EB4C0. symbols_wram.asm names $7EB340 GFX_PEGS. No load of the label StarTileOffset was found.
 StarTileOffset:
 |0085F6| dw $7EB340
 |0085F8| dw $7EB400
@@ -1714,6 +1727,7 @@ InitializeMemoryAndSRAM:
 
 ;===================================================================================================
 
+; Code. Builds a Map16 index from $00, $02, $0708, $070A, $070C, and $070E, loads the tile word from $7E2000,X, indexes Map16Definitions, then OverworldTileTypes. If the type is below $10 or at least $1C it returns the type in A. Otherwise it ORs bit $40 of the high Map16 byte into the type and returns with RTL.
 ; The source line is |06E8D0| JSL GetOverworldTileType.
 ; The source line is |07DC13| JSL GetOverworldTileType.
 ; The source line is |088A4F| JSL GetOverworldTileType.
@@ -1928,6 +1942,7 @@ LoadIntroSongBank:
 
 ;===================================================================================================
 
+; Code. Loads the 24-bit address of SongBank_Overworld_Main into $00 and $01, then the bank byte into A. The next label is PrepareAPUTransfer.
 ; The source line is |02845E| JSL LoadOverworldSongs.
 ; The source line is |09F668| JSL LoadOverworldSongs.
 LoadOverworldSongs:
@@ -1941,6 +1956,7 @@ LoadOverworldSongs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores A in $02, sets SEI, calls LoadSongBank, clears CLI, and returns with RTL.
 ; The source line is |00892F| BRA PrepareAPUTransfer.
 ; The source line is |00893B| BRA PrepareAPUTransfer.
 PrepareAPUTransfer:
@@ -1956,6 +1972,7 @@ PrepareAPUTransfer:
 
 ;===================================================================================================
 
+; Code. Loads the 24-bit address of SongBank_Underworld_Main into $00, $01, and A, and branches to PrepareAPUTransfer.
 ; The source line is |029AFD| JSL LoadUnderworldSongs.
 LoadUnderworldSongs:
 |008925| LDA.b #SongBank_Underworld_Main
@@ -1969,6 +1986,7 @@ LoadUnderworldSongs:
 
 ;===================================================================================================
 
+; Code. Loads the 24-bit address of SongBank_Credits_Main into $00, $01, and A, and branches to PrepareAPUTransfer.
 ; The source line is |029F39| JSL LoadCreditsSongs.
 LoadCreditsSongs:
 |008931| LDA.b #SongBank_Credits_Main
@@ -2017,6 +2035,7 @@ EnableForceBlank:
 
 ;===================================================================================================
 
+; Code. Sets the data bank to $70, loads SaveFileOffsets,X with X from $701FFE, copies $7EF000 through $7EF4FF to the save slot and to the slot plus $0F00, sums $7EF000 through $7EF4FD, stores $5A5A minus that sum at $7EF4FE and at both SRAM checksums, and returns with RTL.
 ; The source line is |09F5DB| JSL SaveGameFile.
 ; The source line is |09F607| JSL SaveGameFile.
 ; The source line is |0EE6B1| JSL SaveGameFile.
@@ -2609,6 +2628,7 @@ DoNMIUpdates:
 
 ;===================================================================================================
 
+; Code. Loads TilemapUpload_HighBytes,X from $0116 into VMADDH, DMAs $0800 bytes from $001000 to VRAM, clears $1000, and clears $0710. The body has no return. The next label is NMI_NoTileUpdates.
 ; The pointer table entry is |008C80| dw NMI_UploadTilemap.
 NMI_UploadTilemap:
 |008CB0| LDX.w $0116
@@ -2643,12 +2663,14 @@ NMI_UploadTilemap:
 
 ;===================================================================================================
 
+; Code. Returns with RTS.
 ; The pointer table entry is |008C7E| dw NMI_NoTileUpdates.
 NMI_NoTileUpdates:
 |008CE3| RTS
 
 ;===================================================================================================
 
+; Code. DMAs $0780 bytes from $7F0000 to VRAM word $7C00, clears $0710, and returns with RTS.
 ; The pointer table entry is |008C82| dw NMI_UploadBG3Text.
 NMI_UploadBG3Text:
 |008CE4| REP #$10
@@ -2682,6 +2704,7 @@ NMI_UploadBG3Text:
 
 ;===================================================================================================
 
+; Code. Sets DMA0MODE to $1801 and DMA0ADDRB to $00, builds VMAIN from the high bit of $1101, takes the DMA size from $1100 AND $3FFF, and from Y $0000 stores $1102,Y in VMADDR, DMAs that size of bytes from $1104 plus the running Y, advances Y by the size plus $02, and repeats when $1103,Y has bit 7 clear, including $00. Then it clears $0710 and returns with RTS.
 ; The pointer table entry is |008C84| dw NMI_UpdateOWScroll.
 NMI_UpdateOWScroll:
 |008D13| REP #$10
@@ -2742,6 +2765,7 @@ NMI_UpdateOWScroll:
 
 ;===================================================================================================
 
+; Code. Sets DMA from $7F2000, sets X to $0000 and A to $0080, and branches to NMI_HandleArbitraryTilemap.
 ; The pointer table entry is |008C86| dw NMI_UpdateSubscreenOverlay.
 NMI_UpdateSubscreenOverlay:
 |008D62| LDA.b #$7F
@@ -2761,6 +2785,7 @@ NMI_UpdateSubscreenOverlay:
 
 ;===================================================================================================
 
+; Code. Sets DMA from $7F2000, sets X to $0000 and A to $0040, and branches to NMI_HandleArbitraryTilemap.
 ; The pointer table entry is |008C98| dw NMI_UploadSubscreenOverlayFormer.
 NMI_UploadSubscreenOverlayFormer:
 |008D7C| LDA.b #$7F
@@ -2781,6 +2806,7 @@ NMI_UploadSubscreenOverlayFormer:
 
 ;===================================================================================================
 
+; Code. Sets DMA from $7F3000, sets X to $0040 and A to $0080. The next label is NMI_HandleArbitraryTilemap.
 ; The pointer table entry is |008C96| dw NMI_UploadSubscreenOverlayLatter.
 NMI_UploadSubscreenOverlayLatter:
 |008D96| LDA.b #$7F
@@ -2868,6 +2894,7 @@ NMI_HandleArbitraryTilemap:
 
 ;===================================================================================================
 
+; Code. DMAs $0040 bytes from $7EC880 to VRAM at $0116, then $0040 bytes from $7EC8C0 to that VRAM address plus $0800, and returns with RTS.
 ; The pointer table entry is |008C88| dw NMI_UpdateBG1Wall.
 NMI_UpdateBG1Wall:
 |008E09| REP #$20
@@ -2911,6 +2938,7 @@ NMI_UpdateBG1Wall:
 
 ;===================================================================================================
 
+; Code. Returns with RTS.
 ; The pointer table entry is |008C8A| dw NMI_TilemapNothing.
 NMI_TilemapNothing:
 |008E4B| RTS
@@ -2994,6 +3022,7 @@ NMI_UpdateLoadLightWorldMap:
 
 ;===================================================================================================
 
+; Code. DMAs $0800 bytes from $7F0000 to VRAM $0000, then $0800 bytes from $7F0800 to VRAM $1000, and returns with RTS.
 ; The pointer table entry is |008C8E| dw NMI_UpdateBG2Left.
 NMI_UpdateBG2Left:
 |008EA9| LDA.b #$80
@@ -3035,6 +3064,7 @@ NMI_UpdateBG2Left:
 
 ;===================================================================================================
 
+; Code. DMAs $1000 bytes from $7F0000 to VRAM $5800, clears $0710, and returns with RTS.
 ; The pointer table entry is |008C90| dw NMI_UpdateBGChar3and4.
 NMI_UpdateBGChar3and4:
 |008EE7| REP #$20
@@ -3068,6 +3098,7 @@ NMI_UpdateBGChar3and4:
 
 ;===================================================================================================
 
+; Code. DMAs $1000 bytes from $7F1000 to VRAM $6800, clears $0710, and returns with RTS.
 ; The pointer table entry is |008C92| dw NMI_UpdateBGChar5and6.
 NMI_UpdateBGChar5and6:
 |008F16| REP #$20
@@ -3101,6 +3132,7 @@ NMI_UpdateBGChar5and6:
 
 ;===================================================================================================
 
+; Code. DMAs $0400 bytes from $7F1000 to the VRAM high byte in $0116, and returns with RTS.
 ; The pointer table entry is |008C94| dw NMI_UpdateBGCharHalf.
 NMI_UpdateBGCharHalf:
 |008F45| LDA.w $0116
@@ -3132,6 +3164,7 @@ NMI_UpdateBGCharHalf:
 
 ;===================================================================================================
 
+; Code. Loads VRAM word $2000 into A and branches to NMI_RunTilemapUpdateDMA.
 ; The pointer table entry is |008C9A| dw NMI_UpdateBGChar0.
 NMI_UpdateBGChar0:
 |008F72| REP #$20
@@ -3141,6 +3174,7 @@ NMI_UpdateBGChar0:
 
 ;===================================================================================================
 
+; Code. Loads VRAM word $2800 into A and branches to NMI_RunTilemapUpdateDMA.
 ; The pointer table entry is |008C9C| dw NMI_UpdateBGChar1.
 NMI_UpdateBGChar1:
 |008F79| REP #$20
@@ -3150,6 +3184,7 @@ NMI_UpdateBGChar1:
 
 ;===================================================================================================
 
+; Code. Loads VRAM word $3000 into A and branches to NMI_RunTilemapUpdateDMA.
 ; The pointer table entry is |008C9E| dw NMI_UpdateBGChar2.
 NMI_UpdateBGChar2:
 |008F80| REP #$20
@@ -3159,6 +3194,7 @@ NMI_UpdateBGChar2:
 
 ;===================================================================================================
 
+; Code. Loads VRAM word $3800 into A and branches to NMI_RunTilemapUpdateDMA.
 ; The pointer table entry is |008CA0| dw NMI_UpdateBGChar3.
 NMI_UpdateBGChar3:
 |008F87| REP #$20
@@ -3168,6 +3204,7 @@ NMI_UpdateBGChar3:
 
 ;===================================================================================================
 
+; Code. DMAs $0800 bytes from $7F0000 to VRAM $8800, clears $0710, and returns with RTS.
 ; The pointer table entry is |008CA2| dw NMI_UpdateObjChar0.
 NMI_UpdateObjChar0:
 |008F8E| REP #$20
@@ -3201,6 +3238,7 @@ NMI_UpdateObjChar0:
 
 ;===================================================================================================
 
+; Code. Loads VRAM word $5000 into A and branches to NMI_RunTilemapUpdateDMA.
 ; The pointer table entry is |008CA4| dw NMI_UpdateObjChar2.
 NMI_UpdateObjChar2:
 |008FBD| REP #$20
@@ -3211,6 +3249,7 @@ NMI_UpdateObjChar2:
 
 ;===================================================================================================
 
+; Code. Sets A to 16-bit and loads VRAM word $5800 into A. The next label is NMI_RunTilemapUpdateDMA.
 ; The pointer table entry is |008CA6| dw NMI_UpdateObjChar3.
 NMI_UpdateObjChar3:
 |008FC4| REP #$20
@@ -3219,6 +3258,7 @@ NMI_UpdateObjChar3:
 
 ;===================================================================================================
 
+; Code. Stores A in VMADDR, DMAs $1000 bytes from $7F0000 to that VRAM address, clears $0710, and returns with RTS.
 ; The source line is |008F77| BRA NMI_RunTilemapUpdateDMA.
 ; The source line is |008F7E| BRA NMI_RunTilemapUpdateDMA.
 ; The source line is |008F85| BRA NMI_RunTilemapUpdateDMA.
@@ -3310,6 +3350,7 @@ NMI_UploadDarkWorldMap:
 
 ;===================================================================================================
 
+; Code. DMAs $0800 bytes from $7E2000 to VRAM $F000, then $0600 bytes from $7E3400 to VRAM $FA00, and returns with RTS.
 ; The pointer table entry is |008CAA| dw NMI_UploadGameOverText.
 NMI_UploadGameOverText:
 |009038| REP #$20
@@ -3362,6 +3403,7 @@ NMI_UploadGameOverText:
 
 ;===================================================================================================
 
+; Code. DMAs $0100 bytes from $7F0000 to VRAM $7A00 and returns with RTS.
 ; The pointer table entry is |008CAC| dw NMI_UpdatePegTiles.
 NMI_UpdatePegTiles:
 |00908B| REP #$10
@@ -3393,6 +3435,7 @@ NMI_UpdatePegTiles:
 
 ;===================================================================================================
 
+; Code. DMAs $0040 bytes from $7F0000 to VRAM $7DA0 and returns with RTS.
 ; The pointer table entry is |008CAE| dw NMI_UpdateStarTiles.
 NMI_UpdateStarTiles:
 |0090B7| REP #$10
@@ -3424,6 +3467,7 @@ NMI_UpdateStarTiles:
 
 ;===================================================================================================
 
+; Code. Calls NMI_UploadTilemap and returns with RTL.
 ; The source line is |02C304| JSL NMI_UploadTilemap_long.
 ; The source line is |02C30C| JSL NMI_UploadTilemap_long.
 ; The source line is |0AEF70| JSL NMI_UploadTilemap_long.
@@ -3435,6 +3479,7 @@ NMI_UploadTilemap_long:
 
 ;===================================================================================================
 
+; Code. Calls NMI_UpdateOWScroll and returns with RTL.
 NMI_UpdateOWScroll_long:
 |0090E7| JSR NMI_UpdateOWScroll
 
@@ -3474,6 +3519,7 @@ UNREACHABLE_0090EB:
 
 ;===================================================================================================
 
+; Data. Sixteen words used as tilemap source offsets. The indexed loads store the word in X.
 ; The source line is |00914D| LDX.w UnderworldTilemapQuadrantOffset,Y.
 ; The source line is |0091E1| LDX.w UnderworldTilemapQuadrantOffset,Y.
 UnderworldTilemapQuadrantOffset:
@@ -3484,6 +3530,7 @@ UnderworldTilemapQuadrantOffset:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Sixteen bytes, $01 through $10 in quadrant order. The indexed loads store the byte in $0116, and two of those loads add $10 first.
 ; The source line is |0091B6| LDA.w UnderworldTilemapQuadrantVRAMIndex,X.
 ; The source line is |009241| LDA.w UnderworldTilemapQuadrantVRAMIndex,X.
 ; The source line is |009297| LDA.w UnderworldTilemapQuadrantVRAMIndex,X.
@@ -3495,6 +3542,7 @@ UnderworldTilemapQuadrantVRAMIndex:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Adds $045C to $0418 AND $000F, pushes that sum, loads UnderworldTilemapQuadrantOffset from the doubled sum into X, and copies words from $7E2000,X and the following $80, $100, and $180 rows into $1000 until Y reaches $0800. It then pulls the pushed sum into X, adds 4 to $045C, stores UnderworldTilemapQuadrantVRAMIndex,X in $0116, sets $17 and $0710 to $01, and returns with RTL.
 ; The source line is |0289CA| JSL BuildBG2QuadrantForUpload.
 ; The source line is |02C308| JSL BuildBG2QuadrantForUpload.
 ; The source line is |0AEF74| JSL BuildBG2QuadrantForUpload.
@@ -3610,6 +3658,7 @@ BuildBG1QuadrantForUpload:
 
 ;===================================================================================================
 
+; Code. Selects a quadrant from $0418 and $045C, loads UnderworldTilemapQuadrantOffset,Y into X, copies a 32-by-32 tile block from $7E4000,X into $1000, stores UnderworldTilemapQuadrantVRAMIndex,X plus $10 in $0116, sets $17 and $0710 to $01, and returns with RTL.
 ; The source line is |0091C8| BNE TilemapPrep_NotWaterOnTag.
 ; The source line is |02C300| JSL TilemapPrep_NotWaterOnTag.
 TilemapPrep_NotWaterOnTag:
@@ -3700,6 +3749,7 @@ TilemapPrep_NotWaterOnTag:
 
 ;===================================================================================================
 
+; Code. Loads X with $00F0 and, leaving X at $00F0, stores the same RoomDrawObjectData,X word eight times per pass into $1000 until Y reaches $0800. It then forms X from $0418 AND $000F plus $045C, stores UnderworldTilemapQuadrantVRAMIndex,X plus $10 in $0116, and returns with RTL.
 ; The source line is |0091D1| BEQ BuildBG1QuadrantForUpload_not_triggered.
 BuildBG1QuadrantForUpload_not_triggered:
 |009252| REP #$31
@@ -4307,6 +4357,7 @@ LinkOAM_HeadAddresses:
 
 ;===================================================================================================
 
+; Data. Words of the form LinkGraphics plus an offset. The indexed load is stored in $0AD0, and that value plus $0200 is stored in $0AD2.
 ; The source line is |00866D| LDA.w LinkOAM_BodyAddresses,X.
 LinkOAM_BodyAddresses:
 |0095F4| dw LinkGraphics+$0840 ; 0x000 - $108840
@@ -4615,6 +4666,7 @@ LinkOAM_BodyAddresses:
 
 ;===================================================================================================
 
+; Data. Words of the form LinkGraphics plus an offset. The indexed loads store the words in $0AD4 and $0AD6.
 ; The source line is |00867D| LDA.w LinkOAM_AuxAddresses,X.
 ; The source line is |008686| LDA.w LinkOAM_AuxAddresses,X.
 LinkOAM_AuxAddresses:
@@ -4648,6 +4700,7 @@ LinkOAM_AuxAddresses:
 
 ;===================================================================================================
 
+; Data. Bytes $00 through $68. The indexed load is stored in VMADDH. Trailing comments name each byte as a VRAM high address.
 ; The source line is |008CB3| LDA.w TilemapUpload_HighBytes,X.
 TilemapUpload_HighBytes:
 |009888| db $00 ; 0x00 - VRAM $0000
@@ -4697,6 +4750,7 @@ NULL_0098AB:
 
 ;===================================================================================================
 
+; Data. Four words, $8000, $4000, $2000, and $1000. Trailing comments name those words Sewers, Hyrule Castle, Eastern Palace, and Desert Palace. Consumers load, AND, and OR BitMasks. The only non-definition tip uses of BitMasks+1 are AND.l BitMasks+1 and LDA.w BitMasks+1,Y.
 ; The source line is |0091CD| AND.l BitMasks+1.
 ; The source line is |00E95B| LDA.w BitMasks,X.
 ; The source line is |00EA90| LDA.w BitMasks,X.
@@ -4810,6 +4864,7 @@ RoomFlagMask:
 
 ;===================================================================================================
 
+; Data. Room ID words. The consumer loads $A0 and compares that value with RoomsWithPitDamage,X. Trailing comments name each word as a ROOM id.
 ; The source line is |0794A1| CMP.l RoomsWithPitDamage,X.
 RoomsWithPitDamage:
 |00990C| dw $0072 ; ROOM 0072
@@ -4872,6 +4927,7 @@ RoomsWithPitDamage:
 
 ;===================================================================================================
 
+; Data. Six words, $021C, $023C, $025C, $039C, $03BC, and $03DC. The indexed load is stored in Y and then in $08.
 ; The source line is |01A81C| LDY.w DoorTilemapPositions_NorthWall,X.
 DoorTilemapPositions_NorthWall:
 |00997E| dw $021C
@@ -4957,6 +5013,7 @@ DoorTilemapPositions_EastWall:
 
 ;===================================================================================================
 
+; Data. Six words, $0D8A, $0DAA, $0DCA, $02B6, $0AB6, and $12B6. The indexed load is stored in Y and then in $08.
 ; The source line is |01AC70| LDY.w ExplodingWallTilemapPosition,X.
 ExplodingWallTilemapPosition:
 |0099DE| dw $0D8A
@@ -4968,6 +5025,7 @@ ExplodingWallTilemapPosition:
 
 ;===================================================================================================
 
+; Data. Local tables .offset_y, .offset_x, and .index_offset. Consumers add those indexed words.
 ; The source line is |01C338| ADC.w StaircaseFinder.offset_y,Y.
 ; The source line is |01CEAC| ADC.w StaircaseFinder.offset_y,Y.
 ; The source line is |01CEBA| ADC.w StaircaseFinder.offset_x,Y.
@@ -4994,6 +5052,7 @@ StaircaseFinder:
 
 ;===================================================================================================
 
+; Data. Door-type words. One indexed load is stored in $0A. The other indexed load is copied into X. Trailing comments name each entry as a DOORTYPE mapping.
 ; The source line is |01B113| LDA.w DoorwayReplacementDoorGFX,X.
 ; The source line is |01FD8B| LDA.w DoorwayReplacementDoorGFX,X.
 DoorwayReplacementDoorGFX:
@@ -5040,6 +5099,7 @@ DoorwayReplacementDoorGFX:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door-type words. The indexed loads are stored in $00. Trailing comments name each entry as a TILETYPE.
 ; The source line is |01BEC4| LDA.w DoorwayTileProperties,X.
 ; The source line is |01C0BA| LDA.w DoorwayTileProperties,X.
 DoorwayTileProperties:
@@ -5086,6 +5146,7 @@ DoorwayTileProperties:
 
 ;===================================================================================================
 
+; Data. Twenty-four words in four groups of six. Consumers compare a value with PartnerDoorSelfLocation,X. Trailing comments name the four groups North, South, East, and West.
 ; The source line is |01B770| CMP.w PartnerDoorSelfLocation,X.
 ; The source line is |01B777| CMP.w PartnerDoorSelfLocation,X.
 ; The source line is |01B77E| CMP.w PartnerDoorSelfLocation,X.
@@ -5108,6 +5169,7 @@ PartnerDoorLocation:
 
 ;===================================================================================================
 
+; Data. Four words, $0000, $0040, $1000, and $1040. The indexed load is copied into Y.
 ; The source line is |018A21| LDA.w RoomQuadrantDataOffset,Y.
 RoomQuadrantDataOffset:
 |009B02| dw $0000
@@ -5117,6 +5179,7 @@ RoomQuadrantDataOffset:
 
 ;===================================================================================================
 
+; Data. Four words, $0005, $0007, $000B, and $000F. One indexed load pushes the word. The other indexed load stores the word in $0E and then pushes it.
 ; The source line is |01919D| LDA.w MovingWallDirection,Y.
 ; The source line is |019231| LDA.w MovingWallDirection,Y.
 MovingWallDirection:
@@ -5127,6 +5190,7 @@ MovingWallDirection:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Four words, $0008, $0010, $0018, and $0020. The indexed loads store the word in $0C.
 ; The source line is |0191AE| LDA.w MovingWallObjectCount,Y.
 ; The source line is |01925C| LDA.w MovingWallObjectCount,Y.
 MovingWallObjectCount:
@@ -5137,6 +5201,7 @@ MovingWallObjectCount:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Eight words, $FFC1, $FF81, $FF41, $FF01, $FFB9, $FF79, $FF39, and $FEF9. Consumers compare with MovingWallEastBoundaries,X.
 ; The source line is |01C90B| CMP.w MovingWallEastBoundaries,X.
 ; The source line is |01C916| CMP.w MovingWallEastBoundaries,X.
 MovingWallEastBoundaries:
@@ -5152,6 +5217,7 @@ MovingWallEastBoundaries:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Eight words, $0042, $0082, $00C2, $0102, $004A, $008A, $00CA, and $010A. Consumers compare with MovingWallWestBoundaries,X.
 ; The source line is |01C9BF| CMP.w MovingWallWestBoundaries,X.
 ; The source line is |01C9CA| CMP.w MovingWallWestBoundaries,X.
 MovingWallWestBoundaries:
@@ -5167,6 +5233,7 @@ MovingWallWestBoundaries:
 
 ;===================================================================================================
 
+; Data. Four words, $0002, $0003, $0004, and $0005. The indexed loads store the word in $B2 or $B4.
 ; The source line is |019505| LDA.w WaterOverlayHDMAPositionOffset,X.
 ; The source line is |019514| LDA.w WaterOverlayHDMAPositionOffset,X.
 ; The source line is |0195F3| LDA.w WaterOverlayHDMAPositionOffset,X.
@@ -8813,6 +8880,7 @@ RoomDrawObjectData:
 
 ;===================================================================================================
 
+; Data. Words that name RoomDrawObjectData offsets. Consumers load DoorGFXDataOffset_North,Y or ,X into A, X, or Y. Trailing comments name each word as a DOORTYPE.
 ; The source line is |01A8CE| LDA.w DoorGFXDataOffset_North,Y.
 ; The source line is |01A95E| LDX.w DoorGFXDataOffset_North,Y.
 ; The source line is |01AC48| LDX.w DoorGFXDataOffset_North,Y.
@@ -8876,6 +8944,7 @@ DoorGFXDataOffset_North:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Words that name RoomDrawObjectData offsets. Consumers load DoorGFXDataOffset_South,Y or ,X into A, X, or Y. Trailing comments name each word as a DOORTYPE.
 ; The source line is |01AAB1| LDX.w DoorGFXDataOffset_South,Y.
 ; The source line is |01ACC4| LDX.w DoorGFXDataOffset_South,Y.
 ; The source line is |01ADFE| LDA.w DoorGFXDataOffset_South,Y.
@@ -8932,6 +9001,7 @@ DoorGFXDataOffset_South:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Words that name RoomDrawObjectData offsets. Consumers load DoorGFXDataOffset_West,Y or ,X into A, X, or Y. Trailing comments name each word as a DOORTYPE.
 ; The source line is |01AB6E| LDX.w DoorGFXDataOffset_West,Y.
 ; The source line is |01AE87| LDA.w DoorGFXDataOffset_West,Y.
 ; The source line is |01FC46| LDY.w DoorGFXDataOffset_West,X.
@@ -8987,6 +9057,7 @@ DoorGFXDataOffset_West:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Words that name RoomDrawObjectData offsets. Consumers load DoorGFXDataOffset_East,Y or ,X into A, X, or Y. Trailing comments name each word as a DOORTYPE.
 ; The source line is |01AC0E| LDX.w DoorGFXDataOffset_East,Y.
 ; The source line is |01AF1A| LDA.w DoorGFXDataOffset_East,Y.
 ; The source line is |01FD04| LDY.w DoorGFXDataOffset_East,X.
@@ -9979,6 +10050,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Decompresses sprite sheets $5F and $5E, indexes .offset by $7EF359 doubled, adds that word to $00, converts two 3bpp blocks with Do3bppToWRAM4bpp_RightPal.arbitrary, and returns with RTL. The .offset words sit in pool DecompressSwordGraphics before the label.
 ; The source line is |028074| JSL DecompressSwordGraphics.
 ; The source line is |09879F| JSL DecompressSwordGraphics.
 ; The source line is |098A57| JSL DecompressSwordGraphics.
@@ -10039,6 +10111,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Decompresses sprite sheets $5F and $5E, indexes .offset by $7EF35A doubled, adds that word to $00, converts two 3bpp blocks with Do3bppToWRAM4bpp_RightPal, and returns with RTL. The .offset words sit in pool DecompressShieldGraphics before the label.
 ; The source line is |028078| JSL DecompressShieldGraphics.
 ; The source line is |09877E| JSL DecompressShieldGraphics.
 ; The source line is |098A43| JSL DecompressShieldGraphics.
@@ -10083,6 +10156,7 @@ DecompressShieldGraphics:
 
 ;===================================================================================================
 
+; Code. Calls Decompress_background_low with the incoming Y and converts the result with Do3bppToWRAM4bpp_LeftPal.arbitrary at X $1680. It then loads Y with $5C, calls Decompress_background_low again, and converts with the same routine at X $1C80. It rotates $0200 bytes among $7EA880, $7EAC80, $7EAE80, and $7EAA80, stores VRAM word $3B00 in $0134, and returns with RTL.
 ; The source line is |028183| JSL DecompressAnimatedUnderworldTiles.
 ; The source line is |028628| JSL DecompressAnimatedUnderworldTiles.
 ; The source line is |029A8C| JSL DecompressAnimatedUnderworldTiles.
@@ -10151,6 +10225,7 @@ DecompressAnimatedUnderworldTiles:
 
 ;===================================================================================================
 
+; Code. Decompresses the incoming background sheet and the next sheet, converts them with Do3bppToWRAM4bpp_LeftPal.arbitrary, stores VRAM word $3C00 in $0134, and returns with RTL.
 ; The source line is |00D929| JSL DecompressAnimatedOverworldTiles.
 ; The source line is |02838C| JSL DecompressAnimatedOverworldTiles.
 ; The source line is |028544| JSL DecompressAnimatedOverworldTiles.
@@ -10269,6 +10344,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets Y to $64. When $7EF3CC equals $01, Y stays $64. Otherwise Y becomes $66; Y becomes $59 when $7EF3CC is at least $09, and Y becomes $58 when $7EF3CC is at least $0C. It then calls Decompress_sprite_high with that Y, calls Decompress_sprite_low with Y $65, adds .gfx_offset,X formed from $7EF3CC to A after loading $00, converts $20 tiles with Do3bppToWRAM4bpp_LeftPal.arbitrary at X $2940, and returns with RTL. The .gfx_offset words sit in pool LoadFollowerGraphics before this label.
 ; The pointer table entry is |0CC1AC| dl LoadFollowerGraphics.
 LoadFollowerGraphics:
 |00D463| PHB
@@ -10387,6 +10463,7 @@ endpool
 
 ;===================================================================================================
 
+; Code. Sets $00-$02 and $05 to $7F4000 and branches to WriteTo4BPPBuffer.
 ; The source line is |08C6A0| JSL WriteTo4BPPBuffer_at_7F4000.
 WriteTo4BPPBuffer_at_7F4000:
 |00D51B| PHB
@@ -10408,6 +10485,7 @@ WriteTo4BPPBuffer_at_7F4000:
 
 ;===================================================================================================
 
+; Code. Pushes A, sets Y to $5D, and keeps Y at $5D when A is $23 or at least $37. Otherwise it sets Y to $5C, and keeps Y at $5C when A is $0C or at least $24. Otherwise it sets Y to $5B. It then calls Decompress_sprite_high with that Y and Decompress_sprite_low with Y $5A. The body has no return.
 ; The source line is |0283CF| JSL WriteTo4BPPBuffer_item_gfx.
 ; The source line is |02ADB6| JSL WriteTo4BPPBuffer_item_gfx.
 ; The source line is |02ADE9| JSL WriteTo4BPPBuffer_item_gfx.
@@ -10454,6 +10532,7 @@ WriteTo4BPPBuffer_item_gfx:
 
 ;===================================================================================================
 
+; Code. Pulls A, indexes .offsets by A doubled, adds that word to $00, converts two 3bpp blocks with Do3bppToWRAM4bpp_RightPal.arbitrary at X $2D40, and returns with RTL.
 ; The source line is |00D52B| BRA WriteTo4BPPBuffer.
 WriteTo4BPPBuffer:
 |00D54F| PLA
@@ -10491,6 +10570,7 @@ WriteTo4BPPBuffer:
 
 ;===================================================================================================
 
+; Code. Stores A in $0A, loads GFXSheetPointers for sprite sheet 0 into $00-$02 and $05, and branches to LoadItemGFX.
 ; The source line is |00D283| JSR LoadItemGFX_sheet0.
 ; The source line is |00D288| JSR LoadItemGFX_sheet0.
 ; The source line is |00D28D| JSR LoadItemGFX_sheet0.
@@ -10514,6 +10594,7 @@ LoadItemGFX_sheet0:
 
 ;===================================================================================================
 
+; Code. Pushes A, calls Decompress_sprite_low with Y still holding the sheet, and pulls A. The next label is LoadItemGFX_current_sheet.
 ; The source line is |00D294| JSR LoadItemGFX_arbitrary_sheet.
 ; The source line is |00D2AA| JSR LoadItemGFX_arbitrary_sheet.
 ; The source line is |00D2B6| JSR LoadItemGFX_arbitrary_sheet.
@@ -10526,6 +10607,7 @@ LoadItemGFX_arbitrary_sheet:
 
 ;===================================================================================================
 
+; Code. Stores A in $0A and sets $00-$02 and $05 to $7F4000. The next label is LoadItemGFX.
 ; The source line is |00D299| JSR LoadItemGFX_current_sheet.
 ; The source line is |00D29E| JSR LoadItemGFX_current_sheet.
 ; The source line is |00D2AF| JSR LoadItemGFX_current_sheet.
@@ -10544,6 +10626,7 @@ LoadItemGFX_current_sheet:
 
 ;===================================================================================================
 
+; Code. Adds .offset,Y from $0C to $00, converts two 3bpp blocks with Do3bppToWRAM4bpp_RightPal.arbitrary using Y from $0A, adds 2 to $0C, stores X in $06, and returns with RTS.
 ; The source line is |00D58C| BRA LoadItemGFX.
 LoadItemGFX:
 |00D5A1| REP #$31
@@ -10921,6 +11004,7 @@ LoadTransAuxGFX:
 
 ;===================================================================================================
 
+; Code. Indexes SheetsTable_AA3 by $0AA3, stores nonzero sheet ids in $7EC2FC through $7EC2FF, decompresses the four sprite sheets to $7E7800 plus $06 each, clears $0412, and returns with RTL.
 ; The source line is |028965| JSL LoadTransAuxGFX_sprite.
 #LoadTransAuxGFX_sprite:
 |00D739| PHB
@@ -11044,6 +11128,7 @@ LoadTransAuxGFX:
 
 ;===================================================================================================
 
+; Code. Decompresses background sheets $7EC2F8 through $7EC2FB to $7E6000 and sprite sheets $7EC2FC through $7EC2FF to $7E7800, clears $0412, and returns with RTL.
 ; The source line is |029C98| JSL ReloadPreviouslyLoadedSheets.
 ; The source line is |02B1B9| JSL ReloadPreviouslyLoadedSheets.
 ; The source line is |02B439| JSL ReloadPreviouslyLoadedSheets.
@@ -11162,6 +11247,7 @@ ReloadPreviouslyLoadedSheets:
 
 ;===================================================================================================
 
+; Code. Sets the destination to $7F4000 and decompresses sprite sheets $67 and $68, adding $08 to the destination high byte after the first sheet, and returns with RTL.
 ; The source line is |0EEE5D| JSL DecompressAttractPlaques.
 DecompressAttractPlaques:
 |00D84E| PHB
@@ -11261,6 +11347,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Clears $00, stores $40 in $01, loads .next_tilemap,X from $0200 into $17 and $0710, loads the .vector_low and .vector_high bytes into $0E and $0F, sets X to $00, or to $08 when $8A bit $40 is set, increments $0200, and jumps through ($000E). The pool that holds those local tables sits in the previous label's window, before this label.
 ; The source line is |00EEDB| JSL AnimateMirrorWarp.
 AnimateMirrorWarp:
 |00D8A4| STZ.b $00
@@ -11295,6 +11382,7 @@ AnimateMirrorWarp:
 
 ;===================================================================================================
 
+; Code. Increments $06BA. If $06BA is not $20, it clears $0200 and returns with RTL. If $06BA is $20, it calls SetTargetOverworldWarpToPyramid and returns with RTL.
 ; The source line is |00D877| db AnimateMirrorWarp_LoadPyramidIfAga.
 ; The source line is |00D886| db >AnimateMirrorWarp_LoadPyramidIfAga.
 AnimateMirrorWarp_LoadPyramidIfAga:
@@ -11315,6 +11403,7 @@ AnimateMirrorWarp_LoadPyramidIfAga:
 
 ;===================================================================================================
 
+; Code. Calls MirrorWarp_HandleCastlePyramidSubscreen, decrements $11, stores $0C in $17 and $0710, and returns with RTL.
 ; The source line is |00D87C| db AnimateMirrorWarp_TriggerOverlayA_2.
 ; The source line is |00D88B| db >AnimateMirrorWarp_TriggerOverlayA_2.
 AnimateMirrorWarp_TriggerOverlayA_2:
@@ -11330,6 +11419,7 @@ AnimateMirrorWarp_TriggerOverlayA_2:
 
 ;===================================================================================================
 
+; Code. Calls DrawScreenAtCurrentMirrorPosition, increments $0710, and returns with RTL.
 ; The source line is |00D87E| db AnimateMirrorWarp_DrawDestinationScreen.
 ; The source line is |00D88D| db >AnimateMirrorWarp_DrawDestinationScreen.
 AnimateMirrorWarp_DrawDestinationScreen:
@@ -11341,6 +11431,7 @@ AnimateMirrorWarp_DrawDestinationScreen:
 
 ;===================================================================================================
 
+; Code. Calls MirrorWarp_LoadSpritesAndColors, stores $0C in $17 and $0710, and returns with RTL.
 ; The source line is |00D87F| db AnimateMirrorWarp_DoSpritesPalettes.
 ; The source line is |00D88E| db >AnimateMirrorWarp_DoSpritesPalettes.
 AnimateMirrorWarp_DoSpritesPalettes:
@@ -11354,6 +11445,7 @@ AnimateMirrorWarp_DoSpritesPalettes:
 
 ;===================================================================================================
 
+; Code. Stores $0D in $17 and $0710 and returns with RTL.
 ; The source line is |00D87D| db AnimateMirrorWarp_TriggerOverlayB.
 ; The source line is |00D880| db AnimateMirrorWarp_TriggerOverlayB.
 ; The source line is |00D88C| db >AnimateMirrorWarp_TriggerOverlayB.
@@ -11367,6 +11459,7 @@ AnimateMirrorWarp_TriggerOverlayB:
 
 ;===================================================================================================
 
+; Code. Stores $0E in $0200 and returns with RTL.
 ; The source line is |00D885| db AnimateMirrorWarp_TriggerBGChar0.
 ; The source line is |00D894| db >AnimateMirrorWarp_TriggerBGChar0.
 AnimateMirrorWarp_TriggerBGChar0:
@@ -11377,6 +11470,7 @@ AnimateMirrorWarp_TriggerBGChar0:
 
 ;===================================================================================================
 
+; Code. Sets Y to $58, or to $5A unless $8A AND $BF is $03, $05, or $07, calls DecompressAnimatedOverworldTiles, and returns with RTL.
 ; The source line is |00D881| db AnimateMirrorWarp_DecompressAnimatedTiles.
 ; The source line is |00D890| db >AnimateMirrorWarp_DecompressAnimatedTiles.
 AnimateMirrorWarp_DecompressAnimatedTiles:
@@ -11402,6 +11496,7 @@ AnimateMirrorWarp_DecompressAnimatedTiles:
 
 ;===================================================================================================
 
+; Data. Six bytes, $3A, $3B, $3C, $3D, $3E, and $5B. Consumers load SheetsTable_Mirror+0 through +5. One consumer also loads SheetsTable_Mirror+6,X, which is the byte after these six bytes.
 ; The source line is |00D9BD| LDA.l SheetsTable_Mirror+1,X.
 ; The source line is |00D9C3| LDA.l SheetsTable_Mirror+0,X.
 ; The source line is |00D9FC| LDA.l SheetsTable_Mirror+3,X.
@@ -11419,6 +11514,7 @@ SheetsTable_Mirror:
 
 ;===================================================================================================
 
+; Data. Ten bytes, $01, $5A, $42, $43, $44, $45, $3F, $59, $0B, and $5A. The consumer stores SheetsTable_AA4,X in $0AA4.
 ; The source line is |02AA42| LDA.l SheetsTable_AA4,X.
 SheetsTable_AA4:
 |00D934| db $01
@@ -11434,6 +11530,7 @@ SheetsTable_AA4:
 
 ;===================================================================================================
 
+; Code. Forms X from $0AA1 and Y from $0AA2. For each of four slots, loads SheetsTable_AA2,Y and, when that byte is zero, loads the matching SheetsTable_AA1,X byte, then stores the result in $7EC2F8 through $7EC2FB. Forms Y from $0AA3 and stores each SheetsTable_AA3,Y byte in $7EC2FC through $7EC2FF only when that byte is nonzero. Then it restores X, decompresses SheetsTable_Mirror+0,X and SheetsTable_Mirror+1,X with the background decompress routines, expands both blocks, and returns with RTL.
 ; The source line is |00D878| db AnimateMirrorWarp_DecompressNewTileSets.
 ; The source line is |00D887| db >AnimateMirrorWarp_DecompressNewTileSets.
 AnimateMirrorWarp_DecompressNewTileSets:
@@ -11574,6 +11671,7 @@ AnimateMirrorWarp_DecompressNewTileSets:
 
 ;===================================================================================================
 
+; Code. Decompresses SheetsTable_Mirror+2,X and +3,X, expands them to $7F4000 with Expand3bppToBuffer_LeftPalette and Expand3bppToBuffer_RightPalette, and returns with RTL.
 ; The source line is |00D879| db AnimateMirrorWarp_DecompressBackgroundsA.
 ; The source line is |00D888| db >AnimateMirrorWarp_DecompressBackgroundsA.
 AnimateMirrorWarp_DecompressBackgroundsA:
@@ -11621,6 +11719,7 @@ AnimateMirrorWarp_DecompressBackgroundsA:
 
 ;===================================================================================================
 
+; Code. Decompresses $7EC2F9 and $7EC2FA, expands $80 tiles with Expand3bppToBuffer_RightPalette, and returns with RTL.
 ; The source line is |00D87A| db AnimateMirrorWarp_DecompressBackgroundsB.
 ; The source line is |00D889| db >AnimateMirrorWarp_DecompressBackgroundsB.
 AnimateMirrorWarp_DecompressBackgroundsB:
@@ -11662,6 +11761,7 @@ AnimateMirrorWarp_DecompressBackgroundsB:
 
 ;===================================================================================================
 
+; Code. Decompresses SheetsTable_Mirror+4,X and +5,X, expands $80 tiles with Expand3bppToBuffer_LeftPalette, and returns with RTL.
 ; The source line is |00D87B| db AnimateMirrorWarp_DecompressBackgroundsC.
 ; The source line is |00D88A| db >AnimateMirrorWarp_DecompressBackgroundsC.
 AnimateMirrorWarp_DecompressBackgroundsC:
@@ -11705,6 +11805,7 @@ AnimateMirrorWarp_DecompressBackgroundsC:
 
 ;===================================================================================================
 
+; Code. Sets $1D to $01 when $8A is $00, $03, $05, $07, $40, $43, $45, $47, $5B, or $70, otherwise clears $1D. Then it loads SheetsTable_Mirror+6,X, sets the sprite pointer from GFXSheetPointers, expands $40 tiles with Expand3bppToBuffer_RightPalette, and returns with RTL.
 ; The source line is |00D882| db AnimateMirrorWarp_LoadSubscreen.
 ; The source line is |00D891| db >AnimateMirrorWarp_LoadSubscreen.
 AnimateMirrorWarp_LoadSubscreen:
@@ -11778,6 +11879,7 @@ AnimateMirrorWarp_LoadSubscreen:
 
 ;===================================================================================================
 
+; Code. Decompresses $7EC2FC and $7EC2FD, expands the first sheet with the right palette when the id is $52, $53, $5A, or $5B and with the left palette otherwise, expands the second sheet with the left palette, and returns with RTL.
 ; The source line is |00D883| db AnimateMirrorWarp_DecompressSpritesA.
 ; The source line is |00D892| db >AnimateMirrorWarp_DecompressSpritesA.
 AnimateMirrorWarp_DecompressSpritesA:
@@ -11850,6 +11952,7 @@ AnimateMirrorWarp_DecompressSpritesA:
 
 ;===================================================================================================
 
+; Code. Decompresses $7EC2FE and $7EC2FF, expands $80 tiles from $7F4000 with Expand3bppToBuffer_LeftPalette, calls HandleFollowersAfterMirroring, and returns with RTL.
 ; The source line is |00D884| db AnimateMirrorWarp_DecompressSpritesB.
 ; The source line is |00D893| db >AnimateMirrorWarp_DecompressSpritesB.
 AnimateMirrorWarp_DecompressSpritesB:
@@ -11895,6 +11998,7 @@ AnimateMirrorWarp_DecompressSpritesB:
 
 ;===================================================================================================
 
+; Data. Four-byte sprite-sheet records. Consumers load SheetsTable_AA3+0 through +3. Trailing comments number the overworld records and the underworld records from $40.
 ; The source line is |00D756| LDA.w SheetsTable_AA3+0,X.
 ; The source line is |00D774| LDA.w SheetsTable_AA3+1,X.
 ; The source line is |00D792| LDA.w SheetsTable_AA3+2,X.
@@ -12200,6 +12304,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $0412 is $10 it returns with RTL. Otherwise it stores .vram_address_high,X in $19, clears $0118, stores .buffer_address_high,X in $0119, increments $0412, and returns with RTL.
 ; The source line is |02893E| JSL IncrementalVRAMUpload.
 ; The source line is |028B26| JSL IncrementalVRAMUpload.
 ; The source line is |028D2F| JSL IncrementalVRAMUpload.
@@ -12268,6 +12373,7 @@ PrepTransAuxGfx:
 
 ;===================================================================================================
 
+; Code. Converts Y tiles of 3bpp data at the incoming pointer into 4bpp words at $7F0000,X, with the high plane bits formed by ORing the two source planes, and returns with RTS.
 ; The source line is |00D9EB| JSR Expand3bppToBuffer_RightPalette.
 ; The source line is |00DA32| JSR Expand3bppToBuffer_RightPalette.
 ; The source line is |00DA66| JSR Expand3bppToBuffer_RightPalette.
@@ -12356,6 +12462,7 @@ Expand3bppToBuffer_RightPalette:
 
 ;===================================================================================================
 
+; Code. Converts Y tiles of 3bpp data at the incoming pointer into 4bpp words at $7F0000,X, storing the low two planes and the third plane as separate bytes, and returns with RTS.
 ; The source line is |00D9F3| JSR Expand3bppToBuffer_LeftPalette.
 ; The source line is |00DA2A| JSR Expand3bppToBuffer_LeftPalette.
 ; The source line is |00DA9D| JSR Expand3bppToBuffer_LeftPalette.
@@ -12455,6 +12562,7 @@ Expand3bppToBuffer_LeftPalette:
 
 ;===================================================================================================
 
+; Code. Expands $C0 tiles from $7E7800 with Expand3bppToBuffer_LeftPalette, then expands the next $40 tiles with the right palette when $7EC2FF is $52, $53, $5A, or $5B and with the left palette otherwise, and returns with RTL.
 ; The source line is |028999| JSL LoadNewSpriteGFXSet.
 ; The source line is |028C12| JSL LoadNewSpriteGFXSet.
 ; The source line is |0293E8| JSL LoadNewSpriteGFXSet.
@@ -12565,6 +12673,7 @@ SheetsTable_AA1:
 
 ;===================================================================================================
 
+; Code. Sets VMAIN to $80 and VRAM address bytes to $00 and $44, calls LoadCommonSprites, and forms Y from $0AA3. Each SheetsTable_AA3,Y byte is stored to the matching $7EC2FC-$7EC2FF address only when it is nonzero. It then loads four sprite sheets with LoadSpriteGraphics from those four bytes. It sets VMADDR to $2000, forms Y from $0AA1 and X from $0AA2, loads SheetsTable_AA1 bytes into $0D, $0C, and $0B, and for each of four later slots uses the SheetsTable_AA2,X byte when it is nonzero and otherwise the matching SheetsTable_AA1,Y byte, storing those four results in $7EC2F8-$7EC2FB. It loads background sheets from $0D through $06 and returns with RTL.
 ; The source line is |028190| JSL InitializeTilesets.
 ; The source line is |028390| JSL InitializeTilesets.
 ; The source line is |028558| JSL InitializeTilesets.
@@ -12789,6 +12898,7 @@ InitializeTilesets:
 
 ;===================================================================================================
 
+; Code. Loads the unindexed GFXSheetPointers sprite bytes into $00-$02, sets VRAM word $4000, expands $40 tiles to VMDATA, sets VRAM word $7000, decompresses sheets $6A, $6B, and $69 with DecompressAndCopyManually, and returns with RTL.
 ; The source line is |028068| JSL LoadDefaultGraphics.
 ; The source line is |0CC229| JSL LoadDefaultGraphics.
 ; The source line is |0CCCC0| JSL LoadDefaultGraphics.
@@ -12880,6 +12990,7 @@ LoadDefaultGraphics:
 
 ;===================================================================================================
 
+; Code. Calls Decompress_sprite_low, then copies words from [$00] to VMDATA in groups of four while X runs from $00FF down through $0000, and returns with RTS.
 ; The source line is |00E36C| JSR DecompressAndCopyManually.
 ; The source line is |00E371| JSR DecompressAndCopyManually.
 ; The source line is |00E376| JSR DecompressAndCopyManually.
@@ -12925,6 +13036,7 @@ DecompressAndCopyManually:
 
 ;===================================================================================================
 
+; Code. Sets VRAM to $F000, decompresses sheet $67 with DecompressAndCopyManually, and returns with RTL.
 ; The source line is |0CED7E| JSL TransferAttractPlaques.
 TransferAttractPlaques:
 |00E3AD| PHB
@@ -12947,6 +13059,7 @@ TransferAttractPlaques:
 
 ;===================================================================================================
 
+; Code. Sets VRAM to $8800, calls LoadCommonSprites, and returns with RTL.
 ; The source line is |0CC307| JSL LoadCommonSprites_long.
 ; The source line is |0CC948| JSL LoadCommonSprites_long.
 ; The source line is |0CC975| JSL LoadCommonSprites_long.
@@ -12972,6 +13085,7 @@ LoadCommonSprites_long:
 
 ;===================================================================================================
 
+; Code. Copies $4000 bytes from WorldMap_Mode7TileGFX to VMDATAH and sets X back to 8-bit. The next label is #EXIT_00E411.
 ; The source line is |0ABA58| JSL TransferMode7Characters.
 TransferMode7Characters:
 |00E3D9| LDA.b #^WorldMap_Mode7TileGFX
@@ -13016,6 +13130,7 @@ TransferMode7Characters:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Returns with RTL.
 ; The source line is |00E43D| BEQ EXIT_00E411.
 #EXIT_00E411:
 |00E411| RTL
@@ -13072,6 +13187,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. If $0AAA is zero it branches to EXIT_00E411. Otherwise it loads .palette_id-1,X; when that byte is negative it skips the palette apply, and when it is not negative it stores the byte in $0AB1 and applies a sprite environment palette, writing $0A to $0AB1 when X is $01. It then starts Y at $44, and Y becomes $46 when the incremented $0AAA is odd and the saved X is not $12; it stores that Y in $0116 and sets $17 to $0B. It loads Y from .sheet_id-1,X and, when that sheet id equals $01, replaces Y with $0AA4, expands $20 tiles into $7F1000, and returns with RTL.
 ; The source line is |028017| JSL SwapSpriteSheet1.
 ; The source line is |0286BC| JSL SwapSpriteSheet1.
 ; The source line is |028DF7| JSL SwapSpriteSheet1.
@@ -13267,6 +13383,7 @@ SwapSpriteSheet1:
 
 ;===================================================================================================
 
+; Code. Sets OBSEL and VRAM $A000, decompresses sheets $5E and $5F and expands each to VRAM, copies $0D00 words from $7E2000 to VRAM $E000, decompresses sheet $6B and copies $0300 words, and returns with RTL.
 ; The source line is |0CCCC8| JSL LoadFileSelectGraphics.
 LoadFileSelectGraphics:
 |00E529| LDA.b #$02
@@ -13361,6 +13478,7 @@ LoadFileSelectGraphics:
 
 ;===================================================================================================
 
+; Code. Sets OBSEL, copies $1000 words from $7E2000 to VRAM $E000, and returns with RTL.
 ; The source line is |02857D| JSL TransferFontToVRAM.
 ; The source line is |0EE651| JSL TransferFontToVRAM.
 TransferFontToVRAM:
@@ -13399,6 +13517,7 @@ TransferFontToVRAM:
 
 ;===================================================================================================
 
+; Code. Decompresses sprite sheet Y, then jumps to Expand3bppToVRAM_RightPalette when the sheet id is $52, $53, $5A, $5B, $5C, $5E, or $5F, and otherwise jumps to Expand3bppToVRAM_LeftPalette.
 ; The source line is |00E241| JSR LoadSpriteGraphics.
 ; The source line is |00E248| JSR LoadSpriteGraphics.
 ; The source line is |00E24F| JSR LoadSpriteGraphics.
@@ -13444,6 +13563,7 @@ LoadSpriteGraphics:
 
 ;===================================================================================================
 
+; Code. Converts Y+1 tiles of 3bpp data to 4bpp and writes the words to VMDATA, and returns with RTS.
 ; The source line is |00E547| JSR Expand3bppToVRAM_RightPalette.
 ; The source line is |00E553| JSR Expand3bppToVRAM_RightPalette.
 ; The source line is |00E5D2| BEQ Expand3bppToVRAM_RightPalette.
@@ -13533,6 +13653,7 @@ Expand3bppToVRAM_RightPalette:
 
 ;===================================================================================================
 
+; Code. Sets the destination to $7F4000, or uses the incoming bank and high byte at .arbitrary, decompresses the background sheet, and selects Expand3bppToVRAM_RightPalette or Expand3bppToVRAM_LeftPalette from $0AA1 and $0F. When $0AA1 is below $20 and $0F is below $04, the body falls through to Expand3bppToVRAM_LeftPalette.
 ; The source line is |00E2CA| JSR LoadBackgroundGraphics.
 ; The source line is |00E2D1| JSR LoadBackgroundGraphics.
 ; The source line is |00E2D8| JSR LoadBackgroundGraphics.
@@ -13583,6 +13704,7 @@ LoadBackgroundGraphics:
 
 ;===================================================================================================
 
+; Code. Converts Y+1 tiles of 3bpp data to 4bpp, writing the first two planes and then the third plane as words whose high byte is zero, and returns with RTS.
 ; The source line is |00E5EC| JMP.w Expand3bppToVRAM_LeftPalette.
 ; The source line is |00E671| BNE Expand3bppToVRAM_LeftPalette.
 ; The source line is |00E781| JMP.w Expand3bppToVRAM_LeftPalette.
@@ -13679,6 +13801,7 @@ Expand3bppToVRAM_LeftPalette:
 
 ;===================================================================================================
 
+; Code. Expands sprite sheet $0AA4 to VRAM. If $10 is not $01 it loads sheet $06 and jumps to Expand3bppToVRAM_LeftPalette. If $10 is $01 it loads sheets $5E and $5F with LoadSpriteGraphics.
 ; The source line is |00E1EB| JSR LoadCommonSprites.
 ; The source line is |00E3D4| JSR LoadCommonSprites.
 LoadCommonSprites:
@@ -13818,6 +13941,7 @@ LoadCommonSprites:
 
 ;===================================================================================================
 
+; Code. Sets the destination to $7F4600 and branches to .sprite_set_bank.
 ; The source line is |00D30D| JSR Decompress_sprite_high.
 ; The source line is |00D34D| JSR Decompress_sprite_high.
 ; The source line is |00D482| JSR Decompress_sprite_high.
@@ -13833,6 +13957,7 @@ Decompress_sprite_high:
 
 ;===================================================================================================
 
+; Code. Sets the destination to $7F4000. Local .sprite_set_bank stores A in $02 and $05. The next label is Decompress_sprite_arbitrary.
 ; The source line is |00D2BB| JSR Decompress_sprite_low.
 ; The source line is |00D2DB| JSR Decompress_sprite_low.
 ; The source line is |00D312| JSR Decompress_sprite_low.
@@ -13861,6 +13986,7 @@ Decompress_sprite_high:
 
 ;===================================================================================================
 
+; Code. Loads GFXSheetPointers.sprite_bank,Y, sprite_high,Y, and sprite_low,Y into $CA, $C9, and $C8, and branches to Decompress.
 ; The source line is |00D766| JSR Decompress_sprite_arbitrary.
 ; The source line is |00D784| JSR Decompress_sprite_arbitrary.
 ; The source line is |00D7A2| JSR Decompress_sprite_arbitrary.
@@ -13889,6 +14015,7 @@ Decompress_sprite_arbitrary:
 
 ;===================================================================================================
 
+; Code. Sets the destination low bytes to $7F4000 and loads the bank byte of $7F4000 into A. The next label is Decompress_background_arbitrary_bank.
 ; The source line is |00D37A| JSR Decompress_background_low.
 ; The source line is |00D38E| JSR Decompress_background_low.
 ; The source line is |00D3D8| JSR Decompress_background_low.
@@ -13905,6 +14032,7 @@ Decompress_background_low:
 
 ;===================================================================================================
 
+; Code. Stores A in $02 and $05. The next label is Decompress_background_arbitrary.
 ; The source line is |00D9CA| JSR Decompress_background_arbitrary_bank.
 ; The source line is |00DA09| JSR Decompress_background_arbitrary_bank.
 ; The source line is |00DA42| JSR Decompress_background_arbitrary_bank.
@@ -13915,6 +14043,7 @@ Decompress_background_arbitrary_bank:
 
 ;===================================================================================================
 
+; Code. Loads GFXSheetPointers.background_bank,Y, background_high,Y, and background_low,Y into $CA, $C9, and $C8. The next label is Decompress.
 ; The source line is |00D6D7| JSR Decompress_background_arbitrary.
 ; The source line is |00D6F3| JSR Decompress_background_arbitrary.
 ; The source line is |00D70F| JSR Decompress_background_arbitrary.
@@ -13940,6 +14069,7 @@ Decompress_background_arbitrary:
 
 ;===================================================================================================
 
+; Code. Reads compressed commands with GetNextByte until $FF, and writes raw, repeating, incremental, or copied bytes to [$00],Y, then returns with RTS.
 ; The source line is |00E7C1| BRA Decompress.
 Decompress:
 |00E7DE| REP #$10
@@ -14132,6 +14262,7 @@ Decompress:
 
 ;===================================================================================================
 
+; Code. Loads the byte at [$C8], increments $C8, wraps $C8 to $8000 and increments $CA on overflow, and returns with RTS.
 ; The source line is |00E7E3| JSR GetNextByte.
 ; The source line is |00E80C| JSR GetNextByte.
 ; The source line is |00E821| JSR GetNextByte.
@@ -14168,6 +14299,7 @@ NULL_00E892:
 
 ;===================================================================================================
 
+; Data. Six words: $FFFF, $0001, $FFE0, $0020, $FC00, and $0400. Consumers load PaletteFilterColorAdd+0,X, +4,X, and +8,X into $06, $08, and $0A.
 ; The source line is |00E968| LDA.w PaletteFilterColorAdd+0,X.
 ; The source line is |00E96D| LDA.w PaletteFilterColorAdd+4,X.
 ; The source line is |00E972| LDA.w PaletteFilterColorAdd+8,X.
@@ -14193,6 +14325,7 @@ PaletteFilterColorAdd:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Sixteen groups of four words. Consumers load the address of PaletteFilterColorMasks, and add 2 when $7EC007 is at least $0010.
 ; The source line is |00E946| LDX.w #PaletteFilterColorMasks.
 ; The source line is |00EA7B| LDX.w #PaletteFilterColorMasks.
 ; The source line is |00EB90| LDX.w #PaletteFilterColorMasks.
@@ -14219,6 +14352,7 @@ PaletteFilterColorMasks:
 
 ;===================================================================================================
 
+; Code. If $1A is even it branches to ApplyPaletteFilter. If $1A is odd it returns with RTL.
 ; The source line is |02A192| JSL PaletteFilter.
 PaletteFilter:
 |00E93C| SEP #$20
@@ -14231,6 +14365,7 @@ PaletteFilter:
 
 ;===================================================================================================
 
+; Code. Selects PaletteFilterColorMasks from $7EC007, loads BitMasks,X into $0C, loads PaletteFilterColorAdd steps into $06, $08, and $0A, filters colors from X $0040 through PaletteFilter_FilterColors, adjusts $7EC500 from $7EC300, advances or reverses $7EC007, and returns with RTL.
 ; The pointer table entries are |00F8BA| dl ApplyPaletteFilter and |00F8F2| dl ApplyPaletteFilter.
 ApplyPaletteFilter:
 |00E944| REP #$30
@@ -14378,6 +14513,7 @@ ApplyPaletteFilter:
 
 ;===================================================================================================
 
+; Code. From the incoming X, for each color, adds $06, $08, and $0A onto a copy of $7EC500,X when $7EC300,X is nonzero and the matching ($B7) bit ANDed with the byte at $0C is clear. When $7EC300,X is nonzero it writes that copy back. When $7EC300,X is zero, BEQ .color_is_black skips that store. After each color it advances X by 2; while X is below $01B0 it continues, when X equals $01B0 it adds $10 to X, and it continues while X is not $01E0. Index $01E0 is not processed. Then it returns with RTS.
 ; The source line is |00E97A| JSR PaletteFilter_FilterColors.
 PaletteFilter_FilterColors:
 .next_color
@@ -14555,6 +14691,7 @@ UNREACHABLE_00EA79:
 
 ;===================================================================================================
 
+; Code. Stores A in $0E and, for each color from X until X equals $0E, adds $06, $08, and $0A to $7EC500,X when the mask bit is clear and the source color is nonzero, and returns with RTS.
 ; The source line is |00EAB2| JSR FilterColorsInRange.
 ; The source line is |00EBC8| JSR FilterColorsInRange.
 ; The source line is |00ED81| JSR FilterColorsInRange.
@@ -14656,6 +14793,7 @@ ResetHUDPalettes4and5:
 
 ;===================================================================================================
 
+; Code. Selects PaletteFilterColorMasks and BitMasks from $7EC007, loads PaletteFilterColorAdd steps, and sets X to $0020 and A to $0030. The next label is #PaletteFilter_AttractPlaque_do_filtering.
 ; The source line is |0EF6EE| JSL PaletteFilter_AttractPlaque.
 PaletteFilter_AttractPlaque:
 |00EB8E| REP #$30
@@ -14700,6 +14838,7 @@ PaletteFilter_AttractPlaque:
 
 ;===================================================================================================
 
+; Code. Calls FilterColorsInRange, increments $7EC007, and when that value reaches $001F clears it and toggles $7EC009 bit 1. On the path that leaves the even toggle it increments $27, then increments $15 and returns with RTL.
 ; The source line is |00EC81| JMP.w PaletteFilter_AttractPlaque_do_filtering.
 ; The source line is |00ECF1| JMP.w PaletteFilter_AttractPlaque_do_filtering.
 #PaletteFilter_AttractPlaque_do_filtering:
@@ -14734,6 +14873,7 @@ PaletteFilter_AttractPlaque:
 
 ;===================================================================================================
 
+; Code. Stores $02 in $1D and $30 in $9A, and branches to .start.
 ; The source line is |06C663| JSL PaletteFilter_WishPonds.
 ; The source line is |06C889| JSL PaletteFilter_WishPonds.
 PaletteFilter_WishPonds:
@@ -14747,6 +14887,7 @@ PaletteFilter_WishPonds:
 
 ;===================================================================================================
 
+; Code. Stores $01 in $1D. The next label is #PaletteFilter_TheEndSprite.
 ; The source line is |029783| JSL PaletteFilter_Crystal.
 ; The source line is |1ECCF0| JSL PaletteFilter_Crystal.
 #PaletteFilter_Crystal:
@@ -14755,6 +14896,7 @@ PaletteFilter_WishPonds:
 
 ;===================================================================================================
 
+; Code. Writes $0000 to eight words at $7EC6A0, clears $7EC007, stores $0002 in $7EC009, increments $15, and returns with RTL.
 ; The source line is |0EEDAF| JSL PaletteFilter_TheEndSprite.
 #PaletteFilter_TheEndSprite:
 .start
@@ -14785,6 +14927,7 @@ PaletteFilter_WishPonds:
 
 ;===================================================================================================
 
+; Code. Copies eight words from $7EC4A0 to $7EC6A0, clears $1D, stores $20 in $9A, and increments $15. The next label is #EXIT_00EC3C.
 ; The source line is |06B011| JSL PaletteFilter_RestoreSprite5Left.
 ; The source line is |06C717| JSL PaletteFilter_RestoreSprite5Left.
 ; The source line is |06C9AD| JSL PaletteFilter_RestoreSprite5Left.
@@ -14812,12 +14955,14 @@ PaletteFilter_RestoreSprite5Left:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Returns with RTL.
 ; The source line is |00EC45| BEQ EXIT_00EC3C.
 #EXIT_00EC3C:
 |00EC3C| RTL
 
 ;===================================================================================================
 
+; Code. Calls .filter. If $7EC007 is zero it branches to EXIT_00EC3C. Local .filter selects the mask tables and jumps to PaletteFilter_AttractPlaque_do_filtering with X $01A0 and A $01B0.
 ; The source line is |06B001| JSL PaletteFilter_Sprite5Left.
 ; The source line is |06C674| JSL PaletteFilter_Sprite5Left.
 ; The source line is |06C6F6| JSL PaletteFilter_Sprite5Left.
@@ -14878,6 +15023,7 @@ PaletteFilter_Sprite5Left:
 
 ;===================================================================================================
 
+; Code. Copies eight words from $7EC380 to $7EC580, clears $7EC007 and $7EC009, increments $15 and $B0, and returns with RTL.
 ; The source line is |00ECAB| BEQ PaletteFilter_KholdstareShell_init.
 PaletteFilter_KholdstareShell_init:
 |00EC84| REP #$20
@@ -14908,6 +15054,7 @@ PaletteFilter_KholdstareShell_init:
 
 ;===================================================================================================
 
+; Code. Clears $1D and returns with RTL.
 ; The source line is |00ECB5| BEQ PaletteFilter_KholdstareShell_disable_subscreen.
 PaletteFilter_KholdstareShell_disable_subscreen:
 |00ECA6| STZ.b $1D
@@ -14916,6 +15063,7 @@ PaletteFilter_KholdstareShell_disable_subscreen:
 
 ;===================================================================================================
 
+; Code. If $B0 is zero it branches to PaletteFilter_KholdstareShell_init. Otherwise it calls .filter, and if $7EC007 is zero it branches to PaletteFilter_KholdstareShell_disable_subscreen. Local .filter selects the mask tables and jumps to PaletteFilter_AttractPlaque_do_filtering with X $0080 and A $0090.
 ; The source line is |1E94C9| JSL PaletteFilter_KholdstareShell.
 PaletteFilter_KholdstareShell:
 |00ECA9| LDA.b $B0
@@ -14983,6 +15131,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Loads $7EC019,X and $7EC01F,X into $7EC007 and $7EC009, loads .palette_offset,X, calls AgahnimWarpShadowFilter_filter_one once or twice, writes the updated values back, increments $15, and returns with RTL. The .palette_offset words sit in the pool before the label.
 ; The source line is |1ED57F| JSL AgahnimWarpShadowFilter.
 AgahnimWarpShadowFilter:
 |00ECFA| PHX
@@ -15045,6 +15194,7 @@ AgahnimWarpShadowFilter:
 
 ;===================================================================================================
 
+; Code. Selects PaletteFilterColorMasks and BitMasks, loads PaletteFilterColorAdd steps, calls FilterColorsInRange from $00 to $02, advances $7EC007, and returns with RTS.
 ; The source line is |00ED1E| JSR AgahnimWarpShadowFilter_filter_one.
 ; The source line is |00ED27| JSR AgahnimWarpShadowFilter_filter_one.
 AgahnimWarpShadowFilter_filter_one:
@@ -15122,6 +15272,7 @@ AgahnimWarpShadowFilter_filter_one:
 
 ;===================================================================================================
 
+; Code. Calls PaletteFilter_RestoreAdditive from $00B0 to $00C0, calls PaletteFilter_RestoreSubtractive from $00D0 to $00E0, increments $15, and returns with RTL.
 ; The source line is |1BCF03| JSL PaletteFilter_RestoreTRock.
 PaletteFilter_RestoreTRock:
 |00EDAC| REP #$30
@@ -15142,6 +15293,7 @@ PaletteFilter_RestoreTRock:
 
 ;===================================================================================================
 
+; Code. For each color from X until X equals $0E, adds $0001, $0020, or $0400 to $7EC500,X when that masked channel does not equal the matching masked channel of $7EC300,X, and returns with RTS.
 ; The source line is |00EDB4| JSR PaletteFilter_RestoreAdditive.
 ; The source line is |00EF02| JSR PaletteFilter_RestoreAdditive.
 ; The source line is |00EF0B| JSR PaletteFilter_RestoreAdditive.
@@ -15210,6 +15362,7 @@ PaletteFilter_RestoreAdditive:
 
 ;===================================================================================================
 
+; Code. For each color from X until X equals $0E, subtracts $0001, $0020, or $0400 from $7EC500,X when that masked channel does not equal the matching masked channel of $7EC300,X, and returns with RTS.
 ; The source line is |00EDBD| JSR PaletteFilter_RestoreSubtractive.
 ; The source line is |00EF16| JSR PaletteFilter_RestoreSubtractive.
 ; The source line is |00EF1F| JSR PaletteFilter_RestoreSubtractive.
@@ -15277,6 +15430,7 @@ PaletteFilter_RestoreSubtractive:
 
 ;===================================================================================================
 
+; Code. Writes $7FFF to $7EC300 through $7EC4FF, copies $7EC500 to $7EC540, clears $7EC007, stores $0002 in $7EC009, and when $8A is $001B writes $0000 to $7EC300, $7EC340, $7EC500, and $7EC540. Then it stores $08 in $06BB, clears $06BA, and returns with RTL.
 ; The source line is |029C2C| JSL PaletteFilter_InitializeWhiteFilter.
 ; The source line is |02B17C| JSL PaletteFilter_InitializeWhiteFilter.
 PaletteFilter_InitializeWhiteFilter:
@@ -15334,12 +15488,14 @@ PaletteFilter_InitializeWhiteFilter:
 
 ;===================================================================================================
 
+; Code. Calls AnimateMirrorWarp. The next label is #EXIT_00EEDF.
 ; The source line is |00EEE5| BNE MirrorWarp_GoToSubmodules.
 MirrorWarp_GoToSubmodules:
 |00EEDB| JSL AnimateMirrorWarp
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets A, X, and Y to 8-bit and returns with RTL.
 ; The source line is |00EEF5| BEQ EXIT_00EEDF.
 #EXIT_00EEDF:
 |00EEDF| SEP #$30
@@ -15348,6 +15504,7 @@ MirrorWarp_GoToSubmodules:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Decrements $06BB and branches to MirrorWarp_GoToSubmodules while it is nonzero. When it reaches zero, stores $02 in $06BB. The next label is PaletteFilter_BlindingWhite.
 ; The source line is |00FE64| JSL MirrorWarp_RunAnimationSubmodules.
 ; The source line is |00FF2F| JSL MirrorWarp_RunAnimationSubmodules.
 MirrorWarp_RunAnimationSubmodules:
@@ -15359,6 +15516,7 @@ MirrorWarp_RunAnimationSubmodules:
 
 ;===================================================================================================
 
+; Code. If $7EC009 is $00FF it branches to EXIT_00EEDF. If $7EC009 is $0002 it restores two color ranges with PaletteFilter_RestoreAdditive and branches to PaletteFilter_StartBlindingWhite. Otherwise it restores those ranges with PaletteFilter_RestoreSubtractive and continues at PaletteFilter_StartBlindingWhite.
 ; The source line is |04E849| JSL PaletteFilter_BlindingWhite.
 ; The source line is |07F8EC| JSL PaletteFilter_BlindingWhite.
 PaletteFilter_BlindingWhite:
@@ -15392,6 +15550,7 @@ PaletteFilter_BlindingWhite:
 
 ;===================================================================================================
 
+; Code. Copies $7EC540 to $7EC500. When $7EC009 is zero, it increments $7EC007; when that value equals $0042 it sets $7EC009 to $00FF and $06BB to $20; then it increments $15 and returns with RTL. When $7EC009 is nonzero, it increments $7EC007; when that value is not $001F it increments $15 and returns with RTL; when that value equals $001F it EORs $7EC009 with $0002, and when $10 is $15 it clears HDMAEN and $9B, calls InitializeHDMATable, and increments $15, then returns with RTL. On that $001F path, when $10 is not $15, it returns with RTL without incrementing $15.
 ; The source line is |00EF0E| BRA PaletteFilter_StartBlindingWhite.
 ; The source line is |00EF90| BRA PaletteFilter_StartBlindingWhite.
 PaletteFilter_StartBlindingWhite:
@@ -15459,6 +15618,7 @@ PaletteFilter_StartBlindingWhite:
 
 ;===================================================================================================
 
+; Code. Calls PaletteFilter_RestoreAdditive from $0040 to $0200 and branches to PaletteFilter_StartBlindingWhite.
 ; The source line is |02A06E| JSL PaletteFilter_BlindingWhiteTriforce.
 PaletteFilter_BlindingWhiteTriforce:
 |00EF85| REP #$30
@@ -15471,6 +15631,7 @@ PaletteFilter_BlindingWhiteTriforce:
 
 ;===================================================================================================
 
+; Code. On odd $1A frames, raises the $7C00 bits of $7EC500,X from $0040 to $01FE toward $7C00, copies $7EC540 to $7EC500, advances $7EC007, and may add $10 to $7EC011. Then it stores $09 in $94, stores $7EC011 OR $03 in $95, increments $15, and returns with RTL.
 ; The source line is |00F042| JMP.w PaletteFilter_WhirlpoolBlue.no_mosaic_increment.
 ; The source line is |02B391| JSL PaletteFilter_WhirlpoolBlue.
 PaletteFilter_WhirlpoolBlue:
@@ -15562,6 +15723,7 @@ PaletteFilter_WhirlpoolBlue:
 
 ;===================================================================================================
 
+; Code. Lowers the $03E0 and $001F bits of $7EC500,X from $0040 to $01FE, copies $7EC540 to $7EC500, and jumps to PaletteFilter_WhirlpoolBlue.no_mosaic_increment.
 ; The source line is |02B396| JSL PaletteFilter_IsolateWhirlpoolBlue.
 PaletteFilter_IsolateWhirlpoolBlue:
 |00F007| REP #$30
@@ -15616,6 +15778,7 @@ PaletteFilter_IsolateWhirlpoolBlue:
 
 ;===================================================================================================
 
+; Code. On odd $1A frames, lowers the $7C00 bits of $7EC500,X toward the $7C00 bits of $7EC300,X, copies $7EC540 to $7EC500, advances $7EC007, and may subtract $10 from $7EC011. Then it stores $09 in $94, stores $7EC011 OR $03 in $95, increments $15, and returns with RTL.
 ; The source line is |02B39F| JSL PaletteFilter_WhirlpoolRestoreBlue.
 PaletteFilter_WhirlpoolRestoreBlue:
 |00F045| LDA.b $1A
@@ -15708,6 +15871,7 @@ PaletteFilter_WhirlpoolRestoreBlue:
 
 ;===================================================================================================
 
+; Code. Raises the $03E0 and $001F bits of $7EC500,X toward the matching bits of $7EC300,X, copies $7EC540 to $7EC500, advances $7EC007, increments $15, and returns with RTL.
 ; The source line is |02B3A4| JSL PaletteFilter_WhirlpoolRestoreRedGreen.
 ; The source line is |02B3AE| JSL PaletteFilter_WhirlpoolRestoreRedGreen.
 PaletteFilter_WhirlpoolRestoreRedGreen:
@@ -15790,6 +15954,7 @@ PaletteFilter_WhirlpoolRestoreRedGreen:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets A, X, and Y to 8-bit and returns with RTL.
 ; The source line is |00F139| BEQ EXIT_00F12D.
 #EXIT_00F12D:
 |00F12D| SEP #$30
@@ -15798,6 +15963,7 @@ PaletteFilter_WhirlpoolRestoreRedGreen:
 
 ;===================================================================================================
 
+; Code. If $7EC009 is $00FF it branches to EXIT_00F12D. Otherwise it calls PaletteFilter_RestoreSubtractive from $0040 to $0100, increments $7EC007, and when that value reaches $0020 stores $00FF in $7EC009 and clears $1D. Then it increments $15 and returns with RTL.
 ; The source line is |00F17C| BRA PaletteFilter_RestoreBGSubstractiveStrict.still_going.
 ; The source line is |029721| JSL PaletteFilter_RestoreBGSubstractiveStrict.
 ; The source line is |09F350| JSL PaletteFilter_RestoreBGSubstractiveStrict.
@@ -15840,6 +16006,7 @@ PaletteFilter_RestoreBGSubstractiveStrict:
 
 ;===================================================================================================
 
+; Code. Calls PaletteFilter_RestoreAdditive from $0040 to $0100, increments $7EC007, and branches to PaletteFilter_RestoreBGSubstractiveStrict.still_going.
 ; The source line is |09F73F| JSL PaletteFilter_RestoreBGAdditiveStrict.
 PaletteFilter_RestoreBGAdditiveStrict:
 |00F164| REP #$30
@@ -15862,6 +16029,7 @@ PaletteFilter_RestoreBGAdditiveStrict:
 
 ;===================================================================================================
 
+; Code. If $04BE is nonzero it branches to TrinexxFilterRed_tick_timer. Otherwise it raises the $001F bits of seven words at $7EC582 toward $001F. The next label is #TrinexxFilterRed_continue.
 ; The source line is |1DB96B| JSL FlashTrinexxShellRed.
 FlashTrinexxShellRed:
 |00F17E| LDA.w $04BE
@@ -15895,6 +16063,7 @@ FlashTrinexxShellRed:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Increments $15 and $04C0. If $04C0 is below $0C it stores $03 in $04BE. The .done path is under #TrinexxFilterRed_tick_timer.
 ; The source line is |00F200| BRA TrinexxFilterRed_continue.
 #TrinexxFilterRed_continue:
 |00F1AC| SEP #$20
@@ -15912,6 +16081,7 @@ FlashTrinexxShellRed:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Decrements $04BE and returns with RTL. Local .done clears $04BE and $04C0 and returns with RTL.
 ; The source line is |00F181| BNE TrinexxFilterRed_tick_timer.
 ; The source line is |00F1CD| BNE TrinexxFilterRed_tick_timer.
 #TrinexxFilterRed_tick_timer:
@@ -15929,6 +16099,7 @@ FlashTrinexxShellRed:
 
 ;===================================================================================================
 
+; Code. If $04BE is nonzero it branches to TrinexxFilterRed_tick_timer. Otherwise it lowers the $001F bits of seven words at $7EC582 toward the $001F bits of $7EC382 and branches to TrinexxFilterRed_continue.
 ; The source line is |1DB980| JSL UnflashTrinexxShellRed.
 UnflashTrinexxShellRed:
 |00F1CA| LDA.w $04BE
@@ -15968,6 +16139,7 @@ UnflashTrinexxShellRed:
 
 ;===================================================================================================
 
+; Code. If $04BF is nonzero it branches to TrinexxFilterBlue_tick_timer. Otherwise it raises the $7C00 bits of seven words at $7EC582 toward $7C00. The next label is #TrinexxFilterBlue_continue.
 ; The source line is |1DB964| JSL FlashTrinexxShellBlue.
 FlashTrinexxShellBlue:
 |00F202| LDA.w $04BF
@@ -16001,6 +16173,7 @@ FlashTrinexxShellBlue:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Increments $15 and $04C1. If $04C1 is below $0C it stores $03 in $04BF. The .done path is under #TrinexxFilterBlue_tick_timer.
 ; The source line is |00F284| BRA TrinexxFilterBlue_continue.
 #TrinexxFilterBlue_continue:
 |00F230| SEP #$20
@@ -16018,6 +16191,7 @@ FlashTrinexxShellBlue:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Decrements $04BF and returns with RTL. Local .done clears $04BF and $04C1 and returns with RTL.
 ; The source line is |00F205| BNE TrinexxFilterBlue_tick_timer.
 ; The source line is |00F251| BNE TrinexxFilterBlue_tick_timer.
 #TrinexxFilterBlue_tick_timer:
@@ -16035,6 +16209,7 @@ FlashTrinexxShellBlue:
 
 ;===================================================================================================
 
+; Code. If $04BF is nonzero it branches to TrinexxFilterBlue_tick_timer. Otherwise it lowers the $7C00 bits of seven words at $7EC582 toward the $7C00 bits of $7EC382 and branches to TrinexxFilterBlue_continue.
 ; The source line is |1DB979| JSL UnflashTrinexxShellBlue.
 UnflashTrinexxShellBlue:
 |00F24E| LDA.w $04BF
@@ -16074,6 +16249,7 @@ UnflashTrinexxShellBlue:
 
 ;===================================================================================================
 
+; Code. Sets Y to $0000 and X to $007E and branches to .continue, which is under #IrisSpotlight_open.
 ; The source line is |02990D| JSL IrisSpotlight_close.
 ; The source line is |09F343| JSL IrisSpotlight_close.
 IrisSpotlight_close:
@@ -16086,6 +16262,7 @@ IrisSpotlight_close:
 
 ;===================================================================================================
 
+; Code. Sets Y to $0002 and X to $0000, then at .continue stores Y in $067E and X in $067C, clears HDMAEN, and programs DMA channels 6 and 7 from .hdma_table. It stores $33 in $96, $03 in $97, and $33 in $98, copies $1C to $1E and $1D to $1F, and when $1B is zero stores $20 in $9C, $40 in $9D, and $80 in $9E. When $1B is nonzero those $9C through $9E stores are skipped. It then calls IrisSpotlight_ConfigureTable, stores $80 in $9B and $0F in $13, and returns with RTL. The .hdma_table bytes follow the RTL in this window.
 ; The source line is |02922F| JSL IrisSpotlight_open.
 ; The source line is |0299E1| JSL IrisSpotlight_open.
 #IrisSpotlight_open:
@@ -16190,6 +16367,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Builds words from $20, $22, $E2, $E8, and $067C, calling IrisSpotlight_CalculateCircleValue, and writes those words to $7F7000. It waits until OPVCT is at least $C0, copies the words to $1B00, advances $067C by .delta, and when the target is reached may reset the table or finish, then returns with RTL. The .delta and .target words sit in the pool before the label.
 ; The source line is |00F2E9| JSL IrisSpotlight_ConfigureTable.
 ; The source line is |02923A| JSL IrisSpotlight_ConfigureTable.
 ; The source line is |029914| JSL IrisSpotlight_ConfigureTable.
@@ -16406,6 +16584,7 @@ IrisSpotlight_ConfigureTable:
 
 ;===================================================================================================
 
+; Code. Writes $FF00 to $1B00, $1B40, $1B80, $1BC0, $1C00, $1C40, and $1C80 for X from $003E down to $0000, and returns with RTL.
 ; The source line is |00F3E2| JSL IrisSpotlight_ResetTable.
 ; The source line is |01F3D4| JSL IrisSpotlight_ResetTable.
 ; The source line is |07EBA7| JSL IrisSpotlight_ResetTable.
@@ -16462,6 +16641,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Stores A in WRDIVH, clears WRDIVL, divides by $067C, shifts the quotient right, indexes .multiplicand, multiplies that byte by $067C, and writes a clamped word to $08, or leaves $08 unchanged when the multiplicand is zero, and returns with RTS. The .multiplicand bytes sit in the pool before the label.
 ; The source line is |00F370| JSR IrisSpotlight_CalculateCircleValue.
 IrisSpotlight_CalculateCircleValue:
 |00F4CD| SEP #$30
@@ -16577,6 +16757,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Returns with RTL.
 ; The source line is |00F56B| BEQ EXIT_00F567.
 ; The source line is |00F571| BEQ EXIT_00F567.
 #EXIT_00F567:
@@ -16714,6 +16895,7 @@ OrientVerticalLampCone:
 
 ;===================================================================================================
 
+; Code. Computes one position from $20, $E8, and .vertical,X and stores it in $E6. Computes a second position from $22, $E2, .horizontal,X, .adjust,X, and .margin,X, clamps that value with .max,X, stores it in $E0, and returns with RTL. The .vertical, .horizontal, .adjust, .margin, and .max words sit in the pool before the label.
 ; The source line is |00F5B6| BCS OrientHorizontalLampCone.
 OrientHorizontalLampCone:
 |00F601| LDA.b $20
@@ -16764,6 +16946,7 @@ OrientHorizontalLampCone:
 
 ;===================================================================================================
 
+; Code. Sets A to 16-bit, stores $0682 minus $E8 in $0A, stores that value minus $0684 in $0674, and loads $0A plus $0684 into A. The next label is AdjustWaterHDMAWindow_Horizontal.
 ; The source line is |01CAAE| JSL AdjustWaterHDMAWindow.
 ; The source line is |01EF82| JSL AdjustWaterHDMAWindow.
 ; The source line is |01EF8C| JSL AdjustWaterHDMAWindow.
@@ -16786,6 +16969,7 @@ AdjustWaterHDMAWindow:
 
 ;===================================================================================================
 
+; Code. Stores A in $0676, builds left and right window edges from $0680, $E2, and $0686, writes HDMA words to $1B00,X, and returns with RTL.
 ; The source line is |01F1DA| JSL AdjustWaterHDMAWindow_Horizontal.
 AdjustWaterHDMAWindow_Horizontal:
 |00F661| STA.w $0676
@@ -16959,6 +17143,7 @@ AdjustWaterHDMAWindow_Horizontal:
 
 ;===================================================================================================
 
+; Code. Fills $1B00 with $FF00 up to $0676, then writes window words from $0680, $0682, $0684, $0686, $E2, and $E8, and returns with RTL.
 ; The source line is |01F2FC| JSL PrepDamFloodHDMA.
 PrepDamFloodHDMA:
 |00F735| REP #$30
@@ -17191,6 +17376,7 @@ Module0E_Interface:
 
 ;===================================================================================================
 
+; Code. Returns with RTL.
 ; The load table entries are |00F88E| db ^Module0E_00_Nothing, |00F882| db >Module0E_00_Nothing, and |00F876| db Module0E_00_Nothing.
 Module0E_00_Nothing:
 |00F875| RTL
@@ -17249,6 +17435,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Indexes $11 and loads the interface vector bytes from .low,X, .high,X, and .bank,X into $00, $01, and $02, then jumps with JML.w [$0000]. The .low, .high, and .bank bytes sit in pool RunInterface before the label.
 ; The source line is |00F84A| JSL RunInterface.
 RunInterface:
 |00F89A| LDX.b $11 ; SUBMODE
@@ -17266,6 +17453,7 @@ RunInterface:
 
 ;===================================================================================================
 
+; Code. Loads $B0 and jumps through the five long pointers that follow: ResetTransitionPropsAndAdvance_ResetInterface_long, ApplyPaletteFilter, DesertPrayer_InitializeCutscene, DesertPrayer_FadeScene, and DesertPrayer_WaitForInput.
 ; The load table entries are |00F893| db ^Module0E_05_DesertPrayer, |00F887| db >Module0E_05_DesertPrayer, and |00F87B| db Module0E_05_DesertPrayer.
 Module0E_05_DesertPrayer:
 |00F8B1| LDA.b $B0 ; SUBSUB
@@ -17279,6 +17467,7 @@ Module0E_05_DesertPrayer:
 
 ;===================================================================================================
 
+; Code. Calls InitializePrayerIris, stores $7EC00B minus 1 in $7EC007, clears $7EC00B, stores $02 in $7EC009, and returns with RTL.
 ; The pointer table entry is |00F8BD| dl DesertPrayer_InitializeCutscene.
 DesertPrayer_InitializeCutscene:
 |00F8C6| JSL InitializePrayerIris
@@ -17297,12 +17486,14 @@ DesertPrayer_InitializeCutscene:
 
 ;===================================================================================================
 
+; Code. Calls ApplyPaletteFilter. The body has no return. The next label is DesertPrayer_WaitForInput.
 ; The pointer table entry is |00F8C0| dl DesertPrayer_FadeScene.
 DesertPrayer_FadeScene:
 |00F8E0| JSL ApplyPaletteFilter
 
 ;===================================================================================================
 
+; Code. Calls BuildPrayerHDMATable and returns with RTL.
 ; The pointer table entry is |00F8C3| dl DesertPrayer_WaitForInput.
 DesertPrayer_WaitForInput:
 |00F8E4| JSL BuildPrayerHDMATable
@@ -17311,6 +17502,7 @@ DesertPrayer_WaitForInput:
 
 ;===================================================================================================
 
+; Code. Loads $B0 and jumps through the four long pointers that follow: ResetTransitionPropsAndAdvance_ResetInterface_long, ApplyPaletteFilter, HandleRoomTranslucencyAndPalettes_long, and UnusedInterfacePaletteRecovery_long.
 ; The load table entries are |00F894| db ^Module0E_06_Unused, |00F888| db >Module0E_06_Unused, and |00F87C| db Module0E_06_Unused.
 Module0E_06_Unused:
 |00F8E9| LDA.b $B0
@@ -17323,6 +17515,7 @@ Module0E_06_Unused:
 
 ;===================================================================================================
 
+; Code. Calls FullyRefillHealth. If carry is clear it branches to .exit, which is under #Module0E_Interface_RestoreModeFromPotion. If carry is set, the body falls through to that next label.
 ; The load table entries are |00F892| db ^Module0E_04_RedPotion, |00F886| db >Module0E_04_RedPotion, and |00F87A| db Module0E_04_RedPotion.
 Module0E_04_RedPotion:
 |00F8FB| JSL FullyRefillHealth
@@ -17330,6 +17523,7 @@ Module0E_04_RedPotion:
 
 ;===================================================================================================
 
+; Code. Clears bit $40 of $3A, increments $16, clears $11, copies $010C to $10, and returns with RTL.
 ; The source line is |00F915| BCS Module0E_Interface_RestoreModeFromPotion.
 #Module0E_Interface_RestoreModeFromPotion:
 |00F901| LDA.b $3A ; clear Y button
@@ -17348,6 +17542,7 @@ Module0E_04_RedPotion:
 
 ;===================================================================================================
 
+; Code. Calls FullyRefillMagic. If carry is set it branches to Module0E_Interface_RestoreModeFromPotion. Otherwise it returns with RTL.
 ; The load table entries are |00F896| db ^Module0E_08_GreenPotion, |00F88A| db >Module0E_08_GreenPotion, and |00F87E| db Module0E_08_GreenPotion.
 Module0E_08_GreenPotion:
 |00F911| JSL FullyRefillMagic
@@ -17357,6 +17552,7 @@ Module0E_08_GreenPotion:
 
 ;===================================================================================================
 
+; Code. Calls FullyRefillHealth. If carry is set it stores $08 in $11. Then it calls FullyRefillMagic. If carry is set it stores $04 in $11. Then it returns with RTL.
 ; The load table entries are |00F897| db ^Module0E_09_BluePotion, |00F88B| db >Module0E_09_BluePotion, and |00F87F| db Module0E_09_BluePotion.
 Module0E_09_BluePotion:
 |00F918| JSL FullyRefillHealth
@@ -17411,7 +17607,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
-; Lumberjack overlay
+; Saves the death count and dungeon keys, sets the high bit of $0403, updates room flags, matches the current room against a boss-room table, writes the matching exit room, and then sets the next module. Exit room $20 stores module $15. Exit room $0D stores module $18. Otherwise CPX.b #$03 chooses module $16 when the matching table index is at least 3, or module $13 when that index is below 3.
 ; The source line is |01C762| JSL PrepareDungeonExitFromBossFight.
 ; The source line is |08C52B| JSL PrepareDungeonExitFromBossFight.
 ; The source line is |09EE3C| JSL PrepareDungeonExitFromBossFight.
@@ -17528,6 +17724,7 @@ PrepareDungeonExitFromBossFight:
 
 ;===================================================================================================
 
+; Code. Copies $7EF3FF to $7EF3E3,X with X from $040C. If X is not $08 it clears $7EF3FF. Then it returns with RTL.
 ; The source line is |00F945| JSL SaveDeathCount.
 ; The source line is |05ED4C| JSL SaveDeathCount.
 ; The source line is |05EDDB| JSL SaveDeathCount.
@@ -17557,6 +17754,7 @@ SaveDeathCount:
 
 ;===================================================================================================
 
+; Code. If $1B is zero it calls FlashGanonTowerPalette. It calls RenderText, clears $16 and $0710, and increments $B0 while $B0 is below $03; when $B0 is at least $03 it clears $14. When $11 is nonzero it returns with RTL. When $11 is zero it clears $B0, sets $14 to $01, and when $1CE8 is nonzero stores $0F in $012D, sets $10 to $17 and $11 to $01, clears $05FC and $05FD, and returns with RTL. When $11 is zero and $1CE8 is zero it copies $1CF4 to $1CE8 and returns with RTL.
 ; The load table entries are |00F899| db ^Module0E_0B_SaveMenu, |00F88D| db >Module0E_0B_SaveMenu, and |00F881| db Module0E_0B_SaveMenu.
 Module0E_0B_SaveMenu:
 |00F9FA| LDA.b $1B
@@ -17696,6 +17894,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Copies .sprite_set and .palette from Y $00FE into $7EFD00 and $7EFD80, then branches to .continue, which is under #ConfigureSpriteSet_light_world_only. The .sprite_set and .palette bytes sit in the pool before this label.
 ; The source line is |02806C| JSL ConfigureSpriteSet.
 ConfigureSpriteSet:
 |00FC41| PHB
@@ -17725,6 +17924,7 @@ ConfigureSpriteSet:
 
 ;===================================================================================================
 
+; Code. Sets Y to $003E. When $7EF3C5 AND $00FF is below $0002, Y stays $003E. Otherwise Y becomes $007E, and when that value equals $0003, Y becomes $00BE. It then copies .sprite_set,Y and .palette,Y into $7EFCC0,X and $7EFD40,X while X runs down from $003E, and returns with RTL.
 ; The source line is |00F988| JSL ConfigureSpriteSet_light_world_only.
 ; The source line is |05EDE6| JSL ConfigureSpriteSet_light_world_only.
 #ConfigureSpriteSet_light_world_only:
@@ -17777,6 +17977,7 @@ ConfigureSpriteSet:
 
 ;===================================================================================================
 
+; Data. Bytes. The consumer loads X from $8A, named OWSCR, and stores GFXAA2ValsOW,X in $0AA2.
 ; The source line is |02AA13| LDA.l GFXAA2ValsOW,X.
 GFXAA2ValsOW:
 |00FC9C| db $21, $21, $21, $22, $22, $22, $22, $22
@@ -17799,6 +18000,7 @@ GFXAA2ValsOW:
 
 ;===================================================================================================
 
+; Data. Bytes. Consumers load OverworldPalettesScreenToSet,X, including loads with X from $8A, named OWSCR, and pass the byte to OverworldPalettesLoader.
 ; The source line is |02839F| LDA.l OverworldPalettesScreenToSet,X.
 ; The source line is |028564| LDA.l OverworldPalettesScreenToSet,X.
 ; The source line is |0285DD| LDA.l OverworldPalettesScreenToSet,X.
@@ -17830,6 +18032,7 @@ OverworldPalettesScreenToSet:
 
 ;===================================================================================================
 
+; Code. Clears $04BC. The next label is ToggleStarTileGraphics.
 ; The source line is |028961| JSL ResetStarTileGraphics.
 ; The source line is |028BEB| JSL ResetStarTileGraphics.
 ResetStarTileGraphics:
@@ -17837,6 +18040,7 @@ ResetStarTileGraphics:
 
 ;===================================================================================================
 
+; Code. Copies $0040 bytes from $7EBDC0 to $7F0000, swapping the two $0020-byte halves when $04BC is nonzero, stores $18 in $17, and returns with RTL. symbols_wram.asm names $7EBDC0 GFX_STARS.
 ; The source line is |01CC54| JSL ToggleStarTileGraphics.
 ; The source line is |02930D| JSL ToggleStarTileGraphics.
 ; The source line is |0AEFD9| JSL ToggleStarTileGraphics.
@@ -17910,6 +18114,7 @@ ToggleStarTileGraphics:
 
 ;===================================================================================================
 
+; Code. Clears $9B and the HDMA position words, stores the listed constants in $06B4, $06B6, $06B2, $06A6, $06A8, $06A2, and $06A4, programs DMA7MODE and DMA6MODE, loads X with $3E and A with $E2. The next label is InitializeHDMATable.
 ; The source line is |029C25| JSL InitializeMirrorHDMA.
 ; The source line is |02B158| JSL InitializeMirrorHDMA.
 InitializeMirrorHDMA:
@@ -17957,6 +18162,7 @@ InitializeMirrorHDMA:
 
 ;===================================================================================================
 
+; Code. Writes A to $1B00,X through $1C80,X for X from $3E down to $00, sets A to 8-bit, stores $C0 in $9B. The next label is #EXIT_00FE5D.
 ; The source line is |00EF7E| JSL InitializeHDMATable.
 InitializeHDMATable:
 .next
@@ -17979,12 +18185,14 @@ InitializeHDMATable:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Returns with RTL.
 ; The source line is |00FE6B| BCS EXIT_00FE5D.
 #EXIT_00FE5D:
 |00FE5D| RTL
 
 ;===================================================================================================
 
+; Code. Increments $B0 and stores $C0 in $9B. The next label is MirrorWarp_BuildWavingHDMATable.
 ; The pointer table entry is |02B131| dl MirrorWarp_BuildAndEnableHDMATable.
 MirrorWarp_BuildAndEnableHDMATable:
 |00FE5E| INC.b $B0
@@ -18140,6 +18348,7 @@ MirrorWarp_BuildWavingHDMATable:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Returns with RTL.
 ; The source line is |00FF36| BCS EXIT_00FF2E.
 #EXIT_00FF2E:
 |00FF2E| RTL
