@@ -951,6 +951,7 @@ DrawObjects:
 
 ;===================================================================================================
 
+; The source line is |01892F| LDA.l DoorDrawRoutines,X.
 DoorDrawRoutines:
 |0186F0| dw RoomDraw_Door_North
 |0186F2| dw RoomDraw_Door_South
@@ -959,6 +960,11 @@ DoorDrawRoutines:
 
 ;===================================================================================================
 
+; The source line is |018854| LDA.l RoomData_TilemapPointers.lower_layer+1,X.
+; The source line is |018869| LDA.l RoomData_TilemapPointers.upper_layer+1,X.
+; The source line is |0189DF| LDA.l RoomData_TilemapPointers.lower_layer+0,X.
+; The source line is |0189E5| LDA.l RoomData_TilemapPointers.lower_layer+1,X.
+; The source line is |018A06| LDA.l RoomData_TilemapPointers.upper_layer+1,X.
 RoomData_TilemapPointers:
 
 .upper_layer
@@ -995,6 +1001,10 @@ RoomData_TilemapPointers:
 
 ;===================================================================================================
 
+; The source line is |02895D| JSL LoadAndBuildRoom.
+; The source line is |028BE7| JSL LoadAndBuildRoom.
+; The source line is |029309| JSL LoadAndBuildRoom.
+; The source line is |02C2F3| JSL LoadAndBuildRoom.
 LoadAndBuildRoom:
 |01873A| JSR LoadRoomHeader
 
@@ -1282,6 +1292,10 @@ LoadAndBuildRoom:
 
 ;===================================================================================================
 
+; The source line is |018834| JSR RoomDraw_DrawAllObjects.
+; The source line is |01884A| JSR RoomDraw_DrawAllObjects.
+; The source line is |01885F| JSR RoomDraw_DrawAllObjects.
+; The source line is |018874| JSR RoomDraw_DrawAllObjects.
 RoomDraw_DrawAllObjects:
 .next
 |0188E4| STZ.b $B2
@@ -1329,6 +1343,7 @@ RoomDraw_DrawAllObjects:
 
 ;===================================================================================================
 
+; The source line is |01890D| JSR RoomDraw_DoorObject.
 RoomDraw_DoorObject:
 |018916| AND.w #$00F0
 |018919| LSR A
@@ -1357,6 +1372,7 @@ RoomDraw_DoorObject:
 
 ;===================================================================================================
 
+; The source line is |0188F8| JSR RoomDraw_RoomObject.
 RoomDraw_RoomObject:
 |01893C| SEP #$20
 
@@ -1487,6 +1503,7 @@ RoomDraw_RoomObject:
 
 ;===================================================================================================
 
+; The source line is |01880F| JSR RoomDraw_DrawFloors.
 RoomDraw_DrawFloors:
 |0189DC| LDX.w #$001E
 
@@ -1549,6 +1566,8 @@ RoomDraw_DrawFloors:
 
 ;===================================================================================================
 
+; The source line is |018A00| JSR RoomDraw_FloorChunks.
+; The source line is |01A25A| JMP.w RoomDraw_FloorChunks.
 RoomDraw_FloorChunks:
 
 .next_super
@@ -1581,6 +1600,11 @@ RoomDraw_FloorChunks:
 
 ;===================================================================================================
 
+; The source line is |018A2D| JSR RoomDraw_A_Many32x32Blocks.
+; The source line is |018FAB| JSR RoomDraw_A_Many32x32Blocks.
+; The source line is |0195DE| JSR RoomDraw_A_Many32x32Blocks.
+; The source line is |01A80C| JSR RoomDraw_A_Many32x32Blocks.
+; The source line is |01A819| JMP.w RoomDraw_A_Many32x32Blocks.
 RoomDraw_A_Many32x32Blocks:
 |018A44| STA.b $0A
 
@@ -2055,6 +2079,7 @@ RoomDraw_DiagonalAcute_1to16_BothBG:
 
 ;===================================================================================================
 
+; The pointer table entries are |01822C| dw RoomDraw_DiagonalGrave_1to16_BothBG, |01822E| dw RoomDraw_DiagonalGrave_1to16_BothBG, |018234| dw RoomDraw_DiagonalGrave_1to16_BothBG, |018236| dw RoomDraw_DiagonalGrave_1to16_BothBG, |01823C| dw RoomDraw_DiagonalGrave_1to16_BothBG, and |01823E| dw RoomDraw_DiagonalGrave_1to16_BothBG.
 #RoomDraw_DiagonalGrave_1to16_BothBG:
 |018CB9| TXA
 |018CBA| TYX
@@ -2174,6 +2199,8 @@ RoomDraw_ClosedChestPlatform:
 
 ;===================================================================================================
 
+; The source line is |018CD3| JSR RoomDraw_ChestPlatformHorizontalWallWithCorners.
+; The source line is |018D26| JSR RoomDraw_ChestPlatformHorizontalWallWithCorners.
 RoomDraw_ChestPlatformHorizontalWallWithCorners:
 |018D47| JSR RoomDraw_ChestPlatformCorner
 
@@ -2224,6 +2251,32 @@ RoomDraw_Rightwards1x2_1to16_plus2:
 
 ;===================================================================================================
 
+; The source line is |018D4D| JSR RoomDraw_1x3N_rightwards.
+; The source line is |018D6A| JSR RoomDraw_1x3N_rightwards.
+; The source line is |018D76| JSR RoomDraw_1x3N_rightwards.
+; The source line is |018F33| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |018F3E| JSR RoomDraw_1x3N_rightwards.
+; The source line is |018F5F| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019219| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |01932C| JSR RoomDraw_1x3N_rightwards.
+; The source line is |019391| JSR RoomDraw_1x3N_rightwards.
+; The source line is |019490| JSR RoomDraw_1x3N_rightwards.
+; The source line is |0194B1| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |0199E9| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019A03| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019A09| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019A0F| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019A93| JSR RoomDraw_1x3N_rightwards.
+; The source line is |019AA0| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019B53| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019BD6| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |019CCC| JSR RoomDraw_1x3N_rightwards.
+; The source line is |019CD7| JSR RoomDraw_1x3N_rightwards.
+; The source line is |019CE8| JMP.w RoomDraw_1x3N_rightwards.
+; The source line is |01A566| JSR RoomDraw_1x3N_rightwards.
+; The source line is |01A5B4| JSR RoomDraw_1x3N_rightwards.
+; The source line is |01A7A6| JSR RoomDraw_1x3N_rightwards.
+; The source line is |01A7B3| JMP.w RoomDraw_1x3N_rightwards.
 RoomDraw_1x3N_rightwards:
 |018D80| STA.b $0E
 
@@ -2525,6 +2578,7 @@ RoomDraw_DownwardsHasEdge1x1_1to16_plus3:
 
 ;===================================================================================================
 
+; The source line is |018EC1| BRA RoomDraw_DownwardsHasEdge1x1_1to16.
 RoomDraw_DownwardsHasEdge1x1_1to16:
 |018EC6| JSR RoomDraw_GetSize_1to16_timesA
 
@@ -2568,6 +2622,7 @@ RoomDraw_RightwardsHasEdge1x1_1to16_plus3:
 
 ;===================================================================================================
 
+; The source line is |018EEE| BRA RoomDraw_RightwardsHasEdge1x1_1to16.
 RoomDraw_RightwardsHasEdge1x1_1to16:
 |018EF3| JSR RoomDraw_GetSize_1to16_timesA
 
@@ -3303,11 +3358,13 @@ RoomDraw_MovingWallWest:
 
 ;===================================================================================================
 
+; The source line is |01924B| JSR RoomDraw_ChestPlatformCorner_advance_from_X.
 RoomDraw_ChestPlatformCorner_advance_from_X:
 |019210| TXA
 
 ;===================================================================================================
 
+; The source line is |018D5A| JMP.w RoomDraw_ChestPlatformCorner_advance_from_A.
 RoomDraw_ChestPlatformCorner_advance_from_A:
 |019211| CLC
 |019212| ADC.w #$000C
@@ -3315,6 +3372,9 @@ RoomDraw_ChestPlatformCorner_advance_from_A:
 
 ;===================================================================================================
 
+; The source line is |018D47| JSR RoomDraw_ChestPlatformCorner.
+; The source line is |0191F6| JSR RoomDraw_ChestPlatformCorner.
+; The source line is |01922A| JSR RoomDraw_ChestPlatformCorner.
 RoomDraw_ChestPlatformCorner:
 |019216| LDA.w #$0003
 
@@ -3478,6 +3538,8 @@ RoomDraw_CheckIfWallIsMoved:
 
 ;===================================================================================================
 
+; The source line is |0191EE| JSR FillMovingWallReplacementBuffer.
+; The source line is |019295| JMP.w FillMovingWallReplacementBuffer.
 FillMovingWallReplacementBuffer:
 |0192D1| LDX.w #$007E
 |0192D4| LDA.w #$01EC
@@ -4143,6 +4205,7 @@ RoomDraw_WaterOverlayA8x8_1to16:
 
 ;===================================================================================================
 
+; The source line is |01CAFB| JSR DrawFloorDrain.
 #DrawFloorDrain:
 |0195A0| LDY.w #RoomDrawObjectData.obj1438
 
@@ -4639,6 +4702,22 @@ RoomDraw_4x4:
 
 ;===================================================================================================
 
+; The source line is |018A9A| JSR RoomDraw_Nx4.
+; The source line is |018C3F| JSR RoomDraw_Nx4.
+; The source line is |019361| JSR RoomDraw_Nx4.
+; The source line is |019379| JSR RoomDraw_Nx4.
+; The source line is |0193A9| JSR RoomDraw_Nx4.
+; The source line is |0194E5| JSR RoomDraw_Nx4.
+; The source line is |0194EB| JSR RoomDraw_Nx4.
+; The source line is |01970C| JSR RoomDraw_Nx4.
+; The source line is |019725| JSR RoomDraw_Nx4.
+; The source line is |0197E5| JSR RoomDraw_Nx4.
+; The source line is |0199EF| JMP.w RoomDraw_Nx4.
+; The source line is |019AA6| JMP.w RoomDraw_Nx4.
+; The source line is |019B1B| JMP.w RoomDraw_Nx4.
+; The source line is |019C03| JSR RoomDraw_Nx4.
+; The source line is |019C18| JSR RoomDraw_Nx4.
+; The source line is |01B26B| JSR RoomDraw_Nx4.
 RoomDraw_Nx4:
 |0197F0| STA.b $0E
 
@@ -4819,6 +4898,8 @@ RoomDraw_BigKeyLock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0198D8| BEQ EXIT_0198CF.
+; The source line is |01994D| BEQ EXIT_0198CF.
 #EXIT_0198CF:
 |0198CF| RTS
 
@@ -4921,6 +5002,7 @@ RoomDraw_Chest:
 
 ;===================================================================================================
 
+; The source line is |0198F5| BNE RoomDraw_Chest_opened.
 RoomDraw_Chest_opened:
 |01995C| STZ.w $06E0,X
 
@@ -5037,6 +5119,7 @@ RoomDraw_SolidWallDecor3x4:
 
 ;===================================================================================================
 
+; The source line is |0199D9| BNE RoomDraw_BigChest_opened.
 RoomDraw_BigChest_opened:
 |0199F2| STZ.w $06E0,X
 
@@ -5725,6 +5808,9 @@ RoomDraw_TableBowl:
 
 ;===================================================================================================
 
+; The source line is |019D5B| BRA RoomDraw_WaterHoldingObject.
+; The source line is |019D65| BRA RoomDraw_WaterHoldingObject.
+; The source line is |019D6A| BRA RoomDraw_WaterHoldingObject.
 RoomDraw_WaterHoldingObject:
 |019D6F| STA.b $0E
 
@@ -5769,6 +5855,10 @@ RoomDraw_KholdstareShell:
 
 ;===================================================================================================
 
+; The source line is |019A6C| JMP.w RoomDraw_SomeBigDecors.
+; The source line is |019DE3| BRA RoomDraw_SomeBigDecors.
+; The source line is |01A9E1| JMP.w RoomDraw_SomeBigDecors.
+; The source line is |01AA07| JSR RoomDraw_SomeBigDecors.
 RoomDraw_SomeBigDecors:
 |019DA2| STA.b $0A
 
@@ -5815,6 +5905,8 @@ RoomDraw_SomeBigDecors:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |019D9A| BCS EXIT_019DD8.
+; The source line is |019DDD| BCS EXIT_019DD8.
 #EXIT_019DD8:
 |019DD8| RTS
 
@@ -5852,6 +5944,9 @@ RoomDraw_LampCones:
 
 ;===================================================================================================
 
+; The source line is |019DEB| JSR RoomDraw_SingleLampCone.
+; The source line is |019DF4| JSR RoomDraw_SingleLampCone.
+; The source line is |019DFD| JSR RoomDraw_SingleLampCone.
 RoomDraw_SingleLampCone:
 |019E06| STA.b $00
 
@@ -6528,6 +6623,7 @@ RoomDraw_AutoStairsNorthMultiLayer:
 
 ;===================================================================================================
 
+; The source line is |01A26B| BRA RoomDraw_AutoStairsNorthMultiMain.
 RoomDraw_AutoStairsNorthMultiMain:
 |01A27B| STX.w $0446
 |01A27E| STX.w $0448
@@ -6573,6 +6669,7 @@ RoomDraw_AutoStairsNorthMultiMain:
 
 ;===================================================================================================
 
+; The source line is |01A2F4| BEQ AutoStairsNorthMergedStart.
 AutoStairsNorthMergedStart:
 |01A2C1| STZ.w $0414
 
@@ -6672,6 +6769,7 @@ RoomDraw_AutoStairsSouthMultiLayer:
 
 ;===================================================================================================
 
+; The source line is |01A31A| BRA RoomDraw_AutoStairsSouthMultiMain.
 RoomDraw_AutoStairsSouthMultiMain:
 |01A32A| TYX
 
@@ -6712,6 +6810,7 @@ RoomDraw_AutoStairsSouthMultiMain:
 
 ;===================================================================================================
 
+; The source line is |01A396| BEQ BecomeNormalSouthStairs.
 BecomeNormalSouthStairs:
 |01A36A| STZ.w $0414
 
@@ -7065,6 +7164,7 @@ RoomDraw_SpiralStairsGoingDownUpper:
 
 ;===================================================================================================
 
+; The source line is |01A4F3| BRA RoomDraw_SpiralStairsUpper.
 RoomDraw_SpiralStairsUpper:
 |01A563| LDA.w #$0004
 |01A566| JSR RoomDraw_1x3N_rightwards
@@ -7119,6 +7219,7 @@ RoomDraw_SpiralStairsGoingDownLower:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01A531| BRA RoomDraw_SpiralStairsGoingDownLower_continue.
 #RoomDraw_SpiralStairsGoingDownLower_continue:
 |01A5B1| LDA.w #$0004
 |01A5B4| JSR RoomDraw_1x3N_rightwards
@@ -7227,6 +7328,9 @@ RoomDraw_StraightInterroomStairsGoingDownSouthUpper:
 
 ;===================================================================================================
 
+; The source line is |01A5F2| BRA RoomDraw_StraightInterroomStairsUpper.
+; The source line is |01A605| BRA RoomDraw_StraightInterroomStairsUpper.
+; The source line is |01A624| BRA RoomDraw_StraightInterroomStairsUpper.
 RoomDraw_StraightInterroomStairsUpper:
 |01A634| TYX
 
@@ -7328,6 +7432,7 @@ RoomDraw_StraightInterroomStairsGoingDownNorthLower:
 
 ;===================================================================================================
 
+; The source line is |01A693| BRA RoomDraw_StraightInterroomStairsLower.
 RoomDraw_StraightInterroomStairsLower:
 |01A6B5| TYX
 
@@ -7369,6 +7474,7 @@ RoomDraw_StraightInterroomStairsLower:
 
 ;===================================================================================================
 
+; The source line is |01A7A0| JMP.w StraightInterroomStairsLower_finish_up.
 StraightInterroomStairsLower_finish_up:
 |01A6EE| TAX
 
@@ -7455,6 +7561,7 @@ RoomDraw_StraightInterroomStairsGoingDownSouthLower:
 
 ;===================================================================================================
 
+; The source line is |01A748| BRA StraightInterroomStairsLower_continue.
 StraightInterroomStairsLower_continue:
 |01A767| TYX
 
@@ -7558,6 +7665,7 @@ RoomDraw_FloorLight:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01A7DA| BEQ EXIT_01A7EF.
 #EXIT_01A7EF:
 |01A7EF| RTS
 
@@ -7781,6 +7889,10 @@ RoomDraw_Door_North:
 
 ;===================================================================================================
 
+; The source line is |01A87C| BRA RoomDraw_ChangeTilemapAddressToLowerLayer.
+; The source line is |01AA7D| JMP.w RoomDraw_ChangeTilemapAddressToLowerLayer.
+; The source line is |01AB14| JMP.w RoomDraw_ChangeTilemapAddressToLowerLayer.
+; The source line is |01ABDF| JMP.w RoomDraw_ChangeTilemapAddressToLowerLayer.
 #RoomDraw_ChangeTilemapAddressToLowerLayer:
 |01A8FA| LDX.w $0460
 
@@ -7800,6 +7912,9 @@ RoomDraw_Door_North:
 
 ;===================================================================================================
 
+; The source line is |01A85F| JMP.w RoomDraw_NormalRangedDoors_North.
+; The source line is |01A879| JSR RoomDraw_NormalRangedDoors_North.
+; The source line is |01A90A| BCC RoomDraw_NormalRangedDoors_North.
 RoomDraw_NormalRangedDoors_North:
 |01A90F| LDX.b $02
 |01A911| CPX.w #$000C
@@ -7828,6 +7943,8 @@ RoomDraw_NormalRangedDoors_North:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01A8C1| BCC RoomDraw_OneSidedShutters_North.
+; The source line is |01A914| BCC RoomDraw_OneSidedShutters_North.
 RoomDraw_OneSidedShutters_North:
 |01A932| STY.b $08
 
@@ -7952,6 +8069,8 @@ RoomDraw_Door_South:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01A9C0| BCC RoomDraw_NormalRangedDoors_South.
+; The source line is |01AA64| BRA RoomDraw_NormalRangedDoors_South.next.
 RoomDraw_NormalRangedDoors_South:
 |01A9C5| CMP.w #$000A ; DOORTYPE 0A
 |01A9C8| BNE .not_fancy_dungeon_exit
@@ -8027,6 +8146,7 @@ RoomDraw_NormalRangedDoors_South:
 
 ;===================================================================================================
 
+; The source line is |01AA58| JSR RoomDraw_HighPriorityExitLight.
 RoomDraw_HighPriorityExitLight:
 |01AA2F| TYA
 |01AA30| CLC
@@ -8035,6 +8155,7 @@ RoomDraw_HighPriorityExitLight:
 
 ;===================================================================================================
 
+; The source line is |01AA28| BEQ RoomDraw_CaveExitLight.
 RoomDraw_CaveExitLight:
 |01AA37| LDX.w $0460
 |01AA3A| LDA.w #$0001
@@ -8048,6 +8169,7 @@ RoomDraw_CaveExitLight:
 
 ;===================================================================================================
 
+; The source line is |01AA2D| BNE RoomDraw_CheckIfExitDoor.
 RoomDraw_CheckIfExitDoor:
 |01AA4B| CMP.w #$0004 ; DOORTYPE 04
 |01AA4E| BNE RoomDraw_CheckIfLowerLayerDoors_Vertical
@@ -8072,6 +8194,8 @@ RoomDraw_CheckIfExitDoor:
 
 ;===================================================================================================
 
+; The source line is |01A926| JSR RoomDraw_CheckIfLowerLayerDoors_Vertical.
+; The source line is |01AA4E| BNE RoomDraw_CheckIfLowerLayerDoors_Vertical.
 RoomDraw_CheckIfLowerLayerDoors_Vertical:
 |01AA66| CMP.w #$0002 ; DOORTYPE 02
 |01AA69| BNE .not_lower_layer
@@ -8094,6 +8218,9 @@ RoomDraw_CheckIfLowerLayerDoors_Vertical:
 
 ;===================================================================================================
 
+; The source line is |01AA73| BRA RoomDraw_OneSidedShutters_South.
+; The source line is |01AA78| BNE RoomDraw_OneSidedShutters_South.
+; The source line is |01AA7A| JSR RoomDraw_OneSidedShutters_South.
 RoomDraw_OneSidedShutters_South:
 |01AA80| STY.b $08
 
@@ -8222,6 +8349,9 @@ RoomDraw_Door_West:
 
 ;===================================================================================================
 
+; The source line is |01AB0A| BRA RoomDraw_NormalRangedDoors_West.
+; The source line is |01AB11| JSR RoomDraw_NormalRangedDoors_West.
+; The source line is |01AB1A| BCC RoomDraw_NormalRangedDoors_West.
 RoomDraw_NormalRangedDoors_West:
 |01AB1F| LDX.b $02
 |01AB21| CPX.w #$000C
@@ -8287,6 +8417,7 @@ RoomDraw_NormalRangedDoors_West:
 
 ;===================================================================================================
 
+; The source line is |019181| JSR RoomDraw_DrawUnreachableDoorSwitcher.
 #RoomDraw_DrawUnreachableDoorSwitcher:
 .next
 |01AB78| LDA.w RoomDrawObjectData+0,X
@@ -8361,6 +8492,8 @@ RoomDraw_Door_East:
 
 ;===================================================================================================
 
+; The source line is |01AB36| JSR RoomDraw_NormalRangedDoors_East.
+; The source line is |01ABC3| BCC RoomDraw_NormalRangedDoors_East.
 RoomDraw_NormalRangedDoors_East:
 |01ABC8| CMP.w #$0002 ; DOORTYPE 02
 |01ABCB| BNE .not_lower_layer_door_2
@@ -8384,6 +8517,8 @@ RoomDraw_NormalRangedDoors_East:
 
 ;===================================================================================================
 
+; The source line is |01ABDA| BNE RoomDraw_OneSidedShutters_East.
+; The source line is |01ABDC| JSR RoomDraw_OneSidedShutters_East.
 RoomDraw_OneSidedShutters_East:
 |01ABE2| STY.b $08
 
@@ -8422,6 +8557,7 @@ RoomDraw_OneSidedShutters_East:
 
 ;===================================================================================================
 
+; The source line is |019165| JSR DrawUnusedDoorSwitchObject.
 DrawUnusedDoorSwitchObject:
 .next
 |01AC1A| LDA.w RoomDrawObjectData+0,X
@@ -8449,11 +8585,13 @@ DrawUnusedDoorSwitchObject:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01ABED| BCC EXIT_01AC3A.
 #EXIT_01AC3A:
 |01AC3A| RTS
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01A83B| JMP.w RoomDraw_NorthCurtainDoor.
 RoomDraw_NorthCurtainDoor:
 |01AC3B| STY.b $08
 
@@ -8480,6 +8618,7 @@ RoomDraw_NorthCurtainDoor:
 
 ;===================================================================================================
 
+; The source line is |01AC95| BEQ ExplodingWallNotOpen.
 ExplodingWallNotOpen:
 |01AC5B| LDX.w $0460
 
@@ -8499,6 +8638,7 @@ ExplodingWallNotOpen:
 
 ;===================================================================================================
 
+; The source line is |01A826| JMP.w RoomDraw_Door_ExplodingWall.
 RoomDraw_Door_ExplodingWall:
 |01AC70| LDY.w ExplodingWallTilemapPosition,X
 |01AC73| STY.b $08
@@ -8579,6 +8719,7 @@ RoomDraw_Door_ExplodingWall:
 
 ;===================================================================================================
 
+; The source line is |01ACC7| JSR RoomDraw_ExplodingWallSegment.
 RoomDraw_ExplodingWallSegment:
 |01ACE4| LDA.w #$0012
 |01ACE7| STA.b $B2
@@ -8630,6 +8771,7 @@ RoomDraw_ExplodingWallSegment:
 
 ;===================================================================================================
 
+; The source line is |01ACEB| JSR RoomDraw_ExplodingWallColumn.
 RoomDraw_ExplodingWallColumn:
 |01AD25| LDA.w #$0006
 |01AD28| STA.b $0A
@@ -8656,6 +8798,7 @@ RoomDraw_ExplodingWallColumn:
 
 ;===================================================================================================
 
+; The source line is |01A90C| JMP.w RoomDraw_HighRangeDoor_North.
 RoomDraw_HighRangeDoor_North:
 |01AD41| LDX.b $02
 |01AD43| CPX.w #$000C
@@ -8683,6 +8826,8 @@ RoomDraw_HighRangeDoor_North:
 
 ;===================================================================================================
 
+; The source line is |01AD46| BCC RoomDraw_OneSidedLowerShutters_North.
+; The source line is |01AD4D| BEQ RoomDraw_OneSidedLowerShutters_North.
 RoomDraw_OneSidedLowerShutters_North:
 |01AD65| STY.b $08
 
@@ -8761,6 +8906,8 @@ RoomDraw_OneSidedLowerShutters_North:
 
 ;===================================================================================================
 
+; The source line is |01A9C2| JMP.w RoomDraw_OneSidedLowerShutters_South.
+; The source line is |01AD5D| JSR RoomDraw_OneSidedLowerShutters_South.
 RoomDraw_OneSidedLowerShutters_South:
 |01ADD4| STY.b $08
 
@@ -8835,6 +8982,7 @@ RoomDraw_OneSidedLowerShutters_South:
 
 ;===================================================================================================
 
+; The source line is |01AB1C| JMP.w RoomDraw_HighRangeDoor_West.
 RoomDraw_HighRangeDoor_West:
 |01AE40| LDX.b $02
 |01AE42| CPX.w #$000C ; DOORTYPE 0C
@@ -8858,6 +9006,7 @@ RoomDraw_HighRangeDoor_West:
 
 ;===================================================================================================
 
+; The source line is |01AE45| BCC RoomDraw_OneSidedLowerShutters_West.
 RoomDraw_OneSidedLowerShutters_West:
 |01AE5D| STY.b $08
 
@@ -8956,6 +9105,8 @@ RoomDraw_OneSidedLowerShutters_West:
 
 ;===================================================================================================
 
+; The source line is |01ABC5| JMP.w RoomDraw_OneSidedLowerShutters_East.
+; The source line is |01AE55| JSR RoomDraw_OneSidedLowerShutters_East.
 RoomDraw_OneSidedLowerShutters_East:
 |01AEF0| STY.b $08
 
@@ -9044,6 +9195,7 @@ RoomDraw_OneSidedLowerShutters_East:
 
 ;===================================================================================================
 
+; The source line is |01A843| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_North.
 RoomDraw_MakeDoorHighPriorityLowerLayer_North:
 |01AF7F| LDA.w #$0000
 |01AF82| JSR FlagDoorsAndGetFinalType
@@ -9054,6 +9206,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_North:
 
 ;===================================================================================================
 
+; The source line is |01ADC4| JSR RoomDraw_MakeDoorHighPriority_North.
 RoomDraw_MakeDoorHighPriority_North:
 |01AF8B| STA.b $02
 
@@ -9089,6 +9242,7 @@ RoomDraw_MakeDoorHighPriority_North:
 
 ;===================================================================================================
 
+; The source line is |01A99B| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_South.
 RoomDraw_MakeDoorHighPriorityLowerLayer_South:
 |01AFC8| LDA.w #$0001
 |01AFCB| JSR FlagDoorsAndGetFinalType
@@ -9099,6 +9253,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_South:
 
 ;===================================================================================================
 
+; The source line is |01AE30| JSR RoomDraw_MakeDoorHighPriority_South.
 RoomDraw_MakeDoorHighPriority_South:
 |01AFD4| TAX
 
@@ -9131,6 +9286,7 @@ RoomDraw_MakeDoorHighPriority_South:
 
 ;===================================================================================================
 
+; The source line is |01AAEE| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_West.
 RoomDraw_MakeDoorHighPriorityLowerLayer_West:
 |01B00D| LDA.w #$0002
 |01B010| JSR FlagDoorsAndGetFinalType
@@ -9141,6 +9297,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_West:
 
 ;===================================================================================================
 
+; The source line is |01AEE0| JSR RoomDraw_MakeDoorHighPriority_West.
 RoomDraw_MakeDoorHighPriority_West:
 |01B017| STA.b $02
 
@@ -9173,6 +9330,7 @@ RoomDraw_MakeDoorHighPriority_West:
 
 ;===================================================================================================
 
+; The source line is |01ABB0| JMP.w RoomDraw_MakeDoorHighPriorityLowerLayer_East.
 RoomDraw_MakeDoorHighPriorityLowerLayer_East:
 |01B050| LDA.w #$0003
 |01B053| JSR FlagDoorsAndGetFinalType
@@ -9183,6 +9341,7 @@ RoomDraw_MakeDoorHighPriorityLowerLayer_East:
 
 ;===================================================================================================
 
+; The source line is |01AF6F| JSR RoomDraw_MakeDoorHighPriority_East.
 RoomDraw_MakeDoorHighPriority_East:
 |01B05C| TAX
 
@@ -9214,6 +9373,10 @@ RoomDraw_MakeDoorHighPriority_East:
 
 ;===================================================================================================
 
+; The source line is |01A850| JMP.w RoomDraw_MarkDungeonToggleDoor.
+; The source line is |01A9A8| JMP.w RoomDraw_MarkDungeonToggleDoor.
+; The source line is |01AAFB| JMP.w RoomDraw_MarkDungeonToggleDoor.
+; The source line is |01ABBD| JMP.w RoomDraw_MarkDungeonToggleDoor.
 RoomDraw_MarkDungeonToggleDoor:
 |01B092| LDX.w $0450
 
@@ -9228,6 +9391,10 @@ RoomDraw_MarkDungeonToggleDoor:
 
 ;===================================================================================================
 
+; The source line is |01A833| JMP.w RoomDraw_MarkLayerToggleDoor.
+; The source line is |01A993| JMP.w RoomDraw_MarkLayerToggleDoor.
+; The source line is |01AAE6| JMP.w RoomDraw_MarkLayerToggleDoor.
+; The source line is |01ABA8| JMP.w RoomDraw_MarkLayerToggleDoor.
 RoomDraw_MarkLayerToggleDoor:
 |01B09F| LDX.w $044E
 
@@ -9242,11 +9409,76 @@ RoomDraw_MarkLayerToggleDoor:
 
 ;===================================================================================================
 
+; The source line is |018AA7| JSR RoomDraw_GetSize_1to16.
+; The source line is |018B10| JSR RoomDraw_GetSize_1to16.
+; The source line is |018B74| JSR RoomDraw_GetSize_1to16.
+; The source line is |018B79| JSR RoomDraw_GetSize_1to16.
+; The source line is |018C37| JSR RoomDraw_GetSize_1to16.
+; The source line is |018C4F| JSR RoomDraw_GetSize_1to16.
+; The source line is |018F0C| JSR RoomDraw_GetSize_1to16.
+; The source line is |018F36| JSR RoomDraw_GetSize_1to16.
+; The source line is |018F62| JSR RoomDraw_GetSize_1to16.
+; The source line is |018F8A| JSR RoomDraw_GetSize_1to16.
+; The source line is |0190FB| JSR RoomDraw_GetSize_1to16.
+; The source line is |019113| JSR RoomDraw_GetSize_1to16.
+; The source line is |0192FB| JSR RoomDraw_GetSize_1to16.
+; The source line is |01930E| JSR RoomDraw_GetSize_1to16.
+; The source line is |019323| JSR RoomDraw_GetSize_1to16.
+; The source line is |019338| JSR RoomDraw_GetSize_1to16.
+; The source line is |019347| JSR RoomDraw_GetSize_1to16.
+; The source line is |019357| JSR RoomDraw_GetSize_1to16.
+; The source line is |01936F| JSR RoomDraw_GetSize_1to16.
+; The source line is |019389| JSR RoomDraw_GetSize_1to16.
+; The source line is |0193A1| JSR RoomDraw_GetSize_1to16.
+; The source line is |0193B7| JSR RoomDraw_GetSize_1to16.
+; The source line is |019446| JSR RoomDraw_GetSize_1to16.
+; The source line is |019456| JSR RoomDraw_GetSize_1to16.
+; The source line is |019466| JSR RoomDraw_GetSize_1to16.
+; The source line is |019488| JSR RoomDraw_GetSize_1to16.
+; The source line is |0194B4| JSR RoomDraw_GetSize_1to16.
+; The source line is |0194BD| JSR RoomDraw_GetSize_1to16.
+; The source line is |0194DF| JSR RoomDraw_GetSize_1to16.
+; The source line is |0196DC| JSR RoomDraw_GetSize_1to16.
+; The source line is |0196E4| JSR RoomDraw_GetSize_1to16.
+; The source line is |0196F9| JSR RoomDraw_GetSize_1to16.
+; The source line is |019704| JSR RoomDraw_GetSize_1to16.
+; The source line is |01971D| JSR RoomDraw_GetSize_1to16.
+; The source line is |0197DC| JSR RoomDraw_GetSize_1to16.
+; The source line is |019CC6| JSR RoomDraw_GetSize_1to16.
+; The source line is |019CEB| JSR RoomDraw_GetSize_1to16.
+; The source line is |01B376| JSR RoomDraw_GetSize_1to16.
+; The source line is |01B381| JSR RoomDraw_GetSize_1to16.
+; The source line is |01B474| JSR RoomDraw_GetSize_1to16.
+; The source line is |01B47F| JSR RoomDraw_GetSize_1to16.
 RoomDraw_GetSize_1to16:
 |01B0AC| LDA.w #$0001
 
 ;===================================================================================================
 
+; The source line is |018BE3| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018BF7| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018C11| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018C25| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018C5B| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018C64| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018C70| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018CBF| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018DDF| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018E6A| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018E7E| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018E98| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018EAC| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018EC6| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018EF3| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |018FC0| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |019004| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |019048| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |019092| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |0190DC| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |0190E5| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |019123| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |019139| JSR RoomDraw_GetSize_1to16_timesA.
+; The source line is |0197B8| JSR RoomDraw_GetSize_1to16_timesA.
 RoomDraw_GetSize_1to16_timesA:
 |01B0AF| STA.b $0E
 
@@ -9263,6 +9495,8 @@ RoomDraw_GetSize_1to16_timesA:
 
 ;===================================================================================================
 
+; The source line is |018A89| JSR RoomDraw_GetSize_1to15or26.
+; The source line is |018A92| JSR RoomDraw_GetSize_1to15or26.
 RoomDraw_GetSize_1to15or26:
 |01B0BE| LDA.b $B2
 |01B0C0| ASL A
@@ -9279,6 +9513,8 @@ RoomDraw_GetSize_1to15or26:
 
 ;===================================================================================================
 
+; The source line is |018B7E| JSR RoomDraw_GetSize_1to15or32.
+; The source line is |018B89| JSR RoomDraw_GetSize_1to15or32.
 RoomDraw_GetSize_1to15or32:
 |01B0CC| LDA.b $B2
 |01B0CE| ASL A
@@ -9295,6 +9531,23 @@ RoomDraw_GetSize_1to15or32:
 
 ;===================================================================================================
 
+; The source line is |01A8CB| JSR FlagDoorsAndGetFinalType.
+; The source line is |01A93A| JSR FlagDoorsAndGetFinalType.
+; The source line is |01A9D0| JSR FlagDoorsAndGetFinalType.
+; The source line is |01A9F6| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AA3D| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AA88| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AB4A| JSR FlagDoorsAndGetFinalType.
+; The source line is |01ABEA| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AC43| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AD6D| JSR FlagDoorsAndGetFinalType.
+; The source line is |01ADDC| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AE65| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AEF8| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AF82| JSR FlagDoorsAndGetFinalType.
+; The source line is |01AFCB| JSR FlagDoorsAndGetFinalType.
+; The source line is |01B010| JSR FlagDoorsAndGetFinalType.
+; The source line is |01B053| JSR FlagDoorsAndGetFinalType.
 FlagDoorsAndGetFinalType:
 |01B0DA| STA.w $19C0,X
 
@@ -9455,6 +9708,10 @@ UNREACHABLE_01B19E:
 
 ;===================================================================================================
 
+; The source line is |01A85C| JSR MakeDoorPartsHighPriority_Vertical.
+; The source line is |01AA34| JSR MakeDoorPartsHighPriority_Vertical.
+; The source line is |01AA70| JSR MakeDoorPartsHighPriority_Vertical.
+; The source line is |01B1A2| BRA MakeDoorPartsHighPriority_Vertical.set_size.
 MakeDoorPartsHighPriority_Vertical:
 |01B1A4| TAX
 
@@ -9501,6 +9758,9 @@ UNREACHABLE_01B1E1:
 
 ;===================================================================================================
 
+; The source line is |01AB07| JSR MakeDoorPartsHighPriority_Horizontal.
+; The source line is |01ABD2| JSR MakeDoorPartsHighPriority_Horizontal.
+; The source line is |01B1E5| BRA MakeDoorPartsHighPriority_Horizontal.continue.
 MakeDoorPartsHighPriority_Horizontal:
 |01B1E7| TAX
 
@@ -9536,6 +9796,11 @@ MakeDoorPartsHighPriority_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |018A8F| JMP.w RoomDraw_Downwards4x2VariableSpacing.
+; The source line is |018C55| JMP.w RoomDraw_Downwards4x2VariableSpacing.
+; The source line is |0194BA| JMP.w RoomDraw_Downwards4x2VariableSpacing.
+; The source line is |0196FF| JMP.w RoomDraw_Downwards4x2VariableSpacing.
+; The source line is |019B4D| JMP.w RoomDraw_Downwards4x2VariableSpacing.
 RoomDraw_Downwards4x2VariableSpacing:
 |01B220| STA.b $0E
 
@@ -9617,6 +9882,11 @@ UNREACHABLE_01B264:
 
 ;===================================================================================================
 
+; The source line is |01946B| JSR RoomDraw_1x5.
+; The source line is |019476| JSR RoomDraw_1x5.
+; The source line is |019485| JMP.w RoomDraw_1x5.
+; The source line is |01B293| JSR RoomDraw_1x5.
+; The source line is |01B2A1| JSR RoomDraw_1x5.
 RoomDraw_1x5:
 |01B279| LDA.w RoomDrawObjectData+0,X
 |01B27C| STA.b [$BF],Y
@@ -9648,6 +9918,7 @@ RoomDraw_DrawDiagonalGrave:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |018C67| JMP.w RoomDraw_DrawDiagonalGrave_start.
 #RoomDraw_DrawDiagonalGrave_start:
 |01B29C| DEC.b $B2
 |01B29E| BNE .next
@@ -9667,6 +9938,7 @@ RoomDraw_DrawDiagonalAcute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |018C5E| JMP.w RoomDraw_DrawDiagonalAcute_start.
 #RoomDraw_DrawDiagonalAcute_start:
 |01B2AA| DEC.b $B2
 |01B2AC| BNE .next
@@ -9675,6 +9947,15 @@ RoomDraw_DrawDiagonalAcute:
 
 ;===================================================================================================
 
+; The source line is |018B81| JSR RoomDraw_Downwards2x2.
+; The source line is |018F0F| JSR RoomDraw_Downwards2x2.
+; The source line is |01934A| JSR RoomDraw_Downwards2x2.
+; The source line is |0193BD| JSR RoomDraw_Downwards2x2.
+; The source line is |0193CB| JSR RoomDraw_Downwards2x2.
+; The source line is |019449| JSR RoomDraw_Downwards2x2.
+; The source line is |019459| JSR RoomDraw_Downwards2x2.
+; The source line is |019A8D| JMP.w RoomDraw_Downwards2x2.
+; The source line is |01B256| JSR RoomDraw_Downwards2x2.
 RoomDraw_Downwards2x2:
 |01B2AF| LDA.w RoomDrawObjectData+0,X
 |01B2B2| STA.b [$BF],Y
@@ -9697,6 +9978,8 @@ RoomDraw_Downwards2x2:
 
 ;===================================================================================================
 
+; The source line is |018F03| JSR RoomDraw_Repeated1x1_AdvanceWithCachedCount.
+; The source line is |018F81| JSR RoomDraw_Repeated1x1_AdvanceWithCachedCount.
 RoomDraw_Repeated1x1_AdvanceWithCachedCount:
 |01B2CA| INX
 |01B2CB| INX
@@ -9706,11 +9989,23 @@ RoomDraw_Repeated1x1_AdvanceWithCachedCount:
 
 ;===================================================================================================
 
+; The source line is |018BE6| JSR RoomDraw_Repeated1x1_CachedCount.
+; The source line is |018C14| JSR RoomDraw_Repeated1x1_CachedCount.
+; The source line is |018C28| JSR RoomDraw_Repeated1x1_CachedCount.
+; The source line is |018DE7| JSR RoomDraw_Repeated1x1_CachedCount.
+; The source line is |018E6D| JSR RoomDraw_Repeated1x1_CachedCount.
+; The source line is |018E9B| JSR RoomDraw_Repeated1x1_CachedCount.
+; The source line is |018EAF| JSR RoomDraw_Repeated1x1_CachedCount.
+; The source line is |0190DF| JMP.w RoomDraw_Repeated1x1_CachedCount.
+; The source line is |01913C| JMP.w RoomDraw_Repeated1x1_CachedCount.
+; The source line is |0196E1| JMP.w RoomDraw_Repeated1x1_CachedCount.
 RoomDraw_Repeated1x1_CachedCount:
 |01B2CE| LDA.b $B2
 
 ;===================================================================================================
 
+; The source line is |018BFE| JSR RoomDraw_Repeated1x1.
+; The source line is |018E85| JSR RoomDraw_Repeated1x1.
 RoomDraw_Repeated1x1:
 |01B2D0| STA.b $0A
 
@@ -9732,6 +10027,7 @@ RoomDraw_Repeated1x1:
 
 ;===================================================================================================
 
+; The source line is |0194FE| JMP.w RoomDraw_RightwardShelfEnd.
 RoomDraw_RightwardShelfEnd:
 |01B2E1| LDA.w RoomDrawObjectData+0,X
 |01B2E4| STA.b [$BF],Y
@@ -9749,6 +10045,9 @@ RoomDraw_RightwardShelfEnd:
 
 ;===================================================================================================
 
+; The source line is |0194C2| JSR RoomDraw_1x3.
+; The source line is |0194CD| JSR RoomDraw_1x3.
+; The source line is |0194DC| JMP.w RoomDraw_1x3.
 RoomDraw_1x3:
 |01B2F6| LDA.w RoomDrawObjectData+0,X
 |01B2F9| STA.b [$BF],Y
@@ -9803,6 +10102,11 @@ RoomDraw_BigGrayRock:
 
 ;===================================================================================================
 
+; The source line is |01B309| BRA DrawBigGraySegment.
+; The source line is |01B30E| BRA DrawBigGraySegment.
+; The source line is |01B318| JSR DrawBigGraySegment.
+; The source line is |01B321| JSR DrawBigGraySegment.
+; The source line is |01B331| JSR DrawBigGraySegment.
 DrawBigGraySegment:
 |01B33A| PHX
 
@@ -10111,6 +10415,7 @@ RoomDraw_HammerPegSingle:
 
 ;===================================================================================================
 
+; The source line is |01888A| JSR RoomDraw_PushableBlock.
 RoomDraw_PushableBlock:
 |01B4D6| LDX.w $042C
 
@@ -10145,6 +10450,7 @@ RoomDraw_PushableBlock:
 
 ;===================================================================================================
 
+; The source line is |0188D3| JSR RoomDraw_LightableTorch.
 RoomDraw_LightableTorch:
 |01B509| LDY.w $042E
 
@@ -10205,6 +10511,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01873A| JSR LoadRoomHeader.
 LoadRoomHeader:
 |01B564| STZ.w $0642
 |01B567| STZ.w $0646
@@ -10570,11 +10877,16 @@ LoadRoomHeader:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01B767| BEQ EXIT_01B758.
 #EXIT_01B758:
 |01B758| RTS
 
 ;===================================================================================================
 
+; The source line is |01B723| JSR CheckAdjacentRoomsForOpenDoors.
+; The source line is |01B732| JSR CheckAdjacentRoomsForOpenDoors.
+; The source line is |01B741| JSR CheckAdjacentRoomsForOpenDoors.
+; The source line is |01B753| JSR CheckAdjacentRoomsForOpenDoors.
 CheckAdjacentRoomsForOpenDoors:
 |01B759| STA.b $04
 
@@ -10685,11 +10997,14 @@ CheckAdjacentRoomsForOpenDoors:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01B7E9| BEQ EXIT_01B7EE.
+; The source line is |01B820| BEQ EXIT_01B7EE.
 #EXIT_01B7EE:
 |01B7EE| RTS
 
 ;===================================================================================================
 
+; The source line is |01B75B| JSR LoadAdjacentRoomDoors.
 LoadAdjacentRoomDoors:
 |01B7EF| STX.b $0E
 
@@ -10749,6 +11064,7 @@ LoadAdjacentRoomDoors:
 
 ;===================================================================================================
 
+; The source line is |028B07| JSL ApplyRoomHolesOverlay.
 ApplyRoomHolesOverlay:
 |01B83E| REP #$30
 
@@ -10854,6 +11170,12 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028942| JSL LoadNextObjectAttributeSet.
+; The source line is |028B1C| JSL LoadNextObjectAttributeSet.
+; The source line is |028D33| JSL LoadNextObjectAttributeSet.
+; The source line is |028F60| JSL LoadNextObjectAttributeSet.
+; The source line is |02925F| JSL LoadNextObjectAttributeSet.
+; The source line is |02957F| JSL LoadNextObjectAttributeSet.
 LoadNextObjectAttributeSet:
 |01B8B4| LDA.w $0200
 |01B8B7| ASL A
@@ -10867,6 +11189,8 @@ LoadNextObjectAttributeSet:
 
 ;===================================================================================================
 
+; The source line is |028187| JSL LoadEveryObjectAttributeSet.
+; The source line is |029A90| JSL LoadEveryObjectAttributeSet.
 LoadEveryObjectAttributeSet:
 |01B8BF| REP #$20
 
@@ -10915,6 +11239,7 @@ LoadBasicObjectAttributes_partial:
 
 ;===================================================================================================
 
+; The source line is |01B8CA| JSR LoadBasicObjectAttributes_full.
 LoadBasicObjectAttributes_full:
 |01B8F3| PHB
 
@@ -11010,6 +11335,7 @@ LoadBasicObjectAttributes_full:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01B8B2| dw EXIT_01B966.
 #EXIT_01B966:
 |01B966| RTS
 
@@ -11732,6 +12058,7 @@ LoadComplexObjectAttributes:
 
 ;===================================================================================================
 
+; The source line is |01BCFE| JSR SetChestAttributes.
 SetChestAttributes:
 .next
 |01BDDB| LDA.w $06E0,Y
@@ -11801,6 +12128,12 @@ LoadDoorObjectAttributes:
 
 ;===================================================================================================
 
+; The source line is |01BE21| JSR LoadSingleDoorAttribute.
+; The source line is |01D51A| JSR LoadSingleDoorAttribute.
+; The source line is |01FA94| JSR LoadSingleDoorAttribute.
+; The source line is |01FB55| JSR LoadSingleDoorAttribute.
+; The source line is |01FC0C| JSR LoadSingleDoorAttribute.
+; The source line is |01FCCA| JSR LoadSingleDoorAttribute.
 LoadSingleDoorAttribute:
 |01BE35| LDA.w $1980,Y
 |01BE38| AND.w #$00FE
@@ -11893,6 +12226,7 @@ LoadSingleDoorAttribute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01BEC2| BCC EXIT_01BEB7.
 #EXIT_01BEB7:
 |01BEB7| RTS
 
@@ -12040,6 +12374,7 @@ LoadSingleDoorAttribute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01BE74| JMP.w EXIT_01BFB2.
 #EXIT_01BFB2:
 |01BFB2| RTS
 
@@ -12060,6 +12395,8 @@ UNREACHABLE_01BFB3:
 
 ;===================================================================================================
 
+; The source line is |01BFBE| BNE LoadBlastWallAttribute.
+; The source line is |01D72A| JSR LoadBlastWallAttribute.
 LoadBlastWallAttribute:
 |01BFC1| LDA.w $19C0,Y
 |01BFC4| AND.w #$0002
@@ -12196,6 +12533,10 @@ AddDoorwayPropsForDoorType40Plus:
 
 ;===================================================================================================
 
+; The source line is |01BE6C| JMP.w AddFullLongDoorwayProps.
+; The source line is |01C088| BEQ AddFullLongDoorwayProps.
+; The source line is |01C08D| BEQ AddFullLongDoorwayProps.
+; The source line is |01C09A| BNE AddFullLongDoorwayProps.
 AddFullLongDoorwayProps:
 |01C0B8| LDX.b $02
 
@@ -12416,6 +12757,9 @@ InitializePegAttributes:
 
 ;===================================================================================================
 
+; The source line is |01B8DB| JSL FlipCrystalPegAttributes.
+; The source line is |01C225| JSL FlipCrystalPegAttributes.
+; The source line is |0296A4| JSL FlipCrystalPegAttributes.
 FlipCrystalPegAttributes:
 |01C22A| REP #$10
 
@@ -12559,6 +12903,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0286C7| JSL HandleRoomTags.
 HandleRoomTags:
 |01C2FD| LDA.w $04C7
 |01C300| BNE .ignore_tags
@@ -12604,11 +12949,15 @@ LayerOfDestination:
 
 ;===================================================================================================
 
+; The source line is |01C38B| BNE RoomTag_DirtyExit.
 RoomTag_DirtyExit:
 |01C325| PLA
 
 ;===================================================================================================
 
+; The source line is |01C330| BEQ RoomTag_FastExit.
+; The source line is |01C37D| BNE RoomTag_FastExit.
+; The source line is |01C39A| BRA RoomTag_FastExit.
 RoomTag_FastExit:
 |01C326| SEP #$30
 
@@ -12620,6 +12969,7 @@ RoomTag_Nothing:
 
 ;===================================================================================================
 
+; The source line is |01C304| JSR DetectStaircase.
 DetectStaircase:
 |01C329| REP #$20
 
@@ -12917,6 +13267,7 @@ RoomTag_NorthTrigger:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C45F| BCC EXIT_01C45B.
 #EXIT_01C45B:
 |01C45B| RTS
 
@@ -12954,6 +13305,7 @@ RoomTag_OperateKillChest:
 
 ;===================================================================================================
 
+; The source line is |01C46B| BCC RoomTag_OperateBlockDoor.
 RoomTag_OperateBlockDoor:
 |01C477| LDA.w $0641
 |01C47A| EOR.b #$01
@@ -12980,12 +13332,14 @@ RoomTag_OperateBlockDoor:
 
 ;===================================================================================================
 
+; The source line is |01C467| BCC RoomTag_OperateKillDoor.
 RoomTag_OperateKillDoor:
 |01C498| JSL CheckIfScreenIsClear
 |01C49C| BCC .exit
 
 ;===================================================================================================
 
+; The source line is |01C4D9| BCS RoomTag_OperateShutters.
 #RoomTag_OperateShutters:
 |01C49E| REP #$30
 
@@ -13028,6 +13382,9 @@ RoomTag_RoomTrigger:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C4CB| BCC EXIT_01C4D0.
+; The source line is |01C4D7| BCC EXIT_01C4D0.
+; The source line is |01C4DF| BCC EXIT_01C4D0.
 #EXIT_01C4D0:
 |01C4D0| SEP #$30
 
@@ -13035,6 +13392,7 @@ RoomTag_RoomTrigger:
 
 ;===================================================================================================
 
+; The source line is |01C4C5| BEQ RoomTag_FullRoomKillCheck.
 RoomTag_FullRoomKillCheck:
 |01C4D3| JSL CheckIfRoomIsClear
 |01C4D7| BCC EXIT_01C4D0
@@ -13231,6 +13589,7 @@ RoomTag_SwitchTrigger_ToggleDoor:
 
 ;===================================================================================================
 
+; The source line is |01C5B4| JSR PushPressurePlate.
 PushPressurePlate:
 |01C5CF| STA.b $11
 
@@ -13359,6 +13718,7 @@ RoomTag_TorchPuzzleDoor:
 
 ;===================================================================================================
 
+; The source line is |01C6B7| LDA.l ExplodingWallExplosionMovement,X.
 ExplodingWallExplosionMovement:
 |01C666| dw $0004
 |01C668| dw $0006
@@ -13398,6 +13758,7 @@ RoomTag_PullSwitchExplodingWall:
 
 ;===================================================================================================
 
+; The source line is |01C683| BRA RoomTag_RunExplodingWall.
 RoomTag_RunExplodingWall:
 |01C68C| LDY.w #$FFFE
 
@@ -13475,6 +13836,8 @@ RoomTag_RunExplodingWall:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C67F| BCC EXIT_01C6F9.
+; The source line is |01C688| BEQ EXIT_01C6F9.
 #EXIT_01C6F9:
 |01C6F9| SEP #$30
 
@@ -13652,11 +14015,15 @@ RoomTag_KillRoomBlock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C7D6| BCC EXIT_01C7BF.
 #EXIT_01C7BF:
 |01C7BF| SEP #$30
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C7A5| BCC EXIT_01C7C1.
+; The source line is |01C7AA| BCC EXIT_01C7C1.
+; The source line is |01C7CF| BNE EXIT_01C7C1.
 #EXIT_01C7C1:
 |01C7C1| RTS
 
@@ -13687,6 +14054,10 @@ RoomTag_TriggerChest:
 
 ;===================================================================================================
 
+; The source line is |01C473| JSR RoomTag_OperateChestReveal.
+; The source line is |01C4CD| JSR RoomTag_OperateChestReveal.
+; The source line is |01C7C9| BNE RoomTag_OperateChestReveal.
+; The source line is |01C8CE| JSR RoomTag_OperateChestReveal.
 RoomTag_OperateChestReveal:
 |01C7D8| SEP #$30
 
@@ -13964,11 +14335,16 @@ CutsceneShake_Y:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C977| LDA.l CutsceneShake_X,X.
+; The source line is |1BCCEA| LDA.l CutsceneShake_X,X.
+; The source line is |1BCE38| LDA.l CutsceneShake_X,X.
 CutsceneShake_X:
 |01C965| dw  -1,   1
 
 ;===================================================================================================
 
+; The source line is |01C8E5| JSR RoomTag_MovingWallShakeItUp.
+; The source line is |01C99C| JSR RoomTag_MovingWallShakeItUp.
 RoomTag_MovingWallShakeItUp:
 |01C969| LDA.b $1A
 |01C96B| AND.w #$0001
@@ -14157,6 +14533,8 @@ RoomTag_MovingWallTorchesCheck:
 
 ;===================================================================================================
 
+; The source line is |01C8EB| JSR MoveTheWallALittle.
+; The source line is |01C9A2| JSR MoveTheWallALittle.
 MoveTheWallALittle:
 |01CA66| LDA.w #$2200
 |01CA69| CLC
@@ -14170,6 +14548,8 @@ MoveTheWallALittle:
 
 ;===================================================================================================
 
+; The source line is |01C910| JSR AdvanceGiganticWallMode.
+; The source line is |01C9C4| JSR AdvanceGiganticWallMode.
 AdvanceGiganticWallMode:
 |01CA75| LDX.b $0E
 
@@ -14196,6 +14576,8 @@ AdvanceGiganticWallMode:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01CA8B| BCS EXIT_01CA93.
+; The source line is |01CA97| BEQ EXIT_01CA93.
 #EXIT_01CA93:
 |01CA93| RTS
 
@@ -14292,6 +14674,7 @@ RoomTag_WaterOff:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01CB1D| BEQ EXIT_01CB19.
 #EXIT_01CB19:
 |01CB19| RTS
 
@@ -14328,6 +14711,8 @@ RoomTag_WaterOn:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01CB50| BNE EXIT_01CB48.
+; The source line is |01CB55| BEQ EXIT_01CB48.
 #EXIT_01CB48:
 |01CB48| RTS
 
@@ -14519,6 +14904,13 @@ RoomTag_Holes8:
 
 ;===================================================================================================
 
+; The source line is |01CC02| BRA RoomTag_TriggerHoles.
+; The source line is |01CC06| BRA RoomTag_TriggerHoles.
+; The source line is |01CC0A| BRA RoomTag_TriggerHoles.
+; The source line is |01CC0E| BRA RoomTag_TriggerHoles.
+; The source line is |01CC12| BRA RoomTag_TriggerHoles.
+; The source line is |01CC16| BRA RoomTag_TriggerHoles.
+; The source line is |01CC1A| BRA RoomTag_TriggerHoles.
 RoomTag_TriggerHoles:
 |01CC1E| STA.b $0A
 
@@ -14583,6 +14975,7 @@ RoomTag_ChestHoles8:
 
 ;===================================================================================================
 
+; The source line is |01CC60| BRA RoomTag_OperateChestHoles.
 RoomTag_OperateChestHoles:
 |01CC67| LDA.w $0403
 |01CC6A| AND.b #$01
@@ -14590,6 +14983,7 @@ RoomTag_OperateChestHoles:
 
 ;===================================================================================================
 
+; The source line is |01CC93| BRA RoomTag_TriggerChestHoles.
 RoomTag_TriggerChestHoles:
 |01CC6E| STY.w $04BA
 
@@ -14610,6 +15004,8 @@ RoomTag_TriggerChestHoles:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01CC6C| BEQ EXIT_01CC86.
+; The source line is |01CC8E| BCC EXIT_01CC86.
 #EXIT_01CC86:
 |01CC86| SEP #$30
 
@@ -14629,6 +15025,8 @@ RoomTag_Holes2:
 
 ;===================================================================================================
 
+; The source line is |019C2C| JSR RoomTag_OperateWaterFlooring.
+; The source line is |01CBB4| JSR RoomTag_OperateWaterFlooring.
 RoomTag_OperateWaterFlooring:
 |01CC95| STA.b $B7
 
@@ -14753,6 +15151,10 @@ RoomTag_OperateWaterFlooring:
 
 ;===================================================================================================
 
+; The source line is |01C5A0| JSR CheckForFloorSwitchPress.
+; The source line is |01C5C4| JSR CheckForFloorSwitchPress.
+; The source line is |01C67C| JSR CheckForFloorSwitchPress.
+; The source line is |01C7D3| JSR CheckForFloorSwitchPress.
 CheckForFloorSwitchPress:
 |01CD39| LDA.w $02E4
 |01CD3C| AND.w #$00FF
@@ -14821,6 +15223,12 @@ CheckForFloorSwitchPress:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01CD3F| BNE RoomTagFail.
+; The source line is |01CD46| BNE RoomTagFail.
+; The source line is |01CD91| BNE RoomTagFail.
+; The source line is |01CD97| BNE RoomTagFail.
+; The source line is |01CDD2| BNE RoomTagFail.
+; The source line is |01CDD9| BNE RoomTagFail.
 RoomTagFail:
 |01CDA0| STZ.w $04B6
 
@@ -14830,6 +15238,8 @@ RoomTagFail:
 
 ;===================================================================================================
 
+; The source line is |01CD48| JSR GetLinksTilemapOffset.
+; The source line is |01CDDB| JSR GetLinksTilemapOffset.
 GetLinksTilemapOffset:
 |01CDA5| LDA.b $22
 |01CDA7| CLC
@@ -14863,6 +15273,9 @@ GetLinksTilemapOffset:
 
 ;===================================================================================================
 
+; The source line is |01C570| JSR CheckForFloorSwitchHeld.
+; The source line is |01CC2A| JSR CheckForFloorSwitchHeld.
+; The source line is |01CC8B| JSR CheckForFloorSwitchHeld.
 CheckForFloorSwitchHeld:
 |01CDCC| LDA.w $02E4
 |01CDCF| AND.w #$00FF
@@ -14974,6 +15387,7 @@ CheckForFloorSwitchHeld:
 
 ;===================================================================================================
 
+; The source line is |01D007| CMP.l CorrespondingDoorOpeningDirection,X.
 CorrespondingDoorOpeningDirection:
 |01CE5C| dw $0002
 |01CE5E| dw $0000
@@ -14982,6 +15396,7 @@ CorrespondingDoorOpeningDirection:
 
 ;===================================================================================================
 
+; The source line is |01D154| LDA.l VineDoorGFXOffset,X.
 VineDoorGFXOffset:
 |01CE64| dw $07EA
 |01CE66| dw $080A
@@ -14990,6 +15405,7 @@ VineDoorGFXOffset:
 
 ;===================================================================================================
 
+; The source line is |01CF84| LDA.l DoorOpenSFXPan,X.
 DoorOpenSFXPan:
 |01CE6C| db $00
 |01CE6D| db $00
@@ -14998,6 +15414,7 @@ DoorOpenSFXPan:
 
 ;===================================================================================================
 
+; The source line is |0286CF| JSL ProcessTorchesAndDoors.
 ProcessTorchesAndDoors:
 |01CE70| LDA.b $1A
 |01CE72| AND.b #$03
@@ -15209,6 +15626,7 @@ ProcessTorchesAndDoors:
 
 ;===================================================================================================
 
+; The source line is |01CF0D| BEQ OperateDashBashWall.
 OperateDashBashWall:
 |01CF8E| LDA.w $0372
 |01CF91| AND.w #$00FF
@@ -15276,11 +15694,18 @@ OperateDashBashWall:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01D057| BCC EXIT_01CFE9.
+; The source line is |01D05D| BNE EXIT_01CFE9.
 #EXIT_01CFE9:
 |01CFE9| RTL
 
 ;===================================================================================================
 
+; The source line is |01CE9D| JMP.w DontOpenDoor.
+; The source line is |01CF41| JMP.w DontOpenDoor.
+; The source line is |01CF47| JMP.w DontOpenDoor.
+; The source line is |01CF94| BEQ DontOpenDoor.
+; The source line is |01CF9C| BCS DontOpenDoor.
 DontOpenDoor:
 |01CFEA| SEP #$30
 
@@ -15470,6 +15895,14 @@ DontOpenDoor:
 
 ;===================================================================================================
 
+; The source line is |01D09F| BEQ SlashSwordAgainstVinesAndDoors.
+; The source line is |01D0A7| BEQ SlashSwordAgainstVinesAndDoors.
+; The source line is |01D0B5| BEQ SlashSwordAgainstVinesAndDoors.
+; The source line is |01D0BD| BEQ SlashSwordAgainstVinesAndDoors.
+; The source line is |01D0D2| BEQ SlashSwordAgainstVinesAndDoors.
+; The source line is |01D0DA| BEQ SlashSwordAgainstVinesAndDoors.
+; The source line is |01D0E8| BEQ SlashSwordAgainstVinesAndDoors.
+; The source line is |01D0F0| BEQ SlashSwordAgainstVinesAndDoors.
 SlashSwordAgainstVinesAndDoors:
 |01D0F5| STZ.b $0C
 
@@ -15632,6 +16065,9 @@ SlashSwordAgainstVinesAndDoors:
 
 ;===================================================================================================
 
+; The source line is |01F3A2| JMP.w RoomDraw_CloseStripes.
+; The source line is |01F580| JMP.w RoomDraw_CloseStripes.
+; The source line is |01F5CC| JMP.w RoomDraw_CloseStripes.
 RoomDraw_CloseStripes:
 |01D1E3| LDY.b $0C
 
@@ -15647,6 +16083,8 @@ RoomDraw_CloseStripes:
 
 ;===================================================================================================
 
+; The source line is |089793| JSL FindBombableThings.
+; The source line is |08F282| JSL FindBombableThings.
 FindBombableThings:
 |01D1F2| LDA.b $10
 |01D1F4| CMP.b #$07
@@ -15656,6 +16094,7 @@ FindBombableThings:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01D1F6| BEQ FindBombableUnderworldThings.
 FindBombableUnderworldThings:
 |01D1FC| STZ.b $0F
 
@@ -15796,6 +16235,7 @@ FindBombableUnderworldThings:
 
 ;===================================================================================================
 
+; The source line is |01D267| JMP.w BlowOpenBombableFloor.
 BlowOpenBombableFloor:
 |01D2C7| LDA.b $A0
 |01D2C9| CMP.w #$0065 ; ROOM 0065
@@ -15818,6 +16258,7 @@ BlowOpenBombableFloor:
 
 ;===================================================================================================
 
+; The source line is |01D4BA| JSR DrawDoorOpening_Step1.
 DrawDoorOpening_Step1:
 |01D2E6| LDX.w $19A0,Y
 |01D2E9| STX.b $08
@@ -15848,6 +16289,7 @@ DrawDoorOpening_Step1:
 
 ;===================================================================================================
 
+; The source line is |01D421| JSR DrawShutterDoorSteps.
 DrawShutterDoorSteps:
 |01D30F| LDX.w $19A0,Y
 |01D312| STX.b $08
@@ -15878,6 +16320,7 @@ DrawShutterDoorSteps:
 
 ;===================================================================================================
 
+; The source line is |01D032| JSR DrawEyeWatchDoor.
 DrawEyeWatchDoor:
 |01D338| LDX.w $19A0,Y
 |01D33B| STX.b $08
@@ -15909,6 +16352,7 @@ DrawEyeWatchDoor:
 
 ;===================================================================================================
 
+; The source line is |01D1C5| JSR IndexAndClearCurtainDoor.
 IndexAndClearCurtainDoor:
 |01D363| LDX.w $19A0,Y
 |01D366| STX.b $08
@@ -15920,6 +16364,7 @@ IndexAndClearCurtainDoor:
 
 ;===================================================================================================
 
+; The source line is |01D6CF| JSR IndexAndClearExplodingWall.
 IndexAndClearExplodingWall:
 |01D371| STZ.w $045E
 |01D374| STZ.b $0C
@@ -15940,6 +16385,8 @@ IndexAndClearExplodingWall:
 
 ;===================================================================================================
 
+; The source line is |0288A2| JSL OperateShutterDoors.
+; The source line is |028B11| JSL OperateShutterDoors.
 OperateShutterDoors:
 |01D38D| REP #$30
 
@@ -16109,6 +16556,7 @@ OperateShutterDoors:
 
 ;===================================================================================================
 
+; The source line is |028F11| JSL OpenCrackedDoor.
 OpenCrackedDoor:
 |01D467| REP #$30
 
@@ -16120,6 +16568,7 @@ OpenCrackedDoor:
 
 ;===================================================================================================
 
+; The source line is |028B0C| JSL UnlockKeyDoor.
 #UnlockKeyDoor:
 |01D474| REP #$30
 
@@ -16229,6 +16678,7 @@ OpenCrackedDoor:
 
 ;===================================================================================================
 
+; The source line is |01D4DD| JSR LoadSingleDoorTileType_from_wram_index.
 LoadSingleDoorTileType_from_wram_index:
 |01D50E| LDX.w $068E
 
@@ -16239,11 +16689,15 @@ LoadSingleDoorTileType_from_wram_index:
 
 ;===================================================================================================
 
+; The source line is |01D03B| JSR LoadSingleDoorTileType_from_parameter.
+; The source line is |01D1CB| JSR LoadSingleDoorTileType_from_parameter.
+; The source line is |01D432| JSR LoadSingleDoorTileType_from_parameter.
 LoadSingleDoorTileType_from_parameter:
 |01D51A| JSR LoadSingleDoorAttribute
 
 ;===================================================================================================
 
+; The source line is |01BE2B| JSR LoadSingleDoorTileType.
 LoadSingleDoorTileType:
 |01D51D| LDX.w $044E
 |01D520| BEQ .done_layer_toggles
@@ -16327,6 +16781,7 @@ LoadSingleDoorTileType:
 
 ;===================================================================================================
 
+; The source line is |01D504| JSR DrawOpenKeyStairs.
 DrawOpenKeyStairs:
 |01D5A8| LDA.w #$3030 ; TILETYPE 30
 |01D5AB| STA.b $00
@@ -16520,6 +16975,7 @@ DrawOpenKeyStairs:
 
 ;===================================================================================================
 
+; The source line is |0286D8| JSL ClearAwayExplodingWall.
 ClearAwayExplodingWall:
 |01D6BF| LDA.b #$06
 |01D6C1| STA.w $02E4
@@ -16605,6 +17061,7 @@ ClearAwayExplodingWall:
 
 ;===================================================================================================
 
+; The source line is |07D3D2| JSL TestAndIDLiftableObject.
 TestAndIDLiftableObject:
 |01D746| REP #$30
 
@@ -16704,6 +17161,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01D821| BNE PushBlock_Main.
 PushBlock_Main:
 |01D7C6| LDA.w $0500,Y
 |01D7C9| BEQ .to_next
@@ -16769,6 +17227,8 @@ PushBlock_Main:
 
 ;===================================================================================================
 
+; The source line is |00F815| JSL PushBlock_Handler.
+; The source line is |0286B4| JSL PushBlock_Handler.
 PushBlock_Handler:
 |01D819| REP #$30
 
@@ -16782,6 +17242,14 @@ PushBlock_Handler:
 
 ;===================================================================================================
 
+; The source line is |01D7D0| JSR RoomDraw_16x16Single.
+; The source line is |01DA4C| JSR RoomDraw_16x16Single.
+; The source line is |01DA7C| JSR RoomDraw_16x16Single.
+; The source line is |01DA88| JSR RoomDraw_16x16Single.
+; The source line is |01DA94| JSR RoomDraw_16x16Single.
+; The source line is |01DAA0| JSR RoomDraw_16x16Single.
+; The source line is |01DB06| JSR RoomDraw_16x16Single.
+; The source line is |01DB25| JSR RoomDraw_16x16Single.
 RoomDraw_16x16Single:
 |01D826| LDX.w $1000
 
@@ -16830,6 +17298,7 @@ RoomDraw_16x16Single:
 
 ;===================================================================================================
 
+; The source line is |01D967| JMP.w RoomDraw_16x16Single_stripe_inited.
 RoomDraw_16x16Single_stripe_inited:
 |01D87D| STA.l $7F2000,X
 |01D881| STA.l $7F2040,X
@@ -16881,6 +17350,7 @@ RoomDraw_16x16Single_stripe_inited:
 
 ;===================================================================================================
 
+; The source line is |01D7FB| JSR PushBlock_CheckForPit.
 PushBlock_CheckForPit:
 |01D8D2| LDA.w $0540,Y
 |01D8D5| AND.w #$4000
@@ -17010,6 +17480,10 @@ PushBlock_CheckForPit:
 
 ;===================================================================================================
 
+; The source line is |01D88B| JSR RoomDraw_16x16SingleTileStripe.
+; The source line is |01D894| JSR RoomDraw_16x16SingleTileStripe.
+; The source line is |01D89D| JSR RoomDraw_16x16SingleTileStripe.
+; The source line is |01D8A6| JSR RoomDraw_16x16SingleTileStripe.
 RoomDraw_16x16SingleTileStripe:
 |01D98C| STA.b $0E
 
@@ -17080,6 +17554,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07B134| JSL HandleUnderworldLiftables.
+; The source line is |07B22D| JSL HandleUnderworldLiftables.
 HandleUnderworldLiftables:
 |01D9EA| REP #$30
 
@@ -17172,6 +17648,7 @@ HandleUnderworldLiftables:
 
 ;===================================================================================================
 
+; The source line is |01D2DA| JSL DrawLightenedThievesAtticHole.
 #DrawLightenedThievesAtticHole:
 |01DA6F| STA.w $042C
 
@@ -17235,6 +17712,7 @@ FAIL_01DAB4:
 
 ;===================================================================================================
 
+; The source line is |1BBD7E| JML HandleItemTileAction_Underworld.
 HandleItemTileAction_Underworld:
 |01DAB9| REP #$30
 
@@ -19710,6 +20188,9 @@ RoomData_PotItems_Room013F:
 
 ;===================================================================================================
 
+; The source line is |01DA46| JSR RevealPotItem.
+; The source line is |01DA78| JSR RevealPotItem.
+; The source line is |01DB1F| JSR RevealPotItem.
 RevealPotItem:
 |01E6B0| STA.b $04
 
@@ -20101,6 +20582,8 @@ UpdateTilemapWithCommonObject:
 
 ;===================================================================================================
 
+; The source line is |07BB8E| JSL DeleteRupeeTile.
+; The source line is |07C61B| JSL DeleteRupeeTile.
 DeleteRupeeTile:
 |01E8BB| PHB
 
@@ -20404,6 +20887,8 @@ RoomData_ChestItems:
 
 ;===================================================================================================
 
+; The source line is |07B56E| JSL OpenChestForItem.
+; The source line is |07BB08| JSL OpenChestForItem.
 OpenChestForItem:
 |01EB64| PHB
 
@@ -20418,6 +20903,7 @@ OpenChestForItem:
 
 ;===================================================================================================
 
+; The source line is |01EB6B| BNE OpenItemChest.
 OpenItemChest:
 |01EB70| REP #$30
 
@@ -20704,6 +21190,7 @@ OpenItemChest:
 
 ;===================================================================================================
 
+; The source line is |01EC23| JMP.w OpenBigChest.
 OpenBigChest:
 |01ED03| LDA.w $0402
 |01ED06| ORA.w RoomFlagMask,Y
@@ -20801,6 +21288,7 @@ OpenBigChest:
 
 ;===================================================================================================
 
+; The source line is |01EDB0| BEQ OpenMiniGameChestFail.
 OpenMiniGameChestFail:
 |01ED87| STA.b $C8
 
@@ -20811,6 +21299,7 @@ OpenMiniGameChestFail:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01EDAC| BEQ NoMinigameCredits.
 #NoMinigameCredits:
 |01ED90| REP #$20
 
@@ -20833,6 +21322,7 @@ OpenMiniGameChestFail:
 
 ;===================================================================================================
 
+; The source line is |01EEBF| LDA.l VoOChestGamePrizes,X.
 VoOChestGamePrizes:
 |01EDA1| db $40 ; ITEMGET 40 - 100 RUPEES
 |01EDA2| db $41 ; ITEMGET 41 - 50 RUPEES
@@ -20845,6 +21335,7 @@ VoOChestGamePrizes:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01EB6D| JMP.w OpenMiniGameChest.
 OpenMiniGameChest:
 |01EDA9| LDA.w $04C4
 |01EDAC| BEQ NoMinigameCredits
@@ -21039,6 +21530,7 @@ OpenMiniGameChest_VoO:
 
 ;===================================================================================================
 
+; The source line is |01EF0B| BRA FinalizeChestGamePrize.
 FinalizeChestGamePrize:
 |01EEC3| STX.b $C8
 
@@ -21059,6 +21551,7 @@ FinalizeChestGamePrize:
 
 ;===================================================================================================
 
+; The source line is |01EF07| LDA.l OtherChestGamePrizes,X.
 OtherChestGamePrizes:
 
 .high_stakes
@@ -21101,6 +21594,7 @@ OtherChestGamePrizes:
 
 ;===================================================================================================
 
+; The source line is |01EE8E| BEQ OpenMiniGameChest_HighStake.
 OpenMiniGameChest_HighStake:
 |01EEF5| JSL GetRandomNumber
 |01EEF9| AND.b #$0F
@@ -21109,6 +21603,7 @@ OpenMiniGameChest_HighStake:
 
 ;===================================================================================================
 
+; The source line is |01EE92| BEQ OpenMiniGameChest_LowStake.
 #OpenMiniGameChest_LowStake:
 |01EEFD| JSL GetRandomNumber
 |01EF01| AND.b #$0F
@@ -21126,6 +21621,18 @@ OpenMiniGameChest_HighStake:
 
 ;===================================================================================================
 
+; The source line is |01C83D| JSR BuildChestStripes.
+; The source line is |01C846| JSR BuildChestStripes.
+; The source line is |01C84F| JSR BuildChestStripes.
+; The source line is |01C858| JSR BuildChestStripes.
+; The source line is |01EC8E| JSR BuildChestStripes.
+; The source line is |01EC97| JSR BuildChestStripes.
+; The source line is |01ECA0| JSR BuildChestStripes.
+; The source line is |01ECA9| JSR BuildChestStripes.
+; The source line is |01EE2F| JSR BuildChestStripes.
+; The source line is |01EE3B| JSR BuildChestStripes.
+; The source line is |01EE47| JSR BuildChestStripes.
+; The source line is |01EE53| JSR BuildChestStripes.
 BuildChestStripes:
 |01EF0D| CLC
 |01EF0E| ADC.w $06E0,Y
@@ -21360,6 +21867,10 @@ FloodSwampWater_PrepTilemap:
 
 ;===================================================================================================
 
+; The source line is |01F1A3| ADC.l WaterDrainSpeed.flood_width,X.
+; The source line is |01F1AE| ADC.l WaterDrainSpeed.floor_flood,X.
+; The source line is |01F1F8| ADC.l WaterDrainSpeed.tub_fill,X.
+; The source line is |01F203| ADC.l WaterDrainSpeed.tub_fill,X.
 WaterDrainSpeed:
 
 .tub_fill
@@ -21402,6 +21913,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028F4C| JSL FloodSwampWater.
 FloodSwampWater:
 |01F091| LDA.b $B0
 |01F093| ASL A
@@ -21411,6 +21923,7 @@ FloodSwampWater:
 
 ;===================================================================================================
 
+; The source line is |01F09C| BNE EXIT_01F098.
 #EXIT_01F098:
 |01F098| RTL
 
@@ -21449,6 +21962,7 @@ FloodSwampWater_VomitWater:
 
 ;===================================================================================================
 
+; The source line is |01F225| JSL AdjustWaterVomit.
 AdjustWaterVomit:
 |01F0C7| LDA.w $047C
 |01F0CA| CLC
@@ -21812,6 +22326,7 @@ UNREACHABLE_01F2D8:
 
 ;===================================================================================================
 
+; The source line is |01F347| LDA.l FloodGateTileOffsets,X.
 FloodGateTileOffsets:
 |01F2E6| dw $FFF8
 |01F2E8| dw $12F8
@@ -21835,6 +22350,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028F51| JSL FloodDam.
 FloodDam:
 |01F2FC| JSL PrepDamFloodHDMA
 
@@ -21846,6 +22362,7 @@ FloodDam:
 
 ;===================================================================================================
 
+; The source line is |01F333| BNE EXIT_01F307.
 #EXIT_01F307:
 |01F307| SEP #$30
 
@@ -22036,6 +22553,9 @@ UNREACHABLE_01F3DD:
 
 ;===================================================================================================
 
+; The source line is |01F3E8| BRA LightTorch.continue.
+; The source line is |07A25B| JSL LightTorch.
+; The source line is |088750| JSL LightTorch.
 LightTorch:
 |01F3EA| LDA.w $0333
 |01F3ED| AND.b #$F0
@@ -22177,6 +22697,7 @@ LightTorch:
 
 ;===================================================================================================
 
+; The source line is |1D8F1F| JSL ExtinguishGanonTorch_adjust_translucency.
 ExtinguishGanonTorch_adjust_translucency:
 |01F494| JSL AssertTranslucencySwap
 
@@ -22187,12 +22708,15 @@ ExtinguishGanonTorch_adjust_translucency:
 
 ;===================================================================================================
 
+; The source line is |1D8F17| JSL ExtinguishGanonTorch.
 ExtinguishGanonTorch:
 |01F49F| LDA.b #$C1
 |01F4A1| STA.w $0333
 
 ;===================================================================================================
 
+; The source line is |01CE8E| JSL ExtinguishTorch.
+; The source line is |01F49D| BRA ExtinguishTorch.
 ExtinguishTorch:
 |01F4A4| LDA.b #$C0
 |01F4A6| STA.b $08
@@ -22294,6 +22818,7 @@ ExtinguishTorch:
 
 ;===================================================================================================
 
+; The source line is |0290C6| JSL MakeNearbyWallsHighPriority_Entering.
 MakeNearbyWallsHighPriority_Entering:
 |01F526| REP #$30
 
@@ -22355,6 +22880,7 @@ MakeNearbyWallsHighPriority_Entering:
 
 ;===================================================================================================
 
+; The source line is |029100| JSL MakeNearbyWallsLowPriority.
 MakeNearbyWallsLowPriority:
 |01F583| REP #$30
 
@@ -22417,11 +22943,15 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01F5E5| BNE EXIT_01F5D7.
+; The source line is |01F5E9| BNE EXIT_01F5D7.
+; The source line is |01F5FE| BNE EXIT_01F5D7.
 #EXIT_01F5D7:
 |01F5D7| RTL
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |029811| JSL OpenTriforceDoor.
 OpenTriforceDoor:
 |01F5D8| LDA.b #$01
 |01F5DA| STA.w $02E4
@@ -22677,6 +23207,8 @@ UNREACHABLE_01F6B2:
 
 ;===================================================================================================
 
+; The source line is |01F43F| JSR AdjustTorchLightingChange.
+; The source line is |01F4DA| JSR AdjustTorchLightingChange.
 AdjustTorchLightingChange:
 |01F744| LDA.w RoomDrawObjectData+0,Y
 |01F747| STA.l $7E2000,X
@@ -22692,11 +23224,26 @@ AdjustTorchLightingChange:
 
 ;===================================================================================================
 
+; The source line is |01CAFE| JSR ForceFreshTilemapDMA.
+; The source line is |01ED3A| JSR ForceFreshTilemapDMA.
+; The source line is |01F573| JSR ForceFreshTilemapDMA.
+; The source line is |01F5BF| JSR ForceFreshTilemapDMA.
 ForceFreshTilemapDMA:
 |01F760| STZ.b $0C
 
 ;===================================================================================================
 
+; The source line is |01B88E| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01D035| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01D1CE| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01D424| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01D4BD| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01F57D| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01F5C9| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01FA8E| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01FB4F| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01FC06| JSR PrepNextTilemapUpdateDMA.
+; The source line is |01FCC4| JSR PrepNextTilemapUpdateDMA.
 PrepNextTilemapUpdateDMA:
 |01F762| LDA.w #$0004
 |01F765| STA.b $0A
@@ -22715,6 +23262,9 @@ PrepNextTilemapUpdateDMA:
 
 ;===================================================================================================
 
+; The source line is |01F394| JSR FinalizeTranslucentOverlayStripes.
+; The source line is |01F64E| JSR FinalizeTranslucentOverlayStripes.
+; The source line is |01F776| BCC FinalizeTranslucentOverlayStripes.
 FinalizeTranslucentOverlayStripes:
 .next
 |01F77A| LDX.b $08
@@ -22812,6 +23362,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01D6D2| JSR ClearAndStripeExplodingWall.
 ClearAndStripeExplodingWall:
 |01F80F| LDA.w #$0080
 |01F812| STA.b $06
@@ -23057,6 +23608,7 @@ UNREACHABLE_01F906:
 
 ;===================================================================================================
 
+; The source line is |01B85C| JSR DrawRoomOverlay.
 DrawRoomOverlay:
 .next
 |01F965| REP #$30
@@ -23178,6 +23730,7 @@ DrawRoomOverlay:
 
 ;===================================================================================================
 
+; The source line is |01D322| JMP.w GetDoorDrawDataIndex_North_clean_door_index.
 GetDoorDrawDataIndex_North_clean_door_index:
 |01FA48| LDA.w $0460
 |01FA4B| AND.w #$00FF
@@ -23187,6 +23740,7 @@ GetDoorDrawDataIndex_North_clean_door_index:
 
 ;===================================================================================================
 
+; The source line is |01D2F9| JMP.w DoorStep1_North.
 DoorStep1_North:
 |01FA52| LDA.w $0460
 |01FA55| PHA
@@ -23238,6 +23792,8 @@ DoorStep1_North:
 
 ;===================================================================================================
 
+; The source line is |01FA50| BRA GetDoorDrawDataIndex_North.
+; The source line is |01FB4C| JSR GetDoorDrawDataIndex_North.
 GetDoorDrawDataIndex_North:
 |01FA9E| LDX.w $0460
 
@@ -23283,6 +23839,9 @@ GetDoorDrawDataIndex_North:
 
 ;===================================================================================================
 
+; The source line is |01D34D| JMP.w DrawDoorToTilemap_North.
+; The source line is |01FAAA| BEQ DrawDoorToTilemap_North.
+; The source line is |01FAAF| BEQ DrawDoorToTilemap_North.
 #DrawDoorToTilemap_North:
 |01FAD5| JSR GetDoorGraphicsIndex
 
@@ -23324,6 +23883,7 @@ GetDoorDrawDataIndex_North:
 
 ;===================================================================================================
 
+; The source line is |01D32A| JMP.w GetDoorDrawDataIndex_South_clean_door_index.
 GetDoorDrawDataIndex_South_clean_door_index:
 |01FB09| LDA.w $0460
 |01FB0C| AND.w #$00FF
@@ -23333,6 +23893,7 @@ GetDoorDrawDataIndex_South_clean_door_index:
 
 ;===================================================================================================
 
+; The source line is |01D301| JMP.w DoorStep1_South.
 DoorStep1_South:
 |01FB13| LDA.w $0460
 |01FB16| PHA
@@ -23384,6 +23945,8 @@ DoorStep1_South:
 
 ;===================================================================================================
 
+; The source line is |01FA8B| JSR GetDoorDrawDataIndex_South.
+; The source line is |01FB11| BRA GetDoorDrawDataIndex_South.
 GetDoorDrawDataIndex_South:
 |01FB5F| LDX.w $0460
 
@@ -23422,6 +23985,9 @@ GetDoorDrawDataIndex_South:
 
 ;===================================================================================================
 
+; The source line is |01D355| JMP.w DrawDoorToTilemap_South.
+; The source line is |01FB6B| BEQ DrawDoorToTilemap_South.
+; The source line is |01FB70| BEQ DrawDoorToTilemap_South.
 #DrawDoorToTilemap_South:
 |01FB8C| JSR GetDoorGraphicsIndex
 
@@ -23461,6 +24027,7 @@ GetDoorDrawDataIndex_South:
 
 ;===================================================================================================
 
+; The source line is |01D332| JMP.w GetDoorDrawDataIndex_West_clean_door_index.
 GetDoorDrawDataIndex_West_clean_door_index:
 |01FBC0| LDA.w $0460
 |01FBC3| AND.w #$00FF
@@ -23470,6 +24037,7 @@ GetDoorDrawDataIndex_West_clean_door_index:
 
 ;===================================================================================================
 
+; The source line is |01D309| JMP.w DoorStep1_West.
 DoorStep1_West:
 |01FBCA| LDA.w $0460
 |01FBCD| PHA
@@ -23521,6 +24089,8 @@ DoorStep1_West:
 
 ;===================================================================================================
 
+; The source line is |01FBC8| BRA GetDoorDrawDataIndex_West.
+; The source line is |01FCC1| JSR GetDoorDrawDataIndex_West.
 GetDoorDrawDataIndex_West:
 |01FC16| LDX.w $0460
 
@@ -23559,6 +24129,9 @@ GetDoorDrawDataIndex_West:
 
 ;===================================================================================================
 
+; The source line is |01D35D| JMP.w DrawDoorToTilemap_West.
+; The source line is |01FC22| BEQ DrawDoorToTilemap_West.
+; The source line is |01FC27| BEQ DrawDoorToTilemap_West.
 #DrawDoorToTilemap_West:
 |01FC43| JSR GetDoorGraphicsIndex
 
@@ -23601,6 +24174,7 @@ GetDoorDrawDataIndex_West:
 
 ;===================================================================================================
 
+; The source line is |01D335| JMP.w GetDoorDrawDataIndex_East_clean_door_index.
 GetDoorDrawDataIndex_East_clean_door_index:
 |01FC7E| LDA.w $0460
 |01FC81| AND.w #$00FF
@@ -23610,6 +24184,7 @@ GetDoorDrawDataIndex_East_clean_door_index:
 
 ;===================================================================================================
 
+; The source line is |01D30C| JMP.w DoorStep1_East.
 DoorStep1_East:
 |01FC88| LDA.w $0460
 |01FC8B| PHA
@@ -23661,6 +24236,8 @@ DoorStep1_East:
 
 ;===================================================================================================
 
+; The source line is |01FC03| JSR GetDoorDrawDataIndex_East.
+; The source line is |01FC86| BRA GetDoorDrawDataIndex_East.
 GetDoorDrawDataIndex_East:
 |01FCD4| LDX.w $0460
 
@@ -23699,6 +24276,9 @@ GetDoorDrawDataIndex_East:
 
 ;===================================================================================================
 
+; The source line is |01D360| JMP.w DrawDoorToTilemap_East.
+; The source line is |01FCE0| BEQ DrawDoorToTilemap_East.
+; The source line is |01FCE5| BEQ DrawDoorToTilemap_East.
 #DrawDoorToTilemap_East:
 |01FD01| JSR GetDoorGraphicsIndex
 
@@ -23741,6 +24321,7 @@ GetDoorDrawDataIndex_East:
 
 ;===================================================================================================
 
+; The source line is |01D36E| JMP.w ClearDoorCurtainsFromTilemap.
 ClearDoorCurtainsFromTilemap:
 |01FD3C| LDX.w #$0056
 
@@ -23784,6 +24365,10 @@ ClearDoorCurtainsFromTilemap:
 
 ;===================================================================================================
 
+; The source line is |01FAD5| JSR GetDoorGraphicsIndex.
+; The source line is |01FB8C| JSR GetDoorGraphicsIndex.
+; The source line is |01FC43| JSR GetDoorGraphicsIndex.
+; The source line is |01FD01| JSR GetDoorGraphicsIndex.
 GetDoorGraphicsIndex:
 |01FD77| LDY.w $0460
 
@@ -23805,6 +24390,7 @@ GetDoorGraphicsIndex:
 
 ;===================================================================================================
 
+; The source line is |01D38A| JMP.w ClearExplodingWallFromTilemap.
 ClearExplodingWallFromTilemap:
 |01FD90| LDY.w #RoomDrawObjectData.obj31EA
 |01FD93| JSR ClearExplodingWallFromTilemap_ClearOnePair
@@ -23848,6 +24434,7 @@ ClearExplodingWallFromTilemap:
 
 ;===================================================================================================
 
+; The source line is |01FD93| JSR ClearExplodingWallFromTilemap_ClearOnePair.
 ClearExplodingWallFromTilemap_ClearOnePair:
 |01FDD9| LDA.w #$0002
 |01FDDC| STA.b $0E
@@ -23904,6 +24491,7 @@ ClearExplodingWallFromTilemap_ClearOnePair:
 
 ;===================================================================================================
 
+; The source line is |01B892| JSR ApplyOverlayStamp.
 ApplyOverlayStamp:
 |01FE3F| STA.b $08
 
@@ -23986,6 +24574,11 @@ NULL_01FEAA:
 
 ;===================================================================================================
 
+; The source line is |028D37| JSL ApplyGrayscaleFixed_Incremental.
+; The source line is |028F1A| JSL ApplyGrayscaleFixed_Incremental.
+; The source line is |028F9E| JSL ApplyGrayscaleFixed_Incremental.
+; The source line is |029415| JSL ApplyGrayscaleFixed_Incremental.
+; The source line is |0295B5| JSL ApplyGrayscaleFixed_Incremental.
 ApplyGrayscaleFixed_Incremental:
 |01FEB0| LDA.b $9C
 |01FEB2| AND.b #$1F
@@ -24018,11 +24611,13 @@ ApplyGrayscaleFixed_Parameterized:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01FEB8| BEQ EXIT_01FED1.
 #EXIT_01FED1:
 |01FED1| RTL
 
 ;===================================================================================================
 
+; The source line is |07995F| JSL HandleZapMosaic.
 HandleZapMosaic:
 |01FED2| LDA.w $0647
 |01FED5| BNE .negative
@@ -24044,6 +24639,7 @@ HandleZapMosaic:
 
 ;===================================================================================================
 
+; The source line is |079998| JSL ResetZapMosaic.
 #ResetZapMosaic:
 |01FEF0| STZ.w $0647
 
@@ -24062,6 +24658,9 @@ HandleZapMosaic:
 
 ;===================================================================================================
 
+; The source line is |0787E2| JSL HandleLayerChange.
+; The source line is |07BC08| JSL HandleLayerChange.
+; The source line is |07C6A1| JSL HandleLayerChange.
 HandleLayerChange:
 |01FF05| LDA.b #$01
 |01FF07| STA.w $0476
@@ -24090,6 +24689,7 @@ HandleLayerChange:
 
 ;===================================================================================================
 
+; The source line is |07F4F2| JSL CacheCameraProperties.
 CacheCameraProperties:
 |01FF28| REP #$20
 
@@ -24166,6 +24766,8 @@ CacheCameraProperties:
 
 ;===================================================================================================
 
+; The source line is |07A9F5| JSL CheckAbilityToSwim.
+; The source line is |08A86D| JSL CheckAbilityToSwim.
 CheckAbilityToSwim:
 |01FFB6| LDA.w $02E0
 |01FFB9| BNE .bunny
