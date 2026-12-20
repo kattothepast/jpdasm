@@ -3841,6 +3841,7 @@ NULL_0FF4F0:
 
 ;===================================================================================================
 
+; The source line is |0FFD72| LDA.w CustomTileTypesOffset,X.
 CustomTileTypesOffset:
 |0FF780| dw $0000, $0000, $0000, $0080, $0080, $0100, $0100, $0100
 |0FF790| dw $0180, $0000, $0100, $0200, $0280, $0300, $0380, $0100
@@ -3848,6 +3849,12 @@ CustomTileTypesOffset:
 
 ;===================================================================================================
 
+; The source line is |0FFD2E| LDA.l UnderworldTileTypes+$000,X.
+; The source line is |0FFD36| LDA.l UnderworldTileTypes+$040,X.
+; The source line is |0FFD3E| LDA.l UnderworldTileTypes+$080,X.
+; The source line is |0FFD46| LDA.l UnderworldTileTypes+$0C0,X.
+; The source line is |0FFD4E| LDA.l UnderworldTileTypes+$100,X.
+; The source line is |0FFD56| LDA.l UnderworldTileTypes+$140,X.
 UnderworldTileTypes:
 |0FF7AA| db $01, $01, $01, $00, $02, $01, $02, $00
 |0FF7B2| db $01, $01, $02, $02, $02, $02, $02, $02
@@ -3900,6 +3907,8 @@ UnderworldTileTypes:
 
 ;===================================================================================================
 
+; The source line is |0FFD79| LDA.w CustomUnderworldTileTypes+$00,Y.
+; The source line is |0FFD80| LDA.w CustomUnderworldTileTypes+$40,Y.
 CustomUnderworldTileTypes:
 ; set 00
 |0FF92A| db $02, $02, $02, $02, $02, $02, $6E, $6F
@@ -4126,6 +4135,10 @@ LoadUnderworldTileTypes:
 
 ;===================================================================================================
 
+; The source line is |00886E| LDA.l OverworldTileTypes,X.
+; The source line is |1BBEFD| LDA.l OverworldTileTypes,X.
+; The source line is |1BBF2A| LDA.l OverworldTileTypes,X.
+; The source line is |1BC04E| LDA.l OverworldTileTypes,X.
 OverworldTileTypes:
 |0FFD94| db $27, $27, $27, $27, $27, $27, $02, $02
 |0FFD9C| db $01, $01, $01, $00, $00, $00, $00, $00

@@ -2,6 +2,7 @@ org $0E8000
 
 ;===================================================================================================
 
+; The source line is |0EF526| ADC.w #TextGFX.
 TextGFX:
 
 .char00 ; あ
@@ -4704,6 +4705,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0285AA| JSL Epilogue_PrepAndLoadSprites.
+; The source line is |028669| JSL Epilogue_PrepAndLoadSprites.
 Epilogue_PrepAndLoadSprites:
 |0EC2E9| PHB
 |0EC2EA| PHK
@@ -4881,6 +4884,8 @@ Epilogue_ScrollScene_Overworld:
 
 ;===================================================================================================
 
+; The source line is |0EC3CF| JSR (Epilogue_SpriteDraw_vectors,X).
+; The source line is |0EC434| JSR (Epilogue_SpriteDraw_vectors,X).
 Epilogue_SpriteDraw_vectors:
 |0EC3D5| dw Epilogue_SpriteDraw_Castle
 |0EC3D7| dw Epilogue_SpriteDraw_Sanctuary
@@ -4984,6 +4989,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EC3D2| JMP.w Epilogue_HandleSceneFade.
+; The source line is |0EC437| JMP.w Epilogue_HandleSceneFade.
 Epilogue_HandleSceneFade:
 |0EC45A| LDA.b $11
 |0EC45C| AND.b #$FE
@@ -5430,6 +5437,8 @@ Epilogue_LoadSprites_Desert:
 
 ;===================================================================================================
 
+; The source line is |0EC655| BRA ProceedToEpilogueSpriteLoad.
+; The source line is |0EC65D| BRA ProceedToEpilogueSpriteLoad.
 ProceedToEpilogueSpriteLoad:
 |0EC684| BRA ProceedTo_Epilogue_LoadSprites_GenericOW
 
@@ -5490,6 +5499,7 @@ Epilogue_LoadSprites_Grove:
 
 ;===================================================================================================
 
+; The source line is |0EC684| BRA ProceedTo_Epilogue_LoadSprites_GenericOW.
 ProceedTo_Epilogue_LoadSprites_GenericOW:
 |0EC6C0| BRA Epilogue_LoadSprites_GenericOW
 
@@ -6866,6 +6876,15 @@ Epilogue_SpriteDraw_Kakariko2:
 
 ;===================================================================================================
 
+; The source line is |0EC9E4| JSR Epilogue_SpriteDraw_DrawShadow.priority_set.
+; The source line is |0ECB8C| JSR Epilogue_SpriteDraw_DrawShadow.priority_set.
+; The source line is |0ECCF2| JSR Epilogue_SpriteDraw_DrawShadow.priority_set.
+; The source line is |0ECD23| JSR Epilogue_SpriteDraw_DrawShadow.priority_set.
+; The source line is |0ED020| JSR Epilogue_SpriteDraw_DrawShadow.high_prioritize.
+; The source line is |0ED075| JSR Epilogue_SpriteDraw_DrawShadow.parameterized_priority.
+; The source line is |0ED3E7| JSR Epilogue_SpriteDraw_DrawShadow.high_prioritize.
+; The source line is |0ED7E2| JSR Epilogue_SpriteDraw_DrawShadow.priority_set.
+; The source line is |0ED855| JSR Epilogue_SpriteDraw_DrawShadow.priority_set.
 Epilogue_SpriteDraw_DrawShadow:
 
 .high_prioritize
@@ -6909,6 +6928,8 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |0ECFF5| JSR Epilogue_SpriteDraw_AnimateRunningKidAndLocksmith.
+; The source line is |0ED3B8| JSR Epilogue_SpriteDraw_AnimateRunningKidAndLocksmith.
 Epilogue_SpriteDraw_AnimateRunningKidAndLocksmith:
 |0ED073| LDA.b #$30
 
@@ -6983,11 +7004,17 @@ Epilogue_SpriteDraw_AnimateLostWoodsThief:
 
 ;===================================================================================================
 
+; The source line is |0ECE3C| JSR Epilogue_SpriteDraw_ActivateAndRunSprite_allocate8.
+; The source line is |0ECFE1| JSR Epilogue_SpriteDraw_ActivateAndRunSprite_allocate8.
+; The source line is |0ECFE5| JSR Epilogue_SpriteDraw_ActivateAndRunSprite_allocate8.
 Epilogue_SpriteDraw_ActivateAndRunSprite_allocate8:
 |0ED0C2| LDA.b #$08
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0ECFDD| JSR Epilogue_SpriteDraw_ActivateAndRunSprite.
+; The source line is |0ED295| JSR Epilogue_SpriteDraw_ActivateAndRunSprite.
+; The source line is |0ED56B| JSR Epilogue_SpriteDraw_ActivateAndRunSprite.
 Epilogue_SpriteDraw_ActivateAndRunSprite:
 |0ED0C4| STX.w $0FA0
 
@@ -7011,11 +7038,20 @@ Epilogue_SpriteDraw_ActivateAndRunSprite:
 
 ;===================================================================================================
 
+; The source line is |0ECFCD| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw_eight.
 Epilogue_SpriteDraw_PreexistingSpriteDraw_eight:
 |0ED0E1| LDA.b #$08
 
 ;===================================================================================================
 
+; The source line is |0ECE58| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
+; The source line is |0ED3A2| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
+; The source line is |0ED3A9| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
+; The source line is |0ED3FC| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
+; The source line is |0ED54E| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
+; The source line is |0ED659| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
+; The source line is |0ED6BB| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
+; The source line is |0ED772| JSR Epilogue_SpriteDraw_PreexistingSpriteDraw.
 Epilogue_SpriteDraw_PreexistingSpriteDraw:
 |0ED0E3| JSL AllocateOAMInRegionA
 
@@ -7381,6 +7417,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0ED2AE| JSR Epilogue_SpriteDraw_DrawSmithSpark.
 Epilogue_SpriteDraw_DrawSmithSpark:
 |0ED2F8| PHX
 
@@ -8044,6 +8081,14 @@ Epilogue_SpriteDraw_LostWoods:
 
 ;===================================================================================================
 
+; The source line is |0ECE39| JSR Epilogue_SpriteDraw_SetShadowProp.
+; The source line is |0ECFD8| JSR Epilogue_SpriteDraw_SetShadowProp.
+; The source line is |0ED02F| JSR Epilogue_SpriteDraw_SetShadowProp.
+; The source line is |0ED28D| JSR Epilogue_SpriteDraw_SetShadowProp.
+; The source line is |0ED384| JSR Epilogue_SpriteDraw_SetShadowProp.
+; The source line is |0ED408| JSR Epilogue_SpriteDraw_SetShadowProp.
+; The source line is |0ED633| JSR Epilogue_SpriteDraw_SetShadowProp.
+; The source line is |0ED66C| JSR Epilogue_SpriteDraw_SetShadowProp.
 Epilogue_SpriteDraw_SetShadowProp:
 |0ED6D2| STA.w $0E40,X
 
@@ -8088,6 +8133,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0ECCD1| JSR Epilogue_SpriteDraw_AddSparkle.
+; The source line is |0ECE25| JSR Epilogue_SpriteDraw_AddSparkle.
+; The source line is |0ED763| JSR Epilogue_SpriteDraw_AddSparkle.
 Epilogue_SpriteDraw_AddSparkle:
 |0ED715| STX.b $00
 
@@ -8301,6 +8349,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0ED7EA| JSR Epilogue_SpriteDraw_WalkLinkAwayFromPedestal.
 Epilogue_SpriteDraw_WalkLinkAwayFromPedestal:
 |0ED827| LDA.w $0DF0,X
 |0ED82A| BNE .delay_step
@@ -8353,6 +8402,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0ED7AA| JSR Epilogue_SpriteDraw_MoveSquirrel.
 Epilogue_SpriteDraw_MoveSquirrel:
 |0ED865| LDA.w $0DF0,X
 |0ED868| CMP.b #$40
@@ -8402,6 +8452,9 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |0ECB42| JSR Epilogue_SpriteDraw_CirclingBirds.
+; The source line is |0ED39D| JSR Epilogue_SpriteDraw_CirclingBirds.
+; The source line is |0ED649| JSR Epilogue_SpriteDraw_CirclingBirds.
 Epilogue_SpriteDraw_CirclingBirds:
 |0ED893| LDA.w $0DE0,X
 |0ED896| AND.b #$01
@@ -8459,6 +8512,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |0285B5| JSL Epilogue_HandleCameraScrollControl.
 Epilogue_HandleCameraScrollControl:
 |0ED8D6| PHB
 |0ED8D7| PHK
@@ -8740,6 +8794,8 @@ Epilogue_HandleCameraScrollControl:
 
 ;===================================================================================================
 
+; The source line is |0ED903| JSR Epilogue_SingleCameraScrollControl.
+; The source line is |0ED976| JSR Epilogue_SingleCameraScrollControl.
 Epilogue_SingleCameraScrollControl:
 |0EDA22| STZ.b $04
 |0EDA24| STZ.b $06
@@ -8792,6 +8848,8 @@ Epilogue_SingleCameraScrollControl:
 
 ;===================================================================================================
 
+; The source line is |0EE85B| LDA.w Credits_CharacterToTile,Y.
+; The source line is |0EED32| LDA.w Credits_CharacterToTile,Y.
 Credits_CharacterToTile:
 |0EDA68| dw $399F ; 0x00 - A red
 |0EDA6A| dw $39B0 ; 0x01 - B red
@@ -8955,11 +9013,18 @@ Credits_CharacterToTile:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EE810| LDA.w CreditsBlankFillTile.
+; The source line is |0EECF3| LDA.w CreditsBlankFillTile.
 CreditsBlankFillTile:
 |0EDBA6| dw $3D88 ; 0x9F - blank
 
 ;===================================================================================================
 
+; The source line is |0EE828| LDA.w CreditsTextLine.pointers,Y.
+; The source line is |0EE82C| LDA.w CreditsTextLine,Y.
+; The source line is |0EE83F| LDA.w CreditsTextLine,Y.
+; The source line is |0EE853| LDA.w CreditsTextLine,Y.
+; The source line is |0EE87E| CMP.w CreditsTextLine.stats_lines,Y.
 CreditsTextLine:
 
 ;---------------------------------------------------------------------------------------------------
@@ -10472,6 +10537,7 @@ Credits_InitializeTheActualCredits:
 
 ;===================================================================================================
 
+; The source line is |0EE763| JSR Credits_FadeOutFixedCol.
 Credits_FadeOutFixedCol:
 |0EE73E| DEC.b $B0
 |0EE740| BNE .exit
@@ -10585,6 +10651,10 @@ Credits_FadeColorAndBeginAnimating:
 
 ;===================================================================================================
 
+; The source line is |0EE723| BRL Credits_SyncBGScrolls.
+; The source line is |0EE778| BNE Credits_SyncBGScrolls.
+; The source line is |0EE7AC| BRA Credits_SyncBGScrolls.
+; The source line is |0EE7B8| BNE Credits_SyncBGScrolls.
 Credits_SyncBGScrolls:
 |0EE7C3| REP #$20
 
@@ -11215,6 +11285,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EC2BD| JSR Epilogue_AddEndingSequenceText.
+; The source line is |0EC2C5| JSR Epilogue_AddEndingSequenceText.
 Epilogue_AddEndingSequenceText:
 |0EECE2| PHB
 |0EECE3| PHK
@@ -11335,6 +11407,9 @@ Credits_BrightenTriangles:
 
 ;===================================================================================================
 
+; The source line is |0EED5F| BNE Credits_AnimateTheTriangles_bounce.
+; The source line is |0EED67| BNE Credits_AnimateTheTriangles_bounce.
+; The source line is |0EED95| BRA Credits_AnimateTheTriangles_bounce.
 Credits_AnimateTheTriangles_bounce:
 |0EED6B| JSL Credits_AnimateTheTriangles
 
@@ -11372,6 +11447,7 @@ Credits_StopCreditsScroll:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC298| dw Credits_FadeAndDisperseTriangles.
 #Credits_FadeAndDisperseTriangles:
 |0EED97| DEC.b $C8
 
@@ -11427,6 +11503,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EEDC6| JMP.w Credits_DrawTheEnd.
+; The source line is |0EEDF9| BRA Credits_DrawTheEnd.
 Credits_DrawTheEnd:
 |0EEDD9| REP #$20
 
@@ -11539,6 +11617,7 @@ RenderText_Initialize:
 
 ;===================================================================================================
 
+; The source line is |0EEE31| JSR RenderText_Initialize_IgnoreAttract.
 RenderText_Initialize_IgnoreAttract:
 .next
 |0EEE63| LDA.w RenderText_InitialSettings,X
@@ -11568,6 +11647,10 @@ RenderText_Initialize_IgnoreAttract:
 
 ;===================================================================================================
 
+; The source line is |0EEE71| JSR RenderText_ParseMessage.
+; The source line is |0EF757| JSR RenderText_ParseMessage.
+; The source line is |0EF8C9| JSR RenderText_ParseMessage.
+; The source line is |0EF93A| JSR RenderText_ParseMessage.
 RenderText_ParseMessage:
 |0EEE86| REP #$30
 
@@ -11783,6 +11866,7 @@ UNREACHABLE_0EEF7C:
 
 ;===================================================================================================
 
+; The source line is |0EEEFC| JSR ParseText_ExtendedCommand.
 ParseText_ExtendedCommand:
 |0EEF7D| SEP #$31
 
@@ -12336,6 +12420,7 @@ RenderText_DrawMessageCharacters:
 
 ;===================================================================================================
 
+; The source line is |0EF211| JSR RenderText_HandleNextDraw.
 RenderText_HandleNextDraw:
 |0EF21C| JSL JumpTableLocal
 ; The jump table for |0EF21C| JSL JumpTableLocal follows.
@@ -12663,6 +12748,8 @@ RenderText_DrawSingleCharacter:
 
 ;===================================================================================================
 
+; The source line is |0EF38E| JSR RenderText_UnwindAndDrawSingleChar.
+; The source line is |0EF3B1| JSR RenderText_UnwindAndDrawSingleChar.
 RenderText_UnwindAndDrawSingleChar:
 |0EF3E5| SEP #$20
 
@@ -12797,6 +12884,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EF32C| JSR RenderText_DrawSingleChar.
+; The source line is |0EF34D| JSR RenderText_DrawSingleChar.
+; The source line is |0EF46B| JSR RenderText_DrawSingleChar.
 RenderText_DrawSingleChar:
 |0EF482| SEP #$20
 
@@ -12886,6 +12976,8 @@ RenderText_DrawSingleChar:
 
 ;===================================================================================================
 
+; The source line is |0EF30F| JSR RenderText_DecompressAndDrawSingle.
+; The source line is |0EF583| JSR RenderText_DecompressAndDrawSingle.
 RenderText_DecompressAndDrawSingle:
 |0EF4FB| LDA.w #$0000
 |0EF4FE| LDX.w #$0030
@@ -13053,6 +13145,7 @@ DecompressFontGFX:
 
 ;===================================================================================================
 
+; The source line is |0EF58A| JSR CopyDecompressedCharToTransferBuffer.
 CopyDecompressedCharToTransferBuffer:
 |0EF5BC| PHX
 |0EF5BD| PHY
@@ -13268,6 +13361,7 @@ CopyDecompressedCharToTransferBuffer:
 
 ;===================================================================================================
 
+; The source line is |0EF5A3| JSR CopyDecompressedToFullBuffer.
 CopyDecompressedToFullBuffer:
 |0EF6A8| PHX
 |0EF6A9| PHY
@@ -13517,6 +13611,8 @@ RenderText_ChooseItem:
 
 ;===================================================================================================
 
+; The source line is |0EF79A| JSR RenderText_FindPreviousItem.
+; The source line is |0EF7D2| BRA RenderText_FindPreviousItem.
 RenderText_FindPreviousItem:
 |0EF7AF| LDX.w $1CE8
 |0EF7B2| BPL .no_wrap
@@ -13545,6 +13641,9 @@ RenderText_FindPreviousItem:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EF77A| BEQ RenderText_FindNextItem.
+; The source line is |0EF7A2| JSR RenderText_FindNextItem.
+; The source line is |0EF7F9| BRA RenderText_FindNextItem.
 RenderText_FindNextItem:
 |0EF7D4| LDX.w $1CE8
 |0EF7D7| CPX.b #$20
@@ -13575,6 +13674,10 @@ RenderText_FindNextItem:
 
 ;===================================================================================================
 
+; The source line is |0EF7C3| BNE RenderText_DrawSelectedItem.
+; The source line is |0EF7CD| BNE RenderText_DrawSelectedItem.
+; The source line is |0EF7EA| BNE RenderText_DrawSelectedItem.
+; The source line is |0EF7F4| BNE RenderText_DrawSelectedItem.
 RenderText_DrawSelectedItem:
 |0EF7FB| TXY
 
@@ -14394,6 +14497,7 @@ RenderText_Terminate:
 
 ;===================================================================================================
 
+; The source line is |0EEE6E| JSR RenderText_SetDefaultWindowPosition.
 RenderText_SetDefaultWindowPosition:
 |0EFBCC| REP #$30
 
@@ -14418,6 +14522,10 @@ RenderText_SetDefaultWindowPosition:
 
 ;===================================================================================================
 
+; The source line is |0EF109| JSR RenderText_SetDrawParameters.
+; The source line is |0EF157| JSR RenderText_SetDrawParameters.
+; The source line is |0EF256| JSR RenderText_SetDrawParameters.
+; The source line is |0EFC66| JSR RenderText_SetDrawParameters.
 RenderText_SetDrawParameters:
 |0EFBE8| REP #$30
 
@@ -14495,6 +14603,7 @@ RenderText_DrawBorderRow:
 
 ;===================================================================================================
 
+; The source line is |0EF19C| JSR RenderText_BuildCharacterTilemap.
 RenderText_BuildCharacterTilemap:
 |0EFC38| REP #$30
 
@@ -14530,6 +14639,10 @@ RenderText_BuildCharacterTilemap:
 
 ;===================================================================================================
 
+; The source line is |0EF30A| JSR RenderText_DrawACharacter.
+; The source line is |0EF79D| JSR RenderText_DrawACharacter.
+; The source line is |0EF7A5| JSR RenderText_DrawACharacter.
+; The source line is |0EFC59| JSR RenderText_DrawACharacter.
 RenderText_DrawACharacter:
 |0EFC5F| REP #$30
 
@@ -14678,6 +14791,7 @@ BuildTextCharOffsets:
 
 ;===================================================================================================
 
+; The source line is |0EEE63| LDA.w RenderText_InitialSettings,X.
 RenderText_InitialSettings:
 |0EFD07| db $00 ; $1CD0
 |0EFD08| db $00 ; $1CD1
@@ -14719,6 +14833,9 @@ RenderText_InitialSettings:
 
 ;===================================================================================================
 
+; The source line is |0EFC12| LDA.w RenderText_BorderTiles,Y.
+; The source line is |0EFC21| LDA.w RenderText_BorderTiles,Y.
+; The source line is |0EFC2F| LDA.w RenderText_BorderTiles,Y.
 RenderText_BorderTiles:
 |0EFD2C| dw $28F3, $28F4, $68F3
 |0EFD32| dw $28C8, $387F, $68C8
@@ -14726,22 +14843,27 @@ RenderText_BorderTiles:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EF0ED| LDA.w RenderText_TextPosition,X.
+; The source line is |0EFBDF| LDA.w RenderText_TextPosition,X.
 RenderText_TextPosition:
 |0EFD3E| dw $6125 ; VRAM $C24A
 |0EFD40| dw $6244 ; VRAM $C488
 
 ;===================================================================================================
 
+; The source line is |0EF264| LDA.w RenderText_ClearStripeDRILL.
 RenderText_ClearStripeDRILL:
 |0EFD42| dw $2E42
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EF26C| LDA.w RenderText_ClearTileFill.
 RenderText_ClearTileFill:
 |0EFD44| dw $387F
 
 ;===================================================================================================
 
+; The source line is |0EFA2F| LDA.w RenderText_LinePositions,X.
 RenderText_LinePositions:
 |0EFD46| dw $0000
 |0EFD48| dw $0028
@@ -14749,6 +14871,8 @@ RenderText_LinePositions:
 
 ;===================================================================================================
 
+; The source line is |0EFB24| LDA.w Command7CTiles,X.
+; The source line is |0EFB2C| LDA.w Command7CTiles,X.
 Command7CTiles:
 |0EFD4C| dw $24B8
 |0EFD4E| dw $24BA
@@ -14757,6 +14881,8 @@ Command7CTiles:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EFAEE| LDA.w Command7BTiles,X.
+; The source line is |0EFAF6| LDA.w Command7BTiles,X.
 Command7BTiles:
 |0EFD54| dw $24B8
 |0EFD56| dw $24BA
@@ -14868,6 +14994,7 @@ NULL_0EFD7E:
 
 ;===================================================================================================
 
+; The source line is |09F33F| JSL InitializeGAMEOVERLetters.
 InitializeGAMEOVERLetters:
 |0EFFA0| PHB
 |0EFFA1| PHK
