@@ -11396,7 +11396,7 @@ NULL_0EEDFB:
 
 ;===================================================================================================
 
-; Shared entry. Saves the bank, calls .main, restores the bank, and returns.
+; Shared entry. Saves the bank, calls .main, restores the bank, and returns with RTL.
 RenderText:
 #Module0E_02_RenderText:
 |0EEE10| PHB

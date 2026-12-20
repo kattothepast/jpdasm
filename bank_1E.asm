@@ -20837,7 +20837,7 @@ SomariaPlatform_LocatePath:
 
 ;===================================================================================================
 
-; Shared entry for Somaria platforms $ED and $EF-$F1. Saves the bank, calls Somaria_Main, and restores the bank.
+; Shared entry for Somaria platforms $ED and $EF-$F1. Saves the bank, calls Somaria_Main, restores the bank, and returns with RTL.
 Sprite_ED_SomariaPlatform:
 Sprite_EF_UnusedSomariaPlatform:
 Sprite_F0_UnusedSomariaPlatform:
