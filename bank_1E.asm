@@ -494,6 +494,7 @@ HelmasaurKingLeg_Offset_Y:
 |1E828C| db $08, $08, $08, $08, $08, $08, $08, $08
 |1E8294| db $08, $07, $06, $05, $04, $03, $02, $01
 
+; The loop indexes Y from 3 down to 0, adds the byte to $0E80,X, masks $1F, and uses that as the HelmasaurKingLeg_Offset_Y index.
 HelmasaurKingLeg_OffsetYBaseIndex:
 |1E829C| db $00, $08, $10, $18
 
@@ -2055,6 +2056,7 @@ Sprite_AA_Pikit:
 Sixteen_X:
 |1E8BD8| db  16, -16
 
+; One caller indexes by Y and stores $0D40,X. A second indexes by X and stores $0D40,Y. A third indexes by $0EB0,X and stores $0D40,X. A fourth compares $0D40,X with the byte at Y. Kodongo_SetDirection and the later $0DE0,X caller each index by Y and store $0D40,X.
 Sixteen_Y:
 |1E8BDA| db   0,   0,  16, -16
 
@@ -2843,9 +2845,11 @@ SpriteDraw_StalfosBone:
 StalfosTimers:
 |1E905C| db 16, 32, 64, 32
 
+; Y is ($0E80,X AND $01) shifted left twice, plus $0DE0,X. The loaded byte is stored in $0DC0,X.
 StalfosDrawStepsA:
 |1E9060| db $06, $04, $00, $02, $07, $05, $01, $03
 
+; After SEP #$20, when $0F70,X is nonzero, Y is $0DE0,X and the loaded byte is stored in $0DC0,X.
 StalfosDrawStepsB:
 |1E9068| db $08, $09, $0A, $0B
 
@@ -16047,9 +16051,11 @@ Bee_DormantHive:
 BeeSpeedSlow:
 |1EDC75| db  15,   5,  -5, -15,  20,  10, -10, -20
 
+; Both loads index by a random value AND $07. The first stores the byte in $0D50,Y. The second stores the byte in $0D40,Y.
 BeeSpeedFast:
 |1EDC7D| db   8,   2,  -2,  -8,  10,   5,  -5, -10
 
+; Indexed by the spawned slot AND $03. The loaded byte is stored in $0DF0,Y and $0D90,Y.
 BeeTimer:
 |1EDC85| db  64,  64, 255, 255
 

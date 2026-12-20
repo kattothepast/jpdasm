@@ -4291,6 +4291,7 @@ GanonTridentOAM_offset_x:
 |1D9A9F| db  24,   0, -16,  -1,   0
 |1D9AA4| db   0,  16,   0,  -8,  -1
 
+; Y is $06, or $08, or $0DE0 doubled, depending on the $0ED0 compare with $09. After REP #$20, the loaded value is added to $0FDA and stored in $0FDA.
 GanonTridentOAM_offset_y:
 |1D9AA9| db   4,   0,   4,   0,  16
 |1D9AAE| db   0,  21,   0,  19,   0
@@ -4302,6 +4303,7 @@ GanonHeadOAM_char:
 |1D9AB7| db $42, $40, $82, $80
 |1D9ABB| db $A0, $A0, $80, $82
 
+; The caller ORs GanonHeadOAM_prop+0,X and GanonHeadOAM_prop+1,X into the property byte after AND #$3F, and stores each result through ($90),Y.
 GanonHeadOAM_prop:
 |1D9ABF| db $00, $00, $00, $40
 |1D9AC3| db $40, $40, $40, $40
@@ -13064,6 +13066,7 @@ SpriteDraw_Thief:
 Gibo_OAMFlip:
 |1DCCDB| db $00, $40, $C0, $80
 
+; Indexed by $00. The loaded byte is ORed with the Gibo_OAMFlip byte and stored in $0F50,X.
 Gibo_OAMPal:
 |1DCCDF| db $0B, $07
 
@@ -21557,9 +21560,11 @@ SpawnDiggingGamePrize:
 DiggingGamePrize_Speed:
 |1DFD82| db -16,  16
 
+; X is 0 when $2F equals $04, otherwise 1. The loaded byte is added to $22, masked with $F0, and stored in $0D10,Y.
 DiggingGamePrize_Offset_X:
 |1DFD84| db $00, $13
 
+; DiggingGamePrize_CompensationPrize loads the byte at Y and branches to the spawn path.
 CompensationPrizeTable:
 |1DFD86| db $DB ; SPRITE DB - red rupee
 |1DFD87| db $DA ; SPRITE DA - blue rupee

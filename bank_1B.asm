@@ -17410,6 +17410,7 @@ SwordPaletteOffsets:
 ; were more swords planned?
 |1BEBB9| db $18, $1E, $24, $2A, $30, $36, $3C, $42
 
+; PaletteLoad_Shield indexes by $7EF35A AND $00FF after REP #$21, masks the byte with $00FF, adds PaletteData.shield_00, and stores $00. PaletteLoadForFileSelect_Shield indexes by the incoming value AND $00FF, masks the byte with $00FF, and adds PaletteData.shield-PaletteData. The bank_02 caller indexes by $0D, masks the byte with $00FF, and adds PaletteData.shield_00.
 ShieldPaletteOffsets:
 |1BEBC1| db (PaletteData.shield_00-PaletteData.shield) ; $00
 |1BEBC2| db (PaletteData.shield_00-PaletteData.shield) ; $00

@@ -3199,6 +3199,7 @@ Aux1OAMBufferOffsets_SetA:
 |0DA07C| db $08, $0C, $14, $08
 |0DA080| db $08, $00, $00, $00
 
+; Aux2OAMBufferOffsetPointers holds this label. The draw path selects that pointer with $72, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
 Aux2OAMBufferOffsets_SetA:
 |0DA084| db $04, $0C, $04, $0C
 |0DA088| db $0C, $10, $18, $0C
@@ -3211,6 +3212,7 @@ WeaponOAMBufferOffsets_SetA:
 |0DA094| db $10, $00, $00, $10
 |0DA098| db $18, $10, $18, $10
 
+; ElfOAMBufferOffsetPointers holds this label. DrawLinksBody selects that pointer with $72 after REP #$30, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
 ElfOAMBufferOffsets_SetA:
 |0DA09C| db $14, $1C, $08, $10
 |0DA0A0| db $00, $14, $18, $00
@@ -3223,6 +3225,7 @@ ShieldOAMBufferOffsets_SetA:
 |0DA0AC| db $18, $1C, $0C, $1C
 |0DA0B0| db $24, $1C, $08, $08
 
+; ShadowOAMBufferOffsetPointers holds this label. Four paths select that pointer with $72. Three index the table by $04 or $03, mask the loaded byte with $00FF, and add $0352. The fourth loads the pointer bytes separately, indexes by $04, and uses the loaded byte as X.
 ShadowOAMBufferOffsets_SetA:
 |0DA0B4| db $28, $28, $28, $28
 |0DA0B8| db $28, $28, $28, $28
@@ -3235,6 +3238,7 @@ Aux1OAMBufferOffsets_SetB:
 |0DA0C4| db $10, $14, $1C, $10
 |0DA0C8| db $08, $08, $08, $14
 
+; Aux2OAMBufferOffsetPointers holds this label. The draw path selects that pointer with $72, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
 Aux2OAMBufferOffsets_SetB:
 |0DA0CC| db $18, $20, $0C, $14
 |0DA0D0| db $14, $18, $20, $14
@@ -3247,6 +3251,7 @@ WeaponOAMBufferOffsets_SetB:
 |0DA0DC| db $18, $00, $00, $18
 |0DA0E0| db $18, $18, $20, $00
 
+; ElfOAMBufferOffsetPointers holds this label. DrawLinksBody selects that pointer with $72 after REP #$30, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
 ElfOAMBufferOffsets_SetB:
 |0DA0E4| db $1C, $24, $10, $18
 |0DA0E8| db $08, $1C, $24, $08
@@ -3259,6 +3264,7 @@ ShieldOAMBufferOffsets_SetB:
 |0DA0F4| db $20, $24, $14, $24
 |0DA0F8| db $24, $24, $10, $1C
 
+; ShadowOAMBufferOffsetPointers holds this label. Four paths select that pointer with $72. Three index the table by $04 or $03, mask the loaded byte with $00FF, and add $0352. The fourth loads the pointer bytes separately, indexes by $04, and uses the loaded byte as X.
 ShadowOAMBufferOffsets_SetB:
 |0DA0FC| db $0C, $0C, $00, $00
 |0DA100| db $00, $0C, $0C, $00
@@ -3337,6 +3343,7 @@ ItemsAUseDrawIndex:
 |0DA140| db $08 ; powder
 |0DA141| db $09 ; boomerang
 
+; When $037A is nonzero, the caller indexes by X after FindMostSignificantBit and stores the loaded byte in Y.
 ItemsBUseDrawIndex:
 |0DA142| db $0C ; shovel
 |0DA143| db $0B ; unused prayer
