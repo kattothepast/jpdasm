@@ -14809,6 +14809,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCABA| dw EntranceCutscene_PoD.
 EntranceCutscene_PoD:
 |1BCADE| LDA.b $B0
 |1BCAE0| ASL A
@@ -14957,6 +14958,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCABC| dw EntranceCutscene_Skull.
 EntranceCutscene_Skull:
 |1BCBA6| LDA.b $B0
 |1BCBA8| ASL A
@@ -15168,6 +15170,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCABE| dw EntranceCutscene_Mire.
 EntranceCutscene_Mire:
 |1BCCD4| LDA.b $B0
 |1BCCD6| CMP.b #$02
@@ -15209,6 +15212,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCCC8| dw AnimateEntrance_Mire_step1.
 AnimateEntrance_Mire_step1:
 |1BCD14| INC.b $C8
 
@@ -15407,6 +15411,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCAC0| dw EntranceCutscene_TurtleRock.
 EntranceCutscene_TurtleRock:
 |1BCE28| REP #$20
 
@@ -15643,6 +15648,7 @@ EntranceCutscene_TurtleRock:
 
 ;===================================================================================================
 
+; The pointer table entry is |1BCE26| dw OverworldEntrance_PlayJingle.
 OverworldEntrance_PlayJingle:
 |1BCF40| LDA.b #$1B ; SFX3.1B
 |1BCF42| STA.w $012F
@@ -15734,6 +15740,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCAC2| dw EntranceCutscene_GanonsTower.
 EntranceCutscene_GanonsTower:
 |1BCFD9| LDA.b $B0
 |1BCFDB| ASL A
@@ -15743,6 +15750,7 @@ EntranceCutscene_GanonsTower:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |1BCFBF| dw AnimateEntrance_GanonsTower_step01 and |1BCFC1| dw AnimateEntrance_GanonsTower_step01.
 AnimateEntrance_GanonsTower_step01:
 |1BCFE0| LDX.b $8A
 
@@ -15756,6 +15764,7 @@ AnimateEntrance_GanonsTower_step01:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFC3| dw AnimateEntrance_GanonsTower_step02.
 AnimateEntrance_GanonsTower_step02:
 |1BCFF1| JSL FlashTowerAfterCrystals
 
@@ -15801,6 +15810,7 @@ OverworldEntrance_AdvanceAndBoom:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFC5| dw AnimateEntrance_GanonsTower_step03.
 AnimateEntrance_GanonsTower_step03:
 |1BD01D| INC.b $C8
 
