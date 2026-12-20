@@ -45,6 +45,66 @@ PlayLinkSFX1Panned:
 
 ;===================================================================================================
 
+; The source line is |0780C0| JSR PlayLinkSFX2Panned.
+; The source line is |078323| JSR PlayLinkSFX2Panned.
+; The source line is |078371| JSR PlayLinkSFX2Panned.
+; The source line is |078770| JSR PlayLinkSFX2Panned.
+; The source line is |0787A6| JSR PlayLinkSFX2Panned.
+; The source line is |0787B9| JSR PlayLinkSFX2Panned.
+; The source line is |078960| JSR PlayLinkSFX2Panned.
+; The source line is |0789C3| JSR PlayLinkSFX2Panned.
+; The source line is |078A83| JSR PlayLinkSFX2Panned.
+; The source line is |078DE2| JSR PlayLinkSFX2Panned.
+; The source line is |078E36| JSR PlayLinkSFX2Panned.
+; The source line is |07901A| JSR PlayLinkSFX2Panned.
+; The source line is |0795BB| JSR PlayLinkSFX2Panned.
+; The source line is |0795CC| JSR PlayLinkSFX2Panned.
+; The source line is |0796D6| JSR PlayLinkSFX2Panned.
+; The source line is |079DDA| JSR PlayLinkSFX2Panned.
+; The source line is |079DE1| JSR PlayLinkSFX2Panned.
+; The source line is |079E46| JSR PlayLinkSFX2Panned.
+; The source line is |079FCE| JSR PlayLinkSFX2Panned.
+; The source line is |07A084| JSR PlayLinkSFX2Panned.
+; The source line is |07A29A| JSR PlayLinkSFX2Panned.
+; The source line is |07A394| JSR PlayLinkSFX2Panned.
+; The source line is |07A3AE| JSR PlayLinkSFX2Panned.
+; The source line is |07A3E9| JSR PlayLinkSFX2Panned.
+; The source line is |07A454| JSR PlayLinkSFX2Panned.
+; The source line is |07A47B| JSR PlayLinkSFX2Panned.
+; The source line is |07A525| JSR PlayLinkSFX2Panned.
+; The source line is |07A606| JSR PlayLinkSFX2Panned.
+; The source line is |07A72C| JSR PlayLinkSFX2Panned.
+; The source line is |07A736| JSR PlayLinkSFX2Panned.
+; The source line is |07A947| JSR PlayLinkSFX2Panned.
+; The source line is |07AD7F| JSR PlayLinkSFX2Panned.
+; The source line is |07AD99| JSR PlayLinkSFX2Panned.
+; The source line is |07ADA0| JSR PlayLinkSFX2Panned.
+; The source line is |07ADF4| JSR PlayLinkSFX2Panned.
+; The source line is |07AE3A| JSR PlayLinkSFX2Panned.
+; The source line is |07B00F| JSR PlayLinkSFX2Panned.
+; The source line is |07B0BF| JSR PlayLinkSFX2Panned.
+; The source line is |07B420| JSR PlayLinkSFX2Panned.
+; The source line is |07BBEE| JSR PlayLinkSFX2Panned.
+; The source line is |07BC29| JSR PlayLinkSFX2Panned.
+; The source line is |07BF32| JSR PlayLinkSFX2Panned.
+; The source line is |07BFEF| JSR PlayLinkSFX2Panned.
+; The source line is |07C07F| JSR PlayLinkSFX2Panned.
+; The source line is |07C6CA| JSR PlayLinkSFX2Panned.
+; The source line is |07C981| JSR PlayLinkSFX2Panned.
+; The source line is |07C9DD| JSR PlayLinkSFX2Panned.
+; The source line is |07CA4F| JSR PlayLinkSFX2Panned.
+; The source line is |07CAAC| JSR PlayLinkSFX2Panned.
+; The source line is |07D122| JSR PlayLinkSFX2Panned.
+; The source line is |07D15F| JSR PlayLinkSFX2Panned.
+; The source line is |07D1A1| JSR PlayLinkSFX2Panned.
+; The source line is |07D1AC| JSR PlayLinkSFX2Panned.
+; The source line is |07D1D4| JSR PlayLinkSFX2Panned.
+; The source line is |07D1DF| JSR PlayLinkSFX2Panned.
+; The source line is |07ED90| JSR PlayLinkSFX2Panned.
+; The source line is |07F26D| JSR PlayLinkSFX2Panned.
+; The source line is |07F274| JSR PlayLinkSFX2Panned.
+; The source line is |07F35D| JSR PlayLinkSFX2Panned.
+; The source line is |07F364| JSR PlayLinkSFX2Panned.
 PlayLinkSFX2Panned:
 |078028| JSR GetLinkSFXPan
 |07802B| STA.w $012E
@@ -53,6 +113,25 @@ PlayLinkSFX2Panned:
 
 ;===================================================================================================
 
+; The source line is |078189| JSR PlayLinkSFX3Panned.
+; The source line is |0784C7| JSR PlayLinkSFX3Panned.
+; The source line is |078FF1| JSR PlayLinkSFX3Panned.
+; The source line is |079219| JSR PlayLinkSFX3Panned.
+; The source line is |0793C6| JSR PlayLinkSFX3Panned.
+; The source line is |0799B7| JSR PlayLinkSFX3Panned.
+; The source line is |07A371| JSR PlayLinkSFX3Panned.
+; The source line is |07A4E3| JSR PlayLinkSFX3Panned.
+; The source line is |07A51B| JSR PlayLinkSFX3Panned.
+; The source line is |07A5BB| JSR PlayLinkSFX3Panned.
+; The source line is |07A5FB| JSR PlayLinkSFX3Panned.
+; The source line is |07A6AA| JSR PlayLinkSFX3Panned.
+; The source line is |07A721| JSR PlayLinkSFX3Panned.
+; The source line is |07A84F| JSR PlayLinkSFX3Panned.
+; The source line is |07A88D| JSR PlayLinkSFX3Panned.
+; The source line is |07AF80| JSR PlayLinkSFX3Panned.
+; The source line is |07BB94| JSR PlayLinkSFX3Panned.
+; The source line is |07C1C3| JSR PlayLinkSFX3Panned.
+; The source line is |07C621| JSR PlayLinkSFX3Panned.
 PlayLinkSFX3Panned:
 |07802F| JSR GetLinkSFXPan
 |078032| STA.w $012F
@@ -61,6 +140,9 @@ PlayLinkSFX3Panned:
 
 ;===================================================================================================
 
+; The source line is |078021| JSR GetLinkSFXPan.
+; The source line is |078028| JSR GetLinkSFXPan.
+; The source line is |07802F| JSR GetLinkSFXPan.
 GetLinkSFXPan:
 |078036| STA.w $0CF8
 
@@ -110,6 +192,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |078019| JSR LinkControlHandler.
 LinkControlHandler:
 |07807F| LDA.w $0373 ; is damage queued for Link?
 |078082| BEQ .no_damage
@@ -558,6 +641,7 @@ LinkState_Default:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0782DA| BEQ EXIT_0782D2.
 #EXIT_0782D2:
 |0782D2| CLC
 
@@ -565,6 +649,8 @@ LinkState_Default:
 
 ;===================================================================================================
 
+; The source line is |07811A| JSR HandleBunnyTransformation.
+; The source line is |078F83| JSR HandleBunnyTransformation.
 HandleBunnyTransformation:
 |0782D4| LDA.w $03F5 ; temp bunny timer
 |0782D7| ORA.w $03F6
@@ -1054,6 +1140,7 @@ LinkState_HoldingBigRock:
 
 ;===================================================================================================
 
+; The source line is |05F417| JSL StartEtherTabletCutscene.
 StartEtherTabletCutscene:
 |078554| REP #$20
 
@@ -1185,6 +1272,7 @@ LinkState_ReceivingEther:
 
 ;===================================================================================================
 
+; The source line is |05F3AD| JSL StartBombosTabletCutscene.
 StartBombosTabletCutscene:
 |0785DF| REP #$20
 
@@ -1311,6 +1399,7 @@ LinkState_ReceivingBombos:
 
 ;===================================================================================================
 
+; The source line is |1EE0C5| JSL InitiateDesertCutscene.
 InitiateDesertCutscene:
 |078667| REP #$20
 
@@ -1468,6 +1557,13 @@ LinkState_Recoil:
 
 ;===================================================================================================
 
+; The source line is |078206| BRL HandleRecoilAndTimer.
+; The source line is |0783F8| BRL HandleRecoilAndTimer.
+; The source line is |078507| BRL HandleRecoilAndTimer.
+; The source line is |0786C9| BPL HandleRecoilAndTimer.
+; The source line is |0786CD| BPL HandleRecoilAndTimer.
+; The source line is |078704| BNE HandleRecoilAndTimer.
+; The source line is |07A864| JSR HandleRecoilAndTimer.
 HandleRecoilAndTimer:
 |07870B| STZ.b $68
 |07870D| STZ.b $69
@@ -1626,6 +1722,9 @@ HandleRecoilAndTimer:
 
 ;===================================================================================================
 
+; The source line is |0786ED| BRL CheckLayerForChange.
+; The source line is |078755| BRL CheckLayerForChange.preserve_layer.
+; The source line is |0787C1| BEQ CheckLayerForChange.
 CheckLayerForChange:
 |0787D5| LDA.b $EE
 |0787D7| CMP.b #$02
@@ -1660,12 +1759,14 @@ CheckLayerForChange:
 
 ;===================================================================================================
 
+; The source line is |078730| BRL HandleLinkRecoilVelocity_and_reset.
 HandleLinkRecoilVelocity_and_reset:
 |078803| STZ.b $2E
 |078805| STZ.b $46
 
 ;===================================================================================================
 
+; The source line is |07871A| BRL HandleLinkRecoilVelocity.
 HandleLinkRecoilVelocity:
 |078807| LDA.b $5D
 |078809| CMP.b #$05 ; LINKSTATE 05
@@ -1947,6 +2048,10 @@ HandleChangeInZVelocity:
 
 ;===================================================================================================
 
+; The source line is |07892E| BPL ApplyZSpeedChange.
+; The source line is |078934| BPL ApplyZSpeedChange.
+; The source line is |078987| JSR ApplyZSpeedChange.
+; The source line is |078A13| JSR ApplyZSpeedChange.
 #ApplyZSpeedChange:
 |078940| LDA.b $29
 |078942| SEC
@@ -2100,6 +2205,9 @@ LinkState_HoppingSouthOW:
 
 ;===================================================================================================
 
+; The source line is |078B82| BRL LinkState_HandlingJump.
+; The source line is |078CE6| BRL LinkState_HandlingJump.
+; The source line is |078E64| BRL LinkState_HandlingJump.
 LinkState_HandlingJump:
 |0789FF| LDA.w $0362
 |078A02| STA.b $29
@@ -2270,6 +2378,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |078963| JSR FindTileToLandOnSouth.
+; The source line is |07CA37| JSR FindTileToLandOnSouth.
 FindTileToLandOnSouth:
 |078ACB| LDA.b $21
 |078ACD| STA.b $33
@@ -2430,6 +2540,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07CA31| JSR FindVerticalHopTile.
 FindVerticalHopTile:
 |078B95| LDA.b $21
 |078B97| STA.b $33
@@ -2563,6 +2674,9 @@ FindVerticalHopTile:
 
 ;===================================================================================================
 
+; The source line is |0786DF| JSR SetToDeepWater.
+; The source line is |0787C7| JSR SetToDeepWater.
+; The source line is |078A4D| JSR SetToDeepWater.
 #SetToDeepWater:
 |078C3E| LDA.b #$01
 |078C40| STA.w $0345
@@ -2750,6 +2864,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07CA26| JSR FindHorizontalHopTile.
 FindHorizontalHopTile:
 |078D25| LDA.b $23
 |078D27| STA.b $33
@@ -3033,6 +3148,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |078E39| JSR FindLandingSpotDiagonallyDown.
+; The source line is |07C470| JSR FindLandingSpotDiagonallyDown.
 FindLandingSpotDiagonallyDown:
 |078E75| LDA.b $21
 |078E77| STA.b $33
@@ -3156,6 +3273,10 @@ FindLandingSpotDiagonallyDown:
 
 ;===================================================================================================
 
+; The source line is |078748| JSR SplashUponLanding.
+; The source line is |0789A7| JSR SplashUponLanding.
+; The source line is |078A73| JSR SplashUponLanding.
+; The source line is |078DD2| JSR SplashUponLanding.
 SplashUponLanding:
 |078F17| PHX
 |078F18| PHY
@@ -3218,6 +3339,9 @@ SplashUponLanding:
 
 ;===================================================================================================
 
+; The source line is |079081| LDA.w WalkDirectionFlags,X.
+; The source line is |079112| LDA.w WalkDirectionFlags,X.
+; The source line is |07913C| LDA.w WalkDirectionFlags,X.
 WalkDirectionFlags:
 |078F5B| db $08
 |078F5C| db $04
@@ -3226,11 +3350,14 @@ WalkDirectionFlags:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079013| AND.w LinkDashSFXMasks,X.
 LinkDashSFXMasks:
 |078F5F| db $07, $0F, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07902A| CMP.w FollowerReactionToDashing,X.
+; The source line is |07B2AA| CMP.w FollowerReactionToDashing,X.
 FollowerReactionToDashing:
 |078F62| db $FF ; 0x00 - No follower
 |078F63| db $00 ; 0x01 - Zelda
@@ -3250,6 +3377,7 @@ FollowerReactionToDashing:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07902F| LDA.w FollowerDashReplacement,X.
 FollowerDashReplacement:
 |078F71| db $FF ; 0x00 - No follower
 |078F72| db $00 ; 0x01 - Zelda
@@ -3678,6 +3806,37 @@ LinkState_ExitingDash:
 
 ;===================================================================================================
 
+; The source line is |078316| JSR CancelDash.
+; The source line is |0791B3| JSR CancelDash.
+; The source line is |0792FC| JSR CancelDash.
+; The source line is |079320| JSR CancelDash.
+; The source line is |079379| JSR CancelDash.
+; The source line is |079455| JSR CancelDash.
+; The source line is |079A12| JSR CancelDash.
+; The source line is |07BBDD| JSR CancelDash.
+; The source line is |07BC01| JSR CancelDash.
+; The source line is |07BC4C| JSR CancelDash.
+; The source line is |07BC9E| JSR CancelDash.
+; The source line is |07BD22| JSR CancelDash.
+; The source line is |07BEFF| JSR CancelDash.
+; The source line is |07BF6F| JSR CancelDash.
+; The source line is |07BFAF| JSR CancelDash.
+; The source line is |07BFF7| JSR CancelDash.
+; The source line is |07C02C| JSR CancelDash.
+; The source line is |07C07A| JSR CancelDash.
+; The source line is |07C143| JSR CancelDash.
+; The source line is |07C66A| JSR CancelDash.
+; The source line is |07C69A| JSR CancelDash.
+; The source line is |07C6E7| JSR CancelDash.
+; The source line is |07C75F| JSR CancelDash.
+; The source line is |07C933| JSR CancelDash.
+; The source line is |07C9B0| JSR CancelDash.
+; The source line is |07C9EF| JSR CancelDash.
+; The source line is |07CA68| JSR CancelDash.
+; The source line is |07CAAF| JSR CancelDash.
+; The source line is |07CAE7| JSR CancelDash.
+; The source line is |07CB5D| JSR CancelDash.
+; The source line is |07D231| BRL CancelDash.
 CancelDash:
 |07918F| LDA.w $0372
 |079192| BEQ .exit
@@ -3710,6 +3869,28 @@ CancelDash:
 
 ;===================================================================================================
 
+; The source line is |058237| JSL CancelDash_long.
+; The source line is |05857C| JSL CancelDash_long.
+; The source line is |05999C| JSL CancelDash_long.
+; The source line is |05DF2C| JSL CancelDash_long.
+; The source line is |05E239| JSL CancelDash_long.
+; The source line is |05E417| JSL CancelDash_long.
+; The source line is |05E90A| JSL CancelDash_long.
+; The source line is |05EFE5| JSL CancelDash_long.
+; The source line is |05F098| JSL CancelDash_long.
+; The source line is |05F659| JSL CancelDash_long.
+; The source line is |05FD3B| JSL CancelDash_long.
+; The source line is |06BDEF| JSL CancelDash_long.
+; The source line is |08E87D| JSL CancelDash_long.
+; The source line is |0DC52F| JSL CancelDash_long.
+; The source line is |0DC77D| JSL CancelDash_long.
+; The source line is |1DC516| JSL CancelDash_long.
+; The source line is |1DD79B| JSL CancelDash_long.
+; The source line is |1DF977| JSL CancelDash_long.
+; The source line is |1EA995| JSL CancelDash_long.
+; The source line is |1EF503| JSL CancelDash_long.
+; The source line is |1EF725| JSL CancelDash_long.
+; The source line is |1EFCC1| JSL CancelDash_long.
 CancelDash_long:
 |0791B3| JSR CancelDash
 
@@ -3717,6 +3898,7 @@ CancelDash_long:
 
 ;===================================================================================================
 
+; The source line is |07921E| LDA.w RepelBonkSpeedY,X.
 RepelBonkSpeedY:
 |0791B7| db $18, $E8, $00, $00
 
@@ -3734,6 +3916,7 @@ TileReboundAFlaggingX:
 
 ;===================================================================================================
 
+; The source line is |07925E| LDA.w IceRepelAccelY,X.
 IceRepelAccelY:
 |0791C7| dw $0180, $0180, $0000, $0000
 |0791CF| dw $0100, $0100, $0000, $0000
@@ -3745,11 +3928,20 @@ IceRepelAccelX:
 
 ;===================================================================================================
 
+; The source line is |079238| LDA.w RepelDirectionMasks,X.
+; The source line is |0792B3| LDA.w RepelDirectionMasks,Y.
 RepelDirectionMasks:
 |0791E7| db $08, $04, $02, $01
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079294| JSR RepelDash.
+; The source line is |07BDCE| JSR RepelDash.
+; The source line is |07BE24| JSR RepelDash.
+; The source line is |07BE49| JSR RepelDash.
+; The source line is |07C808| JSR RepelDash.
+; The source line is |07C85E| JSR RepelDash.
+; The source line is |07C883| JSR RepelDash.
 RepelDash:
 |0791EB| LDA.w $0372
 |0791EE| BEQ .not_even_dashing
@@ -3785,6 +3977,12 @@ RepelDash:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079211| BEQ LinkApplyTileRebound.
+; The source line is |079215| BEQ LinkApplyTileRebound.
+; The source line is |07BD28| BRL LinkApplyTileRebound.
+; The source line is |07C149| BRL LinkApplyTileRebound.
+; The source line is |07C765| BRL LinkApplyTileRebound.
+; The source line is |07CB60| BRL LinkApplyTileRebound.
 #LinkApplyTileRebound:
 |07921C| LDX.b $66
 
@@ -3873,6 +4071,22 @@ RepelDash:
 
 ;===================================================================================================
 
+; The source line is |01CFE5| JSL RepelDash_long.
+; The source line is |05957E| JSL RepelDash_long.
+; The source line is |05A12E| JSL RepelDash_long.
+; The source line is |05B7A7| JSL RepelDash_long.
+; The source line is |05D74D| JSL RepelDash_long.
+; The source line is |05D9A3| JSL RepelDash_long.
+; The source line is |05DBB2| JSL RepelDash_long.
+; The source line is |05F32A| JSL RepelDash_long.
+; The source line is |05FD6A| JSL RepelDash_long.
+; The source line is |0694DD| JSL RepelDash_long.
+; The source line is |06B904| JSL RepelDash_long.
+; The source line is |06BCAF| JSL RepelDash_long.
+; The source line is |06C13A| JSL RepelDash_long.
+; The source line is |1AFC49| JSL RepelDash_long.
+; The source line is |1D815E| JSL RepelDash_long.
+; The source line is |1E947C| JSL RepelDash_long.
 RepelDash_long:
 |07928B| PHB
 |07928C| PHK
@@ -3894,6 +4108,8 @@ RepelDash_long:
 
 ;===================================================================================================
 
+; The source line is |07881F| JSR FlagWalkDirections.
+; The source line is |07B4BD| JSR FlagWalkDirections.
 FlagWalkDirections:
 |07929A| STZ.b $67
 
@@ -3930,6 +4146,7 @@ FlagWalkDirections:
 
 ;===================================================================================================
 
+; The source line is |079405| LDA.w PitFallAnimationFlags,X.
 PitFallAnimationFlags:
 |0792B9| db $0A, $09, $06, $05, $08, $04, $02, $01
 
@@ -4054,6 +4271,7 @@ LinkState_Pits:
 
 ;===================================================================================================
 
+; The source line is |079314| BNE HandleLinkFallingInPit.
 HandleLinkFallingInPit:
 |079355| JSR TileDetect_BigArea
 
@@ -4217,11 +4435,15 @@ HandleLinkFallingInPit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079388| BRL EXIT_079420.
+; The source line is |079438| BPL EXIT_079420.
+; The source line is |079453| BNE EXIT_079420.
 #EXIT_079420:
 |079420| RTS
 
 ;===================================================================================================
 
+; The source line is |0793C9| BRA DetermineConsequencesOfFalling.
 DetermineConsequencesOfFalling:
 |079421| STZ.b $50
 |079423| STZ.b $46
@@ -4379,6 +4601,8 @@ DetermineConsequencesOfFalling:
 
 ;===================================================================================================
 
+; The source line is |0794CE| BNE HandleLayerOfDestination.
+; The source line is |07D135| JSR HandleLayerOfDestination.
 HandleLayerOfDestination:
 |0794E8| LDX.w $063C
 
@@ -4392,6 +4616,7 @@ HandleLayerOfDestination:
 
 ;===================================================================================================
 
+; The source line is |0794A5| BEQ UnderworldPitDoDamage.
 UnderworldPitDoDamage:
 |0794F9| SEP #$30
 
@@ -4420,6 +4645,8 @@ UNREACHABLE_079515:
 
 ;===================================================================================================
 
+; The source line is |028DE2| JSL HandleUnderworldLandingFromPit.
+; The source line is |029B17| JSL HandleUnderworldLandingFromPit.
 HandleUnderworldLandingFromPit:
 |079517| PHB
 |079518| PHK
@@ -4628,11 +4855,19 @@ HandleUnderworldLandingFromPit:
 
 ;===================================================================================================
 
+; The source line is |0796AA| LDA.w SwimAnimationStep,X.
+; The source line is |0DA327| LDA.l SwimAnimationStep,X.
 SwimAnimationStep:
 |07962C| db $02, $00, $01, $00
 
 ;===================================================================================================
 
+; The source line is |079815| LDA.w MaxSwimAcceleration.
+; The source line is |0798E2| LDA.w MaxSwimAcceleration.
+; The source line is |079926| CMP.w MaxSwimAcceleration.
+; The source line is |079938| CMP.w MaxSwimAcceleration.
+; The source line is |079948| LDA.w MaxSwimAcceleration.
+; The source line is |07E461| LDA.w MaxSwimAcceleration.
 MaxSwimAcceleration:
 |079630| dw $00F0
 
@@ -4791,6 +5026,12 @@ LinkState_Swimming:
 
 ;===================================================================================================
 
+; The source line is |078266| BRL HandleAcceleratedMovement.
+; The source line is |07841B| BRL HandleAcceleratedMovement.
+; The source line is |0796C1| BEQ HandleAcceleratedMovement.
+; The source line is |0796CF| BEQ HandleAcceleratedMovement.
+; The source line is |0796E9| BPL HandleAcceleratedMovement.
+; The source line is |0796F8| BNE HandleAcceleratedMovement.
 HandleAcceleratedMovement:
 |079705| LDA.b $49
 |079707| AND.b #$0F
@@ -4874,6 +5115,7 @@ HandleAcceleratedMovement:
 
 ;===================================================================================================
 
+; The source line is |079715| JSR FlagIceAcceleration.
 FlagIceAcceleration:
 |079775| REP #$20
 
@@ -4905,6 +5147,7 @@ FlagIceAcceleration:
 
 ;===================================================================================================
 
+; The source line is |079757| JSR SetIceMaxAccel.
 SetIceMaxAccel:
 |079796| REP #$20
 
@@ -4942,6 +5185,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07975A| JSR SetMomentum.
 SetMomentum:
 |0797B7| SEP #$20
 
@@ -5034,6 +5278,28 @@ SetMomentum:
 
 ;===================================================================================================
 
+; The source line is |02E839| JSL HaltAcceleration.
+; The source line is |078158| JSL HaltAcceleration.
+; The source line is |0783DB| JSL HaltAcceleration.
+; The source line is |078B1B| JSL HaltAcceleration.
+; The source line is |078C49| JSL HaltAcceleration.
+; The source line is |078EDA| JSL HaltAcceleration.
+; The source line is |0791FA| JSL HaltAcceleration.
+; The source line is |0795F4| JSL HaltAcceleration.
+; The source line is |079737| JSL HaltAcceleration.
+; The source line is |07983E| JSL HaltAcceleration.
+; The source line is |07AA05| JSL HaltAcceleration.
+; The source line is |07ACD1| JSL HaltAcceleration.
+; The source line is |07BC23| JSL HaltAcceleration.
+; The source line is |07BF11| JSL HaltAcceleration.
+; The source line is |07C39C| JSL HaltAcceleration.
+; The source line is |07C6BC| JSL HaltAcceleration.
+; The source line is |07C943| JSL HaltAcceleration.
+; The source line is |07D27F| JSL HaltAcceleration.
+; The source line is |07D296| JSL HaltAcceleration.
+; The source line is |07F157| JSL HaltAcceleration.
+; The source line is |07F196| JSL HaltAcceleration.
+; The source line is |1EA9C5| JSL HaltAcceleration.
 HaltAcceleration:
 |07982A| PHB
 |07982B| PHK
@@ -5051,6 +5317,7 @@ HaltAcceleration:
 
 ;===================================================================================================
 
+; The source line is |029534| JSL ResetStateAfterDamagingPit.
 ResetStateAfterDamagingPit:
 |07983B| PHB
 |07983C| PHK
@@ -5122,6 +5389,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0796E3| JSR HandleSwimAccels.
 HandleSwimAccels:
 |079898| REP #$30
 
@@ -5193,6 +5461,7 @@ HandleSwimAccels:
 
 ;===================================================================================================
 
+; The source line is |07975D| JSR SetMaxAccel.
 SetMaxAccel:
 |0798F3| REP #$30
 
@@ -5316,6 +5585,34 @@ LinkState_ShowingOffItem:
 
 ;===================================================================================================
 
+; The source line is |0589B4| JSL GrantItemReceipt.
+; The source line is |05DF49| JSL GrantItemReceipt.
+; The source line is |05E45B| JSL GrantItemReceipt.
+; The source line is |05EB1D| JSL GrantItemReceipt.
+; The source line is |05EE91| JSL GrantItemReceipt.
+; The source line is |05EFCE| JSL GrantItemReceipt.
+; The source line is |05EFEE| JSL GrantItemReceipt.
+; The source line is |05F0A1| JSL GrantItemReceipt.
+; The source line is |05F200| JSL GrantItemReceipt.
+; The source line is |05F662| JSL GrantItemReceipt.
+; The source line is |05F6ED| JSL GrantItemReceipt.
+; The source line is |05F78A| JSL GrantItemReceipt.
+; The source line is |05F82F| JSL GrantItemReceipt.
+; The source line is |05FD44| JSL GrantItemReceipt.
+; The source line is |06B0C9| JSL GrantItemReceipt.
+; The source line is |06B561| JSL GrantItemReceipt.
+; The source line is |06B9D4| JSL GrantItemReceipt.
+; The source line is |06BD6C| JSL GrantItemReceipt.
+; The source line is |06BE81| JSL GrantItemReceipt.
+; The source line is |06C9C0| JSL GrantItemReceipt.
+; The source line is |06D186| JSL GrantItemReceipt.
+; The source line is |07B59F| JSL GrantItemReceipt.
+; The source line is |08C472| JSL GrantItemReceipt.
+; The source line is |08CB6A| JSL GrantItemReceipt.
+; The source line is |08D01B| JSL GrantItemReceipt.
+; The source line is |1DDF71| JSL GrantItemReceipt.
+; The source line is |1EE9FE| JSL GrantItemReceipt.
+; The source line is |1EF35E| JSL GrantItemReceipt.
 GrantItemReceipt:
 |07999D| PHB
 |07999E| PHK
@@ -5431,6 +5728,7 @@ UNREACHABLE_079A19:
 
 ;===================================================================================================
 
+; The source line is |028284| JSL TuckLinkIntoBed.
 TuckLinkIntoBed:
 |079A1C| PHB
 |079A1D| PHK
@@ -5572,6 +5870,7 @@ JumpingOutOfBed:
 
 ;===================================================================================================
 
+; The source line is |0781C9| JSR HandleSwordCooldown.
 HandleSwordCooldown:
 |079AB2| DEC.w $02E3
 |079AB5| BPL EXIT_079AD5
@@ -5597,6 +5896,11 @@ HandleSwordCooldown:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079AB5| BPL EXIT_079AD5.
+; The source line is |079AC0| BNE EXIT_079AD5.
+; The source line is |079ACB| BNE EXIT_079AD5.
+; The source line is |079AD0| BRA EXIT_079AD5.
+; The source line is |079B04| BCC EXIT_079AD5.
 #EXIT_079AD5:
 |079AD5| RTS
 
@@ -5634,6 +5938,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0781C0| JSR HandleYItem.
+; The source line is |078421| JSR HandleYItem.
 HandleYItem:
 |079AFE| LDA.b $3C
 |079B00| BEQ .sword_not_out
@@ -5743,6 +6049,7 @@ HandleYItem:
 
 ;===================================================================================================
 
+; The source line is |079C39| JMP.w (HandleDO_vectors,X).
 HandleDO_vectors:
 |079B82| dw EXIT_07AA8A
 |079B84| dw HandleDO_LiftCarryThrow
@@ -5768,6 +6075,8 @@ AbilityChecks:
 
 ;===================================================================================================
 
+; The source line is |0781B0| JSR HandleAPress.
+; The source line is |07850A| JSR HandleAPress.
 HandleAPress:
 |079B9A| STZ.w $02F4
 
@@ -5932,6 +6241,8 @@ UNREACHABLE_079C53:
 
 ;===================================================================================================
 
+; The source line is |079CEA| JSR HandleSwordSFXAndBeam.
+; The source line is |079D5B| BRL HandleSwordSFXAndBeam.
 HandleSwordSFXAndBeam:
 |079C56| LDA.b $67
 |079C58| AND.b #$F0
@@ -5998,11 +6309,17 @@ HandleSwordSFXAndBeam:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079CCD| BNE EXIT_079CAE.
+; The source line is |079CD5| BPL EXIT_079CAE.
+; The source line is |079CE4| BEQ EXIT_079CAE.
 #EXIT_079CAE:
 |079CAE| RTS
 
 ;===================================================================================================
 
+; The source line is |079D11| LDA.w SwordSwingTimers,X.
+; The source line is |079DAB| LDA.w SwordSwingTimers,X.
+; The source line is |079DEE| LDA.w SwordSwingTimers,X.
 SwordSwingTimers:
 |079CAF| db $01, $00, $00, $00, $00, $03, $00, $00
 |079CB7| db $01, $00, $03, $03, $03, $03, $04, $04
@@ -6010,6 +6327,7 @@ SwordSwingTimers:
 
 ;===================================================================================================
 
+; The source line is |079CA4| ORA.w SwordSwingSFX,X.
 SwordSwingSFX:
 |079CC1| db $01 ; SFX2.01
 |079CC2| db $02 ; SFX2.02
@@ -6024,6 +6342,7 @@ UNREACHABLE_079CC5:
 
 ;===================================================================================================
 
+; The source line is |079ACD| JSR CheckForSwordSwing.
 CheckForSwordSwing:
 |079CC9| LDA.b $3B
 |079CCB| AND.b #$10
@@ -6155,6 +6474,8 @@ CheckForSwordSwing:
 
 ;===================================================================================================
 
+; The source line is |079AD2| JSR HandleSwordControls.
+; The source line is |079D0E| BCS HandleSwordControls.
 HandleSwordControls:
 |079D62| BIT.b $F0
 |079D64| BMI .holding_b
@@ -6350,11 +6671,23 @@ HandleSwordControls:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079D8C| BRL EXIT_079E52.
+; The source line is |079E14| BEQ EXIT_079E52.
+; The source line is |079E1D| BEQ EXIT_079E52.
+; The source line is |079E21| BEQ EXIT_079E52.
+; The source line is |079E3A| BCS EXIT_079E52.
+; The source line is |079E42| BNE EXIT_079E52.
+; The source line is |079E4D| BRA EXIT_079E52.
+; The source line is |079E57| BEQ EXIT_079E52.
+; The source line is |079E5B| BEQ EXIT_079E52.
+; The source line is |079E6B| BEQ EXIT_079E52.
 #EXIT_079E52:
 |079E52| RTS
 
 ;===================================================================================================
 
+; The source line is |079D5E| JSR CalculateSwordHitbox.
+; The source line is |079E4F| JSR CalculateSwordHitbox.
 CalculateSwordHitbox:
 |079E53| LDA.l $7EF359
 |079E57| BEQ EXIT_079E52
@@ -6463,6 +6796,8 @@ CalculateSwordHitbox:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079EE5| BNE EXIT_079ED8.
+; The source line is |079EEA| BCC EXIT_079ED8.
 #EXIT_079ED8:
 |079ED8| RTS
 
@@ -6473,6 +6808,10 @@ CalculateSwordHitbox:
 
 ;===================================================================================================
 
+; The source line is |079F00| LDA.w RodAndCaneAnimationTimer.
+; The source line is |079F27| LDA.w RodAndCaneAnimationTimer,X.
+; The source line is |07AEDB| LDA.w RodAndCaneAnimationTimer.
+; The source line is |07AF02| LDA.w RodAndCaneAnimationTimer,X.
 RodAndCaneAnimationTimer:
 |079EDC| db $03, $03, $05
 
@@ -6554,6 +6893,9 @@ LinkItem_Rod:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079F1D| BPL EXIT_079F48.
+; The source line is |079F2E| BNE EXIT_079F48.
+; The source line is |079F7F| BRL EXIT_079F48.
 #EXIT_079F48:
 |079F48| RTS
 
@@ -6569,6 +6911,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079EFD| JSR CreateRodShot.
 CreateRodShot:
 |079F4D| LDA.w $0307
 |079F50| DEC A
@@ -6710,6 +7053,11 @@ LinkItem_Hammer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079FA5| BPL EXIT_079FF2.
+; The source line is |079FD7| BNE EXIT_079FF2.
+; The source line is |079FFC| BNE EXIT_079FF2.
+; The source line is |07A001| BCC EXIT_079FF2.
+; The source line is |07A026| BPL EXIT_079FF2.
 #EXIT_079FF2:
 |079FF2| RTS
 
@@ -6857,6 +7205,9 @@ LinkItem_Bow:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A037| BNE EXIT_07A0AA.
+; The source line is |07A0A4| BCC EXIT_07A0AA.
+; The source line is |07A0B1| BNE EXIT_07A0AA.
 #EXIT_07A0AA:
 |07A0AA| RTS
 
@@ -6936,6 +7287,9 @@ LinkItem_Boomerang:
 
 ;===================================================================================================
 
+; The source line is |079C08| JSR ResetBoomerangYStuff.
+; The source line is |07A0DC| BCS ResetBoomerangYStuff.
+; The source line is |07A0F1| BEQ ResetBoomerangYStuff.
 #ResetBoomerangYStuff:
 |07A10F| STZ.w $0301
 |07A112| STZ.w $0300
@@ -6983,6 +7337,11 @@ LinkItem_Bombs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A12A| BNE EXIT_07A14A.
+; The source line is |07A132| BEQ EXIT_07A14A.
+; The source line is |07A137| BCC EXIT_07A14A.
+; The source line is |07A14E| BCC EXIT_07A14A.
+; The source line is |07A160| BEQ EXIT_07A14A.
 #EXIT_07A14A:
 |07A14A| RTS
 
@@ -7026,6 +7385,7 @@ LinkItem_Bottle:
 
 ;===================================================================================================
 
+; The source line is |07A168| BEQ LinkItem_RedPotion.
 LinkItem_RedPotion:
 |07A17C| LDA.l $7EF36C
 |07A180| CMP.l $7EF36D
@@ -7033,6 +7393,7 @@ LinkItem_RedPotion:
 
 ;===================================================================================================
 
+; The source line is |07A164| BCC LinkItem_UselessBottle.
 #LinkItem_UselessBottle:
 |07A186| BRL LinkGoBeep
 
@@ -7062,6 +7423,7 @@ LinkItem_RedPotion:
 
 ;===================================================================================================
 
+; The source line is |07A16C| BEQ LinkItem_GreenPotion.
 LinkItem_GreenPotion:
 |07A1A9| LDA.l $7EF36E
 |07A1AD| CMP.b #$80
@@ -7093,6 +7455,7 @@ LinkItem_GreenPotion:
 
 ;===================================================================================================
 
+; The source line is |07A170| BEQ LinkItem_BluePotion.
 LinkItem_BluePotion:
 |07A1D5| LDA.l $7EF36C
 |07A1D9| CMP.l $7EF36D
@@ -7128,6 +7491,7 @@ LinkItem_BluePotion:
 
 ;===================================================================================================
 
+; The source line is |07A179| BRL LinkItem_FairyBottle.
 LinkItem_FairyBottle:
 |07A20B| STZ.w $0301
 
@@ -7146,6 +7510,7 @@ LinkItem_FairyBottle:
 
 ;===================================================================================================
 
+; The source line is |07A176| BRL LinkItem_BeeBottle.
 LinkItem_BeeBottle:
 |07A223| STZ.w $0301
 
@@ -7162,6 +7527,9 @@ LinkItem_BeeBottle:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A1D3| BRA EXIT_07A239.
+; The source line is |07A209| BRA EXIT_07A239.
+; The source line is |07A221| BRA EXIT_07A239.
 #EXIT_07A239:
 |07A239| RTS
 
@@ -7222,6 +7590,10 @@ LinkItem_Lamp:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A23F| BNE EXIT_07A278.
+; The source line is |07A244| BCC EXIT_07A278.
+; The source line is |07A274| BNE EXIT_07A278.
+; The source line is |07A289| BNE EXIT_07A278.
 #EXIT_07A278:
 |07A278| RTS
 
@@ -7333,6 +7705,12 @@ LinkItem_Powder:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A28E| BCC EXIT_07A302.
+; The source line is |07A2CC| BPL EXIT_07A302.
+; The source line is |07A2E9| BNE EXIT_07A302.
+; The source line is |07A307| BEQ EXIT_07A302.
+; The source line is |07A322| BNE EXIT_07A302.
+; The source line is |07A327| BCC EXIT_07A302.
 #EXIT_07A302:
 |07A302| RTS
 
@@ -7365,6 +7743,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079B25| BRL LinkItem_Shovel.
+; The source line is |07A30B| BEQ LinkItem_Shovel.
 LinkItem_Shovel:
 |07A31C| BIT.b $3A
 |07A31E| BVS .in_use
@@ -7505,11 +7885,19 @@ LinkItem_Shovel:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A3B3| BNE EXIT_07A3CA.
+; The source line is |07A3D5| BNE EXIT_07A3CA.
+; The source line is |07A3E0| BCC EXIT_07A3CA.
+; The source line is |07A3EE| BNE EXIT_07A3CA.
+; The source line is |07A3F4| BNE EXIT_07A3CA.
+; The source line is |07A3FA| BEQ EXIT_07A3CA.
+; The source line is |07A403| BEQ EXIT_07A3CA.
 #EXIT_07A3CA:
 |07A3CA| RTS
 
 ;===================================================================================================
 
+; The source line is |07A30D| BRL LinkItem_Flute.
 LinkItem_Flute:
 |07A3CB| BIT.b $3A
 |07A3CD| BVC .can_use
@@ -7611,11 +7999,14 @@ LinkItem_Flute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A441| BRA EXIT_07A44E.
+; The source line is |07A467| BNE EXIT_07A44E.
 #EXIT_07A44E:
 |07A44E| RTS
 
 ;===================================================================================================
 
+; The source line is |029E2A| JSL CallForDuckIndoors.
 CallForDuckIndoors:
 |07A44F| PHB
 |07A450| PHK
@@ -8206,6 +8597,7 @@ LinkState_UsingQuake:
 
 ;===================================================================================================
 
+; The source line is |079D71| BRL ActivateSpinAttack.
 ActivateSpinAttack:
 |07A76A| LDY.b #$00
 |07A76C| TYX
@@ -8215,6 +8607,7 @@ ActivateSpinAttack:
 
 ;===================================================================================================
 
+; The source line is |07A7A3| JSR AnimateVictorySpin.
 AnimateVictorySpin:
 |07A773| LDA.b #$03 ; LINKSTATE 03
 |07A775| STA.b $5D
@@ -8253,6 +8646,7 @@ UNREACHABLE_07A79F:
 
 ;===================================================================================================
 
+; The source line is |029B99| JSL AnimateVictorySpin_long.
 AnimateVictorySpin_long:
 |07A7A0| PHB
 |07A7A1| PHK
@@ -8266,6 +8660,14 @@ AnimateVictorySpin_long:
 
 ;===================================================================================================
 
+; The source line is |07A77B| LDA.w SpinAttack.data_offset,X.
+; The source line is |07A782| LDA.w SpinAttack.anim_timer_a.
+; The source line is |07A787| LDA.w SpinAttack.anim_step,X.
+; The source line is |07A8C8| LDA.w SpinAttack.anim_step,X.
+; The source line is |07A8D1| LDY.w SpinAttack.anim_timer_b,X.
+; The source line is |07A8EE| LDA.w SpinAttack.data_offset,X.
+; The source line is |07A8F5| LDA.w SpinAttack.anim_timer_a.
+; The source line is |07A8FA| LDA.w SpinAttack.anim_step,X.
 SpinAttack:
 
 .anim_step
@@ -8486,6 +8888,9 @@ LinkState_SpinAttack:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A87E| BPL EXIT_07A8DB.
+; The source line is |07A8BE| BRA EXIT_07A8DB.
+; The source line is |07A911| BCC EXIT_07A8DB.
 #EXIT_07A8DB:
 |07A8DB| RTS
 
@@ -8571,6 +8976,15 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; The source line is |07A186| BRL LinkGoBeep.
+; The source line is |07A1B1| BRL LinkGoBeep.
+; The source line is |07A1E7| BRL LinkGoBeep.
+; The source line is |07A214| BRL LinkGoBeep.
+; The source line is |07A22C| BRL LinkGoBeep.
+; The source line is |07A4B6| BRL LinkGoBeep.
+; The source line is |07A58B| BRL LinkGoBeep.
+; The source line is |07A66D| BRL LinkGoBeep.
+; The source line is |07A934| BNE LinkGoBeep.
 #LinkGoBeep:
 |07A945| LDA.b #$3C ; SFX2.3C
 |07A947| JSR PlayLinkSFX2Panned
@@ -8579,6 +8993,10 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; The source line is |07A939| BNE AttemptMirrorWarp.
+; The source line is |07A93D| BNE AttemptMirrorWarp.
+; The source line is |07A943| BNE AttemptMirrorWarp.
+; The source line is |07D13F| JSR AttemptMirrorWarp.
 #AttemptMirrorWarp:
 |07A94C| LDA.b $1B
 |07A94E| BEQ .overworld
@@ -8624,6 +9042,7 @@ LinkItem_Mirror:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A9D3| BRA SetGameModeLikeMirror.
 #SetGameModeLikeMirror:
 |07A985| STA.b $11
 
@@ -8850,11 +9269,13 @@ PerformDesertPrayer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079B82| dw EXIT_07AA8A.
 #EXIT_07AA8A:
 |07AA8A| RTS
 
 ;===================================================================================================
 
+; The source line is |00DB92| JSL HandleFollowersAfterMirroring.
 HandleFollowersAfterMirroring:
 |07AA8B| PHB
 |07AA8C| PHK
@@ -9016,11 +9437,20 @@ LinkItem_Hookshot:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AB12| BNE EXIT_07AB54.
+; The source line is |07AB16| BNE EXIT_07AB54.
+; The source line is |07AB1C| BNE EXIT_07AB54.
+; The source line is |07AB21| BCC EXIT_07AB54.
+; The source line is |07AB7C| BPL EXIT_07AB54.
 #EXIT_07AB54:
 |07AB54| RTS
 
 ;===================================================================================================
 
+; The source line is |07ABEB| LDA.w Hookdrag.offset_y,Y.
+; The source line is |07ABF8| LDA.w Hookdrag.offset_x,Y.
+; The source line is |07AC07| LDA.w Hookdrag.speed_y,Y.
+; The source line is |07AC0E| LDA.w Hookdrag.speed_x,Y.
 Hookdrag:
 
 .offset_y
@@ -9245,6 +9675,8 @@ LinkState_Hookshotting:
 
 ;===================================================================================================
 
+; The source line is |07ABCF| BRL DeleteHookshot.
+; The source line is |07AC55| BEQ DeleteHookshot.
 DeleteHookshot:
 |07AC5A| LDX.w $039D
 
@@ -9406,6 +9838,8 @@ DeleteHookshot:
 
 ;===================================================================================================
 
+; The source line is |07AC57| BRL DragLinkWithHookshot.
+; The source line is |07AD22| BRL DragLinkWithHookshot.go_backwards.
 DragLinkWithHookshot:
 |07AD32| JSL FinalizeMovement
 
@@ -9491,6 +9925,9 @@ DragLinkWithHookshot:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AD2F| BRL EXIT_07ADA6.
+; The source line is |07ADC1| BNE EXIT_07ADA6.
+; The source line is |07ADC6| BCC EXIT_07ADA6.
 #EXIT_07ADA6:
 |07ADA6| RTS
 
@@ -9600,6 +10037,10 @@ LinkItem_Cape:
 
 ;===================================================================================================
 
+; The source line is |079B53| JSR ForciblyUnequipCape.
+; The source line is |07AB06| JSR ForciblyUnequipCape.
+; The source line is |07AE20| BEQ ForciblyUnequipCape.
+; The source line is |07AEA5| JSR ForciblyUnequipCape.
 #ForciblyUnequipCape:
 |07AE30| LDY.b #$04
 |07AE32| LDA.b #$23 ; ANCILLA 23
@@ -9610,6 +10051,22 @@ LinkItem_Cape:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07816D| JSR ForciblyUnequipCape_quietly.
+; The source line is |078779| JSR ForciblyUnequipCape_quietly.
+; The source line is |078F51| JSR ForciblyUnequipCape_quietly.
+; The source line is |078FD5| JSR ForciblyUnequipCape_quietly.
+; The source line is |079433| JSR ForciblyUnequipCape_quietly.
+; The source line is |079608| JSR ForciblyUnequipCape_quietly.
+; The source line is |07A833| JSR ForciblyUnequipCape_quietly.
+; The source line is |07AA0D| JSR ForciblyUnequipCape_quietly.
+; The source line is |07AAFA| JSR ForciblyUnequipCape_quietly.
+; The source line is |07ACE1| JSR ForciblyUnequipCape_quietly.
+; The source line is |07BD25| JSR ForciblyUnequipCape_quietly.
+; The source line is |07BF1C| JSR ForciblyUnequipCape_quietly.
+; The source line is |07C146| JSR ForciblyUnequipCape_quietly.
+; The source line is |07C762| JSR ForciblyUnequipCape_quietly.
+; The source line is |07C953| JSR ForciblyUnequipCape_quietly.
+; The source line is |07F172| JSR ForciblyUnequipCape_quietly.
 #ForciblyUnequipCape_quietly:
 |07AE3D| LDA.b #$20
 |07AE3F| STA.w $02E2
@@ -9623,6 +10080,7 @@ LinkItem_Cape:
 
 ;===================================================================================================
 
+; The source line is |07ADD2| BEQ CannotEquipCape.
 CannotEquipCape:
 |07AE4B| BRL DisplayNoMagicMessage
 
@@ -9658,6 +10116,14 @@ HaltLinkWhenUsingItems:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AE6C| BEQ EXIT_07AE70.
+; The source line is |07AE76| BEQ EXIT_07AE70.
+; The source line is |07AE7A| BEQ EXIT_07AE70.
+; The source line is |07AE81| BNE EXIT_07AE70.
+; The source line is |07AEB0| BNE EXIT_07AE70.
+; The source line is |07AEB4| BNE EXIT_07AE70.
+; The source line is |07AEB9| BCC EXIT_07AE70.
+; The source line is |07AECC| BCC EXIT_07AE70.
 #EXIT_07AE70:
 |07AE70| RTS
 
@@ -9671,6 +10137,7 @@ HandleCapePassive_LiftCheck:
 
 ;===================================================================================================
 
+; The source line is |0780FF| JSR HandleCapePassive.
 HandleCapePassive:
 |07AE78| LDA.b $55
 |07AE7A| BEQ EXIT_07AE70
@@ -9801,11 +10268,18 @@ LinkItem_CaneOfSomaria:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AEF8| BPL EXIT_07AF23.
+; The source line is |07AF09| BNE EXIT_07AF23.
+; The source line is |07AF2A| BCS EXIT_07AF23.
+; The source line is |07AF32| BNE EXIT_07AF23.
+; The source line is |07AF37| BCC EXIT_07AF23.
 #EXIT_07AF23:
 |07AF23| RTS
 
 ;===================================================================================================
 
+; The source line is |07AF4A| LDA.w ByrnaAnimationTimers.
+; The source line is |07AF74| LDA.w ByrnaAnimationTimers,X.
 ByrnaAnimationTimers:
 |07AF24| db 19
 |07AF25| db  7
@@ -9904,11 +10378,17 @@ LinkItem_CaneOfByrna:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AF6B| BPL EXIT_07AF9D.
+; The source line is |07AF86| BNE EXIT_07AF9D.
+; The source line is |07AFE7| BNE EXIT_07AF9D.
+; The source line is |07AFEC| BCC EXIT_07AF9D.
 #EXIT_07AF9D:
 |07AF9D| RTS
 
 ;===================================================================================================
 
+; The source line is |07AF27| JSR SearchForByrnaSpark.
+; The source line is |07D208| JSR SearchForByrnaSpark.
 SearchForByrnaSpark:
 |07AF9E| LDA.w $037A
 |07AFA1| AND.b #$08
@@ -10054,6 +10534,25 @@ LinkItem_Net:
 
 ;===================================================================================================
 
+; The source line is |079EE7| JSR TestYButton.
+; The source line is |079FFE| JSR TestYButton.
+; The source line is |07A0B3| JSR TestYButton.
+; The source line is |07A134| JSR TestYButton.
+; The source line is |07A14B| JSR TestYButton.
+; The source line is |07A241| JSR TestYButton.
+; The source line is |07A28B| JSR TestYButton.
+; The source line is |07A324| JSR TestYButton.
+; The source line is |07A3DD| JSR TestYButton.
+; The source line is |07A469| JSR TestYButton.
+; The source line is |07A484| JSR TestYButton.
+; The source line is |07A559| JSR TestYButton.
+; The source line is |07A63B| JSR TestYButton.
+; The source line is |07A90E| JSR TestYButton.
+; The source line is |07AB1E| JSR TestYButton.
+; The source line is |07ADC3| JSR TestYButton.
+; The source line is |07AEB6| JSR TestYButton.
+; The source line is |07AF34| JSR TestYButton.
+; The source line is |07AFE9| JSR TestYButton.
 TestYButton:
 |07B05C| BIT.b $3A
 |07B05E| BVS .fail
@@ -10063,6 +10562,7 @@ TestYButton:
 
 ;===================================================================================================
 
+; The source line is |079F7A| JSR TestYButton_unfiltered.
 #TestYButton_unfiltered:
 |07B064| LDA.b $F4
 |07B066| AND.b #$40
@@ -10081,6 +10581,10 @@ TestYButton:
 
 ;===================================================================================================
 
+; The source line is |07B096| LDA.w ItemMagicCost.offset,X.
+; The source line is |07B09F| LDA.w ItemMagicCost.cost,X.
+; The source line is |07B0D5| LDA.w ItemMagicCost.offset,X.
+; The source line is |07B0DE| LDA.w ItemMagicCost.cost,X.
 ItemMagicCost:
 
 .cost
@@ -10107,6 +10611,14 @@ ItemMagicCost:
 
 ;===================================================================================================
 
+; The source line is |079EEE| JSR CheckMagicCost.
+; The source line is |07A24E| JSR CheckMagicCost.
+; The source line is |07A2A1| JSR CheckMagicCost.
+; The source line is |07A4C6| JSR CheckMagicCost.
+; The source line is |07A59B| JSR CheckMagicCost.
+; The source line is |07A67D| JSR CheckMagicCost.
+; The source line is |07AEC9| JSR CheckMagicCost.
+; The source line is |07AF3B| JSR CheckMagicCost.
 CheckMagicCost:
 |07B094| STX.b $02
 
@@ -10142,6 +10654,7 @@ CheckMagicCost:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AE4B| BRL DisplayNoMagicMessage.
 #DisplayNoMagicMessage:
 |07B0BD| LDA.b #$3C ; SFX2.3C
 |07B0BF| JSR PlayLinkSFX2Panned
@@ -10162,6 +10675,9 @@ CheckMagicCost:
 
 ;===================================================================================================
 
+; The source line is |0880C5| JSL RefundMagic.
+; The source line is |08E16D| JSL RefundMagic.
+; The source line is |099859| JSL RefundMagic.
 RefundMagic:
 |07B0D2| PHB
 |07B0D3| PHK
@@ -10186,6 +10702,8 @@ RefundMagic:
 
 ;===================================================================================================
 
+; The source line is |02993C| JSL ResetBasicActions.
+; The source line is |02B33E| JSL ResetBasicActions.
 ResetBasicActions:
 |07B0F0| STZ.w $030A
 
@@ -10316,6 +10834,8 @@ PerformThrow:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07B1B6| BEQ EXIT_07B181.
+; The source line is |07B1EB| BNE EXIT_07B181.
 #EXIT_07B181:
 |07B181| RTS
 
@@ -10489,6 +11009,13 @@ HandleDO_LiftCarryThrow:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07B148| BRL EXIT_07B269.
+; The source line is |07B224| BNE EXIT_07B269.
+; The source line is |07B24D| BRA EXIT_07B269.
+; The source line is |07B25E| BNE EXIT_07B269.
+; The source line is |07B26D| BNE EXIT_07B269.
+; The source line is |07B275| BNE EXIT_07B269.
+; The source line is |07B27A| BMI EXIT_07B269.
 #EXIT_07B269:
 |07B269| RTS
 
@@ -10568,6 +11095,9 @@ PerformDash:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079B86| dw EXIT_07B2D6.
+; The source line is |07B2AD| BNE EXIT_07B2D6.
+; The source line is |07B2E1| BCS EXIT_07B2D6.
 #EXIT_07B2D6:
 |07B2D6| RTS
 
@@ -10600,6 +11130,8 @@ PerformGrab:
 
 ;===================================================================================================
 
+; The source line is |07B31B| AND.w LinkPull_Directions,X.
+; The source line is |07B380| AND.w LinkPull_Directions,X.
 LinkPull_Directions:
 |07B2F9| db $04
 |07B2FA| db $08
@@ -10608,6 +11140,15 @@ LinkPull_Directions:
 
 ;===================================================================================================
 
+; The source line is |07B2EF| LDA.w LinkStrain.timer.
+; The source line is |07B336| LDA.w LinkStrain.char,X.
+; The source line is |07B33C| LDA.w LinkStrain.timer,X.
+; The source line is |07B368| LDA.w LinkStrain.timer.
+; The source line is |07B3A5| LDA.w LinkStrain.char,X.
+; The source line is |07B3AB| LDA.w LinkStrain.timer,X.
+; The source line is |07B3E2| LDA.w LinkStrain.timer.
+; The source line is |07B446| LDA.w LinkStrain.char,X.
+; The source line is |07B44C| LDA.w LinkStrain.timer,X.
 LinkStrain:
 .timer
 |07B2FD| db   0,   5,   5,  12,   5,   5,  12
@@ -10816,6 +11357,8 @@ PerformRupeePull:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079B90| dw EXIT_07B3F5.
+; The source line is |07B3D0| BNE EXIT_07B3F5.
 #EXIT_07B3F5:
 |07B3F5| RTS
 
@@ -11064,6 +11607,7 @@ PerformRead:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079B8A| dw EXIT_07B510.
 #EXIT_07B510:
 |07B510| RTS
 
@@ -11211,6 +11755,11 @@ PerformOpenChest:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079B8C| dw EXIT_07B5A8.
+; The source line is |07B55F| BNE EXIT_07B5A8.
+; The source line is |07B564| BNE EXIT_07B5A8.
+; The source line is |07B568| BNE EXIT_07B5A8.
+; The source line is |07B5A3| BRA EXIT_07B5A8.
 #EXIT_07B5A8:
 |07B5A8| RTS
 
@@ -11242,6 +11791,7 @@ TestAButton:
 
 ;===================================================================================================
 
+; The source line is |0781AB| JSR HandleTossing.
 HandleTossing:
 |07B5BF| LDA.b $3B
 |07B5C1| AND.b #$80
@@ -11344,6 +11894,8 @@ UNREACHABLE_07B5F2:
 
 ;===================================================================================================
 
+; The source line is |07B6E5| LDA.w StoppedFlags,Y.
+; The source line is |07B77C| LDA.w StoppedFlags,Y.
 StoppedFlags:
 |07B634| db $07
 |07B635| db $0B
@@ -11352,6 +11904,12 @@ StoppedFlags:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0782B5| JSR HandleLinkDiagonalCollision.
+; The source line is |078466| JSR HandleLinkDiagonalCollision.
+; The source line is |078828| JSR HandleLinkDiagonalCollision.
+; The source line is |079143| JSR HandleLinkDiagonalCollision.
+; The source line is |079412| JSR HandleLinkDiagonalCollision.
+; The source line is |079760| JSR HandleLinkDiagonalCollision.
 HandleLinkDiagonalCollision:
 |07B638| JSR CheckIfRoomNeedsDoubleLayerCheck
 |07B63B| BCC .no_layer_change
@@ -11366,6 +11924,7 @@ HandleLinkDiagonalCollision:
 
 ;===================================================================================================
 
+; The source line is |07B63D| JSR FlagObstructions.
 FlagObstructions:
 |07B649| LDA.b #$0F
 |07B64B| STA.b $42
@@ -11381,6 +11940,7 @@ FlagObstructions:
 
 ;===================================================================================================
 
+; The source line is |07B655| BNE FlagObstructions_vertical_component.
 FlagObstructions_vertical_component:
 |07B65A| INC.b $6A
 
@@ -11487,6 +12047,8 @@ FlagObstructions_vertical_component:
 
 ;===================================================================================================
 
+; The source line is |07B69E| BRA FlagObstructions_horizontal_component.
+; The source line is |07B6B0| BEQ FlagObstructions_horizontal_component.
 FlagObstructions_horizontal_component:
 |07B6EA| LDA.b $67
 |07B6EC| AND.b #$03
@@ -11603,6 +12165,8 @@ FlagObstructions_horizontal_component:
 
 ;===================================================================================================
 
+; The source line is |07B657| BRL UpdateDiagonalMovementFlags.
+; The source line is |07B6F0| BRL UpdateDiagonalMovementFlags.
 UpdateDiagonalMovementFlags:
 |07B789| LDA.b $67
 |07B78B| AND.b #$0F
@@ -11638,6 +12202,8 @@ UpdateDiagonalMovementFlags:
 
 ;===================================================================================================
 
+; The source line is |07BA6F| LDA.w AutoMove49Directions,Y.
+; The source line is |07C539| LDA.w AutoMove49Directions,Y.
 AutoMove49Directions:
 |07B7AC| db $08
 |07B7AD| db $04
@@ -11646,6 +12212,17 @@ AutoMove49Directions:
 
 ;===================================================================================================
 
+; The source line is |0782BC| JSR HandleLinkCardinalCollision.
+; The source line is |07846D| JSR HandleLinkCardinalCollision.
+; The source line is |078845| JSR HandleLinkCardinalCollision.
+; The source line is |0790C6| JSR HandleLinkCardinalCollision.
+; The source line is |07914A| JSR HandleLinkCardinalCollision.
+; The source line is |079419| JSR HandleLinkCardinalCollision.
+; The source line is |079767| JSR HandleLinkCardinalCollision.
+; The source line is |07A86F| JSR HandleLinkCardinalCollision.
+; The source line is |07ABBE| BRL HandleLinkCardinalCollision.
+; The source line is |07AD1F| JSR HandleLinkCardinalCollision.
+; The source line is |07B4D4| JSR HandleLinkCardinalCollision.
 HandleLinkCardinalCollision:
 |07B7B0| STZ.b $6E
 |07B7B2| STZ.b $38
@@ -11746,6 +12323,8 @@ HandleLinkCardinalCollision:
 
 ;===================================================================================================
 
+; The source line is |07B7C1| BRL CheckCollisionSingleLayerRun.
+; The source line is |07B7C7| BCC CheckCollisionSingleLayerRun.
 CheckCollisionSingleLayerRun:
 |07B834| LDA.w $046C
 |07B837| CMP.b #$02
@@ -11797,6 +12376,7 @@ CheckCollisionSingleLayerRun:
 
 ;===================================================================================================
 
+; The source line is |07B839| BEQ CheckCollisionWithMovingWallLayer.
 CheckCollisionWithMovingWallLayer:
 |07B878| JSR TileDetect_BigArea
 
@@ -11835,6 +12415,11 @@ CheckCollisionWithMovingWallLayer:
 
 ;===================================================================================================
 
+; The source line is |07B841| BEQ FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B847| BNE FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B882| BNE FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B890| BNE FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B8A1| BEQ FlagAndRunSlopeChecks_VerticalFirst.
 FlagAndRunSlopeChecks_VerticalFirst:
 |07B8AA| LDA.b #$01
 |07B8AC| STA.w $0315
@@ -11845,6 +12430,7 @@ FlagAndRunSlopeChecks_VerticalFirst:
 
 ;===================================================================================================
 
+; The source line is |07B83D| BEQ FlagAndRunSlopeChecks_HorizontalFirst.
 FlagAndRunSlopeChecks_HorizontalFirst:
 |07B8B4| LDA.b #$01
 |07B8B6| STA.w $0315
@@ -11853,6 +12439,8 @@ FlagAndRunSlopeChecks_HorizontalFirst:
 
 ;===================================================================================================
 
+; The source line is |07B875| BRL CalculateSaveFlagVelocity.
+; The source line is |07B8B2| BRA CalculateSaveFlagVelocity.
 CalculateSaveFlagVelocity:
 |07B8BC| LDY.b #$00
 |07B8BE| JSR TileDetect_MainHandler
@@ -11964,6 +12552,8 @@ CalculateSaveFlagVelocity:
 
 ;===================================================================================================
 
+; The source line is |07B829| JSR RunSlopeCollisionChecks_VerticalFirst.
+; The source line is |07B8AF| JSR RunSlopeCollisionChecks_VerticalFirst.
 RunSlopeCollisionChecks_VerticalFirst:
 |07B93F| LDA.b $6B
 |07B941| AND.b #$20
@@ -11983,6 +12573,8 @@ RunSlopeCollisionChecks_VerticalFirst:
 
 ;===================================================================================================
 
+; The source line is |07B82E| JSR RunSlopeCollisionChecks_HorizontalFirst.
+; The source line is |07B8B9| JSR RunSlopeCollisionChecks_HorizontalFirst.
 RunSlopeCollisionChecks_HorizontalFirst:
 |07B952| LDA.b $6B
 |07B954| AND.b #$10
@@ -12002,6 +12594,8 @@ RunSlopeCollisionChecks_HorizontalFirst:
 
 ;===================================================================================================
 
+; The source line is |07B638| JSR CheckIfRoomNeedsDoubleLayerCheck.
+; The source line is |07B7C4| JSR CheckIfRoomNeedsDoubleLayerCheck.
 CheckIfRoomNeedsDoubleLayerCheck:
 |07B965| LDA.w $046C
 |07B968| BEQ .no_layer_change
@@ -12053,6 +12647,8 @@ CheckIfRoomNeedsDoubleLayerCheck:
 
 ;===================================================================================================
 
+; The source line is |07B640| JSR CreateVelocityFromMovingBackground.
+; The source line is |07B831| JSR CreateVelocityFromMovingBackground.
 CreateVelocityFromMovingBackground:
 |07B99C| LDA.w $046C
 |07B99F| CMP.b #$01
@@ -12106,6 +12702,8 @@ CreateVelocityFromMovingBackground:
 
 ;===================================================================================================
 
+; The source line is |07BB7C| ADC.w RupeeTileOffset_y,Y.
+; The source line is |07C609| ADC.w RupeeTileOffset_y,Y.
 RupeeTileOffset_y:
 |07B9E0| dw $0008 ; up
 |07B9E2| dw $0018 ; down
@@ -12121,6 +12719,10 @@ RupeeTileOffset_x:
 
 ;===================================================================================================
 
+; The source line is |07BD1C| LDA.w SpikeDamageValues,Y.
+; The source line is |07C13D| LDA.w SpikeDamageValues,Y.
+; The source line is |07C759| LDA.w SpikeDamageValues,Y.
+; The source line is |07CB57| LDA.w SpikeDamageValues,Y.
 SpikeDamageValues:
 |07B9F0| db $08 ; green
 |07B9F1| db $08 ; blue
@@ -12128,6 +12730,8 @@ SpikeDamageValues:
 
 ;===================================================================================================
 
+; The source line is |07B945| JSR StartMovementCollisionChecks_Vertical.
+; The source line is |07B961| JSR StartMovementCollisionChecks_Vertical.
 StartMovementCollisionChecks_Vertical:
 |07B9F3| LDA.b $30
 |07B9F5| BNE .moving_on_axis
@@ -12169,6 +12773,7 @@ StartMovementCollisionChecks_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BA19| BNE StartMovementCollisionChecks_Vertical_HandleIndoors.
 StartMovementCollisionChecks_Vertical_HandleIndoors:
 |07BA1E| LDA.w $0308
 |07BA21| BMI .carrying_something
@@ -12219,6 +12824,8 @@ StartMovementCollisionChecks_Vertical_HandleIndoors:
 
 ;===================================================================================================
 
+; The source line is |07BA36| BNE HandleAutoDoorFlagging_Vertical.
+; The source line is |07BA52| BEQ HandleAutoDoorFlagging_Vertical.
 HandleAutoDoorFlagging_Vertical:
 |07BA59| LDA.b $0E
 |07BA5B| AND.b #$70
@@ -12303,6 +12910,9 @@ HandleAutoDoorFlagging_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BA2F| BRL ResetDoorPropsVertical_door_pre.
+; The source line is |07BA5D| BEQ ResetDoorPropsVertical_door_pre.
+; The source line is |07BA8F| BRA ResetDoorPropsVertical_door_pre.
 ResetDoorPropsVertical_door_pre:
 |07BAC3| LDA.w $0315
 |07BAC6| AND.b #$02
@@ -12312,6 +12922,8 @@ ResetDoorPropsVertical_door_pre:
 
 ;===================================================================================================
 
+; The source line is |07BA57| BRA ResetDoorPropsVertical.
+; The source line is |07BAC8| BNE ResetDoorPropsVertical.
 ResetDoorPropsVertical:
 |07BACC| LDA.w $0315
 |07BACF| AND.b #$02
@@ -12326,6 +12938,8 @@ ResetDoorPropsVertical:
 
 ;===================================================================================================
 
+; The source line is |07BA47| BRL CheckForMasksRupeesConveyors_Vertical.
+; The source line is |07BAD1| BNE CheckForMasksRupeesConveyors_Vertical.
 CheckForMasksRupeesConveyors_Vertical:
 |07BADD| LDA.b $0E
 |07BADF| AND.b #$07
@@ -12347,6 +12961,9 @@ CheckForMasksRupeesConveyors_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BAE1| BNE HandleMasksRupeesConveyors_Vertical.
+; The source line is |07BAE7| BEQ HandleMasksRupeesConveyors_Vertical.
+; The source line is |07BAF3| BEQ HandleMasksRupeesConveyors_Vertical.
 HandleMasksRupeesConveyors_Vertical:
 |07BAF6| STZ.b $6B
 
@@ -12521,6 +13138,10 @@ HandleMasksRupeesConveyors_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BBA9| BRA CheckForLedgeTile_Vertical.
+; The source line is |07BBBD| BRA CheckForLedgeTile_Vertical.
+; The source line is |07BBC4| BNE CheckForLedgeTile_Vertical.
+; The source line is |07BBCA| BNE CheckForLedgeTile_Vertical.
 CheckForLedgeTile_Vertical:
 |07BBCF| LDA.w $036D
 |07BBD2| AND.b #$07
@@ -12547,6 +13168,8 @@ CheckForLedgeTile_Vertical:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07BBD6| BNE CheckForWaterTiles_Vertical.
+; The source line is |07BBDB| BCC CheckForWaterTiles_Vertical.
 CheckForWaterTiles_Vertical:
 |07BBF3| LDA.w $0341
 |07BBF6| AND.b #$07
@@ -12587,6 +13210,8 @@ CheckForWaterTiles_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BBF1| BRA HandleUnderworldHopOntoWater_Vertical.
+; The source line is |07BC0C| BRA HandleUnderworldHopOntoWater_Vertical.
 #HandleUnderworldHopOntoWater_Vertical:
 |07BC2C| LDA.b #$01
 |07BC2E| STA.w $037B
@@ -12693,6 +13318,8 @@ CheckForWaterTiles_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BC7A| BNE HandleLinkStairDetection.
+; The source line is |07BCA5| BNE HandleLinkStairDetection.
 HandleLinkStairDetection:
 |07BCB0| LDA.b $5E
 |07BCB2| CMP.b #$02
@@ -12718,6 +13345,7 @@ HandleLinkStairDetection:
 
 ;===================================================================================================
 
+; The source line is |07BCC5| BNE HandleUnderworldPitSlip_Vertical.
 HandleUnderworldPitSlip_Vertical:
 ; check for pits
 |07BCCB| LDA.b $59
@@ -12751,6 +13379,8 @@ HandleUnderworldPitSlip_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BCCF| BEQ HandleUnderworldSpikeBlockCollision_Vertical.
+; The source line is |07BCD5| BNE HandleUnderworldSpikeBlockCollision_Vertical.
 HandleUnderworldSpikeBlockCollision_Vertical:
 |07BCF0| STZ.b $5A
 
@@ -12896,6 +13526,13 @@ HandleUnderworldSpikeBlockCollision_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BC86| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BD3D| BNE HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BD50| BPL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BF5B| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BFA0| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07C0AD| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07C153| BRL HandlePushingBonkingSnaps_Vertical.
 HandlePushingBonkingSnaps_Vertical:
 |07BD9A| LDA.b $0E
 |07BD9C| AND.b #$07
@@ -13050,6 +13687,10 @@ HandlePushingBonkingSnaps_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BE19| BNE HandlePushingObstruction_Vertical.
+; The source line is |07BE27| BRA HandlePushingObstruction_Vertical.
+; The source line is |07BE3E| BNE HandlePushingObstruction_Vertical.
+; The source line is |07BE4C| BRA HandlePushingObstruction_Vertical.
 HandlePushingObstruction_Vertical:
 |07BE54| LDA.b $66
 |07BE56| ASL A
@@ -13088,6 +13729,7 @@ HandlePushingObstruction_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BDA0| BRL RestartPushingTimer_UnflagDoors_Vertical.
 RestartPushingTimer_UnflagDoors_Vertical:
 |07BE82| LDA.b $EE
 |07BE84| BNE EXIT_07BE97
@@ -13098,6 +13740,9 @@ RestartPushingTimer_UnflagDoors_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BDEC| BRL RestartPushingTimer_Vertical.
+; The source line is |07BE59| BNE RestartPushingTimer_Vertical.
+; The source line is |07BE80| BRA RestartPushingTimer_Vertical.
 RestartPushingTimer_Vertical:
 |07BE8C| LDA.b #$20
 |07BE8E| STA.w $0371
@@ -13108,11 +13753,14 @@ RestartPushingTimer_Vertical:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07BE6A| BPL EXIT_07BE97.
+; The source line is |07BE84| BNE EXIT_07BE97.
 #EXIT_07BE97:
 |07BE97| RTS
 
 ;===================================================================================================
 
+; The source line is |07BA1B| BRL StartMovementCollisionChecks_Vertical_HandleOutdoors.
 StartMovementCollisionChecks_Vertical_HandleOutdoors:
 |07BE98| LDA.b $5E
 |07BE9A| CMP.b #$02
@@ -13160,6 +13808,8 @@ StartMovementCollisionChecks_Vertical_HandleOutdoors:
 
 ;===================================================================================================
 
+; The source line is |07BEAD| BEQ HandleLiftablesBeforeDeepWater_Vertical.
+; The source line is |07BEB3| BNE HandleLiftablesBeforeDeepWater_Vertical.
 HandleLiftablesBeforeDeepWater_Vertical:
 |07BECE| LDA.w $0366
 |07BED1| AND.b #$02
@@ -13192,6 +13842,7 @@ UNREACHABLE_07BEEA:
 
 ;===================================================================================================
 
+; The source line is |07BEE8| BRA TestWaterEntryVertical.
 TestWaterEntryVertical:
 |07BEF3| LDA.w $0345
 |07BEF6| BNE HandleLinkEnteringWater_Vertical
@@ -13255,6 +13906,12 @@ TestWaterEntryVertical:
 
 ;===================================================================================================
 
+; The source line is |07BEE6| BEQ HandleLinkEnteringWater_Vertical.
+; The source line is |07BEF1| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BEF6| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BEFA| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BF28| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BF2E| BRA HandleLinkEnteringWater_Vertical.
 HandleLinkEnteringWater_Vertical:
 |07BF4D| LDA.w $0345
 |07BF50| BEQ .not_on_deep_water
@@ -13360,6 +14017,8 @@ HandleLinkEnteringWater_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BFA8| BEQ CheckForNorthSouthLedges.
+; The source line is |07BFAD| BCC CheckForNorthSouthLedges.
 CheckForNorthSouthLedges:
 |07BFE1| LDA.w $036D
 |07BFE4| AND.b #$07
@@ -13457,6 +14116,10 @@ CheckForNorthSouthLedges:
 
 ;===================================================================================================
 
+; The source line is |07C00E| BEQ CheckOverworldHopTiles_Vertical.
+; The source line is |07C015| BNE CheckOverworldHopTiles_Vertical.
+; The source line is |07C025| BEQ CheckOverworldHopTiles_Vertical.
+; The source line is |07C02A| BCC CheckOverworldHopTiles_Vertical.
 CheckOverworldHopTiles_Vertical:
 |07C067| LDA.w $036E
 |07C06A| AND.b #$70
@@ -13495,6 +14158,10 @@ CheckOverworldHopTiles_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07C006| BRL OverworldRecoverAndDoGraves.
+; The source line is |07C06C| BEQ OverworldRecoverAndDoGraves.
+; The source line is |07C073| BNE OverworldRecoverAndDoGraves.
+; The source line is |07C078| BCC OverworldRecoverAndDoGraves.
 OverworldRecoverAndDoGraves:
 |07C09B| LDA.b $58
 |07C09D| AND.b #$07
@@ -13567,6 +14234,9 @@ OverworldHandleStairsAndPushGraves:
 
 ;===================================================================================================
 
+; The source line is |07C0DE| BEQ CheckForGravePush.
+; The source line is |07C0E4| BNE CheckForGravePush.
+; The source line is |07C0ED| BEQ CheckForGravePush.
 CheckForGravePush:
 |07C0F0| STZ.b $6B
 
@@ -13600,6 +14270,7 @@ CheckForGravePush:
 
 ;===================================================================================================
 
+; The source line is |07C104| BPL CheckForSpikeTouch.
 CheckForSpikeTouch:
 |07C118| LDA.w $02E8
 |07C11B| AND.b #$07
@@ -13693,6 +14364,10 @@ RunLedgeHopTimer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C186| BNE EXIT_AND_CLC.
+; The source line is |07C18D| BEQ EXIT_AND_CLC.
+; The source line is |07C194| BEQ EXIT_AND_CLC.
+; The source line is |07C19B| BEQ EXIT_AND_CLC.
 #EXIT_AND_CLC:
 |07C188| CLC
 
@@ -13700,6 +14375,12 @@ RunLedgeHopTimer:
 
 ;===================================================================================================
 
+; The source line is |07BDCB| JSR BonkAndSmash.
+; The source line is |07BE21| JSR BonkAndSmash.
+; The source line is |07BE46| JSR BonkAndSmash.
+; The source line is |07C805| JSR BonkAndSmash.
+; The source line is |07C85B| JSR BonkAndSmash.
+; The source line is |07C880| JSR BonkAndSmash.
 BonkAndSmash:
 |07C18A| LDA.w $0372
 |07C18D| BEQ EXIT_AND_CLC
@@ -13761,6 +14442,10 @@ BonkAndSmash:
 
 ;===================================================================================================
 
+; The source line is |07BA93| JSR AddInLinksYVelocityFalling.
+; The source line is |07BDB5| JSR AddInLinksYVelocityFalling.
+; The source line is |07BDE1| JSR AddInLinksYVelocityFalling.
+; The source line is |07BDEF| JSR AddInLinksYVelocityFalling.
 AddInLinksYVelocityFalling:
 |07C1CD| REP #$20
 
@@ -13787,6 +14472,7 @@ AddInLinksYVelocityFalling:
 
 ;===================================================================================================
 
+; The source line is |07BA96| JSR CalculateSnapScratch_Vertical.
 CalculateSnapScratch_Vertical:
 |07C1E8| LDA.b $0E
 |07C1EA| AND.b #$04
@@ -13830,6 +14516,8 @@ CalculateSnapScratch_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BE4E| JSR AddAbsoluteScratchToXCoord.
+; The source line is |07C1FF| BRA AddAbsoluteScratchToXCoord.
 AddAbsoluteScratchToXCoord:
 |07C212| REP #$20
 
@@ -13850,6 +14538,7 @@ AddAbsoluteScratchToXCoord:
 
 ;===================================================================================================
 
+; The source line is |07BA4D| BRL ChangeAxisOfPerpendicularDoorMovement_Vertical.
 ChangeAxisOfPerpendicularDoorMovement_Vertical:
 |07C226| LDA.b #$02
 |07C228| TSB.b $50
@@ -13947,6 +14636,8 @@ ChangeAxisOfPerpendicularDoorMovement_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07BA4A| JSR AddInLinksYVelocity.
+; The source line is |07BA54| JSR AddInLinksYVelocity.
 AddInLinksYVelocity:
 |07C288| REP #$20
 
@@ -13985,6 +14676,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07BC31| JSR HopInOrOutOfWater_Vertical.
+; The source line is |07BC71| JSR HopInOrOutOfWater_Vertical.
+; The source line is |07BF4A| JSR HopInOrOutOfWater_Vertical.
+; The source line is |07BF8B| BRL HopInOrOutOfWater_Vertical.
 HopInOrOutOfWater_Vertical:
 |07C2AC| LDA.b $1B
 |07C2AE| BNE .indoors
@@ -14071,6 +14766,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07BFFE| BRL FindValidLandingTile_North.
 FindValidLandingTile_North:
 |07C355| LDA.b $20
 |07C357| STA.b $32
@@ -14224,6 +14920,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C098| BRL FindValidLandingTile_DiagonalNorth.
+; The source line is |07CABB| BRL FindValidLandingTile_DiagonalNorth.
 FindValidLandingTile_DiagonalNorth:
 |07C456| LDA.b $3E
 |07C458| PHA
@@ -14314,6 +15012,8 @@ FindValidLandingTile_DiagonalNorth:
 
 ;===================================================================================================
 
+; The source line is |07B94E| JSR StartMovementCollisionChecks_Horizontal.
+; The source line is |07B958| JSR StartMovementCollisionChecks_Horizontal.
 StartMovementCollisionChecks_Horizontal:
 |07C4BD| LDA.b $31
 |07C4BF| BNE .moving_on_axis
@@ -14354,6 +15054,7 @@ StartMovementCollisionChecks_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C4E3| BNE StartMovementCollisionChecks_Horizontal_HandleIndoors.
 StartMovementCollisionChecks_Horizontal_HandleIndoors:
 |07C4E8| LDA.w $0308
 |07C4EB| BMI .carrying_something
@@ -14403,6 +15104,8 @@ StartMovementCollisionChecks_Horizontal_HandleIndoors:
 
 ;===================================================================================================
 
+; The source line is |07C506| BNE HandleAutoDoorFlagging_Horizontal.
+; The source line is |07C50A| BNE HandleAutoDoorFlagging_Horizontal.
 HandleAutoDoorFlagging_Horizontal:
 |07C523| LDA.b $0E
 |07C525| AND.b #$70
@@ -14470,6 +15173,9 @@ HandleAutoDoorFlagging_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C4F9| BRL ResetDoorPropsHorizontal.
+; The source line is |07C527| BEQ ResetDoorPropsHorizontal.
+; The source line is |07C559| BRA ResetDoorPropsHorizontal.
 ResetDoorPropsHorizontal:
 |07C574| LDA.w $0315
 |07C577| AND.b #$02
@@ -14485,6 +15191,8 @@ ResetDoorPropsHorizontal:
 
 ;===================================================================================================
 
+; The source line is |07C517| BRL CheckForMasksRupeesConveyors_Horizontal.
+; The source line is |07C579| BNE CheckForMasksRupeesConveyors_Horizontal.
 CheckForMasksRupeesConveyors_Horizontal:
 |07C587| LDA.b $0E
 |07C589| AND.b #$02
@@ -14506,6 +15214,9 @@ CheckForMasksRupeesConveyors_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C58B| BNE HandleMasksRupeesConveyors_Horizontal.
+; The source line is |07C591| BEQ HandleMasksRupeesConveyors_Horizontal.
+; The source line is |07C59D| BEQ HandleMasksRupeesConveyors_Horizontal.
 HandleMasksRupeesConveyors_Horizontal:
 |07C5A0| STZ.b $6B
 
@@ -14653,6 +15364,10 @@ HandleMasksRupeesConveyors_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C636| BRA CheckForLedgeTile_Horizontal.
+; The source line is |07C64A| BRA CheckForLedgeTile_Horizontal.
+; The source line is |07C651| BNE CheckForLedgeTile_Horizontal.
+; The source line is |07C657| BNE CheckForLedgeTile_Horizontal.
 CheckForLedgeTile_Horizontal:
 |07C65C| LDA.w $036E
 |07C65F| AND.b #$07
@@ -14673,6 +15388,8 @@ CheckForLedgeTile_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C663| BNE CheckForWaterTiles_Horizontal.
+; The source line is |07C668| BCC CheckForWaterTiles_Horizontal.
 CheckForWaterTiles_Horizontal:
 |07C676| LDA.w $0341
 |07C679| AND.b #$07
@@ -14724,6 +15441,8 @@ CheckForWaterTiles_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C674| BRA HandleUnderworldHopOntoWater_Horizontal.
+; The source line is |07C6A5| BRA HandleUnderworldHopOntoWater_Horizontal.
 #HandleUnderworldHopOntoWater_Horizontal:
 |07C6C0| LDA.b #$01
 |07C6C2| STA.w $037B
@@ -14773,6 +15492,11 @@ CheckForWaterTiles_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C6CD| BRA HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6D6| BNE HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6DB| BEQ HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6E5| BRA HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6EC| BNE HandleUnderworldPitSlip_Horizontal.
 HandleUnderworldPitSlip_Horizontal:
 |07C706| LDA.b $59
 |07C708| AND.b #$05
@@ -14805,6 +15529,8 @@ HandleUnderworldPitSlip_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C70A| BEQ HandleUnderworldSpikeBlockCollision_Horizontal.
+; The source line is |07C710| BNE HandleUnderworldSpikeBlockCollision_Horizontal.
 HandleUnderworldSpikeBlockCollision_Horizontal:
 |07C72B| STZ.b $5B
 
@@ -14951,6 +15677,8 @@ HandleUnderworldSpikeBlockCollision_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C77A| BNE CancelStairDragWithHorizontals.
+; The source line is |07C78D| BPL CancelStairDragWithHorizontals.
 CancelStairDragWithHorizontals:
 |07C7D7| LDA.b $6A
 |07C7D9| BNE HandlePushingBonkingSnaps_Horizontal
@@ -14965,6 +15693,10 @@ CancelStairDragWithHorizontals:
 
 ;===================================================================================================
 
+; The source line is |07C7D9| BNE HandlePushingBonkingSnaps_Horizontal.
+; The source line is |07C7E1| BNE HandlePushingBonkingSnaps_Horizontal.
+; The source line is |07C99F| BRL HandlePushingBonkingSnaps_Horizontal.
+; The source line is |07CB6A| BRL HandlePushingBonkingSnaps_Horizontal.
 HandlePushingBonkingSnaps_Horizontal:
 |07C7E5| LDA.b $0E
 |07C7E7| AND.b #$07
@@ -15104,6 +15836,10 @@ HandlePushingBonkingSnaps_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C853| BNE HandlePushingObstruction_Horizontal.
+; The source line is |07C861| BRA HandlePushingObstruction_Horizontal.
+; The source line is |07C878| BNE HandlePushingObstruction_Horizontal.
+; The source line is |07C886| BRA HandlePushingObstruction_Horizontal.
 HandlePushingObstruction_Horizontal:
 |07C88E| LDA.b $66
 |07C890| ASL A
@@ -15142,6 +15878,7 @@ HandlePushingObstruction_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C7EB| BRL RestartPushingTimer_UnflagDoors_Horizontal.
 RestartPushingTimer_UnflagDoors_Horizontal:
 ; LAYER ($EE) nonzero exits before the door unflag and the push timer restart
 |07C8BC| LDA.b $EE ; LAYER
@@ -15153,6 +15890,9 @@ RestartPushingTimer_UnflagDoors_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C826| BRL RestartPushingTimer_Horizontal.
+; The source line is |07C893| BNE RestartPushingTimer_Horizontal.
+; The source line is |07C8BA| BRA RestartPushingTimer_Horizontal.
 RestartPushingTimer_Horizontal:
 |07C8C6| LDA.b #$20
 |07C8C8| STA.w $0371
@@ -15163,11 +15903,14 @@ RestartPushingTimer_Horizontal:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C8A4| BPL EXIT_07C8D1.
+; The source line is |07C8BE| BNE EXIT_07C8D1.
 #EXIT_07C8D1:
 |07C8D1| RTS
 
 ;===================================================================================================
 
+; The source line is |07C4E5| BRL StartMovementCollisionChecks_Horizontal_HandleOutdoors.
 StartMovementCollisionChecks_Horizontal_HandleOutdoors:
 |07C8D2| LDA.b $6A
 |07C8D4| BNE .no_speed_reset
@@ -15212,6 +15955,8 @@ StartMovementCollisionChecks_Horizontal_HandleOutdoors:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C8E4| BEQ HandleLiftablesBeforeDeepWater_Horizontal.
+; The source line is |07C8EA| BNE HandleLiftablesBeforeDeepWater_Horizontal.
 HandleLiftablesBeforeDeepWater_Horizontal:
 |07C905| LDA.w $0366
 |07C908| AND.b #$02
@@ -15244,6 +15989,7 @@ UNREACHABLE_07C921:
 
 ;===================================================================================================
 
+; The source line is |07C91F| BRA TestWaterEntry_Horizontal.
 TestWaterEntry_Horizontal:
 |07C92A| LDA.w $0345
 |07C92D| BNE HandleLinkEnteringWater_Horizontal
@@ -15307,6 +16053,12 @@ TestWaterEntry_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C91D| BEQ HandleLinkEnteringWater_Horizontal.
+; The source line is |07C928| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C92D| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C931| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C95F| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C965| BRA HandleLinkEnteringWater_Horizontal.
 HandleLinkEnteringWater_Horizontal:
 |07C984| LDA.w $0345
 |07C987| BEQ .not_on_deep_water
@@ -15358,6 +16110,9 @@ HandleLinkEnteringWater_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C9A9| BNE HandleLinkLedgeTile_Horizontal.
+; The source line is |07C9AE| BEQ HandleLinkLedgeTile_Horizontal.
+; The source line is |07C9B5| BNE HandleLinkLedgeTile_Horizontal.
 HandleLinkLedgeTile_Horizontal:
 |07C9CF| LDA.w $036E
 |07C9D2| AND.b #$07
@@ -15505,6 +16260,8 @@ CheckForWeirdLedges_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07CA46| BEQ CheckLedgeTypes_Horizontal.
+; The source line is |07CA4B| BCC CheckLedgeTypes_Horizontal.
 CheckLedgeTypes_Horizontal:
 |07CA8A| LDA.w $036E
 |07CA8D| AND.b #$70
@@ -15675,6 +16432,10 @@ CheckLedgeTypes_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C51A| JSR SnapOnX.
+; The source line is |07C55F| JSR SnapOnX.
+; The source line is |07C81B| JSR SnapOnX.
+; The source line is |07C829| JSR SnapOnX.
 SnapOnX:
 |07CB6D| REP #$20
 
@@ -15701,6 +16462,7 @@ SnapOnX:
 
 ;===================================================================================================
 
+; The source line is |07C562| JML CalculateSnapScratch_Horizontal.
 CalculateSnapScratch_Horizontal:
 |07CB88| LDA.b $0E
 |07CB8A| AND.b #$04
@@ -15746,6 +16508,8 @@ CalculateSnapScratch_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C888| JSR AddAbsoluteScratchToYCoord.
+; The source line is |07CB9F| BRA AddAbsoluteScratchToYCoord.
 AddAbsoluteScratchToYCoord:
 |07CBB2| REP #$20
 
@@ -15766,6 +16530,7 @@ AddAbsoluteScratchToYCoord:
 
 ;===================================================================================================
 
+; The source line is |07C51D| JSR ChangeAxisOfPerpendicularDoorMovement_Horizontal.
 ChangeAxisOfPerpendicularDoorMovement_Horizontal:
 |07CBC6| LDA.b #$02
 |07CBC8| TSB.b $50
@@ -15866,6 +16631,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C6C5| JSR HopInOrOutOfWater_Horizontal.
+; The source line is |07C703| JSR HopInOrOutOfWater_Horizontal.
+; The source line is |07C97C| JSR HopInOrOutOfWater_Horizontal.
+; The source line is |07C9CC| BRL HopInOrOutOfWater_Horizontal.
 HopInOrOutOfWater_Horizontal:
 |07CC25| LDA.b $1B
 |07CC27| BNE .indoors
@@ -15951,6 +16720,7 @@ DiagonalKickback:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07B7BA| JSR HandleLinkDiagonalKickback.
 HandleLinkDiagonalKickback:
 |07CC94| LDA.b $30
 |07CC96| BEQ .no_y_velocity
@@ -16122,6 +16892,10 @@ HandleLinkDiagonalKickback:
 
 ;===================================================================================================
 
+; The source line is |07CC9C| BRL ResetSlopeIntoFlagAndFailCache.
+; The source line is |07CCCD| BRL ResetSlopeIntoFlagAndFailCache.
+; The source line is |07CCF4| BEQ ResetSlopeIntoFlagAndFailCache.
+; The source line is |07CCFD| BEQ ResetSlopeIntoFlagAndFailCache.
 ResetSlopeIntoFlagAndFailCache:
 |07CD5F| STZ.b $6D
 
@@ -16133,6 +16907,24 @@ ResetSlopeIntoFlag:
 
 ;===================================================================================================
 
+; The source line is |07CDBE| ADC.w TileDetectOnMovement.offset_same_axis,Y.
+; The source line is |07CDCA| ADC.w TileDetectOnMovement.offset_perpendicular_axis_1,Y.
+; The source line is |07CDD7| ADC.w TileDetectOnMovement.offset_perpendicular_axis_2,Y.
+; The source line is |07CDE4| ADC.w TileDetectOnMovement.offset_perpendicular_axis_3,Y.
+; The source line is |07CE1D| ADC.w TileDetectOnMovement.offset_same_axis,Y.
+; The source line is |07CE2A| ADC.w TileDetectOnMovement.offset_perpendicular_axis_1,Y.
+; The source line is |07CE34| ADC.w TileDetectOnMovement.offset_perpendicular_axis_2,Y.
+; The source line is |07CE40| ADC.w TileDetectOnMovement.offset_perpendicular_axis_3,Y.
+; The source line is |07CE78| ADC.w TileDetectOnMovement.offset_slope_same_axis,Y.
+; The source line is |07CE82| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_1,Y.
+; The source line is |07CE8F| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_2,Y.
+; The source line is |07CEBC| ADC.w TileDetectOnMovement.offset_slope_same_axis,Y.
+; The source line is |07CEC9| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_1,Y.
+; The source line is |07CED3| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_2,Y.
+; The source line is |07CF05| ADC.w TileDetectOnMovement.offset_perpendicular_axis_1.
+; The source line is |07CF12| ADC.w TileDetectOnMovement.offset_perpendicular_axis_3.
+; The source line is |07CF1F| ADC.w TileDetectOnMovement.offset_pit_y.
+; The source line is |07CF2B| ADC.w TileDetectOnMovement.offset_pit_x.
 TileDetectOnMovement:
 
 .offset_same_axis
@@ -16172,6 +16964,12 @@ TileDetectOnMovement:
 
 ;===================================================================================================
 
+; The source line is |078AE8| JSR TileDetectOnMovement_Vertical.
+; The source line is |078BB2| JSR TileDetectOnMovement_Vertical.
+; The source line is |078EA6| JSR TileDetectOnMovement_Vertical.
+; The source line is |07BA14| JSR TileDetectOnMovement_Vertical.
+; The source line is |07C36F| JSR TileDetectOnMovement_Vertical.
+; The source line is |07CCED| JSR TileDetectOnMovement_Vertical.
 TileDetectOnMovement_Vertical:
 |07CDB4| REP #$20
 
@@ -16246,6 +17044,9 @@ TileDetectOnMovement_Vertical:
 
 ;===================================================================================================
 
+; The source line is |078D41| JSR TileDetectOnMovement_Horizontal.
+; The source line is |07C4DE| JSR TileDetectOnMovement_Horizontal.
+; The source line is |07CCBB| JSR TileDetectOnMovement_Horizontal.
 TileDetectOnMovement_Horizontal:
 |07CE13| REP #$20
 
@@ -16314,6 +17115,7 @@ TileDetectOnMovement_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07B668| JSR TileDetectOnMovement_VerticalSlopes.
 TileDetectOnMovement_VerticalSlopes:
 |07CE6E| REP #$20
 
@@ -16368,6 +17170,7 @@ TileDetectOnMovement_VerticalSlopes:
 
 ;===================================================================================================
 
+; The source line is |07B701| JSR TileDetectOnMovement_HorizontalSlopes.
 TileDetectOnMovement_HorizontalSlopes:
 |07CEB2| REP #$20
 
@@ -16418,6 +17221,7 @@ TileDetectOnMovement_HorizontalSlopes:
 
 ;===================================================================================================
 
+; The source line is |098DDE| JSL TileDetect_BigArea_long.
 TileDetect_BigArea_long:
 |07CEF3| PHB
 |07CEF4| PHK
@@ -16431,6 +17235,14 @@ TileDetect_BigArea_long:
 
 ;===================================================================================================
 
+; The source line is |078856| JSR TileDetect_BigArea.
+; The source line is |079355| JSR TileDetect_BigArea.
+; The source line is |0795BE| JSR TileDetect_BigArea.
+; The source line is |07ACB8| JSR TileDetect_BigArea.
+; The source line is |07B7DE| JSR TileDetect_BigArea.
+; The source line is |07B85F| JSR TileDetect_BigArea.
+; The source line is |07B878| JSR TileDetect_BigArea.
+; The source line is |07CEF6| JSR TileDetect_BigArea.
 TileDetect_BigArea:
 |07CEFB| STZ.b $59
 
@@ -16471,6 +17283,7 @@ TileDetect_BigArea:
 
 ;===================================================================================================
 
+; The source line is |07D714| BRL TileDetect_FromMirrorBonk.
 TileDetect_FromMirrorBonk:
 |07CF32| REP #$10
 
@@ -16512,6 +17325,7 @@ TileDetect_FromMirrorBonk:
 
 ;===================================================================================================
 
+; The source line is |07887B| JSR TileDetect_UnusedIce.
 TileDetect_UnusedIce:
 |07CF67| STZ.b $59
 
@@ -17087,6 +17901,10 @@ TileDetect_MainHandler:
 
 ;===================================================================================================
 
+; The source line is |07AD78| JSR GetPermissionForSloshSounds.
+; The source line is |07D154| JSR GetPermissionForSloshSounds.
+; The source line is |07D194| JSR GetPermissionForSloshSounds.
+; The source line is |07D1C7| JSR GetPermissionForSloshSounds.
 GetPermissionForSloshSounds:
 |07D2AF| LDA.b $67
 |07D2B1| AND.b #$0F
@@ -17149,6 +17967,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07ED81| JSR AttemptToPushTheBlock.
 AttemptToPushTheBlock:
 |07D2ED| REP #$20
 
@@ -17235,6 +18054,8 @@ AttemptToPushTheBlock:
 
 ;===================================================================================================
 
+; The source line is |07D379| ADC.w LiftableCheckOffset_Y,Y.
+; The source line is |1BBF6D| ADC.l LiftableCheckOffset_Y,X.
 LiftableCheckOffset_Y:
 |07D34E| dw  6
 |07D350| dw 24
@@ -17250,6 +18071,7 @@ LiftableCheckOffset_X:
 
 ;===================================================================================================
 
+; The source line is |07D416| LDA.w LiftableGloveLevels,Y.
 LiftableGloveLevels:
 |07D35E| db $00 ; sign
 |07D35F| db $01 ; small gray rock
@@ -17271,6 +18093,7 @@ LiftableTypeID:
 
 ;===================================================================================================
 
+; The source line is |079C1C| JSR HandleLiftables.
 HandleLiftables:
 |07D36C| STZ.b $59
 
@@ -17459,6 +18282,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07BE51| JMP.w HandleNudging.
+; The source line is |07C88B| JMP.w HandleNudging.
 HandleNudging:
 |07D46E| LDA.b $00
 |07D470| PHA
@@ -17653,6 +18478,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07D5F8| ADC.w Hookshot_CheckTileCollision.offsets_a+0,Y.
+; The source line is |07D602| ADC.w Hookshot_CheckTileCollision.offsets_a+2,Y.
+; The source line is |07D60C| ADC.w Hookshot_CheckTileCollision.offsets_b+0,Y.
+; The source line is |07D619| ADC.w Hookshot_CheckTileCollision.offsets_b+2,Y.
+; The source line is |08BE21| JSL Hookshot_CheckTileCollision.
 Hookshot_CheckTileCollision:
 |07D55F| PHB
 |07D560| PHK
@@ -17797,6 +18627,8 @@ Hookshot_CheckTileCollision:
 
 ;===================================================================================================
 
+; The source line is |07D5D3| JSR Hookshot_CheckSingleLayerTileCollision.
+; The source line is |07D5E4| JSR Hookshot_CheckSingleLayerTileCollision.
 Hookshot_CheckSingleLayerTileCollision:
 |07D5F0| REP #$20
 
@@ -17882,6 +18714,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C520| BRL HandleNudgingInADoor.
 HandleNudgingInADoor:
 |07D650| LDA.b $00
 |07D652| PHA
@@ -17996,6 +18829,7 @@ HandleNudgingInADoor:
 
 ;===================================================================================================
 
+; The source line is |07A99E| JSR TileCheckForMirrorBonk.
 TileCheckForMirrorBonk:
 |07D6DD| STZ.b $59
 
@@ -18050,6 +18884,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079CDB| JSR TileDetect_SwordSwingDeepInDoor.
 TileDetect_SwordSwingDeepInDoor:
 |07D727| STZ.b $59
 
@@ -18453,6 +19288,7 @@ ExecuteTileDetection:
 
 ;===================================================================================================
 
+; The source line is |07D9C5| BNE ExecuteTileDetection_underworld.
 ExecuteTileDetection_underworld:
 |07D9CA| REP #$20
 
@@ -18778,6 +19614,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07D9C7| BRL ExecuteTileDetection_overworld.
 ExecuteTileDetection_overworld:
 |07DC13| JSL GetOverworldTileType
 
@@ -18809,6 +19646,7 @@ ExecuteTileDetection_overworld:
 
 ;===================================================================================================
 
+; The source line is |07D0DF| JSR TileBehavior_HandleItemAndExecute.
 #TileBehavior_HandleItemAndExecute:
 |07DC33| JSL HandleItemTileAction
 
@@ -18830,6 +19668,7 @@ TileBehavior_Nothing:
 
 ;===================================================================================================
 
+; The source line is |07DC55| LDA.w TileBehavior_SlopeMasks,Y.
 TileBehavior_SlopeMasks:
 |07DC3E| dw $0004 ; 00000100
 |07DC40| dw $0000 ; 00000000
@@ -19166,6 +20005,8 @@ TileBehavior_Chest:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07DD66| BCC TileBehavior_FinishChest.
+; The source line is |07DE35| BRL TileBehavior_FinishChest.
 TileBehavior_FinishChest:
 |07DD7E| LDA.b $0A
 |07DD80| TSB.w $02E5
@@ -19188,6 +20029,7 @@ TileBehavior_SouthSwapLayerStairs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07DD88| BRA TileBehavior_SouthAutoStairs.
 TileBehavior_SouthAutoStairs:
 |07DD8C| STA.b $76
 
@@ -19259,6 +20101,9 @@ TileBehavior_Hookshottables:
 
 ;===================================================================================================
 
+; The source line is |07DD41| JSR TileBehavior_FlagManipulable.
+; The source line is |07DD53| JSR TileBehavior_FlagManipulable.
+; The source line is |07DE2E| JSR TileBehavior_FlagManipulable.
 TileBehavior_FlagManipulable:
 |07DDCE| LDA.b $0A
 |07DDD0| TSB.w $02F6
@@ -19375,6 +20220,9 @@ TileBehavior_Conveyor_Rightwards:
 
 ;===================================================================================================
 
+; The source line is |07DE14| BRA TileBehavior_Conveyor.
+; The source line is |07DE1C| BRA TileBehavior_Conveyor.
+; The source line is |07DE21| BRA TileBehavior_Conveyor.
 TileBehavior_Conveyor:
 |07DE2A| TSB.w $03F1
 
@@ -19680,6 +20528,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07D31B| JSR PushBlock_GetGeneralizedTileInteractionOfTarget.
+; The source line is |07D33C| JSR PushBlock_GetGeneralizedTileInteractionOfTarget.
 PushBlock_GetGeneralizedTileInteractionOfTarget:
 |07E00F| LDA.b $00
 |07E011| AND.w #$FFF8
@@ -19734,6 +20584,9 @@ FlagFor6BLowNibble:
 
 ;===================================================================================================
 
+; The source line is |07BAEC| JSR FlagMovingIntoSlopes_Vertical.
+; The source line is |07C0E6| JSR FlagMovingIntoSlopes_Vertical.
+; The source line is |07CCF6| JSR FlagMovingIntoSlopes_Vertical.
 FlagMovingIntoSlopes_Vertical:
 |07E05F| LDA.b $51
 |07E061| AND.b #$07
@@ -19870,6 +20723,9 @@ FlagMovingIntoSlopes_Vertical:
 
 ;===================================================================================================
 
+; The source line is |07C596| JSR FlagMovingIntoSlopes_Horizontal.
+; The source line is |07CB24| JSR FlagMovingIntoSlopes_Horizontal.
+; The source line is |07CCC4| JSR FlagMovingIntoSlopes_Horizontal.
 FlagMovingIntoSlopes_Horizontal:
 |07E0FB| LDA.b $22
 
@@ -20022,6 +20878,7 @@ FlagMovingIntoSlopes_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |078711| JSR HandleLinkRecoiling.
 HandleLinkRecoiling:
 |07E1A7| STZ.b $67
 
@@ -20117,6 +20974,7 @@ HandleLinkRecoiling:
 
 ;===================================================================================================
 
+; The source line is |07E319| LDA.w SubVelocityValues,X.
 SubVelocityValues:
 |07E210| db $18 ; 0x00 - walking on ground
 |07E211| db $10 ; 0x01 - walking diagonally
@@ -20151,6 +21009,20 @@ SubVelocityValues:
 
 ;===================================================================================================
 
+; The source line is |028B47| JSL HandleLinkVelocity.
+; The source line is |028E1E| JSL HandleLinkVelocity.
+; The source line is |028E9A| JSL HandleLinkVelocity.
+; The source line is |029289| JSL HandleLinkVelocity.
+; The source line is |02989B| JSL HandleLinkVelocity.
+; The source line is |029F0C| JSL HandleLinkVelocity.
+; The source line is |0782B8| JSL HandleLinkVelocity.
+; The source line is |078469| JSL HandleLinkVelocity.
+; The source line is |079146| JSL HandleLinkVelocity.
+; The source line is |079415| JSL HandleLinkVelocity.
+; The source line is |07954A| JSL HandleLinkVelocity.
+; The source line is |079763| JSL HandleLinkVelocity.
+; The source line is |07A86B| JSL HandleLinkVelocity.
+; The source line is |1EFCF8| JSL HandleLinkVelocity.
 HandleLinkVelocity:
 |07E22E| PHB
 |07E22F| PHK
@@ -20418,6 +21290,16 @@ HandleLinkVelocity:
 
 ;===================================================================================================
 
+; The source line is |07883B| JSL FinalizeMovement.
+; The source line is |07898A| JSL FinalizeMovement.
+; The source line is |078A16| JSL FinalizeMovement.
+; The source line is |078DCA| JSL FinalizeMovement.
+; The source line is |07A6ED| JSL FinalizeMovement.
+; The source line is |07AD32| JSL FinalizeMovement.
+; The source line is |07B4D0| JSL FinalizeMovement.
+; The source line is |07F2EA| JSL FinalizeMovement.
+; The source line is |07F3B6| JSL FinalizeMovement.
+; The source line is |07F3FF| JSL FinalizeMovement.
 #FinalizeMovement:
 |07E359| PHB
 |07E35A| PHK
@@ -20513,6 +21395,7 @@ HandleLinkVelocity:
 
 ;===================================================================================================
 
+; The source line is |0790B4| JSL HandleLinkVelocityAndSandDrag_long.
 HandleLinkVelocityAndSandDrag_long:
 |07E3C6| PHB
 |07E3C7| PHK
@@ -20520,6 +21403,10 @@ HandleLinkVelocityAndSandDrag_long:
 
 ;===================================================================================================
 
+; The source line is |07E25A| BRL HandleLinkVelocityAndSandDrag.
+; The source line is |07E37F| BEQ HandleLinkVelocityAndSandDrag.
+; The source line is |07E3C4| BRA HandleLinkVelocityAndSandDrag.
+; The source line is |07E527| BRL HandleLinkVelocityAndSandDrag.
 HandleLinkVelocityAndSandDrag:
 |07E3C9| REP #$20
 
@@ -20547,6 +21434,7 @@ HandleLinkVelocityAndSandDrag:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07E291| BRL EXIT_07E3EB.
 #EXIT_07E3EB:
 |07E3EB| SEP #$20
 
@@ -20556,6 +21444,7 @@ HandleLinkVelocityAndSandDrag:
 
 ;===================================================================================================
 
+; The source line is |07E442| LDA.w SwimmingAccelAndThrustChange,Y.
 SwimmingAccelAndThrustChange:
 |07E3EF| dw   8, -12,  -8, -16
 |07E3F7| dw   4,  -6, -12,  -6
@@ -20577,6 +21466,8 @@ SwimmingThrustDirectionBit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07E273| BRL HandleSwimStrokeAndSubpixels.
+; The source line is |07E57B| BRL HandleSwimStrokeAndSubpixels.continue.
 HandleSwimStrokeAndSubpixels:
 |07E413| STZ.b $27
 |07E415| STZ.b $28
@@ -20891,6 +21782,8 @@ DashInPlace:
 
 ;===================================================================================================
 
+; The source line is |0790A9| JSR HandleLinkMovingFloor.
+; The source line is |07E3BE| JSR HandleLinkMovingFloor.
 HandleLinkMovingFloor:
 |07E57E| LDA.w $046C
 |07E581| BEQ EXIT_07E5CC
@@ -20938,6 +21831,8 @@ HandleLinkMovingFloor:
 
 ;===================================================================================================
 
+; The source line is |07E520| JSR ApplyMovingFloorToLink.
+; The source line is |07E5AD| BEQ ApplyMovingFloorToLink.
 ApplyMovingFloorToLink:
 |07E5B6| STZ.b $6A
 
@@ -20957,6 +21852,16 @@ ApplyMovingFloorToLink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07E581| BEQ EXIT_07E5CC.
+; The source line is |07E589| BNE EXIT_07E5CC.
+; The source line is |07E592| BNE EXIT_07E5CC.
+; The source line is |07E598| BEQ EXIT_07E5CC.
+; The source line is |07E5DC| BEQ EXIT_07E5CC.
+; The source line is |07E5E4| BNE EXIT_07E5CC.
+; The source line is |07E5EB| BNE EXIT_07E5CC.
+; The source line is |07E5F1| BEQ EXIT_07E5CC.
+; The source line is |07E5F5| BNE EXIT_07E5CC.
+; The source line is |07E60C| BNE EXIT_07E5CC.
 #EXIT_07E5CC:
 |07E5CC| RTS
 
@@ -20987,6 +21892,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0790AC| JSR ApplyConveyorToLink.
+; The source line is |07E3C1| JSR ApplyConveyorToLink.
 ApplyConveyorToLink:
 |07E5D9| LDA.w $03F3
 |07E5DC| BEQ EXIT_07E5CC
@@ -21098,6 +22005,8 @@ ApplyConveyorToLink:
 
 ;===================================================================================================
 
+; The source line is |07E6C6| AND.w DominantDiagonalDirection,X.
+; The source line is |07E801| AND.w DominantDiagonalDirection,X.
 DominantDiagonalDirection:
 |07E65A| db $08, $04, $02, $01
 
@@ -21126,6 +22035,7 @@ WalkAnimationTimer_other:
 
 ;===================================================================================================
 
+; The source line is |07E798| LDA.w WalkAnimationTimer,X.
 WalkAnimationTimer:
 |07E66E| db $01, $02, $03, $02, $02, $02, $03, $02 ; walk
 |07E676| db $01 ; used both by walk and on ice, but not for entering underworld
@@ -21134,6 +22044,7 @@ WalkAnimationTimer:
 
 ;===================================================================================================
 
+; The source line is |02AB8E| JSL HandleLinkAnimation_SetFacingDown.
 HandleLinkAnimation_SetFacingDown:
 |07E686| PHB
 |07E687| PHK
@@ -21146,6 +22057,31 @@ HandleLinkAnimation_SetFacingDown:
 
 ;===================================================================================================
 
+; The source line is |02888C| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028946| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028B4E| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028E29| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028EA5| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |029226| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02928D| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |0298BD| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |029F10| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02AAD9| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02ABC1| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02C0A8| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02C17A| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02C1DB| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |0782BF| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |078470| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |078549| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |0788FC| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07908D| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07914D| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07918A| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07940E| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07976A| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |1EFCB9| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |1EFCFC| JSL HandleLinkAnimation_FullLongEntry.
 HandleLinkAnimation_FullLongEntry:
 |07E68F| PHB
 |07E690| PHK
@@ -21153,6 +22089,7 @@ HandleLinkAnimation_FullLongEntry:
 
 ;===================================================================================================
 
+; The source line is |07E68D| BRA HandleLinkAnimation_MainEntry.
 HandleLinkAnimation_MainEntry:
 |07E692| LDA.b $5D
 |07E694| CMP.b #$04 ; LINKSTATE 04
@@ -21243,6 +22180,9 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; The source line is |07F2EE| JSL HandleLinkAnimation_StartWithDash.
+; The source line is |07F3BA| JSL HandleLinkAnimation_StartWithDash.
+; The source line is |07F403| JSL HandleLinkAnimation_StartWithDash.
 #HandleLinkAnimation_StartWithDash:
 |07E6ED| PHB
 |07E6EE| PHK
@@ -21342,6 +22282,11 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; The source line is |07E726| BEQ HandleLinkAnimation_General.
+; The source line is |07E732| BRA HandleLinkAnimation_General.
+; The source line is |07E739| BNE HandleLinkAnimation_General.
+; The source line is |07E743| BRA HandleLinkAnimation_General.
+; The source line is |07E748| BNE HandleLinkAnimation_General.
 #HandleLinkAnimation_General:
 |07E74E| LDA.b $2E
 |07E750| CMP.b #$06
@@ -21382,6 +22327,7 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; The source line is |07E74C| BEQ HandleLinkAnimation_SwordPrimed.
 HandleLinkAnimation_SwordPrimed:
 |07E77A| LDX.b $2E
 
@@ -21438,6 +22384,7 @@ HandleLinkAnimation_SwordPrimed:
 
 ;===================================================================================================
 
+; The source line is |07E71F| BRL HandleLinkAnimation_Bunny.
 HandleLinkAnimation_Bunny:
 |07E7B7| LDA.b $2E
 |07E7B9| CMP.b #$04
@@ -21473,6 +22420,8 @@ HandleLinkAnimation_Bunny:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07E796| BEQ EXIT_07E7E1.
+; The source line is |07E7D2| BCC EXIT_07E7E1.
 #EXIT_07E7E1:
 |07E7E1| PLB
 
@@ -21480,6 +22429,7 @@ HandleLinkAnimation_Bunny:
 
 ;===================================================================================================
 
+; The source line is |07E698| BRL HandleLinkAnimation_Swimming.
 HandleLinkAnimation_Swimming:
 |07E7E3| LDA.w $0340
 |07E7E6| BEQ .exit
@@ -21576,6 +22526,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07E6F5| BRL HandleLinkAnimation_Dash.
 HandleLinkAnimation_Dash:
 |07E878| LDX.b #$06
 
@@ -21667,6 +22618,18 @@ HandleLinkAnimation_Dash:
 
 ;===================================================================================================
 
+; The source line is |0782CF| JSR HandleIndoorCameraAndDoors.
+; The source line is |078477| JSR HandleIndoorCameraAndDoors.
+; The source line is |078550| JSR HandleIndoorCameraAndDoors.
+; The source line is |07884B| JSR HandleIndoorCameraAndDoors.
+; The source line is |0790C9| JSR HandleIndoorCameraAndDoors.
+; The source line is |079154| JSR HandleIndoorCameraAndDoors.
+; The source line is |079771| JSR HandleIndoorCameraAndDoors.
+; The source line is |07A879| JSR HandleIndoorCameraAndDoors.
+; The source line is |07ADA3| JSR HandleIndoorCameraAndDoors.
+; The source line is |07B4D7| JSR HandleIndoorCameraAndDoors.
+; The source line is |07F090| JSR HandleIndoorCameraAndDoors.
+; The source line is |07F40D| JSR HandleIndoorCameraAndDoors.
 HandleIndoorCameraAndDoors:
 |07E8D9| LDA.b $1B
 |07E8DB| BEQ .not_indoors
@@ -21684,6 +22647,7 @@ HandleIndoorCameraAndDoors:
 
 ;===================================================================================================
 
+; The source line is |07E8E1| JML HandleDoorTransitions.
 HandleDoorTransitions:
 |07E8EA| STZ.b $68
 |07E8EC| STZ.b $69
@@ -21844,6 +22808,10 @@ HandleDoorTransitions:
 
 ;===================================================================================================
 
+; The source line is |028E22| JSL ApplyLinksMovementToCamera.
+; The source line is |028E9E| JSL ApplyLinksMovementToCamera.
+; The source line is |07941C| JSL ApplyLinksMovementToCamera.
+; The source line is |07E8E5| JSL ApplyLinksMovementToCamera.
 ApplyLinksMovementToCamera:
 |07E9BC| PHB
 |07E9BD| PHK
@@ -21897,6 +22865,7 @@ ApplyLinksMovementToCamera:
 
 ;===================================================================================================
 
+; The source line is |00F8C6| JSL InitializePrayerIris.
 InitializePrayerIris:
 |07E9EF| JSL CleanUpAndPrepDesertPrayerHDMA
 
@@ -21923,6 +22892,7 @@ InitializePrayerIris:
 
 ;===================================================================================================
 
+; The source line is |07EBBC| LDA.w DesertPrayerAnimationTimer,X.
 DesertPrayerAnimationTimer:
 |07EA0B| db $16, $16, $16, $40, $01
 
@@ -21974,6 +22944,7 @@ BuildPrayerHDMATable:
 
 ;===================================================================================================
 
+; The source line is |07EB3D| BRL NextDesertHDMALine.
 NextDesertHDMALine:
 |07EA4A| LDA.w #$0100
 |07EA4D| STA.b $00
@@ -22162,6 +23133,8 @@ NextDesertHDMALine:
 
 ;===================================================================================================
 
+; The source line is |07EA7D| BRL DesertHDMATableFinished.
+; The source line is |07EB3B| BCS DesertHDMATableFinished.
 DesertHDMATableFinished:
 |07EB40| SEP #$30
 
@@ -22301,6 +23274,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07EA80| JSR DesertHDMACalculateIrisShapeLine.
 DesertHDMACalculateIrisShapeLine:
 |07ECC5| SEP #$30
 
@@ -22365,6 +23339,8 @@ DesertHDMACalculateIrisShapeLine:
 
 ;===================================================================================================
 
+; The source line is |07BD5F| JSR FindFreeMovingBlockSlot.
+; The source line is |07C79C| JSR FindFreeMovingBlockSlot.
 FindFreeMovingBlockSlot:
 |07ED15| LDX.b #$01
 
@@ -22390,6 +23366,8 @@ FindFreeMovingBlockSlot:
 
 ;===================================================================================================
 
+; The source line is |07BD69| JSR InitializePushBlock.
+; The source line is |07C7A6| JSR InitializePushBlock.
 InitializePushBlock:
 |07ED28| PHX
 
@@ -22486,6 +23464,7 @@ InitializePushBlock:
 
 ;===================================================================================================
 
+; The source line is |01D7EA| JSL PushBlock_Slide.
 PushBlock_Slide:
 |07ED9E| SEP #$30
 
@@ -22550,6 +23529,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01D807| JSL PushBlock_HandleFalling.
 PushBlock_HandleFalling:
 |07EDE2| SEP #$30
 
@@ -22614,6 +23594,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07EDC1| JSR PushBlock_ApplyVelocity.
 PushBlock_ApplyVelocity:
 |07EE1E| STZ.b $27
 |07EE20| STZ.b $28
@@ -22946,6 +23927,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07EDD8| JSR PushBlock_HandleCollision.
 PushBlock_HandleCollision:
 |07EFA2| PHY
 
@@ -23155,6 +24137,7 @@ PushBlock_HandleCollision:
 
 ;===================================================================================================
 
+; The source line is |02873C| JSL DrawAllPushBlocks.
 DrawAllPushBlocks:
 |07F095| PHB
 |07F096| PHK
@@ -23208,6 +24191,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07BD72| JSR DrawSinglePushBlock.
+; The source line is |07C7AF| JSR DrawSinglePushBlock.
+; The source line is |07F0AB| JSR DrawSinglePushBlock.
 DrawSinglePushBlock:
 |07F0C2| PHY
 
@@ -23302,6 +24288,8 @@ DrawSinglePushBlock:
 
 ;===================================================================================================
 
+; The source line is |02807C| JSL InitializeLink.
+; The source line is |1EAF0A| JSL InitializeLink.
 InitializeLink:
 |07F125| PHB
 |07F126| PHK
@@ -23407,6 +24395,7 @@ ResetLinkProperties_A:
 
 ;===================================================================================================
 
+; The source line is |07A99A| JSL ResetLinkProperties_B.
 ResetLinkProperties_B:
 |07F1CF| STZ.w $02F5
 
@@ -23422,6 +24411,9 @@ ResetLinkProperties_B:
 
 ;===================================================================================================
 
+; The source line is |07837D| JSL ResetLinkProperties_C.
+; The source line is |1CFA50| JSL ResetLinkProperties_C.
+; The source line is |1CFD49| JSL ResetLinkProperties_C.
 ResetLinkProperties_C:
 |07F1E3| STZ.w $036C
 
@@ -23480,6 +24472,7 @@ ResetLinkProperties_C:
 
 ;===================================================================================================
 
+; The source line is |01C411| JSL AnimateStairClimbAndSFX.
 AnimateStairClimbAndSFX:
 |07F243| PHB
 |07F244| PHK
@@ -23558,6 +24551,7 @@ AnimateStairClimbAndSFX:
 
 ;===================================================================================================
 
+; The source line is |028F64| JSL HandleLinkOnSpiralStairs.
 HandleLinkOnSpiralStairs:
 |07F29B| REP #$20
 
@@ -23736,6 +24730,8 @@ HandleLinkOnSpiralStairs:
 
 ;===================================================================================================
 
+; The source line is |02909D| JSL FindSpiralStairsLandingSpot.
+; The source line is |0290B7| JSL FindSpiralStairsLandingSpot.
 FindSpiralStairsLandingSpot:
 |07F36B| PHB
 |07F36C| PHK
@@ -23878,6 +24874,9 @@ UNREACHABLE_07F3D7:
 
 ;===================================================================================================
 
+; The source line is |1CF530| JSL HandleIndoorCameraAndDoors_long.
+; The source line is |1EFCBD| JSL HandleIndoorCameraAndDoors_long.
+; The source line is |1EFD00| JSL HandleIndoorCameraAndDoors_long.
 HandleIndoorCameraAndDoors_long:
 |07F409| PHB
 |07F40A| PHK
@@ -23893,6 +24892,8 @@ HandleIndoorCameraAndDoors_long:
 
 ;===================================================================================================
 
+; The source line is |0287A6| JSL CheckForEdgeScreenTransition.
+; The source line is |02A92C| JSL CheckForEdgeScreenTransition.
 CheckForEdgeScreenTransition:
 |07F413| PHB
 |07F414| PHK
@@ -23953,6 +24954,7 @@ CheckForEdgeScreenTransition:
 
 ;===================================================================================================
 
+; The source line is |099FE6| JSL ValidateAbilityToNag.
 ValidateAbilityToNag:
 |07F449| LDA.b $5D
 
@@ -23990,6 +24992,7 @@ ValidateAbilityToNag:
 
 ;===================================================================================================
 
+; The source line is |02A04C| JSL ApproachTheTriforce.
 ApproachTheTriforce:
 |07F476| PHB
 |07F477| PHK
@@ -24039,6 +25042,24 @@ ApproachTheTriforce:
 
 ;===================================================================================================
 
+; The source line is |058908| JSL CheckIfLinkIsBusy.
+; The source line is |05AFA8| JSL CheckIfLinkIsBusy.
+; The source line is |05E1B3| JSL CheckIfLinkIsBusy.
+; The source line is |05E25C| JSL CheckIfLinkIsBusy.
+; The source line is |05E29B| JSL CheckIfLinkIsBusy.
+; The source line is |05E441| JSL CheckIfLinkIsBusy.
+; The source line is |05EA8E| JSL CheckIfLinkIsBusy.
+; The source line is |05EE7C| JSL CheckIfLinkIsBusy.
+; The source line is |05EFB8| JSL CheckIfLinkIsBusy.
+; The source line is |05F037| JSL CheckIfLinkIsBusy.
+; The source line is |05F331| JSL CheckIfLinkIsBusy.
+; The source line is |05F89E| JSL CheckIfLinkIsBusy.
+; The source line is |06B96A| JSL CheckIfLinkIsBusy.
+; The source line is |06BD28| JSL CheckIfLinkIsBusy.
+; The source line is |06C50D| JSL CheckIfLinkIsBusy.
+; The source line is |06C7B1| JSL CheckIfLinkIsBusy.
+; The source line is |0DC534| JSL CheckIfLinkIsBusy.
+; The source line is |1EE04A| JSL CheckIfLinkIsBusy.
 CheckIfLinkIsBusy:
 |07F4AA| PHX
 
@@ -24083,6 +25104,7 @@ CheckIfLinkIsBusy:
 
 ;===================================================================================================
 
+; The source line is |1EFBC0| JSL ValidatePipeEntry.
 ValidatePipeEntry:
 |07F4CB| LDX.b #$04
 
@@ -24189,6 +25211,7 @@ SignTextOverworld:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07B4E8| LDA.w SignTextUnderworld,Y.
 SignTextUnderworld:
 |07F5F7| dw $00B2, $00B2, $00B2, $00C5 ; 0000, 0001, 0002, 0003
 |07F5FF| dw $00B2, $00B2, $00B2, $00B2 ; 0004, 0005, 0006, 0007
@@ -24399,6 +25422,8 @@ RunBlindingWhiteThenRestoreOrBlack:
 
 ;===================================================================================================
 
+; The source line is |04E865| JML RestorePalette.
+; The source line is |07F8F9| BNE RestorePalette.
 RestorePalette:
 |07F91C| CMP.w #$0000
 |07F91F| BNE .exit
@@ -24454,6 +25479,7 @@ RestorePalette:
 
 ;===================================================================================================
 
+; The source line is |07FA81| LDA.w Palettes_BlueThunder1,Y.
 Palettes_BlueThunder1:
 ; #RRGGBB :  202010, 383018, 504028, 685028, B0F8F8, 2050B0, 88B0F0
 |07F97B| dw  $0884,  $0CC7,  $150A,  $154D,  $7FF6,  $5944,  $7AD1
@@ -24499,11 +25525,15 @@ Palettes_GanonTowerFlash:
 
 ;===================================================================================================
 
+; The source line is |07FA15| BNE EXIT_07FA11.
+; The source line is |07FA23| BNE EXIT_07FA11.
 #EXIT_07FA11:
 |07FA11| RTL
 
 ;===================================================================================================
 
+; The source line is |00F9FE| JSL FlashGanonTowerPalette.
+; The source line is |02A4D4| JSL FlashGanonTowerPalette.
 FlashGanonTowerPalette:
 |07FA12| LDA.w $04C6
 |07FA15| BNE EXIT_07FA11
@@ -24669,6 +25699,7 @@ FlashGanonTowerPalette:
 
 ;===================================================================================================
 
+; The source line is |02ECB4| JSL ApplyOverworldOverlay.
 ApplyOverworldOverlay:
 |07FAE2| PHB
 
@@ -24889,6 +25920,12 @@ OverworldOverlay_BonkRocks:
 
 ;===================================================================================================
 
+; The source line is |07FCBA| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FCC0| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FCC6| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FCCC| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FEEE| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FF9E| JMP.w OverworldOverlay_DrawRevealedStairs.
 OverworldOverlay_DrawRevealedStairs:
 |07FC44| LDA.w #$0912 ; Entrance stairs top left
 |07FC47| STA.w $7E2000,X
