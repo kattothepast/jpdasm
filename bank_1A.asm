@@ -15480,6 +15480,8 @@ site *
 ; FREE ROM: 0x49
 ; including garbage
 ;===================================================================================================
+; No label references these bytes. They follow the SPC end-of-transfer marker.
+; Bytes: $77, $00, $00, $00, $00, $01, $FF, $00, $00
 GARBAGE_1AD337:
 |1AD337| db $77, $00, $00, $00, $00, $01, $FF, $00, $00
 
@@ -22787,6 +22789,8 @@ site *
 ; FREE ROM: 0xDC
 ; including garbage
 ;===================================================================================================
+; No label references these bytes. They follow the SPC end-of-transfer marker.
+; Bytes: $34, $00, $00, $00, $00, $01, $FF, $00, $00, $00, $00, $00
 GARBAGE_1AF424:
 |1AF424| db $34, $00, $00, $00, $00, $01, $FF, $00, $00, $00, $00, $00
 

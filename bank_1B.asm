@@ -11254,6 +11254,8 @@ site *
 ; FREE ROM: 0x629
 ; including garbage
 ;===================================================================================================
+; No label references these bytes. They follow the SPC end-of-transfer marker.
+; Bytes: $C0, $00, $00, $00, $00, $01, $FF, $00, $00
 GARBAGE_1BB1D7:
 |1BB1D7| db $C0, $00, $00, $00, $00, $01, $FF, $00, $00
 
