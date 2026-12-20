@@ -5849,8 +5849,8 @@ DrawSwordSwingTip:
 |0DAD81| RTS
 
 ;===================================================================================================
-; This has a caller, but it seems the branch that skips over it is always taken in practice.
-; TODO should still figure out what this routine does
+; DrawLinksWeapon calls this only when CARRY bit 2 is set.
+; It writes up to four OAM entries from the tables below, skipping any $FF index.
 ;===================================================================================================
 pool UnusedWeaponSettings
 
@@ -5886,9 +5886,7 @@ endpool
 UnusedWeaponSettings:
 |0DADB6| SEP #$30
 
-; The usage here doesn't make much sense either.
-; If this routine were reachable, it would always enter with A=04.
-; That means X will always be 00.
+; A is shifted twice, then FindMostSignificantBit selects .offset.
 |0DADB8| LSR A
 |0DADB9| LSR A
 |0DADBA| JSR FindMostSignificantBit
@@ -18376,9 +18374,10 @@ UpdateHUDBuffer:
 |0DFD19| RTS
 
 ;===================================================================================================
-; TODO figure out what this was maybe meant to do
-; some sort of in game tile editor using $020B?
-; HUD_DisplayDebugTiles?
+; No label references this entry.
+; It returns unless MAGPOW bit 5 is set.
+; DEBUG_7E020B selects HUD tiles at $7EC742, or clears that span when the value is at least $20,
+; MODE is not $0E, and $1A bit 2 is set.
 ;===================================================================================================
 UNREACHABLE_0DFD1A:
 |0DFD1A| REP #$30
@@ -18441,7 +18440,7 @@ UNREACHABLE_0DFD1A:
 |0DFD6C| BRA .skip_ahead
 
 ;---------------------------------------------------------------------------------------------------
-; This is extra unreachable!
+; The BRA above skips this write of HUD tiles $20A5 and $20A6.
 ;---------------------------------------------------------------------------------------------------
 #UNREACHABLE_0DFD6E:
 |0DFD6E| LDA.w #$20A5
