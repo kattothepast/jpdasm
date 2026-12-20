@@ -21,6 +21,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079FC2| JSL Ancilla_AddHitStars.
+; The source line is |07A38D| JSL Ancilla_AddHitStars.
 Ancilla_AddHitStars:
 |098024| PHB
 |098025| PHK
@@ -114,6 +116,7 @@ Ancilla_AddHitStars:
 
 ;===================================================================================================
 
+; The source line is |079A3E| JSL AncillaAdd_Blanket.
 AncillaAdd_Blanket:
 |098091| PHB
 |098092| PHK
@@ -156,6 +159,41 @@ AncillaAdd_Blanket:
 
 ;===================================================================================================
 
+; The source line is |09808C| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0980FA| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0981A8| BRL SetAncillaCoordinatesAndExit.
+; The source line is |09833A| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098919| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098AA1| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C26| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C40| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C5A| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C98| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098DB9| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098E35| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098EC9| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098F63| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098F91| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098FE1| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |098FF8| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |09906F| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099146| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0991AA| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0991E3| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |099293| BRL SetAncillaCoordinatesAndExit.
+; The source line is |09936C| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |0993A9| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0993D0| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0994AD| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0994E4| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099570| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099641| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0997B5| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099832| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0998CA| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099ADF| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099B4F| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |099C1F| BRL SetAncillaCoordinatesAndExit.
 SetAncillaCoordinatesAndExit:
 |0980C3| JSR SetAncillaCoordinates
 
@@ -165,6 +203,7 @@ SetAncillaCoordinatesAndExit:
 
 ;===================================================================================================
 
+; The source line is |079A5C| JSL AncillaAdd_Snoring.
 AncillaAdd_Snoring:
 |0980C8| PHB
 |0980C9| PHK
@@ -207,6 +246,8 @@ AncillaAdd_Snoring:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0980CE| BCS EXIT_0980FD.
+; The source line is |098125| BCS EXIT_0980FD.
 #EXIT_0980FD:
 |0980FD| PLB
 
@@ -246,6 +287,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A143| JSL AncillaAdd_Bomb.
 AncillaAdd_Bomb:
 |09811F| PHB
 |098120| PHK
@@ -454,6 +496,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A0D4| JSL AncillaAdd_Boomerang.
 AncillaAdd_Boomerang:
 |098209| PHB
 |09820A| PHK
@@ -717,6 +760,7 @@ AncillaAdd_Boomerang:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |098300| BCS AncillaAdd_BoomerangAsClink.
 AncillaAdd_BoomerangAsClink:
 |09833F| STZ.w $0C4A,X
 |098342| STZ.w $035F
@@ -1332,6 +1376,17 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C4DE| LDA.l AncillaAdd_ItemReceipt.prop,X.
+; The source line is |06C4EE| LDA.l AncillaAdd_ItemReceipt.width,X.
+; The source line is |0799F7| JSL AncillaAdd_ItemReceipt.
+; The source line is |07B589| LDA.l AncillaAdd_ItemReceipt.sram_write+0,X.
+; The source line is |07B58F| LDA.l AncillaAdd_ItemReceipt.sram_write+1,X.
+; The source line is |08C6C8| LDA.l AncillaAdd_ItemReceipt.prop,X.
+; The source line is |08C6DE| LDA.l AncillaAdd_ItemReceipt.width,X.
+; The source line is |08C6F9| LDA.l AncillaAdd_ItemReceipt.prop,X.
+; The source line is |098A36| LDA.w AncillaAdd_ItemReceipt.item_gfx_index,Y.
+; The source line is |098AE9| LDA.w AncillaAdd_ItemReceipt.item_gfx_index,Y.
+; The source line is |098BCD| LDA.w AncillaAdd_ItemReceipt.item_gfx_index,Y.
 AncillaAdd_ItemReceipt:
 |0985E2| PHB
 |0985E3| PHK
@@ -2101,6 +2156,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |098763| JSR ItemReceipt_GiveBottledItem.
 ItemReceipt_GiveBottledItem:
 |09892A| STY.b $0C
 
@@ -2221,6 +2277,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C82A| JSL AncillaAdd_TossedPondItem.
 AncillaAdd_TossedPondItem:
 |098A1E| PHB
 |098A1F| PHK
@@ -2316,6 +2373,8 @@ AncillaAdd_TossedPondItem:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |098A27| BCS EXIT_098AA4.
+; The source line is |098ADC| BRA EXIT_098AA4.
 #EXIT_098AA4:
 |098AA4| PLB
 
@@ -2357,6 +2416,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C5D1| JSL AddHappinessPondRupees.
 AddHappinessPondRupees:
 |098ACC| PHB
 |098ACD| PHK
@@ -2478,6 +2538,7 @@ AddHappinessPondRupees:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |098BB6| BCS EXIT_098B7A.
 #EXIT_098B7A:
 |098B7A| PLB
 
@@ -2552,6 +2613,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05A523| JSL AncillaAdd_FallingPrize.
+; The source line is |07859F| JSL AncillaAdd_FallingPrize.
+; The source line is |07862A| JSL AncillaAdd_FallingPrize.
 AncillaAdd_FallingPrize:
 |098BAD| PHB
 |098BAE| PHK
@@ -2696,6 +2760,7 @@ UNREACHABLE_098C5D:
 
 ;===================================================================================================
 
+; The source line is |07A379| JSL AncillaAdd_DugUpFlute.
 AncillaAdd_DugUpFlute:
 |098C5F| PHB
 |098C60| PHK
@@ -2749,6 +2814,7 @@ AncillaAdd_DugUpFlute:
 
 ;===================================================================================================
 
+; The source line is |079E49| JSL AncillaAdd_ChargedSpinAttackSparkle.
 AncillaAdd_ChargedSpinAttackSparkle:
 |098C9D| PHB
 |098C9E| PHK
@@ -2820,6 +2886,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A43B| JSL AncillaAdd_ExplodingWeatherVane.
 AncillaAdd_ExplodingWeatherVane:
 |098CFD| PHB
 |098CFE| PHK
@@ -2903,6 +2970,7 @@ AncillaAdd_ExplodingWeatherVane:
 
 ;===================================================================================================
 
+; The source line is |08D0BD| JSL AncillaAdd_CutsceneDuck.
 AncillaAdd_CutsceneDuck:
 |098D7C| PHB
 |098D7D| PHK
@@ -2953,6 +3021,8 @@ AncillaAdd_CutsceneDuck:
 
 ;===================================================================================================
 
+; The source line is |08E206| JSL AncillaAdd_SomariaPlatformPoof.
+; The source line is |08E445| JSL AncillaAdd_SomariaPlatformPoof.
 AncillaAdd_SomariaPlatformPoof:
 |098DBE| LDA.b #$39 ; ANCILLA 39
 |098DC0| STA.w $0C4A,X
@@ -2988,6 +3058,7 @@ AncillaAdd_SomariaPlatformPoof:
 
 ;===================================================================================================
 
+; The source line is |09A2E8| JSL AncillaAdd_SuperBombExplosion.
 AncillaAdd_SuperBombExplosion:
 |098DE5| PHB
 |098DE6| PHK
@@ -3052,6 +3123,7 @@ AncillaAdd_SuperBombExplosion:
 
 ;===================================================================================================
 
+; The source line is |09F6A1| JSL ConfigureRevivalAncillae.
 ConfigureRevivalAncillae:
 |098E3A| PHB
 |098E3B| PHK
@@ -3160,6 +3232,7 @@ ConfigureRevivalAncillae:
 
 ;===================================================================================================
 
+; The source line is |07AF44| JSL AncillaAdd_CaneOfByrnaInitSpark.
 AncillaAdd_CaneOfByrnaInitSpark:
 |098ECC| PHB
 |098ECD| PHK
@@ -3225,6 +3298,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A263| JSL AncillaAdd_LampFlame.
 AncillaAdd_LampFlame:
 |098F08| PHB
 |098F09| PHK
@@ -3276,6 +3350,7 @@ AncillaAdd_LampFlame:
 
 ;===================================================================================================
 
+; The source line is |07A39E| JSL AncillaAdd_ShovelDirt.
 AncillaAdd_ShovelDirt:
 |098F47| PHB
 |098F48| PHK
@@ -3308,6 +3383,7 @@ AncillaAdd_ShovelDirt:
 
 ;===================================================================================================
 
+; The source line is |0987D7| JSL AncillaAdd_MasterSwordCutscene.
 AncillaAdd_MasterSwordCutscene:
 |098F68| PHB
 |098F69| PHK
@@ -3365,6 +3441,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0790EA| JSL AncillaAdd_DashDust.
 AncillaAdd_DashDust:
 |098FA6| PHB
 |098FA7| PHK
@@ -3375,6 +3452,8 @@ AncillaAdd_DashDust:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07905C| JSL AncillaAdd_DashDust_charging.
+; The source line is |07B48E| JSL AncillaAdd_DashDust_charging.
 #AncillaAdd_DashDust_charging:
 |098FAD| PHB
 |098FAE| PHK
@@ -3473,6 +3552,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08A660| JSL AncillaAdd_BlastWallFireball.
 AncillaAdd_BlastWallFireball:
 |09901D| PHB
 |09901E| PHK
@@ -3580,6 +3660,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A04F| JSL AncillaAdd_Arrow.
 AncillaAdd_Arrow:
 |099090| PHB
 |099091| PHK
@@ -3660,6 +3741,7 @@ AncillaAdd_Arrow:
 
 ;===================================================================================================
 
+; The source line is |07AAF6| JSL AncillaAdd_BunnyPoof.
 AncillaAdd_BunnyPoof:
 |0990EE| PHB
 |0990EF| PHK
@@ -3692,6 +3774,11 @@ AncillaAdd_BunnyPoof:
 
 ;===================================================================================================
 
+; The source line is |07831D| JSL AncillaAdd_CapePoof.
+; The source line is |07836B| JSL AncillaAdd_CapePoof.
+; The source line is |07ADEE| JSL AncillaAdd_CapePoof.
+; The source line is |07AE34| JSL AncillaAdd_CapePoof.
+; The source line is |0986FA| JSL AncillaAdd_CapePoof.
 AncillaAdd_CapePoof:
 |099118| PHB
 |099119| PHK
@@ -3711,6 +3798,7 @@ AncillaAdd_CapePoof:
 
 ;===================================================================================================
 
+; The source line is |099116| BRA AncillaAdd_ArbitraryPoof.
 AncillaAdd_ArbitraryPoof:
 |09912E| STZ.w $0C5E,X
 
@@ -3733,6 +3821,8 @@ AncillaAdd_ArbitraryPoof:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0990F4| BCS EXIT_099149.
+; The source line is |09911E| BCS EXIT_099149.
 #EXIT_099149:
 |099149| PLB
 
@@ -3740,6 +3830,7 @@ AncillaAdd_ArbitraryPoof:
 
 ;===================================================================================================
 
+; The source line is |07AAE8| JSL AncillaAdd_DwarfPoof.
 AncillaAdd_DwarfPoof:
 |09914B| PHB
 |09914C| PHK
@@ -3814,6 +3905,8 @@ AncillaAdd_DwarfPoof:
 
 ;===================================================================================================
 
+; The source line is |01DB3B| JML AncillaAdd_BushPoof.
+; The source line is |1BBF14| JSL AncillaAdd_BushPoof.
 AncillaAdd_BushPoof:
 |0991AF| PHB
 |0991B0| PHK
@@ -3858,6 +3951,8 @@ AncillaAdd_BushPoof:
 
 ;===================================================================================================
 
+; The source line is |0785CE| JSL AncillaAdd_EtherSpell.
+; The source line is |07A54F| JSL AncillaAdd_EtherSpell.
 AncillaAdd_EtherSpell:
 |0991E8| PHB
 |0991E9| PHK
@@ -3971,6 +4066,7 @@ AncillaAdd_EtherSpell:
 
 ;===================================================================================================
 
+; The source line is |029BA1| JSL AncillaAdd_SwordUpSparkle.
 AncillaAdd_SwordUpSparkle:
 |099298| PHB
 |099299| PHK
@@ -4031,6 +4127,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A257| JSL AncillaAdd_MagicPowder.
+; The source line is |07A2E3| JSL AncillaAdd_MagicPowder.
+; The source line is |098EB2| ADC.w AncillaAdd_MagicPowder.offset_y,Y.
+; The source line is |098EC2| ADC.w AncillaAdd_MagicPowder.offset_x,Y.
 AncillaAdd_MagicPowder:
 |0992DC| PHB
 |0992DD| PHK
@@ -4169,6 +4269,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079DCE| JSL AncillaAdd_WallTapSpark.
 AncillaAdd_WallTapSpark:
 |099381| PHB
 |099382| PHK
@@ -4208,6 +4309,7 @@ AncillaAdd_WallTapSpark:
 
 ;===================================================================================================
 
+; The source line is |079D2C| JSL AncillaAdd_SwordSwingSparkle.
 AncillaAdd_SwordSwingSparkle:
 |0993AE| PHB
 |0993AF| PHK
@@ -4264,6 +4366,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079202| JSL AncillaAdd_DashTremor.
 AncillaAdd_DashTremor:
 |0993DF| PHB
 |0993E0| PHK
@@ -4358,6 +4461,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0891E9| JSL AncillaAdd_BoomerangWallClink.
+; The source line is |098360| JSL AncillaAdd_BoomerangWallClink.
 AncillaAdd_BoomerangWallClink:
 |099464| PHB
 |099465| PHK
@@ -4410,6 +4515,8 @@ AncillaAdd_BoomerangWallClink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099486| BCS EXIT_0994B0.
+; The source line is |0994BA| BCS EXIT_0994B0.
 #EXIT_0994B0:
 |0994B0| PLB
 
@@ -4417,6 +4524,7 @@ AncillaAdd_BoomerangWallClink:
 
 ;===================================================================================================
 
+; The source line is |08BED3| JSL AncillaAdd_HookshotWallClink.
 AncillaAdd_HookshotWallClink:
 |0994B2| PHB
 |0994B3| PHK
@@ -4463,11 +4571,15 @@ AncillaAdd_HookshotWallClink:
 
 ;===================================================================================================
 
+; The source line is |0994F0| BCS EXIT_099573_bounce.
+; The source line is |0994F5| BCS EXIT_099573_bounce.
 #EXIT_099573_bounce:
 |0994E7| BRL EXIT_099573
 
 ;===================================================================================================
 
+; The source line is |07A447| JSL AncillaAdd_Duck_take_off.
+; The source line is |07A45B| JSL AncillaAdd_Duck_take_off.
 AncillaAdd_Duck_take_off:
 |0994EA| PHB
 |0994EB| PHK
@@ -4494,6 +4606,7 @@ AncillaAdd_Duck_take_off:
 
 ;===================================================================================================
 
+; The source line is |0AB9A6| JSL AncillaAdd_Duck_drop_off.
 AncillaAdd_Duck_drop_off:
 |099509| PHB
 |09950A| PHK
@@ -4534,6 +4647,7 @@ AncillaAdd_Duck_drop_off:
 
 ;===================================================================================================
 
+; The source line is |099507| BRA AncillaAdd_ArbitraryDuck.
 AncillaAdd_ArbitraryDuck:
 |09953D| TYA
 |09953E| STA.w $0C54,X
@@ -4571,6 +4685,9 @@ AncillaAdd_ArbitraryDuck:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0994E7| BRL EXIT_099573.
+; The source line is |09950F| BCS EXIT_099573.
+; The source line is |099514| BCS EXIT_099573.
 #EXIT_099573:
 |099573| PLB
 
@@ -4578,6 +4695,7 @@ AncillaAdd_ArbitraryDuck:
 
 ;===================================================================================================
 
+; The source line is |07A760| JSL AncillaAdd_QuakeSpell.
 AncillaAdd_QuakeSpell:
 |099575| PHB
 |099576| PHK
@@ -4660,6 +4778,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A76F| JSL AncillaAdd_SpinAttackInitSpark.
+; The source line is |07A8E2| JSL AncillaAdd_SpinAttackInitSpark.
 AncillaAdd_SpinAttackInitSpark:
 |0995F7| PHB
 |0995F8| PHK
@@ -4763,6 +4883,10 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |08B230| LDA.l AncillaPanValues,X.
+; The source line is |08B4D1| LDA.l AncillaPanValues,X.
+; The source line is |08F63D| LDA.l AncillaPanValues,X.
+; The source line is |09972F| LDA.w AncillaPanValues,X.
 AncillaPanValues:
 |099676| db $80, $80, $80 ; left
 |099679| db $00, $00      ; middle
@@ -4770,6 +4894,7 @@ AncillaPanValues:
 
 ;===================================================================================================
 
+; The source line is |01C6F5| JSL AncillaAdd_BlastWall.
 AncillaAdd_BlastWall:
 |09967E| PHB
 |09967F| PHK
@@ -4902,6 +5027,9 @@ AncillaAdd_BlastWall:
 
 ;===================================================================================================
 
+; The source line is |089175| JSL AncillaAdd_SwordChargeSparkle.
+; The source line is |08CCBE| JSL AncillaAdd_SwordChargeSparkle.
+; The source line is |1CFD87| JSL AncillaAdd_SwordChargeSparkle.
 AncillaAdd_SwordChargeSparkle:
 |099743| PHB
 |099744| PHK
@@ -5023,6 +5151,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08A185| JSL AncillaAdd_SilverArrowSparkle.
 AncillaAdd_SilverArrowSparkle:
 |0997CA| PHB
 |0997CB| PHK
@@ -5109,6 +5238,8 @@ AncillaAdd_SilverArrowSparkle:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0997D9| BRL EXIT_099835.
+; The source line is |09985D| BRA EXIT_099835.
 #EXIT_099835:
 |099835| PLB
 
@@ -5146,6 +5277,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079F5A| JSL AncillaAdd_IceRodShot.
 AncillaAdd_IceRodShot:
 |09984F| PHB
 |099850| PHK
@@ -5277,6 +5409,18 @@ AncillaAdd_IceRodShot:
 
 ;===================================================================================================
 
+; The source line is |0786E9| JSL AncillaAdd_Splash.
+; The source line is |078794| JSL AncillaAdd_Splash.
+; The source line is |0787D1| JSL AncillaAdd_Splash.
+; The source line is |078A57| JSL AncillaAdd_Splash.
+; The source line is |078F27| JSL AncillaAdd_Splash.
+; The source line is |078F4D| JSL AncillaAdd_Splash.
+; The source line is |079600| JSL AncillaAdd_Splash.
+; The source line is |07ACD9| JSL AncillaAdd_Splash.
+; The source line is |07BC5B| JSL AncillaAdd_Splash.
+; The source line is |07BF87| JSL AncillaAdd_Splash.
+; The source line is |07C6FA| JSL AncillaAdd_Splash.
+; The source line is |07C9C3| JSL AncillaAdd_Splash.
 AncillaAdd_Splash:
 |0998E8| PHB
 |0998E9| PHK
@@ -5452,6 +5596,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C10D| JSL AncillaAdd_GraveStone.
 AncillaAdd_GraveStone:
 |0999D5| PHB
 |0999D6| PHK
@@ -5696,6 +5841,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AB50| JSL AncillaAdd_Hookshot.
 AncillaAdd_Hookshot:
 |099AFC| PHB
 |099AFD| PHK
@@ -5761,6 +5907,7 @@ AncillaAdd_Hookshot:
 
 ;===================================================================================================
 
+; The source line is |1AF5C8| JSL AncillaAdd_WaterfallSplash.
 AncillaAdd_WaterfallSplash:
 |099B54| PHB
 |099B55| PHK
@@ -5781,6 +5928,13 @@ AncillaAdd_WaterfallSplash:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099B5E| BCS EXIT_099B6D.
+; The source line is |099B63| BCS EXIT_099B6D.
+; The source line is |099B79| BNE EXIT_099B6D.
+; The source line is |099B83| BNE EXIT_099B6D.
+; The source line is |099B8B| BNE EXIT_099B6D.
+; The source line is |099B98| BCS EXIT_099B6D.
+; The source line is |099B9D| BCS EXIT_099B6D.
 #EXIT_099B6D:
 |099B6D| PLB
 
@@ -5788,6 +5942,7 @@ AncillaAdd_WaterfallSplash:
 
 ;===================================================================================================
 
+; The source line is |1AF5CF| JSL AncillaAdd_GTCutscene.
 AncillaAdd_GTCutscene:
 |099B6F| PHB
 |099B70| PHK
@@ -5916,6 +6071,7 @@ UNREACHABLE_099C22:
 
 ;===================================================================================================
 
+; The source line is |01CFA5| JSL AncillaAdd_DoorDebris.
 AncillaAdd_DoorDebris:
 |099C24| PHB
 |099C25| PHK
@@ -5935,6 +6091,9 @@ AncillaAdd_DoorDebris:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099C2E| BCS EXIT_099C39.
+; The source line is |099C40| BNE EXIT_099C39.
+; The source line is |099C46| BEQ EXIT_099C39.
 #EXIT_099C39:
 |099C39| PLB
 
@@ -5942,6 +6101,7 @@ AncillaAdd_DoorDebris:
 
 ;===================================================================================================
 
+; The source line is |0887E3| JSL BecomeSkullWoodsFire.
 BecomeSkullWoodsFire:
 |099C3B| PHB
 |099C3C| PHK
@@ -6029,6 +6189,47 @@ BecomeSkullWoodsFire:
 
 ;===================================================================================================
 
+; The source line is |098027| JSR AddAncilla.
+; The source line is |0980CB| JSR AddAncilla.
+; The source line is |098122| JSR AddAncilla.
+; The source line is |09820C| JSR AddAncilla.
+; The source line is |0985E5| JSR AddAncilla.
+; The source line is |098A24| JSR AddAncilla.
+; The source line is |098AD5| JSR AddAncilla.
+; The source line is |098BB3| JSR AddAncilla.
+; The source line is |098C62| JSR AddAncilla.
+; The source line is |098D00| JSR AddAncilla.
+; The source line is |098D84| JSR AddAncilla.
+; The source line is |098DE8| JSR AddAncilla.
+; The source line is |098EE0| JSR AddAncilla.
+; The source line is |098F0B| JSR AddAncilla.
+; The source line is |098F4A| JSR AddAncilla.
+; The source line is |098F6B| JSR AddAncilla.
+; The source line is |098FB4| JSR AddAncilla.
+; The source line is |0990F1| JSR AddAncilla.
+; The source line is |09911B| JSR AddAncilla.
+; The source line is |09914E| JSR AddAncilla.
+; The source line is |0991BD| JSR AddAncilla.
+; The source line is |0991EB| JSR AddAncilla.
+; The source line is |0992A8| JSR AddAncilla.
+; The source line is |0992DF| JSR AddAncilla.
+; The source line is |099384| JSR AddAncilla.
+; The source line is |0993B1| JSR AddAncilla.
+; The source line is |0993E7| JSR AddAncilla.
+; The source line is |099483| JSR AddAncilla.
+; The source line is |0994B7| JSR AddAncilla.
+; The source line is |0994F2| JSR AddAncilla.
+; The source line is |099511| JSR AddAncilla.
+; The source line is |099578| JSR AddAncilla.
+; The source line is |0995FC| JSR AddAncilla.
+; The source line is |099852| JSR AddAncilla.
+; The source line is |0998EB| JSR AddAncilla.
+; The source line is |0999D8| JSR AddAncilla.
+; The source line is |099AFF| JSR AddAncilla.
+; The source line is |099B60| JSR AddAncilla.
+; The source line is |099B9A| JSR AddAncilla.
+; The source line is |099C2B| JSR AddAncilla.
+; The source line is |099D07| JSR AddAncilla.
 AddAncilla:
 |099CCE| PHA
 
@@ -6077,6 +6278,7 @@ AddAncilla:
 
 ;===================================================================================================
 
+; The source line is |1CF640| JSL AddAncilla_bank09.
 AddAncilla_bank09:
 |099D04| PHB
 |099D05| PHK
@@ -6090,6 +6292,14 @@ AddAncilla_bank09:
 
 ;===================================================================================================
 
+; The source line is |098D7F| JSR CheckAncillaPresence.
+; The source line is |099095| JSR CheckAncillaPresence.
+; The source line is |0993E2| JSR CheckAncillaPresence.
+; The source line is |0994ED| JSR CheckAncillaPresence.
+; The source line is |09950C| JSR CheckAncillaPresence.
+; The source line is |099B5B| JSR CheckAncillaPresence.
+; The source line is |099B95| JSR CheckAncillaPresence.
+; The source line is |099D1D| JSR CheckAncillaPresence.
 CheckAncillaPresence:
 |099D0C| LDX.b #$05
 
@@ -6124,6 +6334,7 @@ CheckAncillaPresence_long:
 
 ;===================================================================================================
 
+; The source line is |09909D| JSR FindArrowAncillaSlot.
 FindArrowAncillaSlot:
 |099D22| PHA
 
@@ -6253,6 +6464,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088106| JSL Ancilla_CheckInitialTile_A.
+; The source line is |0982FC| JSL Ancilla_CheckInitialTile_A.
+; The source line is |099897| JSL Ancilla_CheckInitialTile_A.
+; The source line is |1CF6BE| JSL Ancilla_CheckInitialTile_A.
 Ancilla_CheckInitialTile_A:
 |099DBF| PHB
 |099DC0| PHK
@@ -6353,6 +6568,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08E112| JSL Ancilla_CheckInitialTileCollision_Class2.
+; The source line is |09816B| JSL Ancilla_CheckInitialTileCollision_Class2.
 Ancilla_CheckInitialTileCollision_Class2:
 |099E30| PHB
 |099E31| PHK
@@ -6432,6 +6649,7 @@ Ancilla_CheckInitialTileCollision_Class2:
 
 ;===================================================================================================
 
+; The source line is |09A1EC| JSL CheckBlindMaidenTrigger.
 CheckBlindMaidenTrigger:
 |099E7C| PHB
 |099E7D| PHK
@@ -6527,11 +6745,31 @@ CheckBlindMaidenTrigger:
 
 ;===================================================================================================
 
+; The source line is |099F06| LDA.w FollowerPriority,Y.
+; The source line is |099F50| LDA.w FollowerPriority,Y.
+; The source line is |09A13E| LDA.w FollowerPriority,Y.
+; The source line is |09A447| LDA.w FollowerPriority,X.
+; The source line is |09A913| LDA.w FollowerPriority,Y.
 FollowerPriority:
 |099EE4| db $20, $10, $30, $20
 
 ;===================================================================================================
 
+; The source line is |02824E| JSL InitializeFollower.
+; The source line is |0283C3| JSL InitializeFollower.
+; The source line is |028BFC| JSL InitializeFollower.
+; The source line is |029181| JSL InitializeFollower.
+; The source line is |0291AC| JSL InitializeFollower.
+; The source line is |02931D| JSL InitializeFollower.
+; The source line is |02953B| JSL InitializeFollower.
+; The source line is |0689BD| JSL InitializeFollower.
+; The source line is |06BD17| JSL InitializeFollower.
+; The source line is |0795A9| JSL InitializeFollower.
+; The source line is |07F326| JSL InitializeFollower.
+; The source line is |08DF5F| JSL InitializeFollower.
+; The source line is |09A2B0| JSL InitializeFollower.
+; The source line is |09A42B| JSL InitializeFollower.
+; The source line is |1EE4BD| JSL InitializeFollower.
 InitializeFollower:
 |099EE8| PHB
 |099EE9| PHK
@@ -6577,6 +6815,12 @@ InitializeFollower:
 
 ;===================================================================================================
 
+; The source line is |05ED5B| JSL BecomeFollower.
+; The source line is |06B2BF| JSL BecomeFollower.
+; The source line is |1EE106| JSL BecomeFollower.
+; The source line is |1EE1FD| JSL BecomeFollower.
+; The source line is |1EE8E6| JSL BecomeFollower.
+; The source line is |1EE9D2| JSL BecomeFollower.
 BecomeFollower:
 |099F25| PHB
 |099F26| PHK
@@ -6639,6 +6883,7 @@ BecomeFollower:
 
 ;===================================================================================================
 
+; The source line is |068365| JSL HandleFollower.
 HandleFollower:
 |099F7D| PHB
 |099F7E| PHK
@@ -6652,6 +6897,7 @@ HandleFollower:
 
 ;===================================================================================================
 
+; The source line is |09A17F| JMP.w (FollowerVectors,X).
 #FollowerVectors:
 |099F85| dw Follower_BasicMover   ; 0x01 - Zelda
 |099F87| dw Follower_OldMan       ; 0x02 - Old man that stops following you
@@ -6771,6 +7017,7 @@ HandleFollower:
 
 ;===================================================================================================
 
+; The pointer table entries are |099F8D| dw Follower_Telepathy and |099F9F| dw Follower_Telepathy.
 #Follower_Telepathy:
 .continue_a
 |09A010| SEP #$20
@@ -6783,6 +7030,8 @@ HandleFollower:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099FCC| BRL Follower_NoTimedMessage.
+; The source line is |09A014| BNE Follower_NoTimedMessage.
 Follower_NoTimedMessage:
 |09A017| SEP #$20
 
@@ -7063,6 +7312,9 @@ FollowerGameModeTest:
 
 ;===================================================================================================
 
+; The source line is |09A0F0| BRL RunFollower.
+; The source line is |09A0F7| BEQ RunFollower.
+; The source line is |09A169| BEQ RunFollower.
 RunFollower:
 |09A178| LDA.l $7EF3CC
 |09A17C| DEC A
@@ -7304,11 +7556,13 @@ Follower_BasicMover:
 
 ;===================================================================================================
 
+; The source line is |09A2A4| BNE EXIT_09A29D.
 #EXIT_09A29D:
 |09A29D| RTS
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09A0CA| BRL NotLiterallyFollowing.
 NotLiterallyFollowing:
 |09A29E| LDA.l $7EF3D1
 |09A2A2| CMP.b $1B
@@ -7650,6 +7904,12 @@ Follower_OldManUnused:
 
 ;===================================================================================================
 
+; The source line is |09A2F2| BRL DoFollowerLayers.
+; The source line is |09A412| BNE DoFollowerLayers.
+; The source line is |09A416| BNE DoFollowerLayers.
+; The source line is |09A41C| BEQ DoFollowerLayers.
+; The source line is |09A424| BEQ DoFollowerLayers.
+; The source line is |09A429| BCS DoFollowerLayers.
 DoFollowerLayers:
 |09A43C| LDA.l $7EF3D2
 |09A440| TAX
@@ -7696,6 +7956,8 @@ DoFollowerLayers:
 
 ;===================================================================================================
 
+; The source line is |09A2AB| JSR CheckFollowerProximityToLink.
+; The source line is |09A426| JSR CheckFollowerProximityToLink.
 CheckFollowerProximityToLink:
 |09A47A| DEC.w $02D2
 |09A47D| BPL .too_far
@@ -7807,6 +8069,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099FBB| BRL HandleFollowerMessageTrigger.
+; The source line is |09A1A7| JSR HandleFollowerMessageTrigger.
+; The source line is |09A332| JSR HandleFollowerMessageTrigger.
 HandleFollowerMessageTrigger:
 |09A58A| LDA.b $11
 |09A58C| BNE .fail_fast
@@ -8209,6 +8474,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09A29A| BRL AnimateAndDrawFollower.
+; The source line is |09A2D0| BRL AnimateAndDrawFollower.
+; The source line is |09A3F8| BRL AnimateAndDrawFollower.
 AnimateAndDrawFollower:
 |09A8F3| LDA.w $02F9
 |09A8F6| BEQ .do_indeed_draw
@@ -8279,12 +8547,14 @@ AnimateAndDrawFollower:
 
 ;===================================================================================================
 
+; The source line is |09A477| BRL AnimateFollower_preserved.
 AnimateFollower_preserved:
 |09A943| PHX
 |09A944| PHY
 
 ;===================================================================================================
 
+; The source line is |09A941| BRA AnimateFollower.
 AnimateFollower:
 |09A945| STA.b $05
 
@@ -8422,6 +8692,10 @@ AnimateFollower:
 
 ;===================================================================================================
 
+; The source line is |09A97B| BRA ActuallyDrawFollower.
+; The source line is |09A983| BRA ActuallyDrawFollower.
+; The source line is |09A9DA| BRA ActuallyDrawFollower.
+; The source line is |09A9E5| BRA ActuallyDrawFollower.
 ActuallyDrawFollower:
 |09A9EC| CLC
 |09A9ED| ADC.b $04
@@ -8857,6 +9131,10 @@ ActuallyDrawFollower:
 
 ;===================================================================================================
 
+; The source line is |09AA9C| JSR CalculateFollowerOAMCoords.
+; The source line is |09AAC8| JSR CalculateFollowerOAMCoords.
+; The source line is |09AB4E| JSR CalculateFollowerOAMCoords.
+; The source line is |09ABB0| JSR CalculateFollowerOAMCoords.
 CalculateFollowerOAMCoords:
 |09ABE5| REP #$20
 
@@ -8895,6 +9173,8 @@ CalculateFollowerOAMCoords:
 
 ;===================================================================================================
 
+; The source line is |09A5EB| JSR CheckForMessageTrigger.
+; The source line is |09A62F| JSR CheckForMessageTrigger.
 CheckForMessageTrigger:
 |09AC12| REP #$20
 
@@ -8954,6 +9234,12 @@ CheckForMessageTrigger:
 
 ;===================================================================================================
 
+; The source line is |00F98C| JSL TerminateSelectInteractives.
+; The source line is |028A0E| JSL TerminateSelectInteractives.
+; The source line is |029B9D| JSL TerminateSelectInteractives.
+; The source line is |029D65| JSL TerminateSelectInteractives.
+; The source line is |0BFFEE| JSL TerminateSelectInteractives.
+; The source line is |1ECD79| JSL TerminateSelectInteractives.
 TerminateSelectInteractives:
 |09AC57| PHB
 |09AC58| PHK
@@ -9063,6 +9349,7 @@ TerminateSelectInteractives:
 
 ;===================================================================================================
 
+; The source line is |02AB89| JSL RemoveKikiAndLocksmith.
 RemoveKikiAndLocksmith:
 |09ACDF| LDA.l $7EF3CC
 |09ACE3| CMP.b #$0A ; FOLLOWER 0A
@@ -9080,6 +9367,11 @@ RemoveKikiAndLocksmith:
 
 ;===================================================================================================
 
+; The source line is |0980C3| JSR SetAncillaCoordinates.
+; The source line is |098E6B| JSR SetAncillaCoordinates.
+; The source line is |098F37| JSR SetAncillaCoordinates.
+; The source line is |0990E5| JSR SetAncillaCoordinates.
+; The source line is |099920| JSR SetAncillaCoordinates.
 SetAncillaCoordinates:
 |09ACF2| LDA.b $00
 |09ACF4| STA.w $0BFA,X
@@ -9097,6 +9389,9 @@ SetAncillaCoordinates:
 
 ;===================================================================================================
 
+; The source line is |0994C7| JSR CopyAncillaCoordinates.
+; The source line is |099770| JSR CopyAncillaCoordinates.
+; The source line is |0997F7| JSR CopyAncillaCoordinates.
 CopyAncillaCoordinates:
 |09AD07| LDA.w $0BFA,X
 |09AD0A| STA.b $00
@@ -9114,6 +9409,7 @@ CopyAncillaCoordinates:
 
 ;===================================================================================================
 
+; The source line is |08E0B2| JSL AncillaAdd_ExplodingSomariaBlock.
 AncillaAdd_ExplodingSomariaBlock:
 |09AD1C| PHB
 |09AD1D| PHK
@@ -9169,6 +9465,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08C45B| JSL Ancilla_AddRupees.
+; The source line is |08C553| JSL Ancilla_AddRupees.
 Ancilla_AddRupees:
 |09AD58| PHB
 |09AD59| PHK
@@ -9267,6 +9565,8 @@ Ancilla_AddRupees:
 
 ;===================================================================================================
 
+; The source line is |06C524| JSL TerminateSparkles.
+; The source line is |099B8D| JSL TerminateSparkles.
 TerminateSparkles:
 |09ADB3| PHX
 
@@ -9320,6 +9620,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08BCBB| JSL DashDust_Motive.
 DashDust_Motive:
 |09ADE0| PHB
 |09ADE1| PHK
@@ -9391,6 +9692,8 @@ NULL_09AE2A:
 
 ;===================================================================================================
 
+; The source line is |05FB1A| JSL SpawnSuperficialExplosion.
+; The source line is |1EF6D6| JSL SpawnSuperficialExplosion.
 SpawnSuperficialExplosion:
 |09AE40| LDA.b #$4A ; SPRITE 4A
 |09AE42| JSL SpawnSpriteDynamically
@@ -9436,6 +9739,7 @@ SpawnSuperficialExplosion:
 
 ;===================================================================================================
 
+; The source line is |05FBE4| JSL SpawnDummyDeathAnimation.
 SpawnDummyDeathAnimation:
 |09AE7E| LDA.b #$0B ; SPRITE 0B
 |09AE80| JSL SpawnSpriteDynamically
@@ -9472,6 +9776,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05FBB4| JSL SpawnCursedLightning.
 SpawnCursedLightning:
 |09AEA8| JSL .spawn_bolt
 |09AEAC| JSL .spawn_bolt
@@ -9568,6 +9873,16 @@ SpawnCursedLightning:
 
 ;===================================================================================================
 
+; The source line is |01C46D| JSL CheckIfScreenIsClear.
+; The source line is |01C498| JSL CheckIfScreenIsClear.
+; The source line is |01C7AF| JSL CheckIfScreenIsClear.
+; The source line is |028AF9| JSL CheckIfScreenIsClear.
+; The source line is |05A072| JSL CheckIfScreenIsClear.
+; The source line is |05A531| JSL CheckIfScreenIsClear.
+; The source line is |06FA32| JSL CheckIfScreenIsClear.
+; The source line is |09EDC5| JSL CheckIfScreenIsClear.
+; The source line is |09EE2A| JSL CheckIfScreenIsClear.
+; The source line is |1EB5CA| JSL CheckIfScreenIsClear.
 CheckIfScreenIsClear:
 |09AF32| PHX
 |09AF33| LDX.b #$0F
@@ -9611,6 +9926,10 @@ CheckIfScreenIsClear:
 
 ;===================================================================================================
 
+; The source line is |01C4C7| JSL CheckIfRoomIsClear.
+; The source line is |01C4D3| JSL CheckIfRoomIsClear.
+; The source line is |01C4DB| JSL CheckIfRoomIsClear.
+; The source line is |1ECBD5| JSL CheckIfRoomIsClear.
 CheckIfRoomIsClear:
 |09AF61| PHX
 |09AF62| LDX.b #$0F
@@ -9625,6 +9944,8 @@ CheckIfRoomIsClear:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09AF7D| BEQ FailBecauseOverlordsNotClear.
+; The source line is |09AF81| BEQ FailBecauseOverlordsNotClear.
 #FailBecauseOverlordsNotClear:
 |09AF70| PLX
 |09AF71| CLC
@@ -9637,6 +9958,7 @@ CheckIfRoomIsClear:
 
 ;===================================================================================================
 
+; The source line is |09AF5F| BRA CheckIfOverlordsClear.
 CheckIfOverlordsClear:
 |09AF76| LDX.b #$07
 
@@ -9661,6 +9983,8 @@ CheckIfOverlordsClear:
 
 ;===================================================================================================
 
+; The source line is |0283E2| JSL InitializeMirrorPortal.
+; The source line is |02B34F| JSL InitializeMirrorPortal.
 InitializeMirrorPortal:
 |09AF89| PHB
 |09AF8A| PHK
@@ -9718,6 +10042,8 @@ InitializeMirrorPortal:
 
 ;===================================================================================================
 
+; The source line is |02AE2D| JSL InitializeSpriteSlots.
+; The source line is |02BFF4| JSL InitializeSpriteSlots.
 InitializeSpriteSlots:
 |09AFD6| PHB
 |09AFD7| PHK
@@ -9785,6 +10111,7 @@ InitializeSpriteSlots:
 
 ;===================================================================================================
 
+; The source line is |059698| JSL SpawnFireballTail.
 SpawnFireballTail:
 |09B020| TXA
 |09B021| EOR.b $1A
@@ -9841,6 +10168,7 @@ SpawnFireballTail:
 
 ;===================================================================================================
 
+; The source line is |068361| JSL HandleUpperGarnishSlots_long.
 HandleUpperGarnishSlots_long:
 |09B06E| JSL HandleScreenFlash
 
@@ -9860,6 +10188,7 @@ HandleUpperGarnishSlots_long:
 
 ;===================================================================================================
 
+; The source line is |0683AA| JSL HandleLowerGarnishSlots_long.
 HandleLowerGarnishSlots_long:
 |09B07F| LDA.w $0FB4
 |09B082| BEQ .exit
@@ -9877,6 +10206,7 @@ HandleLowerGarnishSlots_long:
 
 ;===================================================================================================
 
+; The source line is |09B07A| JSR HandleUpperGarnishSlots.
 HandleUpperGarnishSlots:
 |09B08C| LDX.b #$1D
 
@@ -9891,6 +10221,7 @@ HandleUpperGarnishSlots:
 
 ;===================================================================================================
 
+; The source line is |09B087| JSR HandleLowerGarnishSlots.
 HandleLowerGarnishSlots:
 |09B097| LDX.b #$0E
 
@@ -9934,6 +10265,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09B08E| JSR HandleSingleGarnish.
+; The source line is |09B099| JSR HandleSingleGarnish.
 HandleSingleGarnish:
 |09B0B6| STX.w $0FA0
 
@@ -10206,6 +10539,8 @@ GarnishSpawn_PyramidDebris:
 
 ;===================================================================================================
 
+; The source line is |09B22F| BCS PyramidDebris_DeleteSelf.
+; The source line is |09B23C| BCS PyramidDebris_DeleteSelf.
 PyramidDebris_DeleteSelf:
 |09B20F| LDA.b #$00
 |09B211| STA.l $7FF800,X
@@ -10261,6 +10596,7 @@ Garnish13_PyramidDebris:
 
 ;===================================================================================================
 
+; The source line is |09B216| JSR Garnish_MoveXY.
 Garnish_MoveXY:
 |09B252| PHX
 
@@ -10275,6 +10611,7 @@ Garnish_MoveXY:
 
 ;===================================================================================================
 
+; The source line is |09B258| JSR Garnish_MoveY.
 Garnish_MoveY:
 |09B25C| LDA.l $7FF896,X
 
@@ -10549,6 +10886,7 @@ Garnish14_KakKidDashDust:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B138| dw Garnish0B_WaterTrail.
 #Garnish0B_WaterTrail:
 |09B3C2| LDA.l $7FF90E,X
 |09B3C6| LSR A
@@ -10695,6 +11033,8 @@ Garnish09_LightningTrail:
 
 ;===================================================================================================
 
+; The source line is |09B33C| JMP.w Garnish_CheckDamageToLink.
+; The source line is |09B3B6| JMP.w Garnish_CheckDamageToLink.
 Garnish_CheckDamageToLink:
 |09B459| TXA
 |09B45A| EOR.b $1A
@@ -10892,6 +11232,7 @@ Garnish05_SimpleSparkle:
 
 ;===================================================================================================
 
+; The source line is |09B524| BRA GarnishSparkle.
 GarnishSparkle:
 |09B52B| LSR A
 |09B52C| LSR A
@@ -11066,6 +11407,13 @@ Garnish04_LaserTrail:
 
 ;===================================================================================================
 
+; The source line is |09B24F| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B3E5| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B4F8| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B519| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B556| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B58A| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B5B7| BRA Garnish_FinalizeSmallOAMObject.
 Garnish_FinalizeSmallOAMObject:
 |09B5D6| INY
 
@@ -11078,6 +11426,22 @@ Garnish_FinalizeSmallOAMObject:
 
 ;===================================================================================================
 
+; The source line is |09B178| JSR Garnish_PrepOAMCoord.
+; The source line is |09B2CE| JSR Garnish_PrepOAMCoord.
+; The source line is |09B314| JSR Garnish_PrepOAMCoord.
+; The source line is |09B391| JSR Garnish_PrepOAMCoord.
+; The source line is |09B3CC| JSR Garnish_PrepOAMCoord.
+; The source line is |09B3EE| JSR Garnish_PrepOAMCoord.
+; The source line is |09B429| JSR Garnish_PrepOAMCoord.
+; The source line is |09B49E| JSR Garnish_PrepOAMCoord.
+; The source line is |09B4C6| JSR Garnish_PrepOAMCoord.
+; The source line is |09B4FB| JSR Garnish_PrepOAMCoord.
+; The source line is |09B52F| JSR Garnish_PrepOAMCoord.
+; The source line is |09B55D| JSR Garnish_PrepOAMCoord.
+; The source line is |09B591| JSR Garnish_PrepOAMCoord.
+; The source line is |09B5BB| JSR Garnish_PrepOAMCoord.
+; The source line is |09B6C0| JSR Garnish_PrepOAMCoord.
+; The source line is |09F0CB| JSR Garnish_PrepOAMCoord.
 Garnish_PrepOAMCoord:
 |09B5DE| LDA.l $7FF83C,X
 |09B5E2| SEC
@@ -11332,6 +11696,12 @@ Garnish02_MothulaBeamTrail:
 
 ;===================================================================================================
 
+; The source line is |09B339| JSR Garnish_FinalizeBigOAMObject.
+; The source line is |09B3B3| JMP.w Garnish_FinalizeBigOAMObject.
+; The source line is |09B416| JMP.w Garnish_FinalizeBigOAMObject.
+; The source line is |09B456| JSR Garnish_FinalizeBigOAMObject.
+; The source line is |09B4BD| JMP.w Garnish_FinalizeBigOAMObject.
+; The source line is |09B6DE| JMP.w Garnish_FinalizeBigOAMObject.
 Garnish_FinalizeBigOAMObject:
 |09B70C| INY
 
@@ -11344,6 +11714,7 @@ Garnish_FinalizeBigOAMObject:
 
 ;===================================================================================================
 
+; The source line is |09B779| JSR SpawnBoulder.
 SpawnBoulder:
 |09B714| LDA.b $1B
 |09B716| BNE .exit
@@ -11407,6 +11778,7 @@ SpawnBoulder:
 
 ;===================================================================================================
 
+; The source line is |068398| JSL HandleAllOverlords.
 HandleAllOverlords:
 |09B773| PHB
 |09B774| PHK
@@ -11443,6 +11815,7 @@ HandleAllOverlords:
 
 ;===================================================================================================
 
+; The source line is |09B78C| JSR Overlord_ExecuteSingle.
 Overlord_ExecuteSingle:
 |09B793| PHA
 
@@ -11963,6 +12336,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09BA11| JSR SpawnFlyingTile.
 SpawnFlyingTile:
 |09BA56| LDA.b #$94 ; SPRITE 94
 |09BA58| JSL SpawnSpriteDynamically
@@ -12314,6 +12688,7 @@ Overlord0F_FallingTiles_SouthToNorth:
 
 ;===================================================================================================
 
+; The source line is |09BBE1| JSR SpawnFallingTile.
 SpawnFallingTile:
 |09BC31| TXY
 |09BC32| PHX
@@ -12582,6 +12957,14 @@ UNREACHABLE_09BD8C:
 
 ;===================================================================================================
 
+; The source line is |09BCFE| ADC.w BlobSpawner.offset_x_low,X.
+; The source line is |09BD06| ADC.w BlobSpawner.offset_x_high,X.
+; The source line is |09BD0F| ADC.w BlobSpawner.offset_y_low,X.
+; The source line is |09BD17| ADC.w BlobSpawner.offset_y_high,X.
+; The source line is |09BDD2| ADC.w BlobSpawner.offset_x_low,X.
+; The source line is |09BDDA| ADC.w BlobSpawner.offset_x_high,X.
+; The source line is |09BDE3| ADC.w BlobSpawner.offset_y_low,X.
+; The source line is |09BDEB| ADC.w BlobSpawner.offset_y_high,X.
 BlobSpawner:
 
 .offset_x_low
@@ -12671,6 +13054,8 @@ Overlord04_Unused:
 
 ;===================================================================================================
 
+; The source line is |09BE69| JSR Overlord_PlayFallingSFX.
+; The source line is |09BEBD| JSR Overlord_PlayFallingSFX.
 #Overlord_PlayFallingSFX:
 |09BDFD| PHX
 |09BDFE| TYX
@@ -12762,6 +13147,7 @@ Overlord05_FallingStalfos:
 
 ;===================================================================================================
 
+; The source line is |09BE86| CMP.w OverlordAmbushTimers,X.
 OverlordAmbushTimers:
 |09BE6D| db  32,  48,  64,  80
 |09BE71| db  96, 112, 128, 144
@@ -12985,6 +13371,8 @@ Overlord03_VerticalCannon:
 
 ;===================================================================================================
 
+; The source line is |09BF57| JSR Overlord_SpawnCannonBall.
+; The source line is |09BFA5| JSR Overlord_SpawnCannonBall.
 Overlord_SpawnCannonBall:
 |09BFAF| LDA.b #$50 ; SPRITE 50
 |09BFB1| JSL SpawnSpriteDynamically
@@ -13096,6 +13484,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05E785| JSL CallThePolice.
 CallThePolice:
 |09C02F| PHB
 |09C030| PHK
@@ -13177,11 +13566,13 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C08F| BNE EXIT_09C08C.
 #EXIT_09C08C:
 |09C08C| RTS
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09B794| JSR Overlord_CheckIfActive.
 Overlord_CheckIfActive:
 |09C08D| LDA.b $1B
 |09C08F| BNE EXIT_09C08C
@@ -13291,6 +13682,10 @@ Overlord_CheckIfActive:
 
 ;===================================================================================================
 
+; The source line is |028256| JSL Underworld_ResetSprites.
+; The source line is |028979| JSL Underworld_ResetSprites.
+; The source line is |028C16| JSL Underworld_ResetSprites.
+; The source line is |029338| JSL Underworld_ResetSprites.
 Underworld_ResetSprites:
 |09C114| PHB
 |09C115| PHK
@@ -13365,11 +13760,13 @@ Underworld_ResetSprites:
 
 ;===================================================================================================
 
+; The source line is |09C178| BEQ EXIT_09C175.
 #EXIT_09C175:
 |09C175| RTS
 
 ;===================================================================================================
 
+; The source line is |09C117| JSR Underworld_CacheTransSprites.
 Underworld_CacheTransSprites:
 |09C176| LDA.b $1B
 |09C178| BEQ EXIT_09C175
@@ -13477,6 +13874,9 @@ Underworld_CacheTransSprites:
 
 ;===================================================================================================
 
+; The source line is |09C120| JSL DisableAllEntities.
+; The source line is |09C44E| JSL DisableAllEntities.
+; The source line is |09C499| JSL DisableAllEntities.
 DisableAllEntities:
 |09C22F| LDX.b #$0F
 
@@ -13636,6 +14036,12 @@ SpriteSlotToDeathBit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068536| JSL ManuallySetDeathFlagUW.
+; The source line is |06D1A8| JSL ManuallySetDeathFlagUW.
+; The source line is |06FA3E| JSL ManuallySetDeathFlagUW.
+; The source line is |06FBF8| JSL ManuallySetDeathFlagUW.
+; The source line is |1DD3C4| JSL ManuallySetDeathFlagUW.
+; The source line is |1E9948| JSL ManuallySetDeathFlagUW.
 ManuallySetDeathFlagUW:
 |09C2F5| PHB
 |09C2F6| PHK
@@ -13851,6 +14257,7 @@ LoadSingleUnderworldSprite:
 
 ;===================================================================================================
 
+; The source line is |09C357| JSR LoadSingleUnderworldOverlord.
 LoadSingleUnderworldOverlord:
 |09C3E8| LDX.b #$07
 
@@ -13938,11 +14345,18 @@ LoadSingleUnderworldOverlord:
 
 ;===================================================================================================
 
+; The source line is |00F420| JSL ResetAllSprites.
+; The source line is |028252| JSL ResetAllSprites.
+; The source line is |02B336| JSL ResetAllSprites.
+; The source line is |02EA33| JSL ResetAllSprites.
+; The source line is |09F588| JSL ResetAllSprites.
+; The source line is |0BFFB0| JSL ResetAllSprites.
 ResetAllSprites:
 |09C44E| JSL DisableAllEntities
 
 ;===================================================================================================
 
+; The source line is |09C49D| JSL ResetSpriteBuffers.
 ResetSpriteBuffers:
 |09C452| STZ.w $0FDD
 |09C455| STZ.w $0FDC
@@ -14008,11 +14422,16 @@ ResetSpriteBuffers:
 
 ;===================================================================================================
 
+; The source line is |0283D8| JSL ResetAndReloadOverworldSprites.
+; The source line is |02AE31| JSL ResetAndReloadOverworldSprites.
+; The source line is |02B33A| JSL ResetAndReloadOverworldSprites.
+; The source line is |02EA37| JSL ResetAndReloadOverworldSprites.
 ResetAndReloadOverworldSprites:
 |09C499| JSL DisableAllEntities
 
 ;===================================================================================================
 
+; The source line is |02AB07| JSL ReloadOverworldSprites.
 ReloadOverworldSprites:
 |09C49D| JSL ResetSpriteBuffers
 
@@ -14029,6 +14448,7 @@ ReloadOverworldSprites:
 
 ;===================================================================================================
 
+; The source line is |09C4A4| JSR LoadOverworldSprites.
 LoadOverworldSprites:
 |09C4AC| LDA.w $040A
 |09C4AF| AND.b #$07
@@ -14189,6 +14609,7 @@ LoadOverworldSprites:
 
 ;===================================================================================================
 
+; The source line is |09C4A7| JSR ActivateAllNearbySprites.
 ActivateAllNearbySprites:
 |09C55E| LDA.b $E2
 |09C560| PHA
@@ -14240,6 +14661,7 @@ ActivateAllNearbySprites:
 
 ;===================================================================================================
 
+; The source line is |06833B| JSL ProximalSpriteActivation.
 ProximalSpriteActivation:
 |09C58F| PHB
 |09C590| PHK
@@ -14292,6 +14714,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C570| JSR ActivateSpriteWhenProximal_Horizontal.
+; The source line is |09C596| JSR ActivateSpriteWhenProximal_Horizontal.
+; The source line is |09C5A5| JSR ActivateSpriteWhenProximal_Horizontal.
 ActivateSpriteWhenProximal_Horizontal:
 |09C5BB| LDY.b #$00
 
@@ -14356,6 +14781,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C599| JSR ActivateSpriteWhenProximal_Vertical.
+; The source line is |09C5AF| JSR ActivateSpriteWhenProximal_Vertical.
 ActivateSpriteWhenProximal_Vertical:
 |09C5FA| LDY.b #$00
 
@@ -14409,6 +14836,7 @@ ActivateSpriteWhenProximal_Vertical:
 
 ;===================================================================================================
 
+; The source line is |09C4CB| LDX.w OverworldScreenSizeForLoading,Y.
 OverworldScreenSizeForLoading:
 |09C635| db $04, $04, $02, $04, $04, $04, $04, $02
 |09C63D| db $04, $04, $04, $04, $04, $04, $04, $04
@@ -14439,6 +14867,8 @@ OverworldScreenSizeForLoading:
 
 ;===================================================================================================
 
+; The source line is |09C5E3| JSR ProximityMotivatedLoad.
+; The source line is |09C622| JSR ProximityMotivatedLoad.
 ProximityMotivatedLoad:
 |09C6F5| REP #$20
 
@@ -14492,11 +14922,15 @@ ProximityMotivatedLoad:
 
 ;===================================================================================================
 
+; The source line is |09C767| AND.w OverworldAlivenessMasks,Y.
+; The source line is |09C7B1| ORA.w OverworldAlivenessMasks,Y.
+; The source line is |09C818| ORA.w OverworldAlivenessMasks,Y.
 OverworldAlivenessMasks:
 |09C731| db $80, $40, $20, $10, $08, $04, $02, $01
 
 ;===================================================================================================
 
+; The source line is |09C72A| JSR LoadProximaSpriteIfAlive.
 LoadProximaSpriteIfAlive:
 |09C739| REP #$20
 
@@ -14543,6 +14977,7 @@ LoadProximaSpriteIfAlive:
 
 ;===================================================================================================
 
+; The source line is |09C76C| JSR LoadSingleOverworldSprite.
 LoadSingleOverworldSprite:
 |09C770| LDA.b [$05]
 |09C772| CMP.b #$F4
@@ -14673,6 +15108,7 @@ LoadSingleOverworldSprite:
 
 ;===================================================================================================
 
+; The source line is |09C776| JSR LoadSingleOverworldOverlord.
 LoadSingleOverworldOverlord:
 |09C80B| LDX.b #$07
 
@@ -14758,6 +15194,7 @@ LoadSingleOverworldOverlord:
 
 ;===================================================================================================
 
+; The source line is |09C427| JSR InitSpawnedOverlord.
 InitSpawnedOverlord:
 |09C871| LDA.w $040A
 |09C874| STA.w $0CCA,X
@@ -20630,6 +21067,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09EDAA| BEQ VerifyExplosionPrize.
 VerifyExplosionPrize:
 |09EE0F| LDA.b #$02
 |09EE11| STA.w $0F20,X
@@ -20755,6 +21193,9 @@ VerifyExplosionPrize:
 
 ;===================================================================================================
 
+; The source line is |09EE1B| JMP.w SpawnExplosion.
+; The source line is |09EE41| JMP.w SpawnExplosion.
+; The source line is |09EE49| JMP.w SpawnExplosion.
 SpawnExplosion:
 |09EEAD| CMP.b #$40
 |09EEAF| BCC .delay
@@ -20885,6 +21326,10 @@ SpawnExplosion:
 
 ;===================================================================================================
 
+; The source line is |06EFF2| JSL KillFellowSprites.
+; The source line is |06F064| JSL KillFellowSprites.
+; The source line is |06F0D4| JSL KillFellowSprites.
+; The source line is |1DA331| JSL KillFellowSprites.
 KillFellowSprites:
 |09EF56| LDY.b #$0F
 
@@ -21179,6 +21624,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F0E3| JSR GarnishDraw_ThrownItemDebris.
 GarnishDraw_ThrownItemDebris:
 |09F198| LDA.l $7FF90E,X
 |09F19C| CMP.b #$10
@@ -21271,6 +21717,11 @@ GarnishDraw_ThrownItemDebris:
 
 ;===================================================================================================
 
+; The source line is |0599C9| JSL KillThisSprite.
+; The source line is |059AE9| JSL KillThisSprite.
+; The source line is |059E46| JSL KillThisSprite.
+; The source line is |06E493| JSL KillThisSprite.
+; The source line is |06FF73| JSL KillThisSprite.
 KillThisSprite:
 |09F1F8| LDA.w $0CAA,X
 |09F1FB| AND.b #$40
@@ -21350,6 +21801,8 @@ KillThisSprite:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C10E| AND.w SpriteDeathMasks,Y.
+; The source line is |09F22E| AND.l SpriteDeathMasks,X.
 SpriteDeathMasks:
 |09F24B| db $7F, $BF, $DF, $EF, $F7, $FB, $FD, $FE
 
@@ -21786,11 +22239,14 @@ GameOver_Finalize_GAMEOVR:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F508| BEQ EXIT_09F4AB.
 #EXIT_09F4AB:
 |09F4AB| RTS
 
 ;===================================================================================================
 
+; The source line is |09F566| LDA.l MaxHealthBasedSpawnHP,X.
+; The source line is |0EE6A3| LDA.l MaxHealthBasedSpawnHP,X.
 MaxHealthBasedSpawnHP:
 |09F4AC| db $18, $18, $18, $18, $18, $20, $20, $28
 |09F4B4| db $28, $30, $30, $38, $38, $38, $40, $40
@@ -21865,6 +22321,7 @@ GameOver_SaveAndOrContinue:
 
 ;===================================================================================================
 
+; The source line is |09F7BA| JMP.w GameOver_FadeAndRevive.
 GameOver_FadeAndRevive:
 |09F50F| LDA.b #$F1 ; SONG F1 - fade
 |09F511| STA.w $012C
@@ -22044,6 +22501,7 @@ GameOver_FadeAndRevive:
 
 ;===================================================================================================
 
+; The source line is |09F5A9| BEQ GameOver_SaveAndQuit.
 GameOver_SaveAndQuit:
 |09F601| LDA.l $7EF3C5
 |09F605| BEQ .no_progress
@@ -22130,6 +22588,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F4C1| JSR GameOver_AnimateChoiceFairy.
 GameOver_AnimateChoiceFairy:
 |09F677| PHB
 |09F678| PHK
@@ -22240,11 +22699,14 @@ GameOver_RiseALittle:
 
 ;===================================================================================================
 
+; The source line is |09F730| BRA GameOver_AriseAdvancement.
 GameOver_AriseAdvancement:
 |09F70F| INC.b $11
 
 ;===================================================================================================
 
+; The source line is |09F6BA| BNE GameOver_RunFairyRefill.
+; The source line is |09F71D| BNE GameOver_RunFairyRefill.
 GameOver_RunFairyRefill:
 |09F711| JSL RevivalFairy
 |09F715| JSL HandleItemRefills
@@ -22333,6 +22795,8 @@ GameOver_ResituateLink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F759| BNE EXIT_09F797.
+; The source line is |09F7B0| BNE EXIT_09F797.
 #EXIT_09F797:
 |09F797| RTS
 
@@ -22475,6 +22939,7 @@ Polyhedral_RunThread:
 
 ;===================================================================================================
 
+; The source line is |09F829| JSR Polyhedral_SetShapePointer.
 Polyhedral_SetShapePointer:
 |09F83D| REP #$30
 
@@ -22502,6 +22967,7 @@ Polyhedral_SetShapePointer:
 
 ;===================================================================================================
 
+; The source line is |09F82C| JSR Polyhedral_SetRotationMatrix.
 Polyhedral_SetRotationMatrix:
 |09F864| SEP #$30
 
@@ -22621,6 +23087,7 @@ Polyhedral_SetRotationMatrix:
 
 ;===================================================================================================
 
+; The source line is |09F82F| JSR Polyhedral_OperateRotation.
 Polyhedral_OperateRotation:
 |09F8FB| SEP #$30
 
@@ -22674,6 +23141,7 @@ Polyhedral_OperateRotation:
 
 ;===================================================================================================
 
+; The source line is |09F917| JSR Polyhedral_RotatePoint.
 Polyhedral_RotatePoint:
 |09F931| LDY.b $001F56
 
@@ -22798,6 +23266,7 @@ Polyhedral_RotatePoint:
 
 ;===================================================================================================
 
+; The source line is |09F91A| JSR Polyhedral_ProjectPoint.
 Polyhedral_ProjectPoint:
 |09F9D6| LDA.b $001F48
 |09F9D8| BPL .positive_a
@@ -22913,6 +23382,7 @@ Polyhedral_ProjectPoint:
 
 ;===================================================================================================
 
+; The source line is |09F832| JSR Polyhedral_DrawPolyhedron.
 Polyhedral_DrawPolyhedron:
 |09FA4F| SEP #$30
 
@@ -23036,6 +23506,7 @@ Polyhedral_DrawPolyhedron:
 
 ;===================================================================================================
 
+; The source line is |09FA8A| JSR Polyhedral_SetForegroundColor.
 Polyhedral_SetForegroundColor:
 |09FACA| LDA.b $001F01
 |09FACC| BNE Polyhedral_SetFGShadeColor
@@ -23048,6 +23519,7 @@ Polyhedral_SetForegroundColor:
 
 ;===================================================================================================
 
+; The source line is |09FAC0| JSR Polyhedral_SetBackgroundColor.
 Polyhedral_SetBackgroundColor:
 |09FAD7| LDA.b $001F01
 |09FAD9| BNE Polyhedral_SetBGShadeColor
@@ -23065,6 +23537,7 @@ Polyhedral_SetBackgroundColor:
 
 ;===================================================================================================
 
+; The source line is |09FAD9| BNE Polyhedral_SetBGShadeColor.
 Polyhedral_SetBGShadeColor:
 |09FAE8| REP #$20
 
@@ -23076,6 +23549,7 @@ Polyhedral_SetBGShadeColor:
 
 ;===================================================================================================
 
+; The source line is |09FACC| BNE Polyhedral_SetFGShadeColor.
 Polyhedral_SetFGShadeColor:
 |09FAF2| REP #$20
 
@@ -23083,6 +23557,7 @@ Polyhedral_SetFGShadeColor:
 
 ;===================================================================================================
 
+; The source line is |09FAF0| BRA Polyhedral_SetShadeColor.
 Polyhedral_SetShadeColor:
 |09FAF6| PHA
 
@@ -23132,6 +23607,7 @@ Polyhedral_SetShadeColor:
 
 ;===================================================================================================
 
+; The source line is |09FA83| JSR Polyhedral_CalculateCrossProduct.
 Polyhedral_CalculateCrossProduct:
 |09FB24| SEP #$05
 
@@ -23193,6 +23669,8 @@ Polyhedral_CalculateCrossProduct:
 
 ;===================================================================================================
 
+; The source line is |09F868| LDA.w Polyhedral_SineTable,Y.
+; The source line is |09F884| LDA.w Polyhedral_SineTable,Y.
 Polyhedral_SineTable:
 |09FB6D| db $00, $02, $03, $05, $06, $08, $09, $0B
 |09FB75| db $0C, $0E, $10, $11, $13, $14, $16, $17
@@ -23205,6 +23683,8 @@ Polyhedral_SineTable:
 
 ;===================================================================================================
 
+; The source line is |09F875| LDA.w Polyhedral_CosineTable,Y.
+; The source line is |09F891| LDA.w Polyhedral_CosineTable,Y.
 Polyhedral_CosineTable:
 |09FBAD| db $40, $40, $40, $40, $40, $40, $3F, $3F
 |09FBB5| db $3F, $3E, $3E, $3E, $3D, $3D, $3C, $3C
@@ -23248,6 +23728,9 @@ NULL_09FCAD:
 
 ;===================================================================================================
 
+; The source line is |09FAD2| JSL Polyhedral_SetColorMask.
+; The source line is |09FAE3| JSL Polyhedral_SetColorMask.
+; The source line is |09FB1F| JSL Polyhedral_SetColorMask.
 Polyhedral_SetColorMask:
 |09FCAE| PHP
 
@@ -23291,6 +23774,7 @@ Polyhedral_SetColorMask:
 
 ;===================================================================================================
 
+; The source line is |09F825| JSL Polyhedral_EmptyBitMapBuffer.
 Polyhedral_EmptyBitMapBuffer:
 |09FD04| PHP
 |09FD05| PHB
@@ -23313,6 +23797,8 @@ Polyhedral_EmptyBitMapBuffer:
 
 ;===================================================================================================
 
+; The source line is |09FA8D| JSL Polyhedral_DrawFace.
+; The source line is |09FAC3| JSL Polyhedral_DrawFace.
 Polyhedral_DrawFace:
 |09FD1E| PHP
 |09FD1F| PHB
@@ -23387,6 +23873,9 @@ Polyhedral_DrawFace:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09FD6A| BCS EXIT_09FD71.
+; The source line is |09FD9E| BCS EXIT_09FD71.
+; The source line is |09FDB2| BCS EXIT_09FD71.
 #EXIT_09FD71:
 |09FD71| PLB
 |09FD72| PLP
@@ -23395,6 +23884,7 @@ Polyhedral_DrawFace:
 
 ;===================================================================================================
 
+; The source line is |09FD6F| BCC Polyhedral_PaintBucket.
 Polyhedral_PaintBucket:
 
 .next
@@ -23488,6 +23978,7 @@ UNREACHABLE_09FDCC:
 
 ;===================================================================================================
 
+; The source line is |09FD74| JSR Polyhedral_FillLine.
 Polyhedral_FillLine:
 |09FDCF| LDA.b $001FE6
 |09FDD1| AND.b #$07
@@ -23541,6 +24032,7 @@ Polyhedral_FillLine:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09FE1E| BCC EXIT_09FE1B.
 EXIT_09FE1B:
 |09FE1B| SEP #$30
 
@@ -23548,6 +24040,7 @@ EXIT_09FE1B:
 
 ;===================================================================================================
 
+; The source line is |09FDE8| BNE Polyhedral_FillBigLine.
 Polyhedral_FillBigLine:
 |09FE1E| BCC EXIT_09FE1B
 
@@ -23637,6 +24130,10 @@ Polyhedral_FillBigLine:
 
 ;===================================================================================================
 
+; The source line is |09FDEC| LDA.l Polyhedral_LineFillMask.right,X.
+; The source line is |09FDF1| AND.l Polyhedral_LineFillMask.left,X.
+; The source line is |09FE29| LDA.l Polyhedral_LineFillMask.right,X.
+; The source line is |09FE71| LDA.l Polyhedral_LineFillMask.left,X.
 Polyhedral_LineFillMask:
 
 .left
@@ -23661,6 +24158,8 @@ Polyhedral_LineFillMask:
 
 ;===================================================================================================
 
+; The source line is |09FD67| JSR Polyhedral_SetLeft.
+; The source line is |09FD9B| JSR Polyhedral_SetLeft.
 Polyhedral_SetLeft:
 
 .restart
@@ -23764,6 +24263,8 @@ Polyhedral_SetLeft:
 
 ;===================================================================================================
 
+; The source line is |09FD6C| JSR Polyhedral_SetRight.
+; The source line is |09FDAF| JSR Polyhedral_SetRight.
 Polyhedral_SetRight:
 .restart
 |09FF1E| DEC.b $001FE0
@@ -23870,6 +24371,8 @@ Polyhedral_SetRight:
 
 ;===================================================================================================
 
+; The source line is |09F856| ADC.w #PolyhedralPropertyTable.
+; The source line is |09F860| MVN ^PolyhedralPropertyTable, ^PolyhedralPropertyTable.
 PolyhedralPropertyTable:
 
 .crystal
