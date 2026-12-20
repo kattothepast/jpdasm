@@ -5660,6 +5660,7 @@ NULL_0AB72A:
 Module0E_0A_FluteMenu:
 |0AB750| LDA.w $0200 ; INTSUB
 |0AB753| JSL JumpTableLocal
+; The jump table for |0AB753| JSL JumpTableLocal follows.
 |0AB757| dw WorldMap_FadeOut
 |0AB759| dw FluteMenu_LoadMap
 |0AB75B| dw WorldMap_LoadSpriteGFX
@@ -6147,6 +6148,7 @@ FluteMenu_FadeInAndQuack:
 Module0E_07_OverworldMap:
 |0AB9AF| LDA.w $0200 ; INTSUB
 |0AB9B2| JSL JumpTableLocal
+; The jump table for |0AB9B2| JSL JumpTableLocal follows.
 |0AB9B6| dw WorldMap_FadeOut
 |0AB9B8| dw WorldMap_LoadLightWorldMap
 |0AB9BA| dw WorldMap_LoadDarkWorldMap
@@ -9883,6 +9885,7 @@ NULL_0AE0B9:
 Module0E_03_UnderworldMap:
 |0AE0C0| LDA.w $0200 ; INTSUB
 |0AE0C3| JSL JumpTableLong
+; The jump table for |0AE0C3| JSL JumpTableLong follows.
 |0AE0C7| dl Module0E_03_00_DarkenAndPrep     ; 0x00
 |0AE0CA| dl Module0E_03_01_DrawMap           ; 0x01
 |0AE0CD| dl Module0E_03_02_BrightenMap       ; 0x02

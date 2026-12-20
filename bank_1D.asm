@@ -277,6 +277,7 @@ Sprite_D3_Stal:
 
 |1D8144| LDA.w $0D80,X
 |1D8147| JSL JumpTableLocal
+; The jump table for |1D8147| JSL JumpTableLocal follows.
 |1D814B| dw Stal_Dormant
 |1D814D| dw Stal_Active
 
@@ -476,6 +477,7 @@ Sprite_D2_FloppingFish:
 
 |1D825B| LDA.w $0D80,X
 |1D825E| JSL JumpTableLocal
+; The jump table for |1D825E| JSL JumpTableLocal follows.
 |1D8262| dw FloppingFish_CheckForWaterInit
 |1D8264| dw FloppingFish_Flop
 |1D8266| dw FloppingFish_PrepareLeap
@@ -1157,6 +1159,7 @@ Sprite_D0_Lynel:
 
 |1D867D| LDA.w $0D80,X
 |1D8680| JSL JumpTableLocal
+; The jump table for |1D8680| JSL JumpTableLocal follows.
 |1D8684| dw Lynel_TargetLink
 |1D8686| dw Lynel_ChaseLink
 |1D8688| dw Lynel_Fire
@@ -2023,6 +2026,7 @@ FireBat_Launched:
 
 |1D8BE1| LDA.w $0D80,X
 |1D8BE4| JSL JumpTableLocal
+; The jump table for |1D8BE4| JSL JumpTableLocal follows.
 |1D8BE8| dw FireBat_PositionSelfAndAnimateAndPrepareForLaunch
 |1D8BEA| dw FireBat_PositionSelfAndAnimate
 |1D8BEC| dw FireBat_LaunchedFlying
@@ -2759,6 +2763,7 @@ Sprite_D7_Ganon:
 |1D8F5B| LDA.w $0D80,X
 |1D8F5E| JSL JumpTableLocal
 
+; The jump table for |1D8F5E| JSL JumpTableLocal follows.
 |1D8F62| dw Ganon_Phase1_IntroduceSelf        ; 0x00
 |1D8F64| dw Ganon_Phase1_ThrowTrident         ; 0x01
 |1D8F66| dw Ganon_Phase1_WaitForTrident       ; 0x02
@@ -4784,6 +4789,7 @@ Sprite_CF_Swamola:
 
 |1D9CDC| LDA.w $0D80,X
 |1D9CDF| JSL JumpTableLocal
+; The jump table for |1D9CDF| JSL JumpTableLocal follows.
 |1D9CE3| dw Swamola_Emerge
 |1D9CE5| dw Swamola_Ascend
 |1D9CE7| dw Swamola_Wiggle
@@ -6016,6 +6022,7 @@ Blind_HandleAI:
 
 |1DA3BD| LDA.w $0DB0,X
 |1DA3C0| JSL JumpTableLocal
+; The jump table for |1DA3C0| JSL JumpTableLocal follows.
 |1DA3C4| dw Blind_THELIGHT       ; 0x00
 |1DA3C6| dw Blind_EscapeLight    ; 0x01
 |1DA3C8| dw Blind_Shimmy         ; 0x02
@@ -7240,6 +7247,7 @@ Trinexx_Initialize:
 |1DAD19| SEC
 |1DAD1A| SBC.b #$CB
 |1DAD1C| JSL JumpTableLocal
+; The jump table for |1DAD1C| JSL JumpTableLocal follows.
 |1DAD20| dw Trinexx_Initialize_Rock
 |1DAD22| dw Trinexx_Initialize_Fire
 |1DAD24| dw Trinexx_Initialize_Ice
@@ -7479,6 +7487,7 @@ Trinexx_FinalPhase:
 
 |1DAE5A| LDA.w $0D80,X
 |1DAE5D| JSL JumpTableLocal
+; The jump table for |1DAE5D| JSL JumpTableLocal follows.
 |1DAE61| dw Trinexx_Phase2_SnekAlongWall
 |1DAE63| dw Trinexx_Phase2_SnekAfterLink
 
@@ -8191,6 +8200,7 @@ Trinexx_RockHead_Phase1:
 .handle_ai
 |1DB23A| LDA.w $0D80,X
 |1DB23D| JSL JumpTableLocal
+; The jump table for |1DB23D| JSL JumpTableLocal follows.
 |1DB241| dw Trinexx_ChooseNextAction
 |1DB243| dw Trinexx_MoveBody
 |1DB245| dw Trinexx_PrepareLunge
@@ -9317,6 +9327,7 @@ Sidenexx:
 
 |1DB91A| LDA.w $0D80,X
 |1DB91D| JSL JumpTableLocal
+; The jump table for |1DB91D| JSL JumpTableLocal follows.
 |1DB921| dw Sidenexx_Dormant
 |1DB923| dw Sidenexx_Think
 |1DB925| dw Sidenexx_Move
@@ -10537,6 +10548,7 @@ Sprite_CA_ChainChomp:
 
 |1DBEFD| LDA.w $0D80,X
 |1DBF00| JSL JumpTableLocal
+; The jump table for |1DBF00| JSL JumpTableLocal follows.
 |1DBF04| dw ChainChomp_Idle
 |1DBF06| dw ChainChomp_Meander
 |1DBF08| dw ChainChomp_Lunge
@@ -11248,6 +11260,7 @@ Sprite_C9_Tektite:
 |1DC283| PLA
 |1DC284| DEC A
 |1DC285| JSL JumpTableLocal
+; The jump table for |1DC285| JSL JumpTableLocal follows.
 |1DC289| dw PhantomGanon
 |1DC28B| dw GanonTrident
 |1DC28D| dw FireBat_Spiral
@@ -11286,6 +11299,7 @@ Tektite:
 .airborne
 |1DC2C1| LDA.w $0D80,X
 |1DC2C4| JSL JumpTableLocal
+; The jump table for |1DC2C4| JSL JumpTableLocal follows.
 |1DC2C8| dw Tektite_Idle
 |1DC2CA| dw Tektite_Midjump
 |1DC2CC| dw Tektite_Bouncy
@@ -11575,6 +11589,7 @@ FairyCloud:
 .no_sfx
 |1DC436| LDA.w $0D80,X
 |1DC439| JSL JumpTableLocal
+; The jump table for |1DC439| JSL JumpTableLocal follows.
 |1DC43D| dw FairyCloud_ApproachLink
 |1DC43F| dw FairyCloud_WaitForHeal
 |1DC441| dw FairyCloud_Dissipate
@@ -11715,6 +11730,7 @@ BigFairy:
 
 |1DC4EE| LDA.w $0D80,X
 |1DC4F1| JSL JumpTableLocal
+; The jump table for |1DC4F1| JSL JumpTableLocal follows.
 |1DC4F5| dw BigFairy_WaitForLink
 |1DC4F7| dw BigFairy_DoAbsolutelyNothing
 
@@ -12039,6 +12055,7 @@ Pokey_FullStack:
 
 |1DC70E| LDA.w $0D80,X
 |1DC711| JSL JumpTableLocal
+; The jump table for |1DC711| JSL JumpTableLocal follows.
 |1DC715| dw Pokey_ResetBounce
 |1DC717| dw Pokey_MoveFaster
 
@@ -12463,6 +12480,7 @@ Sprite_C4_Thief:
 .dont_face_link
 |1DC8FF| LDA.w $0D80,X
 |1DC902| JSL JumpTableLocal
+; The jump table for |1DC902| JSL JumpTableLocal follows.
 |1DC906| dw Thief_Loitering
 |1DC908| dw Thief_Watching
 |1DC90A| dw Thief_Chasing
@@ -13257,6 +13275,7 @@ Gibo_Body:
 
 |1DCD55| LDA.w $0D80,X
 |1DCD58| JSL JumpTableLocal
+; The jump table for |1DCD58| JSL JumpTableLocal follows.
 |1DCD5C| dw Gibo_Mitosis
 |1DCD5E| dw Gibo_Osmosis
 |1DCD60| dw Gibo_ConsumeDaughter
@@ -13973,6 +13992,7 @@ CutsceneAgahnim_SpawnZeldaOnAltar:
 Sprite_C1_CutsceneAgahnim:
 |1DD234| LDA.w $0D90,X
 |1DD237| JSL JumpTableLocal
+; The jump table for |1DD237| JSL JumpTableLocal follows.
 |1DD23B| dw CutsceneAgahnim_Agahnim
 |1DD23D| dw CutsceneAgahnim_Zelda
 
@@ -14020,6 +14040,7 @@ CutsceneAgahnim_Agahnim:
 
 |1DD270| LDA.w $0D80,X
 |1DD273| JSL JumpTableLocal
+; The jump table for |1DD273| JSL JumpTableLocal follows.
 |1DD277| dw CutsceneAgahnim_HelloMyNameIs
 |1DD279| dw CutsceneAgahnim_LightAsAFeatherStiffAsABoard
 |1DD27B| dw CutsceneAgahnim_BanishZelda
@@ -14998,6 +15019,7 @@ Sprite_09_Moldorm:
 .no_tile_collision
 |1DD7F1| LDA.w $0D80,X
 |1DD7F4| JSL JumpTableLocal
+; The jump table for |1DD7F4| JSL JumpTableLocal follows.
 |1DD7F8| dw Moldorm_Move
 |1DD7FA| dw Moldorm_Turn
 |1DD7FC| dw Moldorm_Charge
@@ -15791,6 +15813,7 @@ Sprite_01_Vulture:
 
 |1DDC91| LDA.w $0D80,X
 |1DDC94| JSL JumpTableLocal
+; The jump table for |1DDC94| JSL JumpTableLocal follows.
 |1DDC98| dw Vulture_Perched
 |1DDC9A| dw Vulture_Circling
 
@@ -15998,6 +16021,7 @@ Sprite_00_Raven:
 
 |1DDD9D| LDA.w $0D80,X
 |1DDDA0| JSL JumpTableLocal
+; The jump table for |1DDDA0| JSL JumpTableLocal follows.
 |1DDDA4| dw Raven_Perched
 |1DDDA6| dw Raven_Rise
 |1DDDA8| dw Raven_Attack
@@ -16416,6 +16440,7 @@ TheCatfishHimself:
 
 |1DDFD7| LDA.w $0D80,X
 |1DDFDA| JSL JumpTableLocal
+; The jump table for |1DDFDA| JSL JumpTableLocal follows.
 |1DDFDE| dw Catfish_Sleep
 |1DDFE0| dw Catfish_TheRumbling
 |1DDFE2| dw Catfish_Surface
@@ -17256,6 +17281,7 @@ Sprite_BD_Vitreous:
 
 |1DE4DE| LDA.w $0D80,X
 |1DE4E1| JSL JumpTableLocal
+; The jump table for |1DE4E1| JSL JumpTableLocal follows.
 |1DE4E5| dw Vitreous_DunkedInGoo
 |1DE4E7| dw Vitreous_Lightningening
 |1DE4E9| dw Vitreous_Bouncing
@@ -18571,6 +18597,7 @@ Overlord19_ArmosCoordinator:
 .timer_done
 |1DEBFB| LDA.w $0B28,X
 |1DEBFE| JSL JumpTableLocal
+; The jump table for |1DEBFE| JSL JumpTableLocal follows.
 |1DEC02| dw ArmosCoordinator_WaitForWakeUp
 |1DEC04| dw ArmosCoordinator_CirclePosition
 |1DEC06| dw ArmosCoordinator_RotateKnights
@@ -19380,6 +19407,7 @@ RedArmosCrusher:
 .no_shake
 |1DEF9D| LDA.w $0ED0,X
 |1DEFA0| JSL JumpTableLocal
+; The jump table for |1DEFA0| JSL JumpTableLocal follows.
 |1DEFA4| dw RedArmosCrusher_TargetLink
 |1DEFA6| dw RedArmosCrusher_Jump
 |1DEFA8| dw RedArmosCrusher_Hover
@@ -20881,6 +20909,7 @@ Sprite_25_TalkingTree:
 .main
 |1DF94B| LDA.w $0E80,X
 |1DF94E| JSL JumpTableLocal
+; The jump table for |1DF94E| JSL JumpTableLocal follows.
 |1DF952| dw TalkingTree_Mouth
 |1DF954| dw TalkingTree_Eye
 
@@ -20895,6 +20924,7 @@ TalkingTree_Mouth:
 
 |1DF95F| LDA.w $0D80,X
 |1DF962| JSL JumpTableLocal
+; The jump table for |1DF962| JSL JumpTableLocal follows.
 |1DF966| dw TalkingTree_IdleWithBomb
 |1DF968| dw TalkingTree_DelayBomb
 |1DF96A| dw TalkingTree_SpitBomb
@@ -21457,6 +21487,7 @@ Sprite_D5_DiggingGameGuy:
 
 |1DFC48| LDA.w $0D80,X
 |1DFC4B| JSL JumpTableLocal
+; The jump table for |1DFC4B| JSL JumpTableLocal follows.
 |1DFC4F| dw DiggingGameGuy_Idle
 |1DFC51| dw DiggingGameGuy_OfferGame
 |1DFC53| dw DiggingGameGuy_UnblockEntrance
@@ -21703,6 +21734,7 @@ SpawnDiggingGamePrize:
 |1DFD6D| TAY
 
 |1DFD6E| JSL JumpTableLocal
+; The jump table for |1DFD6E| JSL JumpTableLocal follows.
 |1DFD72| dw DiggingGamePrize_CompensationPrize
 |1DFD74| dw DiggingGamePrize_CompensationPrize
 |1DFD76| dw DiggingGamePrize_CompensationPrize

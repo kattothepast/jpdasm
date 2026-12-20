@@ -16277,6 +16277,7 @@ RunInterface:
 Module0E_05_DesertPrayer:
 |00F8B1| LDA.b $B0 ; SUBSUB
 |00F8B3| JSL JumpTableLong
+; The jump table for |00F8B3| JSL JumpTableLong follows.
 |00F8B7| dl ResetTransitionPropsAndAdvance_ResetInterface_long
 |00F8BA| dl ApplyPaletteFilter
 |00F8BD| dl DesertPrayer_InitializeCutscene
@@ -16320,6 +16321,7 @@ DesertPrayer_WaitForInput:
 Module0E_06_Unused:
 |00F8E9| LDA.b $B0
 |00F8EB| JSL JumpTableLong
+; The jump table for |00F8EB| JSL JumpTableLong follows.
 |00F8EF| dl ResetTransitionPropsAndAdvance_ResetInterface_long
 |00F8F2| dl ApplyPaletteFilter
 |00F8F5| dl HandleRoomTranslucencyAndPalettes_long

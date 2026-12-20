@@ -393,6 +393,7 @@ Sprite_65_ArcheryGame:
 
 |058206| LDA.w $0D90,X
 |058209| JSL JumpTableLocal
+; The jump table for |058209| JSL JumpTableLocal follows.
 |05820D| dw ArcheryGameHost
 |05820F| dw OctorokTarget
 |058211| dw HandTarget
@@ -1198,6 +1199,7 @@ Sprite_63_DebirandoPit:
 .run_ai
 |0585CF| LDA.w $0D80,X
 |0585D2| JSL JumpTableLocal
+; The jump table for |0585D2| JSL JumpTableLocal follows.
 |0585D6| dw DebirandoPit_Closed
 |0585D8| dw DebirandoPit_Opening
 |0585DA| dw DebirandoPit_Open
@@ -1475,6 +1477,7 @@ Sprite_64_Debirando:
 
 |058753| LDA.w $0D80,X
 |058756| JSL JumpTableLocal
+; The jump table for |058756| JSL JumpTableLocal follows.
 |05875A| dw Debirando_Underground
 |05875C| dw Debirando_Emerge
 |05875E| dw Debirando_Shoot
@@ -1761,6 +1764,7 @@ SpriteDraw_Debirando:
 Sprite_62_MasterSword:
 |0588C5| LDA.w $0E80,X
 |0588C8| JSL JumpTableLocal
+; The jump table for |0588C8| JSL JumpTableLocal follows.
 |0588CC| dw MasterSword_Main
 |0588CE| dw MasterSword_LightFountain
 |0588D0| dw MasterSword_LightBeam
@@ -1802,6 +1806,7 @@ MasterSword_Main:
 .dont_draw
 |0588F5| LDA.w $0D80,X
 |0588F8| JSL JumpTableLocal
+; The jump table for |0588F8| JSL JumpTableLocal follows.
 |0588FC| dw MasterSword_InPedestal
 |0588FE| dw MasterSword_PendantsCircling
 |058900| dw MasterSword_TurnUpLights
@@ -2621,6 +2626,7 @@ MasterSword_Prop:
 
 |058D33| LDA.w $0D80,X
 |058D36| JSL JumpTableLocal
+; The jump table for |058D36| JSL JumpTableLocal follows.
 |058D3A| dw MasterSword_Prop_Floating
 |058D3C| dw MasterSword_Prop_Flashing
 |058D3E| dw MasterSword_Prop_FlyAwayNow
@@ -3938,6 +3944,7 @@ Sprite_59_LostWoodsBird:
 
 |05942F| LDA.w $0D80,X
 |059432| JSL JumpTableLocal
+; The jump table for |059432| JSL JumpTableLocal follows.
 |059436| dw LostWoodsBird_Descend
 |059438| dw LostWoodsBird_Ascend
 
@@ -4932,6 +4939,7 @@ Sprite_52_KingZora:
 
 |059961| LDA.w $0D80,X
 |059964| JSL JumpTableLocal
+; The jump table for |059964| JSL JumpTableLocal follows.
 |059968| dw KingZora_Idle
 |05996A| dw KingZora_TheRumbling
 |05996C| dw KingZora_Surface
@@ -5675,6 +5683,7 @@ Sprite_56_WalkingZora:
 .not_recoiling
 |059D70| LDA.w $0DA0,X
 |059D73| JSL JumpTableLocal
+; The jump table for |059D73| JSL JumpTableLocal follows.
 |059D77| dw WalkingZora_Wait
 |059D79| dw WalkingZora_Surface
 |059D7B| dw WalkingZora_Walking
@@ -6816,6 +6825,7 @@ Sprite_54_Lanmolas:
 
 |05A3AC| LDA.w $0D80,X
 |05A3AF| JSL JumpTableLocal
+; The jump table for |05A3AF| JSL JumpTableLocal follows.
 |05A3B3| dw Lanmolas_Hiding
 |05A3B5| dw Lanmolas_BurrowingUp
 |05A3B7| dw Lanmolas_LeapFromSand
@@ -16538,6 +16548,7 @@ Sprite_73_UncleAndPriest:
 .main
 |05DB8E| LDA.w $0E90,X
 |05DB91| JSL JumpTableLocal
+; The jump table for |05DB91| JSL JumpTableLocal follows.
 |05DB95| dw Uncle
 |05DB97| dw Priest
 |05DB99| dw SanctuaryMantle
@@ -16580,6 +16591,7 @@ SanctuaryMantle_RecentContact:
 
 |05DBC6| LDA.w $0D80,X
 |05DBC9| JSL JumpTableLocal
+; The jump table for |05DBC9| JSL JumpTableLocal follows.
 |05DBCD| dw SanctuaryMantle_AttemptCutscene
 |05DBCF| dw SanctuaryMantle_InitializeSlide
 |05DBD1| dw SanctuaryMantle_SlideToTheRight
@@ -16592,6 +16604,7 @@ SanctuaryMantle_NoContact:
 
 |05DBD8| LDA.w $0E80,X
 |05DBDB| JSL JumpTableLocal
+; The jump table for |05DBDB| JSL JumpTableLocal follows.
 |05DBDF| dw SanctuaryMantle_ResetGrabAndSpeed
 |05DBE1| dw SanctuaryMantle_Nothing
 
@@ -16603,6 +16616,7 @@ SanctuaryMantle_SlidingOpen:
 
 |05DBE8| LDA.w $0D80,X
 |05DBEB| JSL JumpTableLocal
+; The jump table for |05DBEB| JSL JumpTableLocal follows.
 |05DBEF| dw SanctuaryMantle_AttemptCutscene
 |05DBF1| dw SanctuaryMantle_InitializeSlide
 |05DBF3| dw SanctuaryMantle_SlideToTheRight
@@ -16815,6 +16829,7 @@ Priest:
 
 |05DCFD| LDA.w $0E80,X
 |05DD00| JSL JumpTableLocal
+; The jump table for |05DD00| JSL JumpTableLocal follows.
 |05DD04| dw Priest_Dying
 |05DD06| dw Priest_RunRescueCutscene
 |05DD08| dw Priest_Chillin
@@ -16829,6 +16844,7 @@ Priest_Dying:
 
 |05DD12| LDA.w $0D80,X
 |05DD15| JSL JumpTableLocal
+; The jump table for |05DD15| JSL JumpTableLocal follows.
 |05DD19| dw Priest_LyingOnGround
 |05DD1B| dw Priest_FinalWords
 |05DD1D| dw Priest_Die
@@ -16895,6 +16911,7 @@ Priest_Die:
 Priest_RunRescueCutscene:
 |05DD63| LDA.w $0D80,X
 |05DD66| JSL JumpTableLocal
+; The jump table for |05DD66| JSL JumpTableLocal follows.
 |05DD6A| dw Priest_WelcomeToSanctuary
 |05DD6C| dw Priest_WaitForZelda
 |05DD6E| dw Priest_MoreTalking
@@ -17072,6 +17089,7 @@ Uncle:
 
 |05DE33| LDA.w $0E80,X
 |05DE36| JSL JumpTableLocal
+; The jump table for |05DE36| JSL JumpTableLocal follows.
 |05DE3A| dw Uncle_AtHouse
 |05DE3C| dw Uncle_InPassage
 
@@ -17083,6 +17101,7 @@ Uncle_AtHouse:
 
 |05DE41| LDA.w $0D80,X
 |05DE44| JSL JumpTableLocal
+; The jump table for |05DE44| JSL JumpTableLocal follows.
 |05DE48| dw Uncle_TriggerTelepathy
 |05DE4A| dw Uncle_AwakenLink
 |05DE4C| dw Uncle_DeclareCurfew
@@ -17256,6 +17275,7 @@ Uncle_GrantNaggingFollower:
 Uncle_InPassage:
 |05DF19| LDA.w $0D80,X
 |05DF1C| JSL JumpTableLocal
+; The jump table for |05DF1C| JSL JumpTableLocal follows.
 |05DF20| dw Uncle_LyingInDefeat
 |05DF22| dw Uncle_GrantEquipment
 |05DF24| dw Uncle_Dead
@@ -17560,6 +17580,7 @@ UNREACHABLE_05E052:
 
 |05E058| LDA.w $0D80,X
 |05E05B| JSL JumpTableLocal
+; The jump table for |05E05B| JSL JumpTableLocal follows.
 |05E05F| dw UNREACHABLE_05E06B
 |05E061| dw UNREACHABLE_05E0B6
 
@@ -18262,6 +18283,7 @@ Sprite_36_Witch:
 .continue
 |05E448| LDA.w $0D80,X
 |05E44B| JSL JumpTableLocal
+; The jump table for |05E44B| JSL JumpTableLocal follows.
 |05E44F| dw Witch_DiscussThings
 |05E451| dw Witch_GrantByrna
 
@@ -18292,6 +18314,7 @@ Witch_DiscussThings:
 .no_mushroom
 |05E46C| LDA.b $00
 |05E46E| JSL JumpTableLocal
+; The jump table for |05E46E| JSL JumpTableLocal follows.
 |05E472| dw Witch_DiscussMushroom
 |05E474| dw Witch_YouHaveShroom
 |05E476| dw Witch_YouHaveShroom
@@ -18791,6 +18814,7 @@ Snitch_Main:
 .continue
 |05E6F7| LDA.w $0D80,X
 |05E6FA| JSL JumpTableLocal
+; The jump table for |05E6FA| JSL JumpTableLocal follows.
 |05E6FE| dw Snitch_Meander
 |05E700| dw Snitch_FreakOut
 |05E702| dw Snitch_OpenDoor
@@ -19182,6 +19206,7 @@ Sprite_74_RunningMan:
 
 |05E8E6| LDA.w $0D80,X
 |05E8E9| JSL JumpTableLocal
+; The jump table for |05E8E9| JSL JumpTableLocal follows.
 |05E8ED| dw RunningMan_Idle
 |05E8EF| dw RunningMan_RunLeft
 |05E8F1| dw RunningMan_RunRight
@@ -19499,6 +19524,7 @@ Sprite_75_BottleMerchant:
 .delay
 |05EAAD| LDA.w $0D80,X
 |05EAB0| JSL JumpTableLocal
+; The jump table for |05EAB0| JSL JumpTableLocal follows.
 |05EAB4| dw BottleVendor_Idle
 |05EAB6| dw BottleVendor_OfferSale
 |05EAB8| dw BottleVendor_GrantBottle
@@ -19904,6 +19930,7 @@ Sprite_76_Zelda:
 .dont_move
 |05ECB2| LDA.w $0E80,X
 |05ECB5| JSL JumpTableLocal
+; The jump table for |05ECB5| JSL JumpTableLocal follows.
 |05ECB9| dw Zelda_InCell
 |05ECBB| dw Zelda_EnteringSanctuary
 |05ECBD| dw Zelda_AtSanctuary
@@ -19920,6 +19947,7 @@ Zelda_InCell:
 
 |05ECC8| LDA.w $0D80,X
 |05ECCB| JSL JumpTableLocal
+; The jump table for |05ECCB| JSL JumpTableLocal follows.
 |05ECCF| dw Zelda_WaitingInCell
 |05ECD1| dw Zelda_ApproachHero
 |05ECD3| dw Zelda_DebaseAgahnim
@@ -20046,6 +20074,7 @@ Zelda_BecomeFollower:
 Zelda_EnteringSanctuary:
 |05ED69| LDA.w $0D80,X
 |05ED6C| JSL JumpTableLocal
+; The jump table for |05ED6C| JSL JumpTableLocal follows.
 |05ED70| dw Zelda_EnterSanctuary
 |05ED72| dw Zelda_TalkHeadOff
 |05ED74| dw Zelda_WellWishes
@@ -20809,6 +20838,7 @@ Sprite_16_Elder:
 
 |05F0DF| LDA.w $0E80,X
 |05F0E2| JSL JumpTableLocal
+; The jump table for |05F0E2| JSL JumpTableLocal follows.
 |05F0E6| dw Sahasrahla
 |05F0E8| dw Aginah
 
@@ -20891,6 +20921,7 @@ Aginah:
 Sahasrahla:
 |05F14D| LDA.w $0D80,X
 |05F150| JSL JumpTableLocal
+; The jump table for |05F150| JSL JumpTableLocal follows.
 |05F154| dw Sasha_Idle
 |05F156| dw Sasha_GiveQuest
 |05F158| dw Sasha_GiveBoots
@@ -21172,6 +21203,7 @@ Sprite_F2_MedallionTablet:
 .main
 |05F29E| LDA.w $0E80,X
 |05F2A1| JSL JumpTableLocal
+; The jump table for |05F2A1| JSL JumpTableLocal follows.
 |05F2A5| dw MedallionTablet
 |05F2A7| dw DustCloud
 
@@ -21291,6 +21323,7 @@ MedallionTablet:
 .continue
 |05F338| LDA.w $0D80,X
 |05F33B| JSL JumpTableLocal
+; The jump table for |05F33B| JSL JumpTableLocal follows.
 |05F33F| dw MedallionTablet_WaitingToBeRead
 |05F341| dw MedallionTablet_WasteTime
 |05F343| dw MedallionTablet_Crumble
@@ -21577,6 +21610,7 @@ Sprite_78_MrsSahasrahla:
 
 |05F47B| LDA.w $0D80,X
 |05F47E| JSL JumpTableLocal
+; The jump table for |05F47E| JSL JumpTableLocal follows.
 |05F482| dw MrsSahasrahla_Idle
 |05F484| dw MrsSahasrahla_BabbleOn
 |05F486| dw MrsSahasrahla_QuestionSanity
@@ -21914,6 +21948,7 @@ Sprite_E9_MagicShopAssistant:
 .main
 |05F633| LDA.w $0E80,X
 |05F636| JSL JumpTableLocal
+; The jump table for |05F636| JSL JumpTableLocal follows.
 |05F63A| dw MagicShopAssistant
 |05F63C| dw BagOfPowder
 |05F63E| dw GreenCauldron
@@ -22825,6 +22860,7 @@ MagicBat:
 
 |05FAEE| LDA.w $0D80,X
 |05FAF1| JSL JumpTableLocal
+; The jump table for |05FAF1| JSL JumpTableLocal follows.
 |05FAF5| dw MagicBat_Dormant
 |05FAF7| dw MagicBat_Ascend
 |05FAF9| dw MagicBat_Attack
@@ -23049,6 +23085,7 @@ Sprite_3B_BonkItem:
 .main
 |05FBF7| LDA.w $0DC0,X
 |05FBFA| JSL JumpTableLocal
+; The jump table for |05FBFA| JSL JumpTableLocal follows.
 |05FBFE| dw BookOfMudora
 |05FC00| dw BonkKey
 |05FC02| dw LumberjackTree
@@ -23095,6 +23132,7 @@ BonkKey:
 .continue
 |05FC3F| LDA.w $0D80,X
 |05FC42| JSL JumpTableLocal
+; The jump table for |05FC42| JSL JumpTableLocal follows.
 |05FC46| dw BonkKey_Undisturbed
 |05FC48| dw BonkItem_KnockedDown
 |05FC4A| dw BonkItem_Land
@@ -23211,6 +23249,7 @@ BookOfMudora:
 .continue
 |05FCD9| LDA.w $0D80,X
 |05FCDC| JSL JumpTableLocal
+; The jump table for |05FCDC| JSL JumpTableLocal follows.
 |05FCE0| dw BookOfMudora_WaitForBonk
 |05FCE2| dw BonkItem_KnockedDown
 |05FCE4| dw BonkItem_Land
@@ -23354,6 +23393,7 @@ LumberjackTree:
 .continue
 |05FD8B| LDA.w $0D80,X
 |05FD8E| JSL JumpTableLocal
+; The jump table for |05FD8E| JSL JumpTableLocal follows.
 |05FD92| dw LumberjackTree_WaitForBonk
 |05FD94| dw LumberjackTree_ExplodeViolently
 |05FD96| dw LumberjackTree_DispersionOfLeaves

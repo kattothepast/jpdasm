@@ -11484,6 +11484,7 @@ RenderText:
 .main
 |0EEE18| LDA.w $1CD8
 |0EEE1B| JSL JumpTableLocal
+; The jump table for |0EEE1B| JSL JumpTableLocal follows.
 |0EEE1F| dw RenderText_Initialize
 |0EEE21| dw RenderText_Draw
 |0EEE23| dw RenderText_PostDeathSaveOptions
@@ -11785,6 +11786,7 @@ ParseText_ExtendedCommand:
 
 |0EEF7F| SBC.b #$67
 |0EEF81| JSL JumpTableLocal
+; The jump table for |0EEF81| JSL JumpTableLocal follows.
 |0EEF85| dw ParseText_IgnoreCommand            ; 0x67
 |0EEF87| dw ParseText_IgnoreCommand            ; 0x68
 |0EEF89| dw ParseText_IgnoreCommand            ; 0x69
@@ -12093,6 +12095,7 @@ ParseText_SetWindowPosition:
 RenderText_Draw:
 |0EF0F8| LDA.w $1CD4
 |0EF0FB| JSL JumpTableLocal
+; The jump table for |0EF0FB| JSL JumpTableLocal follows.
 |0EF0FF| dw RenderText_InitializeWindow
 |0EF101| dw RenderText_DrawBorderEdges
 |0EF103| dw RenderText_DrawCharacterTilemap
@@ -12158,6 +12161,7 @@ RenderText_DrawBorderEdges:
 
 .continue
 |0EF14B| JSL JumpTableLocal
+; The jump table for |0EF14B| JSL JumpTableLocal follows.
 |0EF14F| dw RenderText_DrawBorderEdgeTop
 |0EF151| dw RenderText_DrawBorderEdgeMiddle
 |0EF153| dw RenderText_DrawBorderEdgeBottom
@@ -12332,6 +12336,7 @@ RenderText_DrawMessageCharacters:
 
 RenderText_HandleNextDraw:
 |0EF21C| JSL JumpTableLocal
+; The jump table for |0EF21C| JSL JumpTableLocal follows.
 |0EF220| dw RenderText_DrawCharacter            ; 0x66
 |0EF222| dw RenderText_NextImage                ; 0x67
 |0EF224| dw RenderText_Choose2LowOr3            ; 0x68
@@ -12416,6 +12421,7 @@ RenderText_DrawCharacter:
 
 .dont_force
 |0EF294| JSL JumpTableLocal
+; The jump table for |0EF294| JSL JumpTableLocal follows.
 |0EF298| dw RenderText_DrawAllCharacters
 |0EF29A| dw RenderText_DrawSingleCharacter
 |0EF29C| dw RenderText_TickDownDrawDelay
@@ -14088,6 +14094,7 @@ RenderText_Wait:
 |0EFA78| SEP #$30
 
 |0EFA7A| JSL JumpTableLocal
+; The jump table for |0EFA7A| JSL JumpTableLocal follows.
 |0EFA7E| dw RenderText_InitializeWait
 |0EFA80| dw RenderText_TerminateWait
 |0EFA82| dw RenderText_TickWaitClock

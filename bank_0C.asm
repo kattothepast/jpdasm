@@ -7149,6 +7149,7 @@ Module00_Intro:
 .run_submodule
 |0CC113| LDA.b $11
 |0CC115| JSL JumpTableLong
+; The jump table for |0CC115| JSL JumpTableLong follows.
 |0CC119| dl Intro_InitialInitialization
 |0CC11C| dl Intro_InitializeMemory
 |0CC11F| dl Intro_InitializeTriforcePolyThread
@@ -7226,6 +7227,7 @@ Intro_InitializeMemory:
 |0CC185| BCS Intro_InitializeMemory_darken
 
 |0CC187| JSL JumpTableLong
+; The jump table for |0CC187| JSL JumpTableLong follows.
 |0CC18B| dl Intro_Clear1kbBlocksOfWRAM
 |0CC18E| dl Intro_Clear1kbBlocksOfWRAM
 |0CC191| dl Intro_Clear1kbBlocksOfWRAM
@@ -7680,6 +7682,7 @@ Intro_AnimateTriforce:
 Intro_AnimateTriforceDanceMoves:
 |0CC416| LDA.w $1E00
 |0CC419| JSL JumpTableLocal
+; The jump table for |0CC419| JSL JumpTableLocal follows.
 |0CC41D| dw Intro_TriforceTinyDancers
 |0CC41F| dw Intro_TriforceSpinInwards
 |0CC421| dw Intro_TriforceNearingMerge
@@ -7878,6 +7881,7 @@ Scene_AnimateSingleSprite:
 |0CC505| BEQ .exit
 
 |0CC507| JSL JumpTableLocal
+; The jump table for |0CC507| JSL JumpTableLocal follows.
 |0CC50B| dw .exit
 |0CC50D| dw InitializeSceneSprite
 |0CC50F| dw AnimateSceneSprite
@@ -7893,6 +7897,7 @@ Scene_AnimateSingleSprite:
 InitializeSceneSprite:
 |0CC512| LDA.w $1E18,X
 |0CC515| JSL JumpTableLocal
+; The jump table for |0CC515| JSL JumpTableLocal follows.
 |0CC519| dw InitializeSceneSprite_Triangle
 |0CC51B| dw InitializeSceneSprite_TitleCard
 |0CC51D| dw InitializeSceneSprite_Copyright
@@ -7908,6 +7913,7 @@ InitializeSceneSprite:
 AnimateSceneSprite:
 |0CC529| LDA.w $1E18,X
 |0CC52C| JSL JumpTableLocal
+; The jump table for |0CC52C| JSL JumpTableLocal follows.
 |0CC530| dw AnimateSceneSprite_Triangle
 |0CC532| dw AnimateSceneSprite_TitleCard
 |0CC534| dw AnimateSceneSprite_Copyright
@@ -7976,6 +7982,7 @@ AnimateSceneSprite_Triangle:
 
 |0CC585| LDA.w $1E00
 |0CC588| JSL JumpTableLocal
+; The jump table for |0CC588| JSL JumpTableLocal follows.
 |0CC58C| dw IntroTriangle_MoveIntoPlace
 |0CC58E| dw IntroTriangle_MoveIntoPlace
 |0CC590| dw IntroTriangle_MoveIntoPlace
@@ -8665,6 +8672,7 @@ AdvancePolyhedral:
 .run_sub
 |0CC9C7| LDA.w $1E00
 |0CC9CA| JSL JumpTableLocal
+; The jump table for |0CC9CA| JSL JumpTableLocal follows.
 |0CC9CE| dw IntroPolyhedral_StartUp
 |0CC9D0| dw IntroPolyhedral_MoveGrowRotate
 |0CC9D2| dw IntroPolyhedral_MoveRotate
@@ -8927,6 +8935,7 @@ AnimateSceneSprite_TriforceRoomTriangle:
 
 |0CCB0B| LDA.w $1E00
 |0CCB0E| JSL JumpTableLocal
+; The jump table for |0CCB0E| JSL JumpTableLocal follows.
 |0CCB12| dw AnimateTriforceRoomTriangle_Expand
 |0CCB14| dw AnimateTriforceRoomTriangle_RotateInPlace
 |0CCB16| dw AnimateTriforceRoomTriangle_Contract
@@ -9277,6 +9286,7 @@ Module01_FileSelect:
 
 |0CCC74| LDA.b $11
 |0CCC76| JSL JumpTableLong
+; The jump table for |0CCC76| JSL JumpTableLong follows.
 |0CCC7A| dl FileSelect_InitializeGFX
 |0CCC7D| dl FileSelect_ReInitSaveFlagsAndGraphics
 |0CCC80| dl FileSelect_TriggerStripesAndAdvance
@@ -9842,6 +9852,7 @@ Module02_CopyFile:
 
 |0CCF4D| LDA.b $11
 |0CCF4F| JSL JumpTableLong
+; The jump table for |0CCF4F| JSL JumpTableLong follows.
 |0CCF53| dl ReinitializeFileSelectGraphics
 |0CCF56| dl CopyFile_FindFileIndices
 |0CCF59| dl CopyFile_ChooseSelection
@@ -10716,6 +10727,7 @@ KILL_OK_FileNameStripesAdjustment:
 Module03_KILLFile:
 |0CD35F| LDA.b $11
 |0CD361| JSL JumpTableLong
+; The jump table for |0CD361| JSL JumpTableLong follows.
 |0CD365| dl ReinitializeFileSelectGraphics
 |0CD368| dl KILLFile_SetUp
 |0CD36B| dl KILLFile_HandleSelection
@@ -11657,6 +11669,7 @@ FileSelect_DrawDeaths:
 Module04_NameFile:
 |0CD755| LDA.b $11
 |0CD757| JSL JumpTableLong
+; The jump table for |0CD757| JSL JumpTableLong follows.
 |0CD75B| dl NameFile_EraseSave
 |0CD75E| dl NameFile_MakeScreenVisible
 |0CD761| dl NameFile_DoTheNaming

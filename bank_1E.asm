@@ -291,6 +291,7 @@ HelmasaurKing_Alive:
 .do_attack
 |1E817D| LDA.w $0D80,X
 |1E8180| JSL JumpTableLocal
+; The jump table for |1E8180| JSL JumpTableLocal follows.
 |1E8184| dw HelmasaurKing_DecisionHome
 |1E8186| dw HelmasaurKing_WalkToLocation
 |1E8188| dw HelmasaurKing_DecisionAway
@@ -2050,6 +2051,7 @@ Sprite_AA_Pikit:
 
 |1E8BCB| LDA.w $0D80,X
 |1E8BCE| JSL JumpTableLocal
+; The jump table for |1E8BCE| JSL JumpTableLocal follows.
 |1E8BD2| dw Pikit_PikNextMovement
 |1E8BD4| dw Pikit_LandAndAttack
 |1E8BD6| dw Pikit_Steal
@@ -2411,6 +2413,7 @@ Sprite_A9_BlueZirro:
 Zirro_Bomb:
 |1E8DDC| LDA.w $0D80,X
 |1E8DDF| JSL JumpTableLocal
+; The jump table for |1E8DDF| JSL JumpTableLocal follows.
 |1E8DE3| dw ZirroBomb_Falling
 |1E8DE5| dw ZirroBomb_Exploding
 
@@ -2575,6 +2578,7 @@ Zirro_Main:
 .dont_dodge
 |1E8EC5| LDA.w $0D80,X
 |1E8EC8| JSL JumpTableLocal
+; The jump table for |1E8EC8| JSL JumpTableLocal follows.
 |1E8ECC| dw Zirro_Idle
 |1E8ECE| dw Zirro_Move
 |1E8ED0| dw Zirro_Dodge
@@ -3189,6 +3193,7 @@ TrueZazak:
 
 |1E921E| LDA.w $0D80,X
 |1E9221| JSL JumpTableLocal
+; The jump table for |1E9221| JSL JumpTableLocal follows.
 |1E9225| dw StalfosZazak_Walk
 |1E9227| dw StalfosZazak_Wait
 |1E9229| dw StalfosZazak_Shoot
@@ -3739,6 +3744,7 @@ Sprite_A2_Kholdstare:
 
 |1E9560| LDA.w $0D80,X
 |1E9563| JSL JumpTableLocal
+; The jump table for |1E9563| JSL JumpTableLocal follows.
 |1E9567| dw Kholdstare_Accelerate
 |1E9569| dw Kholdstare_Decelerate
 |1E956B| dw Kholdstare_Split
@@ -4299,6 +4305,7 @@ Sprite_A1_Freezor:
 .ignore_recoil
 |1E984A| LDA.w $0D80,X
 |1E984D| JSL JumpTableLocal
+; The jump table for |1E984D| JSL JumpTableLocal follows.
 |1E9851| dw Freezor_Dormant
 |1E9853| dw Freezor_Waking
 |1E9855| dw Freezor_Flailing
@@ -4519,6 +4526,7 @@ Sprite_9E_HauntedGroveOstrich:
 
 |1E9961| LDA.w $0D80,X
 |1E9964| JSL JumpTableLocal
+; The jump table for |1E9964| JSL JumpTableLocal follows.
 |1E9968| dw HauntedGroveOstrich_Idle
 |1E996A| dw HauntedGroveOstrich_Flee
 
@@ -4680,6 +4688,7 @@ Sprite_9F_HauntedGroveRabbit:
 
 |1E9A7F| LDA.w $0D80,X
 |1E9A82| JSL JumpTableLocal
+; The jump table for |1E9A82| JSL JumpTableLocal follows.
 |1E9A86| dw HauntedGroveRabbit_Idle
 |1E9A88| dw HauntedGroveRabbit_Flee
 
@@ -4799,6 +4808,7 @@ Sprite_A0_HauntedGroveBird:
 
 |1E9B1F| LDA.w $0D80,X
 |1E9B22| JSL JumpTableLocal
+; The jump table for |1E9B22| JSL JumpTableLocal follows.
 |1E9B26| dw HauntedGroveBird_Idle
 |1E9B28| dw HauntedGroveBird_Ascending
 |1E9B2A| dw HauntedGroveBird_Descending
@@ -5071,6 +5081,7 @@ Babasu:
 
 |1E9C72| LDA.w $0D80,X
 |1E9C75| JSL JumpTableLocal
+; The jump table for |1E9C75| JSL JumpTableLocal follows.
 |1E9C79| dw Babasu_Reset
 |1E9C7B| dw Babasu_Hidden
 |1E9C7D| dw Babasu_Telegraph
@@ -5283,6 +5294,7 @@ Wizzrobe:
 
 |1E9D6B| LDA.w $0D80,X
 |1E9D6E| JSL JumpTableLocal
+; The jump table for |1E9D6E| JSL JumpTableLocal follows.
 |1E9D72| dw Wizzrobe_Invisible
 |1E9D74| dw Wizzrobe_Appear
 |1E9D76| dw Wizzrobe_Attack
@@ -5536,6 +5548,7 @@ Sprite_9A_Kyameron:
 
 |1E9E94| LDA.w $0D80,X
 |1E9E97| JSL JumpTableLocal
+; The jump table for |1E9E97| JSL JumpTableLocal follows.
 |1E9E9B| dw Kyameron_Reset
 |1E9E9D| dw Kyameron_Puddle
 |1E9E9F| dw Kyameron_BuildUp
@@ -6059,6 +6072,7 @@ Sprite_99_Pengator:
 
 |1EA1DB| LDA.w $0D80,X
 |1EA1DE| JSL JumpTableLocal
+; The jump table for |1EA1DE| JSL JumpTableLocal follows.
 |1EA1E2| dw Pengator_FaceLink
 |1EA1E4| dw Pengator_Accelerate
 |1EA1E6| dw Pengator_Hop
@@ -6600,6 +6614,7 @@ LaserEye:
 
 |1EA54F| LDA.w $0D80,X
 |1EA552| JSL JumpTableLocal
+; The jump table for |1EA552| JSL JumpTableLocal follows.
 |1EA556| dw LaserEye_Reconnaissance
 |1EA558| dw LaserEye_TangoLocked
 
@@ -6913,6 +6928,7 @@ Sprite_94_Pirogusu:
 
 |1EA755| LDA.w $0D80,X
 |1EA758| JSL JumpTableLocal
+; The jump table for |1EA758| JSL JumpTableLocal follows.
 |1EA75C| dw Pirogusu_InHole
 |1EA75E| dw Pirogusu_Crowning
 |1EA760| dw Pirogusu_Plop
@@ -7554,6 +7570,7 @@ Sprite_91_StalfosKnight:
 
 |1EAADD| LDA.w $0D80,X
 |1EAAE0| JSL JumpTableLocal
+; The jump table for |1EAAE0| JSL JumpTableLocal follows.
 |1EAAE4| dw StalfosKnight_Hidden
 |1EAAE6| dw StalfosKnight_EnterBattle
 |1EAAE8| dw StalfosKnight_Idle
@@ -8245,6 +8262,7 @@ Sprite_90_Wallmaster:
 .still_rising
 |1EAF14| LDA.w $0D80,X
 |1EAF17| JSL JumpTableLocal
+; The jump table for |1EAF17| JSL JumpTableLocal follows.
 |1EAF1B| dw Wallmaster_Descend
 |1EAF1D| dw Wallmaster_Grab
 |1EAF1F| dw Wallmaster_Ascend
@@ -8454,6 +8472,7 @@ Sprite_8F_Blob:
 
 |1EB040| LDA.w $0D80,X
 |1EB043| JSL JumpTableLocal
+; The jump table for |1EB043| JSL JumpTableLocal follows.
 |1EB047| dw Blob_Hidden
 |1EB049| dw Blob_Peeking
 |1EB04B| dw Blob_Falling
@@ -8876,6 +8895,7 @@ Sprite_8E_Terrorpin:
 
 |1EB285| LDA.w $0DA0,X
 |1EB288| JSL JumpTableLocal
+; The jump table for |1EB288| JSL JumpTableLocal follows.
 |1EB28C| dw Terrorpin_RightsideUp
 |1EB28E| dw Terrorpin_UpsideDown
 
@@ -9289,6 +9309,7 @@ Sprite_8C_Arrghus:
 .handle_ai
 |1EB4B1| LDA.w $0D80,X
 |1EB4B4| JSL JumpTableLocal
+; The jump table for |1EB4B4| JSL JumpTableLocal follows.
 |1EB4B8| dw Arrghus_Move
 |1EB4BA| dw Arrghus_MakeDecision
 |1EB4BC| dw Arrghus_PuffAttack
@@ -10171,6 +10192,7 @@ Sprite_8B_Gibdo:
 
 |1EB9AF| LDA.w $0D80,X
 |1EB9B2| JSL JumpTableLocal
+; The jump table for |1EB9B2| JSL JumpTableLocal follows.
 |1EB9B6| dw Gibdo_Turn
 |1EB9B8| dw Gibdo_Walk
 
@@ -10487,6 +10509,7 @@ Sprite_94_Tile:
 
 |1EBBC8| LDA.w $0D80,X
 |1EBBCB| JSL JumpTableLocal
+; The jump table for |1EBBCB| JSL JumpTableLocal follows.
 |1EBBCF| dw Tile_DeleteFloor
 |1EBBD1| dw Tile_Ascend
 |1EBBD3| dw Tile_Launched
@@ -11039,6 +11062,7 @@ Mothula:
 
 |1EBEC3| LDA.w $0D80,X
 |1EBEC6| JSL JumpTableLocal
+; The jump table for |1EBEC6| JSL JumpTableLocal follows.
 |1EBECA| dw Mothula_Dormant
 |1EBECC| dw Mothula_WakeUp
 |1EBECE| dw Mothula_ActLikeAMoth
@@ -11446,6 +11470,7 @@ Sprite_86_Kodongo:
 
 |1EC10D| LDA.w $0D80,X
 |1EC110| JSL JumpTableLocal
+; The jump table for |1EC110| JSL JumpTableLocal follows.
 |1EC114| dw Kodongo_MakeDecision
 |1EC116| dw Kodongo_Move
 |1EC118| dw Kodongo_ShootFire
@@ -11956,6 +11981,7 @@ Sprite_85_YellowStalfos:
 
 |1EC3E2| LDA.w $0D80,X
 |1EC3E5| JSL JumpTableLocal
+; The jump table for |1EC3E5| JSL JumpTableLocal follows.
 |1EC3E9| dw YellowStalfos_Descend
 |1EC3EB| dw YellowStalfos_TrackLink
 |1EC3ED| dw YellowStalfos_DecapitateSelf
@@ -12669,6 +12695,7 @@ Eyegore:
 
 |1EC84F| LDA.w $0D80,X
 |1EC852| JSL JumpTableLocal
+; The jump table for |1EC852| JSL JumpTableLocal follows.
 |1EC856| dw Eyegore_Dormant
 |1EC858| dw Eyegore_WakingUp
 |1EC85A| dw Eyegore_Chase
@@ -13222,6 +13249,7 @@ Sprite_81_Hover:
 
 |1ECC32| LDA.w $0D80,X
 |1ECC35| JSL JumpTableLocal
+; The jump table for |1ECC35| JSL JumpTableLocal follows.
 |1ECC39| dw Hover_Idle
 |1ECC3B| dw Hover_Move
 
@@ -13593,6 +13621,7 @@ CrystalMaiden_RunCutscene:
 .continue
 |1ECE44| LDA.w $0D80,X
 |1ECE47| JSL JumpTableLocal
+; The jump table for |1ECE47| JSL JumpTableLocal follows.
 |1ECE4B| dw CrystalMaiden_DisableSubscreen
 |1ECE4D| dw CrystalMaiden_EnableSubscreen
 |1ECE4F| dw CrystalMaiden_WaitForCrystalGrowth
@@ -14627,6 +14656,7 @@ Sprite_7A_Agahnim:
 
 |1ED34C| LDA.w $0D80,X
 |1ED34F| JSL JumpTableLocal
+; The jump table for |1ED34F| JSL JumpTableLocal follows.
 |1ED353| dw Agahnim_ChooseFirstMove
 
 |1ED355| dw Agahnim_HelloLightWorld
@@ -16183,6 +16213,7 @@ SpriteDraw_BlueBalls:
 Sprite_79_Bee:
 |1EDC55| LDA.w $0D80,X
 |1EDC58| JSL JumpTableLocal
+; The jump table for |1EDC58| JSL JumpTableLocal follows.
 |1EDC5C| dw Bee_DormantHive
 |1EDC5E| dw Bee_Main
 |1EDC60| dw Bee_Captured
@@ -16583,6 +16614,7 @@ Bee_HandleInteractions:
 Sprite_B2_PlayerBee:
 |1EDE5D| LDA.w $0D80,X
 |1EDE60| JSL JumpTableLocal
+; The jump table for |1EDE60| JSL JumpTableLocal follows.
 |1EDE64| dw GoodBee_Dormant
 |1EDE66| dw PlayerBee_Main
 |1EDE68| dw Bee_Captured
@@ -17126,6 +17158,7 @@ Sprite_B4_PurpleChest:
 Sprite_B5_BombShop:
 |1EE10B| LDA.w $0E80,X
 |1EE10E| JSL JumpTableLocal
+; The jump table for |1EE10E| JSL JumpTableLocal follows.
 |1EE112| dw BombShop_Clerk
 |1EE114| dw BombShop_Bomb
 |1EE116| dw BombShop_SuperBomb
@@ -17473,6 +17506,7 @@ endpool
 Sprite_B6_Kiki:
 |1EE2E9| LDA.w $0E80,X
 |1EE2EC| JSL JumpTableLocal
+; The jump table for |1EE2EC| JSL JumpTableLocal follows.
 |1EE2F0| dw Kiki_Dormant
 |1EE2F2| dw Kiki_OfferEntranceService
 |1EE2F4| dw Kiki_OfferInitialService
@@ -17638,6 +17672,7 @@ Kiki_OfferInitialService:
 
 |1EE3D1| LDA.w $0D80,X
 |1EE3D4| JSL JumpTableLocal
+; The jump table for |1EE3D4| JSL JumpTableLocal follows.
 |1EE3D8| dw Kiki_OfferToFollow
 |1EE3DA| dw Kiki_OfferToFollowTransaction
 |1EE3DC| dw Kiki_MoveTowardsLink
@@ -17835,6 +17870,7 @@ Kiki_OfferEntranceService:
 .airborne
 |1EE4DA| LDA.w $0D80,X
 |1EE4DD| JSL JumpTableLocal
+; The jump table for |1EE4DD| JSL JumpTableLocal follows.
 |1EE4E1| dw Kiki_OfferToOpenPOD
 |1EE4E3| dw Kiki_VerifyPurchase
 |1EE4E5| dw Kiki_HopToSpot
@@ -18604,6 +18640,7 @@ Sprite_AD_OldMan:
 
 |1EE993| LDA.w $0E80,X
 |1EE996| JSL JumpTableLocal
+; The jump table for |1EE996| JSL JumpTableLocal follows.
 |1EE99A| dw OldMan_Lost
 |1EE99C| dw OldMan_Returning
 |1EE99E| dw OldMan_Home
@@ -18614,6 +18651,7 @@ Sprite_AD_OldMan:
 OldMan_Lost:
 |1EE9A0| LDA.w $0D80,X
 |1EE9A3| JSL JumpTableLocal
+; The jump table for |1EE9A3| JSL JumpTableLocal follows.
 |1EE9A7| dw OldMan_Wait
 |1EE9A9| dw OldMan_BecomeFollower
 
@@ -18667,6 +18705,7 @@ OldMan_Returning:
 
 |1EE9E7| LDA.w $0D80,X
 |1EE9EA| JSL JumpTableLocal
+; The jump table for |1EE9EA| JSL JumpTableLocal follows.
 |1EE9EE| dw OldMan_GiveMirror
 |1EE9F0| dw OldMan_Move
 |1EE9F2| dw OldMan_EnterDoor
@@ -18880,6 +18919,7 @@ Sprite_B8_DialogueTester:
 
 |1EEAF0| LDA.w $0D80,X
 |1EEAF3| JSL JumpTableLocal
+; The jump table for |1EEAF3| JSL JumpTableLocal follows.
 |1EEAF7| dw DialogueTester_Initialize
 |1EEAF9| dw DialogueTester_TestMessage
 |1EEAFB| dw DialogueTester_NextMessage
@@ -18933,6 +18973,7 @@ DialogueTester_NextMessage:
 Sprite_B9_BullyAndPinkBall:
 |1EEB2D| LDA.w $0E80,X
 |1EEB30| JSL JumpTableLocal
+; The jump table for |1EEB30| JSL JumpTableLocal follows.
 |1EEB34| dw PinkBall
 |1EEB36| dw PinkBall_Distress
 |1EEB38| dw Bully
@@ -19214,6 +19255,7 @@ Bully:
 .no_tile_collision
 |1EEC9F| LDA.w $0D80,X
 |1EECA2| JSL JumpTableLocal
+; The jump table for |1EECA2| JSL JumpTableLocal follows.
 |1EECA6| dw Bully_ChaseVictim
 |1EECA8| dw Bully_PuntVictim
 |1EECAA| dw Bully_Idle
@@ -19645,6 +19687,7 @@ Whirlpool:
 Sprite_BB_Shopkeeper:
 |1EEEE3| LDA.w $0E80,X
 |1EEEE6| JSL JumpTableLocal
+; The jump table for |1EEEE6| JSL JumpTableLocal follows.
 |1EEEEA| dw Shopkeeper_StandardClerk
 |1EEEEC| dw ChestGameGuy
 |1EEEEE| dw NiceThiefWithGift
@@ -19791,6 +19834,7 @@ ChestGameGuy:
 
 |1EEFA6| LDA.w $0D80,X
 |1EEFA9| JSL JumpTableLocal
+; The jump table for |1EEFA9| JSL JumpTableLocal follows.
 |1EEFAD| dw ChestGameGuy_OfferGame
 |1EEFAF| dw ChestGameGuy_HandlePayment
 |1EEFB1| dw ChestGameGuy_ProctorGame
@@ -19904,6 +19948,7 @@ NiceThiefWithGift:
 
 |1EF036| LDA.w $0D80,X
 |1EF039| JSL JumpTableLocal
+; The jump table for |1EF039| JSL JumpTableLocal follows.
 |1EF03D| dw NiceThiefWithGift_WaitForInteraction
 |1EF03F| dw NiceThiefWithGift_GiveRupees
 |1EF041| dw NiceThiefWithGift_ResetAI
@@ -19964,6 +20009,7 @@ MiniChestGameGuy:
 
 |1EF083| LDA.w $0D80,X
 |1EF086| JSL JumpTableLocal
+; The jump table for |1EF086| JSL JumpTableLocal follows.
 |1EF08A| dw MiniChestGameGuy_OfferGame
 |1EF08C| dw MiniChestGameGuy_VerifyPurchase
 |1EF08E| dw LesserChestGameGuy_AfterGameStart
@@ -20066,6 +20112,7 @@ LostWoodsChestGameGuy:
 
 |1EF0F1| LDA.w $0D80,X
 |1EF0F4| JSL JumpTableLocal
+; The jump table for |1EF0F4| JSL JumpTableLocal follows.
 |1EF0F8| dw LostWoodsChestGameGuy_OfferGame
 |1EF0FA| dw LostWoodsChestGameGuy_VerifyPurchase
 |1EF0FC| dw LesserChestGameGuy_AfterGameStart
@@ -21134,6 +21181,7 @@ SomariaPlatformAndPipe:
 Somaria_Main:
 |1EF6C8| LDA.w $0DC0,X
 |1EF6CB| JSL JumpTableLocal
+; The jump table for |1EF6CB| JSL JumpTableLocal follows.
 |1EF6CF| dw SomariaPlatform_Spawn
 |1EF6D1| dw SomariaPlatformAndPipe_Main
 
@@ -21383,6 +21431,7 @@ SomariaPlatform_HandleTile:
 
 .valid_tile
 |1EF87F| JSL JumpTableLocal
+; The jump table for |1EF87F| JSL JumpTableLocal follows.
 |1EF883| dw SomariaPlatform_HandleDoNothing       ; B0 - Somaria ─
 |1EF885| dw SomariaPlatform_HandleDoNothing       ; B1 - Somaria │
 |1EF887| dw SomariaPlatform_HandleRisingSlope     ; B2 - Somaria ┌
@@ -22030,6 +22079,7 @@ Sprite_B1_Pipe_Left:
 
 |1EFB75| LDA.w $0DC0,X ; SPR0ANIM used here as the pipe state index
 |1EFB78| JSL JumpTableLocal
+; The jump table for |1EFB78| JSL JumpTableLocal follows.
 |1EFB7C| dw Pipe_LocatePath
 |1EFB7E| dw Pipe_FindEndPoint
 |1EFB80| dw Pipe_Idle

@@ -1133,6 +1133,7 @@ HandleSingleSprite:
 |0684EE| BEQ .active
 
 |0684F0| JSL JumpTableLocal
+; The jump table for |0684F0| JSL JumpTableLocal follows.
 |0684F4| dw SpriteModule_Inactive       ; 0x00
 |0684F6| dw SpriteModule_Fall1          ; 0x01
 |0684F8| dw SpriteModule_Shatter        ; 0x02
@@ -1414,6 +1415,7 @@ SpriteModule_Initialize:
 
 |068654| LDA.w $0E20,X
 |068657| JSL JumpTableLocal
+; The jump table for |068657| JSL JumpTableLocal follows.
 |06865B| dw SpritePrep_Raven                         ; 0x00 - RAVEN
 |06865D| dw SpritePrep_Vulture                       ; 0x01 - VULTURE
 |06865F| dw SpritePrep_DoNothingA                    ; 0x02 - STALFOS HEAD
@@ -2653,6 +2655,7 @@ SpritePrep_Shopkeeper:
 .found_room
 |068C12| TYA
 |068C13| JSL JumpTableLocal
+; The jump table for |068C13| JSL JumpTableLocal follows.
 |068C17| dw SpritePrep_Shopkeeper_DarkWorldStock
 |068C19| dw SpritePrep_Shopkeeper_EastOfOutcasts
 |068C1B| dw SpritePrep_LostWoodsChestGame
@@ -4702,6 +4705,7 @@ Sprite_27_Deadrock:
 
 |0694FA| LDA.w $0D80,X
 |0694FD| JSL JumpTableLocal
+; The jump table for |0694FD| JSL JumpTableLocal follows.
 |069501| dw Deadrock_Halted
 |069503| dw Deadrock_Walk
 |069505| dw Deadrock_Stunned
@@ -4910,6 +4914,7 @@ Sprite_20_Sluggula:
 
 |069611| LDA.w $0D80,X
 |069614| JSL JumpTableLocal
+; The jump table for |069614| JSL JumpTableLocal follows.
 |069618| dw Sluggula_Normal
 |06961A| dw Sluggula_BreakFromBombing
 
@@ -5117,6 +5122,7 @@ Poe_Main:
 
 |069711| LDA.w $0D80,X
 |069714| JSL JumpTableLocal
+; The jump table for |069714| JSL JumpTableLocal follows.
 |069718| dw Poe_Pondering
 |06971A| dw Poe_SpookAround
 
@@ -5361,6 +5367,7 @@ Sprite_18_MiniMoldorm:
 .no_tile_collision
 |06985A| LDA.w $0D80,X
 |06985D| JSL JumpTableLocal
+; The jump table for |06985D| JSL JumpTableLocal follows.
 |069861| dw MiniMoldorm_Readjust
 |069863| dw MiniMoldorm_Meander
 |069865| dw MiniMoldorm_TargetLink
@@ -5495,6 +5502,7 @@ Sprite_12_Moblin:
 
 |0698FD| LDA.w $0D80,X
 |069900| JSL JumpTableLocal
+; The jump table for |069900| JSL JumpTableLocal follows.
 |069904| dw Moblin_Halted
 |069906| dw Moblin_Walk
 |069908| dw Moblin_ThrowSpear
@@ -5964,6 +5972,7 @@ Sprite_0E_Snapdragon:
 
 |069C47| LDA.w $0D80,X
 |069C4A| JSL JumpTableLocal
+; The jump table for |069C4A| JSL JumpTableLocal follows.
 |069C4E| dw Snapdragon_Halted
 |069C50| dw Snapdragon_MoveAround
 
@@ -6215,6 +6224,7 @@ Sprite_22_Ropa:
 
 |069E40| LDA.w $0D80,X
 |069E43| JSL JumpTableLocal
+; The jump table for |069E43| JSL JumpTableLocal follows.
 |069E47| dw Ropa_Halted
 |069E49| dw Ropa_Pounce
 
@@ -6346,6 +6356,7 @@ Sprite_11_Hinox:
 
 |069F2A| LDA.w $0D80,X
 |069F2D| JSL JumpTableLocal
+; The jump table for |069F2D| JSL JumpTableLocal follows.
 |069F31| dw Hinox_Halted
 |069F33| dw Hinox_Walk
 |069F35| dw Hinox_ThrowBomb
@@ -8958,6 +8969,7 @@ Sprite_28_Storyteller:
 .delay
 |06AD91| LDA.w $0E80,X
 |06AD94| JSL JumpTableLocal
+; The jump table for |06AD94| JSL JumpTableLocal follows.
 |06AD98| dw Storyteller_Bird
 |06AD9A| dw HamburgerHelper
 |06AD9C| dw Octopus
@@ -8970,6 +8982,7 @@ Sprite_28_Storyteller:
 Storyteller_Bird:
 |06ADA2| LDA.w $0D80,X
 |06ADA5| JSL JumpTableLocal
+; The jump table for |06ADA5| JSL JumpTableLocal follows.
 |06ADA9| dw Storyteller_Idle
 |06ADAB| dw HintBird_TellStory
 |06ADAD| dw Storyteller_RestoreHealth
@@ -9038,6 +9051,7 @@ HintBird_TellStory:
 HamburgerHelper:
 |06ADE9| LDA.w $0D80,X
 |06ADEC| JSL JumpTableLocal
+; The jump table for |06ADEC| JSL JumpTableLocal follows.
 |06ADF0| dw Storyteller_Idle
 |06ADF2| dw HamburgerHelper_TellStory
 |06ADF4| dw Storyteller_RestoreHealth
@@ -9071,6 +9085,7 @@ HamburgerHelper_TellStory:
 Octopus:
 |06AE12| LDA.w $0D80,X
 |06AE15| JSL JumpTableLocal
+; The jump table for |06AE15| JSL JumpTableLocal follows.
 |06AE19| dw Storyteller_Idle
 |06AE1B| dw Octopus_TellStory
 |06AE1D| dw Storyteller_RestoreHealth
@@ -9159,6 +9174,7 @@ Watto:
 
 |06AE89| LDA.w $0D80,X
 |06AE8C| JSL JumpTableLocal
+; The jump table for |06AE8C| JSL JumpTableLocal follows.
 |06AE90| dw Storyteller_Idle
 |06AE92| dw Watto_TellStory
 |06AE94| dw Storyteller_RestoreHealth
@@ -9274,6 +9290,7 @@ SpriteDraw_Storyteller:
 Sprite_2E_FluteKid:
 |06AF43| LDA.w $0EB0,X
 |06AF46| JSL JumpTableLocal
+; The jump table for |06AF46| JSL JumpTableLocal follows.
 |06AF4A| dw FluteKid
 |06AF4C| dw Quaver
 
@@ -9283,6 +9300,7 @@ Sprite_2E_FluteKid:
 FluteKid:
 |06AF4E| LDA.w $0E80,X
 |06AF51| JSL JumpTableLocal
+; The jump table for |06AF51| JSL JumpTableLocal follows.
 |06AF55| dw FluteKid_Human
 |06AF57| dw Stumpy
 
@@ -9325,6 +9343,7 @@ FluteKid_Human:
 
 |06AF8C| LDA.w $0D80,X
 |06AF8F| JSL JumpTableLocal
+; The jump table for |06AF8F| JSL JumpTableLocal follows.
 |06AF93| dw FluteKid_Chillin
 |06AF95| dw FluteKid_AboutToDisappear
 |06AF97| dw FluteKid_PhaseOut
@@ -9465,6 +9484,7 @@ Stumpy:
 
 |06B04F| LDA.w $0D80,X
 |06B052| JSL JumpTableLocal
+; The jump table for |06B052| JSL JumpTableLocal follows.
 |06B056| dw Stumpy_Initialize
 |06B058| dw Stumpy_WaitForConvo
 |06B05A| dw Stumpy_GiveShovel
@@ -9479,6 +9499,7 @@ Stumpy_Initialize:
 |06B062| LDA.l $7EF34C
 |06B066| AND.b #$03
 |06B068| JSL JumpTableLocal
+; The jump table for |06B068| JSL JumpTableLocal follows.
 |06B06C| dw Stumpy_Supplicate
 |06B06E| dw Stumpy_GetMeMyDamnFlute
 |06B070| dw Stumpy_ThanksButYouKeepIt
@@ -9813,6 +9834,7 @@ SmithyAnimTimer:
 Sprite_1A_Smithy:
 |06B1F6| LDA.w $0E80,X
 |06B1F9| JSL JumpTableLocal
+; The jump table for |06B1F9| JSL JumpTableLocal follows.
 |06B1FD| dw Smithy
 |06B1FF| dw AnvilSpawk
 |06B201| dw Froggy
@@ -9827,6 +9849,7 @@ Smithy_Homecoming:
 
 |06B20B| LDA.w $0D80,X
 |06B20E| JSL JumpTableLocal
+; The jump table for |06B20E| JSL JumpTableLocal follows.
 |06B212| dw Smithy_Walk
 |06B214| dw Smithy_TYVM
 
@@ -10161,6 +10184,7 @@ Smithy:
 .perform_ai
 |06B3CC| LDA.w $0D80,X
 |06B3CF| JSL JumpTableLocal
+; The jump table for |06B3CF| JSL JumpTableLocal follows.
 |06B3D3| dw Smithy_Smithing
 |06B3D5| dw Smithy_WannaTemper
 |06B3D7| dw Smithy_ForRealsies
@@ -11200,6 +11224,7 @@ Sprite_1F_SickKid:
 
 |06B95B| LDA.w $0D80,X
 |06B95E| JSL JumpTableLocal
+; The jump table for |06B95E| JSL JumpTableLocal follows.
 |06B962| dw SickKid_ISleep
 |06B964| dw SickKid_RealShit
 |06B966| dw SickKid_NothingButNet
@@ -11340,6 +11365,7 @@ Sprite_21_WaterSwitch:
 |06BA0D| BEQ .exit
 
 |06BA0F| JSL JumpTableLocal
+; The jump table for |06BA0F| JSL JumpTableLocal follows.
 |06BA13| dw WaterSwitch_Untoggled
 |06BA15| dw WaterSwitch_ReleaseGate
 
@@ -11810,6 +11836,7 @@ Sprite_39_Locksmith:
 
 |06BCBE| LDA.w $0D80,X
 |06BCC1| JSL JumpTableLocal
+; The jump table for |06BCC1| JSL JumpTableLocal follows.
 |06BCC5| dw Locksmith_Chillin
 |06BCC7| dw Locksmith_FollowLink
 |06BCC9| dw Locksmith_OfferService
@@ -12015,6 +12042,7 @@ SpriteDraw_Locksmith:
 Sprite_2B_Hobo:
 |06BDC9| LDA.w $0E80,X
 |06BDCC| JSL JumpTableLocal
+; The jump table for |06BDCC| JSL JumpTableLocal follows.
 |06BDD0| dw Hobo
 |06BDD2| dw SnotBubble
 |06BDD4| dw Campfire
@@ -12042,6 +12070,7 @@ Hobo:
 .no_contact
 |06BDF3| LDA.w $0D80,X
 |06BDF6| JSL JumpTableLocal
+; The jump table for |06BDF6| JSL JumpTableLocal follows.
 |06BDFA| dw Hobo_Sleep
 |06BDFC| dw Hobo_Awoken
 |06BDFE| dw Hobo_GiveBottle
@@ -13560,6 +13589,7 @@ FairyPond_Main:
 FairyPond_Waterfall:
 |06C431| LDA.w $0D80,X
 |06C434| JSL JumpTableLocal
+; The jump table for |06C434| JSL JumpTableLocal follows.
 |06C438| dw UpgradeFairy_WaitForLink
 |06C43A| dw UpgradeFairy_OfferItemToss
 |06C43C| dw UpgradeFairy_HandleItemToss
@@ -13580,6 +13610,7 @@ FairyPond_Waterfall:
 FairyPond_LakeHylia:
 |06C454| LDA.w $0D80,X
 |06C457| JSL JumpTableLocal
+; The jump table for |06C457| JSL JumpTableLocal follows.
 |06C45B| dw FairyPond_WaitForLink
 |06C45D| dw LakeHyliaFairy_WaitForLink
 |06C45F| dw LakeHyliaFairy_BegForDonation
@@ -15483,6 +15514,7 @@ Sprite_D8_Heart:
 
 .not_maxed
 |06CF06| JSL JumpTableLocal
+; The jump table for |06CF06| JSL JumpTableLocal follows.
 |06CF0A| dw HeartRefill_InitializeAscent
 |06CF0C| dw HeartRefill_BeginDescending
 |06CF0E| dw HeartRefill_GlideGroundward
@@ -15650,6 +15682,7 @@ Sprite_E3_Fairy:
 
 |06CFB8| LDA.w $0D80,X
 |06CFBB| JSL JumpTableLocal
+; The jump table for |06CFBB| JSL JumpTableLocal follows.
 |06CFBF| dw Fairy_Prancing
 |06CFC1| dw Fairy_HandleCapture
 
@@ -16000,6 +16033,7 @@ GetAbsorbedAsItem:
 
 |06D155| TYA
 |06D156| JSL JumpTableLocal
+; The jump table for |06D156| JSL JumpTableLocal follows.
 |06D15A| dw Absorb_Heart
 |06D15C| dw Absorb_Rupee
 |06D15E| dw Absorb_Rupee

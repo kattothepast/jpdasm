@@ -1462,6 +1462,7 @@ Underworld_HandleEdgeTransitionMovement:
 
 |0287CF| TXA
 |0287D0| JSL JumpTableLong
+; The jump table for |0287D0| JSL JumpTableLong follows.
 |0287D4| dl HandleEdgeTransitionMovementEast
 |0287D7| dl HandleEdgeTransitionMovementWest
 |0287DA| dl HandleEdgeTransitionMovementSouth
@@ -2229,6 +2230,7 @@ Module07_06_FatInterRoomStairs:
 .run_subsubsub
 |028B52| LDA.b $B0
 |028B54| JSL JumpTableLocal
+; The jump table for |028B54| JSL JumpTableLocal follows.
 |028B58| dw ResetTransitionPropsAndAdvance_ResetInterface       ; 0x00
 |028B5A| dw UnderworldTransition_FatStairs_RunFade              ; 0x01
 |028B5C| dw InitializeRoomFromSpecial                           ; 0x02
@@ -2570,6 +2572,7 @@ Module07_07_FallingTransition:
 .run_subsubsub
 |028D3B| LDA.b $B0
 |028D3D| JSL JumpTableLocal
+; The jump table for |028D3D| JSL JumpTableLocal follows.
 |028D41| dw Module07_07_00_HandleMusicAndResetRoom            ; 0x00
 |028D43| dw ApplyPaletteFilter_bounce                         ; 0x01
 |028D45| dw InitializeRoomFromSpecial                         ; 0x02
@@ -2770,6 +2773,7 @@ Module07_08_NorthIntraRoomStairs:
 .run_subsubsub
 |028E2D| LDA.b $B0
 |028E2F| JSL JumpTableLocal
+; The jump table for |028E2F| JSL JumpTableLocal follows.
 |028E33| dw Module07_08_00_InitStairs
 |028E35| dw Module07_08_01_ClimbStairs
 
@@ -2867,6 +2871,7 @@ Module07_10_SouthIntraRoomStairs:
 .run_subsubsub
 |028EA9| LDA.b $B0
 |028EAB| JSL JumpTableLocal
+; The jump table for |028EAB| JSL JumpTableLocal follows.
 |028EAF| dw Module07_10_00_InitStairs
 |028EB1| dw Module07_10_01_ClimbStairs
 
@@ -2986,6 +2991,7 @@ Module07_0B_DrainSwampPool:
 .do_it
 |028F34| LDA.b $B0
 |028F36| JSL JumpTableLong
+; The jump table for |028F36| JSL JumpTableLong follows.
 |028F3A| dl IncrementallyDrainSwampPool            ; 0x00
 |028F3D| dl DeleteSwampPoolWaterOverlay            ; 0x01
 |028F40| dl FloodSwampWater_PrepTilemap            ; 0x02
@@ -3025,6 +3031,7 @@ Module07_0E_SpiralStairs:
 
 |028F68| LDA.b $B0
 |028F6A| JSL JumpTableLocal
+; The jump table for |028F6A| JSL JumpTableLocal follows.
 |028F6E| dw Module07_0E_00_InitPriorityAndScreens             ; 0x00
 |028F70| dw Module07_0E_01_HandleMusicAndResetProps           ; 0x01
 |028F72| dw Module07_0E_02_ApplyFilterIf                      ; 0x02
@@ -3677,6 +3684,7 @@ Module07_11_StraightInterroomStairs:
 
 |029291| LDA.b $B0
 |029293| JSL JumpTableLocal
+; The jump table for |029293| JSL JumpTableLocal follows.
 |029297| dw Module07_11_00_PrepAndReset                 ; 0x00
 |029299| dw Module07_11_01_FadeOut                      ; 0x01
 |02929B| dw Module07_11_02_LoadAndPrepRoom              ; 0x02
@@ -4017,6 +4025,7 @@ Module07_11_11_KeepSliding:
 Module07_14_RecoverFromFall:
 |029422| LDA.b $B0
 |029424| JSL JumpTableLocal
+; The jump table for |029424| JSL JumpTableLocal follows.
 |029428| dw Module07_14_00_ScrollCamera
 |02942A| dw RecoverPositionAfterDrowning
 
@@ -4251,6 +4260,7 @@ Module07_15_WarpPad:
 .skip_upload
 |029583| LDA.b $B0
 |029585| JSL JumpTableLocal
+; The jump table for |029585| JSL JumpTableLocal follows.
 |029589| dw ResetTransitionPropsAndAdvance_ResetInterface ; 0x00
 |02958B| dw Module07_15_01_ApplyMosaicAndFilter           ; 0x01
 |02958D| dw InitializeRoomFromSpecial                     ; 0x02
@@ -4582,6 +4592,7 @@ CrystalGraphicsTilemapLocation:
 Module07_18_RescuedMaiden:
 |029705| LDA.b $B0
 |029707| JSL JumpTableLocal
+; The jump table for |029707| JSL JumpTableLocal follows.
 |02970B| dw PrepareForCrystalCutscene                   ; 0x00
 |02970D| dw BuildCrystalCutsceneTilemap                 ; 0x01
 |02970F| dw Underworld_BuildBG1AndAdvance               ; 0x02
@@ -4794,6 +4805,7 @@ Module0C_Unused:
 Module0C_RunSubmodule:
 |02981D| LDA.b $B0
 |02981F| JSL JumpTableLocal
+; The jump table for |02981F| JSL JumpTableLocal follows.
 |029823| dw ResetTransitionPropsAndAdvance_ResetInterface
 |029825| dw ApplyPaletteFilter_bounce
 |029827| dw Module0C_RestoreModule
@@ -4835,6 +4847,7 @@ Module0D_Unused:
 Module0D_RunSubmodule:
 |02984C| LDA.b $B0
 |02984E| JSL JumpTableLocal
+; The jump table for |02984E| JSL JumpTableLocal follows.
 |029852| dw ApplyPaletteFilter_bounce
 |029854| dw Module0D_RestoreModule
 
@@ -8495,6 +8508,7 @@ StartOverworldMosaicTransition:
 
 |02AD60| LDA.b $B0
 |02AD62| JSL JumpTableLocal
+; The jump table for |02AD62| JSL JumpTableLocal follows.
 |02AD66| dw OverworldMosaicTransition_HandleSong                 ; 0x00
 |02AD68| dw ApplyPaletteFilter_bounce                            ; 0x01
 |02AD6A| dw OverworldMosaicTransition_HandleScreensAndLoadShroom ; 0x02
@@ -8623,6 +8637,7 @@ Module09_1D_MosaicEnterModule0A:
 
 |02ADF3| LDA.b $B0 ; SUBSUB
 |02ADF5| JSL JumpTableLocal
+; The jump table for |02ADF5| JSL JumpTableLocal follows.
 |02ADF9| dw ResetTransitionPropsAndAdvance_ResetInterface ; 0x00
 |02ADFB| dw ApplyPaletteFilter_bounce                     ; 0x01
 |02ADFD| dw Module09_1D_02_FBlankAndEnterModule0A         ; 0x02
@@ -8651,6 +8666,7 @@ Module09_1E_MosaicLoadSpecialOverworld:
 
 |02AE0F| LDA.b $B0 ; SUBSUB
 |02AE11| JSL JumpTableLocal
+; The jump table for |02AE11| JSL JumpTableLocal follows.
 |02AE15| dw ResetTransitionPropsAndAdvance_ResetInterface ; 0x00
 |02AE17| dw ApplyPaletteFilter_bounce                     ; 0x01
 |02AE19| dw Module09_1E_02_FBlankAndLoadSPOW              ; 0x02
@@ -9013,6 +9029,7 @@ Module09_FadeBackInFromMosaic:
 
 |02B003| LDA.b $B0
 |02B005| JSL JumpTableLocal
+; The jump table for |02B005| JSL JumpTableLocal follows.
 |02B009| dw OverworldMosaicTransition_RecoverDestinationPalettes ; 0x00
 |02B00B| dw OverworldMosaicTransition_FilterAndLoadGraphics      ; 0x01
 |02B00D| dw OverworldMosaicTransition_RecoverSongAndSetMoving    ; 0x02
@@ -9122,6 +9139,7 @@ Module09_1C_MosaicReloadGraphics:
 
 |02B08B| LDA.b $B0
 |02B08D| JSL JumpTableLocal
+; The jump table for |02B08D| JSL JumpTableLocal follows.
 |02B091| dw OverworldMosaicTransition_LoadSpriteGraphicsAndSetMosaic ; 0x00
 |02B093| dw OverworldMosaicTransition_FilterAndLoadGraphics          ; 0x01
 |02B095| dw Module09_1C_02_HandleMusic                               ; 0x02
@@ -9284,6 +9302,7 @@ Module09_MirrorWarp:
 
 |02B128| LDA.b $B0
 |02B12A| JSL JumpTableLong
+; The jump table for |02B12A| JSL JumpTableLong follows.
 |02B12E| dl MirrorWarp_Initialize                 ; 0x00
 |02B131| dl MirrorWarp_BuildAndEnableHDMATable    ; 0x01
 |02B134| dl MirrorWarp_BuildWavingHDMATable       ; 0x02
@@ -9718,6 +9737,7 @@ Module09_2E_Whirlpool:
 
 |02B35C| LDA.b $B0
 |02B35E| JSL JumpTableLocal
+; The jump table for |02B35E| JSL JumpTableLocal follows.
 |02B362| dw Module09_2E_00_InitWhirlpool           ; 0x00
 |02B364| dw Module09_2E_01_FilterBlue              ; 0x01
 |02B366| dw Module09_2E_01_MoreBlue                ; 0x02
@@ -9949,6 +9969,7 @@ Module09_2F_CreateTurtleRockPortal:
 Module09_2A_RecoverFromDrowning:
 |02B460| LDA.b $B0
 |02B462| JSL JumpTableLocal
+; The jump table for |02B462| JSL JumpTableLocal follows.
 |02B466| dw Module09_2A_00_ScrollToLand
 |02B468| dw RecoverPositionAfterDrowning
 

@@ -9945,6 +9945,7 @@ Sprite_29_Adult:
 .main
 |0DC2D9| LDA.w $0E80,X
 |0DC2DC| JSL JumpTableLocal
+; The jump table for |0DC2DC| JSL JumpTableLocal follows.
 |0DC2E0| dw FluteDad
 |0DC2E2| dw ThiefHideoutGuy
 |0DC2E4| dw BlindsHutGuy
@@ -10606,6 +10607,7 @@ Sprite_31_FortuneTeller:
 .main
 |0DC762| LDA.w $0E80,X
 |0DC765| JSL JumpTableLocal
+; The jump table for |0DC765| JSL JumpTableLocal follows.
 |0DC769| dw FortuneTeller
 |0DC76B| dw SmithyBlockade
 
@@ -10646,6 +10648,7 @@ FortuneTeller:
 |0DC790| AND.b #$01
 
 |0DC792| JSL JumpTableLocal
+; The jump table for |0DC792| JSL JumpTableLocal follows.
 |0DC796| dw FortuneTeller_LightWorld
 |0DC798| dw FortuneTeller_DarkWorld
 
@@ -10655,6 +10658,7 @@ FortuneTeller:
 FortuneTeller_LightWorld:
 |0DC79A| LDA.w $0D80,X
 |0DC79D| JSL JumpTableLocal
+; The jump table for |0DC79D| JSL JumpTableLocal follows.
 |0DC7A1| dw FortuneTeller_LightWorld_PrecognizantResponse
 |0DC7A3| dw FortuneTeller_LightWorld_Reject
 |0DC7A5| dw FortuneTeller_LightWorld_OfferReading
@@ -11076,6 +11080,7 @@ FortuneTeller_LightWorld_DoNothing:
 FortuneTeller_DarkWorld:
 |0DC98E| LDA.w $0D80,X
 |0DC991| JSL JumpTableLocal
+; The jump table for |0DC991| JSL JumpTableLocal follows.
 |0DC995| dw FortuneTeller_DarkWorld_PrecognizantResponse
 |0DC997| dw FortuneTeller_DarkWorld_Reject
 |0DC999| dw FortuneTeller_DarkWorld_OfferReading
@@ -11418,6 +11423,7 @@ Sprite_2F_RaceGameLady:
 
 |0DCB61| LDA.w $0D80,X
 |0DCB64| JSL JumpTableLocal
+; The jump table for |0DCB64| JSL JumpTableLocal follows.
 |0DCB68| dw RaceGameLady_Idle
 |0DCB6A| dw RaceGameLady_FireStarterPistol
 |0DCB6C| dw RaceGameLady_TimeRun
@@ -11537,6 +11543,7 @@ Sprite_30_RaceGameGuy:
 
 |0DCC03| LDA.w $0D80,X
 |0DCC06| JSL JumpTableLocal
+; The jump table for |0DCC06| JSL JumpTableLocal follows.
 |0DCC0A| dw RaceGameGuy_VerifyRun
 |0DCC0C| dw RaceGameGuy_MakeModDecision
 |0DCC0E| dw RaceGameGuy_RejectRun
@@ -13876,6 +13883,7 @@ HandleItemMenu:
 
 |0DDD39| LDA.w $0200
 |0DDD3C| JSL JumpTableLocal
+; The jump table for |0DDD3C| JSL JumpTableLocal follows.
 |0DDD40| dw ItemMenu_ClearTilemap           ; 0x00
 |0DDD42| dw ItemMenu_Initialize             ; 0x01
 |0DDD44| dw ItemMenu_Open                   ; 0x02
@@ -16955,6 +16963,7 @@ CheckForDungeonPrize:
 |0DEEB8| LDA.w $040C
 |0DEEBB| LSR A
 |0DEEBC| JSL JumpTableLocal
+; The jump table for |0DEEBC| JSL JumpTableLocal follows.
 |0DEEC0| dw NoPrizeHad           ; Sewers
 |0DEEC2| dw NoPrizeHad           ; Hyrule Castle
 |0DEEC4| dw CheckForBow          ; Eastern Palace

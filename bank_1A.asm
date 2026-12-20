@@ -22999,6 +22999,7 @@ Sprite_37_Waterfall:
 .main
 |1AF5AD| LDA.w $0E80,X
 |1AF5B0| JSL JumpTableLocal
+; The jump table for |1AF5B0| JSL JumpTableLocal follows.
 |1AF5B4| dw Waterfall
 |1AF5B6| dw BatCrash
 
@@ -23105,6 +23106,7 @@ BatCrash:
 .timer_running
 |1AF62E| LDA.w $0D80,X
 |1AF631| JSL JumpTableLocal
+; The jump table for |1AF631| JSL JumpTableLocal follows.
 |1AF635| dw BatCrash_Approach
 |1AF637| dw BatCrash_Ascend
 |1AF639| dw BatCrash_DiveBomb
