@@ -9253,6 +9253,9 @@ FlagDoorsAndGetFinalType:
 
 ;===================================================================================================
 
+; Returns with carry clear.
+; FlagDoorsAndGetFinalType branches here for door types $32 and $08, and when the shutter type check matches.
+; RoomDraw_SmallRailCorner branches here when the tile equals the ignored tile.
 #FAIL_01B18F:
 |01B18F| CLC
 
@@ -10004,6 +10007,7 @@ RoomDraw_LightableTorch:
 
 ;===================================================================================================
 ; FREE ROM: 0x24
+; No label references these $FF bytes.
 ;===================================================================================================
 NULL_01B53C:
 |01B53C| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -16992,6 +16996,9 @@ HandleUnderworldLiftables:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Returns with A = 0.
+; HandleUnderworldLiftables branches here when the tile word is not $2020.
+; HandleItemTileAction_Underworld branches here when USEY1 bit 1 is clear, when the COLMAPA high nibble is not $7, or when $0500 category is neither $4040 nor $1010.
 FAIL_01DAB4:
 |01DAB4| SEP #$30
 
@@ -21542,6 +21549,8 @@ FloodDam_Fill:
 
 ;===================================================================================================
 
+; Clears FIRETILE and returns.
+; LightTorch and UNREACHABLE_01F3DD branch here when the FIRETILE high nibble is not $C.
 FAIL_01F3D9:
 |01F3D9| STZ.w $0333
 
@@ -23505,6 +23514,7 @@ ApplyOverlayStamp:
 
 ;===================================================================================================
 ; FREE ROM: 0x06
+; No label references these $FF bytes.
 ;===================================================================================================
 NULL_01FEAA:
 |01FEAA| db $FF, $FF, $FF, $FF, $FF, $FF
@@ -23755,6 +23765,7 @@ TakeDamageFromPit:
 
 ;===================================================================================================
 ; FREE ROM: 0x03
+; No label references these $FF bytes.
 ;===================================================================================================
 NULL_01FFFD:
 |01FFFD| db $FF, $FF, $FF
