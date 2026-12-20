@@ -2385,6 +2385,7 @@ Pikit_PrepDraw:
 
 ;===================================================================================================
 
+; Shared entry for Zirro $A8 and $A9. Stores $30 in $0B89. $0D90 zero jumps to Zirro_Main; otherwise execution continues at Zirro_Bomb.
 Sprite_A8_GreenZirro:
 Sprite_A9_BlueZirro:
 |1E8DD2| LDA.b #$30
@@ -3072,6 +3073,7 @@ Stalfos_Skellington:
 
 ;===================================================================================================
 
+; Shared entry for Zazak $A5 and $A6. $0DA0 zero jumps to TrueZazak; otherwise execution continues at ZazakPhlegm.
 Zazak_Main:
 Sprite_A5_BlueZazak:
 Sprite_A6_RedZazak:
@@ -4895,6 +4897,7 @@ HauntedGroveBird_Blink:
 ; Actually, both of these behave as babasu, but, in practice
 ; 9C is always a Zoro
 ; 9D is always a Babasu
+; Shared entry. $0E90 nonzero jumps to Zoro; otherwise jumps to Babasu.
 ;===================================================================================================
 Sprite_9C_Zoro:
 Sprite_9D_Babasu:
@@ -6511,6 +6514,7 @@ SpritePrep_LaserEye:
 
 ;===================================================================================================
 
+; Shared entry for laser eyes $95-$98. $0D90 zero falls through to LaserEye; otherwise jumps to LaserBeam.
 Sprite_95_LaserEyeLeft:
 Sprite_96_LaserEyeRight:
 Sprite_97_LaserEyeTop:
@@ -12397,6 +12401,7 @@ Mimic_Stationary:
 
 ;===================================================================================================
 
+; Shared entry for eyegores $83 and $84. $0DA0 nonzero jumps to Mimic; otherwise jumps to Eyegore.
 Sprite_83_GreenEyegore:
 Sprite_84_RedEyegore:
 |1EC795| LDA.w $0DA0,X
@@ -13825,6 +13830,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Shared entry for firebars $7E and $7F. Calls Firebar_Main, returns unless active, increments $0E80, and subtracts $7E from the sprite ID.
 Sprite_7E_Firebar_Clockwise:
 Sprite_7F_Firebar_Counterclockwise:
 |1ED014| JSR Firebar_Main
@@ -20831,6 +20837,7 @@ SomariaPlatform_LocatePath:
 
 ;===================================================================================================
 
+; Shared entry for Somaria platforms $ED and $EF-$F1. Saves the bank, calls Somaria_Main, and restores the bank.
 Sprite_ED_SomariaPlatform:
 Sprite_EF_UnusedSomariaPlatform:
 Sprite_F0_UnusedSomariaPlatform:
@@ -21749,6 +21756,7 @@ UNREACHABLE_1EFB6C:
 
 ;===================================================================================================
 
+; Shared entry for pipes $AE-$B1. Returns unless active, then dispatches on $0DC0 through Pipe_LocatePath, Pipe_FindEndPoint, Pipe_Idle, Pipe_DragLink, Pipe_MoveLink, and Pipe_Reset.
 Sprite_AE_Pipe_Down:
 Sprite_AF_Pipe_Up:
 Sprite_B0_Pipe_Right:
@@ -22357,6 +22365,7 @@ CheckIfActive_bank1E:
 |1EFE6F| CMP.b #$09 ; SPRITE STATE 09
 |1EFE71| BNE .inactive
 
+; Skips the SPR0STATE $09 test in CheckIfActive_bank1E. Continues only when $0FC1 and $11 are zero and either $0CAA bit 7 is set or $0F00 is zero; otherwise returns to the caller.
 #CheckIfActivePermissive_bank1E:
 |1EFE73| LDA.w $0FC1
 |1EFE76| BNE .inactive

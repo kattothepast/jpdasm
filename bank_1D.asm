@@ -2582,6 +2582,7 @@ Ganon_SpawnSpiralBat:
 
 ;===================================================================================================
 
+; Shared entry for Ganon $D6 and $D7. When $0D80 bit 7 is set, returns unless active, and clears $0DD0 when $0DF0 is zero.
 Sprite_D6_Ganon:
 Sprite_D7_Ganon:
 |1D8EB4| LDA.w $0D80,X

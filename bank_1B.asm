@@ -17748,6 +17748,7 @@ PaletteLoad_SpriteEnvironment:
 |1BED6E| LDA.b $1B
 |1BED70| BEQ .outdoors
 
+; Indoor path after PaletteLoad_SpriteEnvironment finds $1B nonzero. Indexes PaletteIDtoOffset by $0AB1 and stores PaletteData.environment_00 plus that offset in $00.
 #PaletteLoad_SpriteEnvironment_Underworld:
 |1BED72| REP #$21
 
