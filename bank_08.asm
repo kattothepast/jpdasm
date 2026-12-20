@@ -279,7 +279,7 @@ AncillaAdd_FireRodShot:
 |088131| STA.w $0C0E,Y
 
 ;---------------------------------------------------------------------------------------------------
-; [WTF]
+; Ancilla $01 uses the somaria bullet speeds; other ids use the flame speeds.
 |088134| LDA.w $0C4A,Y
 |088137| CMP.b #$01 ; ANCILLA 01
 |088139| BEQ .is_somaria_bullet
@@ -292,7 +292,7 @@ AncillaAdd_FireRodShot:
 |088144| BRA .speed_set
 
 ;---------------------------------------------------------------------------------------------------
-; [WTF]  somaria bullet speed depends on your sword, but only if it was created by the fire rod
+; Somaria bullet speed index is SWORD minus 2. This path is AncillaAdd_FireRodShot.
 .is_somaria_bullet
 |088146| LDA.l $7EF359
 |08814A| DEC A
@@ -9926,7 +9926,7 @@ AncillaAdd_BombosSpell:
 |08B05B| LDA.b $23
 |08B05D| STA.l $7F59D6
 
-; [WTF] why?
+; Y is the frame counter. Bytes >= $E0 are masked with $7F, then stored to both buffers.
 |08B061| LDA.w Ancilla05_Boomerang,Y
 |08B064| CMP.b #$E0
 |08B066| BCC .excuse_me
@@ -13406,7 +13406,7 @@ pool Ancilla22_ItemReceipt ItemReceipt
 |08C301| dw $FFFF ; FIGHTER SWORD
 |08C303| dw $006E ; MASTER SWORD              - MESSAGE 006E
 |08C305| dw $0075 ; TEMPERED SWORD            - MESSAGE 0075
-|08C307| dw $0050 ; BUTTER SWORD              - MESSAGE 0050 - [WTF] ??
+|08C307| dw $0050 ; BUTTER SWORD              - MESSAGE 0050 - same id as BOOMERANG
 |08C309| dw $FFFF ; FIGHTER SHIELD
 |08C30B| dw $0076 ; FIRE SHIELD               - MESSAGE 0076 - [BUG] WRONG MESSAGE
 |08C30D| dw $0076 ; MIRROR SHIELD             - MESSAGE 0076
@@ -13426,7 +13426,7 @@ pool Ancilla22_ItemReceipt ItemReceipt
 |08C329| dw $0065 ; FLUTE                     - MESSAGE 0065
 |08C32B| dw $0066 ; SOMARIA                   - MESSAGE 0066
 |08C32D| dw $0069 ; BOTTLE                    - MESSAGE 0069
-|08C32F| dw $0075 ; HEART PIECE               - MESSAGE 0075 - [WTF] NO
+|08C32F| dw $0075 ; HEART PIECE               - MESSAGE 0075 - same id as TEMPERED SWORD
 |08C331| dw $0077 ; BYRNA                     - MESSAGE 0077
 |08C333| dw $0053 ; CAPE                      - MESSAGE 0053
 |08C335| dw $006C ; MIRROR                    - MESSAGE 006C
@@ -20361,7 +20361,7 @@ SomariaBlock_CheckForSwitch:
 |08E7B8| CMP.b #$25 ; TILETYPE 25
 |08E7BA| BEQ .valid_switch
 
-; [WTF] star tiles that are active on load count too
+; TILETYPE $3B, star tile active on load, also counts as a switch.
 |08E7BC| CMP.b #$3B ; TILETYPE 3B
 |08E7BE| BNE .not_star_tile
 
@@ -21497,7 +21497,7 @@ Ancilla41_WaterfallSplash:
 |08ECE1| LDA.b #$01
 |08ECE3| STA.w $0351
 
-; [WTF]
+; ANIMSTEP values 6 and above are reduced by 6.
 |08ECE6| LDA.b $2E
 |08ECE8| SEC
 |08ECE9| SBC.b #$06

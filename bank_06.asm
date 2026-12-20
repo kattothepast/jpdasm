@@ -1707,7 +1707,7 @@ SpritePrep_DoNothingB:
 |06886D| RTS
 
 ;===================================================================================================
-; Why are there so many of these? wtf
+; Each bounce entry JSLs SpritePrep_Snitch and returns.
 ;===================================================================================================
 SpritePrep_Snitch_bounce_1:
 |06886E| JSL SpritePrep_Snitch
@@ -3097,10 +3097,7 @@ SpritePrep_Leever:
 |068E03| RTS
 
 ;===================================================================================================
-; WTF is this?
-; hobo spawns a bunch of fires
-; then makes sure they're all dead
-; I think this was to force the hobo himself into slot 0...?
+; Calls SpawnBonusHobo 15 times, then clears $0DD0 in slots whose id is $2B.
 ;===================================================================================================
 SpritePrep_Hobo:
 |068E04| LDY.b #$0F
@@ -3616,8 +3613,8 @@ SpritePrep_StandardGuard:
 |069029| STA.w $0B6B,X
 
 ;===================================================================================================
-; WTF is this doing?
-; it's running the sprite's AI twice, but why?
+; Saves SUBMODE, clears it, sets the high bit of SPR0DEFL,
+; runs SpriteModule_Active twice, shifts SPR0DEFL back, and restores SUBMODE.
 ;===================================================================================================
 #SpritePrep_CoolestGuardEver:
 |06902C| LDA.b $11
@@ -4897,7 +4894,7 @@ Sprite_19_Poe:
 
 |0696B5| REP #$20 ; is this drawing the lantern?
 
-|0696B7| LDA.b $90 ; c'mon wtf
+|0696B7| LDA.b $90 ; OAMLP advances by one sprite before the next draw
 |0696B9| CLC
 |0696BA| ADC.w #$0004
 |0696BD| STA.b $90
@@ -4908,7 +4905,7 @@ Sprite_19_Poe:
 
 |0696C3| DEC.w $0E40,X ; [DUMB] hack to get correct shadow OAM slot
 
-|0696C6| JSR SpriteDraw_SingleLarge ; [WTF] who did this
+|0696C6| JSR SpriteDraw_SingleLarge ; draws after $0E40 was decremented, then $0E40 is restored
 
 |0696C9| INC.w $0E40,X
 
@@ -5569,7 +5566,7 @@ Moblin_MaterializeSpear:
 |069A0D| STA.w $0D10,Y
 
 |069A10| LDA.b $01
-|069A12| ADC.w Hinox_ThrowBomb.offset_x_high,X ; [WTF] excuse me?
+|069A12| ADC.w Hinox_ThrowBomb.offset_x_high,X ; this routine has no local high X offset table
 |069A15| STA.w $0D30,Y
 
 |069A18| LDA.b $02
@@ -19180,7 +19177,7 @@ ThrownSprite_CheckDamageToSingleSprite:
 |06E1EA| BCC EXIT_06E1B7
 
 |06E1EC| LDA.w $0E20,Y
-|06E1EF| CMP.b #$3F ; SPRITE 3F - wtf why
+|06E1EF| CMP.b #$3F ; SPRITE 3F tutorial guard: tink and ricochet on overlap
 |06E1F1| BNE .not_tutorial_guard
 
 |06E1F3| JSL PlaceWeaponTinkAtSprite
@@ -20400,8 +20397,7 @@ CheckSpriteTileProperty:
 ;---------------------------------------------------------------------------------------------------
 
 .off_screen
-; [WTF] this JSR is totally pointless and just sets the carry and loads Y.
-; It doesn't even save a byte really, because that SEC : SEP #$21 is stupid
+; Calls .succeed_and_exit, which sets carry. This path may then clear the sprite and CLC.
 |06E858| JSR .succeed_and_exit
 
 |06E85B| LDA.w $0E40,X
@@ -20436,7 +20432,7 @@ CheckSpriteTileProperty:
 ;---------------------------------------------------------------------------------------------------
 
 .succeed_and_exit
-|06E878| SEC ; useless wtf
+|06E878| SEC ; success return used by the tile-interaction callers
 |06E879| SEP #$21
 
 |06E87B| BRA .load_tile_prop_exit
@@ -22066,7 +22062,7 @@ HandleSpriteDamageApplication:
 |06EF4E| LDA.w .stun_timers,Y
 |06EF51| STA.w $0B58,X
 
-; [WTF] Red bari become blue when stunned
+; Sprite $23 RED BARI becomes $24 BLUE BARI on this stun path
 ; but they can only be stunned by quake
 ; which doesn't work on floating enemies
 |06EF54| LDA.w $0E20,X

@@ -23787,7 +23787,7 @@ SpriteDraw_Cukeman:
 |1AFB2B| RTS
 
 ;===================================================================================================
-; [WTF]
+; Increments SPR0DROP and spawns the dust garnish when the low nibble is 0.
 ; This reuses the stun/key drop flag.
 ;===================================================================================================
 RunningMan_SpawnDustGarnish:

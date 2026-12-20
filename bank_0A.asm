@@ -10759,8 +10759,7 @@ DungeonMap_DrawSingleRowOfRooms:
 |0AE623| PLA
 |0AE624| BRA .is_valid
 
-; Not sure I understand the point of this branch.
-; It could have been merged or been further ahead.
+; Empty rooms load $0051 and enter here, which shifts that value into Y.
 .shift_empty_room
 |0AE626| ASL A
 |0AE627| ASL A

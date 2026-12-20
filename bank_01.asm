@@ -12138,7 +12138,8 @@ AddFullLongDoorwayProps:
 |01C1B9| RTS
 
 ;===================================================================================================
-; [WTF] ????
+; Rewrites the UTMAP tile block when UTMAP is nonzero.
+; RMFLGCUR bit $1000 selects TILETYPE $01/$00 or TILETYPE $23.
 ;===================================================================================================
 ChangeDoorToSwitch:
 |01C1BA| REP #$30

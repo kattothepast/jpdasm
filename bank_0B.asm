@@ -16944,7 +16944,7 @@ DragToLastEntrance:
 ResetSomeThingsAfterDeath:
 |0BFFBF| STZ.w $0345 ; DEEPWATER
 
-; [WTF] this is changed to your room ID from $09F538
+; $09F538 leaves A as ROOM low OR ROOM high, and this stores that byte in SPEED.
 |0BFFC2| STA.w $005E ; SPEED
 
 |0BFFC5| STZ.w $03F3 ; CONVEYOR

@@ -2463,8 +2463,8 @@ NMI_HandleArbitraryTilemap:
 |008DB0| LDA.w #$1801
 |008DB3| STA.w DMA0MODE
 
-; Not sure why they use $00, as it never changes.
-; Probably to save that extra byte each time they felt like enabling the DMA.
+; $00 holds the MDMAEN channel 0 mask ($0001).
+; Each chunk stores it to MDMAEN once for each of the four tile addresses.
 |008DB6| LDA.w #$0001
 |008DB9| STA.b $00
 
@@ -2887,7 +2887,7 @@ NMI_RunTilemapUpdateDMA:
 ;===================================================================================================
 ; Uploads the tilemap in 32 rows of 32 tiles.
 ; Light world routine takes care of the clouds and such.
-; Not sure why it uses $1000 instead of the ROM data.
+; DMA0ADDRB is 0. Each row reads $20 bytes from bank $00 at $1000 plus the running offset.
 ;===================================================================================================
 NMI_UploadDarkWorldMap:
 |008FF3| STZ.w VMAIN
@@ -16912,7 +16912,7 @@ MirrorWarp_BuildWavingHDMATable:
 |00FE6F| LDX.w #$01A0
 |00FE72| LDY.w #$01B0
 
-; [WTF] IS THIS FOR????
+; $00 and $02 count the IRIS copies before each counter reloads at $0008.
 |00FE75| LDA.w #$0002
 |00FE78| STA.b $00
 
@@ -17061,7 +17061,7 @@ MirrorWarp_BuildDewavingHDMATable:
 |00FF3A| LDX.w #$01A0
 |00FF3D| LDY.w #$01B0
 
-; [WTF] IS THIS FOR????
+; $00 and $02 count the IRIS copies before each counter reloads at $0008.
 |00FF40| LDA.w #$0002
 |00FF43| STA.b $00
 

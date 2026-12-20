@@ -16325,7 +16325,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 Priest_SpawnMantle:
-; [WTF] Is this forcing this sprite to exist and then killing it?
+; SPRFSTATE is incremented, sprite $73 is spawned, then SPRFSTATE is cleared.
 |05DB27| INC.w $0DDF
 
 ; Why not use the slot limited version of the routine?
@@ -21130,8 +21130,7 @@ BombosTablet:
 |05F36B| SEP #$30
 |05F36D| BCC .exit
 
-; [WTF] is this weird code?
-; You can't read the tablets on the same frame you slash the master sword???
+; If $F4 bit 7 is set and SWORD is $02, this returns before the book check.
 |05F36F| LDA.b $F4
 |05F371| BPL .check_for_book
 

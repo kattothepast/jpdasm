@@ -1792,7 +1792,7 @@ Module07_02_01_LoadNextRoom:
 
 |02896B| STZ.w $0200
 
-|02896E| LDA.b $A2 ; [WTF] this is 100% useless
+|02896E| LDA.b $A2 ; PREVROOM is pushed and pulled, and nothing between writes $A2
 |028970| PHA
 
 |028971| LDA.b $A0
@@ -2908,7 +2908,7 @@ Module07_0A_ChangeBrightness:
 |028F16| JSL OrientLampLightCone
 |028F1A| JSL ApplyGrayscaleFixed_Incremental
 
-|028F1E| LDA.l $00009C ; [WTF] why?
+|028F1E| LDA.l $00009C ; COLDATAR; submode ends when the low 5 bits match DARKNESS
 |028F22| AND.b #$1F
 |028F24| CMP.l $7EC017
 |028F28| BNE .exit
@@ -20024,7 +20024,7 @@ Overworld_DecompressAndDrawAllQuadrants:
 |02F2C7| ADC.b $00
 |02F2C9| TAX
 
-|02F2CA| LDA.w #$2000 ; [WTF] why?
+|02F2CA| LDA.w #$2000 ; second quadrant destination is $2040 after the ADC
 |02F2CD| CLC
 |02F2CE| ADC.w #$0040
 |02F2D1| JSR Overworld_DecompressAndDrawOneQuadrant
@@ -21708,7 +21708,7 @@ NULL_02FCD2:
 |02FCFA| db $FF, $FF, $FF, $FF, $FF, $FF
 
 ;===================================================================================================
-; Not sure how this ended up here
+; No other label references this. It sets LAYER to 1 and continues into AssertTranslucencySwap.
 ;===================================================================================================
 UNREACHABLE_02FD00:
 |02FD00| LDA.b #$01
