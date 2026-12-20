@@ -5336,6 +5336,7 @@ GFX_DC:
 
 GFX_71:
 ; GFXSheetPointers holds this address at background index $71 and sprite index $6A, in the bank, high, and low sections.
+; The load table entries are |00D09D| db ^GFX_DD, |00D17C| db >GFX_DD, and |00D25B| db <GFX_DD.
 GFX_DD:
 |18AE3E| db $0C ; Raw block
 |18AE3F| db $EF, $FF, $87, $FF, $DD, $FF, $83, $FF
@@ -6106,6 +6107,7 @@ GFX_DD:
 
 GFX_72:
 ; GFXSheetPointers holds this address at background index $72 and sprite index $6B, in the bank, high, and low sections.
+; The load table entries are |00D09E| db ^GFX_DE, |00D17D| db >GFX_DE, and |00D25C| db <GFX_DE.
 GFX_DE:
 |18B47F| db $E0, $22 ; EXT Raw block
 |18B481| db $FF, $FF, $C7, $FF, $C0, $FF, $D8, $FF

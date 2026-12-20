@@ -4,6 +4,7 @@ org $068000
 ; Checks every sprite to see if it's a fish
 ; then checks any fish to see if it's within range
 ;===================================================================================================
+; The source line is |05EA86| JSL SearchForFishToBuy.
 SearchForFishToBuy:
 |068000| PHB
 |068001| PHK
@@ -153,6 +154,7 @@ PurchaseFloppingFish:
 ;===================================================================================================
 ; Strange routine that makes the boomerang move a lot faster when offscreen
 ;===================================================================================================
+; The source line is |08919D| JSL CheatWhenNoOnesLooking.
 CheatWhenNoOnesLooking:
 ; cache coordinates
 |06809F| LDA.w $0C04,X
@@ -975,6 +977,7 @@ SetupSpriteHitbox_long:
 ; Allocates OAM for the sprite to one of regions A, D, or F
 ; If sprites aren't paused, decrement timers and handle taking damage
 ;===================================================================================================
+; The source line is |0684E8| JSR DoSpriteOAMandTimers.
 DoSpriteOAMandTimers:
 |0683F2| JSR Get16BitSpriteCoords
 
@@ -1133,6 +1136,34 @@ DoSpriteOAMandTimers:
 ;===================================================================================================
 ; Caches a sprite's segregated coordinate bytes as 16-bit values
 ;===================================================================================================
+; The source line is |059796| JSL Get16BitSpriteCoords_long.
+; The source line is |05A145| JSL Get16BitSpriteCoords_long.
+; The source line is |05EF62| JSL Get16BitSpriteCoords_long.
+; The source line is |0ECDD6| JSL Get16BitSpriteCoords_long.
+; The source line is |0ECDFA| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED0CB| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED0EA| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED13C| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED1BD| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED41B| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED45D| JSL Get16BitSpriteCoords_long.
+; The source line is |1AFA07| JSL Get16BitSpriteCoords_long.
+; The source line is |1D84EC| JSL Get16BitSpriteCoords_long.
+; The source line is |1D9C17| JSL Get16BitSpriteCoords_long.
+; The source line is |1D9C75| JSL Get16BitSpriteCoords_long.
+; The source line is |1D9CBD| JSL Get16BitSpriteCoords_long.
+; The source line is |1DAE81| JSL Get16BitSpriteCoords_long.
+; The source line is |1DBB88| JSL Get16BitSpriteCoords_long.
+; The source line is |1DBEBB| JSL Get16BitSpriteCoords_long.
+; The source line is |1DC451| JSL Get16BitSpriteCoords_long.
+; The source line is |1DD1F7| JSL Get16BitSpriteCoords_long.
+; The source line is |1DD8ED| JSL Get16BitSpriteCoords_long.
+; The source line is |1DEB9B| JSL Get16BitSpriteCoords_long.
+; The source line is |1DEFEE| JSL Get16BitSpriteCoords_long.
+; The source line is |1DF272| JSL Get16BitSpriteCoords_long.
+; The source line is |1EBDB0| JSL Get16BitSpriteCoords_long.
+; The source line is |1EC0D6| JSL Get16BitSpriteCoords_long.
+; The source line is |1EFFC1| JSL Get16BitSpriteCoords_long.
 Get16BitSpriteCoords_long:
 |0684BD| JSR Get16BitSpriteCoords
 
@@ -1163,6 +1194,7 @@ Get16BitSpriteCoords:
 ;===================================================================================================
 ; Does main AI module behavior of a single sprite
 ;===================================================================================================
+; The source line is |1DEAFA| JSL HandleSingleSprite_long.
 HandleSingleSprite_long:
 |0684DA| PHB
 |0684DB| PHK
@@ -1743,6 +1775,9 @@ SpritePrep_Mantle:
 ;===================================================================================================
 ; It does what it says
 ;===================================================================================================
+; The source line is |068DE1| JSR SpritePrep_MoveRight8px.
+; The source line is |0690B0| JSR SpritePrep_MoveRight8px.
+; The source line is |069255| JSR SpritePrep_MoveRight8px.
 SpritePrep_MoveRight8px:
 |06884A| LDA.w $0D10,X
 |06884D| CLC
@@ -3220,6 +3255,7 @@ SpritePrep_MrsSahasrahla:
 ; Move them okay
 ; Shared with SpritePrep_MagicBat. Moves the sprite right 8 pixels, then jumps to SpritePrep_IgnoreProjectiles.
 ;===================================================================================================
+; The pointer table entry is |0686CF| dw SpritePrep_MagicBat.
 SpritePrep_MagicBat:
 ; The pointer table entries are |0686B3| dw SpritePrep_Lumberjacks and |0686CF| dw SpritePrep_MagicBat.
 SpritePrep_Lumberjacks:
@@ -3377,6 +3413,7 @@ SpritePrep_Roller_VerticalDownFirst:
 ; On their first frame, they'll swap directions because $0DF0,X is 0
 ; Example: Right first picks left, then immediately pivots when it goes active.
 ;===================================================================================================
+; The source line is |068E54| BRA SpritePrep_Roller.
 SpritePrep_Roller:
 |068E5F| AND.b #$10
 
@@ -3537,6 +3574,22 @@ SpritePrep_KingZora:
 ; Make sure bosses don't spawn if the heart container is obtained.
 ; If it isn't obtained, kill all the inferior sprites.
 ;===================================================================================================
+; The source line is |0688C7| JSR SpritePrep_Boss.
+; The source line is |0688CF| JSR SpritePrep_Boss.
+; The source line is |0688FD| JSR SpritePrep_Boss.
+; The source line is |06894D| JSR SpritePrep_Boss.
+; The source line is |068F0F| JSR SpritePrep_Boss.
+; The source line is |068F46| JSR SpritePrep_Boss.
+; The source line is |068F91| JSR SpritePrep_Boss.
+; The source line is |068F9C| JSR SpritePrep_Boss.
+; The source line is |0690F7| JSR SpritePrep_Boss.
+; The source line is |069101| JSR SpritePrep_Boss.
+; The source line is |06919C| JSR SpritePrep_Boss.
+; The source line is |0691C1| JSR SpritePrep_Boss.
+; The source line is |0691CC| JSR SpritePrep_Boss.
+; The source line is |0691F8| JSR SpritePrep_Boss.
+; The source line is |069201| JSR SpritePrep_Boss.
+; The source line is |069236| JSR SpritePrep_Boss.
 SpritePrep_Boss:
 |068F23| LDA.w $0403
 |068F26| BPL .boss_alive
@@ -3781,6 +3834,7 @@ SpritePrep_StandardGuard:
 ;===================================================================================================
 ; Dumb bounce
 ;===================================================================================================
+; The pointer table entries are |0686E3| dw SpritePrep_CoolerGuard, |0686E5| dw SpritePrep_CoolerGuard, |0686E7| dw SpritePrep_CoolerGuard, |0686E9| dw SpritePrep_CoolerGuard, |0686EB| dw SpritePrep_CoolerGuard, |0686ED| dw SpritePrep_CoolerGuard, and |0686EF| dw SpritePrep_CoolerGuard.
 #SpritePrep_CoolerGuard:
 |069008| BRA SpritePrep_CoolestGuardEver
 
@@ -3815,6 +3869,7 @@ SpritePrep_StandardGuard:
 ; Saves SUBMODE, clears it, sets the high bit of SPR0DEFL,
 ; runs SpriteModule_Active twice, shifts SPR0DEFL back, and restores SUBMODE.
 ;===================================================================================================
+; The source line is |069008| BRA SpritePrep_CoolestGuardEver.
 #SpritePrep_CoolestGuardEver:
 |06902C| LDA.b $11
 |06902E| PHA
@@ -4822,6 +4877,7 @@ DeadRockSpeed_X:
 |069507| db  32, -32
 
 ; Indexed by the direction stored in $0DE0. The loaded byte is stored in $0D40.
+; The source line is |069559| LDA.w DeadRockSpeed_Y,Y.
 DeadRockSpeed_Y:
 |069509| db   0,   0,  32, -32
 
@@ -5035,6 +5091,8 @@ SluggulaMoblinSpeed_X:
 |06961C| db  16, -16
 
 ; Sluggula_SetSpeed indexes by the direction in A and stores the byte in $0D40. The Moblin caller indexes by $0EB0 and stores $0D40.
+; The source line is |069641| LDA.w SluggulaMoblinSpeed_Y,Y.
+; The source line is |069930| LDA.w SluggulaMoblinSpeed_Y,Y.
 SluggulaMoblinSpeed_Y:
 |06961E| db   0,   0,  16, -16
 
@@ -6611,6 +6669,7 @@ HinoxSpeedX:
 |069FBD| db   8,  -8
 
 ; Indexed by $0DE0. The loaded byte is stored in $0D40.
+; The source line is |06A025| LDA.w HinoxSpeedY,Y.
 HinoxSpeedY:
 |069FBF| db   0,   0,   8,  -8
 
@@ -6950,6 +7009,7 @@ BariAnimStep:
 ;===================================================================================================
 
 ; Shared entry for Bari $23 and $24. $0DB0 zero jumps to Bari_Main; $0DB0 with bit 7 clear jumps to RedBiri; otherwise execution continues at Bari_UnderRock.
+; The pointer table entry is |0692D0| dw Sprite_23_RedBari.
 Sprite_23_RedBari:
 ; The pointer table entries are |0692D0| dw Sprite_23_RedBari and |0692D2| dw Sprite_24_BlueBari.
 Sprite_24_BlueBari:
@@ -7496,6 +7556,7 @@ SpriteDraw_HardhatBeetle:
 ;===================================================================================================
 
 ; Shared entry for antifairies $15 and $77. Draws, returns unless active, checks damage to Link, and skips the drain when $0DF0 is nonzero.
+; The pointer table entry is |0692B4| dw Sprite_15_Antifairy.
 Sprite_15_Antifairy:
 ; The pointer table entries are |0692B4| dw Sprite_15_Antifairy and |069378| dw Sprite_77_Antifairy.
 Sprite_77_Antifairy:
@@ -8103,6 +8164,9 @@ SummonAvengerChicken:
 ;===================================================================================================
 ; BAWK!
 ;===================================================================================================
+; The source line is |06A61C| JSR BawkBawk.
+; The source line is |06A668| JSR BawkBawk.
+; The source line is |06A7A7| JSR BawkBawk.
 BawkBawk:
 |06A854| LDA.b #$30 ; SFX2.30
 |06A856| JSL QueueSpriteSFX2WithPan
@@ -8152,6 +8216,7 @@ endpool
 ;===================================================================================================
 
 ; Shared entry for hoarders $17 and $3E. $0D80 zero falls through to Hoarder_Covered; otherwise jumps to Hoarder_Frantic.
+; The pointer table entry is |0692B8| dw Sprite_17_Hoarder.
 Sprite_17_Hoarder:
 ; The pointer table entries are |0692B8| dw Sprite_17_Hoarder and |069306| dw Sprite_3E_Hoarder.
 Sprite_3E_Hoarder:
@@ -10044,6 +10109,7 @@ Smithy_anim_step:
 |06B1EA| db $03, $02, $01, $00
 
 ; Indexed by $0D90. The loaded byte is stored in $0DA0.
+; The source line is |06B3B0| LDA.w SmithyAnimTimer,Y.
 SmithyAnimTimer:
 |06B1EE| db  24,   4,   1,  16
 |06B1F2| db  16,   5,  10,  16
@@ -10783,6 +10849,7 @@ Smithy_Thanks:
 ;===================================================================================================
 ; Used during sprite prep
 ;===================================================================================================
+; The source line is |068AC5| JSR Smithy_SpawnDwarfPal.
 Smithy_SpawnDwarfPal:
 |06B5AE| LDA.b #$1A ; SPRITE 1A
 |06B5B0| JSL SpawnSpriteDynamically
@@ -12453,6 +12520,7 @@ Hobo_BackToSleep:
 ;===================================================================================================
 ; Why is this even separate...?
 ;===================================================================================================
+; The source line is |068E07| JSR SpawnBonusHobo.
 SpawnBonusHobo:
 |06BEA5| LDA.b #$2B ; SPRITE 2B
 |06BEA7| JSL SpawnSpriteDynamically
@@ -13584,6 +13652,8 @@ FairyPond_offset_x:
 |06C315| db  16,  20,  24,   0
 
 ; Both callers index by a random value AND $07. The bank_06 caller adds the byte to $02 and stores $0D00. The bank_0E caller adds the byte to $0FDA.
+; The source line is |06C36F| ADC.w FairyPond_offset_y,X.
+; The source line is |0ECE1A| LDA.l FairyPond_offset_y,X.
 FairyPond_offset_y:
 |06C319| db   0,   8,  16,  24
 |06C31D| db  32,  40,   4,  36
@@ -14014,6 +14084,9 @@ FairyPond_Prices:
 |06C52B| db   5,  20,  25,  50
 
 ; One caller indexes by $0DC0 and stores two consecutive bytes in $1CF2 and $1CF3. LakeHyliaFairy_BegForDonation indexes by $1CE8 plus $0DC0 and stores the byte in $1CF3.
+; The source line is |06C548| LDA.w FairyPond_PricesBCD+0,Y.
+; The source line is |06C54E| LDA.w FairyPond_PricesBCD+1,Y.
+; The source line is |06C580| LDA.w FairyPond_PricesBCD,Y.
 FairyPond_PricesBCD:
 |06C52F| db $05, $20, $25, $50
 
@@ -14673,6 +14746,8 @@ FairyPondFairy_offset_x:
 |06C842| db $00
 
 ; Both spawn callers subtract this byte from $02 and store the low byte in $0D00.
+; The source line is |06C644| SBC.w FairyPondFairy_offset_y.
+; The source line is |06C86A| SBC.w FairyPondFairy_offset_y.
 FairyPondFairy_offset_y:
 |06C843| db $50
 
@@ -15898,6 +15973,9 @@ ZeroVelocityXY_bank06:
 ; This will update the sprite's coordinates to match the ancilla
 ; Until the ancilla has despawned
 ;===================================================================================================
+; The source line is |06CED1| JSR HandleDraggingByAncilla.
+; The source line is |06CFE4| JSR HandleDraggingByAncilla.
+; The source line is |06D0EE| JSR HandleDraggingByAncilla.
 HandleDraggingByAncilla:
 |06CF6C| LDA.w $0DA0,X
 |06CF6F| BEQ .exit ; No ancilla associated with this
@@ -16081,6 +16159,7 @@ KeyRoomFlagMasks:
 ;===================================================================================================
 
 ; Shared entry for small key and big key. Clears sprite state when the $0403 bit selected by KeyRoomFlagMasks is set; otherwise draws and continues in Absorbable.
+; The pointer table entry is |069452| dw Sprite_E4_SmallKey.
 Sprite_E4_SmallKey:
 ; The pointer table entries are |069452| dw Sprite_E4_SmallKey and |069454| dw Sprite_E5_BigKey.
 Sprite_E5_BigKey:
@@ -16103,6 +16182,7 @@ Sprite_E5_BigKey:
 ;===================================================================================================
 
 ; Shared entry for these absorbable drops. Draws a water ripple and the transient absorbable sprite, then falls through to Absorbable.
+; The pointer table entry is |06943C| dw Sprite_D9_GreenRupee.
 Sprite_D9_GreenRupee:
 Sprite_DA_BlueRupee:
 Sprite_DB_RedRupee:
@@ -16278,6 +16358,9 @@ TestAbsorption:
 ;===================================================================================================
 ; This should not be a long routine. Everything that calls it is in bank06.
 ;===================================================================================================
+; The source line is |06CF96| JSL GetAbsorbedAsItem_long.
+; The source line is |06CFCD| JSL GetAbsorbedAsItem_long.
+; The source line is |06D128| JSL GetAbsorbedAsItem_long.
 GetAbsorbedAsItem_long:
 |06D12D| PHB
 |06D12E| PHK
@@ -18127,6 +18210,10 @@ BounceOffWall:
 ;===================================================================================================
 ; These do what's on the tin
 ;===================================================================================================
+; The source line is |06A79B| JSR InvertSpeedXY.
+; The source line is |06D740| JSR InvertSpeedXY.
+; The source line is |06E22F| JSR InvertSpeedXY.
+; The source line is |06F1CA| JSR InvertSpeedXY.
 InvertSpeedXY:
 |06D9DD| JSR InvertSpeedY
 
@@ -18237,6 +18324,9 @@ CheckIfActive_bank06:
 ; use that class to index SpriteDraw_IDtoClass ($06:DB0C)
 ; Class $00 is shared by many sprite IDs in SpriteDraw_IDtoClass, including OCTOROK
 ;===================================================================================================
+; The source line is |06DC48| LDA.w SpriteDraw_ClassToChar,Y.
+; The source line is |06DD27| LDA.w SpriteDraw_ClassToChar,Y.
+; The source line is |06DD9C| LDA.w SpriteDraw_ClassToChar,Y.
 SpriteDraw_ClassToChar:
 
 ; 0x00 - shared draw class; OCTOROK is one of the IDs that map here
@@ -18778,6 +18868,67 @@ SpriteDraw_IDtoClass:
 ; SpriteDraw_ClassToChar   ($06:DA11)
 ; SpriteDraw_IDtoClass ($06:DB0C)
 ;===================================================================================================
+; The source line is |0580AB| JSL SpriteDraw_SingleLarge_long.
+; The source line is |058413| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05845F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |058AEA| JSL SpriteDraw_SingleLarge_long.
+; The source line is |058D2F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05933F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |059422| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05947C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |059EC1| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05A8C4| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05A987| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05AA93| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05AB54| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05AF8F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05B64D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05B8AE| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05BEE0| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05D162| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05EE78| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05EF79| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05F030| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05FAE1| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05FC9E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1D9F88| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DA02D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DA120| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DB05C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DC1A6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DC654| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DCCE6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DCF8C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DDAB1| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DDD8D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DDF81| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DE414| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DE794| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E8049| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E973D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E9A7B| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E9B15| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EA16E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EA97A| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EB1FC| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EB269| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EB8C6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EBB3C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EBCE7| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EBD23| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EC0FD| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EC273| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1ECC04| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1ED1CB| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1ED2A7| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EDA6E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EDB55| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EE0D7| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEB3E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEEC6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEF0F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEF88| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EF57D| JSL SpriteDraw_SingleLarge_long.
 SpriteDraw_SingleLarge_long:
 |06DBF8| PHB
 |06DBF9| PHK
@@ -18824,6 +18975,20 @@ UNREACHABLE_06DC08:
 ;===================================================================================================
 ; Draws a 16x16 sprite
 ;===================================================================================================
+; The source line is |0685B6| JSR SpriteDraw_SingleLarge.
+; The source line is |0694B9| JSR SpriteDraw_SingleLarge.
+; The source line is |069602| JSR SpriteDraw_SingleLarge.
+; The source line is |0696C6| JSR SpriteDraw_SingleLarge.
+; The source line is |06A282| JSR SpriteDraw_SingleLarge.
+; The source line is |06A462| JSR SpriteDraw_SingleLarge.
+; The source line is |06A5DE| JSR SpriteDraw_SingleLarge.
+; The source line is |06A925| JSR SpriteDraw_SingleLarge.
+; The source line is |06AB1E| JSR SpriteDraw_SingleLarge.
+; The source line is |06B8F3| JSR SpriteDraw_SingleLarge.
+; The source line is |06D289| JMP.w SpriteDraw_SingleLarge.
+; The source line is |06D5DC| JSR SpriteDraw_SingleLarge.
+; The source line is |06DBFB| JSR SpriteDraw_SingleLarge.
+; The source line is |06DDEE| JSR SpriteDraw_SingleLarge.
 SpriteDraw_SingleLarge:
 |06DC18| JSR GetScreenCoordinates
 
@@ -22272,6 +22437,11 @@ ProjectSpriteSpeedTowardsLocation:
 ;   2 - down
 ;   3 - up
 ;===================================================================================================
+; The source line is |05F93F| JSL GetDirectionTowardsLink_long.
+; The source line is |0DC313| JSL GetDirectionTowardsLink_long.
+; The source line is |0DCB57| JSL GetDirectionTowardsLink_long.
+; The source line is |1DE893| JSL GetDirectionTowardsLink_long.
+; The source line is |1EFE5D| JSL GetDirectionTowardsLink_long.
 GetDirectionTowardsLink_long:
 |06EAA6| JSR GetDirectionTowardsLink
 
@@ -22514,6 +22684,10 @@ GetDirectionTowardsPoint:
 ;===================================================================================================
 ; Sword/hitbox clash: recoils the sprite and Link, places a tink, and may fall through to damage
 ;===================================================================================================
+; The source line is |05B02D| JSL ParrySwordAttacks.
+; The source line is |05C25F| JSL ParrySwordAttacks.
+; The source line is |05CBE9| JSL ParrySwordAttacks.
+; The source line is |05CC6E| JSL ParrySwordAttacks.
 ParrySwordAttacks:
 |06EB64| PHB
 |06EB65| PHK
@@ -23797,6 +23971,26 @@ StandardTimeToDie:
 ;===================================================================================================
 ; Tests if the sprite in slot X overlaps with Link's hitbox
 ;===================================================================================================
+; The source line is |058F6C| JSL CheckDamageToLink_long.
+; The source line is |0593B1| JSL CheckDamageToLink_long.
+; The source line is |05969C| JSL CheckDamageToLink_long.
+; The source line is |05AB97| JSL CheckDamageToLink_long.
+; The source line is |05B051| JSL CheckDamageToLink_long.
+; The source line is |05BE39| JSL CheckDamageToLink_long.
+; The source line is |05C263| JSL CheckDamageToLink_long.
+; The source line is |05CBF6| JSL CheckDamageToLink_long.
+; The source line is |05CC7B| JSL CheckDamageToLink_long.
+; The source line is |1D80AF| JSL CheckDamageToLink_long.
+; The source line is |1D8634| JSL CheckDamageToLink_long.
+; The source line is |1D8BDD| JSL CheckDamageToLink_long.
+; The source line is |1DC215| JSL CheckDamageToLink_long.
+; The source line is |1DC9C7| JSL CheckDamageToLink_long.
+; The source line is |1DCD51| JSL CheckDamageToLink_long.
+; The source line is |1DD795| JSL CheckDamageToLink_long.
+; The source line is |1DE7A8| JSL CheckDamageToLink_long.
+; The source line is |1DF3E9| JSL CheckDamageToLink_long.
+; The source line is |1E8E24| JSL CheckDamageToLink_long.
+; The source line is |1EC265| JSL CheckDamageToLink_long.
 CheckDamageToLink_long:
 |06F127| PHB
 |06F128| PHK
@@ -23952,6 +24146,7 @@ CheckDamageToLink:
 ; this right here is a really weird check that probably never comes up...
 ; apparently, sprites with hitbox 0 have a completely unique method for hitbox?
 ; unless they have one of the other bits in this variable set...
+; The source line is |06F13A| JSR CheckDamageToLink_ignore_layer.
 #CheckDamageToLink_ignore_layer:
 |06F162| LDA.w $0F60,X
 |06F165| BEQ .use_fast_hitbox_0
@@ -24092,6 +24287,7 @@ CheckDamageToLink:
 ; Why is this different? Was hitbox 00 meant to be faster?
 ; this only even runs when other bits (e.g. statis) are unset as well.
 ;===================================================================================================
+; The source line is |06F172| JSR SetupSpriteHitbox00.
 SetupSpriteHitbox00:
 |06F1FC| LDA.w $0F70,X
 |06F1FF| STA.b $0C
@@ -25207,6 +25403,8 @@ SetupActionHitbox:
 ;===================================================================================================
 ; Is this some sort of fast hitbox calculation?
 ;===================================================================================================
+; The source line is |06EB8E| JSR DoSpriteHitboxesFast.
+; The source line is |06F3D6| JSR DoSpriteHitboxesFast.
 DoSpriteHitboxesFast:
 |06F64B| LDY.b #$00
 
@@ -25333,6 +25531,11 @@ PlaceWeaponTinkAtLink:
 ; the secondary entry point forces a new weapon tink spark
 ; it also skips the sound effect
 ;===================================================================================================
+; The source line is |06B7C4| JSL PlaceWeaponTinkAtSprite.
+; The source line is |06E1F3| JSL PlaceWeaponTinkAtSprite.
+; The source line is |06EE6F| JSL PlaceWeaponTinkAtSprite.
+; The source line is |1D8084| JSL PlaceWeaponTinkAtSprite.
+; The source line is |1E8FFB| JSL PlaceWeaponTinkAtSprite.
 PlaceWeaponTinkAtSprite:
 |06F6D0| LDA.w $0FAC
 |06F6D3| BNE .no_spark
@@ -25381,6 +25584,8 @@ PlaceWeaponTinkAtSprite:
 ; by moving his hitbox impossibly far off-screen.
 ; In most cases, this functionality is elsewhere...
 ;===================================================================================================
+; The source line is |06F26B| JSR SetupLinkHitbox_conditional.
+; The source line is |06F3D9| JSR SetupLinkHitbox_conditional.
 SetupLinkHitbox_conditional:
 |06F70B| LDA.w $037B
 |06F70E| BNE .no_hitbox
@@ -25392,6 +25597,8 @@ SetupLinkHitbox_conditional:
 ;   width   : 8px
 ;   height  : 8px
 ;===================================================================================================
+; The source line is |06BC6F| JSR SetupLinkHitbox.
+; The source line is |06F167| JSR SetupLinkHitbox.
 #SetupLinkHitbox:
 |06F710| LDA.b #$08
 |06F712| STA.b $02
@@ -25952,6 +26159,7 @@ SpriteModule_Die:
 ; Sprite dying
 ; go poof
 ;===================================================================================================
+; The source line is |1DFF67| JSL MeetYourDemise_long.
 MeetYourDemise_long:
 |06F91D| PHB
 |06F91E| PHK
@@ -26246,6 +26454,7 @@ ForcePrizeDrop_long:
 ; 0 = 100%
 ; 1 = 50%
 ;===================================================================================================
+; The source line is |06F9BD| AND.w PrizePackRarities,Y.
 PrizePackRarities:
 |06FA62| db $01 ; pack 1 :  50%
 |06FA63| db $01 ; pack 2 :  50%
@@ -26260,6 +26469,7 @@ PrizePackRarities:
 ; Upper nibble is used for z-speed
 ; Lower nibble is X-coordinate offset
 ;===================================================================================================
+; The source line is |06F9FD| LDA.w ItemDropBounceProps-$D9,Y.
 ItemDropBounceProps:
 |06FA6A| db $24 ; GREEN RUPEE
 |06FA6B| db $24 ; BLUE RUPEE
@@ -26885,6 +27095,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 ; Drawn from SpriteModule_Fall2 after the head offset is applied
+; The source line is |06FC76| JSR SpriteDraw_FallingHumanoid.
 SpriteDraw_FallingHumanoid:
 |06FE61| JSR GetScreenCoordinates
 
@@ -27014,6 +27225,12 @@ CorrectOAMEntries_long:
 ;  FF = leave big
 ; A = number of objects
 ;===================================================================================================
+; The source line is |06BC16| JSR CorrectOAMEntries.
+; The source line is |06CB85| JSR CorrectOAMEntries.
+; The source line is |06E419| JMP.w CorrectOAMEntries.
+; The source line is |06FB98| JSR CorrectOAMEntries.
+; The source line is |06FEB6| JSR CorrectOAMEntries.
+; The source line is |06FEBD| JSR CorrectOAMEntries.
 CorrectOAMEntries:
 |06FEC2| JSR GetSpriteCoordinatesRelativeScreen
 

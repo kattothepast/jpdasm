@@ -2742,6 +2742,7 @@ Ganon_SpawnSpiralBat:
 ;===================================================================================================
 
 ; Shared entry for Ganon $D6 and $D7. When $0D80 bit 7 is set, returns unless active, and clears $0DD0 when $0DF0 is zero.
+; The pointer table entry is |1DC269| dw Sprite_D6_Ganon.
 Sprite_D6_Ganon:
 ; The pointer table entries are |1DC269| dw Sprite_D6_Ganon and |1DC26B| dw Sprite_D7_Ganon.
 Sprite_D7_Ganon:
@@ -4071,6 +4072,13 @@ Ganon_Phase1_Warp:
 ; Picks a warp from Ganon_WarpLocation using $0E30,X and RNG bits 0-1,
 ; then writes the destination X/Y to $7FFD5C/$7FFD68
 ;===================================================================================================
+; The source line is |1D8FA2| JSR Ganon_SelectWarpLocation.
+; The source line is |1D8FCC| JSR Ganon_SelectWarpLocation.
+; The source line is |1D9059| JSR Ganon_SelectWarpLocation.
+; The source line is |1D906B| JSR Ganon_SelectWarpLocation.
+; The source line is |1D911A| JSR Ganon_SelectWarpLocation.
+; The source line is |1D92A2| JSR Ganon_SelectWarpLocation.
+; The source line is |1D9347| JMP.w Ganon_SelectWarpLocation.
 Ganon_SelectWarpLocation:
 |1D947F| STA.b $00
 
@@ -4246,6 +4254,7 @@ UNREACHABLE_1D955E:
 ;===================================================================================================
 ; Projects speed $20 toward the target, adjusts trident velocity, then MoveSpriteXY_bank1D
 ;===================================================================================================
+; The source line is |1D9516| BCS Ganon_MoveWithTrident.
 Ganon_MoveWithTrident:
 |1D955F| LDA.b #$20
 |1D9561| JSL ProjectSpriteSpeedTowardsLocation_long
@@ -4505,6 +4514,7 @@ GanonTridentOAM_offset_x:
 |1D9AA4| db   0,  16,   0,  -8,  -1
 
 ; Y is $06, or $08, or $0DE0 doubled, depending on the $0ED0 compare with $09. After REP #$20, the loaded value is added to $0FDA and stored in $0FDA.
+; The source line is |1D9C5B| ADC.w GanonTridentOAM_offset_y,Y.
 GanonTridentOAM_offset_y:
 |1D9AA9| db   4,   0,   4,   0,  16
 |1D9AAE| db   0,  21,   0,  19,   0
@@ -4519,6 +4529,8 @@ GanonHeadOAM_char:
 |1D9ABB| db $A0, $A0, $80, $82
 
 ; The caller ORs GanonHeadOAM_prop+0,X and GanonHeadOAM_prop+1,X into the property byte after AND #$3F, and stores each result through ($90),Y.
+; The source line is |1D9B81| ORA.w GanonHeadOAM_prop+0,X.
+; The source line is |1D9B93| ORA.w GanonHeadOAM_prop+1,X.
 GanonHeadOAM_prop:
 |1D9ABF| db $00, $00, $00, $40
 |1D9AC3| db $40, $40, $40, $40
@@ -5602,6 +5614,7 @@ Blind_SpawnFromMaiden:
 ;   the maiden is following Link
 ;   the maiden has never been returned
 ;===================================================================================================
+; The source line is |0688CA| JSL SpritePrep_Blind_PrepareBattle.
 SpritePrep_Blind_PrepareBattle:
 |1DA081| LDA.l $7EF3CC
 |1DA085| CMP.b #$06 ; FOLLOWER 06
@@ -6414,6 +6427,7 @@ Blind_FireballFlurry:
 ; Enters with:
 ;   A - bit mask for frequency
 ;===================================================================================================
+; The source line is |1DA170| JSR Blind_SpitFireball.
 Blind_SpitFireball:
 |1DA49D| LDY.b #$FF
 
@@ -7278,6 +7292,7 @@ endpool
 ;===================================================================================================
 
 ; Always enters with A>=$0F
+; The source line is |1DAC74| BCS SpriteDraw_BlindPoof.
 SpriteDraw_BlindPoof:
 |1DAC2F| PHA
 
@@ -7407,6 +7422,7 @@ SpriteDraw_Blind:
 ;===================================================================================================
 ; [HARDCODED] hitbox routine
 ;===================================================================================================
+; The source line is |1DA6CB| JSR Blind_BumpDamageFromBody.
 Blind_BumpDamageFromBody:
 |1DACC8| REP #$20
 
@@ -7508,6 +7524,7 @@ Trinexx_Initialize_Rock:
 ;===================================================================================================
 ; Also moves down 12 pixels
 ;===================================================================================================
+; The source line is |1DB390| JSR Trinexx_RecoverCachedCoords.
 Trinexx_RecoverCachedCoords:
 |1DAD4F| LDA.w $0D90,X
 |1DAD52| STA.w $0D10,X
@@ -7542,6 +7559,7 @@ Trinexx_Initialize_Ice:
 ;===================================================================================================
 
 ; Both heads initialize the same, except their timer and $0DC0,X
+; The source line is |1DAD6E| BRA Trinexx_InitializeHead.
 Trinexx_InitializeHead:
 |1DAD72| STA.w $0DF0,X
 
@@ -7918,6 +7936,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; Also handles damage to Link.
+; The source line is |1DADD7| JSR SpriteDraw_TrinexxRockSnake.
 SpriteDraw_TrinexxRockSnake:
 |1DAF84| LDA.w $0B89,X
 |1DAF87| ORA.b #$30
@@ -8800,6 +8819,7 @@ Trinexx_WagTail:
 ;===================================================================================================
 
 ; [HARDCODED] hitbox
+; The source line is |1DB1F3| JSR Trinexx_HandleShellCollision.
 Trinexx_HandleShellCollision:
 |1DB3E6| LDA.w $0D90,X
 |1DB3E9| STA.b $04
@@ -10603,6 +10623,7 @@ TrinexxFire_AddFireGarnish:
 ; Enters with
 ;    A - slot search start
 ;===================================================================================================
+; The source line is |1D8B9F| JSR FireBat_SpawnFireballGarnish.
 FireBat_SpawnFireballGarnish:
 |1DBDE8| PHX
 
@@ -11225,6 +11246,7 @@ ChainChomp_MoveChain:
 ;===================================================================================================
 ; Writes the sprite screen position into the first chain slot, then pulls each later slot toward the previous one within 8 pixels. ChainChomp_MoveChain steps existing slots toward a computed target
 ;===================================================================================================
+; The source line is |1DBE86| JSR ChainChomp_HandleLeash.
 ChainChomp_HandleLeash:
 |1DC0F2| PHX
 
@@ -13037,6 +13059,7 @@ Thief_Stealing:
 ; Unfortunately, I cannot take credit for this name.
 ; This was all MathOnNapkins.
 ;===================================================================================================
+; The source line is |1DC9E2| JSR Thief_ScanForBooty.
 Thief_ScanForBooty:
 |1DCA24| LDY.b #$0F
 
@@ -13242,6 +13265,7 @@ Thief_CheckCollisionWithLink:
 ; Not BUMP.
 ; But BOMP.
 ; That is what I am calling this routine.
+; The source line is |1DC9D8| JSR Thief_MakeBOMPNoise.
 #Thief_MakeBOMPNoise:
 |1DCB19| LDA.b #$0B ; SFX2.0B
 |1DCB1B| JSL QueueSpriteSFX2WithPan
@@ -13524,6 +13548,7 @@ Gibo_OAMFlip:
 |1DCCDB| db $00, $40, $C0, $80
 
 ; Indexed by $00. The loaded byte is ORed with the Gibo_OAMFlip byte and stored in $0F50,X.
+; The source line is |1DCF86| ORA.w Gibo_OAMPal,Y.
 Gibo_OAMPal:
 |1DCCDF| db $0B, $07
 
@@ -14648,6 +14673,9 @@ CutsceneAgahnim_HideBehindCurtain:
 ;===================================================================================================
 ; Actually, this routine spawns a transparent Agahnim sprite.
 ;===================================================================================================
+; The source line is |1DD38D| JSL Agahnim_ApplyMotionBlur.
+; The source line is |1ED453| JSL Agahnim_ApplyMotionBlur.
+; The source line is |1ED495| JSL Agahnim_ApplyMotionBlur.
 Agahnim_ApplyMotionBlur:
 |1DD392| LDY.b #$FF
 
@@ -17894,6 +17922,7 @@ Vitreous_Bouncing:
 ; Lucky sonsa have half the chance of being drafted as everyone else.
 ; Their parents are probably wealthy aristocrats.
 ;===================================================================================================
+; The source line is |1DE5EB| LDA.w Vitreous_EyeballRoster,Y.
 Vitreous_EyeballRoster:
 |1DE5CA| db $05, $06, $07, $08, $09, $0A, $0B, $0C
 |1DE5D2| db $0D, $05, $06, $07, $08, $09, $0A, $0B
@@ -18748,6 +18777,8 @@ GetScreenCoordinates_bank1D:
 ;===================================================================================================
 ; Flashes the screenwhen timer is active
 ;===================================================================================================
+; The source line is |09B06E| JSL HandleScreenFlash.
+; The source line is |0CF37B| JSL HandleScreenFlash.
 HandleScreenFlash:
 |1DE9B6| LDA.w $0FF9
 |1DE9B9| BEQ .no_flash
@@ -19550,6 +19581,7 @@ ArmosCoordinator_Rotate:
 ;===================================================================================================
 ; Exits with carry clear set to indicate all knights are good to go.
 ;===================================================================================================
+; The source line is |1DEC34| JSR ArmosCoordinator_CheckKnights.
 ArmosCoordinator_CheckKnights:
 |1DEDB8| LDY.b #$05
 
@@ -20862,6 +20894,153 @@ ConvertVelocityToAngle:
 ; Attempts to find an open slot for a sprite to spawn in
 ; returns with slot in Y, regardless of failure (0xFF)
 ;===================================================================================================
+; The source line is |0580F6| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |058AB8| JSL SpawnSpriteDynamically.
+; The source line is |058AD2| JSL SpawnSpriteDynamically.
+; The source line is |058B22| JSL SpawnSpriteDynamically.
+; The source line is |058B66| JSL SpawnSpriteDynamically.
+; The source line is |058BC3| JSL SpawnSpriteDynamically.
+; The source line is |058C20| JSL SpawnSpriteDynamically.
+; The source line is |058C7D| JSL SpawnSpriteDynamically.
+; The source line is |058CD6| JSL SpawnSpriteDynamically.
+; The source line is |058FCB| JSL SpawnSpriteDynamically.
+; The source line is |059233| JSL SpawnSpriteDynamically.
+; The source line is |059B4D| JSL SpawnSpriteDynamically.
+; The source line is |05A07A| JSL SpawnSpriteDynamically.
+; The source line is |05A539| JSL SpawnSpriteDynamically.
+; The source line is |05A588| JSL SpawnSpriteDynamically.
+; The source line is |05AC85| JSL SpawnSpriteDynamically.
+; The source line is |05BFC3| JSL SpawnSpriteDynamically.
+; The source line is |05C616| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |05D0C7| JSL SpawnSpriteDynamically.
+; The source line is |05D254| JSL SpawnSpriteDynamically.
+; The source line is |05DB2C| JSL SpawnSpriteDynamically.
+; The source line is |05EC4E| JSL SpawnSpriteDynamically.
+; The source line is |05F2D8| JSL SpawnSpriteDynamically.
+; The source line is |05F55F| JSL SpawnSpriteDynamically.
+; The source line is |05F590| JSL SpawnSpriteDynamically.
+; The source line is |05F5C1| JSL SpawnSpriteDynamically.
+; The source line is |05F5F2| JSL SpawnSpriteDynamically.
+; The source line is |05FF3B| JSL SpawnSpriteDynamically.
+; The source line is |068068| JSL SpawnSpriteDynamically.
+; The source line is |06828A| JSL SpawnSpriteDynamically.
+; The source line is |0689DE| JSL SpawnSpriteDynamically.
+; The source line is |068A1E| JSL SpawnSpriteDynamically.
+; The source line is |068B56| JSL SpawnSpriteDynamically.
+; The source line is |06967E| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |0699F4| JSL SpawnSpriteDynamically.
+; The source line is |069F65| JSL SpawnSpriteDynamically.
+; The source line is |06A35C| JSL SpawnSpriteDynamically.
+; The source line is |06A7E8| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |06A905| JSL SpawnSpriteDynamically.
+; The source line is |06A9C9| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |06AC58| JSL SpawnSpriteDynamically.
+; The source line is |06B1AF| JSL SpawnSpriteDynamically.
+; The source line is |06B574| JSL SpawnSpriteDynamically.
+; The source line is |06B5B0| JSL SpawnSpriteDynamically.
+; The source line is |06B6D7| JSL SpawnSpriteDynamically.
+; The source line is |06BEA7| JSL SpawnSpriteDynamically.
+; The source line is |06BEF7| JSL SpawnSpriteDynamically.
+; The source line is |06BF55| JSL SpawnSpriteDynamically.
+; The source line is |06BFB9| JSL SpawnSpriteDynamically.
+; The source line is |06C347| JSL SpawnSpriteDynamically.
+; The source line is |06C625| JSL SpawnSpriteDynamically.
+; The source line is |06C84B| JSL SpawnSpriteDynamically.
+; The source line is |06D4DD| JSL SpawnSpriteDynamically.
+; The source line is |06D822| JSL SpawnSpriteDynamically.
+; The source line is |06E0D5| JSL SpawnSpriteDynamically.
+; The source line is |06E28E| JSL SpawnSpriteDynamically.
+; The source line is |08EABA| JSL SpawnSpriteDynamically.
+; The source line is |09AE42| JSL SpawnSpriteDynamically.
+; The source line is |09AE80| JSL SpawnSpriteDynamically.
+; The source line is |09AEB6| JSL SpawnSpriteDynamically.
+; The source line is |09AFA2| JSL SpawnSpriteDynamically.
+; The source line is |09B73C| JSL SpawnSpriteDynamically.
+; The source line is |09B835| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09B90C| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09B9A4| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09BA58| JSL SpawnSpriteDynamically.
+; The source line is |09BAEF| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09BC95| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09BCF0| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09BDC4| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09BE44| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09BE8D| JSL SpawnSpriteDynamically.
+; The source line is |09BFB1| JSL SpawnSpriteDynamically.
+; The source line is |09C036| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09EE53| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |09EEE6| JSL SpawnSpriteDynamically.
+; The source line is |0DCB1C| JSL SpawnSpriteDynamically.
+; The source line is |0DDA03| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1AF6F7| JSL SpawnSpriteDynamically.
+; The source line is |1AF998| JSL SpawnSpriteDynamically.
+; The source line is |1AFE98| JSL SpawnSpriteDynamically.
+; The source line is |1D8049| JSL SpawnSpriteDynamically.
+; The source line is |1D82CD| JSL SpawnSpriteDynamically.
+; The source line is |1D85AB| JSL SpawnSpriteDynamically.
+; The source line is |1D88A3| JSL SpawnSpriteDynamically.
+; The source line is |1D8E80| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1D9169| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1D936E| JSL SpawnSpriteDynamically.
+; The source line is |1D9589| JSL SpawnSpriteDynamically.
+; The source line is |1D9EAC| JSL SpawnSpriteDynamically.
+; The source line is |1DA1EF| JSL SpawnSpriteDynamically.
+; The source line is |1DA500| JSL SpawnSpriteDynamically.
+; The source line is |1DA767| JSL SpawnSpriteDynamically.
+; The source line is |1DBAFA| JSL SpawnSpriteDynamically.
+; The source line is |1DBB17| JSL SpawnSpriteDynamically.
+; The source line is |1DC532| JSL SpawnSpriteDynamically.
+; The source line is |1DC6E5| JSL SpawnSpriteDynamically.
+; The source line is |1DCB62| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1DCD84| JSL SpawnSpriteDynamically.
+; The source line is |1DD211| JSL SpawnSpriteDynamically.
+; The source line is |1DD39C| JSL SpawnSpriteDynamically.
+; The source line is |1DDC32| JSL SpawnSpriteDynamically.
+; The source line is |1DDED7| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1DE146| JSL SpawnSpriteDynamically.
+; The source line is |1DE16E| JSL SpawnSpriteDynamically.
+; The source line is |1DE1AC| JSL SpawnSpriteDynamically.
+; The source line is |1DE1EF| JSL SpawnSpriteDynamically.
+; The source line is |1DE21E| JSL SpawnSpriteDynamically.
+; The source line is |1DE617| JSL SpawnSpriteDynamically.
+; The source line is |1DEEEA| JSL SpawnSpriteDynamically.
+; The source line is |1DEF4D| JSL SpawnSpriteDynamically.
+; The source line is |1DF426| JSL SpawnSpriteDynamically.
+; The source line is |1DFA50| JSL SpawnSpriteDynamically.
+; The source line is |1DFB8E| JSL SpawnSpriteDynamically.
+; The source line is |1DFBFA| JSL SpawnSpriteDynamically.
+; The source line is |1DFDAC| JSL SpawnSpriteDynamically.
+; The source line is |1E84AC| JSL SpawnSpriteDynamically.
+; The source line is |1E8519| JSL SpawnSpriteDynamically.
+; The source line is |1E8F83| JSL SpawnSpriteDynamically.
+; The source line is |1E92E9| JSL SpawnSpriteDynamically.
+; The source line is |1E937B| JSL SpawnSpriteDynamically.
+; The source line is |1E94EC| JSL SpawnSpriteDynamically.
+; The source line is |1E9665| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1E97E4| JSL SpawnSpriteDynamically.
+; The source line is |1E9E17| JSL SpawnSpriteDynamically.
+; The source line is |1EA5DA| JSL SpawnSpriteDynamically.
+; The source line is |1EA824| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1EBFE6| JSL SpawnSpriteDynamically.
+; The source line is |1EC08E| JSL SpawnSpriteDynamically.
+; The source line is |1EC221| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1EC57C| JSL SpawnSpriteDynamically.
+; The source line is |1ECB32| JSL SpawnSpriteDynamically.
+; The source line is |1ECD4E| JSL SpawnSpriteDynamically.
+; The source line is |1ED4BD| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1ED6A6| JSL SpawnSpriteDynamically.
+; The source line is |1EDB25| JSL SpawnSpriteDynamically.
+; The source line is |1EDBA5| JSL SpawnSpriteDynamically.
+; The source line is |1EDC8B| JSL SpawnSpriteDynamically.
+; The source line is |1EDCCE| JSL SpawnSpriteDynamically.
+; The source line is |1EDE8C| JSL SpawnSpriteDynamically.
+; The source line is |1EE252| JSL SpawnSpriteDynamically.
+; The source line is |1EE677| JSL SpawnSpriteDynamically.
+; The source line is |1EE935| JSL SpawnSpriteDynamically.
+; The source line is |1EEDC5| JSL SpawnSpriteDynamically.
+; The source line is |1EF1AD| JSL SpawnSpriteDynamically.slot_limited.
+; The source line is |1EF52B| JSL SpawnSpriteDynamically.
+; The source line is |1EFE29| JSL SpawnSpriteDynamically.
 SpawnSpriteDynamically:
 |1DF65D| LDY.b #$0F
 
@@ -20975,6 +21154,7 @@ SpawnSpriteDynamically:
 ; 03 - stairs
 ; FF - ledges
 ;===================================================================================================
+; The source line is |06E81A| LDA.l GeneralizedSpriteTileInteraction,X.
 GeneralizedSpriteTileInteraction:
 |1DF6CF| db $00 ; 00
 |1DF6D0| db $01 ; 01
@@ -22375,10 +22555,12 @@ DiggingGamePrize_Speed:
 |1DFD82| db -16,  16
 
 ; X is 0 when $2F equals $04, otherwise 1. The loaded byte is added to $22, masked with $F0, and stored in $0D10,Y.
+; The source line is |1DFDD6| ADC.w DiggingGamePrize_Offset_X,X.
 DiggingGamePrize_Offset_X:
 |1DFD84| db $00, $13
 
 ; DiggingGamePrize_CompensationPrize loads the byte at Y and branches to the spawn path.
+; The source line is |1DFD8A| LDA.w CompensationPrizeTable,Y.
 CompensationPrizeTable:
 |1DFD86| db $DB ; SPRITE DB - red rupee
 |1DFD87| db $DA ; SPRITE DA - blue rupee

@@ -7016,6 +7016,10 @@ WorldMapHDMA_ZoomedIn:
 ;===================================================================================================
 
 ; Loaded by |0ABC52| LDA.w #WorldMapHDMA_AttractMode, |0ABC58| LDX.b #^WorldMapHDMA_AttractMode, |0ABD73| LDA.w #WorldMapHDMA_AttractMode, and |0ABD7C| LDX.b #^WorldMapHDMA_AttractMode.
+; The source line is |0ABC52| LDA.w #WorldMapHDMA_AttractMode.
+; The source line is |0ABC58| LDX.b #^WorldMapHDMA_AttractMode.
+; The source line is |0ABD73| LDA.w #WorldMapHDMA_AttractMode.
+; The source line is |0ABD7C| LDX.b #^WorldMapHDMA_AttractMode.
 WorldMapHDMA_AttractMode:
 |0ABDEF| db $F0 : dw $1B00 ; 112 lines, continuous
 |0ABDF2| db $F0 : dw $1BE0 ; 112 lines, continuous
@@ -7025,6 +7029,8 @@ WorldMapHDMA_AttractMode:
 ; Numbers in comments are MAPICON ($7EF3C7)
 ; Position tables hold X/Y for world-map icon sprites; $FF00 marks an unused slot
 ;===================================================================================================
+; The source line is |0AC03D| LDA.l WorldMapIcon_posx_spr0+1,X.
+; The source line is |0AC047| LDA.l WorldMapIcon_posx_spr0+0,X.
 WorldMapIcon_posx_spr0:
 |0ABDF6| dw $07FF ; 0x00
 |0ABDF8| dw $02C0 ; 0x01
@@ -7037,6 +7043,8 @@ WorldMapIcon_posx_spr0:
 |0ABE06| dw $08DC ; 0x08
 
 ; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
+; The source line is |0AC04F| LDA.l WorldMapIcon_posy_spr0+1,X.
+; The source line is |0AC057| LDA.l WorldMapIcon_posy_spr0+0,X.
 WorldMapIcon_posy_spr0:
 |0ABE08| dw $0730 ; 0x00
 |0ABE0A| dw $06A0 ; 0x01
@@ -7064,6 +7072,8 @@ WorldMapIcon_posx_spr1:
 |0ABE2A| dw $FF00 ; 0x08
 
 ; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
+; The source line is |0AC0D0| LDA.l WorldMapIcon_posy_spr1+1,X.
+; The source line is |0AC0D8| LDA.l WorldMapIcon_posy_spr1+0,X.
 WorldMapIcon_posy_spr1:
 |0ABE2C| dw $FF00 ; 0x00
 |0ABE2E| dw $FF00 ; 0x01
@@ -7091,6 +7101,8 @@ WorldMapIcon_posx_spr2:
 |0ABE4E| dw $FF00 ; 0x08
 
 ; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
+; The source line is |0AC14F| LDA.l WorldMapIcon_posy_spr2+1,X.
+; The source line is |0AC157| LDA.l WorldMapIcon_posy_spr2+0,X.
 WorldMapIcon_posy_spr2:
 |0ABE50| dw $FF00 ; 0x00
 |0ABE52| dw $FF00 ; 0x01
@@ -7118,6 +7130,8 @@ WorldMapIcon_posx_spr3:
 |0ABE72| dw $FF00 ; 0x08
 
 ; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
+; The source line is |0AC1CB| LDA.l WorldMapIcon_posy_spr3+1,X.
+; The source line is |0AC1D3| LDA.l WorldMapIcon_posy_spr3+0,X.
 WorldMapIcon_posy_spr3:
 |0ABE74| dw $FF00 ; 0x00
 |0ABE76| dw $FF00 ; 0x01
@@ -7145,6 +7159,8 @@ WorldMapIcon_posx_spr4:
 |0ABE96| dw $FF00 ; 0x08
 
 ; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
+; The source line is |0AC247| LDA.l WorldMapIcon_posy_spr4+1,X.
+; The source line is |0AC24F| LDA.l WorldMapIcon_posy_spr4+0,X.
 WorldMapIcon_posy_spr4:
 |0ABE98| dw $FF00 ; 0x00
 |0ABE9A| dw $FF00 ; 0x01
@@ -7172,6 +7188,8 @@ WorldMapIcon_posx_spr5:
 |0ABEBA| dw $FF00 ; 0x08
 
 ; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
+; The source line is |0AC2C3| LDA.l WorldMapIcon_posy_spr5+1,X.
+; The source line is |0AC2CB| LDA.l WorldMapIcon_posy_spr5+0,X.
 WorldMapIcon_posy_spr5:
 |0ABEBC| dw $FF00 ; 0x00
 |0ABEBE| dw $FF00 ; 0x01
@@ -7199,6 +7217,8 @@ WorldMapIcon_posx_spr6:
 |0ABEDE| dw $FF00 ; 0x08
 
 ; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
+; The source line is |0AC33F| LDA.l WorldMapIcon_posy_spr6+1,X.
+; The source line is |0AC347| LDA.l WorldMapIcon_posy_spr6+0,X.
 WorldMapIcon_posy_spr6:
 |0ABEE0| dw $FF00 ; 0x00
 |0ABEE2| dw $FF00 ; 0x01
@@ -8515,6 +8535,18 @@ endpool
 
 ; $0D is the sprite character. When FRAME ($1A) bit 4 is clear and $0D is crystal char $64,
 ; replace $0D with the crystal number and continue; otherwise skip the number
+; The source line is |0AB81A| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AB87E| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AB8C6| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0ABF9F| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC00F| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC0A9| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC128| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC1A9| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC225| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC2A1| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC31D| JSR WorldMap_HandleSpriteBlink.
+; The source line is |0AC399| JSR WorldMap_HandleSpriteBlink.
 WorldMap_HandleSpriteBlink:
 |0AC52E| LDA.b $1A
 |0AC530| LSR A
@@ -8587,6 +8619,15 @@ WorldMap_HandleSpriteBlink:
 ;===================================================================================================
 ; With A and B being the respective accumulators
 ;===================================================================================================
+; The source line is |0AC3D9| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC401| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC40A| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC456| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC48C| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC497| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC4A1| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC4CD| JSR WorldMap_MultiplyAxB.
+; The source line is |0AC4D7| JSR WorldMap_MultiplyAxB.
 WorldMap_MultiplyAxB:
 |0AC57F| STA.w WRMPYA
 |0AC582| XBA
@@ -8731,6 +8772,8 @@ OverworldMap_CheckForCrystal:
 ; The other caller keeps the byte in $0F and later compares it with $E2.
 ; TODO: the drawn meaning of each byte is still unverified
 ;===================================================================================================
+; The source line is |0AC3CE| LDA.l WorldMap_SpritePositions,X.
+; The source line is |0AC467| LDA.l WorldMap_SpritePositions,X.
 WorldMap_SpritePositions:
 |0AC5EC| db $E0, $E0, $E0, $E0, $E0, $E0, $E0, $E0
 |0AC5F4| db $E0, $E0, $E0, $E0, $E0, $E0, $E0, $DF
@@ -9514,6 +9557,9 @@ Palettes_DWMAP:
 ;===================================================================================================
 
 ; The reference is |0ABDE1| db $F0 : dw WorldMapHDMA_ZoomedOut_Part1.
+; The source line is |0ABDE1| db $F0 : dw WorldMapHDMA_ZoomedOut_Part1.
+; The source line is |0CF6D9| LDA.l WorldMapHDMA_ZoomedOut_Part1+0,X.
+; The source line is |0CF6E9| LDA.l WorldMapHDMA_ZoomedOut_Part1+1,X.
 WorldMapHDMA_ZoomedOut_Part1:
 |0ADD39| dw $0177 ; scanline   0
 |0ADD3B| dw $0176 ; scanline   1
@@ -9631,6 +9677,7 @@ WorldMapHDMA_ZoomedOut_Part1:
 ;---------------------------------------------------------------------------------------------------
 
 ; The reference is |0ABDE4| db $F0 : dw WorldMapHDMA_ZoomedOut_Part2.
+; The source line is |0ABDE4| db $F0 : dw WorldMapHDMA_ZoomedOut_Part2.
 WorldMapHDMA_ZoomedOut_Part2:
 |0ADE19| dw $0135 ; scanline 112
 |0ADE1B| dw $0135 ; scanline 113
@@ -9748,6 +9795,7 @@ WorldMapHDMA_ZoomedOut_Part2:
 ;===================================================================================================
 
 ; The reference is |0ABDE8| db $F0 : dw WorldMapHDMA_ZoomedIn_Part1.
+; The source line is |0ABDE8| db $F0 : dw WorldMapHDMA_ZoomedIn_Part1.
 WorldMapHDMA_ZoomedIn_Part1:
 |0ADEF9| dw $0088 ; scanline   0
 |0ADEFB| dw $0088 ; scanline   1
@@ -9865,6 +9913,7 @@ WorldMapHDMA_ZoomedIn_Part1:
 ;---------------------------------------------------------------------------------------------------
 
 ; The reference is |0ABDEB| db $F0 : dw WorldMapHDMA_ZoomedIn_Part2.
+; The source line is |0ABDEB| db $F0 : dw WorldMapHDMA_ZoomedIn_Part2.
 WorldMapHDMA_ZoomedIn_Part2:
 |0ADFD9| dw $0070 ; scanline 112
 |0ADFDB| dw $0070 ; scanline 113
@@ -10194,6 +10243,7 @@ Module0E_03_01_01_DrawLEVEL:
 ; based on the highest floor or lowest floor
 ; above ground levels take priority in this decision
 ;===================================================================================================
+; The source line is |0AE287| LDA.w DungeonMap_BackdropFloorPosition,X.
 DungeonMap_BackdropFloorPosition:
 |0AE1F1| dw $1223 ; 4B-4F | VRAM $2446
 |0AE1F3| dw $1263 ; 5F    | VRAM $24C6
@@ -12151,6 +12201,7 @@ LinkPointingPositionX:
 |0AEAFE| db $19
 
 ; The caller stores this byte in $0800,X after doubling X twice.
+; The source line is |0AEEE7| LDA.w BossIconPositionY.
 BossIconPositionY:
 |0AEAFF| db $4C
 
@@ -12944,6 +12995,8 @@ DungeonMap_DrawBossIcon:
 |0AEE6B| db $31
 
 ; One caller stores this byte in $0803,Y. The other stores it in $0803,X.
+; The source line is |0AEE62| LDA.w DungeonMap_BossSkull_prop.
+; The source line is |0AEEFB| LDA.w DungeonMap_BossSkull_prop.
 #DungeonMap_BossSkull_prop:
 |0AEE6C| db $33
 
@@ -13208,12 +13261,14 @@ ToggleStarTilesAndAdvance:
 ;===================================================================================================
 ; Tiles to use for gradient fill
 ;===================================================================================================
+; The source line is |0AE2A0| LDA.w DungeonMap_BackdropFloorGradientTiles,X.
 DungeonMap_BackdropFloorGradientTiles:
 |0AEFE1| dw $1B28, $1B29, $1B2A, $1B2B, $1B2C, $1B2D, $1B2E
 
 ;===================================================================================================
 ; Some good ol stripes for the mountain backdrop
 ;===================================================================================================
+; The source line is |0AE220| LDA.w DungeonMap_MountainStripes-2,X.
 DungeonMap_MountainStripes:
 |0AEFEF| dw $AA10, $0100 ; VRAM $2154 | 2 bytes | Horizontal
 |0AEFF3| dw $1B2F
@@ -13233,6 +13288,10 @@ DungeonMap_MountainStripes:
 ;===================================================================================================
 ; Which characters to draw for which quadrant
 ;===================================================================================================
+; The source line is |0AE662| LDA.w DungeonMap_RoomTemplates+0,Y.
+; The source line is |0AE6C6| LDA.w DungeonMap_RoomTemplates+2,Y.
+; The source line is |0AE72A| LDA.w DungeonMap_RoomTemplates+4,Y.
+; The source line is |0AE78E| LDA.w DungeonMap_RoomTemplates+6,Y.
 DungeonMap_RoomTemplates:
 
 ;---------------------------------------------------------------------------------------------------
@@ -13490,6 +13549,29 @@ DungeonMap_RoomTemplates:
 ;   o - backdrop scenery (0: brown ground | 1: blue ocean)
 ;   m - backdrop scenery (0: nothing | 1: mountain)
 ;===================================================================================================
+; The source line is |0AE20F| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE25F| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE2A8| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE307| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE3B0| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE5E3| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE83E| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE8D0| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE99B| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE9A7| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE9D3| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AE9FB| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AEACA| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AEB0E| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AEC1F| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AECEF| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AECF8| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AED1C| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AED34| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AED7A| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AED83| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AEEA5| LDA.w DungeonMapFloorCountData,X.
+; The source line is |0AEEBE| LDA.w DungeonMapFloorCountData,X.
 DungeonMapFloorCountData:
 |0AF5E9| db $21, $00 ; Sewers
 |0AF5EB| db $23, $00 ; Hyrule Castle
@@ -14442,6 +14524,9 @@ HandleFloorIndicator:
 ;===================================================================================================
 ; Used for floor indicator and timers
 ;===================================================================================================
+; The source line is |028246| JSL HideHUDTimer.
+; The source line is |0AFD34| BEQ HideHUDTimer.
+; The source line is |0AFDE9| BRA HideHUDTimer.
 HideHUDTimer:
 |0AFDB0| REP #$20
 

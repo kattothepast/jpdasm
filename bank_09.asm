@@ -7167,6 +7167,16 @@ Follower_NoTimedMessage:
 
 ;===================================================================================================
 ; Skips follower AI during flute, overworld mirror warp, item menu, and text
+; The source line is |09A038| BRL FollowerGameModeTest.
+; The source line is |09A04F| BEQ FollowerGameModeTest.
+; The source line is |09A054| BMI FollowerGameModeTest.
+; The source line is |09A059| BNE FollowerGameModeTest.
+; The source line is |09A05E| BNE FollowerGameModeTest.
+; The source line is |09A068| BPL FollowerGameModeTest.
+; The source line is |09A06E| BEQ FollowerGameModeTest.
+; The source line is |09A080| BEQ FollowerGameModeTest.
+; The source line is |09A084| BEQ FollowerGameModeTest.
+; The source line is |09A088| BEQ FollowerGameModeTest.
 FollowerGameModeTest:
 |09A0CD| SEP #$20
 
@@ -9718,6 +9728,72 @@ SpawnSuperficialExplosion:
 ;===================================================================================================
 ; Sets the coordinates of a spawned sprite in slot Y
 ;===================================================================================================
+; The source line is |058ABC| JSL SetSpawnedSpriteCoordinates.
+; The source line is |058AD6| JSL SetSpawnedSpriteCoordinates.
+; The source line is |059239| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05A07E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05A53D| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05D25A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05F302| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05FF59| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06806E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |068B5C| JSL SetSpawnedSpriteCoordinates.
+; The source line is |069684| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06A362| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06A90B| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06A9D2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06BEAD| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06BEFD| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06BFBF| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06D828| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06E0DB| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06E294| JSL SetSpawnedSpriteCoordinates.
+; The source line is |09AE86| JSL SetSpawnedSpriteCoordinates.
+; The source line is |09AEC2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |09EE57| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1AF99E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1AFE9E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D82D3| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D85B1| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D88A7| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D8E86| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D9175| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D958F| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D9EB2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DA1F5| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DA776| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DBB00| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DBB1D| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DC536| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DC6EB| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DCD8A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DD21D| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DD3A2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE14C| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE174| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE1B2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE1F5| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE224| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE622| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DEEF0| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DEF53| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DF42C| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DFA5A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DFC06| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E851F| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E92F5| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E9386| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E966B| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E97EA| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EA82A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EBFEC| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EC582| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1ED4C1| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EDB2B| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EDC91| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EDE92| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EEDCB| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EF531| JSL SetSpawnedSpriteCoordinates.
 #SetSpawnedSpriteCoordinates:
 |09AE64| LDA.b $00
 |09AE66| STA.w $0D10,Y
@@ -10481,6 +10557,7 @@ Garnish15_ArrghusSplash:
 ;===================================================================================================
 ; Why does this constantly play SFX?
 ;===================================================================================================
+; The source line is |1AF7FC| JSL GarnishSpawn_PyramidDebris.
 GarnishSpawn_PyramidDebris:
 |09B1BD| LDA.b #$03 ; SFX3.03
 |09B1BF| STA.w $012F
@@ -12394,6 +12471,7 @@ SpawnFlyingTile:
 ;===================================================================================================
 
 ; Shared entry for Pirogusu spawners $10-$13. Stores overlord ID minus $10 in $0FB5. Timer $80 takes the spawn path; otherwise the timer decrements and returns.
+; The pointer table entry is |09B7C6| dw Overlord10_PirogusuSpawner_left.
 Overlord10_PirogusuSpawner_left:
 Overlord11_PirogusuSpawner_right:
 Overlord12_PirogusuSpawner_top:
@@ -12498,6 +12576,13 @@ Overlord13_PirogusuSpawner_bottom:
 ; 0x02 - Down
 ; 0x03 - Up
 ;===================================================================================================
+; The source line is |09BBEE| LDA.w FallingTilesPattern.pointers_low,Y.
+; The source line is |09BBF3| LDA.w FallingTilesPattern.pointers_high,Y.
+; The source line is |09BBF8| LDA.w FallingTilesPattern.tile_count,Y.
+; The source line is |09BC0E| ADC.w FallingTilesPattern.move_x_low,Y.
+; The source line is |09BC17| ADC.w FallingTilesPattern.move_x_high,Y.
+; The source line is |09BC21| ADC.w FallingTilesPattern.move_y_low,Y.
+; The source line is |09BC2A| ADC.w FallingTilesPattern.move_y_high,Y.
 FallingTilesPattern:
 
 .rectangle
@@ -12591,6 +12676,7 @@ FallingTilesPattern:
 ;===================================================================================================
 
 ; Shared entry for falling-tile overlords $0A-$0F. Timer zero drops a tile. Otherwise a zero $0B38 checks activeness; a nonzero $0B38 decrements the timer and returns.
+; The pointer table entry is |09B7BA| dw Overlord0A_FallingSquare.
 Overlord0A_FallingSquare:
 Overlord0B_FallingBridge:
 Overlord0C_FallingTiles_WestToEast:
@@ -13155,6 +13241,7 @@ OverlordAmbushTimers:
 ;===================================================================================================
 
 ; Shared entry for BadSwitch snake and bomb. If $0B28 is zero and $0CF4 is nonzero, increments $0B28. Returns while waiting.
+; The pointer table entry is |09B7B2| dw Overlord06_BadSwitchSnake.
 Overlord06_BadSwitchSnake:
 ; The pointer table entries are |09B7B2| dw Overlord06_BadSwitchSnake and |09B7DA| dw Overlord1A_BadSwitchBomb.
 Overlord1A_BadSwitchBomb:
@@ -13968,6 +14055,7 @@ DisableAllEntities:
 ; But nothing programmatically stops data from being read after all slots fill
 ; Instead, they will continue writing data until $FF happens to be hit
 ;===================================================================================================
+; The source line is |09C170| JSR LoadUnderworldSprites.
 LoadUnderworldSprites:
 |09C290| REP #$30
 
@@ -14028,6 +14116,8 @@ LoadUnderworldSprites:
 ; This table takes a sprite's slot and converts it to a single bit
 ; Used to look at the table in $7FDF80 to know if a sprite should respawn
 ;===================================================================================================
+; The source line is |09C31B| ORA.w SpriteSlotToDeathBit,Y.
+; The source line is |09C376| AND.w SpriteSlotToDeathBit,Y.
 SpriteSlotToDeathBit:
 |09C2D5| dw $0001, $0002, $0004, $0008
 |09C2DD| dw $0010, $0020, $0040, $0080
@@ -14088,6 +14178,7 @@ ManuallySetDeathFlagUW:
 ;===================================================================================================
 ; After the initial byte for OAM layering
 ;===================================================================================================
+; The source line is |09C2C7| JSR LoadSingleUnderworldSprite.
 LoadSingleUnderworldSprite:
 |09C327| INY ; Get sprite ID
 |09C328| INY
@@ -15216,6 +15307,12 @@ InitSpawnedOverlord:
 ;   I is the sprite ID
 ;   IDs of 0xF3 or greater correspond to an overlord with of ID-0xF3
 ;===================================================================================================
+; The source line is |09C4EF| LDA.w Overworld_SpritePointers.state_0+0,Y.
+; The source line is |09C4F4| LDA.w Overworld_SpritePointers.state_0+1,Y.
+; The source line is |09C4F9| LDA.w Overworld_SpritePointers.state_2+0,Y.
+; The source line is |09C4FE| LDA.w Overworld_SpritePointers.state_2+1,Y.
+; The source line is |09C503| LDA.w Overworld_SpritePointers.state_1+0,Y.
+; The source line is |09C508| LDA.w Overworld_SpritePointers.state_1+1,Y.
 Overworld_SpritePointers:
 .state_0
 |09C881| dw Overworld_Sprites_EMPTY        ; 00 - Lost Woods
@@ -17262,6 +17359,7 @@ Overworld_Sprites_Screen3F_2:
 ;   Z is the layer (U: upper layer | L: lower layer)
 ;   S is the auxiliary value
 ;===================================================================================================
+; The source line is |09C297| LDA.w RoomData_SpritePointers,Y.
 RoomData_SpritePointers:
 |09D62E| dw RoomData_Sprites_Room0000
 |09D630| dw RoomData_Sprites_Empty
@@ -22866,6 +22964,9 @@ NULL_09F7BD:
 ;
 ; This beautiful code is the work of one Yasunari Nishida.
 ;===================================================================================================
+; The source line is |0297E5| JSL Polyhedral_InitializeThread.
+; The source line is |09F807| MVN ^Polyhedral_InitializeThread, $00.
+; The source line is |0CC335| JSL Polyhedral_InitializeThread.
 Polyhedral_InitializeThread:
 |09F7DE| PHP
 |09F7DF| PHB

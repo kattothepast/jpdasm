@@ -124,6 +124,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; Shared entry for wall cannons $66-$69. Sets $0DC0 from WallCannon.anim indexed by $0DE0, plus 1 when $0E10 is at least $01.
+; The pointer table entry is |05B632| dw Sprite_66_WallCannonVerticalLeft.
 Sprite_66_WallCannonVerticalLeft:
 Sprite_67_WallCannonVerticalRight:
 Sprite_68_WallCannonHorizontalTop:
@@ -898,6 +899,7 @@ HandTarget:
 ;===================================================================================================
 ; Shared between both types of targets
 ;===================================================================================================
+; The source line is |05844C| BRA ArcheryGameTarget.
 ArcheryGameTarget:
 |058463| JSR CheckIfActive_bank05
 
@@ -2813,6 +2815,7 @@ RollerSpeed:
 ;===================================================================================================
 
 ; Shared entry for rollers $5D-$60. Builds $0DC0 from $0DE0 bit 1 and $0E80 bit 1, then draws the roller.
+; The pointer table entry is |05B620| dw Sprite_5D_Roller_VerticalDownFirst.
 Sprite_5D_Roller_VerticalDownFirst:
 Sprite_5E_Roller_VerticalUpFirst:
 Sprite_5F_Roller_HorizontalRightFirst:
@@ -3607,6 +3610,7 @@ BeamosLaser:
 ;===================================================================================================
 ; Prevents the sprite from dying if the thing fails
 ;===================================================================================================
+; The source line is |05925B| JSR GetScreenCoordinates_bank05_wrapper.
 GetScreenCoordinates_bank05_wrapper:
 |059257| JSR GetScreenCoordinates_bank05
 
@@ -3816,6 +3820,7 @@ SparkFlip:
 |059333| db $00, $40, $80, $C0
 
 ; Stored in $0DE0. Sprite $5C uses the first four bytes; any other spark ID adds 4 to the index first.
+; The source line is |059396| LDA.w SparkDirection,Y.
 SparkDirection:
 |059337| db $01, $03, $02, $00
 |05933B| db $07, $05, $06, $04 ; MoN freaked out about these for some reason
@@ -3823,6 +3828,7 @@ SparkDirection:
 ;===================================================================================================
 
 ; Shared entry for sparks $5B and $5C. Draws, returns unless active, and on even frames toggles $0F50 bits $06.
+; The pointer table entry is |05B61C| dw Sprite_5B_Spark_Clockwise.
 Sprite_5B_Spark_Clockwise:
 ; The pointer table entries are |05B61C| dw Sprite_5B_Spark_Clockwise and |05B61E| dw Sprite_5C_Spark_Counterclockwise.
 Sprite_5C_Spark_Counterclockwise:
@@ -4383,6 +4389,8 @@ DesertStatue_Moving:
 
 ;---------------------------------------------------------------------------------------------------
 ; Weird shared table
+; The source line is |05A114| LDA.w Speed16_bank05,Y.
+; The source line is |05A462| CMP.w Speed16_bank05,Y.
 #Speed16_bank05:
 
 .speed_x ; bleeds into next
@@ -8111,6 +8119,7 @@ RopeFalling:
 ;===================================================================================================
 ; Yeah. Here comes the water. It comes to wash away the sins of you and I.
 ;===================================================================================================
+; The source line is |05A991| BEQ Rope_Slither.
 Rope_Slither:
 |05A9CC| STZ.w $0E40,X
 
@@ -8328,6 +8337,9 @@ Keese_MovementIndexStep:
 ; Only keese use these for circles...
 ; Cuccos and popos index it randomly.
 ;===================================================================================================
+; The source line is |05AB3D| LDA.w TinySineTable,Y.
+; The source line is |05B85B| LDA.w TinySineTable,Y.
+; The source line is |06A694| LDA.l TinySineTable,X.
 TinySineTable:
 |05AAE4| db   0,   8,  11,  14
 |05AAE8| db  16,  14,  11,   8
@@ -8335,6 +8347,9 @@ TinySineTable:
 |05AAF0| db -16, -14, -11,  -8
 
 ; One caller indexes by the $0D90 low nibble and stores the byte in $0D40. Popo indexes by a random low nibble, shifts the byte left twice, and stores $0D40. The Cucco caller in bank_06.asm indexes by a random low nibble and stores $0D40.
+; The source line is |05AB43| LDA.w TinyCosineTable,Y.
+; The source line is |05B863| LDA.w TinyCosineTable,Y.
+; The source line is |06A69B| LDA.l TinyCosineTable,X.
 TinyCosineTable:
 |05AAF4| db -16, -14, -11,  -8
 |05AAF8| db   0,   8,  11,  14
@@ -10034,6 +10049,10 @@ SpriteDraw_BNCFlail:
 ;===================================================================================================
 ; NOP NOP NOP NOP
 ;===================================================================================================
+; The source line is |05B4E1| JSR NOP4.
+; The source line is |05B505| JSR NOP4.
+; The source line is |05B55E| JSR NOP4.
+; The source line is |05B580| JSR NOP4.
 NOP4:
 |05B5BE| NOP ; one
 |05B5BF| NOP ; two
@@ -10059,10 +10078,17 @@ SpriteModule_Active_bank05:
 ;===================================================================================================
 ; Why are these here?
 ;===================================================================================================
+; The source line is |05ABF5| LDA.w GuardDirection,Y.
+; The source line is |05C234| LDA.w GuardDirection,Y.
+; The source line is |05CDEE| LDA.w GuardDirection,Y.
+; The source line is |05CE0C| LDA.w GuardDirection,Y.
+; The source line is |05D55C| LDA.w GuardDirection,Y.
 #GuardDirection:
 |05B5CB| db $03, $02, $00, $01
 
 ; Indexed by $0DE0. The loaded byte is stored in $0DC0 when $0E00 is nonzero.
+; The source line is |05C23A| LDA.w GuardAnimationStep,Y.
+; The source line is |05CE12| LDA.w GuardAnimationStep,Y.
 #GuardAnimationStep:
 |05B5CF| db $08, $00, $0C, $05
 
@@ -10501,6 +10527,7 @@ SpriteDraw_ArmosStatue:
 ;===================================================================================================
 
 ; Shared entry for Popo $4E and $4F. Draws, returns unless active, handles recoil, and increments $0E80.
+; The pointer table entry is |05B602| dw Sprite_4E_Popo.
 Sprite_4E_Popo:
 ; The pointer table entries are |05B602| dw Sprite_4E_Popo and |05B604| dw Sprite_4F_Popo.
 Sprite_4F_Popo:
@@ -11426,6 +11453,7 @@ GreenKnifeGuardSpeedX:
 |05BC8A| db  12, -12,   0,   0,  18, -18,   0,   0
 
 ; Loaded with the same Y as GreenKnifeGuardSpeedX. The byte is stored in $0D40.
+; The source line is |05BD0F| LDA.w GreenKnifeGuardSpeedY,Y.
 GreenKnifeGuardSpeedY:
 |05BC92| db   0,   0,  12, -12,   0,   0,  18, -18
 
@@ -12349,6 +12377,7 @@ SpriteDraw_SpriteBombExplosion:
 ;===================================================================================================
 
 ; Shared entry for guards $41-$43. Jumps to Probe when $0DB0 is nonzero; otherwise jumps to Guard_Main.
+; The pointer table entry is |05B5E8| dw Sprite_41_BlueGuard.
 Sprite_41_BlueGuard:
 Sprite_42_GreenGuard:
 ; The pointer table entries are |05B5E8| dw Sprite_41_BlueGuard, |05B5EA| dw Sprite_42_GreenGuard, and |05B5EC| dw Sprite_43_RedGuard.
@@ -12740,6 +12769,8 @@ GuardSpeeds_X:
 |05C331| db   8,  -8,   0,   0
 
 ; Indexed by $0DE0. The loaded byte is stored in $0D40.
+; The source line is |05C44A| LDA.w GuardSpeeds_Y,Y.
+; The source line is |05CED8| LDA.w GuardSpeeds_Y,Y.
 GuardSpeeds_Y:
 |05C335| db   0,   0,   8,  -8
 
@@ -12761,14 +12792,20 @@ ProbeAndSparkCheckDirXSpeed:
 |05C359| db   1,   1,  -1,  -1,  -1,  -1,   1,   1
 
 ; The spark caller indexes by $0DE0 and stores $0D40. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D40.
+; The source line is |0593BE| LDA.w ProbeAndSparkCheckDirYSpeed,Y.
+; The source line is |05C3AA| LDA.w ProbeAndSparkCheckDirYSpeed,Y.
 ProbeAndSparkCheckDirYSpeed:
 |05C361| db  -1,   1,   1,  -1,  -1,   1,   1,  -1
 
 ; The spark caller indexes by $0DE0, shifts the byte left once, and stores $0D50. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D50 without that shift.
+; The source line is |0593FF| LDA.w ProbeAndSparkXSpeed,Y.
+; The source line is |05C3EB| LDA.w ProbeAndSparkXSpeed,Y.
 ProbeAndSparkXSpeed:
 |05C369| db   8,   0,  -8,   0,  -8,   0,   8,   0
 
 ; The spark caller indexes by $0DE0, shifts the byte left once, and stores $0D40. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D40 without that shift.
+; The source line is |059406| LDA.w ProbeAndSparkYSpeed,Y.
+; The source line is |05C3F1| LDA.w ProbeAndSparkYSpeed,Y.
 ProbeAndSparkYSpeed:
 |05C371| db   0,   8,   0,  -8,   0,   8,   0,  -8
 
@@ -12786,6 +12823,8 @@ ColinearDirections:
 |05C381| db $01, $04, $02, $08, $02, $04, $01, $08
 
 ; The spark caller indexes by $0DE0 and ANDs the byte with $0E70. A zero result sets $0E10 to $0A. Guard_ShootProbeAndStuff indexes by $0DA0; a zero result sets $0E10 to $58.
+; The source line is |0593E1| AND.w OrthogonalDirections,Y.
+; The source line is |05C3CD| AND.w OrthogonalDirections,Y.
 OrthogonalDirections:
 |05C389| db $08, $01, $04, $02, $08, $02, $04, $01
 
@@ -12797,6 +12836,8 @@ ColinearNextDirections:
 |05C391| db $01, $02, $03, $00, $05, $06, $07, $04
 
 ; The spark caller indexes by $0DE0 when $0E10 is $06 and stores the byte in $0DE0. Guard_ShootProbeAndStuff indexes by $0DA0 when $0E10 is $2C and stores the byte in $0DA0.
+; The source line is |0593D3| LDA.w OrthogonalNextDirections,Y.
+; The source line is |05C3BF| LDA.w OrthogonalNextDirections,Y.
 OrthogonalNextDirections:
 |05C399| db $03, $00, $01, $02, $07, $04, $05, $06
 
@@ -13141,6 +13182,9 @@ GuardAppliedSpeeds_X:
 |05C53C| db  14, -14
 
 ; Three callers store the loaded byte in $0D40. A vertical $0E70 path adds 2 to Y before the load.
+; The source line is |05C55E| LDA.w GuardAppliedSpeeds_Y,Y.
+; The source line is |05CC2F| LDA.w GuardAppliedSpeeds_Y,Y.
+; The source line is |05CCB4| LDA.w GuardAppliedSpeeds_Y,Y.
 GuardAppliedSpeeds_Y:
 |05C53E| db   0,   0,  14, -14
 
@@ -13182,10 +13226,13 @@ Guard_ChaseLinkOnOneAxis:
 ;===================================================================================================
 ; Why do these even exist?
 ;===================================================================================================
+; The source line is |05C520| LDA.w AppliedSpeed16,Y.
 AppliedSpeed16:
 |05C566| db  16,  16,  16,  16
 
 ; Two callers index by the sprite slot AND $03 and pass the loaded byte to ApplySpeedTowardsLink_long.
+; The source line is |05CC0F| LDA.w AppliedSpeed18,Y.
+; The source line is |05CC94| LDA.w AppliedSpeed18,Y.
 AppliedSpeed18:
 |05C56A| db  18,  18,  18,  18
 
@@ -13393,6 +13440,8 @@ GuardHeadChar:
 |05C6A2| db $42, $42, $40, $44
 
 ; Both callers replace X with $0EB0, OR the byte with $05, and store it in the OAM buffer.
+; The source line is |05BDB5| LDA.w GuardHeadProp,X.
+; The source line is |05C719| LDA.w GuardHeadProp,X.
 GuardHeadProp:
 |05C6A6| db $40, $00, $00, $00
 
@@ -14940,6 +14989,8 @@ endpool
 
 ;-------------------------------------------------------------------------------]
 
+; The source line is |05D068| JSR Guard_LaunchProjectile.
+; The source line is |05D29B| JSR Guard_LaunchProjectile.
 Guard_LaunchProjectile:
 |05D0C5| LDA.b #$1B ; SPRITE 1B
 |05D0C7| JSL SpawnSpriteDynamically
@@ -15706,6 +15757,7 @@ SpriteDraw_ArcherWeapon:
 ;===================================================================================================
 ; [DUMB] I hate this.
 ;===================================================================================================
+; The source line is |06C006| JSL TutorialGuardOrBarrier.
 TutorialGuardOrBarrier:
 |05D53B| PHB
 |05D53C| PHK
@@ -17492,6 +17544,7 @@ UncleSpeed_X:
 |05DE24| db   0,   0, -12,  12
 
 ; Indexed by the direction just stored in $0DE0. The loaded byte is stored in $0D40.
+; The source line is |05DEDA| LDA.w UncleSpeed_Y,Y.
 UncleSpeed_Y:
 |05DE28| db -12,  12,   0,   0
 
@@ -17779,6 +17832,85 @@ Uncle_GrantEquipment:
 ; $0C OAM X low
 ; $0D OAM X bit 8 (written to $0A20,X)
 ;===================================================================================================
+; The source line is |03E9FB| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |03EB85| JSL TabulatedSpriteDraw.
+; The source line is |058AB1| JSL TabulatedSpriteDraw.
+; The source line is |05E19A| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05E39A| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05E3EA| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05EA68| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05EBBE| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05EEF4| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05F251| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05F51C| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05F689| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05F726| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05F7CB| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05F87B| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05F935| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |05FFF6| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |068648| JSL TabulatedSpriteDraw.
+; The source line is |069BE1| JSL TabulatedSpriteDraw.
+; The source line is |069E1F| JSL TabulatedSpriteDraw.
+; The source line is |069F05| JSL TabulatedSpriteDraw.
+; The source line is |06A213| JSL TabulatedSpriteDraw.
+; The source line is |06A3F9| JSL TabulatedSpriteDraw.
+; The source line is |06A50C| JSL TabulatedSpriteDraw.
+; The source line is |06AF3C| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |06B332| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |06B34F| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |06B696| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |06B74D| JSL TabulatedSpriteDraw.
+; The source line is |06BDC2| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |06C27A| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |06C500| JSL TabulatedSpriteDraw.
+; The source line is |06CBA5| JSL TabulatedSpriteDraw.preset_quantity.
+; The source line is |06FD36| JSL TabulatedSpriteDraw.
+; The source line is |09EDEA| JSL TabulatedSpriteDraw.
+; The source line is |0DBD3A| JSL TabulatedSpriteDraw.
+; The source line is |0DBE22| JSL TabulatedSpriteDraw.
+; The source line is |0DBE80| JSL TabulatedSpriteDraw.
+; The source line is |0DBFC3| JSL TabulatedSpriteDraw.
+; The source line is |0DC0C2| JSL TabulatedSpriteDraw.
+; The source line is |0DC23D| JSL TabulatedSpriteDraw.
+; The source line is |0DC3F8| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DC49C| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DC502| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DC6D9| JSL TabulatedSpriteDraw.preset_quantity.
+; The source line is |0DC751| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DCB15| JSL TabulatedSpriteDraw.
+; The source line is |0DCDB5| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DCE7B| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DCF3F| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DCFEA| JSL TabulatedSpriteDraw.
+; The source line is |0DD04A| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DD12C| JSL TabulatedSpriteDraw.
+; The source line is |0DD1ED| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DD3C8| JSL TabulatedSpriteDraw.preset_quantity.
+; The source line is |0DD489| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |0DD574| JSL TabulatedSpriteDraw.
+; The source line is |0DD61B| JSL TabulatedSpriteDraw.
+; The source line is |0DD70E| JSL TabulatedSpriteDraw.
+; The source line is |0DD9F0| JSL TabulatedSpriteDraw.
+; The source line is |0ED168| JSL TabulatedSpriteDraw.
+; The source line is |1AF857| JSL TabulatedSpriteDraw.
+; The source line is |1AF94A| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |1AFB27| JSL TabulatedSpriteDraw.
+; The source line is |1AFDD6| JSL TabulatedSpriteDraw.
+; The source line is |1D8124| JSL TabulatedSpriteDraw.
+; The source line is |1D8227| JSL TabulatedSpriteDraw.
+; The source line is |1D84A5| JSL TabulatedSpriteDraw.
+; The source line is |1D84E8| JSL TabulatedSpriteDraw.
+; The source line is |1D8549| JSL TabulatedSpriteDraw.
+; The source line is |1DFAF6| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |1DFE65| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |1DFF41| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |1DFF55| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |1E87F0| JSL TabulatedSpriteDraw.
+; The source line is |1ED007| JSL TabulatedSpriteDraw.preset_quantity.
+; The source line is |1EE2DA| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |1EEDB3| JSL TabulatedSpriteDraw.player_deferred.
+; The source line is |1EF4E2| JSL TabulatedSpriteDraw.player_deferred.
 TabulatedSpriteDraw:
 |05DF6C| STA.b $06
 |05DF6E| STZ.b $07
@@ -19119,6 +19251,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 ; A fairly unorthodox routine
 ;---------------------------------------------------------------------------------------------------
+; The source line is |05E3FB| JSR SpriteDraw_Witch.
 SpriteDraw_Witch:
 |05E55D| JSR GetScreenCoordinates_bank05
 |05E560| JSL AllocateOAMDeferToPlayer_long
@@ -19389,6 +19522,7 @@ Sprite_3D_OldSnitch:
 |05E6A2| db $00, $00, $F7, $09
 
 ; Indexed by $0DE0 EOR $01, which is also stored in $0EB0. The loaded byte is stored in $0D40.
+; The source line is |05E74F| LDA.w SnitchSpeedY,Y.
 #SnitchSpeedY:
 |05E6A6| db $F7, $09, $00, $00
 
@@ -19817,6 +19951,7 @@ Sprite_74_RunningMan:
 |05E8AA| db   0,   0, -54,  54
 
 ; Indexed by $0EB0. The loaded byte is stored in $0D40.
+; The source line is |05E9C3| LDA.w RunningManSpeedY,Y.
 #RunningManSpeedY:
 |05E8AE| db -54,  54,   0,   0
 
@@ -20565,6 +20700,8 @@ ZeldaSpeed_X:
 |05EC8E| db   0,   0,  -9,   9
 
 ; Both callers store the loaded byte in $0D40. One indexes by $0EB0. The other uses the value just stored in $0DE0.
+; The source line is |05ECEE| LDA.w ZeldaSpeed_Y,Y.
+; The source line is |05EDB3| LDA.w ZeldaSpeed_Y,Y.
 ZeldaSpeed_Y:
 |05EC92| db  -9,   9,   0,   0
 
@@ -21016,6 +21153,7 @@ Sprite_E7_Mushroom:
 ;===================================================================================================
 ; 10/10 routine
 ;===================================================================================================
+; The source line is |06C08D| JSL SpritePrep_FakeMasterSword.
 SpritePrep_FakeMasterSword:
 |05EEA6| RTL
 
@@ -23348,6 +23486,9 @@ CheckIfActive_bank05:
 |05F953| BNE .inactive
 
 ; Skips the SPR0STATE $09 test in CheckIfActive_bank05. Continues only when $0FC1 and $11 are zero and either $0CAA bit 7 is set or $0F00 is zero; otherwise returns to the caller.
+; The source line is |05A041| JSR CheckIfActivePermissive_bank05.
+; The source line is |05A3A9| JSR CheckIfActivePermissive_bank05.
+; The source line is |05EEB2| JSR CheckIfActivePermissive_bank05.
 #CheckIfActivePermissive_bank05:
 |05F955| LDA.w $0FC1
 |05F958| BNE .inactive
@@ -24528,6 +24669,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; What the...?
+; The source line is |05FD57| JSR SpriteDraw_LumberjackTree.
 SpriteDraw_LumberjackTree:
 |05FE6F| JSR GetScreenCoordinates_bank05
 

@@ -12872,6 +12872,7 @@ UseOverworldEntrance:
 ;===================================================================================================
 
 ; Check for a valid entrance now
+; The source line is |1BBCE4| BEQ FindEntrance.
 FindEntrance:
 |1BBD04| TYA
 |1BBD05| STA.b $00
@@ -13293,6 +13294,7 @@ OverworldTileAction_Bush:
 ;===================================================================================================
 ; Picks from a selection of hammer SFX to use.
 ;===================================================================================================
+; The source line is |1BBDE9| JSR PickHammerSFX.
 PickHammerSFX:
 |1BBF1E| ASL A
 |1BBF1F| ASL A
@@ -14464,6 +14466,7 @@ OverworldData_HiddenItems_Screen_2C:
 
 ; Eastern Bridge
 ; Lake Hylia River Bend
+; The pointer table entry is |1BC353| dw OverworldData_HiddenItems_Screen_2D.
 OverworldData_HiddenItems_Screen_2D:
 ; The pointer table entries are |1BC353| dw OverworldData_HiddenItems_Screen_2D ; 0x2D - Eastern Bridge and |1BC355| dw OverworldData_HiddenItems_Screen_2E ; 0x2E - Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_2E:
@@ -14635,6 +14638,7 @@ OverworldData_HiddenItems_Screen_45:
 
 ; Turtle Rock
 ; Bumper Ledge
+; The pointer table entry is |1BC387| dw OverworldData_HiddenItems_Screen_47.
 OverworldData_HiddenItems_Screen_47:
 ; The pointer table entries are |1BC387| dw OverworldData_HiddenItems_Screen_47 ; 0x47 - Turtle Rock and |1BC38D| dw OverworldData_HiddenItems_Screen_4A ; 0x4A - Bumper Ledge
 OverworldData_HiddenItems_Screen_4A:
@@ -14825,6 +14829,7 @@ OverworldData_HiddenItems_Screen_5B:
 
 ; Dark Hylia River Broken Bridge
 ; Garden Maze
+; The pointer table entry is |1BC3B3| dw OverworldData_HiddenItems_Screen_5D.
 OverworldData_HiddenItems_Screen_5D:
 ; The pointer table entries are |1BC3B3| dw OverworldData_HiddenItems_Screen_5D ; 0x5D - Dark Hylia River Broken Bridge, |1BC3B5| dw OverworldData_HiddenItems_Screen_5E ; 0x5E - Garden Maze, |1BC3B7| dw OverworldData_HiddenItems_Screen_5E ; 0x5F - Garden Maze, |1BC3C5| dw OverworldData_HiddenItems_Screen_5E ; 0x66 - Garden Maze, and |1BC3C7| dw OverworldData_HiddenItems_Screen_5E ; 0x67 - Garden Maze.
 OverworldData_HiddenItems_Screen_5E:
@@ -14914,6 +14919,7 @@ OverworldData_HiddenItems_Screen_6C:
 
 ; Hammer Bridge
 ; Dark Lake Hylia River Bend
+; The pointer table entry is |1BC3D3| dw OverworldData_HiddenItems_Screen_6D.
 OverworldData_HiddenItems_Screen_6D:
 ; The pointer table entries are |1BC3D3| dw OverworldData_HiddenItems_Screen_6D ; 0x6D - Hammer Bridge and |1BC3D5| dw OverworldData_HiddenItems_Screen_6E ; 0x6E - Dark Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_6E:
@@ -15048,6 +15054,11 @@ SecretObjectTypes:
 ;===================================================================================================
 ; Exits with carry to indicate success
 ;===================================================================================================
+; The source line is |1BBEBC| JSR RevealOverworldSecret.
+; The source line is |1BC00B| JSR RevealOverworldSecret.
+; The source line is |1BC0B8| JSR RevealOverworldSecret.
+; The source line is |1BC19D| JSR RevealOverworldSecret.
+; The source line is |1BC1D8| JSR RevealOverworldSecret.
 RevealOverworldSecret:
 |1BC8A4| STX.b $04
 
@@ -15170,6 +15181,8 @@ RevealOverworldSecret:
 ; [BUG] All it checks for is the powder bit.
 ; It doesn't care or check whether powder is what actually revealed the secret.
 ;===================================================================================================
+; The source line is |1BC933| JSR AdjustSecretForPowder.
+; The source line is |1BC93A| JSR AdjustSecretForPowder.
 AdjustSecretForPowder:
 |1BC943| LDA.w $0301
 |1BC946| AND.w #$0040
@@ -15331,6 +15344,93 @@ DrawMap16Anywhere:
 ; X = Index of tile - exits +2
 ; A = New tile - exits +1
 ;===================================================================================================
+; The source line is |1BC276| JSR UpdateMapWithStripes.
+; The source line is |1BC27C| JSR UpdateMapWithStripes.
+; The source line is |1BC27F| JSR UpdateMapWithStripes.
+; The source line is |1BC285| JSR UpdateMapWithStripes.
+; The source line is |1BC288| JSR UpdateMapWithStripes.
+; The source line is |1BC2B9| JSR UpdateMapWithStripes.
+; The source line is |1BC2BC| JSR UpdateMapWithStripes.
+; The source line is |1BC2C2| JSR UpdateMapWithStripes.
+; The source line is |1BC2C5| JSR UpdateMapWithStripes.
+; The source line is |1BC2C8| JSR UpdateMapWithStripes.
+; The source line is |1BC2CE| JSR UpdateMapWithStripes.
+; The source line is |1BC2D1| JSR UpdateMapWithStripes.
+; The source line is |1BC2D4| JSR UpdateMapWithStripes.
+; The source line is |1BCB0C| JSR UpdateMapWithStripes.
+; The source line is |1BCB15| JSR UpdateMapWithStripes.
+; The source line is |1BCB1B| JSR UpdateMapWithStripes.
+; The source line is |1BCB64| JSR UpdateMapWithStripes.
+; The source line is |1BCB89| JSR UpdateMapWithStripes.
+; The source line is |1BCBCB| JSR UpdateMapWithStripes.
+; The source line is |1BCC0C| JSR UpdateMapWithStripes.
+; The source line is |1BCC0F| JSR UpdateMapWithStripes.
+; The source line is |1BCC12| JSR UpdateMapWithStripes.
+; The source line is |1BCC45| JSR UpdateMapWithStripes.
+; The source line is |1BCC48| JSR UpdateMapWithStripes.
+; The source line is |1BCC6B| JSR UpdateMapWithStripes.
+; The source line is |1BCC74| JSR UpdateMapWithStripes.
+; The source line is |1BCC77| JSR UpdateMapWithStripes.
+; The source line is |1BCC7A| JSR UpdateMapWithStripes.
+; The source line is |1BCC7D| JSR UpdateMapWithStripes.
+; The source line is |1BCC86| JSR UpdateMapWithStripes.
+; The source line is |1BCCAA| JSR UpdateMapWithStripes.
+; The source line is |1BCCB0| JSR UpdateMapWithStripes.
+; The source line is |1BCCB3| JSR UpdateMapWithStripes.
+; The source line is |1BCCB6| JSR UpdateMapWithStripes.
+; The source line is |1BCCB9| JSR UpdateMapWithStripes.
+; The source line is |1BCCBF| JSR UpdateMapWithStripes.
+; The source line is |1BCD75| JSR UpdateMapWithStripes.
+; The source line is |1BCD78| JSR UpdateMapWithStripes.
+; The source line is |1BCD7B| JSR UpdateMapWithStripes.
+; The source line is |1BCD81| JSR UpdateMapWithStripes.
+; The source line is |1BCD84| JSR UpdateMapWithStripes.
+; The source line is |1BCD87| JSR UpdateMapWithStripes.
+; The source line is |1BCD8A| JSR UpdateMapWithStripes.
+; The source line is |1BCD90| JSR UpdateMapWithStripes.
+; The source line is |1BCD93| JSR UpdateMapWithStripes.
+; The source line is |1BCD96| JSR UpdateMapWithStripes.
+; The source line is |1BCD99| JSR UpdateMapWithStripes.
+; The source line is |1BCDC6| JSR UpdateMapWithStripes.
+; The source line is |1BCDC9| JSR UpdateMapWithStripes.
+; The source line is |1BCDCC| JSR UpdateMapWithStripes.
+; The source line is |1BCDD2| JSR UpdateMapWithStripes.
+; The source line is |1BCDF4| JSR UpdateMapWithStripes.
+; The source line is |1BCDF7| JSR UpdateMapWithStripes.
+; The source line is |1BCDFA| JSR UpdateMapWithStripes.
+; The source line is |1BCE00| JSR UpdateMapWithStripes.
+; The source line is |1BCF72| JSR UpdateMapWithStripes.
+; The source line is |1BCF75| JSR UpdateMapWithStripes.
+; The source line is |1BCF78| JSR UpdateMapWithStripes.
+; The source line is |1BCF7E| JSR UpdateMapWithStripes.
+; The source line is |1BCF81| JSR UpdateMapWithStripes.
+; The source line is |1BCF84| JSR UpdateMapWithStripes.
+; The source line is |1BCF87| JSR UpdateMapWithStripes.
+; The source line is |1BCF8D| JSR UpdateMapWithStripes.
+; The source line is |1BCF90| JSR UpdateMapWithStripes.
+; The source line is |1BCF93| JSR UpdateMapWithStripes.
+; The source line is |1BCF96| JSR UpdateMapWithStripes.
+; The source line is |1BCF9C| JSR UpdateMapWithStripes.
+; The source line is |1BCF9F| JSR UpdateMapWithStripes.
+; The source line is |1BCFA2| JSR UpdateMapWithStripes.
+; The source line is |1BCFA5| JSR UpdateMapWithStripes.
+; The source line is |1BD03A| JSR UpdateMapWithStripes.
+; The source line is |1BD043| JSR UpdateMapWithStripes.
+; The source line is |1BD046| JSR UpdateMapWithStripes.
+; The source line is |1BD04F| JSR UpdateMapWithStripes.
+; The source line is |1BD052| JSR UpdateMapWithStripes.
+; The source line is |1BD07F| JSR UpdateMapWithStripes.
+; The source line is |1BD088| JSR UpdateMapWithStripes.
+; The source line is |1BD08B| JSR UpdateMapWithStripes.
+; The source line is |1BD0B0| JSR UpdateMapWithStripes.
+; The source line is |1BD0B9| JSR UpdateMapWithStripes.
+; The source line is |1BD0BF| JSR UpdateMapWithStripes.
+; The source line is |1BD0C8| JSR UpdateMapWithStripes.
+; The source line is |1BD0CE| JSR UpdateMapWithStripes.
+; The source line is |1BD0FB| JSR UpdateMapWithStripes.
+; The source line is |1BD144| JSR UpdateMapWithStripes.
+; The source line is |1BD18A| JSR UpdateMapWithStripes.
+; The source line is |1BD193| JSR UpdateMapWithStripes.
 UpdateMapWithStripes:
 |1BC9DE| PHA
 
@@ -15766,6 +15866,9 @@ EntranceCutscene_Skull:
 ;===================================================================================================
 
 ; Alters the tile, finishes, and plays a THUD
+; The source line is |1BCC4B| BRA OverworldEntrance_FinishAndThud.
+; The source line is |1BCC89| JMP.w OverworldEntrance_FinishAndThud.
+; The source line is |1BCCC2| JSR OverworldEntrance_FinishAndThud.
 #OverworldEntrance_FinishAndThud:
 |1BCC12| JSR UpdateMapWithStripes
 
@@ -16539,6 +16642,22 @@ AnimateEntrance_GanonsTower_step02:
 ;===================================================================================================
 ; Advances the step and does the explosion SFX
 ;===================================================================================================
+; The source line is |1BCAED| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCB33| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCB4F| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCB74| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCD54| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCDB1| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCDDF| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD025| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD06A| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD09B| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD0E6| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD10F| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD12F| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD155| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD175| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD1AC| JSR OverworldEntrance_AdvanceAndBoom.
 OverworldEntrance_AdvanceAndBoom:
 |1BD00E| INC.b $B0
 |1BD010| STZ.b $C8
@@ -18307,6 +18426,9 @@ SwordPaletteOffsets:
 |1BEBB9| db $18, $1E, $24, $2A, $30, $36, $3C, $42
 
 ; PaletteLoad_Shield indexes by $7EF35A AND $00FF after REP #$21, masks the byte with $00FF, adds PaletteData.shield_00, and stores $00. PaletteLoadForFileSelect_Shield indexes by the incoming value AND $00FF, masks the byte with $00FF, and adds PaletteData.shield-PaletteData. The bank_02 caller indexes by $0D, masks the byte with $00FF, and adds PaletteData.shield_00.
+; The source line is |02FDB8| LDA.l ShieldPaletteOffsets,X.
+; The source line is |1BED33| LDA.l ShieldPaletteOffsets,X.
+; The source line is |1BF09E| LDA.w ShieldPaletteOffsets,Y.
 ShieldPaletteOffsets:
 |1BEBC1| db (PaletteData.shield_00-PaletteData.shield) ; $00
 |1BEBC2| db (PaletteData.shield_00-PaletteData.shield) ; $00
@@ -18480,6 +18602,11 @@ PaletteWorldIDtoOffset:
 ; Sprite palette loaders. PALSPR0/PALSPR1/PALSPR2 and PALAB1 select the palette IDs.
 
 ; this is palette 0
+; The source line is |02A169| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02B3FE| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02C2CE| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02C39B| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02C442| JSL PaletteLoad_SpritePal0Left.
 PaletteLoad_SpritePal0Left:
 |1BEC77| REP #$21
 
@@ -18544,6 +18671,11 @@ PaletteLoad_SpriteMain:
 ;===================================================================================================
 
 ; this is palette 5
+; The source line is |02A16D| JSL PaletteLoad_SpriteAux1.
+; The source line is |02C2D6| JSL PaletteLoad_SpriteAux1.
+; The source line is |02C3A3| JSL PaletteLoad_SpriteAux1.
+; The source line is |02C41F| JSL PaletteLoad_SpriteAux1.
+; The source line is |0CFF5B| JSL PaletteLoad_SpriteAux1.
 PaletteLoad_SpriteAux1:
 |1BECC5| REP #$31
 
@@ -18567,6 +18699,11 @@ PaletteLoad_SpriteAux1:
 ;===================================================================================================
 
 ; this is palette 6
+; The source line is |02A171| JSL PaletteLoad_SpriteAux2.
+; The source line is |02C2DA| JSL PaletteLoad_SpriteAux2.
+; The source line is |02C3A7| JSL PaletteLoad_SpriteAux2.
+; The source line is |02C423| JSL PaletteLoad_SpriteAux2.
+; The source line is |0CFF5F| JSL PaletteLoad_SpriteAux2.
 PaletteLoad_SpriteAux2:
 |1BECE4| REP #$31
 
@@ -18680,6 +18817,13 @@ PaletteLoad_SpriteEnvironment:
 |1BED70| BEQ .outdoors
 
 ; Indoor path after PaletteLoad_SpriteEnvironment finds $1B nonzero. Indexes PaletteIDtoOffset by $0AB1 and stores PaletteData.environment_00 plus that offset in $00.
+; The source line is |00E465| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |02C2DE| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |02C377| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |08CB1C| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |08CDFA| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |099BCC| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |09F476| JSL PaletteLoad_SpriteEnvironment_Underworld.
 #PaletteLoad_SpriteEnvironment_Underworld:
 |1BED72| REP #$21
 
@@ -18780,6 +18924,8 @@ PaletteLoad_DungeonMapSprite:
 ;===================================================================================================
 ; Reloads armor from whatever
 ;===================================================================================================
+; The source line is |1BEE29| LDA.l Palettes_LinkGloveColors,X.
+; The source line is |1BF066| LDA.w Palettes_LinkGloveColors,Y.
 Palettes_LinkGloveColors:
 ; #RRGGBB :  B0B8A0, B0D800
 |1BEDF5| dw  $52F6,  $0376
@@ -19039,6 +19185,15 @@ PaletteLoad_OWBG2:
 ;===================================================================================================
 ; Enters with:
 ; A = Palette offset
+; The source line is |1BEC98| JSR PaletteLoadSingle.
+; The source line is |1BECDE| JSR PaletteLoadSingle.
+; The source line is |1BECFD| JSR PaletteLoadSingle.
+; The source line is |1BED68| JSR PaletteLoadSingle.
+; The source line is |1BED8B| JSR PaletteLoadSingle.
+; The source line is |1BEDBB| JSR PaletteLoadSingle.
+; The source line is |1BEDD7| JSR PaletteLoadSingle.
+; The source line is |1BEEA2| JSR PaletteLoadSingle.
+; The source line is |1BEEC1| JSR PaletteLoadSingle.
 PaletteLoadSingle:
 |1BEF30| TXY
 |1BEF31| CLC
@@ -19069,6 +19224,14 @@ PaletteLoadSingle:
 ; X = Number of colors per palette
 ; Y = Number of palettes
 ;===================================================================================================
+; The source line is |1BECBF| JSR PaletteLoadMultiple.
+; The source line is |1BEDEF| JSR PaletteLoadMultiple.
+; The source line is |1BEE4C| JSR PaletteLoadMultiple.
+; The source line is |1BEE6E| JSR PaletteLoadMultiple.
+; The source line is |1BEE8E| JSR PaletteLoadMultiple.
+; The source line is |1BEEE2| JSR PaletteLoadMultiple.
+; The source line is |1BEF06| JSR PaletteLoadMultiple.
+; The source line is |1BEF2A| JSR PaletteLoadMultiple.
 PaletteLoadMultiple:
 |1BEF4B| STA.b $04
 |1BEF4D| STX.b $06
@@ -19117,6 +19280,13 @@ PaletteLoadMultiple:
 ; X   = Number of colors minus 1
 ; $00 = 16-bit address in bank1B
 ;===================================================================================================
+; The source line is |1BED21| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BED47| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BEE18| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF0D4| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF0E1| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF0ED| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF100| JSR PaletteLoadMultiple_Arbitrary.
 PaletteLoadMultiple_Arbitrary:
 |1BEF7B| TXY
 |1BEF7C| TAX
@@ -19293,6 +19463,9 @@ PaletteLoadForFileSelect_Armor:
 ;===================================================================================================
 
 ; Sword $FF only just happens to read sword palette 0!
+; The source line is |1BEFB4| JSR PaletteLoadForFileSelect_Sword.
+; The source line is |1BEFD8| JSR PaletteLoadForFileSelect_Sword.
+; The source line is |1BEFFC| JSR PaletteLoadForFileSelect_Sword.
 PaletteLoadForFileSelect_Sword:
 |1BF072| AND.w #$00FF
 |1BF075| TAY
@@ -19435,6 +19608,7 @@ NULL_1BF108:
 ; TILETYPE 53, TILETYPE 54, TILETYPE 55, TILETYPE 56
 ; TILETYPE 57, TILETYPE 5C
 ;---------------------------------------------------------------------------------------------------
+; The source line is |05FAC3| LDA.l OverworldTileTypeTable,X.
 OverworldTileTypeTable:
 |1BF110| db $01, $27, $01, $02, $02, $02, $01, $01
 |1BF118| db $01, $01, $01, $01, $01, $01, $01, $02

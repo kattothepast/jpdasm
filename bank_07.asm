@@ -3,6 +3,9 @@ org $078000
 ;===================================================================================================
 ; Link's main handler
 ;===================================================================================================
+; The source line is |028849| JSL Link.
+; The source line is |029BA8| JSL Link.
+; The source line is |02A499| JSL Link.
 Link:
 |078000| PHB
 |078001| PHK
@@ -334,6 +337,7 @@ LinkState_Default:
 ;---------------------------------------------------------------------------------------------------
 
 ; state 1D continues from here
+; The source line is |07B406| BRL HandleLinkFromState1D.
 #HandleLinkFromState1D:
 |078130| STZ.w $0301
 |078133| STZ.w $037A
@@ -1433,6 +1437,7 @@ LinkState_ReadingDesertTablet:
 ;===================================================================================================
 ; This is dumb and hacky
 ;===================================================================================================
+; The source line is |07801C| JSR HandleSomariaAndGraves.
 HandleSomariaAndGraves:
 |078683| LDA.b $1B
 |078685| BNE .ignore_graves
@@ -2019,6 +2024,9 @@ LinkState_OnIce:
 ;===================================================================================================
 ; Does what's on the tin.
 ;===================================================================================================
+; The source line is |0786BF| JSR HandleChangeInZVelocity.
+; The source line is |078DC7| JSR HandleChangeInZVelocity.preset.
+; The source line is |07A6EA| JSR HandleChangeInZVelocity.preset.
 HandleChangeInZVelocity:
 |078920| LDX.b #$02
 
@@ -3903,14 +3911,17 @@ RepelBonkSpeedY:
 |0791B7| db $18, $E8, $00, $00
 
 ; Indexed by $66. The loaded byte is stored in $28.
+; The source line is |079223| LDA.w RepelBonkSpeedX,X.
 RepelBonkSpeedX:
 |0791BB| db $00, $00, $18, $E8
 
 ; Indexed by $66 when $034A is nonzero. The loaded byte is stored in $0338.
+; The source line is |079240| LDA.w TileReboundAFlaggingY,X.
 TileReboundAFlaggingY:
 |0791BF| db $01, $00, $00, $00
 
 ; Indexed by $66 when $034A is nonzero. The loaded byte is stored in $033A.
+; The source line is |079246| LDA.w TileReboundAFlaggingX,X.
 TileReboundAFlaggingX:
 |0791C3| db $00, $00, $01, $00
 
@@ -3922,6 +3933,7 @@ IceRepelAccelY:
 |0791CF| dw $0100, $0100, $0000, $0000
 
 ; Indexed by $66 doubled, plus ($034A minus 1) times 8. The loaded word is stored in $033E.
+; The source line is |079264| LDA.w IceRepelAccelX,X.
 IceRepelAccelX:
 |0791D7| dw $0000, $0000, $0180, $0180
 |0791DF| dw $0000, $0000, $0100, $0100
@@ -4151,10 +4163,12 @@ PitFallAnimationFlags:
 |0792B9| db $0A, $09, $06, $05, $08, $04, $02, $01
 
 ; Indexed by the flag index stored in $02C9. $67 is ANDed with the loaded byte.
+; The source line is |0793EF| AND.w PitFallDirectionFlags,X.
 PitFallDirectionFlags:
 |0792C1| db $05, $06, $09, $0A, $04, $08, $01, $02
 
 ; The loop compares $59 AND $0F with each byte, starting at index 3.
+; The source line is |0793D1| CMP.w PitFallDetectionFlags,X.
 PitFallDetectionFlags:
 |0792C9| db $0C, $03, $0A, $05
 
@@ -5354,6 +5368,15 @@ ResetStateAfterDamagingPit:
 ;===================================================================================================
 ; Resets a bunch of swimming properties
 ;===================================================================================================
+; The source line is |078269| JSR ResetAllAcceleration.
+; The source line is |07841E| JSR ResetAllAcceleration.
+; The source line is |078D79| JSR ResetAllAcceleration.
+; The source line is |07963C| JSR ResetAllAcceleration.
+; The source line is |079678| JSR ResetAllAcceleration.
+; The source line is |079836| JSR ResetAllAcceleration.
+; The source line is |07AB23| JSR ResetAllAcceleration.
+; The source line is |07BDAE| JSR ResetAllAcceleration.
+; The source line is |07C7F9| JSR ResetAllAcceleration.
 ResetAllAcceleration:
 |079863| REP #$20
 
@@ -6063,6 +6086,7 @@ HandleDO_vectors:
 ;===================================================================================================
 ; Used to check $7EF379
 ;===================================================================================================
+; The source line is |079C1F| LDA.w AbilityChecks,X.
 AbilityChecks:
 |079B92| db $E0 ; 11100000 - Lift, read, talk
 |079B93| db $40 ; 01000000 - Read
@@ -6493,6 +6517,22 @@ HandleSwordControls:
 ;===================================================================================================
 ; Resets speed, spin timers, direction change
 ;===================================================================================================
+; The source line is |078170| JSR ResetSwordAndItemUsage.
+; The source line is |0784AE| JSR ResetSwordAndItemUsage.
+; The source line is |0786E2| JSR ResetSwordAndItemUsage.
+; The source line is |0787CA| JSR ResetSwordAndItemUsage.
+; The source line is |078A50| JSR ResetSwordAndItemUsage.
+; The source line is |078FD8| JSR ResetSwordAndItemUsage.
+; The source line is |079BF7| JSR ResetSwordAndItemUsage.
+; The source line is |079D6A| BCC ResetSwordAndItemUsage.
+; The source line is |079D6C| JSR ResetSwordAndItemUsage.
+; The source line is |079D9F| BEQ ResetSwordAndItemUsage.
+; The source line is |07A836| JSR ResetSwordAndItemUsage.
+; The source line is |07B10D| JSR ResetSwordAndItemUsage.
+; The source line is |07BEFC| JSR ResetSwordAndItemUsage.
+; The source line is |07C936| JSR ResetSwordAndItemUsage.
+; The source line is |07F175| JSR ResetSwordAndItemUsage.
+; The source line is |07F22A| JSR ResetSwordAndItemUsage.
 #ResetSwordAndItemUsage:
 |079D74| STZ.b $5E
 
@@ -9934,6 +9974,9 @@ DragLinkWithHookshot:
 ;===================================================================================================
 ; How long each tick of the tock lasts for cape.
 ;===================================================================================================
+; The source line is |07ADE0| LDA.w CapeSapTimers,Y.
+; The source line is |07AE12| LDA.w CapeSapTimers,Y.
+; The source line is |07AE93| LDA.w CapeSapTimers,Y.
 CapeSapTimers:
 |07ADA7| db $04 ; normal
 |07ADA8| db $08 ; 1/2 magic
@@ -10087,6 +10130,18 @@ CannotEquipCape:
 ;===================================================================================================
 ; Seems to just be an extra guard, as deleting the routine doesn't let you move.
 ;===================================================================================================
+; The source line is |079CFB| JSR HaltLinkWhenUsingItems.
+; The source line is |079F12| JSR HaltLinkWhenUsingItems.
+; The source line is |079F9A| JSR HaltLinkWhenUsingItems.
+; The source line is |07A01B| JSR HaltLinkWhenUsingItems.
+; The source line is |07A0F3| JSR HaltLinkWhenUsingItems.
+; The source line is |07A33F| JSR HaltLinkWhenUsingItems.
+; The source line is |07ADB9| BRL HaltLinkWhenUsingItems.
+; The source line is |07ADFE| JSR HaltLinkWhenUsingItems.
+; The source line is |07AEED| JSR HaltLinkWhenUsingItems.
+; The source line is |07AF60| JSR HaltLinkWhenUsingItems.
+; The source line is |07B012| JSR HaltLinkWhenUsingItems.
+; The source line is |07B1D1| JSR HaltLinkWhenUsingItems.
 HaltLinkWhenUsingItems:
 ; Allow movement if conveyor room like ice palace.
 |07AE4E| LDA.b $AD
@@ -10130,6 +10185,7 @@ HaltLinkWhenUsingItems:
 ;===================================================================================================
 ; Handles the cape's passive magic drain effect
 ;===================================================================================================
+; The source line is |0781D9| JSR HandleCapePassive_LiftCheck.
 HandleCapePassive_LiftCheck:
 |07AE71| LDA.w $0308
 |07AE74| AND.b #$80
@@ -11766,6 +11822,7 @@ PerformOpenChest:
 ;===================================================================================================
 ; Looks for a new A press.
 ;===================================================================================================
+; The source line is |079BC6| JSR TestAButton.
 TestAButton:
 |07B5A9| LDA.b $3B ; This flags A already being down
 |07B5AB| AND.b #$80
@@ -12711,6 +12768,8 @@ RupeeTileOffset_y:
 |07B9E6| dw $0010 ; right
 
 ; Both callers index by $66 doubled. The loaded word is added to $22 and stored in $02.
+; The source line is |07BB87| ADC.w RupeeTileOffset_x,Y.
+; The source line is |07C614| ADC.w RupeeTileOffset_x,Y.
 RupeeTileOffset_x:
 |07B9E8| dw $0008 ; up
 |07B9EA| dw $0008 ; down
@@ -14192,6 +14251,8 @@ OverworldRecoverAndDoGraves:
 
 ;===================================================================================================
 ; This is where superspeed happens
+; The source line is |07C0A1| BNE OverworldHandleStairsAndPushGraves.
+; The source line is |07C0B4| BNE OverworldHandleStairsAndPushGraves.
 OverworldHandleStairsAndPushGraves:
 |07C0BF| LDA.b $5E
 |07C0C1| CMP.b #$02
@@ -14319,6 +14380,16 @@ CheckForSpikeTouch:
 ;===================================================================================================
 ; This code is weird, particularly the dashing part.
 ;===================================================================================================
+; The source line is |07BBD8| JSR RunLedgeHopTimer.
+; The source line is |07BFAA| JSR RunLedgeHopTimer.
+; The source line is |07BFE8| JSR RunLedgeHopTimer.
+; The source line is |07C027| JSR RunLedgeHopTimer.
+; The source line is |07C075| JSR RunLedgeHopTimer.
+; The source line is |07C665| JSR RunLedgeHopTimer.
+; The source line is |07C9D6| JSR RunLedgeHopTimer.
+; The source line is |07CA48| JSR RunLedgeHopTimer.
+; The source line is |07CAA5| JSR RunLedgeHopTimer.
+; The source line is |07CAD3| JSR RunLedgeHopTimer.
 RunLedgeHopTimer:
 |07C156| LDA.b $4D
 |07C158| CMP.b #$01
@@ -16203,6 +16274,8 @@ HandleLinkLedgeTile_Horizontal:
 
 ;===================================================================================================
 ; TACTEP ($0370) bits $77 run the ledge hop timer, then set LINKSTATE $0F or $10
+; The source line is |07C9D4| BEQ CheckForWeirdLedges_Horizontal.
+; The source line is |07C9D9| BCC CheckForWeirdLedges_Horizontal.
 CheckForWeirdLedges_Horizontal:
 |07CA41| LDA.w $0370
 |07CA44| AND.b #$77
@@ -16696,6 +16769,10 @@ HopInOrOutOfWater_Horizontal:
 ;===================================================================================================
 ; Signed pixel offsets indexed by the absolute X or Y velocity. HandleLinkDiagonalKickback adds the X offset to POSX and the Y offset to POSY
 ;===================================================================================================
+; The source line is |07CD17| LDA.w DiagonalKickback.right,Y.
+; The source line is |07CD21| LDA.w DiagonalKickback.left,Y.
+; The source line is |07CD3C| LDA.w DiagonalKickback.down,Y.
+; The source line is |07CD46| LDA.w DiagonalKickback.up,Y.
 DiagonalKickback:
 
 .right
@@ -16900,6 +16977,7 @@ ResetSlopeIntoFlagAndFailCache:
 |07CD5F| STZ.b $6D
 
 ; Clears $6B and returns. ResetSlopeIntoFlagAndFailCache falls through here after clearing $6D.
+; The source line is |07CD5D| BRA ResetSlopeIntoFlag.
 ResetSlopeIntoFlag:
 |07CD61| STZ.b $6B
 
@@ -17444,6 +17522,22 @@ endpool
 ;   07 - dashing
 ;   08 - spin attack
 ;---------------------------------------------------------------------------------------------------
+; The source line is |0786D1| JSR TileDetect_MainHandler.
+; The source line is |07879A| JSR TileDetect_MainHandler.
+; The source line is |078905| JSR TileDetect_MainHandler.
+; The source line is |078A3F| JSR TileDetect_MainHandler.
+; The source line is |0790FB| JSR TileDetect_MainHandler.
+; The source line is |07930D| JSR TileDetect_MainHandler.
+; The source line is |0795AF| JSR TileDetect_MainHandler.
+; The source line is |079D42| JSR TileDetect_MainHandler.
+; The source line is |079DE6| JSR TileDetect_MainHandler.
+; The source line is |079FBB| JSR TileDetect_MainHandler.
+; The source line is |07A2F1| JSR TileDetect_MainHandler.
+; The source line is |07A366| JSR TileDetect_MainHandler.
+; The source line is |07A8D8| JSR TileDetect_MainHandler.
+; The source line is |07AA90| JSR TileDetect_MainHandler.
+; The source line is |07AD38| JSR TileDetect_MainHandler.
+; The source line is |07B8BE| JSR TileDetect_MainHandler.
 TileDetect_MainHandler:
 |07D060| STZ.b $59 ; clear pits
 
@@ -18063,6 +18157,8 @@ LiftableCheckOffset_Y:
 |07D354| dw 12
 
 ; HandleLiftables indexes by $2F, adds the word to $22, ANDs $EC, shifts right 3, and stores $02. GetLinkMap16Coords indexes by $2F AND $00FF, adds the word to $22, ANDs $FFF0, and stores $02.
+; The source line is |07D38D| ADC.w LiftableCheckOffset_X,Y.
+; The source line is |1BBF85| ADC.l LiftableCheckOffset_X,X.
 LiftableCheckOffset_X:
 |07D356| dw  7
 |07D358| dw  7
@@ -18082,6 +18178,7 @@ LiftableGloveLevels:
 |07D364| db $02 ; big black rock
 
 ; Indexed by the low nibble returned by TestAndIDLiftableObject. The loaded byte is stored in $0368.
+; The source line is |07D3DC| LDA.w LiftableTypeID,Y.
 LiftableTypeID:
 |07D365| db $02 ; sign
 |07D366| db $03 ; small gray rock
@@ -18963,6 +19060,19 @@ TileDetect_SwordSwingDeepInDoor:
 ;===================================================================================================
 ; Resets a bunch of properties related to collision detection
 ;===================================================================================================
+; The source line is |07CDB6| JSR ResetTileDetect.
+; The source line is |07CE15| JSR ResetTileDetect.
+; The source line is |07CE70| JSR ResetTileDetect.
+; The source line is |07CEB4| JSR ResetTileDetect.
+; The source line is |07CEFF| JSR ResetTileDetect.
+; The source line is |07CF6B| JSR ResetTileDetect.
+; The source line is |07D064| JSR ResetTileDetect.
+; The source line is |07D370| JSR ResetTileDetect.
+; The source line is |07D4AE| JSR ResetTileDetect.
+; The source line is |07D59F| JSR ResetTileDetect.
+; The source line is |07D673| JSR ResetTileDetect.
+; The source line is |07D6E1| JSR ResetTileDetect.
+; The source line is |07D72B| JSR ResetTileDetect.
 ResetTileDetect:
 |07D781| STZ.b $0C
 |07D783| STZ.b $0E
@@ -19278,6 +19388,32 @@ endpool
 ;   $0C - bit field
 ;   $0E - bit field
 ;===================================================================================================
+; The source line is |07CDF5| JSR ExecuteTileDetection.
+; The source line is |07CE01| JSR ExecuteTileDetection.
+; The source line is |07CE0D| JSR ExecuteTileDetection.
+; The source line is |07CE50| JSR ExecuteTileDetection.
+; The source line is |07CE5C| JSR ExecuteTileDetection.
+; The source line is |07CE68| JSR ExecuteTileDetection.
+; The source line is |07CEA0| JSR ExecuteTileDetection.
+; The source line is |07CEAC| JSR ExecuteTileDetection.
+; The source line is |07CEE1| JSR ExecuteTileDetection.
+; The source line is |07CEED| JSR ExecuteTileDetection.
+; The source line is |07CF39| JSR ExecuteTileDetection.
+; The source line is |07CF45| JSR ExecuteTileDetection.
+; The source line is |07CF55| JSR ExecuteTileDetection.
+; The source line is |07CF61| JSR ExecuteTileDetection.
+; The source line is |07CFA3| JSR ExecuteTileDetection.
+; The source line is |07CFAF| JSR ExecuteTileDetection.
+; The source line is |07D0D7| JSR ExecuteTileDetection.
+; The source line is |07D3AB| JSR ExecuteTileDetection.
+; The source line is |07D3BB| JSR ExecuteTileDetection.
+; The source line is |07D4E6| JSR ExecuteTileDetection.
+; The source line is |07D4F6| JSR ExecuteTileDetection.
+; The source line is |07D62A| JSR ExecuteTileDetection.
+; The source line is |07D63A| JSR ExecuteTileDetection.
+; The source line is |07D694| JSR ExecuteTileDetection.
+; The source line is |07D76B| JSR ExecuteTileDetection.
+; The source line is |07D77B| JSR ExecuteTileDetection.
 ExecuteTileDetection:
 |07D9C1| SEP #$30
 
@@ -20569,6 +20705,10 @@ PushBlock_GetGeneralizedTileInteractionOfTarget:
 
 ;===================================================================================================
 ; Slope height table. FlagMovingIntoSlopes_Vertical loads a byte and subtracts the pixel offset into $00
+; The source line is |07E09B| LDA.w DifferenceFor6BLowNibble,X.
+; The source line is |07E0AE| LDA.w DifferenceFor6BLowNibble,X.
+; The source line is |07E147| LDA.w DifferenceFor6BLowNibble,X.
+; The source line is |07E15A| LDA.w DifferenceFor6BLowNibble,X.
 DifferenceFor6BLowNibble:
 |07E03B| db $00, $01, $02, $03, $04, $05, $06, $07 ; ◥
 |07E043| db $07, $06, $05, $04, $03, $02, $01, $00 ; ◤
@@ -20576,6 +20716,8 @@ DifferenceFor6BLowNibble:
 |07E053| db $00, $01, $02, $03, $04, $05, $06, $07 ; ◣
 
 ; FlagMovingIntoSlopes_Vertical indexes Y as 2, or 3 when $0C AND $04 is zero, then ORs the byte with $10 and TSBs $6B. FlagMovingIntoSlopes_Horizontal indexes Y as 0, or 1 when $6E AND $02 is zero, then ORs the byte with $20 and TSBs $6B.
+; The source line is |07E0F3| LDA.w FlagFor6BLowNibble,Y.
+; The source line is |07E19F| LDA.w FlagFor6BLowNibble,Y.
 FlagFor6BLowNibble:
 |07E05B| db $08 ; ◥
 |07E05C| db $04 ; ◤
@@ -21451,6 +21593,7 @@ SwimmingAccelAndThrustChange:
 |07E3FF| dw  10, -16, -12,  -6
 
 ; Indexed by X when the thrust value is zero or not positive. The loaded byte is ANDed with $67, and the result is stored in $67 and $26.
+; The source line is |07E44D| LDA.w SwimmingThrustDirectionMask,X.
 SwimmingThrustDirectionMask:
 |07E407| db $F3
 |07E408| db $FF
@@ -21458,6 +21601,7 @@ SwimmingThrustDirectionMask:
 |07E40A| db $FF
 
 ; Indexed by X plus $0338,X, doubled, on the positive-thrust path. The loaded word is ORed with $67 and stored in $67.
+; The source line is |07E47F| LDA.w SwimmingThrustDirectionBit,Y.
 SwimmingThrustDirectionBit:
 |07E40B| dw $0008
 |07E40D| dw $0004
@@ -21702,6 +21846,7 @@ UNREACHABLE_07E52A:
 ; Unreachable through normal gameplay.
 ; But interesting...
 ;===================================================================================================
+; The source line is |07E284| BRL DashInPlace.
 DashInPlace:
 |07E52E| STZ.b $00
 |07E530| STZ.b $01
@@ -22015,6 +22160,8 @@ DominantDiagonalDirection:
 ; Index is $2F>>1, plus 4 when $5E is $06 or when ICEFLOOR is nonzero and JOY1AALL low nibble is nonzero, or $0C for straight stair doors and grabbing. If ICEFLOOR is nonzero and JOY1AALL low nibble is zero, the add is skipped.
 ; TODO: whether the unlabeled $02 entries are reachable
 ;===================================================================================================
+; The source line is |07E75B| LDA.w WalkAnimationTimer_other,X.
+; The source line is |07E7C4| LDA.w WalkAnimationTimer_other,X.
 WalkAnimationTimer_other:
 |07E65E| db $04 ; bunny/carry walk up
 |07E65F| db $04 ; bunny/carry walk down
@@ -22899,6 +23046,8 @@ DesertPrayerAnimationTimer:
 ;---------------------------------------------------------------------------------------------------
 ; $067C = tightness
 ; $0676 = location of Link on screen
+; The source line is |00F8E4| JSL BuildPrayerHDMATable.
+; The source line is |07EA03| JSL BuildPrayerHDMATable.
 BuildPrayerHDMATable:
 |07EA10| PHB
 |07EA11| PHK
@@ -24359,6 +24508,14 @@ InitializeLink:
 ;===================================================================================================
 ; These reset property routines are so broad that I can't give them better names
 ;===================================================================================================
+; The source line is |029F18| JSL ResetLinkProperties_A.
+; The source line is |06C520| JSL ResetLinkProperties_A.
+; The source line is |06C7C4| JSL ResetLinkProperties_A.
+; The source line is |0782FB| JSL ResetLinkProperties_A.
+; The source line is |07B3D2| JSL ResetLinkProperties_A.
+; The source line is |08DEEE| JSL ResetLinkProperties_A.
+; The source line is |0BFFF2| JML ResetLinkProperties_A.
+; The source line is |1EFBCF| JSL ResetLinkProperties_A.
 ResetLinkProperties_A:
 |07F18C| STZ.b $26
 |07F18E| STZ.b $67
@@ -24812,6 +24969,7 @@ FindSpiralStairsLandingSpot:
 ;===================================================================================================
 ; just why?
 ;===================================================================================================
+; The source line is |01C41C| JSL ResetPushTimer.
 ResetPushTimer:
 |07F3CD| PHB
 |07F3CE| PHK
@@ -25146,6 +25304,13 @@ ValidatePipeEntry:
 ;===================================================================================================
 ; The tin
 ;===================================================================================================
+; The source line is |078109| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07839B| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |078F80| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |079158| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07995C| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07A7F4| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07B3FF| JSR CacheCameraPropertiesIfOutdoors.
 CacheCameraPropertiesIfOutdoors:
 |07F4EE| LDA.b $1B
 |07F4F0| BNE .indoors
@@ -25158,6 +25323,7 @@ CacheCameraPropertiesIfOutdoors:
 ;===================================================================================================
 ; Yes
 ;===================================================================================================
+; The source line is |07B502| LDA.w SignTextOverworld,Y.
 SignTextOverworld:
 |07F4F7| dw $00A5, $00A5, $0046, $003E ; 00, 01, 02, 03
 |07F4FF| dw $003E, $00A5, $00A5, $00A5 ; 04, 05, 06, 07
@@ -25329,6 +25495,7 @@ NULL_07F877:
 
 ; First SUBSUB step fills palettes white; later steps run the blinding-white filter,
 ; then either restore the saved palettes or black the BG5 B row
+; The source line is |02B354| JSL SavePalettesAndFillWhite_Conditional.
 SavePalettesAndFillWhite_Conditional:
 |07F890| LDA.b $B0 ; SUBSUB
 |07F892| BNE RunBlindingWhiteThenRestoreOrBlack
@@ -25336,6 +25503,8 @@ SavePalettesAndFillWhite_Conditional:
 ;===================================================================================================
 
 ; Saves backup palettes $7EC300–$7EC4FF to $7FDD80, then fills them with $7FFF
+; The source line is |02A063| JSL SavePalettesAndFillWhite.
+; The source line is |04E845| JML SavePalettesAndFillWhite.
 SavePalettesAndFillWhite:
 |07F894| REP #$20
 
@@ -25385,6 +25554,7 @@ SavePalettesAndFillWhite:
 ;===================================================================================================
 
 ; Runs the white filter; when $7EC009 reaches $FF, blacks the $7EC3B0/$7EC5B0 row
+; The source line is |07F892| BNE RunBlindingWhiteThenRestoreOrBlack.
 RunBlindingWhiteThenRestoreOrBlack:
 |07F8EC| JSL PaletteFilter_BlindingWhite
 
@@ -25485,21 +25655,25 @@ Palettes_BlueThunder1:
 |07F97B| dw  $0884,  $0CC7,  $150A,  $154D,  $7FF6,  $5944,  $7AD1
 
 ; The caller copies words by Y into $7EC570,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA88| LDA.w Palettes_BlueThunder2,Y.
 Palettes_BlueThunder2:
 ; #RRGGBB :  202010, 383018, 504028, 685028, F8F8B0, 88B0F0, 786840
 |07F989| dw  $0884,  $0CC7,  $150A,  $154D,  $5BFF,  $7AD1,  $21AF
 
 ; The caller copies words by Y into $7EC590,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA8F| LDA.w Palettes_BlueThunder3,Y.
 Palettes_BlueThunder3:
 ; #RRGGBB :  202020, 003090, 3060C0, 6898F8, 00F8F8, 2050B0, 0088F8
 |07F997| dw  $1084,  $48C0,  $6186,  $7E6D,  $7FE0,  $5944,  $7E20
 
 ; The caller copies words by Y into $7EC5E0,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA96| LDA.w Palettes_BlueThunder4,Y.
 Palettes_BlueThunder4:
 ; #RRGGBB :  202020, 700000, C81020, F84050, 00F8F8, 2050B0, 0088F8
 |07F9A5| dw  $1084,  $000E,  $1059,  $291F,  $7FE0,  $5944,  $7E20
 
 ; The caller copies words by Y into $7EC5F0,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA9D| LDA.w Palettes_BlueThunder5,Y.
 Palettes_BlueThunder5:
 ; #RRGGBB :  202020, 404028, 605830, 786840, B0F8F8, 605038, 88B0F0
 |07F9B3| dw  $1084,  $1508,  $196C,  $21AF,  $7FF6,  $1D4C,  $7AD1
@@ -25507,6 +25681,7 @@ Palettes_BlueThunder5:
 ;---------------------------------------------------------------------------------------------------
 
 ; Each of these is a different step of the flash cycle.
+; The source line is |07FACD| LDA.w Palettes_GanonTowerFlash,Y.
 Palettes_GanonTowerFlash:
 ; #RRGGBB :  F8F8F8, 202010, 403038, 707038, A0A068, C0C088, 505038, 602830
 |07F9C1| dw  $7FFF,  $0884,  $1CC8,  $1DCE,  $3694,  $4718,  $1D4A,  $18AC
