@@ -49,6 +49,7 @@ Song10_HyruleCastle:
 |1B804A:D046| dw Song10_Segment0
 |1B804C:D048| dw Song10_Segment1
 
+; The pointer table entry is |1B8064:D060| dw $00FF, Song10_Loop.
 Song10_Loop:
 |1B804E:D04A| dw Song10_Segment2
 |1B8050:D04C| dw Song10_Segment2
@@ -64,6 +65,7 @@ Song10_Loop:
 |1B8064:D060| dw $00FF, Song10_Loop ; Loop point
 |1B8068:D064| dw $0000
 
+; The pointer table entry is |1B804C:D048| dw Song10_Segment1.
 Song10_Segment1:
 |1B806A:D066| dw Song10_Segment1_Track0
 |1B806C:D068| dw Song10_Segment1_Track1
@@ -74,6 +76,7 @@ Song10_Segment1:
 |1B8076:D072| dw $0000
 |1B8078:D074| dw Song10_Segment1_Track5
 
+; The pointer table entry is |1B804A:D046| dw Song10_Segment0.
 Song10_Segment0:
 |1B807A:D076| dw Song10_Segment0_Track0
 |1B807C:D078| dw Song10_Segment0_Track1
@@ -84,6 +87,7 @@ Song10_Segment0:
 |1B8086:D082| dw Song10_Segment0_Track6
 |1B8088:D084| dw Song10_Segment0_Track7
 
+; The pointer table entries are |1B804E:D04A| dw Song10_Segment2, |1B8050:D04C| dw Song10_Segment2, and |1B8054:D050| dw Song10_Segment2.
 Song10_Segment2:
 |1B808A:D086| dw Song10_Segment2_Track0
 |1B808C:D088| dw Song10_Segment2_Track1
@@ -94,6 +98,7 @@ Song10_Segment2:
 |1B8096:D092| dw Song10_Segment2_Track6
 |1B8098:D094| dw $0000
 
+; The pointer table entry is |1B8052:D04E| dw Song10_Segment3.
 Song10_Segment3:
 |1B809A:D096| dw Song10_Segment3_Track0
 |1B809C:D098| dw Song10_Segment3_Track1
@@ -104,6 +109,7 @@ Song10_Segment3:
 |1B80A6:D0A2| dw Song10_Segment3_Track6
 |1B80A8:D0A4| dw $0000
 
+; The pointer table entry is |1B8056:D052| dw Song10_Segment4.
 Song10_Segment4:
 |1B80AA:D0A6| dw Song10_Segment4_Track0
 |1B80AC:D0A8| dw Song10_Segment4_Track1
@@ -114,6 +120,7 @@ Song10_Segment4:
 |1B80B6:D0B2| dw Song10_Segment4_Track6
 |1B80B8:D0B4| dw $0000
 
+; The pointer table entry is |1B8058:D054| dw Song10_Segment5.
 Song10_Segment5:
 |1B80BA:D0B6| dw Song10_Segment5_Track0
 |1B80BC:D0B8| dw Song10_Segment5_Track1
@@ -124,6 +131,7 @@ Song10_Segment5:
 |1B80C6:D0C2| dw Song10_Segment5_Track6
 |1B80C8:D0C4| dw Song10_Segment5_Track7
 
+; The pointer table entry is |1B805E:D05A| dw Song10_Segment8.
 Song10_Segment8:
 |1B80CA:D0C6| dw Song10_Segment8_Track0
 |1B80CC:D0C8| dw Song10_Segment8_Track1
@@ -134,6 +142,7 @@ Song10_Segment8:
 |1B80D6:D0D2| dw Song10_Segment8_Track6
 |1B80D8:D0D4| dw $0000
 
+; The pointer table entry is |1B805A:D056| dw Song10_Segment6.
 Song10_Segment6:
 |1B80DA:D0D6| dw Song10_Segment6_Track0
 |1B80DC:D0D8| dw Song10_Segment6_Track1
@@ -144,6 +153,7 @@ Song10_Segment6:
 |1B80E6:D0E2| dw Song10_Segment6_Track6
 |1B80E8:D0E4| dw $0000
 
+; The pointer table entry is |1B805C:D058| dw Song10_Segment7.
 Song10_Segment7:
 |1B80EA:D0E6| dw Song10_Segment7_Track0
 |1B80EC:D0E8| dw Song10_Segment7_Track1
@@ -154,6 +164,7 @@ Song10_Segment7:
 |1B80F6:D0F2| dw Song10_Segment7_Track6
 |1B80F8:D0F4| dw $0000
 
+; The pointer table entry is |1B8060:D05C| dw Song10_Segment9.
 Song10_Segment9:
 |1B80FA:D0F6| dw Song10_Segment9_Track0
 |1B80FC:D0F8| dw Song10_Segment9_Track1
@@ -164,6 +175,7 @@ Song10_Segment9:
 |1B8106:D102| dw Song10_Segment9_Track6
 |1B8108:D104| dw $0000
 
+; The pointer table entry is |1B8062:D05E| dw Song10_SegmentA.
 Song10_SegmentA:
 |1B810A:D106| dw Song10_SegmentA_Track0
 |1B810C:D108| dw Song10_SegmentA_Track1
@@ -2580,6 +2592,7 @@ Song11_PendantDungeon:
 |1B8BF2:DBEE| dw Song11_Segment1
 |1B8BF4:DBF0| dw Song11_Segment2
 
+; The pointer table entry is |1B8BFC:DBF8| dw $00FF, Song11_Loop.
 Song11_Loop:
 |1B8BF6:DBF2| dw Song11_Segment3
 |1B8BF8:DBF4| dw Song11_Segment4
@@ -2587,6 +2600,7 @@ Song11_Loop:
 |1B8BFC:DBF8| dw $00FF, Song11_Loop ; Loop point
 |1B8C00:DBFC| dw $0000
 
+; The pointer table entry is |1B8BF0:DBEC| dw Song11_Segment0.
 Song11_Segment0:
 |1B8C02:DBFE| dw Song11_Segment0_Track0
 |1B8C04:DC00| dw Song11_Segment0_Track1
@@ -2597,6 +2611,7 @@ Song11_Segment0:
 |1B8C0E:DC0A| dw $0000
 |1B8C10:DC0C| dw $0000
 
+; The pointer table entry is |1B8BF2:DBEE| dw Song11_Segment1.
 Song11_Segment1:
 |1B8C12:DC0E| dw Song11_Segment1_Track0
 |1B8C14:DC10| dw Song11_Segment1_Track1
@@ -2607,6 +2622,7 @@ Song11_Segment1:
 |1B8C1E:DC1A| dw $0000
 |1B8C20:DC1C| dw $0000
 
+; The pointer table entry is |1B8BF4:DBF0| dw Song11_Segment2.
 Song11_Segment2:
 |1B8C22:DC1E| dw Song11_Segment2_Track0
 |1B8C24:DC20| dw Song11_Segment2_Track1
@@ -2617,6 +2633,7 @@ Song11_Segment2:
 |1B8C2E:DC2A| dw $0000
 |1B8C30:DC2C| dw $0000
 
+; The pointer table entry is |1B8BF6:DBF2| dw Song11_Segment3.
 Song11_Segment3:
 |1B8C32:DC2E| dw Song11_Segment3_Track0
 |1B8C34:DC30| dw Song11_Segment3_Track1
@@ -2627,6 +2644,7 @@ Song11_Segment3:
 |1B8C3E:DC3A| dw $0000
 |1B8C40:DC3C| dw $0000
 
+; The pointer table entry is |1B8BF8:DBF4| dw Song11_Segment4.
 Song11_Segment4:
 |1B8C42:DC3E| dw Song11_Segment4_Track0
 |1B8C44:DC40| dw Song11_Segment4_Track1
@@ -2637,6 +2655,7 @@ Song11_Segment4:
 |1B8C4E:DC4A| dw $0000
 |1B8C50:DC4C| dw $0000
 
+; The pointer table entry is |1B8BFA:DBF6| dw Song11_Segment5.
 Song11_Segment5:
 |1B8C52:DC4E| dw Song11_Segment5_Track0
 |1B8C54:DC50| dw Song11_Segment5_Track1
@@ -3833,12 +3852,14 @@ Song11_Sub_E12D:
 Song12_Cave:
 |1B913E:E13A| dw Song12_Segment0
 
+; The pointer table entry is |1B9144:E140| dw $00FF, Song12_Loop.
 Song12_Loop:
 |1B9140:E13C| dw Song12_Segment1
 |1B9142:E13E| dw Song12_Segment2
 |1B9144:E140| dw $00FF, Song12_Loop ; Loop point
 |1B9148:E144| dw $0000
 
+; The pointer table entry is |1B9140:E13C| dw Song12_Segment1.
 Song12_Segment1:
 |1B914A:E146| dw Song12_Segment1_Track0
 |1B914C:E148| dw Song12_Segment1_Track1
@@ -3849,6 +3870,7 @@ Song12_Segment1:
 |1B9156:E152| dw Song12_Segment1_Track6
 |1B9158:E154| dw $0000
 
+; The pointer table entry is |1B913E:E13A| dw Song12_Segment0.
 Song12_Segment0:
 |1B915A:E156| dw Song12_Segment0_Track0
 |1B915C:E158| dw Song12_Segment0_Track1
@@ -3859,6 +3881,7 @@ Song12_Segment0:
 |1B9166:E162| dw $0000
 |1B9168:E164| dw $0000
 
+; The pointer table entry is |1B9142:E13E| dw Song12_Segment2.
 Song12_Segment2:
 |1B916A:E166| dw Song12_Segment2_Track0
 |1B916C:E168| dw Song12_Segment2_Track1
@@ -4438,6 +4461,7 @@ Song13_Fanfare:
 |1B9435:E431| dw Song13_Segment0
 |1B9437:E433| dw $0000 ; Song end
 
+; The pointer table entry is |1B9435:E431| dw Song13_Segment0.
 Song13_Segment0:
 |1B9439:E435| dw Song13_Segment0_Track0
 |1B943B:E437| dw Song13_Segment0_Track1
@@ -4981,12 +5005,14 @@ Song14_Sanctuary:
 |1B96FF:E6FB| dw Song14_Segment1
 |1B9701:E6FD| dw Song14_Segment2
 
+; The pointer table entry is |1B9707:E703| dw $00FF, Song14_Loop.
 Song14_Loop:
 |1B9703:E6FF| dw Song14_Segment3
 |1B9705:E701| dw Song14_Segment4
 |1B9707:E703| dw $00FF, Song14_Loop ; Loop point
 |1B970B:E707| dw $0000
 
+; The pointer table entry is |1B9703:E6FF| dw Song14_Segment3.
 Song14_Segment3:
 |1B970D:E709| dw Song14_Segment3_Track0
 |1B970F:E70B| dw Song14_Segment3_Track1
@@ -4997,6 +5023,7 @@ Song14_Segment3:
 |1B9719:E715| dw $0000
 |1B971B:E717| dw $0000
 
+; The pointer table entry is |1B96FF:E6FB| dw Song14_Segment1.
 Song14_Segment1:
 |1B971D:E719| dw Song14_Segment1_Track0
 |1B971F:E71B| dw Song14_Segment1_Track1
@@ -5007,6 +5034,7 @@ Song14_Segment1:
 |1B9729:E725| dw $0000
 |1B972B:E727| dw $0000
 
+; The pointer table entry is |1B9705:E701| dw Song14_Segment4.
 Song14_Segment4:
 |1B972D:E729| dw Song14_Segment4_Track0
 |1B972F:E72B| dw Song14_Segment4_Track1
@@ -5017,6 +5045,7 @@ Song14_Segment4:
 |1B9739:E735| dw $0000
 |1B973B:E737| dw $0000
 
+; The pointer table entry is |1B9701:E6FD| dw Song14_Segment2.
 Song14_Segment2:
 |1B973D:E739| dw Song14_Segment2_Track0
 |1B973F:E73B| dw Song14_Segment2_Track1
@@ -5027,6 +5056,7 @@ Song14_Segment2:
 |1B9749:E745| dw $0000
 |1B974B:E747| dw $0000
 
+; The pointer table entry is |1B96FD:E6F9| dw Song14_Segment0.
 Song14_Segment0:
 |1B974D:E749| dw Song14_Segment0_Track0
 |1B974F:E74B| dw $0000
@@ -5497,12 +5527,14 @@ Song14_Sub_E913:
 Song15_Boss:
 |1B9922:E91E| dw Song15_Segment0
 
+; The pointer table entry is |1B9928:E924| dw $00FF, Song15_Loop.
 Song15_Loop:
 |1B9924:E920| dw Song15_Segment1
 |1B9926:E922| dw Song15_Segment2
 |1B9928:E924| dw $00FF, Song15_Loop ; Loop point
 |1B992C:E928| dw $0000
 
+; The pointer table entry is |1B9924:E920| dw Song15_Segment1.
 Song15_Segment1:
 |1B992E:E92A| dw Song15_Segment1_Track0
 |1B9930:E92C| dw Song15_Segment1_Track1
@@ -5513,6 +5545,7 @@ Song15_Segment1:
 |1B993A:E936| dw $0000
 |1B993C:E938| dw $0000
 
+; The pointer table entry is |1B9922:E91E| dw Song15_Segment0.
 Song15_Segment0:
 |1B993E:E93A| dw Song15_Segment0_Track0
 |1B9940:E93C| dw Song15_Segment0_Track1
@@ -5533,6 +5566,7 @@ Song15_Unused0:
 |1B995A:E956| dw $0000
 |1B995C:E958| dw $0000
 
+; The pointer table entry is |1B9926:E922| dw Song15_Segment2.
 Song15_Segment2:
 |1B995E:E95A| dw Song15_Segment2_Track0
 |1B9960:E95C| dw Song15_Segment2_Track1
@@ -6195,6 +6229,7 @@ Song15_Sub_EBF7:
 Song16_CrystalDungeon:
 |1B9C0F:EC0B| dw Song16_Segment0
 
+; The pointer table entry is |1B9C1B:EC17| dw $00FF, Song16_Loop.
 Song16_Loop:
 |1B9C11:EC0D| dw Song16_Segment1
 |1B9C13:EC0F| dw Song16_Segment2
@@ -6204,6 +6239,7 @@ Song16_Loop:
 |1B9C1B:EC17| dw $00FF, Song16_Loop ; Loop point
 |1B9C1F:EC1B| dw $0000
 
+; The pointer table entry is |1B9C11:EC0D| dw Song16_Segment1.
 Song16_Segment1:
 |1B9C21:EC1D| dw Song16_Segment1_Track0
 |1B9C23:EC1F| dw Song16_Segment1_Track1
@@ -6214,6 +6250,7 @@ Song16_Segment1:
 |1B9C2D:EC29| dw $0000
 |1B9C2F:EC2B| dw $0000
 
+; The pointer table entry is |1B9C0F:EC0B| dw Song16_Segment0.
 Song16_Segment0:
 |1B9C31:EC2D| dw Song16_Segment0_Track0
 |1B9C33:EC2F| dw Song16_Segment0_Track1
@@ -6224,6 +6261,7 @@ Song16_Segment0:
 |1B9C3D:EC39| dw $0000
 |1B9C3F:EC3B| dw $0000
 
+; The pointer table entry is |1B9C13:EC0F| dw Song16_Segment2.
 Song16_Segment2:
 |1B9C41:EC3D| dw Song16_Segment2_Track0
 |1B9C43:EC3F| dw Song16_Segment2_Track1
@@ -6234,6 +6272,7 @@ Song16_Segment2:
 |1B9C4D:EC49| dw $0000
 |1B9C4F:EC4B| dw $0000
 
+; The pointer table entry is |1B9C15:EC11| dw Song16_Segment3.
 Song16_Segment3:
 |1B9C51:EC4D| dw Song16_Segment3_Track0
 |1B9C53:EC4F| dw Song16_Segment3_Track1
@@ -6244,6 +6283,7 @@ Song16_Segment3:
 |1B9C5D:EC59| dw $0000
 |1B9C5F:EC5B| dw $0000
 
+; The pointer table entry is |1B9C17:EC13| dw Song16_Segment4.
 Song16_Segment4:
 |1B9C61:EC5D| dw Song16_Segment4_Track0
 |1B9C63:EC5F| dw Song16_Segment4_Track1
@@ -6254,6 +6294,7 @@ Song16_Segment4:
 |1B9C6D:EC69| dw $0000
 |1B9C6F:EC6B| dw $0000
 
+; The pointer table entry is |1B9C19:EC15| dw Song16_Segment5.
 Song16_Segment5:
 |1B9C71:EC6D| dw Song16_Segment5_Track0
 |1B9C73:EC6F| dw Song16_Segment5_Track1
@@ -7470,6 +7511,7 @@ Song17_Shop:
 |1BA1D9:F1D5| dw $00FF, Song17_Shop ; Loop point
 |1BA1DD:F1D9| dw $0000
 
+; The pointer table entry is |1BA1D7:F1D3| dw Song17_Segment1.
 Song17_Segment1:
 |1BA1DF:F1DB| dw Song17_Segment1_Track0
 |1BA1E1:F1DD| dw Song17_Segment1_Track1
@@ -7480,6 +7522,7 @@ Song17_Segment1:
 |1BA1EB:F1E7| dw $0000
 |1BA1ED:F1E9| dw $0000
 
+; The pointer table entry is |1BA1D5:F1D1| dw Song17_Segment0.
 Song17_Segment0:
 |1BA1EF:F1EB| dw Song17_Segment0_Track0
 |1BA1F1:F1ED| dw $0000
@@ -7750,6 +7793,7 @@ Song17_Sub_F2F1:
 Song19_ZeldaRescue:
 |1BA308:F304| dw Song19_Segment0
 
+; The pointer table entry is |1BA310:F30C| dw $00FF, Song19_Loop.
 Song19_Loop:
 |1BA30A:F306| dw Song19_Segment1
 |1BA30C:F308| dw Song19_Segment2
@@ -7757,6 +7801,7 @@ Song19_Loop:
 |1BA310:F30C| dw $00FF, Song19_Loop ; Loop point
 |1BA314:F310| dw $0000
 
+; The pointer table entry is |1BA30A:F306| dw Song19_Segment1.
 Song19_Segment1:
 |1BA316:F312| dw Song19_Segment1_Track0
 |1BA318:F314| dw Song19_Segment1_Track1
@@ -7767,6 +7812,7 @@ Song19_Segment1:
 |1BA322:F31E| dw $0000
 |1BA324:F320| dw $0000
 
+; The pointer table entry is |1BA30C:F308| dw Song19_Segment2.
 Song19_Segment2:
 |1BA326:F322| dw Song19_Segment2_Track0
 |1BA328:F324| dw Song19_Segment2_Track1
@@ -7777,6 +7823,7 @@ Song19_Segment2:
 |1BA332:F32E| dw $0000
 |1BA334:F330| dw $0000
 
+; The pointer table entry is |1BA30E:F30A| dw Song19_Segment3.
 Song19_Segment3:
 |1BA336:F332| dw Song19_Segment3_Track0
 |1BA338:F334| dw Song19_Segment3_Track1
@@ -7787,6 +7834,7 @@ Song19_Segment3:
 |1BA342:F33E| dw $0000
 |1BA344:F340| dw $0000
 
+; The pointer table entry is |1BA308:F304| dw Song19_Segment0.
 Song19_Segment0:
 |1BA346:F342| dw Song19_Segment0_Track0
 |1BA348:F344| dw Song19_Segment0_Track1
@@ -7897,6 +7945,7 @@ Song19_Segment2_Track1:
 |1BA3D0:F3CC| db $95 ; play note A2
 |1BA3D1:F3CD| db $9A ; play note D3
 
+; The pointer table entry is |1BA32A:F326| dw Song19_Segment2_Track2.
 Song19_Segment2_Track2:
 |1BA3D2:F3CE| db $E0, $15 ; set instrument - choir
 |1BA3D4:F3D0| db $ED, $82 ; set channel volume
@@ -8315,12 +8364,14 @@ Song19_Sub_F562:
 Song1A_CrystalMaiden:
 |1BA584:F580| dw Song1A_Segment0
 
+; The pointer table entry is |1BA58A:F586| dw $00FF, Song1A_Loop.
 Song1A_Loop:
 |1BA586:F582| dw Song1A_Segment1
 |1BA588:F584| dw Song1A_Segment2
 |1BA58A:F586| dw $00FF, Song1A_Loop ; Loop point
 |1BA58E:F58A| dw $0000
 
+; The pointer table entry is |1BA586:F582| dw Song1A_Segment1.
 Song1A_Segment1:
 |1BA590:F58C| dw Song1A_Segment1_Track0
 |1BA592:F58E| dw Song1A_Segment1_Track1
@@ -8331,6 +8382,7 @@ Song1A_Segment1:
 |1BA59C:F598| dw Song1A_Segment1_Track6
 |1BA59E:F59A| dw Song1A_Segment1_Track7
 
+; The pointer table entry is |1BA584:F580| dw Song1A_Segment0.
 Song1A_Segment0:
 |1BA5A0:F59C| dw Song1A_Segment0_Track0
 |1BA5A2:F59E| dw Song1A_Segment0_Track1
@@ -8341,6 +8393,7 @@ Song1A_Segment0:
 |1BA5AC:F5A8| dw Song1A_Segment0_Track6
 |1BA5AE:F5AA| dw Song1A_Segment0_Track7
 
+; The pointer table entry is |1BA588:F584| dw Song1A_Segment2.
 Song1A_Segment2:
 |1BA5B0:F5AC| dw Song1A_Segment2_Track0
 |1BA5B2:F5AE| dw Song1A_Segment2_Track1
@@ -9089,12 +9142,14 @@ Song1A_Sub_F905:
 Song1B_BigFairy:
 |1BA90D:F909| dw Song1B_Segment0
 
+; The pointer table entry is |1BA913:F90F| dw $00FF, Song1B_Loop.
 Song1B_Loop:
 |1BA90F:F90B| dw Song1B_Segment1
 |1BA911:F90D| dw Song1B_Segment2
 |1BA913:F90F| dw $00FF, Song1B_Loop ; Loop point
 |1BA917:F913| dw $0000
 
+; The pointer table entry is |1BA90F:F90B| dw Song1B_Segment1.
 Song1B_Segment1:
 |1BA919:F915| dw Song1B_Segment1_Track0
 |1BA91B:F917| dw Song1B_Segment1_Track1
@@ -9105,6 +9160,7 @@ Song1B_Segment1:
 |1BA925:F921| dw Song1B_Segment1_Track6
 |1BA927:F923| dw $0000
 
+; The pointer table entry is |1BA90D:F909| dw Song1B_Segment0.
 Song1B_Segment0:
 |1BA929:F925| dw Song1B_Segment0_Track0
 |1BA92B:F927| dw Song1B_Segment0_Track1
@@ -9115,6 +9171,7 @@ Song1B_Segment0:
 |1BA935:F931| dw $0000
 |1BA937:F933| dw $0000
 
+; The pointer table entry is |1BA911:F90D| dw Song1B_Segment2.
 Song1B_Segment2:
 |1BA939:F935| dw Song1B_Segment2_Track0
 |1BA93B:F937| dw Song1B_Segment2_Track1
@@ -9681,6 +9738,7 @@ Song1B_Segment2_Track6:
 Song1C_Suspense:
 |1BAB6E:FB6A| dw Song1C_Segment0
 
+; The pointer table entry is |1BAB76:FB72| dw $00FF, Song1C_Loop.
 Song1C_Loop:
 |1BAB70:FB6C| dw Song1C_Segment1
 |1BAB72:FB6E| dw Song1C_Segment1
@@ -9688,6 +9746,7 @@ Song1C_Loop:
 |1BAB76:FB72| dw $00FF, Song1C_Loop ; Loop point
 |1BAB7A:FB76| dw $0000
 
+; The pointer table entries are |1BAB70:FB6C| dw Song1C_Segment1, |1BAB72:FB6E| dw Song1C_Segment1, |1BB122:2F5B| dw Song1C_Segment1, and |1BB124:2F5D| dw Song1C_Segment1.
 Song1C_Segment1:
 |1BAB7C:FB78| dw Song1C_Segment1_Track0
 |1BAB7E:FB7A| dw Song1C_Segment1_Track1
@@ -9698,6 +9757,7 @@ Song1C_Segment1:
 |1BAB88:FB84| dw $0000
 |1BAB8A:FB86| dw $0000
 
+; The pointer table entries are |1BAB74:FB70| dw Song1C_Segment2 and |1BB126:2F5F| dw Song1C_Segment2.
 Song1C_Segment2:
 |1BAB8C:FB88| dw Song1C_Segment2_Track0
 |1BAB8E:FB8A| dw Song1C_Segment2_Track1
@@ -9708,6 +9768,7 @@ Song1C_Segment2:
 |1BAB98:FB94| dw $0000
 |1BAB9A:FB96| dw $0000
 
+; The pointer table entry is |1BAB6E:FB6A| dw Song1C_Segment0.
 Song1C_Segment0:
 |1BAB9C:FB98| dw Song1C_Segment0_Track0
 |1BAB9E:FB9A| dw $0000
@@ -9983,6 +10044,7 @@ Song1D_AgahnimEscapes:
 |1BACC7:2B00| dw Song1D_Segment0
 |1BACC9:2B02| dw $0000 ; Song end
 
+; The pointer table entry is |1BACC7:2B00| dw Song1D_Segment0.
 Song1D_Segment0:
 |1BACCB:2B04| dw Song1D_Segment0_Track0
 |1BACCD:2B06| dw Song1D_Segment0_Track1
@@ -10148,6 +10210,7 @@ Song1D_Segment0_Track4:
 Song1F_KingOfThieves:
 |1BAD7A:2BB3| dw Song1F_Segment0
 
+; The pointer table entry is |1BAD84:2BBD| dw $00FF, Song1F_Loop.
 Song1F_Loop:
 |1BAD7C:2BB5| dw Song1F_Segment1
 |1BAD7E:2BB7| dw Song1F_Segment2
@@ -10156,6 +10219,7 @@ Song1F_Loop:
 |1BAD84:2BBD| dw $00FF, Song1F_Loop ; Loop point
 |1BAD88:2BC1| dw $0000
 
+; The pointer table entry is |1BAD7C:2BB5| dw Song1F_Segment1.
 Song1F_Segment1:
 |1BAD8A:2BC3| dw Song1F_Segment1_Track0
 |1BAD8C:2BC5| dw $0000
@@ -10166,6 +10230,7 @@ Song1F_Segment1:
 |1BAD96:2BCF| dw Song1F_Segment1_Track6
 |1BAD98:2BD1| dw $0000
 
+; The pointer table entry is |1BAD7A:2BB3| dw Song1F_Segment0.
 Song1F_Segment0:
 |1BAD9A:2BD3| dw Song1F_Segment0_Track0
 |1BAD9C:2BD5| dw $0000
@@ -10176,6 +10241,7 @@ Song1F_Segment0:
 |1BADA6:2BDF| dw Song1F_Segment0_Track6
 |1BADA8:2BE1| dw $0000
 
+; The pointer table entry is |1BAD7E:2BB7| dw Song1F_Segment2.
 Song1F_Segment2:
 |1BADAA:2BE3| dw Song1F_Segment2_Track0
 |1BADAC:2BE5| dw Song1F_Segment2_Track1
@@ -10186,6 +10252,7 @@ Song1F_Segment2:
 |1BADB6:2BEF| dw Song1F_Segment2_Track6
 |1BADB8:2BF1| dw $0000
 
+; The pointer table entry is |1BAD82:2BBB| dw Song1F_Segment4.
 Song1F_Segment4:
 |1BADBA:2BF3| dw Song1F_Segment4_Track0
 |1BADBC:2BF5| dw Song1F_Segment4_Track1
@@ -10196,6 +10263,7 @@ Song1F_Segment4:
 |1BADC6:2BFF| dw $0000
 |1BADC8:2C01| dw $0000
 
+; The pointer table entry is |1BAD80:2BB9| dw Song1F_Segment3.
 Song1F_Segment3:
 |1BADCA:2C03| dw Song1F_Segment3_Track0
 |1BADCC:2C05| dw Song1F_Segment3_Track1
@@ -11086,6 +11154,7 @@ Song1F_Sub_2F2C:
 Song1E_MeetingGanon:
 |1BB120:2F59| dw Song1E_Segment0
 
+; The pointer table entry is |1BB128:2F61| dw $00FF, Song1E_Loop.
 Song1E_Loop:
 |1BB122:2F5B| dw Song1C_Segment1
 |1BB124:2F5D| dw Song1C_Segment1
@@ -11093,6 +11162,7 @@ Song1E_Loop:
 |1BB128:2F61| dw $00FF, Song1E_Loop ; Loop point
 |1BB12C:2F65| dw $0000
 
+; The pointer table entry is |1BB120:2F59| dw Song1E_Segment0.
 Song1E_Segment0:
 |1BB12E:2F67| dw Song1E_Segment0_Track0
 |1BB130:2F69| dw Song1E_Segment0_Track1

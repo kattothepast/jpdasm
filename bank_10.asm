@@ -6,12 +6,15 @@ org $108000
 LinkGraphics:
 |108000| incbin "bin/gfx/link.4bpp"
 
+; The load table entries are |00D033| db ^GFX_73, |00D112| db >GFX_73, and |00D1F1| db <GFX_73.
 GFX_73:
 |10F000| incbin "bin/gfx/GFX73.3bpp"
 
+; The load table entries are |00D034| db ^GFX_74, |00D113| db >GFX_74, and |00D1F2| db <GFX_74.
 GFX_74:
 |10F600| incbin "bin/gfx/GFX74.3bpp"
 
+; The load table entries are |00D035| db ^GFX_75, |00D114| db >GFX_75, and |00D1F3| db <GFX_75.
 GFX_75:
 |10FC00| incbin "bin/gfx/GFX75.3bpp"
 

@@ -4,30 +4,39 @@ org $118200
 
 ;===================================================================================================
 
+; The load table entries are |00D036| db ^GFX_76, |00D115| db >GFX_76, and |00D1F4| db <GFX_76.
 GFX_76:
 |118200| incbin "bin/gfx/GFX76.3bpp"
 
+; The load table entries are |00D037| db ^GFX_77, |00D116| db >GFX_77, and |00D1F5| db <GFX_77.
 GFX_77:
 |118800| incbin "bin/gfx/GFX77.3bpp"
 
+; The load table entries are |00D038| db ^GFX_78, |00D117| db >GFX_78, and |00D1F6| db <GFX_78.
 GFX_78:
 |118E00| incbin "bin/gfx/GFX78.3bpp"
 
+; The load table entries are |00D039| db ^GFX_79, |00D118| db >GFX_79, and |00D1F7| db <GFX_79.
 GFX_79:
 |119400| incbin "bin/gfx/GFX79.3bpp"
 
+; The load table entries are |00D03A| db ^GFX_7A, |00D119| db >GFX_7A, and |00D1F8| db <GFX_7A.
 GFX_7A:
 |119A00| incbin "bin/gfx/GFX7A.3bpp"
 
+; The load table entries are |00D03B| db ^GFX_7B, |00D11A| db >GFX_7B, and |00D1F9| db <GFX_7B.
 GFX_7B:
 |11A000| incbin "bin/gfx/GFX7B.3bpp"
 
+; The load table entries are |00D03C| db ^GFX_7C, |00D11B| db >GFX_7C, and |00D1FA| db <GFX_7C.
 GFX_7C:
 |11A600| incbin "bin/gfx/GFX7C.3bpp"
 
+; The load table entries are |00D03D| db ^GFX_7D, |00D11C| db >GFX_7D, and |00D1FB| db <GFX_7D.
 GFX_7D:
 |11AC00| incbin "bin/gfx/GFX7D.3bpp"
 
+; The load table entries are |00D03E| db ^GFX_7E, |00D11D| db >GFX_7E, and |00D1FC| db <GFX_7E.
 GFX_7E:
 |11B200| incbin "bin/gfx/GFX7E.3bpp"
 
