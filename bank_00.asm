@@ -8509,6 +8509,7 @@ DoorGFXDataOffset_East:
 
 ;===================================================================================================
 
+; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
 DoorAnimGFXDataOffset_North:
 |00CF24| dw RoomDrawObjectData.obj306A ; Lower layer shutter
 |00CF26| dw RoomDrawObjectData.obj306A ; Key doors

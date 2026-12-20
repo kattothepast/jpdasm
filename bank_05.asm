@@ -3723,6 +3723,7 @@ BeamosLaserHit:
 SparkFlip:
 |059333| db $00, $40, $80, $C0
 
+; Stored in $0DE0. Sprite $5C uses the first four bytes; any other spark ID adds 4 to the index first.
 SparkDirection:
 |059337| db $01, $03, $02, $00
 |05933B| db $07, $05, $06, $04 ; MoN freaked out about these for some reason
@@ -8125,6 +8126,7 @@ TinySineTable:
 |05AAEC| db   0,  -8, -11, -14
 |05AAF0| db -16, -14, -11,  -8
 
+; Indexed by $0D90 low nibble. The loaded byte is stored in $0D40.
 TinyCosineTable:
 |05AAF4| db -16, -14, -11,  -8
 |05AAF8| db   0,   8,  11,  14
@@ -9782,6 +9784,7 @@ SpriteModule_Active_bank05:
 #GuardDirection:
 |05B5CB| db $03, $02, $00, $01
 
+; Indexed by $0DE0. The loaded byte is stored in $0DC0 when $0E00 is nonzero.
 #GuardAnimationStep:
 |05B5CF| db $08, $00, $0C, $05
 
@@ -11085,6 +11088,7 @@ UNREACHABLE_05BC89:
 GreenKnifeGuardSpeedX:
 |05BC8A| db  12, -12,   0,   0,  18, -18,   0,   0
 
+; Loaded with the same Y as GreenKnifeGuardSpeedX. The byte is stored in $0D40.
 GreenKnifeGuardSpeedY:
 |05BC92| db   0,   0,  12, -12,   0,   0,  18, -18
 
@@ -12368,6 +12372,7 @@ Guard_Idle:
 GuardSpeeds_X:
 |05C331| db   8,  -8,   0,   0
 
+; Indexed by $0DE0. The loaded byte is stored in $0D40.
 GuardSpeeds_Y:
 |05C335| db   0,   0,   8,  -8
 
@@ -12384,12 +12389,15 @@ GuardBodySteps:
 ProbeAndSparkCheckDirXSpeed:
 |05C359| db   1,   1,  -1,  -1,  -1,  -1,   1,   1
 
+; Indexed by $0DE0. The loaded byte is stored in $0D40.
 ProbeAndSparkCheckDirYSpeed:
 |05C361| db  -1,   1,   1,  -1,  -1,   1,   1,  -1
 
+; Indexed by $0DE0. The loaded byte is shifted left once and stored in $0D50.
 ProbeAndSparkXSpeed:
 |05C369| db   8,   0,  -8,   0,  -8,   0,   8,   0
 
+; Indexed by $0DE0. The loaded byte is shifted left once and stored in $0D40.
 ProbeAndSparkYSpeed:
 |05C371| db   0,   8,   0,  -8,   0,   8,   0,  -8
 

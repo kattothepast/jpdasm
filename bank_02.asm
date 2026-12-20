@@ -7028,6 +7028,7 @@ endpool
 OWOverlayHShift:
 |02A364| db  1,  0,  1,  0
 
+; Added to $E7. The caller indexes this table with the same X used for OWOverlayHShift.
 OWOverlayVShift:
 |02A368| db  0, 17,  0, 17
 
@@ -20668,6 +20669,7 @@ UNREACHABLE_02F5E3:
 Map16ReadOffset_Horizontal:
 |02F5E7| dw $03D0
 
+; Subtracted from $84. The index is $0416 bit $0004 shifted right once, and the difference is stored in Y.
 Map16ReadOffset_Vertical:
 |02F5E9| dw $0410, $F410
 
@@ -20675,6 +20677,7 @@ Map16ReadOffset_Vertical:
 Map16BufferOffsetLow:
 |02F5ED| dw $0000
 
+; One caller loads this word and CreateMap16Stripes_Horizontal stores it in $02.
 Map16BufferOffsetHigh:
 |02F5EF| dw $0020
 

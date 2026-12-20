@@ -13167,6 +13167,7 @@ ExplodingWallExplosionMovement:
 |01C66C| dw $0000
 |01C66E| dw $0002
 
+; Added to the tilemap word at $19A0,Y. The sum replaces Y.
 ExplodingWallTilemapOffset:
 |01C670| dw $0000
 |01C672| dw $000A
