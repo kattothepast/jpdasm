@@ -22911,6 +22911,7 @@ Sprite_37_Waterfall:
 
 ;===================================================================================================
 
+; The pointer table entry is |1AF5B4| dw Waterfall.
 Waterfall:
 |1AF5B8| JSR CheckIfActive_bank1A
 |1AF5BB| JSL CheckDamageToLink_same_layer_long
@@ -22955,6 +22956,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1AF5B6| dw BatCrash.
 BatCrash:
 |1AF5D9| JSR SpriteDraw_BatCrash
 |1AF5DC| JSR CheckIfActive_bank1A
@@ -23018,6 +23020,7 @@ BatCrash:
 ;===================================================================================================
 ; The part of the cutscene where the bat approaches the pyramid.
 ;===================================================================================================
+; The pointer table entry is |1AF635| dw BatCrash_Approach.
 BatCrash_Approach:
 |1AF63D| LDA.w $0D90,X
 |1AF640| ASL A
@@ -23078,6 +23081,7 @@ BatCrash_Approach:
 ;===================================================================================================
 ; Fly the bat off screen to prepare for a divebomb
 ;===================================================================================================
+; The pointer table entry is |1AF637| dw BatCrash_Ascend.
 BatCrash_Ascend:
 |1AF684| LDA.w $0E00,X
 |1AF687| BNE .ascending
@@ -23130,6 +23134,7 @@ BatCrash_Ascend:
 ;===================================================================================================
 ; Portion of the cutscene where the bat crashes downwards.
 ;===================================================================================================
+; The pointer table entry is |1AF639| dw BatCrash_DiveBomb.
 BatCrash_DiveBomb:
 |1AF6C8| LDA.w $0E00,X
 |1AF6CB| BNE .descending
@@ -23160,6 +23165,7 @@ BatCrash_DiveBomb:
 ;===================================================================================================
 ; Just adds a delay before the duck swoops in.
 ;===================================================================================================
+; The pointer table entry is |1AF63B| dw BatCrash_StallTheInevitable.
 BatCrash_StallTheInevitable:
 |1AF6E9| LDA.w $0E00,X
 |1AF6EC| BNE .stayin_alive
