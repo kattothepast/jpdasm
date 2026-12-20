@@ -4659,6 +4659,7 @@ Module1A_Credits:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EC250| dw Epilogue_LoadNextScene_Overworld, |0EC258| dw Epilogue_LoadNextScene_Overworld, |0EC25C| dw Epilogue_LoadNextScene_Overworld, |0EC260| dw Epilogue_LoadNextScene_Overworld, |0EC264| dw Epilogue_LoadNextScene_Overworld, |0EC268| dw Epilogue_LoadNextScene_Overworld, |0EC26C| dw Epilogue_LoadNextScene_Overworld, |0EC270| dw Epilogue_LoadNextScene_Overworld, |0EC274| dw Epilogue_LoadNextScene_Overworld, |0EC280| dw Epilogue_LoadNextScene_Overworld, |0EC284| dw Epilogue_LoadNextScene_Overworld, |0EC288| dw Epilogue_LoadNextScene_Overworld, and |0EC28C| dw Epilogue_LoadNextScene_Overworld.
 Epilogue_LoadNextScene_Overworld:
 |0EC2B9| JSL Epilogue_LoadOverworldScene
 
@@ -4668,6 +4669,7 @@ Epilogue_LoadNextScene_Overworld:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EC254| dw Epilogue_LoadNextScene_Underworld, |0EC278| dw Epilogue_LoadNextScene_Underworld, and |0EC27C| dw Epilogue_LoadNextScene_Underworld.
 Epilogue_LoadNextScene_Underworld:
 |0EC2C1| JSL Epilogue_LoadUnderworldScene
 
@@ -4812,6 +4814,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0EC252| dw Epilogue_ScrollScene_Overworld, |0EC25A| dw Epilogue_ScrollScene_Overworld, |0EC25E| dw Epilogue_ScrollScene_Overworld, |0EC262| dw Epilogue_ScrollScene_Overworld, |0EC266| dw Epilogue_ScrollScene_Overworld, |0EC26A| dw Epilogue_ScrollScene_Overworld, |0EC26E| dw Epilogue_ScrollScene_Overworld, |0EC272| dw Epilogue_ScrollScene_Overworld, |0EC276| dw Epilogue_ScrollScene_Overworld, |0EC282| dw Epilogue_ScrollScene_Overworld, |0EC286| dw Epilogue_ScrollScene_Overworld, |0EC28A| dw Epilogue_ScrollScene_Overworld, and |0EC28E| dw Epilogue_ScrollScene_Overworld.
 Epilogue_ScrollScene_Overworld:
 |0EC388| PHB
 |0EC389| PHK
@@ -4897,6 +4900,7 @@ Epilogue_SpriteDraw_vectors:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EC256| dw Epilogue_ScrollScene_Underworld, |0EC27A| dw Epilogue_ScrollScene_Underworld, and |0EC27E| dw Epilogue_ScrollScene_Underworld.
 Epilogue_ScrollScene_Underworld:
 |0EC3F5| PHB
 |0EC3F6| PHK
@@ -5374,6 +5378,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2D5| dw Epilogue_LoadSprites_Zora.
 Epilogue_LoadSprites_Zora:
 |0EC64A| LDA.b #$FF
 |0EC64C| STA.w $0DF0
@@ -5384,6 +5389,7 @@ Epilogue_LoadSprites_Zora:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2CD| dw Epilogue_LoadSprites_Kakariko1.
 Epilogue_LoadSprites_Kakariko1:
 |0EC657| LDA.w EpilogueSpriteSpeeds.neg16
 
@@ -5393,6 +5399,7 @@ Epilogue_LoadSprites_Kakariko1:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2CF| dw Epilogue_LoadSprites_Desert.
 Epilogue_LoadSprites_Desert:
 |0EC65F| LDA.b #$16
 |0EC661| STA.w $0D95
@@ -5437,6 +5444,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC2DB| dw Epilogue_LoadSprites_Grove.
 Epilogue_LoadSprites_Grove:
 |0EC68B| LDY.b #$04
 
@@ -5486,6 +5494,7 @@ ProceedTo_Epilogue_LoadSprites_GenericOW:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2E5| dw Epilogue_LoadSprites_LostWoods.
 Epilogue_LoadSprites_LostWoods:
 |0EC6C2| LDA.w EpilogueSpriteSpeeds.neg16
 |0EC6C5| STA.w $0D45
@@ -5516,6 +5525,7 @@ Epilogue_LoadSprites_LostWoods:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2E7| dw Epilogue_LoadSprites_Pedestal.
 Epilogue_LoadSprites_Pedestal:
 |0EC6E4| LDA.b #$02
 |0EC6E6| STA.w $0DB4
@@ -5533,6 +5543,7 @@ Epilogue_LoadSprites_Pedestal:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2D7| dw Epilogue_LoadSprites_Witch.
 Epilogue_LoadSprites_Witch:
 |0EC6FA| LDA.b #$FF
 |0EC6FC| STA.w $0DF1
@@ -5542,6 +5553,7 @@ Epilogue_LoadSprites_Witch:
 ;===================================================================================================
 
 ; Cuccos (SPRITE 0B), sweeping lady (SPRITE 2A), and bee (SPRITE 79)
+; The pointer table entry is |0EC2E1| dw Epilogue_LoadSprites_Kakariko2.
 Epilogue_LoadSprites_Kakariko2:
 |0EC701| LDY.b #$01
 
@@ -5577,6 +5589,7 @@ Epilogue_LoadSprites_Kakariko2:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EC2C9| dw Epilogue_LoadSprites_GenericOW, |0EC2D1| dw Epilogue_LoadSprites_GenericOW, |0EC2D3| dw Epilogue_LoadSprites_GenericOW, |0EC2D9| dw Epilogue_LoadSprites_GenericOW, and |0EC2E3| dw Epilogue_LoadSprites_GenericOW.
 Epilogue_LoadSprites_GenericOW:
 |0EC72E| LDA.w Epilogue_SpriteData.position_x_pointers+0,X
 |0EC731| STA.b $04
@@ -5650,6 +5663,7 @@ Epilogue_LoadSprites_GenericOW:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2DD| dw Epilogue_LoadSprites_Venus.
 Epilogue_LoadSprites_Venus:
 |0EC78C| LDA.b #$10
 |0EC78E| STA.w $0DF1
@@ -5665,6 +5679,7 @@ Epilogue_LoadSprites_Venus:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2DF| dw Epilogue_LoadSprites_Smithy.
 Epilogue_LoadSprites_Smithy:
 |0EC7A0| LDA.b #$79
 |0EC7A2| STA.w $0F54
@@ -5680,6 +5695,7 @@ Epilogue_LoadSprites_Smithy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC2CB| dw Epilogue_LoadSprites_GenericUW.
 Epilogue_LoadSprites_GenericUW:
 |0EC7B4| REP #$20
 
@@ -5858,6 +5874,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3D5| dw Epilogue_SpriteDraw_Castle.
 Epilogue_SpriteDraw_Castle:
 |0EC8CC| PHX
 
@@ -5977,6 +5994,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3DD| dw Epilogue_SpriteDraw_Hera.
 Epilogue_SpriteDraw_Hera:
 |0EC983| PHX
 
@@ -6165,6 +6183,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3D9| dw Epilogue_SpriteDraw_Kakariko1.
 Epilogue_SpriteDraw_Kakariko1:
 |0ECB12| PHX
 
@@ -6334,6 +6353,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3DF| dw Epilogue_SpriteDraw_House.
 Epilogue_SpriteDraw_House:
 |0ECCAC| PHX
 
@@ -6454,6 +6474,7 @@ EpilogueOAMGroup_OldMan:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC3EF| dw Epilogue_SpriteDraw_DeathMountain.
 Epilogue_SpriteDraw_DeathMountain:
 |0ECD88| PHX
 
@@ -6500,6 +6521,7 @@ Epilogue_SpriteDraw_DeathMountain:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC3E5| dw Epilogue_SpriteDraw_Lumberjacks.
 Epilogue_SpriteDraw_Lumberjacks:
 |0ECDC3| PHX
 
@@ -6546,6 +6568,7 @@ Epilogue_SpriteDraw_Lumberjacks:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC3E9| dw Epilogue_SpriteDraw_Venus.
 Epilogue_SpriteDraw_Venus:
 |0ECDF7| PHX
 
@@ -6687,6 +6710,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3ED| dw Epilogue_SpriteDraw_Kakariko2.
 Epilogue_SpriteDraw_Kakariko2:
 |0ECF7F| PHX
 
@@ -7124,6 +7148,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3E1| dw Epilogue_SpriteDraw_Zora.
 Epilogue_SpriteDraw_Zora:
 |0ED17C| PHX
 
@@ -7215,6 +7240,7 @@ EpilogueOAMGroup_SmithHammer:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC3EB| dw Epilogue_SpriteDraw_Smithy.
 Epilogue_SpriteDraw_Smithy:
 |0ED232| PHX
 
@@ -7412,6 +7438,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3DB| dw Epilogue_SpriteDraw_Desert.
 Epilogue_SpriteDraw_Desert:
 |0ED371| PHX
 
@@ -7497,6 +7524,7 @@ EpilogueOAMGroup_Priest:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC3D7| dw Epilogue_SpriteDraw_Sanctuary.
 Epilogue_SpriteDraw_Sanctuary:
 |0ED3DD| PHX
 
@@ -7539,6 +7567,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3E3| dw Epilogue_SpriteDraw_Witch.
 Epilogue_SpriteDraw_Witch:
 |0ED403| PHX
 
@@ -7681,6 +7710,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3E7| dw Epilogue_SpriteDraw_Grove.
 Epilogue_SpriteDraw_Grove:
 |0ED4C1| PHX
 
@@ -7867,6 +7897,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EC3F1| dw Epilogue_SpriteDraw_LostWoods.
 Epilogue_SpriteDraw_LostWoods:
 |0ED625| PHX
 
@@ -8111,6 +8142,7 @@ Epilogue_SpriteDraw_AddSparkle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC3F3| dw Epilogue_SpriteDraw_Pedestal.
 Epilogue_SpriteDraw_Pedestal:
 |0ED752| PHX
 
@@ -10276,6 +10308,7 @@ CreditsTextLine:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC290| dw Credits_InitializeTheActualCredits.
 Credits_InitializeTheActualCredits:
 |0EE645| JSL EnableForceBlank
 |0EE649| JSL EraseTilemaps_bg3
@@ -10478,6 +10511,7 @@ Credits_FadeOutFixedCol:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC294| dw Credits_FadeColorAndBeginAnimating.
 Credits_FadeColorAndBeginAnimating:
 |0EE763| JSR Credits_FadeOutFixedCol
 
@@ -11284,6 +11318,7 @@ Epilogue_AddEndingSequenceText:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC292| dw Credits_BrightenTriangles.
 Credits_BrightenTriangles:
 |0EED5B| LDA.b $1A
 |0EED5D| AND.b #$0F
@@ -11306,6 +11341,7 @@ Credits_AnimateTheTriangles_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC296| dw Credits_StopCreditsScroll.
 Credits_StopCreditsScroll:
 |0EED70| DEC.b $C8
 |0EED72| BNE .delay
@@ -11360,6 +11396,7 @@ Credits_StopCreditsScroll:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC29A| dw Credits_FadeInTheEnd.
 Credits_FadeInTheEnd:
 |0EEDB4| LDA.b $1A
 |0EEDB6| AND.b #$07
@@ -11414,6 +11451,7 @@ Credits_DrawTheEnd:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EC29C| dw Credits_HangForever.
 Credits_HangForever:
 |0EEDF9| BRA Credits_DrawTheEnd
 
@@ -11452,6 +11490,7 @@ RenderText:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EEE23| dw RenderText_PostDeathSaveOptions.
 RenderText_PostDeathSaveOptions:
 |0EEE25| LDA.b #$03 ; MESSAGE 0003
 |0EEE27| STA.w $1CF0
@@ -11481,6 +11520,7 @@ RenderText_PostDeathSaveOptions:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EEE1F| dw RenderText_Initialize.
 RenderText_Initialize:
 |0EEE53| LDA.b $10
 |0EEE55| CMP.b #$14
@@ -11773,6 +11813,7 @@ ParseText_ExtendedCommand:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EEF85| dw ParseText_IgnoreCommand, |0EEF87| dw ParseText_IgnoreCommand, |0EEF89| dw ParseText_IgnoreCommand, |0EEF95| dw ParseText_IgnoreCommand, |0EEF97| dw ParseText_IgnoreCommand, |0EEF99| dw ParseText_IgnoreCommand, |0EEF9B| dw ParseText_IgnoreCommand, |0EEF9D| dw ParseText_IgnoreCommand, |0EEF9F| dw ParseText_IgnoreCommand, |0EEFA1| dw ParseText_IgnoreCommand, |0EEFA3| dw ParseText_IgnoreCommand, |0EEFAD| dw ParseText_IgnoreCommand, |0EEFAF| dw ParseText_IgnoreCommand, |0EEFB1| dw ParseText_IgnoreCommand, |0EEFB3| dw ParseText_IgnoreCommand, and |0EEFB5| dw ParseText_IgnoreCommand.
 ParseText_IgnoreCommand:
 |0EEFB7| REP #$10
 
@@ -11795,6 +11836,7 @@ ParseText_IgnoreCommand:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EEF93| dw ParseText_IgnoreParameter, |0EEFA5| dw ParseText_IgnoreParameter, |0EEFA7| dw ParseText_IgnoreParameter, |0EEFA9| dw ParseText_IgnoreParameter, and |0EEFAB| dw ParseText_IgnoreParameter.
 ParseText_IgnoreParameter:
 |0EEFD0| REP #$30
 
@@ -11817,6 +11859,7 @@ ParseText_IgnoreParameter:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EEF8B| dw ParseText_WritePlayerName.
 ParseText_WritePlayerName:
 |0EEFE9| REP #$30
 
@@ -11960,6 +12003,7 @@ ParseText_WritePlayerName:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EEF8D| dw ParseText_SetWindowType.
 ParseText_SetWindowType:
 |0EF09D| REP #$10
 
@@ -11978,6 +12022,7 @@ ParseText_SetWindowType:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EEF8F| dw ParseText_WriteBCD.
 ParseText_WriteBCD:
 |0EF0AF| REP #$30
 
@@ -12021,6 +12066,7 @@ ParseText_WriteBCD:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EEF91| dw ParseText_SetWindowPosition.
 ParseText_SetWindowPosition:
 |0EF0E0| REP #$30
 
@@ -12043,6 +12089,7 @@ ParseText_SetWindowPosition:
 ;===================================================================================================
 ; Draws various parts of the text box
 ;===================================================================================================
+; The pointer table entry is |0EEE21| dw RenderText_Draw.
 RenderText_Draw:
 |0EF0F8| LDA.w $1CD4
 |0EF0FB| JSL JumpTableLocal
@@ -12054,6 +12101,7 @@ RenderText_Draw:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF0FF| dw RenderText_InitializeWindow.
 RenderText_InitializeWindow:
 |0EF109| JSR RenderText_SetDrawParameters
 |0EF10C| JSR RenderText_DrawBorderRow
@@ -12091,6 +12139,7 @@ RenderText_InitializeWindow:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF101| dw RenderText_DrawBorderEdges.
 RenderText_DrawBorderEdges:
 |0EF138| LDA.b #$01
 |0EF13A| STA.b $14
@@ -12115,6 +12164,7 @@ RenderText_DrawBorderEdges:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF14F| dw RenderText_DrawBorderEdgeTop.
 RenderText_DrawBorderEdgeTop:
 |0EF155| REP #$30
 
@@ -12132,6 +12182,7 @@ RenderText_DrawBorderEdgeTop:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF151| dw RenderText_DrawBorderEdgeMiddle.
 RenderText_DrawBorderEdgeMiddle:
 |0EF169| REP #$30
 
@@ -12150,6 +12201,7 @@ RenderText_DrawBorderEdgeMiddle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF153| dw RenderText_DrawBorderEdgeBottom.
 RenderText_DrawBorderEdgeBottom:
 |0EF180| REP #$30
 
@@ -12171,6 +12223,7 @@ RenderText_DrawBorderEdgeBottom:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF103| dw RenderText_DrawCharacterTilemap.
 RenderText_DrawCharacterTilemap:
 |0EF19C| JSR RenderText_BuildCharacterTilemap
 
@@ -12180,6 +12233,7 @@ RenderText_DrawCharacterTilemap:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF105| dw RenderText_DrawMessageCharacters.
 RenderText_DrawMessageCharacters:
 .next_char
 |0EF1A3| REP #$30
@@ -12307,6 +12361,7 @@ RenderText_HandleNextDraw:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF107| dw RenderText_FinalizeWindow.
 RenderText_FinalizeWindow:
 |0EF254| REP #$30
 
@@ -12351,6 +12406,7 @@ RenderText_FinalizeWindow:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF220| dw RenderText_DrawCharacter.
 RenderText_DrawCharacter:
 |0EF28B| LDA.w $1CD5
 |0EF28E| CMP.b #$02
@@ -12379,6 +12435,7 @@ RenderText_DrawCharacter:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF298| dw RenderText_DrawAllCharacters.
 RenderText_DrawAllCharacters:
 |0EF2B8| JSR RenderText_DrawSingleCharacter
 
@@ -12405,6 +12462,7 @@ RenderText_DrawAllCharacters:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF29A| dw RenderText_DrawSingleCharacter.
 RenderText_DrawSingleCharacter:
 |0EF2D7| REP #$30
 
@@ -12911,6 +12969,7 @@ RenderText_DecompressAndDrawSingle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC1A6| dl DecompressFontGFX.
 DecompressFontGFX:
 |0EF572| REP #$30
 
@@ -13255,6 +13314,7 @@ CopyDecompressedToFullBuffer:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF29C| dw RenderText_TickDownDrawDelay.
 RenderText_TickDownDrawDelay:
 |0EF6E3| DEC.w $1CD5
 
@@ -13262,11 +13322,13 @@ RenderText_TickDownDrawDelay:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EF29E| dw RenderText_NullCharacterDraw, |0EF2A0| dw RenderText_NullCharacterDraw, |0EF2A2| dw RenderText_NullCharacterDraw, |0EF2A4| dw RenderText_NullCharacterDraw, |0EF2A6| dw RenderText_NullCharacterDraw, |0EF2A8| dw RenderText_NullCharacterDraw, |0EF2AA| dw RenderText_NullCharacterDraw, |0EF2AC| dw RenderText_NullCharacterDraw, |0EF2AE| dw RenderText_NullCharacterDraw, |0EF2B0| dw RenderText_NullCharacterDraw, |0EF2B2| dw RenderText_NullCharacterDraw, |0EF2B4| dw RenderText_NullCharacterDraw, and |0EF2B6| dw RenderText_NullCharacterDraw.
 RenderText_NullCharacterDraw:
 |0EF6E7| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF222| dw RenderText_NextImage.
 RenderText_NextImage:
 |0EF6E8| LDA.b $10
 |0EF6EA| CMP.b #$14
@@ -13299,6 +13361,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EF224| dw RenderText_Choose2LowOr3.
 RenderText_Choose2LowOr3:
 |0EF704| LDA.w $1CE9
 |0EF707| BEQ .delay_over
@@ -13388,6 +13451,7 @@ RenderText_Choose2LowOr3:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF226| dw RenderText_ChooseItem.
 RenderText_ChooseItem:
 |0EF76F| LDA.w $1CE9
 |0EF772| BEQ .delay_over
@@ -13574,6 +13638,7 @@ RenderText_DrawSelectedItem:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EF228| dw RenderText_IgnoreThis, |0EF22A| dw RenderText_IgnoreThis, |0EF22C| dw RenderText_IgnoreThis, |0EF22E| dw RenderText_IgnoreThis, and |0EF230| dw RenderText_IgnoreThis.
 RenderText_IgnoreThis:
 |0EF852| REP #$10
 
@@ -13592,6 +13657,7 @@ RenderText_IgnoreThis:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF232| dw RenderText_Choose2HighOr3.
 RenderText_Choose2HighOr3:
 |0EF866| RTS
 
@@ -13605,6 +13671,7 @@ Choose3_ArrowMessageID:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF236| dw RenderText_Choose3.
 RenderText_Choose3:
 |0EF86D| LDA.w $1CE9
 |0EF870| BEQ .delay_over
@@ -13717,6 +13784,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0EF238| dw RenderText_Choose1or2.
 RenderText_Choose1or2:
 |0EF8E5| LDA.w $1CE9
 |0EF8E8| BEQ .delay_over
@@ -13811,6 +13879,7 @@ RenderText_Choose1or2:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF23A| dw RenderText_ScrollText.
 RenderText_ScrollText:
 |0EF952| PHB
 
@@ -13945,6 +14014,7 @@ RenderText_ScrollText:
 
 ;===================================================================================================
 
+; The pointer table entries are |0EF23C| dw RenderText_SetLine, |0EF23E| dw RenderText_SetLine, and |0EF240| dw RenderText_SetLine.
 RenderText_SetLine:
 |0EFA21| REP #$30
 
@@ -13968,6 +14038,7 @@ RenderText_SetLine:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF242| dw RenderText_SetColor.
 RenderText_SetColor:
 |0EFA3E| REP #$10
 
@@ -13995,6 +14066,7 @@ RenderText_SetColor:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF244| dw RenderText_Wait.
 RenderText_Wait:
 |0EFA61| LDA.b $F2
 |0EFA63| AND.b #$80
@@ -14022,6 +14094,7 @@ RenderText_Wait:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EFA7E| dw RenderText_InitializeWait.
 RenderText_InitializeWait:
 |0EFA84| REP #$30
 
@@ -14037,6 +14110,7 @@ RenderText_InitializeWait:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EFA82| dw RenderText_TickWaitClock.
 RenderText_TickWaitClock:
 |0EFA98| REP #$30
 
@@ -14048,6 +14122,7 @@ RenderText_TickWaitClock:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EFA80| dw RenderText_TerminateWait.
 RenderText_TerminateWait:
 |0EFAA0| REP #$30
 
@@ -14062,6 +14137,7 @@ RenderText_TerminateWait:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF246| dw RenderText_PlaySFX.
 RenderText_PlaySFX:
 |0EFAAE| REP #$10
 
@@ -14080,6 +14156,7 @@ RenderText_PlaySFX:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF248| dw RenderText_SetSpeed.
 RenderText_SetSpeed:
 |0EFAC2| REP #$10
 
@@ -14100,6 +14177,7 @@ RenderText_SetSpeed:
 ;===================================================================================================
 ; Consumes the next message byte, indexes Command7BTiles by its low 7 bits,
 ; and writes one tile word to $12D8,Y and one tile word to $1300,Y
+; The pointer table entry is |0EF24A| dw RenderText_Command7B.
 RenderText_Command7B:
 |0EFAD9| REP #$30
 
@@ -14138,6 +14216,7 @@ RenderText_Command7B:
 ;===================================================================================================
 ; Consumes the next message byte, indexes Command7CTiles by its low 7 bits,
 ; and writes two tile words to $12D8,Y and two tile words to $1300,Y
+; The pointer table entry is |0EF24C| dw RenderText_Command7C.
 RenderText_Command7C:
 |0EFB09| REP #$30
 
@@ -14190,6 +14269,7 @@ RenderText_Command7C:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF24E| dw RenderText_EmptyBuffer.
 RenderText_EmptyBuffer:
 |0EFB45| PHB
 
@@ -14237,6 +14317,7 @@ RenderText_EmptyBuffer:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF250| dw RenderText_PauseForInput.
 RenderText_PauseForInput:
 |0EFB7C| LDA.w $1CE9
 |0EFB7F| BEQ .delay
@@ -14272,6 +14353,7 @@ RenderText_PauseForInput:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF252| dw RenderText_Terminate.
 RenderText_Terminate:
 |0EFBA7| LDA.w $1CE9
 |0EFBAA| BEQ .delay
