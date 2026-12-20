@@ -4569,6 +4569,7 @@ DeadRockSpeed_X:
 ; bleeds into next
 |069507| db  32, -32
 
+; Indexed by the direction stored in $0DE0. The loaded byte is stored in $0D40.
 DeadRockSpeed_Y:
 |069509| db   0,   0,  32, -32
 
@@ -4771,6 +4772,7 @@ SluggulaMoblinSpeed_X:
 ; bleeds into next
 |06961C| db  16, -16
 
+; Sluggula_SetSpeed indexes by the direction in A and stores the byte in $0D40. The Moblin caller indexes by $0EB0 and stores $0D40.
 SluggulaMoblinSpeed_Y:
 |06961E| db   0,   0,  16, -16
 
@@ -6297,6 +6299,7 @@ HinoxSpeedX:
 ; bleeds into next
 |069FBD| db   8,  -8
 
+; Indexed by $0DE0. The loaded byte is stored in $0D40.
 HinoxSpeedY:
 |069FBF| db   0,   0,   8,  -8
 
@@ -9590,6 +9593,7 @@ Smithy_anim_step:
 |06B1E6| db $00, $01, $02, $03
 |06B1EA| db $03, $02, $01, $00
 
+; Indexed by $0D90. The loaded byte is stored in $0DA0.
 SmithyAnimTimer:
 |06B1EE| db  24,   4,   1,  16
 |06B1F2| db  16,   5,  10,  16
@@ -12985,6 +12989,7 @@ FairyPond_offset_x:
 |06C311| db   0,   4,   8,  12
 |06C315| db  16,  20,  24,   0
 
+; Both callers index by a random value AND $07. The bank_06 caller adds the byte to $02 and stores $0D00. The bank_0E caller adds the byte to $0FDA.
 FairyPond_offset_y:
 |06C319| db   0,   8,  16,  24
 |06C31D| db  32,  40,   4,  36
@@ -13403,6 +13408,7 @@ FairyPond_WaitForLink:
 FairyPond_Prices:
 |06C52B| db   5,  20,  25,  50
 
+; One caller indexes by $0DC0 and stores two consecutive bytes in $1CF2 and $1CF3. LakeHyliaFairy_BegForDonation indexes by $1CE8 plus $0DC0 and stores the byte in $1CF3.
 FairyPond_PricesBCD:
 |06C52F| db $05, $20, $25, $50
 
@@ -14040,6 +14046,7 @@ UpgradeFairy_HandleItemToss:
 FairyPondFairy_offset_x:
 |06C842| db $00
 
+; Both spawn callers subtract this byte from $02 and store the low byte in $0D00.
 FairyPondFairy_offset_y:
 |06C843| db $50
 
