@@ -3272,6 +3272,7 @@ RoomDataDoors_0006:
 ; UNUSED
 ; Weird room no one found. Not even Zarby.
 ;===================================================================================================
+; No pointer-table entry and no other reference to RoomDataTiles_Orphan was found.
 RoomDataTiles_Orphan:
 |1FA196| db $E1, $00 ; Floors and Layout
 |1FA198| db $FF, $FF ; Layer 1
@@ -3280,6 +3281,7 @@ RoomDataTiles_Orphan:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No pointer-table entry and no other reference to RoomDataDoors_Orphan was found.
 RoomDataDoors_Orphan:
 |1FA19E| db $61, $18 ; DOORTYPE 18 | South 0C
 |1FA1A0| db $FF, $FF ; End
@@ -4447,6 +4449,7 @@ RoomDataDoors_0009:
 ; UNUSED
 ; 2 unused rooms found by Zarby
 ;===================================================================================================
+; No pointer-table entry and no other reference to RoomDataTiles_Zarby89 was found.
 RoomDataTiles_Zarby89:
 |1FAD27| db $E5, $1C ; Floors and Layout
 |1FAD29| db $3A, $3A, $01 ; OBJ 001 - Wall (top, north) ↔ | { 0E, 0E } | Size: 0A
@@ -4519,11 +4522,13 @@ RoomDataTiles_Zarby89:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No pointer-table entry and no other reference to RoomDataDoors_Zarby89 was found.
 RoomDataDoors_Zarby89:
 |1FADEF| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; No pointer-table entry and no other reference to RoomDataTiles_Zarby90 was found.
 RoomDataTiles_Zarby90:
 |1FADF1| db $51, $18 ; Floors and Layout
 |1FADF3| db $FC, $E1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0E, 04 }
@@ -4598,6 +4603,7 @@ RoomDataTiles_Zarby90:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No pointer-table entry and no other reference to RoomDataDoors_Zarby90 was found.
 RoomDataDoors_Zarby90:
 |1FAEBF| db $B0, $40 ; DOORTYPE 40 | North 16
 |1FAEC1| db $FF, $FF ; End
