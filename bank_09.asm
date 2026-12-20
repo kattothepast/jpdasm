@@ -15105,11 +15105,13 @@ Overworld_SpritePointers:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C881| dw Overworld_Sprites_EMPTY, |09C883| dw Overworld_Sprites_EMPTY, |09C885| dw Overworld_Sprites_EMPTY, |09C887| dw Overworld_Sprites_EMPTY, |09C889| dw Overworld_Sprites_EMPTY, |09C88B| dw Overworld_Sprites_EMPTY, |09C88D| dw Overworld_Sprites_EMPTY, |09C88F| dw Overworld_Sprites_EMPTY, |09C891| dw Overworld_Sprites_EMPTY, |09C893| dw Overworld_Sprites_EMPTY, |09C895| dw Overworld_Sprites_EMPTY, |09C897| dw Overworld_Sprites_EMPTY, |09C899| dw Overworld_Sprites_EMPTY, |09C89B| dw Overworld_Sprites_EMPTY, |09C89D| dw Overworld_Sprites_EMPTY, |09C89F| dw Overworld_Sprites_EMPTY, |09C8A1| dw Overworld_Sprites_EMPTY, |09C8A3| dw Overworld_Sprites_EMPTY, |09C8A5| dw Overworld_Sprites_EMPTY, |09C8A7| dw Overworld_Sprites_EMPTY, |09C8A9| dw Overworld_Sprites_EMPTY, |09C8AB| dw Overworld_Sprites_EMPTY, |09C8AD| dw Overworld_Sprites_EMPTY, |09C8AF| dw Overworld_Sprites_EMPTY, |09C8B1| dw Overworld_Sprites_EMPTY, |09C8B3| dw Overworld_Sprites_EMPTY, |09C8B5| dw Overworld_Sprites_EMPTY, |09C8B9| dw Overworld_Sprites_EMPTY, |09C8BD| dw Overworld_Sprites_EMPTY, |09C8BF| dw Overworld_Sprites_EMPTY, |09C8C1| dw Overworld_Sprites_EMPTY, |09C8C3| dw Overworld_Sprites_EMPTY, |09C8C5| dw Overworld_Sprites_EMPTY, |09C8C7| dw Overworld_Sprites_EMPTY, |09C8C9| dw Overworld_Sprites_EMPTY, |09C8CB| dw Overworld_Sprites_EMPTY, |09C8CD| dw Overworld_Sprites_EMPTY, |09C8CF| dw Overworld_Sprites_EMPTY, |09C8D1| dw Overworld_Sprites_EMPTY, |09C8D3| dw Overworld_Sprites_EMPTY, |09C8D5| dw Overworld_Sprites_EMPTY, |09C8DB| dw Overworld_Sprites_EMPTY, |09C8DD| dw Overworld_Sprites_EMPTY, |09C8DF| dw Overworld_Sprites_EMPTY, |09C8E1| dw Overworld_Sprites_EMPTY, |09C8E3| dw Overworld_Sprites_EMPTY, |09C8E7| dw Overworld_Sprites_EMPTY, |09C8E9| dw Overworld_Sprites_EMPTY, |09C8EB| dw Overworld_Sprites_EMPTY, |09C8ED| dw Overworld_Sprites_EMPTY, |09C8EF| dw Overworld_Sprites_EMPTY, |09C8F1| dw Overworld_Sprites_EMPTY, |09C8F3| dw Overworld_Sprites_EMPTY, |09C8F5| dw Overworld_Sprites_EMPTY, |09C8F7| dw Overworld_Sprites_EMPTY, |09C8F9| dw Overworld_Sprites_EMPTY, |09C8FB| dw Overworld_Sprites_EMPTY, |09C8FD| dw Overworld_Sprites_EMPTY, |09C8FF| dw Overworld_Sprites_EMPTY, |09C903| dw Overworld_Sprites_EMPTY, |09C909| dw Overworld_Sprites_EMPTY, |09C90D| dw Overworld_Sprites_EMPTY, |09C911| dw Overworld_Sprites_EMPTY, |09C913| dw Overworld_Sprites_EMPTY, |09C917| dw Overworld_Sprites_EMPTY, |09C919| dw Overworld_Sprites_EMPTY, |09C91B| dw Overworld_Sprites_EMPTY, |09C91D| dw Overworld_Sprites_EMPTY, |09C933| dw Overworld_Sprites_EMPTY, |09C939| dw Overworld_Sprites_EMPTY, |09C93F| dw Overworld_Sprites_EMPTY, |09C941| dw Overworld_Sprites_EMPTY, |09C943| dw Overworld_Sprites_EMPTY, |09C947| dw Overworld_Sprites_EMPTY, |09C949| dw Overworld_Sprites_EMPTY, |09C94D| dw Overworld_Sprites_EMPTY, |09C94F| dw Overworld_Sprites_EMPTY, |09C953| dw Overworld_Sprites_EMPTY, |09C963| dw Overworld_Sprites_EMPTY, |09C96D| dw Overworld_Sprites_EMPTY, |09C971| dw Overworld_Sprites_EMPTY, |09C973| dw Overworld_Sprites_EMPTY, |09C97B| dw Overworld_Sprites_EMPTY, |09C97D| dw Overworld_Sprites_EMPTY, |09C98D| dw Overworld_Sprites_EMPTY, |09C991| dw Overworld_Sprites_EMPTY, |09C993| dw Overworld_Sprites_EMPTY, |09C997| dw Overworld_Sprites_EMPTY, |09C999| dw Overworld_Sprites_EMPTY, |09C99B| dw Overworld_Sprites_EMPTY, |09C99D| dw Overworld_Sprites_EMPTY, |09C9B3| dw Overworld_Sprites_EMPTY, |09C9B9| dw Overworld_Sprites_EMPTY, |09C9BF| dw Overworld_Sprites_EMPTY, |09C9C1| dw Overworld_Sprites_EMPTY, |09C9C3| dw Overworld_Sprites_EMPTY, |09C9C7| dw Overworld_Sprites_EMPTY, |09C9C9| dw Overworld_Sprites_EMPTY, |09C9CD| dw Overworld_Sprites_EMPTY, |09C9CF| dw Overworld_Sprites_EMPTY, |09C9F1| dw Overworld_Sprites_EMPTY, |09C9F3| dw Overworld_Sprites_EMPTY, |09C9FB| dw Overworld_Sprites_EMPTY, |09C9FD| dw Overworld_Sprites_EMPTY, |09CA05| dw Overworld_Sprites_EMPTY, |09CA07| dw Overworld_Sprites_EMPTY, |09CA09| dw Overworld_Sprites_EMPTY, |09CA0B| dw Overworld_Sprites_EMPTY, |09CA0D| dw Overworld_Sprites_EMPTY, |09CA0F| dw Overworld_Sprites_EMPTY, |09CA11| dw Overworld_Sprites_EMPTY, |09CA13| dw Overworld_Sprites_EMPTY, |09CA15| dw Overworld_Sprites_EMPTY, |09CA17| dw Overworld_Sprites_EMPTY, |09CA19| dw Overworld_Sprites_EMPTY, |09CA1B| dw Overworld_Sprites_EMPTY, |09CA1D| dw Overworld_Sprites_EMPTY, |09CA1F| dw Overworld_Sprites_EMPTY, |09CA23| dw Overworld_Sprites_EMPTY, |09CA29| dw Overworld_Sprites_EMPTY, |09CA2D| dw Overworld_Sprites_EMPTY, |09CA31| dw Overworld_Sprites_EMPTY, |09CA33| dw Overworld_Sprites_EMPTY, |09CA37| dw Overworld_Sprites_EMPTY, |09CA39| dw Overworld_Sprites_EMPTY, |09CA3B| dw Overworld_Sprites_EMPTY, |09CA3D| dw Overworld_Sprites_EMPTY, |09CA53| dw Overworld_Sprites_EMPTY, |09CA59| dw Overworld_Sprites_EMPTY, |09CA5F| dw Overworld_Sprites_EMPTY, |09CA61| dw Overworld_Sprites_EMPTY, |09CA63| dw Overworld_Sprites_EMPTY, |09CA67| dw Overworld_Sprites_EMPTY, |09CA69| dw Overworld_Sprites_EMPTY, |09CA6D| dw Overworld_Sprites_EMPTY, |09CA6F| dw Overworld_Sprites_EMPTY, |09CA83| dw Overworld_Sprites_EMPTY, |09CAAD| dw Overworld_Sprites_EMPTY, |09CAB1| dw Overworld_Sprites_EMPTY, |09CAB3| dw Overworld_Sprites_EMPTY, |09CAB7| dw Overworld_Sprites_EMPTY, |09CAB9| dw Overworld_Sprites_EMPTY, |09CABB| dw Overworld_Sprites_EMPTY, |09CABD| dw Overworld_Sprites_EMPTY, |09CAD3| dw Overworld_Sprites_EMPTY, |09CAD9| dw Overworld_Sprites_EMPTY, |09CADF| dw Overworld_Sprites_EMPTY, |09CAE1| dw Overworld_Sprites_EMPTY, |09CAE3| dw Overworld_Sprites_EMPTY, |09CAE7| dw Overworld_Sprites_EMPTY, |09CAE9| dw Overworld_Sprites_EMPTY, |09CAED| dw Overworld_Sprites_EMPTY, |09CAEF| dw Overworld_Sprites_EMPTY, |09CB11| dw Overworld_Sprites_EMPTY, |09CB13| dw Overworld_Sprites_EMPTY, |09CB1B| dw Overworld_Sprites_EMPTY, |09CB1D| dw Overworld_Sprites_EMPTY, |09CB25| dw Overworld_Sprites_EMPTY, |09CB27| dw Overworld_Sprites_EMPTY, |09CB29| dw Overworld_Sprites_EMPTY, |09CB2B| dw Overworld_Sprites_EMPTY, |09CB2D| dw Overworld_Sprites_EMPTY, |09CB2F| dw Overworld_Sprites_EMPTY, |09CB31| dw Overworld_Sprites_EMPTY, |09CB33| dw Overworld_Sprites_EMPTY, |09CB35| dw Overworld_Sprites_EMPTY, |09CB37| dw Overworld_Sprites_EMPTY, |09CB39| dw Overworld_Sprites_EMPTY, |09CB3B| dw Overworld_Sprites_EMPTY, |09CB3D| dw Overworld_Sprites_EMPTY, and |09CB3F| dw Overworld_Sprites_EMPTY.
 Overworld_Sprites_EMPTY:
 |09CB41| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8B7| dw Overworld_Sprites_Screen1B_0.
 Overworld_Sprites_Screen1B_0:
 |09CB42| db $06, $1F, $40 ; SPRITE 40   | xy: { 0x1F0, 0x060 }
 |09CB45| db $12, $01, $3F ; SPRITE 3F   | xy: { 0x010, 0x120 }
@@ -15123,12 +15125,14 @@ Overworld_Sprites_Screen1B_0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8BB| dw Overworld_Sprites_Screen1D_0.
 Overworld_Sprites_Screen1D_0:
 |09CB5B| db $06, $0B, $AC ; SPRITE AC   | xy: { 0x0B0, 0x060 }
 |09CB5E| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8D7| dw Overworld_Sprites_Screen2B_0.
 Overworld_Sprites_Screen2B_0:
 |09CB5F| db $1E, $09, $3F ; SPRITE 3F   | xy: { 0x090, 0x1E0 }
 |09CB62| db $1E, $0B, $3F ; SPRITE 3F   | xy: { 0x0B0, 0x1E0 }
@@ -15136,6 +15140,7 @@ Overworld_Sprites_Screen2B_0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8D9| dw Overworld_Sprites_Screen2C_0.
 Overworld_Sprites_Screen2C_0:
 |09CB66| db $18, $1E, $3F ; SPRITE 3F   | xy: { 0x1E0, 0x180 }
 |09CB69| db $1A, $1E, $3F ; SPRITE 3F   | xy: { 0x1E0, 0x1A0 }
@@ -15145,6 +15150,7 @@ Overworld_Sprites_Screen2C_0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8E5| dw Overworld_Sprites_Screen32_0.
 Overworld_Sprites_Screen32_0:
 |09CB73| db $09, $1A, $DC ; SPRITE DC   | xy: { 0x1A0, 0x090 }
 |09CB76| db $12, $18, $D8 ; SPRITE D8   | xy: { 0x180, 0x120 }
@@ -15152,6 +15158,7 @@ Overworld_Sprites_Screen32_0:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C981| dw Overworld_Sprites_Screen40 and |09CAA1| dw Overworld_Sprites_Screen40.
 Overworld_Sprites_Screen40:
 |09CB7A| db $07, $1A, $22 ; SPRITE 22   | xy: { 0x1A0, 0x070 }
 |09CB7D| db $11, $12, $22 ; SPRITE 22   | xy: { 0x120, 0x110 }
@@ -15177,6 +15184,7 @@ Overworld_Sprites_Screen40:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C983| dw Overworld_Sprites_Screen42, |09C985| dw Overworld_Sprites_Screen42, |09CAA3| dw Overworld_Sprites_Screen42, and |09CAA5| dw Overworld_Sprites_Screen42.
 Overworld_Sprites_Screen42:
 |09CBB7| db $11, $0C, $0E ; SPRITE 0E   | xy: { 0x0C0, 0x110 }
 |09CBBA| db $13, $0C, $0E ; SPRITE 0E   | xy: { 0x0C0, 0x130 }
@@ -15186,6 +15194,7 @@ Overworld_Sprites_Screen42:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C987| dw Overworld_Sprites_Screen43 and |09CAA7| dw Overworld_Sprites_Screen43.
 Overworld_Sprites_Screen43:
 |09CBC4| db $0C, $2F, $37 ; SPRITE 37   | xy: { 0x2F0, 0x0C0 }
 |09CBC7| db $18, $20, $B9 ; SPRITE B9   | xy: { 0x200, 0x180 }
@@ -15193,6 +15202,7 @@ Overworld_Sprites_Screen43:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C989| dw Overworld_Sprites_Screen45, |09C98B| dw Overworld_Sprites_Screen45, |09CAA9| dw Overworld_Sprites_Screen45, and |09CAAB| dw Overworld_Sprites_Screen45.
 Overworld_Sprites_Screen45:
 |09CBCB| db $0C, $06, $D0 ; SPRITE D0   | xy: { 0x060, 0x0C0 }
 |09CBCE| db $0E, $1D, $D0 ; SPRITE D0   | xy: { 0x1D0, 0x0E0 }
@@ -15201,12 +15211,14 @@ Overworld_Sprites_Screen45:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C98F| dw Overworld_Sprites_Screen47 and |09CAAF| dw Overworld_Sprites_Screen47.
 Overworld_Sprites_Screen47:
 |09CBD5| db $14, $16, $33 ; SPRITE 33   | xy: { 0x160, 0x140 }
 |09CBD8| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C995| dw Overworld_Sprites_Screen4A and |09CAB5| dw Overworld_Sprites_Screen4A.
 Overworld_Sprites_Screen4A:
 |09CBD9| db $06, $0E, $33 ; SPRITE 33   | xy: { 0x0E0, 0x060 }
 |09CBDC| db $08, $18, $EB ; SPRITE EB   | xy: { 0x180, 0x080 }
@@ -15221,6 +15233,7 @@ Overworld_Sprites_Screen4A:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C99F| dw Overworld_Sprites_Screen4F and |09CABF| dw Overworld_Sprites_Screen4F.
 Overworld_Sprites_Screen4F:
 |09CBF5| db $08, $19, $55 ; SPRITE 55   | xy: { 0x190, 0x080 }
 |09CBF8| db $0B, $04, $C0 ; SPRITE C0   | xy: { 0x040, 0x0B0 }
@@ -15230,6 +15243,7 @@ Overworld_Sprites_Screen4F:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A1| dw Overworld_Sprites_Screen50 and |09CAC1| dw Overworld_Sprites_Screen50.
 Overworld_Sprites_Screen50:
 |09CC02| db $0B, $16, $19 ; SPRITE 19   | xy: { 0x160, 0x0B0 }
 |09CC05| db $0C, $05, $12 ; SPRITE 12   | xy: { 0x050, 0x0C0 }
@@ -15240,6 +15254,7 @@ Overworld_Sprites_Screen50:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A3| dw Overworld_Sprites_Screen51 and |09CAC3| dw Overworld_Sprites_Screen51.
 Overworld_Sprites_Screen51:
 |09CC12| db $0E, $17, $45 ; SPRITE 45   | xy: { 0x170, 0x0E0 }
 |09CC15| db $10, $08, $E3 ; SPRITE E3   | xy: { 0x080, 0x100 }
@@ -15251,6 +15266,7 @@ Overworld_Sprites_Screen51:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A5| dw Overworld_Sprites_Screen52 and |09CAC5| dw Overworld_Sprites_Screen52.
 Overworld_Sprites_Screen52:
 |09CC25| db $09, $12, $D3 ; SPRITE D3   | xy: { 0x120, 0x090 }
 |09CC28| db $0D, $15, $12 ; SPRITE 12   | xy: { 0x150, 0x0D0 }
@@ -15261,6 +15277,7 @@ Overworld_Sprites_Screen52:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A7| dw Overworld_Sprites_Screen53 and |09CAC7| dw Overworld_Sprites_Screen53.
 Overworld_Sprites_Screen53:
 |09CC35| db $0B, $06, $D3 ; SPRITE D3   | xy: { 0x060, 0x0B0 }
 |09CC38| db $0C, $15, $11 ; SPRITE 11   | xy: { 0x150, 0x0C0 }
@@ -15271,6 +15288,7 @@ Overworld_Sprites_Screen53:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A9| dw Overworld_Sprites_Screen54 and |09CAC9| dw Overworld_Sprites_Screen54.
 Overworld_Sprites_Screen54:
 |09CC45| db $0D, $14, $22 ; SPRITE 22   | xy: { 0x140, 0x0D0 }
 |09CC48| db $0B, $05, $DC ; SPRITE DC   | xy: { 0x050, 0x0B0 }
@@ -15284,6 +15302,7 @@ Overworld_Sprites_Screen54:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9AB| dw Overworld_Sprites_Screen55 and |09CACB| dw Overworld_Sprites_Screen55.
 Overworld_Sprites_Screen55:
 |09CC5E| db $09, $11, $BA ; SPRITE BA   | xy: { 0x110, 0x090 }
 |09CC61| db $0E, $16, $11 ; SPRITE 11   | xy: { 0x160, 0x0E0 }
@@ -15296,6 +15315,7 @@ Overworld_Sprites_Screen55:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9AD| dw Overworld_Sprites_Screen56 and |09CACD| dw Overworld_Sprites_Screen56.
 Overworld_Sprites_Screen56:
 |09CC74| db $06, $0A, $55 ; SPRITE 55   | xy: { 0x0A0, 0x060 }
 |09CC77| db $0A, $13, $55 ; SPRITE 55   | xy: { 0x130, 0x0A0 }
@@ -15306,6 +15326,7 @@ Overworld_Sprites_Screen56:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9AF| dw Overworld_Sprites_Screen57 and |09CACF| dw Overworld_Sprites_Screen57.
 Overworld_Sprites_Screen57:
 |09CC84| db $04, $0C, $55 ; SPRITE 55   | xy: { 0x0C0, 0x040 }
 |09CC87| db $08, $16, $08 ; SPRITE 08   | xy: { 0x160, 0x080 }
@@ -15318,6 +15339,7 @@ Overworld_Sprites_Screen57:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9B1| dw Overworld_Sprites_Screen58 and |09CAD1| dw Overworld_Sprites_Screen58.
 Overworld_Sprites_Screen58:
 |09CC9A| db $06, $13, $12 ; SPRITE 12   | xy: { 0x130, 0x060 }
 |09CC9D| db $0C, $18, $25 ; SPRITE 25   | xy: { 0x180, 0x0C0 }
@@ -15340,6 +15362,7 @@ Overworld_Sprites_Screen58:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9B5| dw Overworld_Sprites_Screen5A and |09CAD5| dw Overworld_Sprites_Screen5A.
 Overworld_Sprites_Screen5A:
 |09CCCE| db $08, $0F, $12 ; SPRITE 12   | xy: { 0x0F0, 0x080 }
 |09CCD1| db $08, $12, $25 ; SPRITE 25   | xy: { 0x120, 0x080 }
@@ -15351,6 +15374,7 @@ Overworld_Sprites_Screen5A:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9B7| dw Overworld_Sprites_Screen5B and |09CAD7| dw Overworld_Sprites_Screen5B.
 Overworld_Sprites_Screen5B:
 |09CCE1| db $17, $15, $22 ; SPRITE 22   | xy: { 0x150, 0x170 }
 |09CCE4| db $12, $34, $EB ; SPRITE EB   | xy: { 0x340, 0x120 }
@@ -15367,6 +15391,7 @@ Overworld_Sprites_Screen5B:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9BB| dw Overworld_Sprites_Screen5D and |09CADB| dw Overworld_Sprites_Screen5D.
 Overworld_Sprites_Screen5D:
 |09CD03| db $08, $0B, $25 ; SPRITE 25   | xy: { 0x0B0, 0x080 }
 |09CD06| db $09, $07, $11 ; SPRITE 11   | xy: { 0x070, 0x090 }
@@ -15379,6 +15404,7 @@ Overworld_Sprites_Screen5D:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9BD| dw Overworld_Sprites_Screen5E and |09CADD| dw Overworld_Sprites_Screen5E.
 Overworld_Sprites_Screen5E:
 |09CD19| db $04, $0D, $22 ; SPRITE 22   | xy: { 0x0D0, 0x040 }
 |09CD1C| db $11, $03, $22 ; SPRITE 22   | xy: { 0x030, 0x110 }
@@ -15405,6 +15431,7 @@ Overworld_Sprites_Screen5E:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9C5| dw Overworld_Sprites_Screen62 and |09CAE5| dw Overworld_Sprites_Screen62.
 Overworld_Sprites_Screen62:
 |09CD59| db $05, $0D, $B4 ; SPRITE B4   | xy: { 0x0D0, 0x050 }
 |09CD5C| db $11, $13, $0B ; SPRITE 0B   | xy: { 0x130, 0x110 }
@@ -15416,6 +15443,7 @@ Overworld_Sprites_Screen62:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9CB| dw Overworld_Sprites_Screen65 and |09CAEB| dw Overworld_Sprites_Screen65.
 Overworld_Sprites_Screen65:
 |09CD6C| db $07, $13, $12 ; SPRITE 12   | xy: { 0x130, 0x070 }
 |09CD6F| db $0A, $0F, $D3 ; SPRITE D3   | xy: { 0x0F0, 0x0A0 }
@@ -15427,24 +15455,28 @@ Overworld_Sprites_Screen65:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D1| dw Overworld_Sprites_Screen68 and |09CAF1| dw Overworld_Sprites_Screen68.
 Overworld_Sprites_Screen68:
 |09CD7F| db $11, $0E, $D5 ; SPRITE D5   | xy: { 0x0E0, 0x110 }
 |09CD82| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D3| dw Overworld_Sprites_Screen69 and |09CAF3| dw Overworld_Sprites_Screen69.
 Overworld_Sprites_Screen69:
 |09CD83| db $09, $06, $1A ; SPRITE 1A   | xy: { 0x060, 0x090 }
 |09CD86| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D5| dw Overworld_Sprites_Screen6A and |09CAF5| dw Overworld_Sprites_Screen6A.
 Overworld_Sprites_Screen6A:
 |09CD87| db $0F, $0E, $2E ; SPRITE 2E   | xy: { 0x0E0, 0x0F0 }
 |09CD8A| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D7| dw Overworld_Sprites_Screen6B and |09CAF7| dw Overworld_Sprites_Screen6B.
 Overworld_Sprites_Screen6B:
 |09CD8B| db $08, $16, $25 ; SPRITE 25   | xy: { 0x160, 0x080 }
 |09CD8E| db $09, $08, $22 ; SPRITE 22   | xy: { 0x080, 0x090 }
@@ -15455,6 +15487,7 @@ Overworld_Sprites_Screen6B:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D9| dw Overworld_Sprites_Screen6C and |09CAF9| dw Overworld_Sprites_Screen6C.
 Overworld_Sprites_Screen6C:
 |09CD9B| db $06, $15, $0E ; SPRITE 0E   | xy: { 0x150, 0x060 }
 |09CD9E| db $0A, $15, $12 ; SPRITE 12   | xy: { 0x150, 0x0A0 }
@@ -15465,6 +15498,7 @@ Overworld_Sprites_Screen6C:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9DB| dw Overworld_Sprites_Screen6D and |09CAFB| dw Overworld_Sprites_Screen6D.
 Overworld_Sprites_Screen6D:
 |09CDAB| db $05, $0F, $22 ; SPRITE 22   | xy: { 0x0F0, 0x050 }
 |09CDAE| db $07, $0D, $11 ; SPRITE 11   | xy: { 0x0D0, 0x070 }
@@ -15476,6 +15510,7 @@ Overworld_Sprites_Screen6D:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9DD| dw Overworld_Sprites_Screen6E and |09CAFD| dw Overworld_Sprites_Screen6E.
 Overworld_Sprites_Screen6E:
 |09CDBE| db $08, $0C, $DA ; SPRITE DA   | xy: { 0x0C0, 0x080 }
 |09CDC1| db $09, $10, $79 ; SPRITE 79   | xy: { 0x100, 0x090 }
@@ -15487,6 +15522,7 @@ Overworld_Sprites_Screen6E:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9DF| dw Overworld_Sprites_Screen6F and |09CAFF| dw Overworld_Sprites_Screen6F.
 Overworld_Sprites_Screen6F:
 |09CDD1| db $08, $0D, $0E ; SPRITE 0E   | xy: { 0x0D0, 0x080 }
 |09CDD4| db $08, $0F, $0E ; SPRITE 0E   | xy: { 0x0F0, 0x080 }
@@ -15497,6 +15533,7 @@ Overworld_Sprites_Screen6F:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E1| dw Overworld_Sprites_Screen70 and |09CB01| dw Overworld_Sprites_Screen70.
 Overworld_Sprites_Screen70:
 |09CDE1| db $1B, $21, $00 ; SPRITE 00   | xy: { 0x210, 0x1B0 }
 |09CDE4| db $1C, $2B, $55 ; SPRITE 55   | xy: { 0x2B0, 0x1C0 }
@@ -15514,6 +15551,7 @@ Overworld_Sprites_Screen70:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E3| dw Overworld_Sprites_Screen72, |09C9E5| dw Overworld_Sprites_Screen72, |09CB03| dw Overworld_Sprites_Screen72, and |09CB05| dw Overworld_Sprites_Screen72.
 Overworld_Sprites_Screen72:
 |09CE06| db $0B, $1B, $25 ; SPRITE 25   | xy: { 0x1B0, 0x0B0 }
 |09CE09| db $0D, $10, $41 ; SPRITE 41   | xy: { 0x100, 0x0D0 }
@@ -15524,6 +15562,7 @@ Overworld_Sprites_Screen72:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E7| dw Overworld_Sprites_Screen73 and |09CB07| dw Overworld_Sprites_Screen73.
 Overworld_Sprites_Screen73:
 |09CE16| db $0C, $17, $AA ; SPRITE AA   | xy: { 0x170, 0x0C0 }
 |09CE19| db $0D, $09, $12 ; SPRITE 12   | xy: { 0x090, 0x0D0 }
@@ -15534,6 +15573,7 @@ Overworld_Sprites_Screen73:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E9| dw Overworld_Sprites_Screen74 and |09CB09| dw Overworld_Sprites_Screen74.
 Overworld_Sprites_Screen74:
 |09CE26| db $0D, $0B, $12 ; SPRITE 12   | xy: { 0x0B0, 0x0D0 }
 |09CE29| db $0E, $17, $33 ; SPRITE 33   | xy: { 0x170, 0x0E0 }
@@ -15546,6 +15586,7 @@ Overworld_Sprites_Screen74:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9EB| dw Overworld_Sprites_Screen75 and |09CB0B| dw Overworld_Sprites_Screen75.
 Overworld_Sprites_Screen75:
 |09CE3C| db $05, $0A, $D3 ; SPRITE D3   | xy: { 0x0A0, 0x050 }
 |09CE3F| db $07, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x070 }
@@ -15573,6 +15614,7 @@ Overworld_Sprites_Screen75:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9ED| dw Overworld_Sprites_Screen77, |09C9EF| dw Overworld_Sprites_Screen77, |09CB0D| dw Overworld_Sprites_Screen77, and |09CB0F| dw Overworld_Sprites_Screen77.
 Overworld_Sprites_Screen77:
 |09CE7F| db $08, $11, $08 ; SPRITE 08   | xy: { 0x110, 0x080 }
 |09CE82| db $0A, $09, $D3 ; SPRITE D3   | xy: { 0x090, 0x0A0 }
@@ -15584,6 +15626,7 @@ Overworld_Sprites_Screen77:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9F5| dw Overworld_Sprites_Screen7A and |09CB15| dw Overworld_Sprites_Screen7A.
 Overworld_Sprites_Screen7A:
 |09CE92| db $07, $06, $11 ; SPRITE 11   | xy: { 0x060, 0x070 }
 |09CE95| db $09, $16, $22 ; SPRITE 22   | xy: { 0x160, 0x090 }
@@ -15593,6 +15636,7 @@ Overworld_Sprites_Screen7A:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9F7| dw Overworld_Sprites_Screen7B and |09CB17| dw Overworld_Sprites_Screen7B.
 Overworld_Sprites_Screen7B:
 |09CE9F| db $06, $12, $A9 ; SPRITE A9   | xy: { 0x120, 0x060 }
 |09CEA2| db $0A, $16, $AA ; SPRITE AA   | xy: { 0x160, 0x0A0 }
@@ -15604,6 +15648,7 @@ Overworld_Sprites_Screen7B:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9F9| dw Overworld_Sprites_Screen7C and |09CB19| dw Overworld_Sprites_Screen7C.
 Overworld_Sprites_Screen7C:
 |09CEB2| db $05, $03, $D3 ; SPRITE D3   | xy: { 0x030, 0x050 }
 |09CEB5| db $06, $07, $41 ; SPRITE 41   | xy: { 0x070, 0x060 }
@@ -15615,6 +15660,7 @@ Overworld_Sprites_Screen7C:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9FF| dw Overworld_Sprites_Screen7F and |09CB1F| dw Overworld_Sprites_Screen7F.
 Overworld_Sprites_Screen7F:
 |09CEC5| db $06, $10, $A8 ; SPRITE A8   | xy: { 0x100, 0x060 }
 |09CEC8| db $06, $16, $08 ; SPRITE 08   | xy: { 0x160, 0x060 }
@@ -15627,6 +15673,7 @@ Overworld_Sprites_Screen7F:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA01| dw Overworld_Sprites_Screen80 and |09CB21| dw Overworld_Sprites_Screen80.
 Overworld_Sprites_Screen80:
 |09CEDB| db $08, $07, $62 ; SPRITE 62   | xy: { 0x070, 0x080 }
 |09CEDE| db $0A, $07, $B3 ; SPRITE B3   | xy: { 0x070, 0x0A0 }
@@ -15640,6 +15687,7 @@ Overworld_Sprites_Screen80:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA03| dw Overworld_Sprites_Screen81 and |09CB23| dw Overworld_Sprites_Screen81.
 Overworld_Sprites_Screen81:
 |09CEF4| db $26, $1B, $EB ; SPRITE EB   | xy: { 0x1B0, 0x260 }
 |09CEF7| db $06, $0A, $56 ; SPRITE 56   | xy: { 0x0A0, 0x060 }
@@ -15674,6 +15722,7 @@ Overworld_Sprites_Screen81:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C901| dw Overworld_Sprites_Screen00_1.
 Overworld_Sprites_Screen00_1:
 |09CF4C| db $12, $07, $E8 ; SPRITE E8   | xy: { 0x070, 0x120 }
 |09CF4F| db $0B, $12, $00 ; SPRITE 00   | xy: { 0x120, 0x0B0 }
@@ -15694,6 +15743,7 @@ Overworld_Sprites_Screen00_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C905| dw Overworld_Sprites_Screen02_1.
 Overworld_Sprites_Screen02_1:
 |09CF7A| db $13, $04, $0D ; SPRITE 0D   | xy: { 0x040, 0x130 }
 |09CF7D| db $13, $0C, $2C ; SPRITE 2C   | xy: { 0x0C0, 0x130 }
@@ -15702,6 +15752,7 @@ Overworld_Sprites_Screen02_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C907| dw Overworld_Sprites_Screen03_1.
 Overworld_Sprites_Screen03_1:
 |09CF84| db $00, $00, $F4 ; OVERLORD 02 | xy: { 0x000, 0x000 }
 |09CF87| db $04, $0B, $F2 ; SPRITE F2   | xy: { 0x0B0, 0x040 }
@@ -15718,6 +15769,7 @@ Overworld_Sprites_Screen03_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C90B| dw Overworld_Sprites_Screen05_1.
 Overworld_Sprites_Screen05_1:
 |09CFA6| db $0E, $1E, $27 ; SPRITE 27   | xy: { 0x1E0, 0x0E0 }
 |09CFA9| db $0F, $1F, $C9 ; SPRITE C9   | xy: { 0x1F0, 0x0F0 }
@@ -15736,6 +15788,7 @@ Overworld_Sprites_Screen05_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C90F| dw Overworld_Sprites_Screen07_1.
 Overworld_Sprites_Screen07_1:
 |09CFCE| db $07, $0E, $27 ; SPRITE 27   | xy: { 0x0E0, 0x070 }
 |09CFD1| db $0D, $0A, $27 ; SPRITE 27   | xy: { 0x0A0, 0x0D0 }
@@ -15746,6 +15799,7 @@ Overworld_Sprites_Screen07_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C915| dw Overworld_Sprites_Screen0A_1.
 Overworld_Sprites_Screen0A_1:
 |09CFDE| db $04, $0E, $79 ; SPRITE 79   | xy: { 0x0E0, 0x040 }
 |09CFE1| db $06, $0E, $33 ; SPRITE 33   | xy: { 0x0E0, 0x060 }
@@ -15761,6 +15815,7 @@ Overworld_Sprites_Screen0A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C91F| dw Overworld_Sprites_Screen0F_1.
 Overworld_Sprites_Screen0F_1:
 |09CFFD| db $02, $06, $37 ; SPRITE 37   | xy: { 0x060, 0x020 }
 |09D000| db $0D, $0D, $58 ; SPRITE 58   | xy: { 0x0D0, 0x0D0 }
@@ -15773,6 +15828,7 @@ Overworld_Sprites_Screen0F_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C921| dw Overworld_Sprites_Screen10_1.
 Overworld_Sprites_Screen10_1:
 |09D013| db $0C, $05, $42 ; SPRITE 42   | xy: { 0x050, 0x0C0 }
 |09D016| db $0C, $07, $AC ; SPRITE AC   | xy: { 0x070, 0x0C0 }
@@ -15782,6 +15838,7 @@ Overworld_Sprites_Screen10_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C923| dw Overworld_Sprites_Screen11_1.
 Overworld_Sprites_Screen11_1:
 |09D020| db $0C, $17, $42 ; SPRITE 42   | xy: { 0x170, 0x0C0 }
 |09D023| db $0D, $1A, $42 ; SPRITE 42   | xy: { 0x1A0, 0x0D0 }
@@ -15791,6 +15848,7 @@ Overworld_Sprites_Screen11_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C925| dw Overworld_Sprites_Screen12_1.
 Overworld_Sprites_Screen12_1:
 |09D02D| db $0E, $15, $42 ; SPRITE 42   | xy: { 0x150, 0x0E0 }
 |09D030| db $10, $07, $42 ; SPRITE 42   | xy: { 0x070, 0x100 }
@@ -15800,6 +15858,7 @@ Overworld_Sprites_Screen12_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C927| dw Overworld_Sprites_Screen13_1.
 Overworld_Sprites_Screen13_1:
 |09D03A| db $09, $18, $AC ; SPRITE AC   | xy: { 0x180, 0x090 }
 |09D03D| db $17, $11, $42 ; SPRITE 42   | xy: { 0x110, 0x170 }
@@ -15807,6 +15866,7 @@ Overworld_Sprites_Screen13_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C929| dw Overworld_Sprites_Screen14_1.
 Overworld_Sprites_Screen14_1:
 |09D041| db $11, $15, $48 ; SPRITE 48   | xy: { 0x150, 0x110 }
 |09D044| db $19, $11, $42 ; SPRITE 42   | xy: { 0x110, 0x190 }
@@ -15817,6 +15877,7 @@ Overworld_Sprites_Screen14_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C92B| dw Overworld_Sprites_Screen15_1.
 Overworld_Sprites_Screen15_1:
 |09D051| db $09, $11, $BA ; SPRITE BA   | xy: { 0x110, 0x090 }
 |09D054| db $0E, $16, $41 ; SPRITE 41   | xy: { 0x160, 0x0E0 }
@@ -15826,6 +15887,7 @@ Overworld_Sprites_Screen15_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C92D| dw Overworld_Sprites_Screen16_1.
 Overworld_Sprites_Screen16_1:
 |09D05E| db $0A, $0D, $0D ; SPRITE 0D   | xy: { 0x0D0, 0x0A0 }
 |09D061| db $15, $0F, $36 ; SPRITE 36   | xy: { 0x0F0, 0x150 }
@@ -15834,6 +15896,7 @@ Overworld_Sprites_Screen16_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C92F| dw Overworld_Sprites_Screen17_1.
 Overworld_Sprites_Screen17_1:
 |09D068| db $08, $18, $0D ; SPRITE 0D   | xy: { 0x180, 0x080 }
 |09D06B| db $0A, $17, $0D ; SPRITE 0D   | xy: { 0x170, 0x0A0 }
@@ -15844,6 +15907,7 @@ Overworld_Sprites_Screen17_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C931| dw Overworld_Sprites_Screen18_1.
 Overworld_Sprites_Screen18_1:
 |09D078| db $0A, $18, $E3 ; SPRITE E3   | xy: { 0x180, 0x0A0 }
 |09D07B| db $17, $0C, $F3 ; OVERLORD 01 | xy: { 0x0C0, 0x170 }
@@ -15862,6 +15926,7 @@ Overworld_Sprites_Screen18_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C935| dw Overworld_Sprites_Screen1A_1.
 Overworld_Sprites_Screen1A_1:
 |09D0A0| db $0C, $14, $41 ; SPRITE 41   | xy: { 0x140, 0x0C0 }
 |09D0A3| db $0E, $0C, $42 ; SPRITE 42   | xy: { 0x0C0, 0x0E0 }
@@ -15873,6 +15938,7 @@ Overworld_Sprites_Screen1A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C937| dw Overworld_Sprites_Screen1B_1.
 Overworld_Sprites_Screen1B_1:
 |09D0B3| db $06, $1F, $40 ; SPRITE 40   | xy: { 0x1F0, 0x060 }
 |09D0B6| db $11, $09, $49 ; SPRITE 49   | xy: { 0x090, 0x110 }
@@ -15891,6 +15957,7 @@ Overworld_Sprites_Screen1B_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C93B| dw Overworld_Sprites_Screen1D_1.
 Overworld_Sprites_Screen1D_1:
 |09D0DB| db $06, $0B, $AC ; SPRITE AC   | xy: { 0x0B0, 0x060 }
 |09D0DE| db $0C, $1B, $46 ; SPRITE 46   | xy: { 0x1B0, 0x0C0 }
@@ -15901,6 +15968,7 @@ Overworld_Sprites_Screen1D_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C93D| dw Overworld_Sprites_Screen1E_1.
 Overworld_Sprites_Screen1E_1:
 |09D0EB| db $08, $13, $51 ; SPRITE 51   | xy: { 0x130, 0x080 }
 |09D0EE| db $0E, $0E, $51 ; SPRITE 51   | xy: { 0x0E0, 0x0E0 }
@@ -15925,6 +15993,7 @@ Overworld_Sprites_Screen1E_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C945| dw Overworld_Sprites_Screen22_1.
 Overworld_Sprites_Screen22_1:
 |09D125| db $04, $0C, $D1 ; SPRITE D1   | xy: { 0x0C0, 0x040 }
 |09D128| db $12, $17, $42 ; SPRITE 42   | xy: { 0x170, 0x120 }
@@ -15933,6 +16002,7 @@ Overworld_Sprites_Screen22_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C94B| dw Overworld_Sprites_Screen25_1.
 Overworld_Sprites_Screen25_1:
 |09D12F| db $08, $0F, $08 ; SPRITE 08   | xy: { 0x0F0, 0x080 }
 |09D132| db $0C, $05, $08 ; SPRITE 08   | xy: { 0x050, 0x0C0 }
@@ -15946,6 +16016,7 @@ Overworld_Sprites_Screen25_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C951| dw Overworld_Sprites_Screen28_1.
 Overworld_Sprites_Screen28_1:
 |09D148| db $13, $07, $EB ; SPRITE EB   | xy: { 0x070, 0x130 }
 |09D14B| db $12, $08, $30 ; SPRITE 30   | xy: { 0x080, 0x120 }
@@ -15954,6 +16025,7 @@ Overworld_Sprites_Screen28_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C955| dw Overworld_Sprites_Screen2A_1.
 Overworld_Sprites_Screen2A_1:
 |09D152| db $09, $09, $1D ; SPRITE 1D   | xy: { 0x090, 0x090 }
 |09D155| db $0C, $0E, $9E ; SPRITE 9E   | xy: { 0x0E0, 0x0C0 }
@@ -15966,6 +16038,7 @@ Overworld_Sprites_Screen2A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C957| dw Overworld_Sprites_Screen2B_1.
 Overworld_Sprites_Screen2B_1:
 |09D168| db $0D, $16, $E3 ; SPRITE E3   | xy: { 0x160, 0x0D0 }
 |09D16B| db $11, $14, $42 ; SPRITE 42   | xy: { 0x140, 0x110 }
@@ -15975,6 +16048,7 @@ Overworld_Sprites_Screen2B_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C959| dw Overworld_Sprites_Screen2C_1.
 Overworld_Sprites_Screen2C_1:
 |09D175| db $14, $18, $42 ; SPRITE 42   | xy: { 0x180, 0x140 }
 |09D178| db $19, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x190 }
@@ -15982,6 +16056,7 @@ Overworld_Sprites_Screen2C_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C95B| dw Overworld_Sprites_Screen2D_1.
 Overworld_Sprites_Screen2D_1:
 |09D17C| db $0B, $13, $42 ; SPRITE 42   | xy: { 0x130, 0x0B0 }
 |09D17F| db $10, $10, $46 ; SPRITE 46   | xy: { 0x100, 0x100 }
@@ -15990,6 +16065,7 @@ Overworld_Sprites_Screen2D_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C95D| dw Overworld_Sprites_Screen2E_1.
 Overworld_Sprites_Screen2E_1:
 |09D186| db $0C, $0E, $41 ; SPRITE 41   | xy: { 0x0E0, 0x0C0 }
 |09D189| db $0E, $17, $41 ; SPRITE 41   | xy: { 0x170, 0x0E0 }
@@ -15999,6 +16075,7 @@ Overworld_Sprites_Screen2E_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C95F| dw Overworld_Sprites_Screen2F_1.
 Overworld_Sprites_Screen2F_1:
 |09D193| db $0C, $0F, $41 ; SPRITE 41   | xy: { 0x0F0, 0x0C0 }
 |09D196| db $17, $07, $51 ; SPRITE 51   | xy: { 0x070, 0x170 }
@@ -16007,6 +16084,7 @@ Overworld_Sprites_Screen2F_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C961| dw Overworld_Sprites_Screen30_1.
 Overworld_Sprites_Screen30_1:
 |09D19D| db $14, $12, $57 ; SPRITE 57   | xy: { 0x120, 0x140 }
 |09D1A0| db $19, $12, $B3 ; SPRITE B3   | xy: { 0x120, 0x190 }
@@ -16035,6 +16113,7 @@ Overworld_Sprites_Screen30_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C965| dw Overworld_Sprites_Screen32_1.
 Overworld_Sprites_Screen32_1:
 |09D1E3| db $09, $1A, $D8 ; SPRITE D8   | xy: { 0x1A0, 0x090 }
 |09D1E6| db $0B, $0B, $41 ; SPRITE 41   | xy: { 0x0B0, 0x0B0 }
@@ -16044,6 +16123,7 @@ Overworld_Sprites_Screen32_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C967| dw Overworld_Sprites_Screen33_1.
 Overworld_Sprites_Screen33_1:
 |09D1F0| db $0B, $15, $47 ; SPRITE 47   | xy: { 0x150, 0x0B0 }
 |09D1F3| db $0E, $09, $46 ; SPRITE 46   | xy: { 0x090, 0x0E0 }
@@ -16053,6 +16133,7 @@ Overworld_Sprites_Screen33_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C969| dw Overworld_Sprites_Screen34_1.
 Overworld_Sprites_Screen34_1:
 |09D1FD| db $0D, $0B, $46 ; SPRITE 46   | xy: { 0x0B0, 0x0D0 }
 |09D200| db $11, $15, $4D ; SPRITE 4D   | xy: { 0x150, 0x110 }
@@ -16065,6 +16146,7 @@ Overworld_Sprites_Screen34_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C96B| dw Overworld_Sprites_Screen35_1.
 Overworld_Sprites_Screen35_1:
 |09D213| db $07, $0E, $00 ; SPRITE 00   | xy: { 0x0E0, 0x070 }
 |09D216| db $09, $0D, $08 ; SPRITE 08   | xy: { 0x0D0, 0x090 }
@@ -16093,6 +16175,7 @@ Overworld_Sprites_Screen35_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C96F| dw Overworld_Sprites_Screen37_1.
 Overworld_Sprites_Screen37_1:
 |09D259| db $08, $08, $58 ; SPRITE 58   | xy: { 0x080, 0x080 }
 |09D25C| db $08, $10, $58 ; SPRITE 58   | xy: { 0x100, 0x080 }
@@ -16104,6 +16187,7 @@ Overworld_Sprites_Screen37_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C975| dw Overworld_Sprites_Screen3A_1.
 Overworld_Sprites_Screen3A_1:
 |09D26C| db $05, $17, $39 ; SPRITE 39   | xy: { 0x170, 0x050 }
 |09D26F| db $09, $0E, $00 ; SPRITE 00   | xy: { 0x0E0, 0x090 }
@@ -16113,6 +16197,7 @@ Overworld_Sprites_Screen3A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C977| dw Overworld_Sprites_Screen3B_1.
 Overworld_Sprites_Screen3B_1:
 |09D279| db $06, $13, $47 ; SPRITE 47   | xy: { 0x130, 0x060 }
 |09D27C| db $0A, $0C, $46 ; SPRITE 46   | xy: { 0x0C0, 0x0A0 }
@@ -16126,6 +16211,7 @@ Overworld_Sprites_Screen3B_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C979| dw Overworld_Sprites_Screen3C_1.
 Overworld_Sprites_Screen3C_1:
 |09D292| db $0C, $08, $47 ; SPRITE 47   | xy: { 0x080, 0x0C0 }
 |09D295| db $0F, $14, $08 ; SPRITE 08   | xy: { 0x140, 0x0F0 }
@@ -16138,6 +16224,7 @@ Overworld_Sprites_Screen3C_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C97F| dw Overworld_Sprites_Screen3F_1.
 Overworld_Sprites_Screen3F_1:
 |09D2A8| db $04, $11, $08 ; SPRITE 08   | xy: { 0x110, 0x040 }
 |09D2AB| db $05, $16, $08 ; SPRITE 08   | xy: { 0x160, 0x050 }
@@ -16148,6 +16235,7 @@ Overworld_Sprites_Screen3F_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA21| dw Overworld_Sprites_Screen00_2.
 Overworld_Sprites_Screen00_2:
 |09D2B8| db $11, $0F, $41 ; SPRITE 41   | xy: { 0x0F0, 0x110 }
 |09D2BB| db $12, $07, $E8 ; SPRITE E8   | xy: { 0x070, 0x120 }
@@ -16167,12 +16255,14 @@ Overworld_Sprites_Screen00_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA25| dw Overworld_Sprites_Screen02_2.
 Overworld_Sprites_Screen02_2:
 |09D2E3| db $12, $0D, $3B ; SPRITE 3B   | xy: { 0x0D0, 0x120 }
 |09D2E6| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA27| dw Overworld_Sprites_Screen03_2.
 Overworld_Sprites_Screen03_2:
 |09D2E7| db $00, $00, $F4 ; OVERLORD 02 | xy: { 0x000, 0x000 }
 |09D2EA| db $04, $0B, $F2 ; SPRITE F2   | xy: { 0x0B0, 0x040 }
@@ -16193,6 +16283,7 @@ Overworld_Sprites_Screen03_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA2B| dw Overworld_Sprites_Screen05_2.
 Overworld_Sprites_Screen05_2:
 |09D315| db $0B, $07, $27 ; SPRITE 27   | xy: { 0x070, 0x0B0 }
 |09D318| db $0D, $08, $C9 ; SPRITE C9   | xy: { 0x080, 0x0D0 }
@@ -16213,6 +16304,7 @@ Overworld_Sprites_Screen05_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA2F| dw Overworld_Sprites_Screen07_2.
 Overworld_Sprites_Screen07_2:
 |09D343| db $07, $0E, $27 ; SPRITE 27   | xy: { 0x0E0, 0x070 }
 |09D346| db $0D, $0A, $27 ; SPRITE 27   | xy: { 0x0A0, 0x0D0 }
@@ -16223,6 +16315,7 @@ Overworld_Sprites_Screen07_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA35| dw Overworld_Sprites_Screen0A_2.
 Overworld_Sprites_Screen0A_2:
 |09D353| db $04, $0E, $79 ; SPRITE 79   | xy: { 0x0E0, 0x040 }
 |09D356| db $0D, $10, $41 ; SPRITE 41   | xy: { 0x100, 0x0D0 }
@@ -16235,6 +16328,7 @@ Overworld_Sprites_Screen0A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA3F| dw Overworld_Sprites_Screen0F_2.
 Overworld_Sprites_Screen0F_2:
 |09D369| db $02, $06, $37 ; SPRITE 37   | xy: { 0x060, 0x020 }
 |09D36C| db $0D, $0D, $58 ; SPRITE 58   | xy: { 0x0D0, 0x0D0 }
@@ -16247,6 +16341,7 @@ Overworld_Sprites_Screen0F_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA41| dw Overworld_Sprites_Screen10_2.
 Overworld_Sprites_Screen10_2:
 |09D37F| db $0C, $05, $41 ; SPRITE 41   | xy: { 0x050, 0x0C0 }
 |09D382| db $0C, $07, $AC ; SPRITE AC   | xy: { 0x070, 0x0C0 }
@@ -16257,6 +16352,7 @@ Overworld_Sprites_Screen10_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA43| dw Overworld_Sprites_Screen11_2.
 Overworld_Sprites_Screen11_2:
 |09D38F| db $0C, $17, $41 ; SPRITE 41   | xy: { 0x170, 0x0C0 }
 |09D392| db $0D, $1A, $41 ; SPRITE 41   | xy: { 0x1A0, 0x0D0 }
@@ -16266,6 +16362,7 @@ Overworld_Sprites_Screen11_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA45| dw Overworld_Sprites_Screen12_2.
 Overworld_Sprites_Screen12_2:
 |09D39C| db $0A, $14, $E3 ; SPRITE E3   | xy: { 0x140, 0x0A0 }
 |09D39F| db $0E, $15, $41 ; SPRITE 41   | xy: { 0x150, 0x0E0 }
@@ -16275,6 +16372,7 @@ Overworld_Sprites_Screen12_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA47| dw Overworld_Sprites_Screen13_2.
 Overworld_Sprites_Screen13_2:
 |09D3A9| db $09, $18, $79 ; SPRITE 79   | xy: { 0x180, 0x090 }
 |09D3AC| db $0C, $07, $DE ; SPRITE DE   | xy: { 0x070, 0x0C0 }
@@ -16284,6 +16382,7 @@ Overworld_Sprites_Screen13_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA49| dw Overworld_Sprites_Screen14_2.
 Overworld_Sprites_Screen14_2:
 |09D3B6| db $0D, $0D, $19 ; SPRITE 19   | xy: { 0x0D0, 0x0D0 }
 |09D3B9| db $0F, $19, $19 ; SPRITE 19   | xy: { 0x190, 0x0F0 }
@@ -16295,6 +16394,7 @@ Overworld_Sprites_Screen14_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA4B| dw Overworld_Sprites_Screen15_2.
 Overworld_Sprites_Screen15_2:
 |09D3C9| db $09, $11, $BA ; SPRITE BA   | xy: { 0x110, 0x090 }
 |09D3CC| db $0E, $16, $45 ; SPRITE 45   | xy: { 0x160, 0x0E0 }
@@ -16305,6 +16405,7 @@ Overworld_Sprites_Screen15_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA4D| dw Overworld_Sprites_Screen16_2.
 Overworld_Sprites_Screen16_2:
 |09D3D9| db $0A, $0D, $0D ; SPRITE 0D   | xy: { 0x0D0, 0x0A0 }
 |09D3DC| db $15, $0F, $36 ; SPRITE 36   | xy: { 0x0F0, 0x150 }
@@ -16313,6 +16414,7 @@ Overworld_Sprites_Screen16_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA4F| dw Overworld_Sprites_Screen17_2.
 Overworld_Sprites_Screen17_2:
 |09D3E3| db $08, $18, $0D ; SPRITE 0D   | xy: { 0x180, 0x080 }
 |09D3E6| db $0A, $17, $0D ; SPRITE 0D   | xy: { 0x170, 0x0A0 }
@@ -16323,6 +16425,7 @@ Overworld_Sprites_Screen17_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA51| dw Overworld_Sprites_Screen18_2.
 Overworld_Sprites_Screen18_2:
 |09D3F3| db $08, $12, $41 ; SPRITE 41   | xy: { 0x120, 0x080 }
 |09D3F6| db $0A, $18, $DB ; SPRITE DB   | xy: { 0x180, 0x0A0 }
@@ -16340,6 +16443,7 @@ Overworld_Sprites_Screen18_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA55| dw Overworld_Sprites_Screen1A_2.
 Overworld_Sprites_Screen1A_2:
 |09D418| db $08, $0F, $41 ; SPRITE 41   | xy: { 0x0F0, 0x080 }
 |09D41B| db $0E, $0C, $41 ; SPRITE 41   | xy: { 0x0C0, 0x0E0 }
@@ -16350,6 +16454,7 @@ Overworld_Sprites_Screen1A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA57| dw Overworld_Sprites_Screen1B_2.
 Overworld_Sprites_Screen1B_2:
 |09D428| db $0D, $06, $45 ; SPRITE 45   | xy: { 0x060, 0x0D0 }
 |09D42B| db $14, $16, $AC ; SPRITE AC   | xy: { 0x160, 0x140 }
@@ -16365,6 +16470,7 @@ Overworld_Sprites_Screen1B_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA5B| dw Overworld_Sprites_Screen1D_2.
 Overworld_Sprites_Screen1D_2:
 |09D447| db $06, $0B, $79 ; SPRITE 79   | xy: { 0x0B0, 0x060 }
 |09D44A| db $0C, $1B, $46 ; SPRITE 46   | xy: { 0x1B0, 0x0C0 }
@@ -16374,6 +16480,7 @@ Overworld_Sprites_Screen1D_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA5D| dw Overworld_Sprites_Screen1E_2.
 Overworld_Sprites_Screen1E_2:
 |09D454| db $0E, $0E, $51 ; SPRITE 51   | xy: { 0x0E0, 0x0E0 }
 |09D457| db $1A, $11, $45 ; SPRITE 45   | xy: { 0x110, 0x1A0 }
@@ -16399,6 +16506,7 @@ Overworld_Sprites_Screen1E_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA65| dw Overworld_Sprites_Screen22_2.
 Overworld_Sprites_Screen22_2:
 |09D491| db $04, $0C, $D1 ; SPRITE D1   | xy: { 0x0C0, 0x040 }
 |09D494| db $14, $0C, $0B ; SPRITE 0B   | xy: { 0x0C0, 0x140 }
@@ -16407,6 +16515,7 @@ Overworld_Sprites_Screen22_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA6B| dw Overworld_Sprites_Screen25_2.
 Overworld_Sprites_Screen25_2:
 |09D49B| db $08, $0E, $41 ; SPRITE 41   | xy: { 0x0E0, 0x080 }
 |09D49E| db $0C, $05, $41 ; SPRITE 41   | xy: { 0x050, 0x0C0 }
@@ -16416,6 +16525,7 @@ Overworld_Sprites_Screen25_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA71| dw Overworld_Sprites_Screen28_2.
 Overworld_Sprites_Screen28_2:
 |09D4A8| db $0C, $12, $41 ; SPRITE 41   | xy: { 0x120, 0x0C0 }
 |09D4AB| db $13, $07, $EB ; SPRITE EB   | xy: { 0x070, 0x130 }
@@ -16426,6 +16536,7 @@ Overworld_Sprites_Screen28_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA73| dw Overworld_Sprites_Screen29_2.
 Overworld_Sprites_Screen29_2:
 |09D4B8| db $05, $0E, $41 ; SPRITE 41   | xy: { 0x0E0, 0x050 }
 |09D4BB| db $0C, $0C, $45 ; SPRITE 45   | xy: { 0x0C0, 0x0C0 }
@@ -16434,6 +16545,7 @@ Overworld_Sprites_Screen29_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA75| dw Overworld_Sprites_Screen2A_2.
 Overworld_Sprites_Screen2A_2:
 |09D4C2| db $09, $09, $1D ; SPRITE 1D   | xy: { 0x090, 0x090 }
 |09D4C5| db $0C, $0E, $9E ; SPRITE 9E   | xy: { 0x0E0, 0x0C0 }
@@ -16448,6 +16560,7 @@ Overworld_Sprites_Screen2A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA77| dw Overworld_Sprites_Screen2B_2.
 Overworld_Sprites_Screen2B_2:
 |09D4DE| db $06, $08, $41 ; SPRITE 41   | xy: { 0x080, 0x060 }
 |09D4E1| db $0D, $16, $E3 ; SPRITE E3   | xy: { 0x160, 0x0D0 }
@@ -16458,6 +16571,7 @@ Overworld_Sprites_Screen2B_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA79| dw Overworld_Sprites_Screen2C_2.
 Overworld_Sprites_Screen2C_2:
 |09D4EE| db $14, $18, $41 ; SPRITE 41   | xy: { 0x180, 0x140 }
 |09D4F1| db $19, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x190 }
@@ -16465,6 +16579,7 @@ Overworld_Sprites_Screen2C_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA7B| dw Overworld_Sprites_Screen2D_2.
 Overworld_Sprites_Screen2D_2:
 |09D4F5| db $08, $0F, $0A ; SPRITE 0A   | xy: { 0x0F0, 0x080 }
 |09D4F8| db $0B, $12, $41 ; SPRITE 41   | xy: { 0x120, 0x0B0 }
@@ -16474,6 +16589,7 @@ Overworld_Sprites_Screen2D_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA7D| dw Overworld_Sprites_Screen2E_2.
 Overworld_Sprites_Screen2E_2:
 |09D502| db $09, $0C, $E3 ; SPRITE E3   | xy: { 0x0C0, 0x090 }
 |09D505| db $0B, $14, $79 ; SPRITE 79   | xy: { 0x140, 0x0B0 }
@@ -16485,6 +16601,7 @@ Overworld_Sprites_Screen2E_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA7F| dw Overworld_Sprites_Screen2F_2.
 Overworld_Sprites_Screen2F_2:
 |09D515| db $0C, $0F, $45 ; SPRITE 45   | xy: { 0x0F0, 0x0C0 }
 |09D518| db $17, $07, $51 ; SPRITE 51   | xy: { 0x070, 0x170 }
@@ -16493,6 +16610,7 @@ Overworld_Sprites_Screen2F_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA81| dw Overworld_Sprites_Screen30_2.
 Overworld_Sprites_Screen30_2:
 |09D51F| db $14, $12, $57 ; SPRITE 57   | xy: { 0x120, 0x140 }
 |09D522| db $19, $12, $B3 ; SPRITE B3   | xy: { 0x120, 0x190 }
@@ -16518,6 +16636,7 @@ Overworld_Sprites_Screen30_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA85| dw Overworld_Sprites_Screen32_2.
 Overworld_Sprites_Screen32_2:
 |09D55C| db $09, $1A, $D8 ; SPRITE D8   | xy: { 0x1A0, 0x090 }
 |09D55F| db $0C, $0B, $42 ; SPRITE 42   | xy: { 0x0B0, 0x0C0 }
@@ -16529,6 +16648,7 @@ Overworld_Sprites_Screen32_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA87| dw Overworld_Sprites_Screen33_2.
 Overworld_Sprites_Screen33_2:
 |09D56F| db $06, $13, $08 ; SPRITE 08   | xy: { 0x130, 0x060 }
 |09D572| db $0B, $14, $0A ; SPRITE 0A   | xy: { 0x140, 0x0B0 }
@@ -16539,6 +16659,7 @@ Overworld_Sprites_Screen33_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA89| dw Overworld_Sprites_Screen34_2.
 Overworld_Sprites_Screen34_2:
 |09D57F| db $0E, $17, $33 ; SPRITE 33   | xy: { 0x170, 0x0E0 }
 |09D582| db $13, $08, $00 ; SPRITE 00   | xy: { 0x080, 0x130 }
@@ -16549,6 +16670,7 @@ Overworld_Sprites_Screen34_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA8B| dw Overworld_Sprites_Screen35_2.
 Overworld_Sprites_Screen35_2:
 |09D58F| db $07, $0E, $00 ; SPRITE 00   | xy: { 0x0E0, 0x070 }
 |09D592| db $09, $0D, $08 ; SPRITE 08   | xy: { 0x0D0, 0x090 }
@@ -16577,6 +16699,7 @@ Overworld_Sprites_Screen35_2:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA8D| dw Overworld_Sprites_Screen37_2 and |09CA8F| dw Overworld_Sprites_Screen37_2.
 Overworld_Sprites_Screen37_2:
 |09D5D5| db $08, $08, $58 ; SPRITE 58   | xy: { 0x080, 0x080 }
 |09D5D8| db $08, $10, $58 ; SPRITE 58   | xy: { 0x100, 0x080 }
@@ -16587,6 +16710,7 @@ Overworld_Sprites_Screen37_2:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA91| dw Overworld_Sprites_Screen3A_2, |09CA93| dw Overworld_Sprites_Screen3A_2, and |09CA95| dw Overworld_Sprites_Screen3A_2.
 Overworld_Sprites_Screen3A_2:
 |09D5E5| db $05, $17, $39 ; SPRITE 39   | xy: { 0x170, 0x050 }
 |09D5E8| db $0A, $0B, $3E ; SPRITE 3E   | xy: { 0x0B0, 0x0A0 }
@@ -16600,6 +16724,7 @@ Overworld_Sprites_Screen3A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA97| dw Overworld_Sprites_Screen3B_2.
 Overworld_Sprites_Screen3B_2:
 |09D5FE| db $0D, $13, $D2 ; SPRITE D2   | xy: { 0x130, 0x0D0 }
 |09D601| db $0F, $0C, $08 ; SPRITE 08   | xy: { 0x0C0, 0x0F0 }
@@ -16611,6 +16736,7 @@ Overworld_Sprites_Screen3B_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA99| dw Overworld_Sprites_Screen3C_2.
 Overworld_Sprites_Screen3C_2:
 |09D611| db $09, $0B, $00 ; SPRITE 00   | xy: { 0x0B0, 0x090 }
 |09D614| db $0A, $08, $41 ; SPRITE 41   | xy: { 0x080, 0x0A0 }
@@ -16621,6 +16747,7 @@ Overworld_Sprites_Screen3C_2:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA9B| dw Overworld_Sprites_Screen3F_2, |09CA9D| dw Overworld_Sprites_Screen3F_2, and |09CA9F| dw Overworld_Sprites_Screen3F_2.
 Overworld_Sprites_Screen3F_2:
 |09D621| db $05, $16, $0A ; SPRITE 0A   | xy: { 0x160, 0x050 }
 |09D624| db $0C, $07, $BA ; SPRITE BA   | xy: { 0x070, 0x0C0 }
@@ -17047,6 +17174,7 @@ RoomData_SpritePointers:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D62E| dw RoomData_Sprites_Room0000.
 RoomData_Sprites_Room0000:
 |09D92E| db $00 ; Unlayered OAM
 |09D92F| db $05, $17, $D6 ; SPRITE D6   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -17054,6 +17182,7 @@ RoomData_Sprites_Room0000:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D632| dw RoomData_Sprites_Room0002.
 RoomData_Sprites_Room0002:
 |09D933| db $00 ; Unlayered OAM
 |09D934| db $85, $12, $6D ; SPRITE 6D   | xy: { 0x120, 0x050, L } | s: 0x00
@@ -17076,6 +17205,7 @@ RoomData_Sprites_Room0002:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D636| dw RoomData_Sprites_Room0004.
 RoomData_Sprites_Room0004:
 |09D965| db $00 ; Unlayered OAM
 |09D966| db $04, $09, $1E ; SPRITE 1E   | xy: { 0x090, 0x040, U } | s: 0x00
@@ -17098,6 +17228,7 @@ RoomData_Sprites_Room0004:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D63A| dw RoomData_Sprites_Room0006.
 RoomData_Sprites_Room0006:
 |09D997| db $00 ; Unlayered OAM
 |09D998| db $17, $07, $8C ; SPRITE 8C   | xy: { 0x070, 0x170, U } | s: 0x00
@@ -17118,6 +17249,7 @@ RoomData_Sprites_Room0006:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D63C| dw RoomData_Sprites_Room0007.
 RoomData_Sprites_Room0007:
 |09D9C3| db $00 ; Unlayered OAM
 |09D9C4| db $0E, $12, $09 ; SPRITE 09   | xy: { 0x120, 0x0E0, U } | s: 0x00
@@ -17125,6 +17257,7 @@ RoomData_Sprites_Room0007:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D63E| dw RoomData_Sprites_Room0008.
 RoomData_Sprites_Room0008:
 |09D9C8| db $00 ; Unlayered OAM
 |09D9C9| db $16, $07, $C8 ; SPRITE C8   | xy: { 0x070, 0x160, U } | s: 0x00
@@ -17132,6 +17265,7 @@ RoomData_Sprites_Room0008:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D640| dw RoomData_Sprites_Room0009.
 RoomData_Sprites_Room0009:
 |09D9CD| db $00 ; Unlayered OAM
 |09D9CE| db $08, $07, $C5 ; SPRITE C5   | xy: { 0x070, 0x080, U } | s: 0x00
@@ -17141,6 +17275,7 @@ RoomData_Sprites_Room0009:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D642| dw RoomData_Sprites_Room000A.
 RoomData_Sprites_Room000A:
 |09D9D8| db $00 ; Unlayered OAM
 |09D9D9| db $08, $17, $8E ; SPRITE 8E   | xy: { 0x170, 0x080, U } | s: 0x00
@@ -17154,6 +17289,7 @@ RoomData_Sprites_Room000A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D644| dw RoomData_Sprites_Room000B.
 RoomData_Sprites_Room000B:
 |09D9EF| db $00 ; Unlayered OAM
 |09D9F0| db $04, $1C, $1E ; SPRITE 1E   | xy: { 0x1C0, 0x040, U } | s: 0x00
@@ -17170,6 +17306,7 @@ RoomData_Sprites_Room000B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D648| dw RoomData_Sprites_Room000D.
 RoomData_Sprites_Room000D:
 |09DA0F| db $00 ; Unlayered OAM
 |09DA10| db $15, $07, $7A ; SPRITE 7A   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -17177,6 +17314,7 @@ RoomData_Sprites_Room000D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D64A| dw RoomData_Sprites_Room000E.
 RoomData_Sprites_Room000E:
 |09DA14| db $00 ; Unlayered OAM
 |09DA15| db $12, $16, $A1 ; SPRITE A1   | xy: { 0x160, 0x120, U } | s: 0x00
@@ -17188,6 +17326,7 @@ RoomData_Sprites_Room000E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D650| dw RoomData_Sprites_Room0011.
 RoomData_Sprites_Room0011:
 |09DA25| db $00 ; Unlayered OAM
 |09DA26| db $0A, $17, $6D ; SPRITE 6D   | xy: { 0x170, 0x0A0, U } | s: 0x00
@@ -17202,6 +17341,7 @@ RoomData_Sprites_Room0011:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D652| dw RoomData_Sprites_Room0012.
 RoomData_Sprites_Room0012:
 |09DA3F| db $00 ; Unlayered OAM
 |09DA40| db $07, $0F, $73 ; SPRITE 73   | xy: { 0x0F0, 0x070, U } | s: 0x00
@@ -17210,6 +17350,7 @@ RoomData_Sprites_Room0012:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D654| dw RoomData_Sprites_Room0013.
 RoomData_Sprites_Room0013:
 |09DA47| db $00 ; Unlayered OAM
 |09DA48| db $11, $14, $1E ; SPRITE 1E   | xy: { 0x140, 0x110, U } | s: 0x00
@@ -17227,6 +17368,7 @@ RoomData_Sprites_Room0013:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D656| dw RoomData_Sprites_Room0014.
 RoomData_Sprites_Room0014:
 |09DA6A| db $01 ; Layered OAM
 |09DA6B| db $84, $0C, $B0 ; SPRITE B0   | xy: { 0x0C0, 0x040, L } | s: 0x00
@@ -17243,6 +17385,7 @@ RoomData_Sprites_Room0014:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D658| dw RoomData_Sprites_Room0015.
 RoomData_Sprites_Room0015:
 |09DA8A| db $01 ; Layered OAM
 |09DA8B| db $8C, $04, $AE ; SPRITE AE   | xy: { 0x040, 0x0C0, L } | s: 0x00
@@ -17259,6 +17402,7 @@ RoomData_Sprites_Room0015:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D65A| dw RoomData_Sprites_Room0016.
 RoomData_Sprites_Room0016:
 |09DAAA| db $00 ; Unlayered OAM
 |09DAAB| db $07, $15, $8F ; SPRITE 8F   | xy: { 0x150, 0x070, U } | s: 0x00
@@ -17272,6 +17416,7 @@ RoomData_Sprites_Room0016:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D65C| dw RoomData_Sprites_Room0017.
 RoomData_Sprites_Room0017:
 |09DAC1| db $00 ; Unlayered OAM
 |09DAC2| db $0B, $07, $93 ; SPRITE 93   | xy: { 0x070, 0x0B0, U } | s: 0x00
@@ -17287,6 +17432,7 @@ RoomData_Sprites_Room0017:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D660| dw RoomData_Sprites_Room0019.
 RoomData_Sprites_Room0019:
 |09DADE| db $00 ; Unlayered OAM
 |09DADF| db $0A, $16, $86 ; SPRITE 86   | xy: { 0x160, 0x0A0, U } | s: 0x00
@@ -17297,6 +17443,7 @@ RoomData_Sprites_Room0019:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D662| dw RoomData_Sprites_Room001A.
 RoomData_Sprites_Room001A:
 |09DAEC| db $00 ; Unlayered OAM
 |09DAED| db $06, $08, $13 ; SPRITE 13   | xy: { 0x080, 0x060, U } | s: 0x00
@@ -17314,6 +17461,7 @@ RoomData_Sprites_Room001A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D664| dw RoomData_Sprites_Room001B.
 RoomData_Sprites_Room001B:
 |09DB0F| db $00 ; Unlayered OAM
 |09DB10| db $04, $07, $1E ; SPRITE 1E   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -17326,6 +17474,7 @@ RoomData_Sprites_Room001B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D666| dw RoomData_Sprites_Room001C.
 RoomData_Sprites_Room001C:
 |09DB23| db $00 ; Unlayered OAM
 |09DB24| db $15, $14, $53 ; SPRITE 53   | xy: { 0x140, 0x150, U } | s: 0x00
@@ -17343,6 +17492,7 @@ RoomData_Sprites_Room001C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D66A| dw RoomData_Sprites_Room001E.
 RoomData_Sprites_Room001E:
 |09DB46| db $00 ; Unlayered OAM
 |09DB47| db $09, $1A, $1E ; SPRITE 1E   | xy: { 0x1A0, 0x090, U } | s: 0x00
@@ -17356,6 +17506,7 @@ RoomData_Sprites_Room001E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D66C| dw RoomData_Sprites_Room001F.
 RoomData_Sprites_Room001F:
 |09DB5D| db $00 ; Unlayered OAM
 |09DB5E| db $15, $04, $99 ; SPRITE 99   | xy: { 0x040, 0x150, U } | s: 0x00
@@ -17370,6 +17521,7 @@ RoomData_Sprites_Room001F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D66E| dw RoomData_Sprites_Room0020.
 RoomData_Sprites_Room0020:
 |09DB77| db $00 ; Unlayered OAM
 |09DB78| db $15, $07, $7A ; SPRITE 7A   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -17377,6 +17529,7 @@ RoomData_Sprites_Room0020:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D670| dw RoomData_Sprites_Room0021.
 RoomData_Sprites_Room0021:
 |09DB7C| db $00 ; Unlayered OAM
 |09DB7D| db $06, $05, $6D ; SPRITE 6D   | xy: { 0x050, 0x060, U } | s: 0x00
@@ -17395,6 +17548,7 @@ RoomData_Sprites_Room0021:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D672| dw RoomData_Sprites_Room0022.
 RoomData_Sprites_Room0022:
 |09DBA2| db $00 ; Unlayered OAM
 |09DBA3| db $14, $06, $6D ; SPRITE 6D   | xy: { 0x060, 0x140, U } | s: 0x00
@@ -17408,6 +17562,7 @@ RoomData_Sprites_Room0022:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D674| dw RoomData_Sprites_Room0023.
 RoomData_Sprites_Room0023:
 |09DBB9| db $00 ; Unlayered OAM
 |09DBBA| db $14, $15, $97 ; SPRITE 97   | xy: { 0x150, 0x140, U } | s: 0x00
@@ -17419,6 +17574,7 @@ RoomData_Sprites_Room0023:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D676| dw RoomData_Sprites_Room0024.
 RoomData_Sprites_Room0024:
 |09DBCA| db $00 ; Unlayered OAM
 |09DBCB| db $04, $13, $C5 ; SPRITE C5   | xy: { 0x130, 0x040, U } | s: 0x00
@@ -17432,12 +17588,14 @@ RoomData_Sprites_Room0024:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D678| dw RoomData_Sprites_Room0025.
 RoomData_Sprites_Room0025:
 |09DBE1| db $00 ; Unlayered OAM
 |09DBE2| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D67A| dw RoomData_Sprites_Room0026.
 RoomData_Sprites_Room0026:
 |09DBE3| db $00 ; Unlayered OAM
 |09DBE4| db $04, $03, $C5 ; SPRITE C5   | xy: { 0x030, 0x040, U } | s: 0x00
@@ -17456,6 +17614,7 @@ RoomData_Sprites_Room0026:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D67C| dw RoomData_Sprites_Room0027.
 RoomData_Sprites_Room0027:
 |09DC09| db $00 ; Unlayered OAM
 |09DC0A| db $09, $17, $18 ; SPRITE 18   | xy: { 0x170, 0x090, U } | s: 0x00
@@ -17469,6 +17628,7 @@ RoomData_Sprites_Room0027:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D67E| dw RoomData_Sprites_Room0028.
 RoomData_Sprites_Room0028:
 |09DC20| db $00 ; Unlayered OAM
 |09DC21| db $06, $0A, $9A ; SPRITE 9A   | xy: { 0x0A0, 0x060, U } | s: 0x00
@@ -17480,6 +17640,7 @@ RoomData_Sprites_Room0028:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D680| dw RoomData_Sprites_Room0029.
 RoomData_Sprites_Room0029:
 |09DC31| db $00 ; Unlayered OAM
 |09DC32| db $16, $18, $88 ; SPRITE 88   | xy: { 0x180, 0x160, U } | s: 0x00
@@ -17488,6 +17649,7 @@ RoomData_Sprites_Room0029:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D682| dw RoomData_Sprites_Room002A.
 RoomData_Sprites_Room002A:
 |09DC39| db $00 ; Unlayered OAM
 |09DC3A| db $17, $10, $1E ; SPRITE 1E   | xy: { 0x100, 0x170, U } | s: 0x00
@@ -17502,6 +17664,7 @@ RoomData_Sprites_Room002A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D684| dw RoomData_Sprites_Room002B.
 RoomData_Sprites_Room002B:
 |09DC53| db $00 ; Unlayered OAM
 |09DC54| db $11, $0A, $1E ; SPRITE 1E   | xy: { 0x0A0, 0x110, U } | s: 0x00
@@ -17516,6 +17679,7 @@ RoomData_Sprites_Room002B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D686| dw RoomData_Sprites_Room002C.
 RoomData_Sprites_Room002C:
 |09DC6D| db $00 ; Unlayered OAM
 |09DC6E| db $05, $17, $C8 ; SPRITE C8   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -17526,6 +17690,7 @@ RoomData_Sprites_Room002C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D68A| dw RoomData_Sprites_Room002E.
 RoomData_Sprites_Room002E:
 |09DC7B| db $00 ; Unlayered OAM
 |09DC7C| db $06, $14, $99 ; SPRITE 99   | xy: { 0x140, 0x060, U } | s: 0x00
@@ -17538,6 +17703,7 @@ RoomData_Sprites_Room002E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D68E| dw RoomData_Sprites_Room0030.
 RoomData_Sprites_Room0030:
 |09DC8F| db $00 ; Unlayered OAM
 |09DC90| db $05, $07, $C1 ; SPRITE C1   | xy: { 0x070, 0x050, U } | s: 0x00
@@ -17545,6 +17711,7 @@ RoomData_Sprites_Room0030:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D690| dw RoomData_Sprites_Room0031.
 RoomData_Sprites_Room0031:
 |09DC94| db $00 ; Unlayered OAM
 |09DC95| db $1A, $18, $1E ; SPRITE 1E   | xy: { 0x180, 0x1A0, U } | s: 0x00
@@ -17563,6 +17730,7 @@ RoomData_Sprites_Room0031:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D692| dw RoomData_Sprites_Room0032.
 RoomData_Sprites_Room0032:
 |09DCBA| db $00 ; Unlayered OAM
 |09DCBB| db $0D, $0B, $6F ; SPRITE 6F   | xy: { 0x0B0, 0x0D0, U } | s: 0x00
@@ -17574,6 +17742,7 @@ RoomData_Sprites_Room0032:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D694| dw RoomData_Sprites_Room0033.
 RoomData_Sprites_Room0033:
 |09DCCB| db $00 ; Unlayered OAM
 |09DCCC| db $17, $06, $54 ; SPRITE 54   | xy: { 0x060, 0x170, U } | s: 0x00
@@ -17583,6 +17752,7 @@ RoomData_Sprites_Room0033:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D696| dw RoomData_Sprites_Room0034.
 RoomData_Sprites_Room0034:
 |09DCD6| db $00 ; Unlayered OAM
 |09DCD7| db $0B, $0F, $81 ; SPRITE 81   | xy: { 0x0F0, 0x0B0, U } | s: 0x00
@@ -17596,6 +17766,7 @@ RoomData_Sprites_Room0034:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D698| dw RoomData_Sprites_Room0035.
 RoomData_Sprites_Room0035:
 |09DCED| db $00 ; Unlayered OAM
 |09DCEE| db $06, $16, $1E ; SPRITE 1E   | xy: { 0x160, 0x060, U } | s: 0x00
@@ -17613,6 +17784,7 @@ RoomData_Sprites_Room0035:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D69A| dw RoomData_Sprites_Room0036.
 RoomData_Sprites_Room0036:
 |09DD10| db $00 ; Unlayered OAM
 |09DD11| db $02, $F7, $12 ; OVERLORD 12 | xy: { 0x170, 0x020, U }
@@ -17630,6 +17802,7 @@ RoomData_Sprites_Room0036:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D69C| dw RoomData_Sprites_Room0037.
 RoomData_Sprites_Room0037:
 |09DD33| db $00 ; Unlayered OAM
 |09DD34| db $04, $0B, $21 ; SPRITE 21   | xy: { 0x0B0, 0x040, U } | s: 0x00
@@ -17646,6 +17819,7 @@ RoomData_Sprites_Room0037:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D69E| dw RoomData_Sprites_Room0038.
 RoomData_Sprites_Room0038:
 |09DD53| db $00 ; Unlayered OAM
 |09DD54| db $06, $0C, $81 ; SPRITE 81   | xy: { 0x0C0, 0x060, U } | s: 0x00
@@ -17659,6 +17833,7 @@ RoomData_Sprites_Room0038:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A0| dw RoomData_Sprites_Room0039.
 RoomData_Sprites_Room0039:
 |09DD6A| db $00 ; Unlayered OAM
 |09DD6B| db $18, $04, $18 ; SPRITE 18   | xy: { 0x040, 0x180, U } | s: 0x00
@@ -17673,6 +17848,7 @@ RoomData_Sprites_Room0039:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A2| dw RoomData_Sprites_Room003A.
 RoomData_Sprites_Room003A:
 |09DD84| db $00 ; Unlayered OAM
 |09DD85| db $11, $0E, $8E ; SPRITE 8E   | xy: { 0x0E0, 0x110, U } | s: 0x00
@@ -17685,6 +17861,7 @@ RoomData_Sprites_Room003A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A4| dw RoomData_Sprites_Room003B.
 RoomData_Sprites_Room003B:
 |09DD98| db $00 ; Unlayered OAM
 |09DD99| db $06, $03, $8A ; SPRITE 8A   | xy: { 0x030, 0x060, U } | s: 0x00
@@ -17698,6 +17875,7 @@ RoomData_Sprites_Room003B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A6| dw RoomData_Sprites_Room003C.
 RoomData_Sprites_Room003C:
 |09DDAF| db $00 ; Unlayered OAM
 |09DDB0| db $08, $09, $26 ; SPRITE 26   | xy: { 0x090, 0x080, U } | s: 0x00
@@ -17707,6 +17885,7 @@ RoomData_Sprites_Room003C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A8| dw RoomData_Sprites_Room003D.
 RoomData_Sprites_Room003D:
 |09DDBA| db $00 ; Unlayered OAM
 |09DDBB| db $17, $05, $1E ; SPRITE 1E   | xy: { 0x050, 0x170, U } | s: 0x00
@@ -17728,6 +17907,7 @@ RoomData_Sprites_Room003D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6AA| dw RoomData_Sprites_Room003E.
 RoomData_Sprites_Room003E:
 |09DDE9| db $00 ; Unlayered OAM
 |09DDEA| db $15, $06, $1E ; SPRITE 1E   | xy: { 0x060, 0x150, U } | s: 0x00
@@ -17747,6 +17927,7 @@ RoomData_Sprites_Room003E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6AC| dw RoomData_Sprites_Room003F.
 RoomData_Sprites_Room003F:
 |09DE12| db $00 ; Unlayered OAM
 |09DE13| db $15, $04, $04 ; SPRITE 04   | xy: { 0x040, 0x150, U } | s: 0x00
@@ -17758,6 +17939,7 @@ RoomData_Sprites_Room003F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6AE| dw RoomData_Sprites_Room0040.
 RoomData_Sprites_Room0040:
 |09DE23| db $00 ; Unlayered OAM
 |09DE24| db $88, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x080, L } | s: 0x00
@@ -17777,6 +17959,7 @@ UNREACHABLE_09DE37:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B0| dw RoomData_Sprites_Room0041.
 RoomData_Sprites_Room0041:
 |09DE39| db $00 ; Unlayered OAM
 |09DE3A| db $0A, $11, $6D ; SPRITE 6D   | xy: { 0x110, 0x0A0, U } | s: 0x00
@@ -17787,6 +17970,7 @@ RoomData_Sprites_Room0041:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B2| dw RoomData_Sprites_Room0042.
 RoomData_Sprites_Room0042:
 |09DE47| db $00 ; Unlayered OAM
 |09DE48| db $06, $12, $6E ; SPRITE 6E   | xy: { 0x120, 0x060, U } | s: 0x00
@@ -17799,6 +17983,7 @@ RoomData_Sprites_Room0042:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B4| dw RoomData_Sprites_Room0043.
 RoomData_Sprites_Room0043:
 |09DE5B| db $00 ; Unlayered OAM
 |09DE5C| db $06, $0C, $84 ; SPRITE 84   | xy: { 0x0C0, 0x060, U } | s: 0x00
@@ -17807,6 +17992,7 @@ RoomData_Sprites_Room0043:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B6| dw RoomData_Sprites_Room0044.
 RoomData_Sprites_Room0044:
 |09DE63| db $00 ; Unlayered OAM
 |09DE64| db $06, $09, $93 ; SPRITE 93   | xy: { 0x090, 0x060, U } | s: 0x00
@@ -17822,6 +18008,7 @@ RoomData_Sprites_Room0044:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B8| dw RoomData_Sprites_Room0045.
 RoomData_Sprites_Room0045:
 |09DE80| db $00 ; Unlayered OAM
 |09DE81| db $06, $19, $B7 ; SPRITE B7   | xy: { 0x190, 0x060, U } | s: 0x00
@@ -17839,6 +18026,7 @@ RoomData_Sprites_Room0045:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6BA| dw RoomData_Sprites_Room0046.
 RoomData_Sprites_Room0046:
 |09DEA3| db $00 ; Unlayered OAM
 |09DEA4| db $05, $16, $81 ; SPRITE 81   | xy: { 0x160, 0x050, U } | s: 0x00
@@ -17850,12 +18038,14 @@ RoomData_Sprites_Room0046:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6BC| dw RoomData_Sprites_Room0047.
 RoomData_Sprites_Room0047:
 |09DEB4| db $00 ; Unlayered OAM
 |09DEB5| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C0| dw RoomData_Sprites_Room0049.
 RoomData_Sprites_Room0049:
 |09DEB6| db $00 ; Unlayered OAM
 |09DEB7| db $05, $0B, $18 ; SPRITE 18   | xy: { 0x0B0, 0x050, U } | s: 0x00
@@ -17875,6 +18065,7 @@ RoomData_Sprites_Room0049:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C2| dw RoomData_Sprites_Room004A.
 RoomData_Sprites_Room004A:
 |09DEDF| db $00 ; Unlayered OAM
 |09DEE0| db $07, $14, $1C ; SPRITE 1C   | xy: { 0x140, 0x070, U } | s: 0x00
@@ -17884,6 +18075,7 @@ RoomData_Sprites_Room004A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C4| dw RoomData_Sprites_Room004B.
 RoomData_Sprites_Room004B:
 |09DEEA| db $00 ; Unlayered OAM
 |09DEEB| db $04, $07, $84 ; SPRITE 84   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -17898,6 +18090,7 @@ RoomData_Sprites_Room004B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C6| dw RoomData_Sprites_Room004C.
 RoomData_Sprites_Room004C:
 |09DF04| db $00 ; Unlayered OAM
 |09DF05| db $11, $15, $93 ; SPRITE 93   | xy: { 0x150, 0x110, U } | s: 0x00
@@ -17912,6 +18105,7 @@ RoomData_Sprites_Room004C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C8| dw RoomData_Sprites_Room004D.
 RoomData_Sprites_Room004D:
 |09DF1E| db $00 ; Unlayered OAM
 |09DF1F| db $0E, $0E, $09 ; SPRITE 09   | xy: { 0x0E0, 0x0E0, U } | s: 0x00
@@ -17919,6 +18113,7 @@ RoomData_Sprites_Room004D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6CA| dw RoomData_Sprites_Room004E.
 RoomData_Sprites_Room004E:
 |09DF23| db $00 ; Unlayered OAM
 |09DF24| db $08, $14, $8F ; SPRITE 8F   | xy: { 0x140, 0x080, U } | s: 0x00
@@ -17929,6 +18124,7 @@ RoomData_Sprites_Room004E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6CC| dw RoomData_Sprites_Room004F.
 RoomData_Sprites_Room004F:
 |09DF31| db $00 ; Unlayered OAM
 |09DF32| db $06, $17, $E3 ; SPRITE E3   | xy: { 0x170, 0x060, U } | s: 0x00
@@ -17938,6 +18134,7 @@ RoomData_Sprites_Room004F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6CE| dw RoomData_Sprites_Room0050.
 RoomData_Sprites_Room0050:
 |09DF3C| db $00 ; Unlayered OAM
 |09DF3D| db $8E, $17, $42 ; SPRITE 42   | xy: { 0x170, 0x0E0, L } | s: 0x00
@@ -17947,6 +18144,7 @@ RoomData_Sprites_Room0050:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D0| dw RoomData_Sprites_Room0051.
 RoomData_Sprites_Room0051:
 |09DF47| db $01 ; Layered OAM
 |09DF48| db $02, $0E, $EE ; SPRITE EE   | xy: { 0x0E0, 0x020, U } | s: 0x00
@@ -17956,6 +18154,7 @@ RoomData_Sprites_Room0051:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D2| dw RoomData_Sprites_Room0052.
 RoomData_Sprites_Room0052:
 |09DF52| db $00 ; Unlayered OAM
 |09DF53| db $8D, $07, $42 ; SPRITE 42   | xy: { 0x070, 0x0D0, L } | s: 0x00
@@ -17965,6 +18164,7 @@ RoomData_Sprites_Room0052:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D4| dw RoomData_Sprites_Room0053.
 RoomData_Sprites_Room0053:
 |09DF5D| db $00 ; Unlayered OAM
 |09DF5E| db $07, $17, $4E ; SPRITE 4E   | xy: { 0x170, 0x070, U } | s: 0x00
@@ -17984,6 +18184,7 @@ RoomData_Sprites_Room0053:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D6| dw RoomData_Sprites_Room0054.
 RoomData_Sprites_Room0054:
 |09DF86| db $00 ; Unlayered OAM
 |09DF87| db $05, $0E, $9A ; SPRITE 9A   | xy: { 0x0E0, 0x050, U } | s: 0x00
@@ -17998,6 +18199,7 @@ RoomData_Sprites_Room0054:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D8| dw RoomData_Sprites_Room0055.
 RoomData_Sprites_Room0055:
 |09DFA0| db $00 ; Unlayered OAM
 |09DFA1| db $08, $0E, $73 ; SPRITE 73   | xy: { 0x0E0, 0x080, U } | s: 0x00
@@ -18007,6 +18209,7 @@ RoomData_Sprites_Room0055:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6DA| dw RoomData_Sprites_Room0056.
 RoomData_Sprites_Room0056:
 |09DFAB| db $00 ; Unlayered OAM
 |09DFAC| db $05, $EB, $0A ; OVERLORD 0A | xy: { 0x0B0, 0x050, U }
@@ -18026,6 +18229,7 @@ RoomData_Sprites_Room0056:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6DC| dw RoomData_Sprites_Room0057.
 RoomData_Sprites_Room0057:
 |09DFD4| db $00 ; Unlayered OAM
 |09DFD5| db $04, $08, $D1 ; SPRITE D1   | xy: { 0x080, 0x040, U } | s: 0x00
@@ -18048,6 +18252,7 @@ RoomData_Sprites_Room0057:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6DE| dw RoomData_Sprites_Room0058.
 RoomData_Sprites_Room0058:
 |09E006| db $00 ; Unlayered OAM
 |09E007| db $14, $0C, $18 ; SPRITE 18   | xy: { 0x0C0, 0x140, U } | s: 0x00
@@ -18063,6 +18268,7 @@ RoomData_Sprites_Room0058:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E0| dw RoomData_Sprites_Room0059.
 RoomData_Sprites_Room0059:
 |09E023| db $01 ; Layered OAM
 |09E024| db $10, $07, $18 ; SPRITE 18   | xy: { 0x070, 0x100, U } | s: 0x00
@@ -18081,6 +18287,7 @@ RoomData_Sprites_Room0059:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E2| dw RoomData_Sprites_Room005A.
 RoomData_Sprites_Room005A:
 |09E049| db $00 ; Unlayered OAM
 |09E04A| db $16, $17, $92 ; SPRITE 92   | xy: { 0x170, 0x160, U } | s: 0x00
@@ -18088,6 +18295,7 @@ RoomData_Sprites_Room005A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E4| dw RoomData_Sprites_Room005B.
 RoomData_Sprites_Room005B:
 |09E04E| db $01 ; Layered OAM
 |09E04F| db $8C, $17, $1E ; SPRITE 1E   | xy: { 0x170, 0x0C0, L } | s: 0x00
@@ -18103,6 +18311,7 @@ RoomData_Sprites_Room005B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E6| dw RoomData_Sprites_Room005C.
 RoomData_Sprites_Room005C:
 |09E06B| db $00 ; Unlayered OAM
 |09E06C| db $02, $0B, $68 ; SPRITE 68   | xy: { 0x0B0, 0x020, U } | s: 0x00
@@ -18114,6 +18323,7 @@ RoomData_Sprites_Room005C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E8| dw RoomData_Sprites_Room005D.
 RoomData_Sprites_Room005D:
 |09E07C| db $00 ; Unlayered OAM
 |09E07D| db $05, $07, $A7 ; SPRITE A7   | xy: { 0x070, 0x050, U } | s: 0x00
@@ -18133,6 +18343,7 @@ RoomData_Sprites_Room005D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6EA| dw RoomData_Sprites_Room005E.
 RoomData_Sprites_Room005E:
 |09E0A5| db $00 ; Unlayered OAM
 |09E0A6| db $05, $FB, $0A ; OVERLORD 0A | xy: { 0x1B0, 0x050, U }
@@ -18144,6 +18355,7 @@ RoomData_Sprites_Room005E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6EC| dw RoomData_Sprites_Room005F.
 RoomData_Sprites_Room005F:
 |09E0B6| db $00 ; Unlayered OAM
 |09E0B7| db $18, $04, $24 ; SPRITE 24   | xy: { 0x040, 0x180, U } | s: 0x00
@@ -18153,6 +18365,7 @@ RoomData_Sprites_Room005F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6EE| dw RoomData_Sprites_Room0060.
 RoomData_Sprites_Room0060:
 |09E0C1| db $01 ; Layered OAM
 |09E0C2| db $48, $73, $41 ; SPRITE 41   | xy: { 0x130, 0x080, U } | s: 0x13
@@ -18160,6 +18373,7 @@ RoomData_Sprites_Room0060:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F0| dw RoomData_Sprites_Room0061.
 RoomData_Sprites_Room0061:
 |09E0C6| db $00 ; Unlayered OAM
 |09E0C7| db $0E, $2C, $42 ; SPRITE 42   | xy: { 0x0C0, 0x0E0, U } | s: 0x01
@@ -18169,6 +18383,7 @@ RoomData_Sprites_Room0061:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F2| dw RoomData_Sprites_Room0062.
 RoomData_Sprites_Room0062:
 |09E0D1| db $01 ; Layered OAM
 |09E0D2| db $48, $6C, $41 ; SPRITE 41   | xy: { 0x0C0, 0x080, U } | s: 0x13
@@ -18178,6 +18393,7 @@ RoomData_Sprites_Room0062:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F4| dw RoomData_Sprites_Room0063.
 RoomData_Sprites_Room0063:
 |09E0DC| db $00 ; Unlayered OAM
 |09E0DD| db $08, $E7, $14 ; OVERLORD 14 | xy: { 0x070, 0x080, U }
@@ -18186,6 +18402,7 @@ RoomData_Sprites_Room0063:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F6| dw RoomData_Sprites_Room0064.
 RoomData_Sprites_Room0064:
 |09E0E4| db $00 ; Unlayered OAM
 |09E0E5| db $12, $05, $6F ; SPRITE 6F   | xy: { 0x050, 0x120, U } | s: 0x00
@@ -18205,6 +18422,7 @@ RoomData_Sprites_Room0064:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F8| dw RoomData_Sprites_Room0065.
 RoomData_Sprites_Room0065:
 |09E10D| db $00 ; Unlayered OAM
 |09E10E| db $15, $13, $6D ; SPRITE 6D   | xy: { 0x130, 0x150, U } | s: 0x00
@@ -18216,6 +18434,7 @@ RoomData_Sprites_Room0065:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6FA| dw RoomData_Sprites_Room0066.
 RoomData_Sprites_Room0066:
 |09E11E| db $00 ; Unlayered OAM
 |09E11F| db $85, $0B, $81 ; SPRITE 81   | xy: { 0x0B0, 0x050, L } | s: 0x00
@@ -18234,6 +18453,7 @@ RoomData_Sprites_Room0066:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6FC| dw RoomData_Sprites_Room0067.
 RoomData_Sprites_Room0067:
 |09E144| db $00 ; Unlayered OAM
 |09E145| db $0C, $07, $93 ; SPRITE 93   | xy: { 0x070, 0x0C0, U } | s: 0x00
@@ -18250,6 +18470,7 @@ RoomData_Sprites_Room0067:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6FE| dw RoomData_Sprites_Room0068.
 RoomData_Sprites_Room0068:
 |09E164| db $00 ; Unlayered OAM
 |09E165| db $07, $0E, $93 ; SPRITE 93   | xy: { 0x0E0, 0x070, U } | s: 0x00
@@ -18264,6 +18485,7 @@ RoomData_Sprites_Room0068:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D702| dw RoomData_Sprites_Room006A.
 RoomData_Sprites_Room006A:
 |09E17E| db $00 ; Unlayered OAM
 |09E17F| db $0A, $17, $8E ; SPRITE 8E   | xy: { 0x170, 0x0A0, U } | s: 0x00
@@ -18276,6 +18498,7 @@ RoomData_Sprites_Room006A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D704| dw RoomData_Sprites_Room006B.
 RoomData_Sprites_Room006B:
 |09E192| db $00 ; Unlayered OAM
 |09E193| db $04, $07, $1E ; SPRITE 1E   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -18296,6 +18519,7 @@ RoomData_Sprites_Room006B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D706| dw RoomData_Sprites_Room006C.
 RoomData_Sprites_Room006C:
 |09E1BE| db $00 ; Unlayered OAM
 |09E1BF| db $17, $06, $54 ; SPRITE 54   | xy: { 0x060, 0x170, U } | s: 0x00
@@ -18307,6 +18531,7 @@ RoomData_Sprites_Room006C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D708| dw RoomData_Sprites_Room006D.
 RoomData_Sprites_Room006D:
 |09E1CF| db $00 ; Unlayered OAM
 |09E1D0| db $06, $05, $A6 ; SPRITE A6   | xy: { 0x050, 0x060, U } | s: 0x00
@@ -18322,6 +18547,7 @@ RoomData_Sprites_Room006D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D70A| dw RoomData_Sprites_Room006E.
 RoomData_Sprites_Room006E:
 |09E1EC| db $00 ; Unlayered OAM
 |09E1ED| db $08, $13, $99 ; SPRITE 99   | xy: { 0x130, 0x080, U } | s: 0x00
@@ -18333,6 +18559,7 @@ RoomData_Sprites_Room006E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D710| dw RoomData_Sprites_Room0071.
 RoomData_Sprites_Room0071:
 |09E1FD| db $00 ; Unlayered OAM
 |09E1FE| db $98, $06, $42 ; SPRITE 42   | xy: { 0x060, 0x180, L } | s: 0x00
@@ -18342,6 +18569,7 @@ RoomData_Sprites_Room0071:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D712| dw RoomData_Sprites_Room0072.
 RoomData_Sprites_Room0072:
 |09E208| db $00 ; Unlayered OAM
 |09E209| db $06, $B1, $41 ; SPRITE 41   | xy: { 0x110, 0x060, U } | s: 0x05
@@ -18351,6 +18579,7 @@ RoomData_Sprites_Room0072:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D714| dw RoomData_Sprites_Room0073.
 RoomData_Sprites_Room0073:
 |09E213| db $00 ; Unlayered OAM
 |09E214| db $18, $18, $64 ; SPRITE 64   | xy: { 0x180, 0x180, U } | s: 0x00
@@ -18364,6 +18593,7 @@ RoomData_Sprites_Room0073:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D716| dw RoomData_Sprites_Room0074.
 RoomData_Sprites_Room0074:
 |09E22A| db $00 ; Unlayered OAM
 |09E22B| db $18, $08, $64 ; SPRITE 64   | xy: { 0x080, 0x180, U } | s: 0x00
@@ -18378,6 +18608,7 @@ RoomData_Sprites_Room0074:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D718| dw RoomData_Sprites_Room0075.
 RoomData_Sprites_Room0075:
 |09E244| db $00 ; Unlayered OAM
 |09E245| db $07, $08, $64 ; SPRITE 64   | xy: { 0x080, 0x070, U } | s: 0x00
@@ -18394,6 +18625,7 @@ RoomData_Sprites_Room0075:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D71A| dw RoomData_Sprites_Room0076.
 RoomData_Sprites_Room0076:
 |09E264| db $00 ; Unlayered OAM
 |09E265| db $03, $19, $21 ; SPRITE 21   | xy: { 0x190, 0x030, U } | s: 0x00
@@ -18407,6 +18639,7 @@ RoomData_Sprites_Room0076:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D71C| dw RoomData_Sprites_Room0077.
 RoomData_Sprites_Room0077:
 |09E27B| db $00 ; Unlayered OAM
 |09E27C| db $89, $0B, $18 ; SPRITE 18   | xy: { 0x0B0, 0x090, L } | s: 0x00
@@ -18419,6 +18652,7 @@ RoomData_Sprites_Room0077:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D724| dw RoomData_Sprites_Room007B.
 RoomData_Sprites_Room007B:
 |09E28F| db $00 ; Unlayered OAM
 |09E290| db $07, $0B, $24 ; SPRITE 24   | xy: { 0x0B0, 0x070, U } | s: 0x00
@@ -18436,6 +18670,7 @@ RoomData_Sprites_Room007B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D726| dw RoomData_Sprites_Room007C.
 RoomData_Sprites_Room007C:
 |09E2B2| db $00 ; Unlayered OAM
 |09E2B3| db $1C, $19, $18 ; SPRITE 18   | xy: { 0x190, 0x1C0, U } | s: 0x00
@@ -18449,6 +18684,7 @@ RoomData_Sprites_Room007C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D728| dw RoomData_Sprites_Room007D.
 RoomData_Sprites_Room007D:
 |09E2C9| db $00 ; Unlayered OAM
 |09E2CA| db $06, $11, $80 ; SPRITE 80   | xy: { 0x110, 0x060, U } | s: 0x00
@@ -18466,6 +18702,7 @@ RoomData_Sprites_Room007D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D72A| dw RoomData_Sprites_Room007E.
 RoomData_Sprites_Room007E:
 |09E2EC| db $00 ; Unlayered OAM
 |09E2ED| db $11, $17, $93 ; SPRITE 93   | xy: { 0x170, 0x110, U } | s: 0x00
@@ -18479,6 +18716,7 @@ RoomData_Sprites_Room007E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D72C| dw RoomData_Sprites_Room007F.
 RoomData_Sprites_Room007F:
 |09E303| db $00 ; Unlayered OAM
 |09E304| db $07, $06, $23 ; SPRITE 23   | xy: { 0x060, 0x070, U } | s: 0x00
@@ -18493,6 +18731,7 @@ RoomData_Sprites_Room007F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D72E| dw RoomData_Sprites_Room0080.
 RoomData_Sprites_Room0080:
 |09E31D| db $00 ; Unlayered OAM
 |09E31E| db $03, $16, $76 ; SPRITE 76   | xy: { 0x160, 0x030, U } | s: 0x00
@@ -18503,6 +18742,7 @@ RoomData_Sprites_Room0080:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D730| dw RoomData_Sprites_Room0081.
 RoomData_Sprites_Room0081:
 |09E32B| db $01 ; Layered OAM
 |09E32C| db $EB, $6B, $42 ; SPRITE 42   | xy: { 0x0B0, 0x0B0, L } | s: 0x1B
@@ -18511,6 +18751,7 @@ RoomData_Sprites_Room0081:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D732| dw RoomData_Sprites_Room0082.
 RoomData_Sprites_Room0082:
 |09E333| db $00 ; Unlayered OAM
 |09E334| db $E5, $69, $41 ; SPRITE 41   | xy: { 0x090, 0x050, L } | s: 0x1B
@@ -18520,6 +18761,7 @@ RoomData_Sprites_Room0082:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D734| dw RoomData_Sprites_Room0083.
 RoomData_Sprites_Room0083:
 |09E33E| db $00 ; Unlayered OAM
 |09E33F| db $08, $1B, $63 ; SPRITE 63   | xy: { 0x1B0, 0x080, U } | s: 0x00
@@ -18536,6 +18778,7 @@ RoomData_Sprites_Room0083:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D736| dw RoomData_Sprites_Room0084.
 RoomData_Sprites_Room0084:
 |09E35E| db $00 ; Unlayered OAM
 |09E35F| db $05, $03, $71 ; SPRITE 71   | xy: { 0x030, 0x050, U } | s: 0x00
@@ -18549,6 +18792,7 @@ RoomData_Sprites_Room0084:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D738| dw RoomData_Sprites_Room0085.
 RoomData_Sprites_Room0085:
 |09E375| db $00 ; Unlayered OAM
 |09E376| db $0E, $07, $63 ; SPRITE 63   | xy: { 0x070, 0x0E0, U } | s: 0x00
@@ -18565,12 +18809,14 @@ RoomData_Sprites_Room0085:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D73A| dw RoomData_Sprites_Room0086.
 RoomData_Sprites_Room0086:
 |09E395| db $01 ; Layered OAM
 |09E396| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D73C| dw RoomData_Sprites_Room0087.
 RoomData_Sprites_Room0087:
 |09E397| db $00 ; Unlayered OAM
 |09E398| db $05, $14, $18 ; SPRITE 18   | xy: { 0x140, 0x050, U } | s: 0x00
@@ -18590,6 +18836,7 @@ RoomData_Sprites_Room0087:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D740| dw RoomData_Sprites_Room0089.
 RoomData_Sprites_Room0089:
 |09E3C0| db $00 ; Unlayered OAM
 |09E3C1| db $0A, $10, $E3 ; SPRITE E3   | xy: { 0x100, 0x0A0, U } | s: 0x00
@@ -18598,6 +18845,7 @@ RoomData_Sprites_Room0089:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D744| dw RoomData_Sprites_Room008B.
 RoomData_Sprites_Room008B:
 |09E3C8| db $00 ; Unlayered OAM
 |09E3C9| db $07, $15, $93 ; SPRITE 93   | xy: { 0x150, 0x070, U } | s: 0x00
@@ -18612,6 +18860,7 @@ RoomData_Sprites_Room008B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D746| dw RoomData_Sprites_Room008C.
 RoomData_Sprites_Room008C:
 |09E3E2| db $00 ; Unlayered OAM
 |09E3E3| db $03, $1A, $06 ; SPRITE 06   | xy: { 0x1A0, 0x030, U } | s: 0x00
@@ -18634,6 +18883,7 @@ RoomData_Sprites_Room008C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D748| dw RoomData_Sprites_Room008D.
 RoomData_Sprites_Room008D:
 |09E414| db $00 ; Unlayered OAM
 |09E415| db $08, $E7, $14 ; OVERLORD 14 | xy: { 0x070, 0x080, U }
@@ -18653,6 +18903,7 @@ RoomData_Sprites_Room008D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D74A| dw RoomData_Sprites_Room008E.
 RoomData_Sprites_Room008E:
 |09E43D| db $00 ; Unlayered OAM
 |09E43E| db $02, $1B, $A1 ; SPRITE A1   | xy: { 0x1B0, 0x020, U } | s: 0x00
@@ -18667,6 +18918,7 @@ RoomData_Sprites_Room008E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D74E| dw RoomData_Sprites_Room0090.
 RoomData_Sprites_Room0090:
 |09E457| db $00 ; Unlayered OAM
 |09E458| db $15, $07, $BD ; SPRITE BD   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -18674,6 +18926,7 @@ RoomData_Sprites_Room0090:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D750| dw RoomData_Sprites_Room0091.
 RoomData_Sprites_Room0091:
 |09E45C| db $00 ; Unlayered OAM
 |09E45D| db $04, $18, $1E ; SPRITE 1E   | xy: { 0x180, 0x040, U } | s: 0x00
@@ -18687,6 +18940,7 @@ RoomData_Sprites_Room0091:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D752| dw RoomData_Sprites_Room0092.
 RoomData_Sprites_Room0092:
 |09E473| db $00 ; Unlayered OAM
 |09E474| db $09, $18, $1E ; SPRITE 1E   | xy: { 0x180, 0x090, U } | s: 0x00
@@ -18705,6 +18959,7 @@ RoomData_Sprites_Room0092:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D754| dw RoomData_Sprites_Room0093.
 RoomData_Sprites_Room0093:
 |09E499| db $00 ; Unlayered OAM
 |09E49A| db $09, $09, $C5 ; SPRITE C5   | xy: { 0x090, 0x090, U } | s: 0x00
@@ -18719,6 +18974,7 @@ RoomData_Sprites_Room0093:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D758| dw RoomData_Sprites_Room0095.
 RoomData_Sprites_Room0095:
 |09E4B3| db $00 ; Unlayered OAM
 |09E4B4| db $0C, $16, $43 ; SPRITE 43   | xy: { 0x160, 0x0C0, U } | s: 0x00
@@ -18730,6 +18986,7 @@ RoomData_Sprites_Room0095:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D75A| dw RoomData_Sprites_Room0096.
 RoomData_Sprites_Room0096:
 |09E4C4| db $00 ; Unlayered OAM
 |09E4C5| db $0B, $08, $7E ; SPRITE 7E   | xy: { 0x080, 0x0B0, U } | s: 0x00
@@ -18741,6 +18998,7 @@ RoomData_Sprites_Room0096:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D75C| dw RoomData_Sprites_Room0097.
 RoomData_Sprites_Room0097:
 |09E4D5| db $00 ; Unlayered OAM
 |09E4D6| db $0F, $EF, $15 ; OVERLORD 15 | xy: { 0x0F0, 0x0F0, U }
@@ -18748,6 +19006,7 @@ RoomData_Sprites_Room0097:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D75E| dw RoomData_Sprites_Room0098.
 RoomData_Sprites_Room0098:
 |09E4DA| db $00 ; Unlayered OAM
 |09E4DB| db $13, $10, $8F ; SPRITE 8F   | xy: { 0x100, 0x130, U } | s: 0x00
@@ -18759,6 +19018,7 @@ RoomData_Sprites_Room0098:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D760| dw RoomData_Sprites_Room0099.
 RoomData_Sprites_Room0099:
 |09E4EB| db $00 ; Unlayered OAM
 |09E4EC| db $06, $15, $15 ; SPRITE 15   | xy: { 0x150, 0x060, U } | s: 0x00
@@ -18776,6 +19036,7 @@ RoomData_Sprites_Room0099:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D764| dw RoomData_Sprites_Room009B.
 RoomData_Sprites_Room009B:
 |09E50E| db $00 ; Unlayered OAM
 |09E50F| db $08, $06, $1E ; SPRITE 1E   | xy: { 0x060, 0x080, U } | s: 0x00
@@ -18795,6 +19056,7 @@ RoomData_Sprites_Room009B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D766| dw RoomData_Sprites_Room009C.
 RoomData_Sprites_Room009C:
 |09E537| db $00 ; Unlayered OAM
 |09E538| db $09, $13, $26 ; SPRITE 26   | xy: { 0x130, 0x090, U } | s: 0x00
@@ -18808,6 +19070,7 @@ RoomData_Sprites_Room009C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D768| dw RoomData_Sprites_Room009D.
 RoomData_Sprites_Room009D:
 |09E54E| db $00 ; Unlayered OAM
 |09E54F| db $06, $1C, $1E ; SPRITE 1E   | xy: { 0x1C0, 0x060, U } | s: 0x00
@@ -18823,6 +19086,7 @@ RoomData_Sprites_Room009D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D76A| dw RoomData_Sprites_Room009E.
 RoomData_Sprites_Room009E:
 |09E56B| db $00 ; Unlayered OAM
 |09E56C| db $05, $18, $23 ; SPRITE 23   | xy: { 0x180, 0x050, U } | s: 0x00
@@ -18834,6 +19098,7 @@ RoomData_Sprites_Room009E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D76C| dw RoomData_Sprites_Room009F.
 RoomData_Sprites_Room009F:
 |09E57C| db $00 ; Unlayered OAM
 |09E57D| db $12, $04, $9D ; SPRITE 9D   | xy: { 0x040, 0x120, U } | s: 0x00
@@ -18846,6 +19111,7 @@ RoomData_Sprites_Room009F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D76E| dw RoomData_Sprites_Room00A0.
 RoomData_Sprites_Room00A0:
 |09E590| db $00 ; Unlayered OAM
 |09E591| db $08, $03, $C5 ; SPRITE C5   | xy: { 0x030, 0x080, U } | s: 0x00
@@ -18855,6 +19121,7 @@ RoomData_Sprites_Room00A0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D770| dw RoomData_Sprites_Room00A1.
 RoomData_Sprites_Room00A1:
 |09E59B| db $00 ; Unlayered OAM
 |09E59C| db $08, $0A, $1E ; SPRITE 1E   | xy: { 0x0A0, 0x080, U } | s: 0x00
@@ -18870,12 +19137,14 @@ RoomData_Sprites_Room00A1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D774| dw RoomData_Sprites_Room00A3.
 RoomData_Sprites_Room00A3:
 |09E5B8| db $00 ; Unlayered OAM
 |09E5B9| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D776| dw RoomData_Sprites_Room00A4.
 RoomData_Sprites_Room00A4:
 |09E5BA| db $00 ; Unlayered OAM
 |09E5BB| db $15, $07, $CB ; SPRITE CB   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -18885,6 +19154,7 @@ RoomData_Sprites_Room00A4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D778| dw RoomData_Sprites_Room00A5.
 RoomData_Sprites_Room00A5:
 |09E5C5| db $00 ; Unlayered OAM
 |09E5C6| db $05, $16, $9B ; SPRITE 9B   | xy: { 0x160, 0x050, U } | s: 0x00
@@ -18903,6 +19173,7 @@ RoomData_Sprites_Room00A5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D77A| dw RoomData_Sprites_Room00A6.
 RoomData_Sprites_Room00A6:
 |09E5EB| db $00 ; Unlayered OAM
 |09E5EC| db $0F, $EF, $15 ; OVERLORD 15 | xy: { 0x0F0, 0x0F0, U }
@@ -18911,6 +19182,7 @@ RoomData_Sprites_Room00A6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D77C| dw RoomData_Sprites_Room00A7.
 RoomData_Sprites_Room00A7:
 |09E5F3| db $00 ; Unlayered OAM
 |09E5F4| db $08, $06, $E3 ; SPRITE E3   | xy: { 0x060, 0x080, U } | s: 0x00
@@ -18919,6 +19191,7 @@ RoomData_Sprites_Room00A7:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D77E| dw RoomData_Sprites_Room00A8.
 RoomData_Sprites_Room00A8:
 |09E5FB| db $01 ; Layered OAM
 |09E5FC| db $0E, $16, $A7 ; SPRITE A7   | xy: { 0x160, 0x0E0, U } | s: 0x00
@@ -18930,6 +19203,7 @@ RoomData_Sprites_Room00A8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D780| dw RoomData_Sprites_Room00A9.
 RoomData_Sprites_Room00A9:
 |09E60C| db $00 ; Unlayered OAM
 |09E60D| db $85, $09, $83 ; SPRITE 83   | xy: { 0x090, 0x050, L } | s: 0x00
@@ -18944,6 +19218,7 @@ RoomData_Sprites_Room00A9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D782| dw RoomData_Sprites_Room00AA.
 RoomData_Sprites_Room00AA:
 |09E626| db $01 ; Layered OAM
 |09E627| db $06, $18, $15 ; SPRITE 15   | xy: { 0x180, 0x060, U } | s: 0x00
@@ -18956,6 +19231,7 @@ RoomData_Sprites_Room00AA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D784| dw RoomData_Sprites_Room00AB.
 RoomData_Sprites_Room00AB:
 |09E63A| db $00 ; Unlayered OAM
 |09E63B| db $18, $04, $1E ; SPRITE 1E   | xy: { 0x040, 0x180, U } | s: 0x00
@@ -18970,6 +19246,7 @@ RoomData_Sprites_Room00AB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D786| dw RoomData_Sprites_Room00AC.
 RoomData_Sprites_Room00AC:
 |09E654| db $00 ; Unlayered OAM
 |09E655| db $15, $19, $CE ; SPRITE CE   | xy: { 0x190, 0x150, U } | s: 0x00
@@ -18977,6 +19254,7 @@ RoomData_Sprites_Room00AC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D78A| dw RoomData_Sprites_Room00AE.
 RoomData_Sprites_Room00AE:
 |09E659| db $00 ; Unlayered OAM
 |09E65A| db $07, $13, $24 ; SPRITE 24   | xy: { 0x130, 0x070, U } | s: 0x00
@@ -18985,6 +19263,7 @@ RoomData_Sprites_Room00AE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D78C| dw RoomData_Sprites_Room00AF.
 RoomData_Sprites_Room00AF:
 |09E661| db $00 ; Unlayered OAM
 |09E662| db $08, $0A, $7E ; SPRITE 7E   | xy: { 0x0A0, 0x080, U } | s: 0x00
@@ -18992,6 +19271,7 @@ RoomData_Sprites_Room00AF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D78E| dw RoomData_Sprites_Room00B0.
 RoomData_Sprites_Room00B0:
 |09E666| db $00 ; Unlayered OAM
 |09E667| db $07, $07, $43 ; SPRITE 43   | xy: { 0x070, 0x070, U } | s: 0x00
@@ -19012,6 +19292,7 @@ RoomData_Sprites_Room00B0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D790| dw RoomData_Sprites_Room00B1.
 RoomData_Sprites_Room00B1:
 |09E692| db $00 ; Unlayered OAM
 |09E693| db $07, $15, $C5 ; SPRITE C5   | xy: { 0x150, 0x070, U } | s: 0x00
@@ -19028,6 +19309,7 @@ RoomData_Sprites_Room00B1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D792| dw RoomData_Sprites_Room00B2.
 RoomData_Sprites_Room00B2:
 |09E6B2| db $01 ; Layered OAM
 |09E6B3| db $88, $14, $9B ; SPRITE 9B   | xy: { 0x140, 0x080, L } | s: 0x00
@@ -19048,6 +19330,7 @@ RoomData_Sprites_Room00B2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D794| dw RoomData_Sprites_Room00B3.
 RoomData_Sprites_Room00B3:
 |09E6DE| db $00 ; Unlayered OAM
 |09E6DF| db $15, $03, $A7 ; SPRITE A7   | xy: { 0x030, 0x150, U } | s: 0x00
@@ -19059,6 +19342,7 @@ RoomData_Sprites_Room00B3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D798| dw RoomData_Sprites_Room00B5.
 RoomData_Sprites_Room00B5:
 |09E6EF| db $00 ; Unlayered OAM
 |09E6F0| db $0A, $16, $7E ; SPRITE 7E   | xy: { 0x160, 0x0A0, U } | s: 0x00
@@ -19068,6 +19352,7 @@ RoomData_Sprites_Room00B5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D79A| dw RoomData_Sprites_Room00B6.
 RoomData_Sprites_Room00B6:
 |09E6FA| db $00 ; Unlayered OAM
 |09E6FB| db $07, $06, $CA ; SPRITE CA   | xy: { 0x060, 0x070, U } | s: 0x00
@@ -19084,6 +19369,7 @@ RoomData_Sprites_Room00B6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D79C| dw RoomData_Sprites_Room00B7.
 RoomData_Sprites_Room00B7:
 |09E71A| db $00 ; Unlayered OAM
 |09E71B| db $09, $04, $5F ; SPRITE 5F   | xy: { 0x040, 0x090, U } | s: 0x00
@@ -19092,6 +19378,7 @@ RoomData_Sprites_Room00B7:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D79E| dw RoomData_Sprites_Room00B8.
 RoomData_Sprites_Room00B8:
 |09E722| db $00 ; Unlayered OAM
 |09E723| db $0B, $15, $4E ; SPRITE 4E   | xy: { 0x150, 0x0B0, U } | s: 0x00
@@ -19104,6 +19391,7 @@ RoomData_Sprites_Room00B8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A0| dw RoomData_Sprites_Room00B9.
 RoomData_Sprites_Room00B9:
 |09E736| db $01 ; Layered OAM
 |09E737| db $85, $F1, $03 ; OVERLORD 03 | xy: { 0x110, 0x050, L }
@@ -19111,6 +19399,7 @@ RoomData_Sprites_Room00B9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A2| dw RoomData_Sprites_Room00BA.
 RoomData_Sprites_Room00BA:
 |09E73B| db $00 ; Unlayered OAM
 |09E73C| db $04, $14, $A7 ; SPRITE A7   | xy: { 0x140, 0x040, U } | s: 0x00
@@ -19124,6 +19413,7 @@ RoomData_Sprites_Room00BA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A4| dw RoomData_Sprites_Room00BB.
 RoomData_Sprites_Room00BB:
 |09E752| db $00 ; Unlayered OAM
 |09E753| db $04, $1B, $A6 ; SPRITE A6   | xy: { 0x1B0, 0x040, U } | s: 0x00
@@ -19141,6 +19431,7 @@ RoomData_Sprites_Room00BB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A6| dw RoomData_Sprites_Room00BC.
 RoomData_Sprites_Room00BC:
 |09E775| db $00 ; Unlayered OAM
 |09E776| db $05, $06, $A5 ; SPRITE A5   | xy: { 0x060, 0x050, U } | s: 0x00
@@ -19159,12 +19450,14 @@ RoomData_Sprites_Room00BC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A8| dw RoomData_Sprites_Room00BD.
 RoomData_Sprites_Room00BD:
 |09E79B| db $00 ; Unlayered OAM
 |09E79C| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7AA| dw RoomData_Sprites_Room00BE.
 RoomData_Sprites_Room00BE:
 |09E79D| db $00 ; Unlayered OAM
 |09E79E| db $08, $17, $15 ; SPRITE 15   | xy: { 0x170, 0x080, U } | s: 0x00
@@ -19178,6 +19471,7 @@ RoomData_Sprites_Room00BE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7AC| dw RoomData_Sprites_Room00BF.
 RoomData_Sprites_Room00BF:
 |09E7B4| db $00 ; Unlayered OAM
 |09E7B5| db $18, $0B, $1E ; SPRITE 1E   | xy: { 0x0B0, 0x180, U } | s: 0x00
@@ -19186,6 +19480,7 @@ RoomData_Sprites_Room00BF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7AE| dw RoomData_Sprites_Room00C0.
 RoomData_Sprites_Room00C0:
 |09E7BC| db $00 ; Unlayered OAM
 |09E7BD| db $05, $17, $41 ; SPRITE 41   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -19201,6 +19496,7 @@ RoomData_Sprites_Room00C0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B0| dw RoomData_Sprites_Room00C1.
 RoomData_Sprites_Room00C1:
 |09E7D9| db $00 ; Unlayered OAM
 |09E7DA| db $17, $15, $1E ; SPRITE 1E   | xy: { 0x150, 0x170, U } | s: 0x00
@@ -19220,6 +19516,7 @@ RoomData_Sprites_Room00C1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B2| dw RoomData_Sprites_Room00C2.
 RoomData_Sprites_Room00C2:
 |09E802| db $01 ; Layered OAM
 |09E803| db $8B, $15, $80 ; SPRITE 80   | xy: { 0x150, 0x0B0, L } | s: 0x00
@@ -19234,6 +19531,7 @@ RoomData_Sprites_Room00C2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B4| dw RoomData_Sprites_Room00C3.
 RoomData_Sprites_Room00C3:
 |09E81C| db $00 ; Unlayered OAM
 |09E81D| db $06, $05, $C5 ; SPRITE C5   | xy: { 0x050, 0x060, U } | s: 0x00
@@ -19248,6 +19546,7 @@ RoomData_Sprites_Room00C3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B6| dw RoomData_Sprites_Room00C4.
 RoomData_Sprites_Room00C4:
 |09E836| db $00 ; Unlayered OAM
 |09E837| db $0A, $0B, $1E ; SPRITE 1E   | xy: { 0x0B0, 0x0A0, U } | s: 0x00
@@ -19264,6 +19563,7 @@ RoomData_Sprites_Room00C4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B8| dw RoomData_Sprites_Room00C5.
 RoomData_Sprites_Room00C5:
 |09E856| db $00 ; Unlayered OAM
 |09E857| db $09, $0E, $96 ; SPRITE 96   | xy: { 0x0E0, 0x090, U } | s: 0x00
@@ -19278,6 +19578,7 @@ RoomData_Sprites_Room00C5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7BA| dw RoomData_Sprites_Room00C6.
 RoomData_Sprites_Room00C6:
 |09E870| db $00 ; Unlayered OAM
 |09E871| db $04, $0B, $A7 ; SPRITE A7   | xy: { 0x0B0, 0x040, U } | s: 0x00
@@ -19291,6 +19592,7 @@ RoomData_Sprites_Room00C6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7BE| dw RoomData_Sprites_Room00C8.
 RoomData_Sprites_Room00C8:
 |09E887| db $00 ; Unlayered OAM
 |09E888| db $15, $14, $53 ; SPRITE 53   | xy: { 0x140, 0x150, U } | s: 0x00
@@ -19304,6 +19606,7 @@ RoomData_Sprites_Room00C8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7C0| dw RoomData_Sprites_Room00C9.
 RoomData_Sprites_Room00C9:
 |09E89E| db $00 ; Unlayered OAM
 |09E89F| db $05, $10, $4F ; SPRITE 4F   | xy: { 0x100, 0x050, U } | s: 0x00
@@ -19313,6 +19616,7 @@ RoomData_Sprites_Room00C9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7C4| dw RoomData_Sprites_Room00CB.
 RoomData_Sprites_Room00CB:
 |09E8A9| db $01 ; Layered OAM
 |09E8AA| db $04, $14, $D1 ; SPRITE D1   | xy: { 0x140, 0x040, U } | s: 0x00
@@ -19331,6 +19635,7 @@ RoomData_Sprites_Room00CB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7C6| dw RoomData_Sprites_Room00CC.
 RoomData_Sprites_Room00CC:
 |09E8CF| db $01 ; Layered OAM
 |09E8D0| db $04, $13, $80 ; SPRITE 80   | xy: { 0x130, 0x040, U } | s: 0x00
@@ -19351,6 +19656,7 @@ RoomData_Sprites_Room00CC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7CA| dw RoomData_Sprites_Room00CE.
 RoomData_Sprites_Room00CE:
 |09E8FB| db $00 ; Unlayered OAM
 |09E8FC| db $05, $16, $23 ; SPRITE 23   | xy: { 0x160, 0x050, U } | s: 0x00
@@ -19365,6 +19671,7 @@ RoomData_Sprites_Room00CE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7CE| dw RoomData_Sprites_Room00D0.
 RoomData_Sprites_Room00D0:
 |09E915| db $00 ; Unlayered OAM
 |09E916| db $05, $0B, $6F ; SPRITE 6F   | xy: { 0x0B0, 0x050, U } | s: 0x00
@@ -19382,6 +19689,7 @@ RoomData_Sprites_Room00D0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7D0| dw RoomData_Sprites_Room00D1.
 RoomData_Sprites_Room00D1:
 |09E938| db $00 ; Unlayered OAM
 |09E939| db $06, $14, $61 ; SPRITE 61   | xy: { 0x140, 0x060, U } | s: 0x00
@@ -19396,6 +19704,7 @@ RoomData_Sprites_Room00D1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7D2| dw RoomData_Sprites_Room00D2.
 RoomData_Sprites_Room00D2:
 |09E952| db $00 ; Unlayered OAM
 |09E953| db $06, $18, $9B ; SPRITE 9B   | xy: { 0x180, 0x060, U } | s: 0x00
@@ -19412,6 +19721,7 @@ RoomData_Sprites_Room00D2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7D8| dw RoomData_Sprites_Room00D5.
 RoomData_Sprites_Room00D5:
 |09E972| db $00 ; Unlayered OAM
 |09E973| db $09, $0E, $96 ; SPRITE 96   | xy: { 0x0E0, 0x090, U } | s: 0x00
@@ -19423,6 +19733,7 @@ RoomData_Sprites_Room00D5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7DA| dw RoomData_Sprites_Room00D6.
 RoomData_Sprites_Room00D6:
 |09E983| db $00 ; Unlayered OAM
 |09E984| db $02, $07, $97 ; SPRITE 97   | xy: { 0x070, 0x020, U } | s: 0x00
@@ -19432,6 +19743,7 @@ RoomData_Sprites_Room00D6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7DE| dw RoomData_Sprites_Room00D8.
 RoomData_Sprites_Room00D8:
 |09E98E| db $00 ; Unlayered OAM
 |09E98F| db $05, $17, $84 ; SPRITE 84   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -19449,6 +19761,7 @@ RoomData_Sprites_Room00D8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E0| dw RoomData_Sprites_Room00D9.
 RoomData_Sprites_Room00D9:
 |09E9B1| db $00 ; Unlayered OAM
 |09E9B2| db $14, $EC, $02 ; OVERLORD 02 | xy: { 0x0C0, 0x140, U }
@@ -19459,6 +19772,7 @@ RoomData_Sprites_Room00D9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E2| dw RoomData_Sprites_Room00DA.
 RoomData_Sprites_Room00DA:
 |09E9BF| db $00 ; Unlayered OAM
 |09E9C0| db $18, $07, $15 ; SPRITE 15   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -19467,6 +19781,7 @@ RoomData_Sprites_Room00DA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E4| dw RoomData_Sprites_Room00DB.
 RoomData_Sprites_Room00DB:
 |09E9C7| db $01 ; Layered OAM
 |09E9C8| db $04, $03, $D1 ; SPRITE D1   | xy: { 0x030, 0x040, U } | s: 0x00
@@ -19480,6 +19795,7 @@ RoomData_Sprites_Room00DB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E6| dw RoomData_Sprites_Room00DC.
 RoomData_Sprites_Room00DC:
 |09E9DE| db $01 ; Layered OAM
 |09E9DF| db $8A, $09, $A5 ; SPRITE A5   | xy: { 0x090, 0x0A0, L } | s: 0x00
@@ -19497,6 +19813,7 @@ RoomData_Sprites_Room00DC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7EA| dw RoomData_Sprites_Room00DE.
 RoomData_Sprites_Room00DE:
 |09EA01| db $00 ; Unlayered OAM
 |09EA02| db $05, $17, $A3 ; SPRITE A3   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -19506,6 +19823,7 @@ RoomData_Sprites_Room00DE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7EC| dw RoomData_Sprites_Room00DF.
 RoomData_Sprites_Room00DF:
 |09EA0C| db $00 ; Unlayered OAM
 |09EA0D| db $95, $0C, $18 ; SPRITE 18   | xy: { 0x0C0, 0x150, L } | s: 0x00
@@ -19514,6 +19832,7 @@ RoomData_Sprites_Room00DF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7EE| dw RoomData_Sprites_Room00E0.
 RoomData_Sprites_Room00E0:
 |09EA14| db $00 ; Unlayered OAM
 |09EA15| db $06, $04, $6A ; SPRITE 6A   | xy: { 0x040, 0x060, U } | s: 0x00
@@ -19524,6 +19843,7 @@ RoomData_Sprites_Room00E0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F0| dw RoomData_Sprites_Room00E1.
 RoomData_Sprites_Room00E1:
 |09EA22| db $00 ; Unlayered OAM
 |09EA23| db $0D, $17, $EB ; SPRITE EB   | xy: { 0x170, 0x0D0, U } | s: 0x00
@@ -19532,6 +19852,7 @@ RoomData_Sprites_Room00E1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F2| dw RoomData_Sprites_Room00E2.
 RoomData_Sprites_Room00E2:
 |09EA2A| db $00 ; Unlayered OAM
 |09EA2B| db $06, $07, $E3 ; SPRITE E3   | xy: { 0x070, 0x060, U } | s: 0x00
@@ -19543,6 +19864,7 @@ RoomData_Sprites_Room00E2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F4| dw RoomData_Sprites_Room00E3.
 RoomData_Sprites_Room00E3:
 |09EA3B| db $00 ; Unlayered OAM
 |09EA3C| db $85, $17, $3A ; SPRITE 3A   | xy: { 0x170, 0x050, L } | s: 0x00
@@ -19550,6 +19872,7 @@ RoomData_Sprites_Room00E3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F6| dw RoomData_Sprites_Room00E4.
 RoomData_Sprites_Room00E4:
 |09EA40| db $00 ; Unlayered OAM
 |09EA41| db $07, $19, $6F ; SPRITE 6F   | xy: { 0x190, 0x070, U } | s: 0x00
@@ -19560,6 +19883,7 @@ RoomData_Sprites_Room00E4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F8| dw RoomData_Sprites_Room00E5.
 RoomData_Sprites_Room00E5:
 |09EA4E| db $00 ; Unlayered OAM
 |09EA4F| db $09, $0F, $6F ; SPRITE 6F   | xy: { 0x0F0, 0x090, U } | s: 0x00
@@ -19572,6 +19896,7 @@ RoomData_Sprites_Room00E5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7FA| dw RoomData_Sprites_Room00E6.
 RoomData_Sprites_Room00E6:
 |09EA62| db $00 ; Unlayered OAM
 |09EA63| db $0B, $1B, $6F ; SPRITE 6F   | xy: { 0x1B0, 0x0B0, U } | s: 0x00
@@ -19583,6 +19908,7 @@ RoomData_Sprites_Room00E6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7FC| dw RoomData_Sprites_Room00E7.
 RoomData_Sprites_Room00E7:
 |09EA73| db $00 ; Unlayered OAM
 |09EA74| db $04, $10, $6F ; SPRITE 6F   | xy: { 0x100, 0x040, U } | s: 0x00
@@ -19596,6 +19922,7 @@ RoomData_Sprites_Room00E7:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7FE| dw RoomData_Sprites_Room00E8.
 RoomData_Sprites_Room00E8:
 |09EA8A| db $00 ; Unlayered OAM
 |09EA8B| db $05, $07, $26 ; SPRITE 26   | xy: { 0x070, 0x050, U } | s: 0x00
@@ -19606,6 +19933,7 @@ RoomData_Sprites_Room00E8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D802| dw RoomData_Sprites_Room00EA.
 RoomData_Sprites_Room00EA:
 |09EA98| db $00 ; Unlayered OAM
 |09EA99| db $0B, $0B, $EB ; SPRITE EB   | xy: { 0x0B0, 0x0B0, U } | s: 0x00
@@ -19613,6 +19941,7 @@ RoomData_Sprites_Room00EA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D804| dw RoomData_Sprites_Room00EB.
 RoomData_Sprites_Room00EB:
 |09EA9D| db $00 ; Unlayered OAM
 |09EA9E| db $14, $17, $93 ; SPRITE 93   | xy: { 0x170, 0x140, U } | s: 0x00
@@ -19620,6 +19949,7 @@ RoomData_Sprites_Room00EB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D80A| dw RoomData_Sprites_Room00EE.
 RoomData_Sprites_Room00EE:
 |09EAA2| db $00 ; Unlayered OAM
 |09EAA3| db $04, $10, $18 ; SPRITE 18   | xy: { 0x100, 0x040, U } | s: 0x00
@@ -19631,6 +19961,7 @@ RoomData_Sprites_Room00EE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D80C| dw RoomData_Sprites_Room00EF.
 RoomData_Sprites_Room00EF:
 |09EAB3| db $00 ; Unlayered OAM
 |09EAB4| db $09, $17, $18 ; SPRITE 18   | xy: { 0x170, 0x090, U } | s: 0x00
@@ -19641,6 +19972,7 @@ RoomData_Sprites_Room00EF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D80E| dw RoomData_Sprites_Room00F0.
 RoomData_Sprites_Room00F0:
 |09EAC1| db $00 ; Unlayered OAM
 |09EAC2| db $03, $09, $6F ; SPRITE 6F   | xy: { 0x090, 0x030, U } | s: 0x00
@@ -19657,6 +19989,7 @@ RoomData_Sprites_Room00F0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D810| dw RoomData_Sprites_Room00F1.
 RoomData_Sprites_Room00F1:
 |09EAE1| db $00 ; Unlayered OAM
 |09EAE2| db $10, $19, $6F ; SPRITE 6F   | xy: { 0x190, 0x100, U } | s: 0x00
@@ -19673,6 +20006,7 @@ RoomData_Sprites_Room00F1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D814| dw RoomData_Sprites_Room00F3.
 RoomData_Sprites_Room00F3:
 |09EB01| db $00 ; Unlayered OAM
 |09EB02| db $14, $06, $78 ; SPRITE 78   | xy: { 0x060, 0x140, U } | s: 0x00
@@ -19680,6 +20014,7 @@ RoomData_Sprites_Room00F3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D816| dw RoomData_Sprites_Room00F4.
 RoomData_Sprites_Room00F4:
 |09EB06| db $00 ; Unlayered OAM
 |09EB07| db $14, $17, $32 ; SPRITE 32   | xy: { 0x170, 0x140, U } | s: 0x00
@@ -19687,6 +20022,7 @@ RoomData_Sprites_Room00F4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D818| dw RoomData_Sprites_Room00F5.
 RoomData_Sprites_Room00F5:
 |09EB0B| db $00 ; Unlayered OAM
 |09EB0C| db $14, $08, $32 ; SPRITE 32   | xy: { 0x080, 0x140, U } | s: 0x00
@@ -19694,6 +20030,7 @@ RoomData_Sprites_Room00F5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D820| dw RoomData_Sprites_Room00F9.
 RoomData_Sprites_Room00F9:
 |09EB10| db $00 ; Unlayered OAM
 |09EB11| db $05, $1A, $18 ; SPRITE 18   | xy: { 0x1A0, 0x050, U } | s: 0x00
@@ -19704,6 +20041,7 @@ RoomData_Sprites_Room00F9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D822| dw RoomData_Sprites_Room00FA.
 RoomData_Sprites_Room00FA:
 |09EB1E| db $00 ; Unlayered OAM
 |09EB1F| db $0E, $17, $E3 ; SPRITE E3   | xy: { 0x170, 0x0E0, U } | s: 0x00
@@ -19713,6 +20051,7 @@ RoomData_Sprites_Room00FA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D824| dw RoomData_Sprites_Room00FB.
 RoomData_Sprites_Room00FB:
 |09EB29| db $00 ; Unlayered OAM
 |09EB2A| db $0D, $17, $93 ; SPRITE 93   | xy: { 0x170, 0x0D0, U } | s: 0x00
@@ -19722,12 +20061,14 @@ RoomData_Sprites_Room00FB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D826| dw RoomData_Sprites_Room00FC.
 RoomData_Sprites_Room00FC:
 |09EB34| db $00 ; Unlayered OAM
 |09EB35| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D828| dw RoomData_Sprites_Room00FD.
 RoomData_Sprites_Room00FD:
 |09EB36| db $00 ; Unlayered OAM
 |09EB37| db $0E, $09, $18 ; SPRITE 18   | xy: { 0x090, 0x0E0, U } | s: 0x00
@@ -19739,6 +20080,7 @@ RoomData_Sprites_Room00FD:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D82A| dw RoomData_Sprites_Room00FE.
 RoomData_Sprites_Room00FE:
 |09EB47| db $00 ; Unlayered OAM
 |09EB48| db $12, $16, $18 ; SPRITE 18   | xy: { 0x160, 0x120, U } | s: 0x00
@@ -19750,6 +20092,7 @@ RoomData_Sprites_Room00FE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D82C| dw RoomData_Sprites_Room00FF.
 RoomData_Sprites_Room00FF:
 |09EB58| db $00 ; Unlayered OAM
 |09EB59| db $04, $07, $BB ; SPRITE BB   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -19757,6 +20100,7 @@ RoomData_Sprites_Room00FF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D82E| dw RoomData_Sprites_Room0100.
 RoomData_Sprites_Room0100:
 |09EB5D| db $00 ; Unlayered OAM
 |09EB5E| db $1B, $0B, $BB ; SPRITE BB   | xy: { 0x0B0, 0x1B0, U } | s: 0x00
@@ -19764,6 +20108,7 @@ RoomData_Sprites_Room0100:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D830| dw RoomData_Sprites_Room0101.
 RoomData_Sprites_Room0101:
 |09EB62| db $00 ; Unlayered OAM
 |09EB63| db $13, $08, $33 ; SPRITE 33   | xy: { 0x080, 0x130, U } | s: 0x00
@@ -19771,6 +20116,7 @@ RoomData_Sprites_Room0101:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D832| dw RoomData_Sprites_Room0102.
 RoomData_Sprites_Room0102:
 |09EB67| db $00 ; Unlayered OAM
 |09EB68| db $18, $03, $1F ; SPRITE 1F   | xy: { 0x030, 0x180, U } | s: 0x00
@@ -19778,6 +20124,7 @@ RoomData_Sprites_Room0102:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D834| dw RoomData_Sprites_Room0103.
 RoomData_Sprites_Room0103:
 |09EB6C| db $00 ; Unlayered OAM
 |09EB6D| db $15, $06, $BC ; SPRITE BC   | xy: { 0x060, 0x150, U } | s: 0x00
@@ -19787,6 +20134,7 @@ RoomData_Sprites_Room0103:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D836| dw RoomData_Sprites_Room0104.
 RoomData_Sprites_Room0104:
 |09EB77| db $00 ; Unlayered OAM
 |09EB78| db $17, $1A, $73 ; SPRITE 73   | xy: { 0x1A0, 0x170, U } | s: 0x00
@@ -19794,6 +20142,7 @@ RoomData_Sprites_Room0104:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D838| dw RoomData_Sprites_Room0105.
 RoomData_Sprites_Room0105:
 |09EB7C| db $00 ; Unlayered OAM
 |09EB7D| db $18, $07, $16 ; SPRITE 16   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -19801,6 +20150,7 @@ RoomData_Sprites_Room0105:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D83A| dw RoomData_Sprites_Room0106.
 RoomData_Sprites_Room0106:
 |09EB81| db $00 ; Unlayered OAM
 |09EB82| db $1B, $08, $BB ; SPRITE BB   | xy: { 0x080, 0x1B0, U } | s: 0x00
@@ -19808,6 +20158,7 @@ RoomData_Sprites_Room0106:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D83C| dw RoomData_Sprites_Room0107.
 RoomData_Sprites_Room0107:
 |09EB86| db $00 ; Unlayered OAM
 |09EB87| db $15, $03, $3B ; SPRITE 3B   | xy: { 0x030, 0x150, U } | s: 0x00
@@ -19817,6 +20168,7 @@ RoomData_Sprites_Room0107:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D83E| dw RoomData_Sprites_Room0108.
 RoomData_Sprites_Room0108:
 |09EB91| db $00 ; Unlayered OAM
 |09EB92| db $16, $09, $0B ; SPRITE 0B   | xy: { 0x090, 0x160, U } | s: 0x00
@@ -19827,6 +20179,7 @@ RoomData_Sprites_Room0108:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D840| dw RoomData_Sprites_Room0109.
 RoomData_Sprites_Room0109:
 |09EB9F| db $00 ; Unlayered OAM
 |09EBA0| db $1B, $0A, $E9 ; SPRITE E9   | xy: { 0x0A0, 0x1B0, U } | s: 0x00
@@ -19834,6 +20187,7 @@ RoomData_Sprites_Room0109:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D842| dw RoomData_Sprites_Room010A.
 RoomData_Sprites_Room010A:
 |09EBA4| db $00 ; Unlayered OAM
 |09EBA5| db $04, $19, $16 ; SPRITE 16   | xy: { 0x190, 0x040, U } | s: 0x00
@@ -19841,6 +20195,7 @@ RoomData_Sprites_Room010A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D844| dw RoomData_Sprites_Room010B.
 RoomData_Sprites_Room010B:
 |09EBA9| db $00 ; Unlayered OAM
 |09EBAA| db $03, $0F, $06 ; SPRITE 06   | xy: { 0x0F0, 0x030, U } | s: 0x00
@@ -19854,6 +20209,7 @@ RoomData_Sprites_Room010B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D846| dw RoomData_Sprites_Room010C.
 RoomData_Sprites_Room010C:
 |09EBC0| db $00 ; Unlayered OAM
 |09EBC1| db $07, $17, $E3 ; SPRITE E3   | xy: { 0x170, 0x070, U } | s: 0x00
@@ -19868,6 +20224,7 @@ RoomData_Sprites_Room010C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D848| dw RoomData_Sprites_Room010D.
 RoomData_Sprites_Room010D:
 |09EBDA| db $00 ; Unlayered OAM
 |09EBDB| db $16, $05, $5B ; SPRITE 5B   | xy: { 0x050, 0x160, U } | s: 0x00
@@ -19876,6 +20233,7 @@ RoomData_Sprites_Room010D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D84A| dw RoomData_Sprites_Room010E.
 RoomData_Sprites_Room010E:
 |09EBE2| db $00 ; Unlayered OAM
 |09EBE3| db $06, $06, $28 ; SPRITE 28   | xy: { 0x060, 0x060, U } | s: 0x00
@@ -19884,6 +20242,7 @@ RoomData_Sprites_Room010E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D84C| dw RoomData_Sprites_Room010F.
 RoomData_Sprites_Room010F:
 |09EBEA| db $00 ; Unlayered OAM
 |09EBEB| db $15, $07, $BB ; SPRITE BB   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -19891,6 +20250,7 @@ RoomData_Sprites_Room010F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D84E| dw RoomData_Sprites_Room0110.
 RoomData_Sprites_Room0110:
 |09EBEF| db $00 ; Unlayered OAM
 |09EBF0| db $15, $07, $BB ; SPRITE BB   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -19898,6 +20258,7 @@ RoomData_Sprites_Room0110:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D850| dw RoomData_Sprites_Room0111.
 RoomData_Sprites_Room0111:
 |09EBF4| db $00 ; Unlayered OAM
 |09EBF5| db $1B, $0B, $65 ; SPRITE 65   | xy: { 0x0B0, 0x1B0, U } | s: 0x00
@@ -19905,6 +20266,7 @@ RoomData_Sprites_Room0111:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D852| dw RoomData_Sprites_Room0112.
 RoomData_Sprites_Room0112:
 |09EBF9| db $00 ; Unlayered OAM
 |09EBFA| db $0A, $07, $28 ; SPRITE 28   | xy: { 0x070, 0x0A0, U } | s: 0x00
@@ -19913,6 +20275,7 @@ RoomData_Sprites_Room0112:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D856| dw RoomData_Sprites_Room0114.
 RoomData_Sprites_Room0114:
 |09EC01| db $00 ; Unlayered OAM
 |09EC02| db $18, $07, $72 ; SPRITE 72   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -19921,6 +20284,7 @@ RoomData_Sprites_Room0114:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D858| dw RoomData_Sprites_Room0115.
 RoomData_Sprites_Room0115:
 |09EC09| db $00 ; Unlayered OAM
 |09EC0A| db $16, $17, $C8 ; SPRITE C8   | xy: { 0x170, 0x160, U } | s: 0x00
@@ -19933,6 +20297,7 @@ RoomData_Sprites_Room0115:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D85A| dw RoomData_Sprites_Room0116.
 RoomData_Sprites_Room0116:
 |09EC1D| db $00 ; Unlayered OAM
 |09EC1E| db $18, $17, $72 ; SPRITE 72   | xy: { 0x170, 0x180, U } | s: 0x00
@@ -19940,6 +20305,7 @@ RoomData_Sprites_Room0116:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D85E| dw RoomData_Sprites_Room0118.
 RoomData_Sprites_Room0118:
 |09EC22| db $00 ; Unlayered OAM
 |09EC23| db $1B, $19, $BB ; SPRITE BB   | xy: { 0x190, 0x1B0, U } | s: 0x00
@@ -19947,6 +20313,7 @@ RoomData_Sprites_Room0118:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D860| dw RoomData_Sprites_Room0119.
 RoomData_Sprites_Room0119:
 |09EC27| db $00 ; Unlayered OAM
 |09EC28| db $18, $0E, $29 ; SPRITE 29   | xy: { 0x0E0, 0x180, U } | s: 0x00
@@ -19954,6 +20321,7 @@ RoomData_Sprites_Room0119:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D862| dw RoomData_Sprites_Room011A.
 RoomData_Sprites_Room011A:
 |09EC2C| db $00 ; Unlayered OAM
 |09EC2D| db $17, $18, $28 ; SPRITE 28   | xy: { 0x180, 0x170, U } | s: 0x00
@@ -19961,6 +20329,7 @@ RoomData_Sprites_Room011A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D864| dw RoomData_Sprites_Room011B.
 RoomData_Sprites_Room011B:
 |09EC31| db $00 ; Unlayered OAM
 |09EC32| db $09, $18, $EB ; SPRITE EB   | xy: { 0x180, 0x090, U } | s: 0x00
@@ -19969,6 +20338,7 @@ RoomData_Sprites_Room011B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D866| dw RoomData_Sprites_Room011C.
 RoomData_Sprites_Room011C:
 |09EC39| db $00 ; Unlayered OAM
 |09EC3A| db $19, $09, $B5 ; SPRITE B5   | xy: { 0x090, 0x190, U } | s: 0x00
@@ -19976,6 +20346,7 @@ RoomData_Sprites_Room011C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D86A| dw RoomData_Sprites_Room011E.
 RoomData_Sprites_Room011E:
 |09EC3E| db $00 ; Unlayered OAM
 |09EC3F| db $07, $05, $E3 ; SPRITE E3   | xy: { 0x050, 0x070, U } | s: 0x00
@@ -19987,6 +20358,7 @@ RoomData_Sprites_Room011E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D86C| dw RoomData_Sprites_Room011F.
 RoomData_Sprites_Room011F:
 |09EC4F| db $00 ; Unlayered OAM
 |09EC50| db $16, $17, $BB ; SPRITE BB   | xy: { 0x170, 0x160, U } | s: 0x00
@@ -19994,6 +20366,7 @@ RoomData_Sprites_Room011F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D86E| dw RoomData_Sprites_Room0120.
 RoomData_Sprites_Room0120:
 |09EC54| db $00 ; Unlayered OAM
 |09EC55| db $07, $17, $B2 ; SPRITE B2   | xy: { 0x170, 0x070, U } | s: 0x00
@@ -20003,6 +20376,7 @@ RoomData_Sprites_Room0120:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D870| dw RoomData_Sprites_Room0121.
 RoomData_Sprites_Room0121:
 |09EC5F| db $00 ; Unlayered OAM
 |09EC60| db $17, $04, $1A ; SPRITE 1A   | xy: { 0x040, 0x170, U } | s: 0x00
@@ -20010,6 +20384,7 @@ RoomData_Sprites_Room0121:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D872| dw RoomData_Sprites_Room0122.
 RoomData_Sprites_Room0122:
 |09EC64| db $00 ; Unlayered OAM
 |09EC65| db $18, $07, $31 ; SPRITE 31   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -20018,6 +20393,7 @@ RoomData_Sprites_Room0122:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D874| dw RoomData_Sprites_Room0123.
 RoomData_Sprites_Room0123:
 |09EC6C| db $00 ; Unlayered OAM
 |09EC6D| db $16, $03, $18 ; SPRITE 18   | xy: { 0x030, 0x160, U } | s: 0x00
@@ -20029,6 +20405,7 @@ RoomData_Sprites_Room0123:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D876| dw RoomData_Sprites_Room0124.
 RoomData_Sprites_Room0124:
 |09EC7D| db $00 ; Unlayered OAM
 |09EC7E| db $16, $08, $BB ; SPRITE BB   | xy: { 0x080, 0x160, U } | s: 0x00
@@ -20036,6 +20413,7 @@ RoomData_Sprites_Room0124:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D878| dw RoomData_Sprites_Room0125.
 RoomData_Sprites_Room0125:
 |09EC82| db $00 ; Unlayered OAM
 |09EC83| db $16, $08, $BB ; SPRITE BB   | xy: { 0x080, 0x160, U } | s: 0x00
@@ -20043,6 +20421,7 @@ RoomData_Sprites_Room0125:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D87A| dw RoomData_Sprites_Room0126.
 RoomData_Sprites_Room0126:
 |09EC87| db $00 ; Unlayered OAM
 |09EC88| db $15, $07, $E3 ; SPRITE E3   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -20054,6 +20433,7 @@ RoomData_Sprites_Room0126:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D87C| dw RoomData_Sprites_Room0127.
 RoomData_Sprites_Room0127:
 |09EC98| db $00 ; Unlayered OAM
 |09EC99| db $16, $07, $EB ; SPRITE EB   | xy: { 0x070, 0x160, U } | s: 0x00
@@ -20061,6 +20441,7 @@ RoomData_Sprites_Room0127:
 
 ;===================================================================================================
 
+; The pointer table entries are |09D630| dw RoomData_Sprites_Empty, |09D634| dw RoomData_Sprites_Empty, |09D638| dw RoomData_Sprites_Empty, |09D646| dw RoomData_Sprites_Empty, |09D64C| dw RoomData_Sprites_Empty, |09D64E| dw RoomData_Sprites_Empty, |09D65E| dw RoomData_Sprites_Empty, |09D668| dw RoomData_Sprites_Empty, |09D688| dw RoomData_Sprites_Empty, |09D68C| dw RoomData_Sprites_Empty, |09D6BE| dw RoomData_Sprites_Empty, |09D700| dw RoomData_Sprites_Empty, |09D70C| dw RoomData_Sprites_Empty, |09D70E| dw RoomData_Sprites_Empty, |09D71E| dw RoomData_Sprites_Empty, |09D720| dw RoomData_Sprites_Empty, |09D722| dw RoomData_Sprites_Empty, |09D73E| dw RoomData_Sprites_Empty, |09D742| dw RoomData_Sprites_Empty, |09D74C| dw RoomData_Sprites_Empty, |09D756| dw RoomData_Sprites_Empty, |09D762| dw RoomData_Sprites_Empty, |09D772| dw RoomData_Sprites_Empty, |09D788| dw RoomData_Sprites_Empty, |09D796| dw RoomData_Sprites_Empty, |09D7BC| dw RoomData_Sprites_Empty, |09D7C2| dw RoomData_Sprites_Empty, |09D7C8| dw RoomData_Sprites_Empty, |09D7CC| dw RoomData_Sprites_Empty, |09D7D4| dw RoomData_Sprites_Empty, |09D7D6| dw RoomData_Sprites_Empty, |09D7DC| dw RoomData_Sprites_Empty, |09D7E8| dw RoomData_Sprites_Empty, |09D800| dw RoomData_Sprites_Empty, |09D806| dw RoomData_Sprites_Empty, |09D808| dw RoomData_Sprites_Empty, |09D812| dw RoomData_Sprites_Empty, |09D81A| dw RoomData_Sprites_Empty, |09D81C| dw RoomData_Sprites_Empty, |09D81E| dw RoomData_Sprites_Empty, |09D854| dw RoomData_Sprites_Empty, |09D85C| dw RoomData_Sprites_Empty, |09D868| dw RoomData_Sprites_Empty, |09D87E| dw RoomData_Sprites_Empty, |09D880| dw RoomData_Sprites_Empty, |09D882| dw RoomData_Sprites_Empty, |09D884| dw RoomData_Sprites_Empty, |09D886| dw RoomData_Sprites_Empty, |09D888| dw RoomData_Sprites_Empty, |09D88A| dw RoomData_Sprites_Empty, |09D88C| dw RoomData_Sprites_Empty, |09D88E| dw RoomData_Sprites_Empty, |09D890| dw RoomData_Sprites_Empty, |09D892| dw RoomData_Sprites_Empty, |09D894| dw RoomData_Sprites_Empty, |09D896| dw RoomData_Sprites_Empty, |09D898| dw RoomData_Sprites_Empty, |09D89A| dw RoomData_Sprites_Empty, |09D89C| dw RoomData_Sprites_Empty, |09D89E| dw RoomData_Sprites_Empty, |09D8A0| dw RoomData_Sprites_Empty, |09D8A2| dw RoomData_Sprites_Empty, |09D8A4| dw RoomData_Sprites_Empty, |09D8A6| dw RoomData_Sprites_Empty, |09D8A8| dw RoomData_Sprites_Empty, |09D8AA| dw RoomData_Sprites_Empty, |09D8AC| dw RoomData_Sprites_Empty, |09D8AE| dw RoomData_Sprites_Empty, |09D8B0| dw RoomData_Sprites_Empty, |09D8B2| dw RoomData_Sprites_Empty, |09D8B4| dw RoomData_Sprites_Empty, |09D8B6| dw RoomData_Sprites_Empty, |09D8B8| dw RoomData_Sprites_Empty, |09D8BA| dw RoomData_Sprites_Empty, |09D8BC| dw RoomData_Sprites_Empty, |09D8BE| dw RoomData_Sprites_Empty, |09D8C0| dw RoomData_Sprites_Empty, |09D8C2| dw RoomData_Sprites_Empty, |09D8C4| dw RoomData_Sprites_Empty, |09D8C6| dw RoomData_Sprites_Empty, |09D8C8| dw RoomData_Sprites_Empty, |09D8CA| dw RoomData_Sprites_Empty, |09D8CC| dw RoomData_Sprites_Empty, |09D8CE| dw RoomData_Sprites_Empty, |09D8D0| dw RoomData_Sprites_Empty, |09D8D2| dw RoomData_Sprites_Empty, |09D8D4| dw RoomData_Sprites_Empty, |09D8D6| dw RoomData_Sprites_Empty, |09D8D8| dw RoomData_Sprites_Empty, |09D8DA| dw RoomData_Sprites_Empty, |09D8DC| dw RoomData_Sprites_Empty, |09D8DE| dw RoomData_Sprites_Empty, |09D8E0| dw RoomData_Sprites_Empty, |09D8E2| dw RoomData_Sprites_Empty, |09D8E4| dw RoomData_Sprites_Empty, |09D8E6| dw RoomData_Sprites_Empty, |09D8E8| dw RoomData_Sprites_Empty, |09D8EA| dw RoomData_Sprites_Empty, |09D8EC| dw RoomData_Sprites_Empty, |09D8EE| dw RoomData_Sprites_Empty, |09D8F0| dw RoomData_Sprites_Empty, |09D8F2| dw RoomData_Sprites_Empty, |09D8F4| dw RoomData_Sprites_Empty, |09D8F6| dw RoomData_Sprites_Empty, |09D8F8| dw RoomData_Sprites_Empty, |09D8FA| dw RoomData_Sprites_Empty, |09D8FC| dw RoomData_Sprites_Empty, |09D8FE| dw RoomData_Sprites_Empty, |09D900| dw RoomData_Sprites_Empty, |09D902| dw RoomData_Sprites_Empty, |09D904| dw RoomData_Sprites_Empty, |09D906| dw RoomData_Sprites_Empty, |09D908| dw RoomData_Sprites_Empty, |09D90A| dw RoomData_Sprites_Empty, |09D90C| dw RoomData_Sprites_Empty, |09D90E| dw RoomData_Sprites_Empty, |09D910| dw RoomData_Sprites_Empty, |09D912| dw RoomData_Sprites_Empty, |09D914| dw RoomData_Sprites_Empty, |09D916| dw RoomData_Sprites_Empty, |09D918| dw RoomData_Sprites_Empty, |09D91A| dw RoomData_Sprites_Empty, |09D91C| dw RoomData_Sprites_Empty, |09D91E| dw RoomData_Sprites_Empty, |09D920| dw RoomData_Sprites_Empty, |09D922| dw RoomData_Sprites_Empty, |09D924| dw RoomData_Sprites_Empty, |09D926| dw RoomData_Sprites_Empty, |09D928| dw RoomData_Sprites_Empty, |09D92A| dw RoomData_Sprites_Empty, and |09D92C| dw RoomData_Sprites_Empty.
 RoomData_Sprites_Empty:
 |09EC9D| db $00 ; Unlayered OAM
 |09EC9E| db $FF ; END
