@@ -9,6 +9,9 @@ org $0D8000
 ;   b - body oam props high nibble
 ;       F - don't draw
 ;===================================================================================================
+; The source line is |0DA993| ADC.w LinkPoseData+0,Y.
+; The source line is |0DA99E| ADC.w LinkPoseData+1,Y.
+; The source line is |0DA9A5| LDA.w LinkPoseData+2,Y.
 LinkPoseData:
 |0D8000| db  0,  0, $00 ; 0x0000
 |0D8003| db  1,  0, $00 ; 0x0001
@@ -326,6 +329,7 @@ LinkAuxOAMFlip:
 ; These are OAM props and characters for 3 separate positions for the sword, and other weapons.
 ; $FFFF - do not draw
 ;===================================================================================================
+; The source line is |0DA6E5| LDA.w WeaponDrawTiles,Y.
 WeaponDrawTiles:
 |0D839B| dw $2A05, $2A06, $FFFF
 |0D83A1| dw $6A06, $6A05, $FFFF
@@ -408,6 +412,7 @@ WeaponDrawTiles:
 ; These are OAM props and characters for 3 separate positions for the shield
 ; $FFFF - do not draw
 ;===================================================================================================
+; The source line is |0DA806| LDA.w ShieldDrawTiles,Y.
 ShieldDrawTiles:
 |0D8563| dw $2A07, $FFFF, $FFFF ; down
 |0D8569| dw $2A07, $FFFF, $FFFF ; up
@@ -442,6 +447,10 @@ ShieldDrawTiles:
 ;
 ;  FFFF - no tile
 ;===================================================================================================
+; The source line is |0DA902| LDA.w ShadowDrawTiles+0,Y.
+; The source line is |0DAE91| LDA.w ShadowDrawTiles+0,Y.
+; The source line is |0DAF70| LDA.w ShadowDrawTiles+0,Y.
+; The source line is |0DAF7C| LDA.w ShadowDrawTiles+2,Y.
 ShadowDrawTiles:
 |0D85CF| dw $286C, $686C ; normal shadow
 |0D85D3| dw $2828, $6828 ; small shadow
@@ -458,6 +467,7 @@ ShadowDrawTiles:
 ;===================================================================================================
 ; These animation steps point to an index in LinkPoseData
 ;===================================================================================================
+; The source line is |0DA964| LDA.w LinkAnimationPose,Y.
 LinkAnimationPose:
 ; walking
 ; charging dash
@@ -3365,12 +3375,16 @@ ShadowOAMBufferOffsetPointers:
 ;===================================================================================================
 ; Works with $0352, so it appears to be OAM buffer offsets
 ;===================================================================================================
+; The source line is |0DA207| LDA.w LinkOAMBufferOffset,Y.
+; The source line is |0DA36D| LDA.w LinkOAMBufferOffset+4.
+; The source line is |0DA373| LDA.w LinkOAMBufferOffset+5.
 LinkOAMBufferOffset:
 |0DA120| dw $0190, $00E0, $0000
 
 ;===================================================================================================
 ; Link's priority bits for OAM via $EE
 ;===================================================================================================
+; The source line is |0DA1FD| LDA.w LinkObjectPriority,X.
 LinkObjectPriority:
 |0DA126| dw $2000, $1000, $3000, $2000
 
@@ -3404,6 +3418,7 @@ ItemsAUseDrawIndex:
 |0DA141| db $09 ; boomerang
 
 ; When $037A is nonzero, the caller indexes by X after FindMostSignificantBit and stores the loaded byte in Y.
+; The source line is |0DA3E5| LDY.w ItemsBUseDrawIndex,X.
 ItemsBUseDrawIndex:
 |0DA142| db $0C ; shovel
 |0DA143| db $0B ; unused prayer
@@ -3415,6 +3430,7 @@ ItemsBUseDrawIndex:
 ;===================================================================================================
 
 ; Based on $0308
+; The source line is |0DA39D| LDY.w WeirdGrabIndices,X.
 WeirdGrabIndices:
 |0DA148| db $26 ; tree pull
 |0DA149| db $0B ; prayer
@@ -3449,6 +3465,20 @@ StraightStairsYOffset:
 ;===================================================================================================
 ; This handles all of Link's drawingness
 ;===================================================================================================
+; The source line is |00F82E| JSL DrawLink.
+; The source line is |028754| JSL DrawLink.
+; The source line is |02922A| JSL DrawLink.
+; The source line is |0298C1| JML DrawLink.
+; The source line is |0299DD| JML DrawLink.
+; The source line is |029B50| JML DrawLink.
+; The source line is |029C0C| JSL DrawLink.
+; The source line is |029D8C| JML DrawLink.
+; The source line is |029E22| JML DrawLink.
+; The source line is |029F14| JML DrawLink.
+; The source line is |02A3BC| JSL DrawLink.
+; The source line is |07951A| JSL DrawLink.
+; The source line is |09F29D| JSL DrawLink.
+; The source line is |09F7A7| JSL DrawLink.
 DrawLink:
 |0DA18E| PHB
 |0DA18F| PHK
@@ -5315,6 +5345,10 @@ FinalizeLinkDraw:
 ;===================================================================================================
 ; what it says
 ;===================================================================================================
+; The source line is |0DA391| JSR FindMostSignificantBit.
+; The source line is |0DA3D5| JSR FindMostSignificantBit.
+; The source line is |0DA3E2| JSR FindMostSignificantBit.
+; The source line is |0DADBA| JSR FindMostSignificantBit.
 FindMostSignificantBit:
 |0DAAC3| LDX.b #$07
 
@@ -5330,6 +5364,7 @@ FindMostSignificantBit:
 
 ;===================================================================================================
 ; Indexed at $0DAB89; the selected byte becomes the weapon draw index in Y
+; The source line is |0DAB89| LDY.w WeaponDrawIndex,X.
 WeaponDrawIndex:
 |0DAACC| db $06
 |0DAACD| db $06
@@ -6523,6 +6558,7 @@ NULL_0DAFDD:
 ;   w - use a different tile hitbox and fewer checks
 ;   o - oam allocation
 ;===================================================================================================
+; The source line is |0DB823| LDA.w SpriteData_OAMHarm,Y.
 SpriteData_OAMHarm:
 |0DB080| db $01 ; ... $01 | 0x00 - RAVEN
 |0DB081| db $02 ; ... $02 | 0x01 - VULTURE
@@ -6771,6 +6807,7 @@ SpriteData_OAMHarm:
 ;===================================================================================================
 ; Just a straight up number
 ;===================================================================================================
+; The source line is |0DB829| LDA.w SpriteData_Health,Y.
 SpriteData_Health:
 |0DB173| db  12 ; 0x00 - RAVEN
 |0DB174| db   6 ; 0x01 - VULTURE
@@ -7024,6 +7061,8 @@ SpriteData_Health:
 ;   d - not deleted by boss sprite prep
 ;   b - bump damage class
 ;===================================================================================================
+; The source line is |068F34| LDA.l SpriteData_Bump,X.
+; The source line is |0DB841| LDA.w SpriteData_Bump,Y.
 SpriteData_Bump:
 |0DB266| db $83 ; t... $3 | 0x00 - RAVEN
 |0DB267| db $83 ; t... $3 | 0x01 - VULTURE
@@ -7278,6 +7317,9 @@ SpriteData_Bump:
 ;   p - sprite palette, copied to OAM
 ;   t - sprite name table, copied to OAM
 ;===================================================================================================
+; The source line is |06DFC9| LDA.l SpriteData_OAMProp,X.
+; The source line is |06E051| LDA.l SpriteData_OAMProp,X.
+; The source line is |0DB863| LDA.w SpriteData_OAMProp,Y.
 SpriteData_OAMProp:
 |0DB359| db $19 ; ...s 4, 1 | 0x00 - RAVEN
 |0DB35A| db $0B ; .... 5, 1 | 0x01 - VULTURE
@@ -7530,6 +7572,7 @@ SpriteData_OAMProp:
 ;   p - stay active off screen
 ;   h - hitbox
 ;===================================================================================================
+; The source line is |0DB82F| LDA.w SpriteData_Hitbox,Y.
 SpriteData_Hitbox:
 |0DB44C| db $00 ; ... $00 | 0x00 - RAVEN
 |0DB44D| db $00 ; ... $00 | 0x01 - VULTURE
@@ -7786,6 +7829,7 @@ SpriteData_Hitbox:
 ;       For thrown sprites, this bit being set makes it ignore pits, and crash as if on land.
 ;       For other sprites, this bit being set means it can process pit collision and fall.
 ;===================================================================================================
+; The source line is |0DB847| LDA.w SpriteData_TileInteraction,Y.
 SpriteData_TileInteraction:
 |0DB53F| db $00 ; .... $0 | 0x00 - RAVEN
 |0DB540| db $00 ; .... $0 | 0x01 - VULTURE
@@ -8039,6 +8083,7 @@ SpriteData_TileInteraction:
 ;   s - damage SFX (0: punch | 1: slap)
 ;   p - prize pack
 ;===================================================================================================
+; The source line is |0DB835| LDA.w SpriteData_PrizePack,Y.
 SpriteData_PrizePack:
 |0DB632| db $83 ; i... $3 | 0x00 - RAVEN
 |0DB633| db $96 ; i..s $6 | 0x01 - VULTURE
@@ -8295,6 +8340,8 @@ SpriteData_PrizePack:
 ;   b - controls many properties of bonkable sprites; prevents deletion on boss death
 ;   x - prevents permadeath in underworld
 ;===================================================================================================
+; The source line is |09C35D| LDA.l SpriteData_Deflection,X.
+; The source line is |0DB83B| LDA.w SpriteData_Deflection,Y.
 SpriteData_Deflection:
 |0DB725| db $00 ; .... .... | 0x00 - RAVEN
 |0DB726| db $00 ; .... .... | 0x01 - VULTURE
@@ -8625,6 +8672,10 @@ GetInitialSpritePalette:
 ;===================================================================================================
 ; Clears a bunch of stuff
 ;===================================================================================================
+; The source line is |0CF23D| JSL ResetSpriteProperties.
+; The source line is |0CF3C4| JSL ResetSpriteProperties.
+; The source line is |0DB818| JSL ResetSpriteProperties.
+; The source line is |0EC2EE| JSL ResetSpriteProperties.
 ResetSpriteProperties:
 |0DB871| STZ.w $0F00,X
 |0DB874| STZ.w $0E90,X
@@ -8707,6 +8758,8 @@ DamageSubclassValue:
 ; 03 - stairs
 ; 04 - ledges
 ;===================================================================================================
+; The source line is |06E7B3| LDA.l GeneralizedProjectileTileInteraction,X.
+; The source line is |0DC2C9| LDA.l GeneralizedProjectileTileInteraction,X.
 GeneralizedProjectileTileInteraction:
 |0DB971| db $00 ; 00
 |0DB972| db $01 ; 01
@@ -8968,6 +9021,218 @@ GeneralizedProjectileTileInteraction:
 ;===================================================================================================
 ; A psuedo-psuedo-psuedo-psuedo-RNG
 ;===================================================================================================
+; The source line is |01EE94| JSL GetRandomNumber.
+; The source line is |01EEF5| JSL GetRandomNumber.
+; The source line is |01EEFD| JSL GetRandomNumber.
+; The source line is |058010| JSL GetRandomNumber.
+; The source line is |058023| JSL GetRandomNumber.
+; The source line is |0581E8| JSL GetRandomNumber.
+; The source line is |0594CE| JSL GetRandomNumber.
+; The source line is |059762| JSL GetRandomNumber.
+; The source line is |05977C| JSL GetRandomNumber.
+; The source line is |059B94| JSL GetRandomNumber.
+; The source line is |05A3F4| JSL GetRandomNumber.
+; The source line is |05A401| JSL GetRandomNumber.
+; The source line is |05A4FA| JSL GetRandomNumber.
+; The source line is |05A507| JSL GetRandomNumber.
+; The source line is |05A8E4| JSL GetRandomNumber.
+; The source line is |05A9EB| JSL GetRandomNumber.
+; The source line is |05AB2C| JSL GetRandomNumber.
+; The source line is |05B846| JSL GetRandomNumber.
+; The source line is |05B854| JSL GetRandomNumber.
+; The source line is |05BAD3| JSL GetRandomNumber.
+; The source line is |05BCCE| JSL GetRandomNumber.
+; The source line is |05BD32| JSL GetRandomNumber.
+; The source line is |05C306| JSL GetRandomNumber.
+; The source line is |05C315| JSL GetRandomNumber.
+; The source line is |05CE7F| JSL GetRandomNumber.
+; The source line is |05CE8E| JSL GetRandomNumber.
+; The source line is |05E070| JSL GetRandomNumber.
+; The source line is |05E0BB| JSL GetRandomNumber.
+; The source line is |05E424| JSL GetRandomNumber.
+; The source line is |05EA95| JSL GetRandomNumber.
+; The source line is |05F2DE| JSL GetRandomNumber.
+; The source line is |05F2E4| JSL GetRandomNumber.
+; The source line is |068268| JSL GetRandomNumber.
+; The source line is |068279| JSL GetRandomNumber.
+; The source line is |0688E9| JSL GetRandomNumber.
+; The source line is |068B7B| JSL GetRandomNumber.
+; The source line is |068EC8| JSL GetRandomNumber.
+; The source line is |068F87| JSL GetRandomNumber.
+; The source line is |069163| JSL GetRandomNumber.
+; The source line is |069204| JSL GetRandomNumber.
+; The source line is |06952B| JSL GetRandomNumber.
+; The source line is |069549| JSL GetRandomNumber.
+; The source line is |06962A| JSL GetRandomNumber.
+; The source line is |06964C| JSL GetRandomNumber.
+; The source line is |06972E| JSL GetRandomNumber.
+; The source line is |06973C| JSL GetRandomNumber.
+; The source line is |069770| JSL GetRandomNumber.
+; The source line is |069841| JSL GetRandomNumber.
+; The source line is |06987E| JSL GetRandomNumber.
+; The source line is |069888| JSL GetRandomNumber.
+; The source line is |069899| JSL GetRandomNumber.
+; The source line is |069913| JSL GetRandomNumber.
+; The source line is |069972| JSL GetRandomNumber.
+; The source line is |069C6E| JSL GetRandomNumber.
+; The source line is |069C9E| JSL GetRandomNumber.
+; The source line is |069E55| JSL GetRandomNumber.
+; The source line is |069FC8| JSL GetRandomNumber.
+; The source line is |069FFE| JSL GetRandomNumber.
+; The source line is |06A00E| JSL GetRandomNumber.
+; The source line is |06A2D4| JSL GetRandomNumber.
+; The source line is |06A338| JSL GetRandomNumber.
+; The source line is |06A349| JSL GetRandomNumber.
+; The source line is |06A68B| JSL GetRandomNumber.
+; The source line is |06A6A3| JSL GetRandomNumber.
+; The source line is |06A7FD| JSL GetRandomNumber.
+; The source line is |06A95E| JSL GetRandomNumber.
+; The source line is |06AE4F| JSL GetRandomNumber.
+; The source line is |06B915| JSL GetRandomNumber.
+; The source line is |06C34E| JSL GetRandomNumber.
+; The source line is |06C365| JSL GetRandomNumber.
+; The source line is |06C783| JSL GetRandomNumber.
+; The source line is |06CC26| JSL GetRandomNumber.
+; The source line is |06CC9D| JSL GetRandomNumber.
+; The source line is |06D41D| JSL GetRandomNumber.
+; The source line is |06D90E| JSL GetRandomNumber.
+; The source line is |06E0F2| JSL GetRandomNumber.
+; The source line is |06E112| JSL GetRandomNumber.
+; The source line is |06E2F0| JSL GetRandomNumber.
+; The source line is |06E301| JSL GetRandomNumber.
+; The source line is |06EBB1| JSL GetRandomNumber.
+; The source line is |06EBBE| JSL GetRandomNumber.
+; The source line is |06F9B8| JSL GetRandomNumber.
+; The source line is |08CF07| JSL GetRandomNumber.
+; The source line is |099767| JSL GetRandomNumber.
+; The source line is |0997EE| JSL GetRandomNumber.
+; The source line is |09B201| JSL GetRandomNumber.
+; The source line is |09B742| JSL GetRandomNumber.
+; The source line is |09B913| JSL GetRandomNumber.
+; The source line is |09B960| JSL GetRandomNumber.
+; The source line is |09BAC4| JSL GetRandomNumber.
+; The source line is |09BD33| JSL GetRandomNumber.
+; The source line is |09BD5D| JSL GetRandomNumber.
+; The source line is |09BD6E| JSL GetRandomNumber.
+; The source line is |09BF2C| JSL GetRandomNumber.
+; The source line is |09BF9A| JSL GetRandomNumber.
+; The source line is |09EF01| JSL GetRandomNumber.
+; The source line is |09EF23| JSL GetRandomNumber.
+; The source line is |0DC7BC| JSL GetRandomNumber.
+; The source line is |0DC9A8| JSL GetRandomNumber.
+; The source line is |0ECE03| JSL GetRandomNumber.
+; The source line is |0ECE13| JSL GetRandomNumber.
+; The source line is |1AF9D6| JSL GetRandomNumber.
+; The source line is |1AFBDE| JSL GetRandomNumber.
+; The source line is |1CF991| JSL GetRandomNumber.
+; The source line is |1D835F| JSL GetRandomNumber.
+; The source line is |1D836A| JSL GetRandomNumber.
+; The source line is |1D8745| JSL GetRandomNumber.
+; The source line is |1D91E3| JSL GetRandomNumber.
+; The source line is |1D9488| JSL GetRandomNumber.
+; The source line is |1D9D1E| JSL GetRandomNumber.
+; The source line is |1D9E67| JSL GetRandomNumber.
+; The source line is |1DB16C| JSL GetRandomNumber.
+; The source line is |1DB186| JSL GetRandomNumber.
+; The source line is |1DB25E| JSL GetRandomNumber.
+; The source line is |1DB28D| JSL GetRandomNumber.
+; The source line is |1DB9B0| JSL GetRandomNumber.
+; The source line is |1DB9CC| JSL GetRandomNumber.
+; The source line is |1DBA5D| JSL GetRandomNumber.
+; The source line is |1DBAB1| JSL GetRandomNumber.
+; The source line is |1DBAC3| JSL GetRandomNumber.
+; The source line is |1DBF43| JSL GetRandomNumber.
+; The source line is |1DBF5A| JSL GetRandomNumber.
+; The source line is |1DBF6F| JSL GetRandomNumber.
+; The source line is |1DBF7A| JSL GetRandomNumber.
+; The source line is |1DC340| JSL GetRandomNumber.
+; The source line is |1DC35F| JSL GetRandomNumber.
+; The source line is |1DC36A| JSL GetRandomNumber.
+; The source line is |1DC390| JSL GetRandomNumber.
+; The source line is |1DC620| JSL GetRandomNumber.
+; The source line is |1DC635| JSL GetRandomNumber.
+; The source line is |1DCB35| JSL GetRandomNumber.
+; The source line is |1DCDC5| JSL GetRandomNumber.
+; The source line is |1DCE3C| JSL GetRandomNumber.
+; The source line is |1DD06A| JSL GetRandomNumber.
+; The source line is |1DD817| JSL GetRandomNumber.
+; The source line is |1DD821| JSL GetRandomNumber.
+; The source line is |1DD832| JSL GetRandomNumber.
+; The source line is |1DDF38| JSL GetRandomNumber.
+; The source line is |1DE122| JSL GetRandomNumber.
+; The source line is |1DE446| JSL GetRandomNumber.
+; The source line is |1DE5E4| JSL GetRandomNumber.
+; The source line is |1DE626| JSL GetRandomNumber.
+; The source line is |1DEEE1| JSL GetRandomNumber.
+; The source line is |1DFD67| JSL GetRandomNumber.
+; The source line is |1DFD9E| JSL GetRandomNumber.
+; The source line is |1E81A9| JSL GetRandomNumber.
+; The source line is |1E8262| JSL GetRandomNumber.
+; The source line is |1E8BF8| JSL GetRandomNumber.
+; The source line is |1E8C0B| JSL GetRandomNumber.
+; The source line is |1E8D6F| JSL GetRandomNumber.
+; The source line is |1E8F1A| JSL GetRandomNumber.
+; The source line is |1E9230| JSL GetRandomNumber.
+; The source line is |1E9291| JSL GetRandomNumber.
+; The source line is |1E957A| JSL GetRandomNumber.
+; The source line is |1E95F0| JSL GetRandomNumber.
+; The source line is |1E95FB| JSL GetRandomNumber.
+; The source line is |1E96C9| JSL GetRandomNumber.
+; The source line is |1E96E5| JSL GetRandomNumber.
+; The source line is |1E97D5| JSL GetRandomNumber.
+; The source line is |1E98EA| JSL GetRandomNumber.
+; The source line is |1E9E03| JSL GetRandomNumber.
+; The source line is |1E9EAD| JSL GetRandomNumber.
+; The source line is |1E9FBC| JSL GetRandomNumber.
+; The source line is |1E9FCD| JSL GetRandomNumber.
+; The source line is |1EA280| JSL GetRandomNumber.
+; The source line is |1EA298| JSL GetRandomNumber.
+; The source line is |1EA873| JSL GetRandomNumber.
+; The source line is |1EA89E| JSL GetRandomNumber.
+; The source line is |1EA8AA| JSL GetRandomNumber.
+; The source line is |1EAB6F| JSL GetRandomNumber.
+; The source line is |1EAC9B| JSL GetRandomNumber.
+; The source line is |1EB14C| JSL GetRandomNumber.
+; The source line is |1EB18A| JSL GetRandomNumber.
+; The source line is |1EB195| JSL GetRandomNumber.
+; The source line is |1EB2A6| JSL GetRandomNumber.
+; The source line is |1EB5F7| JSL GetRandomNumber.
+; The source line is |1EB9EB| JSL GetRandomNumber.
+; The source line is |1EBF4D| JSL GetRandomNumber.
+; The source line is |1EBF60| JSL GetRandomNumber.
+; The source line is |1EBFBE| JSL GetRandomNumber.
+; The source line is |1EC095| JSL GetRandomNumber.
+; The source line is |1EC125| JSL GetRandomNumber.
+; The source line is |1EC197| JSL GetRandomNumber.
+; The source line is |1EC89C| JSL GetRandomNumber.
+; The source line is |1ECC64| JSL GetRandomNumber.
+; The source line is |1ED213| JSL GetRandomNumber.
+; The source line is |1ED63E| JSL GetRandomNumber.
+; The source line is |1ED6EF| JSL GetRandomNumber.
+; The source line is |1EDCAD| JSL GetRandomNumber.
+; The source line is |1EDCBA| JSL GetRandomNumber.
+; The source line is |1EDD10| JSL GetRandomNumber.
+; The source line is |1EDD1D| JSL GetRandomNumber.
+; The source line is |1EDD97| JSL GetRandomNumber.
+; The source line is |1EDDAC| JSL GetRandomNumber.
+; The source line is |1EDEAE| JSL GetRandomNumber.
+; The source line is |1EDEBB| JSL GetRandomNumber.
+; The source line is |1EDF31| JSL GetRandomNumber.
+; The source line is |1EDF46| JSL GetRandomNumber.
+; The source line is |1EDFF7| JSL GetRandomNumber.
+; The source line is |1EE00E| JSL GetRandomNumber.
+; The source line is |1EE33E| JSL GetRandomNumber.
+; The source line is |1EE642| JSL GetRandomNumber.
+; The source line is |1EEBC4| JSL GetRandomNumber.
+; The source line is |1EEBCE| JSL GetRandomNumber.
+; The source line is |1EED38| JSL GetRandomNumber.
+; The source line is |1EF516| JSL GetRandomNumber.
+; The source line is |1EF549| JSL GetRandomNumber.
+; The source line is |1EF553| JSL GetRandomNumber.
+; The source line is |1EF602| JSL GetRandomNumber.
+; The source line is |1EFD7E| JSL GetRandomNumber.
+; The source line is |1EFD88| JSL GetRandomNumber.
+; The source line is |1EFDF3| JSL GetRandomNumber.
 GetRandomNumber:
 |0DBA71| LDA.w SLVH ; latch to request scanning beam update
 |0DBA74| LDA.w OPHCT ; get low byte of hcount
@@ -10961,6 +11226,7 @@ SpriteDraw_Lumberjack:
 ;===================================================================================================
 ; Because his draw data has a head really high above the body.
 ;===================================================================================================
+; The source line is |06C0BA| JSL Sprite_2D_NecklessMan.
 Sprite_2D_NecklessMan:
 |0DC6DE| PHB
 |0DC6DF| PHK
@@ -14738,6 +15004,13 @@ ItemMenu_NextMode:
 ; CMP.b #$01
 ; RTS
 ;===================================================================================================
+; The source line is |0DDE2D| JSR CheckForHavingItem.
+; The source line is |0DDE88| JSR CheckForHavingItem.
+; The source line is |0DDEDC| JSR CheckForHavingItem.
+; The source line is |0DDEE5| JSR CheckForHavingItem.
+; The source line is |0DDEFA| JSR CheckForHavingItem.
+; The source line is |0DDF0F| JSR CheckForHavingItem.
+; The source line is |0DE3C0| JSR CheckForHavingItem.
 CheckForHavingItem:
 |0DDEB0| LDX.w $0202
 
@@ -14756,6 +15029,12 @@ CheckForHavingItem:
 ;===================================================================================================
 ; Get the item slot 1 less than current
 ;===================================================================================================
+; The source line is |0DDED9| JSR FindPreviousMenuItem.
+; The source line is |0DDEEB| JSR FindPreviousMenuItem.
+; The source line is |0DDEEE| JSR FindPreviousMenuItem.
+; The source line is |0DDEF1| JSR FindPreviousMenuItem.
+; The source line is |0DDEF4| JSR FindPreviousMenuItem.
+; The source line is |0DDEF7| JSR FindPreviousMenuItem.
 FindPreviousMenuItem:
 |0DDEBD| LDA.w $0202
 |0DDEC0| DEC A
@@ -14773,6 +15052,12 @@ FindPreviousMenuItem:
 ;===================================================================================================
 ; Get the item slot 1 more than current
 ;===================================================================================================
+; The source line is |0DDEE2| JSR FindNextMenuItem.
+; The source line is |0DDF00| JSR FindNextMenuItem.
+; The source line is |0DDF03| JSR FindNextMenuItem.
+; The source line is |0DDF06| JSR FindNextMenuItem.
+; The source line is |0DDF09| JSR FindNextMenuItem.
+; The source line is |0DDF0C| JSR FindNextMenuItem.
 FindNextMenuItem:
 |0DDECB| LDA.w $0202
 |0DDECE| INC A
@@ -14789,6 +15074,9 @@ FindNextMenuItem:
 ;===================================================================================================
 ; Looks in the specified direction for the next non-empty slot
 ;===================================================================================================
+; The source line is |0DDEDF| BCC LookForMenuItem_Left.
+; The source line is |0DDF65| JSR LookForMenuItem_Left.
+; The source line is |0DE100| JSR LookForMenuItem_Left.
 LookForMenuItem_Left:
 |0DDED9| JSR FindPreviousMenuItem
 
@@ -16577,6 +16865,8 @@ DrawAbilityIcons:
 ;===================================================================================================
 ; Changes our ability text to LIFT2 (A=0000) or LIFT3 (A=0001)
 ;===================================================================================================
+; The source line is |0DE80C| JSR SetLiftText.
+; The source line is |0DE814| JSR SetLiftText.
 SetLiftText:
 |0DE81A| STA.b $00 ; X = (4*A+1)*4 = 20*A
 
@@ -16624,6 +16914,15 @@ SetLiftText:
 ;===================================================================================================
 ; Data for blank pendant and crystal windows
 ;===================================================================================================
+; The source line is |0DE9D8| LDA.w PendantsWindow.row0,X.
+; The source line is |0DE9DE| LDA.w PendantsWindow.row1,X.
+; The source line is |0DE9E4| LDA.w PendantsWindow.row2,X.
+; The source line is |0DE9EA| LDA.w PendantsWindow.row3,X.
+; The source line is |0DE9F0| LDA.w PendantsWindow.row4,X.
+; The source line is |0DE9F6| LDA.w PendantsWindow.row5,X.
+; The source line is |0DE9FC| LDA.w PendantsWindow.row6,X.
+; The source line is |0DEA02| LDA.w PendantsWindow.row7,X.
+; The source line is |0DEA08| LDA.w PendantsWindow.row8,X.
 PendantsWindow:
 
 .row0
@@ -16714,6 +17013,8 @@ CrystalsWindow:
 ;===================================================================================================
 ; Draws dungeon prizes, depending on our map marker
 ;===================================================================================================
+; The source line is |0DDDC9| JSR DrawProgressWindow.
+; The source line is |0DE346| JSR DrawProgressWindow.
 DrawProgressWindow:
 |0DE9C8| LDA.l $7EF3C5
 |0DE9CC| CMP.b #$03
@@ -17295,6 +17596,8 @@ DrawMoonPearl:
 ;===================================================================================================
 ; This routine is vastly inferior to the routine I found in Shin Megami Tensei's Bank 02.
 ;===================================================================================================
+; The source line is |0DDDCF| JSR REPandSEP30.
+; The source line is |0DE34C| JSR REPandSEP30.
 REPandSEP30:
 |0DED04| REP #$30
 |0DED06| SEP #$30
@@ -18784,6 +19087,9 @@ RebuildHUD_Keys:
 ;===================================================================================================
 ; Why though?
 ;===================================================================================================
+; The source line is |0280B0| JSL RebuildHUD_long2.
+; The source line is |028126| JSL RebuildHUD_long2.
+; The source line is |0AEF62| JSL RebuildHUD_long2.
 RebuildHUD_long2:
 |0DFA8C| JSR RebuildHUD
 
@@ -18792,6 +19098,11 @@ RebuildHUD_long2:
 ;===================================================================================================
 ; Seriously, why?
 ;===================================================================================================
+; The source line is |0DDB88| JSR RebuildHUD.
+; The source line is |0DDFC8| JSR RebuildHUD.
+; The source line is |0DF1AB| JSR RebuildHUD.
+; The source line is |0DFA7B| JSR RebuildHUD.
+; The source line is |0DFA8C| JSR RebuildHUD.
 RebuildHUD:
 |0DFA90| REP #$30
 

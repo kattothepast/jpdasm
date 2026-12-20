@@ -16866,6 +16866,14 @@ NULL_0BFE49:
 ; CODE: overworld helpers after the Map32 streams and FREE ROM
 ;===================================================================================================
 
+; The source line is |00FF92| JSL Overworld_SetFixedColAndScroll.
+; The source line is |0283B9| JSL Overworld_SetFixedColAndScroll.
+; The source line is |028584| JSL Overworld_SetFixedColAndScroll.
+; The source line is |02AB22| JSL Overworld_SetFixedColAndScroll.
+; The source line is |02B2E7| JSL Overworld_SetFixedColAndScroll.
+; The source line is |02B41E| JSL Overworld_SetFixedColAndScroll.
+; The source line is |09F75F| JSL Overworld_SetFixedColAndScroll.
+; The source line is |0AB92D| JSL Overworld_SetFixedColAndScroll.
 Overworld_SetFixedColAndScroll:
 |0BFE70| STZ.b $1D
 
@@ -17107,6 +17115,7 @@ DragToLastEntrance:
 ;===================================================================================================
 
 ; Clears post-death Link/ancilla flags, then falls into ResetAncillaAndLink
+; The source line is |09F540| JSL ResetSomeThingsAfterDeath.
 ResetSomeThingsAfterDeath:
 |0BFFBF| STZ.w $0345 ; DEEPWATER
 

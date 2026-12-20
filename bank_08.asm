@@ -124,12 +124,16 @@ pool AncillaAdd_FireRodShot
 ;---------------------------------------------------------------------------------------------------
 ; Why do these have to be here?
 ;---------------------------------------------------------------------------------------------------
+; The source line is |088155| LDA.w SomariaBulletSpeedX,X.
+; The source line is |088224| LDA.w SomariaBulletSpeedX,X.
 #SomariaBulletSpeedX:
 |088050| db   0,   0, -40,  40
 |088054| db   0,   0, -48,  48
 |088058| db   0,   0, -64,  64
 
 ; The Ancilla $01 path indexes by X plus ($7EF359 minus 2) shifted left twice, and stores the byte in $0C22,Y. The later spawn indexes by $0FB5 and stores the byte in $0C22,Y.
+; The source line is |08815B| LDA.w SomariaBulletSpeedY,X.
+; The source line is |08822A| LDA.w SomariaBulletSpeedY,X.
 #SomariaBulletSpeedY:
 |08805C| db -40,  40,   0,   0
 |088060| db -48,  48,   0,   0
@@ -1764,6 +1768,9 @@ Ancilla03:
 ; Class values used by the Class1 collision handler:
 ; 0 no collision, 1 collision, 2 slope, 3 collision only if ANC0MISCJ ($03CA,X) is set, 4 high-priority toggle of $0280,X
 ;===================================================================================================
+; The source line is |088A0A| ADC.w Ancilla_TileCollisionBehaviorClass1.offset_y,Y.
+; The source line is |088A1A| ADC.w Ancilla_TileCollisionBehaviorClass1.offset_x,Y.
+; The source line is |088A61| LDA.w Ancilla_TileCollisionBehaviorClass1.interaction,Y.
 Ancilla_TileCollisionBehaviorClass1:
 
 .interaction
@@ -2356,6 +2363,11 @@ AlertSprites:
 ; Class values used by the Class2 collision handler:
 ; 0 no collision, 2 slope, 3 collision unless ANC0MISCJ ($03CA,X) is set, 4 ledge, other nonzero values collide
 ;===================================================================================================
+; The source line is |088C4A| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_y_low,Y.
+; The source line is |088C52| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_y_high,Y.
+; The source line is |088C5B| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_x_low,Y.
+; The source line is |088C63| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_x_high,Y.
+; The source line is |088CAC| LDA.w Ancilla_TileCollisionBehaviorClass2.interaction,Y.
 Ancilla_TileCollisionBehaviorClass2:
 
 .interaction
@@ -4730,6 +4742,9 @@ BombTimers:
 |08954B| db   6,   6,   6
 
 ; Two callers index by $0C5E,X. AncillaDraw_BlastWallBlast indexes by $7F0000,X. Each caller uses the loaded byte as the index for BombDraw.data_offset.
+; The source line is |089EDF| LDA.w BombAnimationSteps,Y.
+; The source line is |08A78C| LDA.w BombAnimationSteps,Y.
+; The source line is |08F1E5| LDA.w BombAnimationSteps,Y.
 BombAnimationSteps:
 |08954E| db $00, $01, $02, $03
 |089552| db $02, $03, $04, $05
@@ -8364,6 +8379,17 @@ AncillaDraw_BlastWallExplosion:
 ; Just gets the index back...
 ; This is 100% unnecessary and a waste of cycles and memory
 ;===================================================================================================
+; The source line is |0886CF| BRL Ancilla_RestoreIndex.
+; The source line is |088819| BRL Ancilla_RestoreIndex.
+; The source line is |089088| BRL Ancilla_RestoreIndex.
+; The source line is |08A760| BNE Ancilla_RestoreIndex.
+; The source line is |08A768| BNE Ancilla_RestoreIndex.
+; The source line is |08C83A| BRL Ancilla_RestoreIndex.
+; The source line is |08D5B7| BRL Ancilla_RestoreIndex.
+; The source line is |08EC86| BRL Ancilla_RestoreIndex.
+; The source line is |08ED98| BRL Ancilla_RestoreIndex.
+; The source line is |08F178| BRL Ancilla_RestoreIndex.
+; The source line is |08FBB5| BRL Ancilla_RestoreIndex.
 Ancilla_RestoreIndex:
 |08A776| LDX.w $0FA0
 
@@ -11507,6 +11533,7 @@ QuakeSpell_FinishingTouches:
 ;===================================================================================================
 ; Copies ANC_7F581E into BG1SHAKEV ($011C), then stores the negated value back
 ;===================================================================================================
+; The source line is |08B699| JSR QuakeSpell_ShakeScreen.
 QuakeSpell_ShakeScreen:
 |08B71B| REP #$20
 
@@ -24979,6 +25006,7 @@ HitStars_UpdateOAMBufferPosition:
 ; collision in later routines.
 ; Carry set when all should be ignored.
 ;===================================================================================================
+; The source line is |08BDE9| JSR Hookshot_ShouldIEvenBotherWithTiles.
 Hookshot_ShouldIEvenBotherWithTiles:
 |08FA3F| PHX
 |08FA40| PHY
@@ -25182,6 +25210,14 @@ Hookshot_CheckForTileAllowanceUnderworld:
 ; Incoming A indexes the Y/X multipliers and sign bytes; $08 scales both products.
 ; Callers copy ANC_7F5808 into $08 before the call. Stores the signed Y/X results in $00 and $04
 ;===================================================================================================
+; The source line is |08AC83| JSR Ancilla_GetRadialProjection.
+; The source line is |08B09F| JSR Ancilla_GetRadialProjection.
+; The source line is |08B1C4| JSR Ancilla_GetRadialProjection.
+; The source line is |08CE38| JSR Ancilla_GetRadialProjection.
+; The source line is |08D99B| JSR Ancilla_GetRadialProjection.
+; The source line is |08DA04| JSR Ancilla_GetRadialProjection.
+; The source line is |08DD8E| JSR Ancilla_GetRadialProjection.
+; The source line is |08FB38| JSR Ancilla_GetRadialProjection.
 Ancilla_GetRadialProjection:
 |08FAEF| PHX
 

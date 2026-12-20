@@ -4714,6 +4714,7 @@ DebugHandleNonBAGE:
 ;===================================================================================================
 ; Forgets to cache altitude.
 ;===================================================================================================
+; The source line is |0898C7| JSL HijackSlot0ForBombRecoil.
 HijackSlot0ForBombRecoil:
 |03EAE1| LDX.b #$00
 
@@ -4761,6 +4762,7 @@ HijackSlot0ForBombRecoil:
 ;===================================================================================================
 ; This is pretty dumb
 ;===================================================================================================
+; The source line is |088272| JSL ProjectReflexiveSpeedOntoSprite_UsingLinkCoordinates.
 ProjectReflexiveSpeedOntoSprite_UsingLinkCoordinates:
 |03EB1D| PHB
 |03EB1E| PHK
