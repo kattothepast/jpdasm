@@ -30,6 +30,7 @@ Intro_SetupScreen:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC1A3| dl Intro_CreateTextPointers.
 Intro_CreateTextPointers:
 |028022| JSL BuildTextCharOffsets
 |028026| JSL CreateMessagePointers
@@ -6841,6 +6842,7 @@ ApplyPaletteFilter_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |00F8B7| dl ResetTransitionPropsAndAdvance_ResetInterface_long and |00F8EF| dl ResetTransitionPropsAndAdvance_ResetInterface_long.
 ResetTransitionPropsAndAdvance_ResetInterface_long:
 |02A19C| JSR ResetTransitionPropsAndAdvance_ResetInterface
 
@@ -6848,6 +6850,7 @@ ResetTransitionPropsAndAdvance_ResetInterface_long:
 
 ;===================================================================================================
 
+; The pointer table entry is |00F8F5| dl HandleRoomTranslucencyAndPalettes_long.
 HandleRoomTranslucencyAndPalettes_long:
 |02A1A0| JSR HandleRoomTranslucencyAndPalettes
 
@@ -6855,6 +6858,7 @@ HandleRoomTranslucencyAndPalettes_long:
 
 ;===================================================================================================
 
+; The pointer table entry is |00F8F8| dl UnusedInterfacePaletteRecovery_long.
 UnusedInterfacePaletteRecovery_long:
 |02A1A4| JSR UnusedInterfacePaletteRecovery
 
