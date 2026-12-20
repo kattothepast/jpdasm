@@ -7413,7 +7413,7 @@ Epilogue_SpriteDraw_Desert:
 |0ED38E| CLC
 
 .this
-|0ED38F| ADC.w .this,X ; [WTF] this is correct and dumb
+|0ED38F| ADC.w .this,X ; adds a byte of this instruction, indexed by the sprite slot
 |0ED392| LSR A
 |0ED393| LSR A
 |0ED394| AND.b #$03
@@ -7662,7 +7662,7 @@ Epilogue_SpriteDraw_Grove:
 
 |0ED4C9| LDA.b #$60
 |0ED4CB| STA.w $0DF0,X
-|0ED4CE| STA.w $0DD0,X ; [WTF] why is this $60
+|0ED4CE| STA.w $0DD0,X ; SPR0STATE $60; nonzero keeps the note moving. Only $0DF0 is decremented.
 
 |0ED4D1| STZ.w $0D50,X
 
@@ -7858,7 +7858,7 @@ Epilogue_SpriteDraw_LostWoods:
 |0ED638| CLC
 
 .this
-|0ED639| ADC.w .this,X ; [WTF]
+|0ED639| ADC.w .this,X ; adds a byte of this instruction, indexed by the sprite slot
 |0ED63C| AND.b #$08
 |0ED63E| LSR A
 |0ED63F| LSR A
@@ -8085,7 +8085,7 @@ Epilogue_SpriteDraw_Pedestal:
 |0ED753| LDY.b $1A
 
 .this
-|0ED755| LDA.w .this,Y ; [WTF]
+|0ED755| LDA.w .this,Y ; reads a byte of this instruction, indexed by the frame counter
 |0ED758| AND.b #$03
 |0ED75A| TAY
 

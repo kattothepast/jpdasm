@@ -5954,11 +5954,11 @@ Blind_HandleAI:
 |1DA3B0| STZ.w $0D80,X
 
 .refuse_laser
-|1DA3B3| LDA.b $23 ; [WTF] forced to always be in the same quadrant as Link
-|1DA3B5| STA.w $0D30,X
+|1DA3B3| LDA.b $23 ; POSX high; Blind stays in Link's 256-pixel quadrant
+|1DA3B5| STA.w $0D30,X ; SPR0XH
 
-|1DA3B8| LDA.b $21
-|1DA3BA| STA.w $0D20,X
+|1DA3B8| LDA.b $21 ; POSY high
+|1DA3BA| STA.w $0D20,X ; SPR0YH
 
 |1DA3BD| LDA.w $0DB0,X
 |1DA3C0| JSL JumpTableLocal
@@ -10270,9 +10270,8 @@ FireBat_SpawnFireballGarnish:
 |1DBDF3| DEX
 |1DBDF4| BPL .next_slot
 
-; wtf, there's a slot index similar to ancillae
-; but there's no point to it really, is there?
-|1DBDF6| DEC.w $0FF8
+; No free garnish slot. Step GARNFIND and reuse that index, wrapping to $1D.
+|1DBDF6| DEC.w $0FF8 ; GARNFIND
 |1DBDF9| BPL .use_search_index
 
 |1DBDFB| LDA.b $00
@@ -11560,8 +11559,8 @@ FairyCloud_Dissipate:
 |1DC49F| AND.b #$0F
 |1DC4A1| BNE .exit
 
-; [WTF]
-|1DC4A3| LDA.w $0D90,X
+; Shift a 1 bit through SPR0MISCA. Bit 7 set ends the cloud.
+|1DC4A3| LDA.w $0D90,X ; SPR0MISCA
 |1DC4A6| BMI .exit
 
 |1DC4A8| SEC
@@ -14435,8 +14434,7 @@ SpriteDraw_CutsceneAgahnimSpell:
 |1DD56E| LDA.b #$02
 
 .pointless
-; wtf? why is this an indirect read?
-; just use the actual address
+; $0A points at .oam_sizes, so the size byte is read through that pointer.
 |1DD570| LDA.b ($0A),Y
 |1DD572| STA.b ($92),Y
 
@@ -19768,8 +19766,8 @@ Toppo_Flustered:
 
 ;---------------------------------------------------------------------------------------------------
 
-; [WTF]
-; Toppo spawn a dying child instead of just dying themselves.
+; Catch counter $0E30 has reached $10. Clear the prize byte, set sprite state 06,
+; and spawn sprite $4D so ForcePrizeDrop can replace that new sprite with a prize.
 |1DF424| LDA.b #$4D ; SPRITE 4D
 |1DF426| JSL SpawnSpriteDynamically
 |1DF42A| BMI .no_prize

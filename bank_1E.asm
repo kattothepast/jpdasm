@@ -723,9 +723,8 @@ HelmasaurKing_CheckMaskDamageFromHammer:
 |1E83D3| BNE .no_spark
 
 ; [BUG] cute bug here
-; Not sure what exactly they were planning to do,
-; but this uses the projected speed values to place a weapon tink spark.
-; This is why there's sometimes a spark at the bottom of the screen.
+; The projected X/Y speeds in $00/$01 are stored as the tink spark coordinates
+; TINKX/TINKY. That is why a spark can appear at the bottom of the screen.
 |1E83D5| LDA.b $00
 |1E83D7| STA.w $0FAD
 
@@ -14209,15 +14208,16 @@ Sprite_80_Firesnake:
 |1ED1E1| ORA.w .flip,Y
 |1ED1E4| STA.w $0F50,X
 
-; [WTF] some unimplemented method of killing firesnakes
-|1ED1E7| LDA.w $0D90,X
+; Nonzero SPR0MISCA holds the snake in this kill path. SPR0TIMERA is copied to
+; SPR0BPF, and the sprite state is cleared when that timer reaches 0.
+|1ED1E7| LDA.w $0D90,X ; SPR0MISCA
 |1ED1EA| BEQ .main
 
-|1ED1EC| LDA.w $0DF0,X
-|1ED1EF| STA.w $0BA0,X
+|1ED1EC| LDA.w $0DF0,X ; SPR0TIMERA
+|1ED1EF| STA.w $0BA0,X ; SPR0BPF
 |1ED1F2| BNE .exit
 
-|1ED1F4| STZ.w $0DD0,X
+|1ED1F4| STZ.w $0DD0,X ; SPR0STATE
 
 .exit
 |1ED1F7| RTS
@@ -18652,9 +18652,9 @@ Sprite_B8_DialogueTester:
 
 |1EEAE5| JSR CheckIfActive_bank1E
 
-|1EEAE8| LDA.w $0D90,X ; [WTF]
+|1EEAE8| LDA.w $0D90,X ; SPR0MISCA, low byte of the message index
 |1EEAEB| AND.b #$03
-|1EEAED| STA.w $0DE0,X
+|1EEAED| STA.w $0DE0,X ; direction
 
 |1EEAF0| LDA.w $0D80,X
 |1EEAF3| JSL JumpTableLocal
@@ -21750,7 +21750,7 @@ Sprite_B0_Pipe_Right:
 Sprite_B1_Pipe_Left:
 |1EFB72| JSR CheckIfActive_bank1E
 
-|1EFB75| LDA.w $0DC0,X ; [WTF]
+|1EFB75| LDA.w $0DC0,X ; SPR0ANIM used here as the pipe state index
 |1EFB78| JSL JumpTableLocal
 |1EFB7C| dw Pipe_LocatePath
 |1EFB7E| dw Pipe_FindEndPoint

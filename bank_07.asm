@@ -7144,7 +7144,8 @@ LinkItem_Lamp:
 |07A24E| JSR CheckMagicCost
 |07A251| BCC .no_magic
 
-; [WTF] it only does this to get collision
+; Powder ancilla $1A checks the tile and writes FIRETILE. For the lamp, the
+; powder routine then clears that ancilla slot, and LightTorch reads FIRETILE.
 |07A253| LDY.b #$00
 |07A255| LDA.b #$1A ; ANCILLA 1A
 |07A257| JSL AncillaAdd_MagicPowder
@@ -11187,12 +11188,12 @@ HandleTossing:
 |07B5DF| AND.b #$FE
 |07B5E1| STA.b $50
 
-|07B5E3| LDA.w $0305 ; [WTF] WHY IS THIS HERE?
+|07B5E3| LDA.w $0305 ; NOWINDOW; $01 clears the window registers
 |07B5E6| CMP.b #$01
 |07B5E8| BNE .leave_windows
 
-|07B5EA| STZ.b $1E
-|07B5EC| STZ.b $1F
+|07B5EA| STZ.b $1E ; TMWQ
+|07B5EC| STZ.b $1F ; TSWQ
 
 .leave_windows
 |07B5EE| SEC
@@ -21527,7 +21528,7 @@ HandleIndoorCameraAndDoors:
 |07E8DD| LDA.b $6C
 |07E8DF| BEQ .not_in_a_door
 
-|07E8E1| JML HandleDoorTransitions ; [WTF] it's right there wtf just BRA
+|07E8E1| JML HandleDoorTransitions ; tail jump; callers used JSR, and that routine returns with RTS
 
 .not_in_a_door
 |07E8E5| JSL ApplyLinksMovementToCamera
