@@ -708,6 +708,7 @@ LinkState_TemporaryBunny:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this RTS.
 #UNREACHABLE_078393:
 |078393| RTS
 
@@ -4390,6 +4391,7 @@ UnderworldPitDoDamage:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_079515:
 |079515| db $21, $24
 
@@ -5393,6 +5395,7 @@ GrantItemReceipt:
 
 ;===================================================================================================
 
+; No label references this entry. It sets carry, restores the data bank, and returns long.
 UNREACHABLE_079A19:
 |079A19| SEC
 
@@ -5887,11 +5890,13 @@ HandleAPress:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_079C52:
 |079C52| RTS
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_079C53:
 |079C53| db $00, $01, $01
 
@@ -5982,7 +5987,7 @@ SwordSwingSFX:
 |079CC4| db $04 ; SFX2.04
 
 ;===================================================================================================
-; Seems to be some unused offsets for the sword
+; No label references these bytes.
 ;===================================================================================================
 UNREACHABLE_079CC5:
 |079CC5| db $00, $09, $12, $1B
@@ -7124,6 +7129,7 @@ LinkItem_BeeBottle:
 
 ;===================================================================================================
 
+; No label references this entry. It clears carry and continues at LinkItem_Lamp.
 UNREACHABLE_07A23A:
 |07A23A| CLC
 |07A23B| BPL LinkItem_Lamp
@@ -8193,6 +8199,7 @@ AnimateVictorySpin:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_07A79F:
 |07A79F| RTS
 
@@ -8435,6 +8442,7 @@ LinkState_SpinAttack:
 
 ;===================================================================================================
 
+; No label references this entry. It spawns ancilla $2A, sets LINKSTATE to $1E, and indexes SpinAttack.data_offset.
 UNREACHABLE_07A8DC:
 |07A8DC| LDY.b #$00
 |07A8DE| LDX.b #$01
@@ -11207,6 +11215,7 @@ HandleTossing:
 
 ;===================================================================================================
 
+; No label references this entry. R held skips the clear of $3B, and A held skips the clear of $3A bit 5.
 UNREACHABLE_07B5F2:
 |07B5F2| LDA.b $F2
 |07B5F4| AND.b #$10
@@ -13104,6 +13113,7 @@ HandleLiftablesBeforeDeepWater_Vertical:
 
 ;===================================================================================================
 
+; No label references this entry. If $0341 low 3 bits are not all set, it continues at HandleLinkEnteringWater_Vertical; otherwise it falls into TestWaterEntryVertical.
 UNREACHABLE_07BEEA:
 |07BEEA| LDA.w $0341
 |07BEED| AND.b #$07
@@ -15155,6 +15165,7 @@ HandleLiftablesBeforeDeepWater_Horizontal:
 
 ;===================================================================================================
 
+; No label references this entry. If $0341 low 3 bits are not all set, it continues at HandleLinkEnteringWater_Horizontal; otherwise it falls into TestWaterEntry_Horizontal.
 UNREACHABLE_07C921:
 |07C921| LDA.w $0341
 |07C924| AND.b #$07
@@ -20662,6 +20673,7 @@ HandleSwimStrokeAndSubpixels:
 
 ;===================================================================================================
 
+; No label references these two words.
 UNREACHABLE_07E52A:
 |07E52A| dw $0040, $0010
 
@@ -23684,6 +23696,7 @@ ResetPushTimer:
 
 ;===================================================================================================
 
+; No label references this entry. It copies POSX and POSY to $0FC2 and $0FC4 and clears $28.
 UNREACHABLE_07F3D7:
 |07F3D7| PHB
 |07F3D8| PHK

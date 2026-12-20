@@ -2308,6 +2308,7 @@ SpritePrep_Zoro:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_068AFB:
 |068AFB| db $F8, $08
 
@@ -3247,6 +3248,7 @@ SpritePrep_Spark:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_068E90:
 |068E90| db $00, $E0, $F8, $18, $E8, $18, $D0, $30
 |068E98| db $E8, $18, $E0, $F8, $18, $00, $00, $FF
@@ -7178,6 +7180,7 @@ Sprite_77_Antifairy:
 
 ;===================================================================================================
 
+; No label references these words.
 UNREACHABLE_06A547:
 |06A547| dw $FFE8, $FFF8, $0008, $0018
 |06A54F| dw $FFE8, $FFF8, $0008, $0018
@@ -10632,6 +10635,7 @@ SpriteArrow_InFlight:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry. It clears SPR0STATE, places a weapon tink, and jumps to MoveSpriteXY_bank06.
 #UNREACHABLE_06B7C1:
 |06B7C1| STZ.w $0DD0,X
 
@@ -10703,6 +10707,7 @@ SpriteArrow_KnockedAway:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_06B80E:
 |06B80E| RTS
 
@@ -11938,6 +11943,7 @@ SpawnBonusHobo:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_06BEBA:
 |06BEBA| db $01, $FF
 
@@ -14698,6 +14704,7 @@ Leever_Underground:
 
 ;===================================================================================================
 
+; No label references this entry. When SPR0TIMERA reaches 0 it increments SPR0AI and sets the timer to $7F.
 UNREACHABLE_06CBFD:
 |06CBFD| LDA.w $0DF0,X
 |06CC00| BNE .exit
@@ -14853,6 +14860,7 @@ Leever_Dig:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_06CCB6:
 |06CCB6| RTS
 
@@ -15857,6 +15865,7 @@ endpool
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_06D233:
 |06D233| db $02, $04, $06, $02
 
@@ -17059,6 +17068,7 @@ FormBabby:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_06D84B:
 |06D84B| db $00, $03, $05, $08, $0A, $0C, $0D, $0E
 |06D853| db $0F, $0E, $0D, $0C, $0A, $08, $05, $03
@@ -17994,6 +18004,7 @@ SpriteDraw_SingleSmall_long:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_06DC08:
 |06DC08| db $00, $00, $01, $01, $01, $02, $02, $02
 |06DC10| db $02, $03, $03, $03, $03, $03, $03, $03
@@ -22279,6 +22290,7 @@ AttemptKillingOfKin:
 
 ;===================================================================================================
 
+; No label references this RTS.
 #UNREACHABLE_06F04B:
 |06F04B| RTS
 
@@ -22663,6 +22675,7 @@ CheckDamageToLink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry. It clears carry and returns.
 #UNREACHABLE_06F1F7:
 |06F1F7| CLC
 
@@ -25591,6 +25604,7 @@ CheckIfYOnScreen:
 
 ;===================================================================================================
 
+; No label references this entry. It calls KillThisSprite and returns.
 UNREACHABLE_06FF73:
 |06FF73| JSL KillThisSprite
 

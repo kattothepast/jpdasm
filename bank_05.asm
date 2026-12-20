@@ -4894,6 +4894,7 @@ Sprite_52_KingZora:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_059972:
 |059972| db $28, $78, $C8, $78
 |059976| db $60, $50, $70, $50
@@ -6744,6 +6745,7 @@ SpritePrep_Lanmolas:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_05A3A0:
 |05A3A0| db $18, $E8
 
@@ -11069,7 +11071,7 @@ SpriteDraw_Toppo:
 |05BC88| RTS
 
 ;===================================================================================================
-; Or is it db $60? We'll never know...
+; No label references this RTS.
 ;===================================================================================================
 UNREACHABLE_05BC89:
 |05BC89| RTS
@@ -11225,7 +11227,7 @@ ZoraAndGuardAdvanceAnimation:
 |05BD55| RTS
 
 ;===================================================================================================
-; Old draw data? character and properties?
+; No label references these bytes.
 ;===================================================================================================
 UNREACHABLE_05BD56:
 |05BD56| db $82, $82, $80, $84
@@ -16652,6 +16654,7 @@ TrackBodyToHead:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_05DCDE:
 |05DCDE| db $00, $00, $F7, $09, $F7, $09, $00, $00
 
@@ -18456,11 +18459,12 @@ Sprite_38_EyeStatue:
 
 ;===================================================================================================
 
+; No label references this RTL.
 UNREACHABLE_05E656:
 |05E656| RTL
 
 ;===================================================================================================
-; Decelerates X and Y speeds
+; No label references this entry. It moves SPR0VX one step toward 0 and returns long.
 ;===================================================================================================
 UNREACHABLE_05E657:
 |05E657| LDA.w $0D50,X
@@ -18480,6 +18484,7 @@ UNREACHABLE_05E657:
 
 ;===================================================================================================
 
+; No label references this entry. It moves SPR0VY one step toward 0 and returns long.
 UNREACHABLE_05E666:
 |05E666| LDA.w $0D40,X
 |05E669| BEQ .set_speed
@@ -21601,6 +21606,7 @@ SpawnGreenCauldron:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_05F5BE:
 |05F5BE| RTS
 
@@ -21635,6 +21641,7 @@ SpawnBlueCauldron:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_05F5EF:
 |05F5EF| RTS
 
