@@ -6106,6 +6106,7 @@ RoomHeaderPointers:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x04 => ROOM 0004 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1E2| dw RoomHeader_Room0000.
 RoomHeader_Room0000:
 |04F462| db $41, $21, $13, $22, $07, $3D, $00, $00, $00, $10
 
@@ -6125,6 +6126,7 @@ RoomHeader_Room0000:
 ; STAIRS2   0x50 => ROOM 0050
 ; STAIRS3   0x52 => ROOM 0052
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1E4| dw RoomHeader_Room0001.
 RoomHeader_Room0001:
 |04F46C| db $C0, $00, $00, $04, $00, $00, $00, $00, $00, $00, $72, $00, $50, $52
 
@@ -6144,6 +6146,7 @@ RoomHeader_Room0001:
 ; STAIRS2   0x18 => ROOM 0018 - leaked value
 ; STAIRS3   0x0D => ROOM 000D - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1E6| dw RoomHeader_Room0002.
 RoomHeader_Room0002:
 |04F47A| db $C0, $1D, $04, $06, $00, $14, $00, $00, $00, $00, $11
 
@@ -6163,6 +6166,7 @@ RoomHeader_Room0002:
 ; STAIRS2   0x08 => ROOM 0008 - leaked value
 ; STAIRS3   0x08 => ROOM 0008 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1EA| dw RoomHeader_Room0004.
 RoomHeader_Room0004:
 |04F485| db $00, $18, $0D, $26, $00, $26, $14, $00, $00, $00, $B5
 
@@ -6203,6 +6207,7 @@ RoomHeader_Room0006:
 ; STAIRS2   0x07 => ROOM 0007 - leaked value
 ; STAIRS3   0x06 => ROOM 0006 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1F0| dw RoomHeader_Room0007.
 RoomHeader_Room0007:
 |04F497| db $20, $06, $05, $0C, $00, $25, $00, $00, $00, $17, $17
 
@@ -6222,6 +6227,7 @@ RoomHeader_Room0007:
 ; STAIRS2   0x27 => ROOM 0027 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1F2| dw RoomHeader_Room0008.
 RoomHeader_Room0008:
 |04F4A2| db $C0, $07, $06, $07, $00, $00, $00
 
@@ -6241,6 +6247,7 @@ RoomHeader_Room0008:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x0F => ROOM 000F - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1F4| dw RoomHeader_Room0009.
 RoomHeader_Room0009:
 |04F4A9| db $00, $0F, $07, $19, $00, $27, $00, $00, $00, $4B, $4A, $4A
 
@@ -6260,6 +6267,7 @@ RoomHeader_Room0009:
 ; STAIRS2   0x0F => ROOM 000F - leaked value
 ; STAIRS3   0x07 => ROOM 0007 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1F6| dw RoomHeader_Room000A.
 RoomHeader_Room000A:
 |04F4B5| db $00, $0F, $07, $19, $00, $27, $00, $00, $00, $09, $3A
 
@@ -6279,6 +6287,7 @@ RoomHeader_Room000A:
 ; STAIRS2   0x28 => ROOM 0028 - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1F8| dw RoomHeader_Room000B.
 RoomHeader_Room000B:
 |04F4C0| db $01, $0F, $07, $19, $00, $03, $00, $00, $00, $6A, $1B
 
@@ -6298,6 +6307,7 @@ RoomHeader_Room000B:
 ; STAIRS2   0x8C => ROOM 008C
 ; STAIRS3   0x40 => ROOM 0040 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1FA| dw RoomHeader_Room000C.
 RoomHeader_Room000C:
 |04F4CB| db $C0, $28, $0E, $13, $00, $00, $00, $00, $00, $00, $6B, $8C, $8C
 
@@ -6317,6 +6327,7 @@ RoomHeader_Room000C:
 ; STAIRS2   0x08 => ROOM 0008 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1FC| dw RoomHeader_Room000D.
 RoomHeader_Room000D:
 |04F4D8| db $40, $1B, $0E, $18, $05, $38, $00
 
@@ -6336,6 +6347,7 @@ RoomHeader_Room000D:
 ; STAIRS2   0x21 => ROOM 0021 - leaked value
 ; STAIRS3   0x13 => ROOM 0013 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F1FE| dw RoomHeader_Room000E.
 RoomHeader_Room000E:
 |04F4DF| db $00, $13, $0B, $1C, $00, $08, $00, $00, $00, $00, $1E
 
@@ -6376,6 +6388,7 @@ RoomHeader_Room0010:
 ; STAIRS2   0x1D => ROOM 001D - leaked value
 ; STAIRS3   0x04 => ROOM 0004 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F204| dw RoomHeader_Room0011.
 RoomHeader_Room0011:
 |04F4F1| db $00, $01, $01, $01, $00, $00, $00, $08, $00, $00, $02
 
@@ -6395,6 +6408,7 @@ RoomHeader_Room0011:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F206| dw RoomHeader_Room0012.
 RoomHeader_Room0012:
 |04F4FC| db $C0, $1D, $04, $06, $00, $00, $00
 
@@ -6457,6 +6471,7 @@ RoomHeader_Room00D6:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F20A| dw RoomHeader_Room0014.
 RoomHeader_Room0014:
 |04F511| db $20, $18, $0D, $26, $00, $00, $00
 
@@ -6476,6 +6491,7 @@ RoomHeader_Room0014:
 ; STAIRS2   0x08 => ROOM 0008 - leaked value
 ; STAIRS3   0x08 => ROOM 0008 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F20C| dw RoomHeader_Room0015.
 RoomHeader_Room0015:
 |04F518| db $C0, $18, $0D, $26, $00, $00, $00, $00, $00, $00, $B6
 
@@ -6495,6 +6511,7 @@ RoomHeader_Room0015:
 ; STAIRS2   0x06 => ROOM 0006 - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F20E| dw RoomHeader_Room0016.
 RoomHeader_Room0016:
 |04F523| db $90, $08, $08, $11, $03, $00, $00, $00, $00, $00, $66
 
@@ -6514,6 +6531,7 @@ RoomHeader_Room0016:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x0F => ROOM 000F - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F210| dw RoomHeader_Room0017.
 RoomHeader_Room0017:
 |04F52E| db $20, $06, $05, $19, $00, $35, $00, $00, $00, $27, $07, $27
 
@@ -6533,6 +6551,7 @@ RoomHeader_Room0017:
 ; STAIRS2   0x16 => ROOM 0016 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F214| dw RoomHeader_Room0019.
 RoomHeader_Room0019:
 |04F53A| db $01, $0F, $07, $19, $00, $00, $00
 
@@ -6552,6 +6571,7 @@ RoomHeader_Room0019:
 ; STAIRS2   0x68 => ROOM 0068 - leaked value
 ; STAIRS3   0x0F => ROOM 000F - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F216| dw RoomHeader_Room001A.
 RoomHeader_Room001A:
 |04F541| db $00, $0F, $07, $19, $00, $16, $00, $00, $00, $00, $6A, $6A
 
@@ -6571,6 +6591,7 @@ RoomHeader_Room001A:
 ; STAIRS2   0x1A => ROOM 001A - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F218| dw RoomHeader_Room001B.
 RoomHeader_Room001B:
 |04F54D| db $68, $0F, $07, $08, $00, $03, $1C, $00, $00, $00, $0B
 
@@ -6590,6 +6611,7 @@ RoomHeader_Room001B:
 ; STAIRS2   0x1B => ROOM 001B - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F21A| dw RoomHeader_Room001C.
 RoomHeader_Room001C:
 |04F558| db $00, $1A, $0E, $09, $00, $04, $3F, $00, $00, $00, $8C
 
@@ -6609,6 +6631,7 @@ RoomHeader_Room001C:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F21C| dw RoomHeader_Room001D.
 RoomHeader_Room001D:
 |04F563| db $00, $1B, $0E, $18, $00, $00, $00, $00, $00, $00, $4C
 
@@ -6628,6 +6651,7 @@ RoomHeader_Room001D:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F21E| dw RoomHeader_Room001E.
 RoomHeader_Room001E:
 |04F56E| db $20, $13, $0B, $1C, $00, $17, $00, $00, $00, $3E, $0E
 
@@ -6647,6 +6671,7 @@ RoomHeader_Room001E:
 ; STAIRS2   0x0C => ROOM 000C - leaked value
 ; STAIRS3   0x02 => ROOM 0002 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F220| dw RoomHeader_Room001F.
 RoomHeader_Room001F:
 |04F579| db $00, $13, $0B, $29, $00, $17, $00, $00, $00, $00, $3F
 
@@ -6666,6 +6691,7 @@ RoomHeader_Room001F:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F222| dw RoomHeader_Room0020.
 RoomHeader_Room0020:
 |04F584| db $20, $0C, $02, $12, $00, $15, $25
 
@@ -6706,6 +6732,7 @@ RoomHeader_Room0022:
 ; STAIRS2   0x16 => ROOM 0016 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F22A| dw RoomHeader_Room0024.
 RoomHeader_Room0024:
 |04F592| db $00, $18, $0D, $26, $00, $01, $00
 
@@ -6746,6 +6773,7 @@ RoomHeader_Room0026:
 ; STAIRS2   0x80 => ROOM 0080 - leaked value
 ; STAIRS3   0x0A => ROOM 000A - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F230| dw RoomHeader_Room0027.
 RoomHeader_Room0027:
 |04F5A6| db $20, $06, $05, $19, $00, $36, $00, $00, $00, $31, $17, $31
 
@@ -6765,6 +6793,7 @@ RoomHeader_Room0027:
 ; STAIRS2   0x0E => ROOM 000E - leaked value
 ; STAIRS3   0x09 => ROOM 0009 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F232| dw RoomHeader_Room0028.
 RoomHeader_Room0028:
 |04F5B2| db $80, $0A, $08, $11, $00, $32, $1B, $00, $00, $00, $38
 
@@ -6784,6 +6813,7 @@ RoomHeader_Room0028:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F234| dw RoomHeader_Room0029.
 RoomHeader_Room0029:
 |04F5BD| db $CC, $0E, $09, $1A, $02, $25, $00
 
@@ -6803,6 +6833,7 @@ RoomHeader_Room0029:
 ; STAIRS2   0x16 => ROOM 0016 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F236| dw RoomHeader_Room002A.
 RoomHeader_Room002A:
 |04F5C4| db $00, $0F, $07, $19, $00, $00, $00
 
@@ -6822,6 +6853,7 @@ RoomHeader_Room002A:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F238| dw RoomHeader_Room002B.
 RoomHeader_Room002B:
 |04F5CB| db $C0, $0F, $07, $2B, $00, $16, $00, $00, $00, $00, $3B
 
@@ -6883,6 +6915,7 @@ RoomHeader_Room002F:
 ; STAIRS2   0x06 => ROOM 0006 - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F242| dw RoomHeader_Room0030.
 RoomHeader_Room0030:
 |04F5E4| db $00, $0C, $02, $12, $00, $00, $00, $00, $00, $00, $40
 
@@ -6902,6 +6935,7 @@ RoomHeader_Room0030:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F244| dw RoomHeader_Room0031.
 RoomHeader_Room0031:
 |04F5EF| db $20, $06, $05, $19, $00, $37, $04, $22, $00, $77, $27, $77
 
@@ -6921,6 +6955,7 @@ RoomHeader_Room0031:
 ; STAIRS2   0x04 => ROOM 0004 - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F246| dw RoomHeader_Room0032.
 RoomHeader_Room0032:
 |04F5FB| db $01, $01, $01, $01, $00, $00, $00, $00, $00, $00, $42
 
@@ -6940,6 +6975,7 @@ RoomHeader_Room0032:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F248| dw RoomHeader_Room0033.
 RoomHeader_Room0033:
 |04F606| db $00, $04, $05, $0B, $00, $15, $25
 
@@ -6959,6 +6995,7 @@ RoomHeader_Room0033:
 ; STAIRS2   0x0A => ROOM 000A - leaked value
 ; STAIRS3   0x08 => ROOM 0008 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F24A| dw RoomHeader_Room0034.
 RoomHeader_Room0034:
 |04F60D| db $80, $0A, $08, $11, $00, $00, $00, $00, $00, $00, $54
 
@@ -6999,6 +7036,7 @@ RoomHeader_Room0037:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F24E| dw RoomHeader_Room0036.
 RoomHeader_Room0036:
 |04F61F| db $80, $0A, $08, $11, $00, $00, $00
 
@@ -7018,6 +7056,7 @@ RoomHeader_Room0036:
 ; STAIRS2   0x0D => ROOM 000D - leaked value
 ; STAIRS3   0x09 => ROOM 0009 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F252| dw RoomHeader_Room0038.
 RoomHeader_Room0038:
 |04F626| db $80, $0A, $08, $11, $00, $00, $00, $00, $00, $00, $28
 
@@ -7037,6 +7076,7 @@ RoomHeader_Room0038:
 ; STAIRS2   0x07 => ROOM 0007 - leaked value
 ; STAIRS3   0x19 => ROOM 0019 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F254| dw RoomHeader_Room0039.
 RoomHeader_Room0039:
 |04F631| db $20, $0D, $09, $13, $00, $00, $00, $00, $00, $29
 
@@ -7056,6 +7096,7 @@ RoomHeader_Room0039:
 ; STAIRS2   0x0F => ROOM 000F - leaked value
 ; STAIRS3   0x07 => ROOM 0007 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F256| dw RoomHeader_Room003A.
 RoomHeader_Room003A:
 |04F63B| db $20, $0F, $07, $19, $00, $00, $00, $00, $00, $0A, $0A
 
@@ -7075,6 +7116,7 @@ RoomHeader_Room003A:
 ; STAIRS2   0x07 => ROOM 0007 - leaked value
 ; STAIRS3   0x06 => ROOM 0006 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F258| dw RoomHeader_Room003B.
 RoomHeader_Room003B:
 |04F646| db $00, $0F, $07, $08, $00, $00, $00, $00, $00, $00, $2B
 
@@ -7094,6 +7136,7 @@ RoomHeader_Room003B:
 ; STAIRS2   0x33 => ROOM 0033 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F25A| dw RoomHeader_Room003C.
 RoomHeader_Room003C:
 |04F651| db $00, $07, $06, $13, $00, $00, $00
 
@@ -7113,6 +7156,7 @@ RoomHeader_Room003C:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F25C| dw RoomHeader_Room003D.
 RoomHeader_Room003D:
 |04F658| db $20, $1A, $0E, $0C, $00, $33, $00, $00, $00, $96, $96
 
@@ -7132,6 +7176,7 @@ RoomHeader_Room003D:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F25E| dw RoomHeader_Room003E.
 RoomHeader_Room003E:
 |04F663| db $CC, $13, $0B, $29, $02, $02, $00, $00, $00, $00, $1E
 
@@ -7151,6 +7196,7 @@ RoomHeader_Room003E:
 ; STAIRS2   0xC0 => ROOM 00C0 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F260| dw RoomHeader_Room003F.
 RoomHeader_Room003F:
 |04F66E| db $00, $13, $0B, $29, $00, $27, $14, $00, $00, $00, $1F, $5F
 
@@ -7170,6 +7216,7 @@ RoomHeader_Room003F:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F262| dw RoomHeader_Room0040.
 RoomHeader_Room0040:
 |04F67A| db $C0, $00, $02, $27, $00, $00, $00, $00, $00, $00, $30, $B0
 
@@ -7189,6 +7236,7 @@ RoomHeader_Room0040:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F264| dw RoomHeader_Room0041.
 RoomHeader_Room0041:
 |04F686| db $01, $00, $00, $02, $00, $13, $00, $00, $00, $00, $42
 
@@ -7208,6 +7256,7 @@ RoomHeader_Room0041:
 ; STAIRS2   0x68 => ROOM 0068 - leaked value
 ; STAIRS3   0x04 => ROOM 0004 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F266| dw RoomHeader_Room0042.
 RoomHeader_Room0042:
 |04F691| db $01, $01, $01, $01, $00, $00, $00, $00, $00, $00, $41, $32
 
@@ -7227,6 +7276,7 @@ RoomHeader_Room0042:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F268| dw RoomHeader_Room0043.
 RoomHeader_Room0043:
 |04F69D| db $68, $04, $05, $0A, $00, $00, $1D
 
@@ -7246,6 +7296,7 @@ RoomHeader_Room0043:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F26A| dw RoomHeader_Room0044.
 RoomHeader_Room0044:
 |04F6A4| db $00, $17, $0A, $1B, $00, $01, $00
 
@@ -7265,6 +7316,7 @@ RoomHeader_Room0044:
 ; STAIRS2   0x0A => ROOM 000A - leaked value
 ; STAIRS3   0x08 => ROOM 0008 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F26C| dw RoomHeader_Room0045.
 RoomHeader_Room0045:
 |04F6AB| db $60, $17, $0A, $1B, $00, $01, $00, $00, $00, $00, $BC
 
@@ -7284,6 +7336,7 @@ RoomHeader_Room0045:
 ; STAIRS2   0x33 => ROOM 0033 - leaked value
 ; STAIRS3   0x34 => ROOM 0034 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F26E| dw RoomHeader_Room0046.
 RoomHeader_Room0046:
 |04F6B6| db $00, $0A, $08, $11, $00, $3C, $00
 
@@ -7325,6 +7378,7 @@ RoomHeader_Room0049:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x0F => ROOM 000F - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F276| dw RoomHeader_Room004A.
 RoomHeader_Room004A:
 |04F6C4| db $00, $0F, $07, $19, $00, $17, $00, $00, $00, $00, $09, $09
 
@@ -7344,6 +7398,7 @@ RoomHeader_Room004A:
 ; STAIRS2   0x0E => ROOM 000E - leaked value
 ; STAIRS3   0x0C => ROOM 000C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F278| dw RoomHeader_Room004B.
 RoomHeader_Room004B:
 |04F6D0| db $00, $0F, $07, $08, $00, $01, $00, $00, $00, $09
 
@@ -7363,6 +7418,7 @@ RoomHeader_Room004B:
 ; STAIRS2   0x1A => ROOM 001A - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F27A| dw RoomHeader_Room004C.
 RoomHeader_Room004C:
 |04F6DA| db $00, $1A, $0E, $0C, $00, $00, $00, $00, $00, $00, $1D
 
@@ -7382,6 +7438,7 @@ RoomHeader_Room004C:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F27C| dw RoomHeader_Room004D.
 RoomHeader_Room004D:
 |04F6E5| db $20, $1A, $0E, $0C, $00, $32, $3F, $00, $00, $A6, $A6
 
@@ -7401,6 +7458,7 @@ RoomHeader_Room004D:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F27E| dw RoomHeader_Room004E.
 RoomHeader_Room004E:
 |04F6F0| db $00, $13, $0B, $29, $00, $17, $00, $00, $00, $00, $6E
 
@@ -7420,6 +7478,7 @@ RoomHeader_Room004E:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x04 => ROOM 0004 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F280| dw RoomHeader_Room004F.
 RoomHeader_Room004F:
 |04F6FB| db $00, $13, $0B, $1C, $00, $00, $00, $00, $00, $BE
 
@@ -7439,6 +7498,7 @@ RoomHeader_Room004F:
 ; STAIRS2   0x01 => ROOM 0001
 ; STAIRS3   0x01 => ROOM 0001
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F282| dw RoomHeader_Room0050.
 RoomHeader_Room0050:
 |04F705| db $C0, $00, $00, $04, $00, $00, $00, $00, $00, $00, $00, $00, $01, $01
 
@@ -7458,6 +7518,7 @@ RoomHeader_Room0050:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F284| dw RoomHeader_Room0051.
 RoomHeader_Room0051:
 |04F713| db $C0, $00, $00, $03, $00, $00, $00, $00, $00, $00, $61
 
@@ -7477,6 +7538,7 @@ RoomHeader_Room0051:
 ; STAIRS2   0x01 => ROOM 0001
 ; STAIRS3   0x01 => ROOM 0001
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F286| dw RoomHeader_Room0052.
 RoomHeader_Room0052:
 |04F71E| db $C0, $00, $00, $04, $00, $00, $00, $00, $00, $00, $00, $00, $01, $01
 
@@ -7496,6 +7558,7 @@ RoomHeader_Room0052:
 ; STAIRS2   0x0A => ROOM 000A - leaked value
 ; STAIRS3   0x08 => ROOM 0008 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F288| dw RoomHeader_Room0053.
 RoomHeader_Room0053:
 |04F72C| db $C0, $04, $05, $0A, $00, $03, $00, $00, $00, $00, $63
 
@@ -7515,6 +7578,7 @@ RoomHeader_Room0053:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x10 => ROOM 0010 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F28A| dw RoomHeader_Room0054.
 RoomHeader_Room0054:
 |04F737| db $20, $0A, $08, $11, $00, $00, $00, $00, $00, $34, $34
 
@@ -7534,6 +7598,7 @@ RoomHeader_Room0054:
 ; STAIRS2   0x23 => ROOM 0023 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F28C| dw RoomHeader_Room0055.
 RoomHeader_Room0055:
 |04F742| db $01, $01, $10, $0D, $00, $00, $00
 
@@ -7553,6 +7618,7 @@ RoomHeader_Room0055:
 ; STAIRS2   0x16 => ROOM 0016 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F28E| dw RoomHeader_Room0056.
 RoomHeader_Room0056:
 |04F749| db $00, $0D, $09, $13, $00, $23, $00
 
@@ -7572,6 +7638,7 @@ RoomHeader_Room0056:
 ; STAIRS2   0x21 => ROOM 0021 - leaked value
 ; STAIRS3   0x28 => ROOM 0028 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F290| dw RoomHeader_Room0057.
 RoomHeader_Room0057:
 |04F750| db $00, $0D, $09, $13, $00, $16, $00
 
@@ -7591,6 +7658,7 @@ RoomHeader_Room0057:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F292| dw RoomHeader_Room0058.
 RoomHeader_Room0058:
 |04F757| db $00, $0D, $09, $13, $00, $21, $28
 
@@ -7610,6 +7678,7 @@ RoomHeader_Room0058:
 ; STAIRS2   0x25 => ROOM 0025 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F294| dw RoomHeader_Room0059.
 RoomHeader_Room0059:
 |04F75E| db $C0, $0D, $09, $13, $00, $00, $00
 
@@ -7629,6 +7698,7 @@ RoomHeader_Room0059:
 ; STAIRS2   0x17 => ROOM 0017 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F296| dw RoomHeader_Room005A.
 RoomHeader_Room005A:
 |04F765| db $00, $10, $07, $15, $00, $25, $00
 
@@ -7648,6 +7718,7 @@ RoomHeader_Room005A:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F298| dw RoomHeader_Room005B.
 RoomHeader_Room005B:
 |04F76C| db $C0, $1B, $0E, $0A, $00, $17, $00
 
@@ -7667,6 +7738,7 @@ RoomHeader_Room005B:
 ; STAIRS2   0x24 => ROOM 0024 - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F29A| dw RoomHeader_Room005C.
 RoomHeader_Room005C:
 |04F773| db $00, $1B, $0E, $0A, $00, $00, $00, $00, $00, $00, $5D
 
@@ -7686,6 +7758,7 @@ RoomHeader_Room005C:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F29C| dw RoomHeader_Room005D.
 RoomHeader_Room005D:
 |04F77E| db $00, $24, $0E, $23, $00, $09, $00, $00, $00, $00, $5C
 
@@ -7705,6 +7778,7 @@ RoomHeader_Room005D:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F29E| dw RoomHeader_Room005E.
 RoomHeader_Room005E:
 |04F789| db $20, $13, $0B, $1C, $00, $00, $00, $00, $00, $7E, $7E
 
@@ -7724,6 +7798,7 @@ RoomHeader_Room005E:
 ; STAIRS2   0xC0 => ROOM 00C0 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2A0| dw RoomHeader_Room005F.
 RoomHeader_Room005F:
 |04F794| db $00, $13, $0B, $1C, $00, $27, $00, $00, $00, $00, $3F, $7F
 
@@ -7764,6 +7839,7 @@ RoomHeader_Room0062:
 ; STAIRS2   0x09 => ROOM 0009 - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2A4| dw RoomHeader_Room0061.
 RoomHeader_Room0061:
 |04F7A7| db $C0, $00, $00, $04, $00, $00, $00, $08, $00, $00, $51
 
@@ -7783,6 +7859,7 @@ RoomHeader_Room0061:
 ; STAIRS2   0x23 => ROOM 0023 - leaked value
 ; STAIRS3   0x0A => ROOM 000A - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2A8| dw RoomHeader_Room0063.
 RoomHeader_Room0063:
 |04F7B2| db $00, $09, $05, $0A, $00, $0D, $00, $00, $00, $00, $53
 
@@ -7802,6 +7879,7 @@ RoomHeader_Room0063:
 ; STAIRS2   0x23 => ROOM 0023 - leaked value
 ; STAIRS3   0x0A => ROOM 000A - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2AA| dw RoomHeader_Room0064.
 RoomHeader_Room0064:
 |04F7BD| db $E0, $23, $0A, $21, $00, $17, $00, $00, $00, $00, $AB
 
@@ -7821,6 +7899,7 @@ RoomHeader_Room0064:
 ; STAIRS2   0x08 => ROOM 0008 - leaked value
 ; STAIRS3   0x11 => ROOM 0011 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2AC| dw RoomHeader_Room0065.
 RoomHeader_Room0065:
 |04F7C8| db $E0, $23, $0A, $21, $00, $00, $00, $00, $00, $AC
 
@@ -7840,6 +7919,7 @@ RoomHeader_Room0065:
 ; STAIRS2   0x0D => ROOM 000D - leaked value
 ; STAIRS3   0x09 => ROOM 0009 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2AE| dw RoomHeader_Room0066.
 RoomHeader_Room0066:
 |04F7D2| db $C0, $0A, $08, $11, $00, $3C, $00, $00, $00, $00, $16
 
@@ -7859,6 +7939,7 @@ RoomHeader_Room0066:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2B0| dw RoomHeader_Room0067.
 RoomHeader_Room0067:
 |04F7DD| db $00, $0D, $09, $13, $00, $22, $00
 
@@ -7878,6 +7959,7 @@ RoomHeader_Room0067:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2B2| dw RoomHeader_Room0068.
 RoomHeader_Room0068:
 |04F7E4| db $00, $0D, $09, $13, $00, $00, $00
 
@@ -7918,6 +8000,7 @@ RoomHeader_Room006A:
 ; STAIRS2   0x24 => ROOM 0024 - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2B8| dw RoomHeader_Room006B.
 RoomHeader_Room006B:
 |04F7F7| db $00, $1B, $0E, $0A, $00, $08, $0B, $00, $00, $00, $0C
 
@@ -7937,6 +8020,7 @@ RoomHeader_Room006B:
 ; STAIRS2   0x24 => ROOM 0024 - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2BA| dw RoomHeader_Room006C.
 RoomHeader_Room006C:
 |04F802| db $00, $24, $0E, $23, $00, $03, $3F, $00, $00, $00, $A5
 
@@ -7956,6 +8040,7 @@ RoomHeader_Room006C:
 ; STAIRS2   0x02 => ROOM 0002 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2BC| dw RoomHeader_Room006D.
 RoomHeader_Room006D:
 |04F80D| db $00, $24, $0E, $23, $00, $05, $00
 
@@ -7975,6 +8060,7 @@ RoomHeader_Room006D:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2BE| dw RoomHeader_Room006E.
 RoomHeader_Room006E:
 |04F814| db $00, $13, $0B, $1C, $00, $02, $00, $00, $00, $00, $4E
 
@@ -8015,6 +8101,7 @@ RoomHeader_Room0070:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2C4| dw RoomHeader_Room0071.
 RoomHeader_Room0071:
 |04F82B| db $C0, $01, $01, $04, $00, $08, $00, $00, $00, $00, $70
 
@@ -8034,6 +8121,7 @@ RoomHeader_Room0071:
 ; STAIRS2   0x09 => ROOM 0009 - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2C6| dw RoomHeader_Room0072.
 RoomHeader_Room0072:
 |04F836| db $C0, $01, $01, $04, $00, $00, $00, $08, $00, $00, $01
 
@@ -8053,6 +8141,7 @@ RoomHeader_Room0072:
 ; STAIRS2   0x27 => ROOM 0027 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2C8| dw RoomHeader_Room0073.
 RoomHeader_Room0073:
 |04F841| db $00, $09, $05, $0A, $00, $17, $00
 
@@ -8072,6 +8161,7 @@ RoomHeader_Room0073:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2CA| dw RoomHeader_Room0074.
 RoomHeader_Room0074:
 |04F848| db $00, $09, $05, $0A, $00, $27, $00
 
@@ -8091,6 +8181,7 @@ RoomHeader_Room0074:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x18 => ROOM 0018 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2CC| dw RoomHeader_Room0075.
 RoomHeader_Room0075:
 |04F84F| db $00, $09, $05, $0A, $00, $01, $00
 
@@ -8110,6 +8201,7 @@ RoomHeader_Room0075:
 ; STAIRS2   0x26 => ROOM 0026
 ; STAIRS3   0xC0 => ROOM 00C0 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2CE| dw RoomHeader_Room0076.
 RoomHeader_Room0076:
 |04F856| db $80, $0A, $08, $11, $00, $00, $18, $00, $00, $00, $26, $26, $26
 
@@ -8129,6 +8221,7 @@ RoomHeader_Room0076:
 ; STAIRS2   0x87 => ROOM 0087
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2D0| dw RoomHeader_Room0077.
 RoomHeader_Room0077:
 |04F863| db $C0, $06, $05, $19, $00, $00, $00, $00, $00, $A7, $31, $87, $87
 
@@ -8171,6 +8264,7 @@ RoomHeader_Room007B:
 ; STAIRS2   0x04 => ROOM 0004 - leaked value
 ; STAIRS3   0x3C => ROOM 003C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2DA| dw RoomHeader_Room007C.
 RoomHeader_Room007C:
 |04F87A| db $00, $28, $0E, $13, $00, $20, $00
 
@@ -8190,6 +8284,7 @@ RoomHeader_Room007C:
 ; STAIRS2   0x0B => ROOM 000B - leaked value
 ; STAIRS3   0x1C => ROOM 001C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2DC| dw RoomHeader_Room007D.
 RoomHeader_Room007D:
 |04F881| db $00, $28, $0E, $13, $00, $04, $3C, $00, $00, $9B
 
@@ -8209,6 +8304,7 @@ RoomHeader_Room007D:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2DE| dw RoomHeader_Room007E.
 RoomHeader_Room007E:
 |04F88B| db $20, $13, $0B, $1C, $00, $2B, $17, $00, $00, $9E, $5E
 
@@ -8228,6 +8324,7 @@ RoomHeader_Room007E:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2E0| dw RoomHeader_Room007F.
 RoomHeader_Room007F:
 |04F896| db $00, $13, $0B, $1C, $00, $00, $00, $00, $00, $00, $5F
 
@@ -8247,6 +8344,7 @@ RoomHeader_Room007F:
 ; STAIRS2   0x01 => ROOM 0001 - leaked value
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2E2| dw RoomHeader_Room0080.
 RoomHeader_Room0080:
 |04F8A1| db $60, $01, $01, $04, $00, $00, $00, $00, $00, $00, $70
 
@@ -8287,6 +8385,7 @@ RoomHeader_Room0082:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2E8| dw RoomHeader_Room0083.
 RoomHeader_Room0083:
 |04F8B3| db $00, $09, $05, $0A, $00, $0D, $00
 
@@ -8306,6 +8405,7 @@ RoomHeader_Room0083:
 ; STAIRS2   0x02 => ROOM 0002 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2EA| dw RoomHeader_Room0084.
 RoomHeader_Room0084:
 |04F8BA| db $00, $09, $05, $0A, $00, $00, $00
 
@@ -8325,6 +8425,7 @@ RoomHeader_Room0084:
 ; STAIRS2   0x3E => ROOM 003E - leaked value
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2EC| dw RoomHeader_Room0085.
 RoomHeader_Room0085:
 |04F8C1| db $00, $09, $05, $0A, $00, $02, $00
 
@@ -8366,6 +8467,7 @@ RoomHeader_Room0087:
 ; STAIRS3   0x13 => ROOM 0013 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0088:
+; The pointer table entries are |04F2F2| dw RoomHeader_Room0088 and |04F2F4| dw RoomHeader_Room0089.
 RoomHeader_Room0089:
 |04F8D4| db $00, $0B, $05, $08, $00, $00, $00, $02, $00, $A9
 
@@ -8386,6 +8488,7 @@ RoomHeader_Room0089:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room008A:
+; The pointer table entries are |04F2F6| dw RoomHeader_Room008A and |04F2F8| dw RoomHeader_Room008B.
 RoomHeader_Room008B:
 |04F8DE| db $00, $28, $0E, $13, $00, $3A, $0C
 
@@ -8405,6 +8508,7 @@ RoomHeader_Room008B:
 ; STAIRS2   0x1C => ROOM 001C
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2FA| dw RoomHeader_Room008C.
 RoomHeader_Room008C:
 |04F8E5| db $20, $28, $0E, $13, $00, $16, $00, $28, $00, $1C, $0C, $0C, $1C
 
@@ -8424,6 +8528,7 @@ RoomHeader_Room008C:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2FC| dw RoomHeader_Room008D.
 RoomHeader_Room008D:
 |04F8F2| db $00, $28, $0E, $13, $00, $33, $29
 
@@ -8443,6 +8548,7 @@ RoomHeader_Room008D:
 ; STAIRS2   0x12 => ROOM 0012 - leaked value
 ; STAIRS3   0x0C => ROOM 000C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F2FE| dw RoomHeader_Room008E.
 RoomHeader_Room008E:
 |04F8F9| db $00, $13, $0B, $1C, $00, $00, $00, $00, $00, $00, $AE
 
@@ -8463,6 +8569,7 @@ RoomHeader_Room008E:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room008F:
+; The pointer table entries are |04F300| dw RoomHeader_Room008F and |04F302| dw RoomHeader_Room0090.
 RoomHeader_Room0090:
 |04F904| db $80, $12, $0C, $16, $00, $25, $00
 
@@ -8482,6 +8589,7 @@ RoomHeader_Room0090:
 ; STAIRS2   0x11 => ROOM 0011 - leaked value
 ; STAIRS3   0x0C => ROOM 000C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F304| dw RoomHeader_Room0091.
 RoomHeader_Room0091:
 |04F90B| db $00, $11, $0C, $1C, $00, $00, $00, $00, $00, $00, $A0
 
@@ -8501,6 +8609,7 @@ RoomHeader_Room0091:
 ; STAIRS2   0x16 => ROOM 0016 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F306| dw RoomHeader_Room0092.
 RoomHeader_Room0092:
 |04F916| db $01, $11, $0C, $1C, $00, $00, $00
 
@@ -8520,6 +8629,7 @@ RoomHeader_Room0092:
 ; STAIRS2   0x25 => ROOM 0025 - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F308| dw RoomHeader_Room0093.
 RoomHeader_Room0093:
 |04F91D| db $01, $11, $0C, $1C, $00, $16, $00, $08, $00, $00, $A2
 
@@ -8540,6 +8650,7 @@ RoomHeader_Room0093:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0094:
+; The pointer table entries are |04F30A| dw RoomHeader_Room0094 and |04F30C| dw RoomHeader_Room0095.
 RoomHeader_Room0095:
 |04F928| db $00, $25, $0E, $24, $00, $00, $00
 
@@ -8559,6 +8670,7 @@ RoomHeader_Room0095:
 ; STAIRS2   0x11 => ROOM 0011 - leaked value
 ; STAIRS3   0x0C => ROOM 000C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F30E| dw RoomHeader_Room0096.
 RoomHeader_Room0096:
 |04F92F| db $00, $25, $0E, $24, $00, $33, $00, $00, $00, $00, $3D
 
@@ -8578,6 +8690,7 @@ RoomHeader_Room0096:
 ; STAIRS2   0x11 => ROOM 0011 - leaked value
 ; STAIRS3   0x0C => ROOM 000C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F310| dw RoomHeader_Room0097.
 RoomHeader_Room0097:
 |04F93A| db $68, $11, $0C, $1D, $00, $1C, $00, $00, $00, $D1, $D1
 
@@ -8597,6 +8710,7 @@ RoomHeader_Room0097:
 ; STAIRS2   0x0B => ROOM 000B - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F312| dw RoomHeader_Room0098.
 RoomHeader_Room0098:
 |04F945| db $00, $11, $0C, $1C, $00, $00, $00, $00, $00, $00, $D2
 
@@ -8616,6 +8730,7 @@ RoomHeader_Room0098:
 ; STAIRS2   0x28 => ROOM 0028 - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F314| dw RoomHeader_Room0099.
 RoomHeader_Room0099:
 |04F950| db $01, $0B, $05, $08, $00, $00, $00, $00, $00, $00, $DA
 
@@ -8636,6 +8751,7 @@ RoomHeader_Room0099:
 ; STAIRS3   0x13 => ROOM 0013 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room009A:
+; The pointer table entries are |04F316| dw RoomHeader_Room009A and |04F318| dw RoomHeader_Room009B.
 RoomHeader_Room009B:
 |04F95B| db $00, $28, $0E, $13, $00, $00, $00, $00, $00, $7D
 
@@ -8655,6 +8771,7 @@ RoomHeader_Room009B:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x3B => ROOM 003B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F31A| dw RoomHeader_Room009C.
 RoomHeader_Room009C:
 |04F965| db $00, $28, $0E, $13, $06, $00, $00
 
@@ -8674,6 +8791,7 @@ RoomHeader_Room009C:
 ; STAIRS2   0x0B => ROOM 000B - leaked value
 ; STAIRS3   0x1C => ROOM 001C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F31C| dw RoomHeader_Room009D.
 RoomHeader_Room009D:
 |04F96C| db $00, $28, $0E, $13, $06, $00, $3B, $00, $00, $7B
 
@@ -8693,6 +8811,7 @@ RoomHeader_Room009D:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F31E| dw RoomHeader_Room009E.
 RoomHeader_Room009E:
 |04F976| db $20, $13, $0B, $1C, $00, $00, $00, $00, $00, $BE, $BE
 
@@ -8712,6 +8831,7 @@ RoomHeader_Room009E:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F320| dw RoomHeader_Room009F.
 RoomHeader_Room009F:
 |04F981| db $00, $13, $0B, $1C, $00, $17, $00
 
@@ -8731,6 +8851,7 @@ RoomHeader_Room009F:
 ; STAIRS2   0x11 => ROOM 0011 - leaked value
 ; STAIRS3   0x0C => ROOM 000C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F322| dw RoomHeader_Room00A0.
 RoomHeader_Room00A0:
 |04F988| db $00, $12, $0C, $1D, $00, $00, $00, $00, $00, $00, $91
 
@@ -8751,6 +8872,7 @@ RoomHeader_Room00A0:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00A1:
+; The pointer table entries are |04F324| dw RoomHeader_Room00A1 and |04F328| dw RoomHeader_Room00A3.
 RoomHeader_Room00A3:
 |04F993| db $00, $11, $0C, $1D, $00, $00, $00
 
@@ -8770,6 +8892,7 @@ RoomHeader_Room00A3:
 ; STAIRS2   0x19 => ROOM 0019 - leaked value
 ; STAIRS3   0x0D => ROOM 000D - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F326| dw RoomHeader_Room00A2.
 RoomHeader_Room00A2:
 |04F99A| db $C0, $11, $0C, $1D, $00, $00, $00, $00, $00, $00, $93
 
@@ -8789,6 +8912,7 @@ RoomHeader_Room00A2:
 ; STAIRS2   0x07 => ROOM 0007 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F32A| dw RoomHeader_Room00A4.
 RoomHeader_Room00A4:
 |04F9A5| db $60, $19, $0D, $17, $04, $25, $00
 
@@ -8808,6 +8932,7 @@ RoomHeader_Room00A4:
 ; STAIRS2   0x25 => ROOM 0025 - leaked value
 ; STAIRS3   0x0E => ROOM 000E - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F32C| dw RoomHeader_Room00A5.
 RoomHeader_Room00A5:
 |04F9AC| db $00, $25, $0E, $24, $00, $07, $00, $00, $00, $00, $6C
 
@@ -8827,6 +8952,7 @@ RoomHeader_Room00A5:
 ; STAIRS2   0x06 => ROOM 0006 - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F32E| dw RoomHeader_Room00A6.
 RoomHeader_Room00A6:
 |04F9B7| db $00, $25, $0E, $24, $00, $00, $00, $00, $00, $00, $4D
 
@@ -8846,6 +8972,7 @@ RoomHeader_Room00A6:
 ; STAIRS2   0x05 => ROOM 0005 - leaked value
 ; STAIRS3   0x08 => ROOM 0008 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F330| dw RoomHeader_Room00A7.
 RoomHeader_Room00A7:
 |04F9C2| db $00, $06, $05, $19, $00, $00, $00, $00, $00, $17
 
@@ -8865,6 +8992,7 @@ RoomHeader_Room00A7:
 ; STAIRS2   0x17 => ROOM 0017 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F332| dw RoomHeader_Room00A8.
 RoomHeader_Room00A8:
 |04F9CC| db $C0, $0B, $05, $08, $00, $03, $00
 
@@ -8884,6 +9012,7 @@ RoomHeader_Room00A8:
 ; STAIRS2   0x05 => ROOM 0005 - leaked value
 ; STAIRS3   0x08 => ROOM 0008 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F334| dw RoomHeader_Room00A9.
 RoomHeader_Room00A9:
 |04F9D3| db $C0, $0B, $05, $08, $00, $17, $00, $00, $00, $89
 
@@ -8903,6 +9032,7 @@ RoomHeader_Room00A9:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F336| dw RoomHeader_Room00AA.
 RoomHeader_Room00AA:
 |04F9DD| db $C0, $0B, $05, $08, $00, $17, $00
 
@@ -8922,6 +9052,7 @@ RoomHeader_Room00AA:
 ; STAIRS2   0x17 => ROOM 0017 - leaked value
 ; STAIRS3   0x0A => ROOM 000A - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F338| dw RoomHeader_Room00AB.
 RoomHeader_Room00AB:
 |04F9E4| db $00, $17, $0A, $1B, $00, $00, $00, $00, $00, $00, $64
 
@@ -8941,6 +9072,7 @@ RoomHeader_Room00AB:
 ; STAIRS2   0x27 => ROOM 0027 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F33A| dw RoomHeader_Room00AC.
 RoomHeader_Room00AC:
 |04F9EF| db $E0, $17, $0A, $20, $00, $25, $00
 
@@ -8961,6 +9093,7 @@ RoomHeader_Room00AC:
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00AD:
+; The pointer table entries are |04F33C| dw RoomHeader_Room00AD and |04F33E| dw RoomHeader_Room00AE.
 RoomHeader_Room00AE:
 |04F9F6| db $00, $13, $0B, $1C, $00, $27, $00, $00, $00, $00, $8E
 
@@ -8980,6 +9113,7 @@ RoomHeader_Room00AE:
 ; STAIRS2   0x05 => ROOM 0005 - leaked value
 ; STAIRS3   0x02 => ROOM 0002 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F340| dw RoomHeader_Room00AF.
 RoomHeader_Room00AF:
 |04FA01| db $00, $13, $0B, $1C, $00, $00, $00
 
@@ -8999,6 +9133,7 @@ RoomHeader_Room00AF:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x11 => ROOM 0011 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F342| dw RoomHeader_Room00B0.
 RoomHeader_Room00B0:
 |04FA08| db $00, $26, $02, $21, $00, $05, $02, $08, $00, $00, $40, $C0
 
@@ -9018,6 +9153,7 @@ RoomHeader_Room00B0:
 ; STAIRS2   0x0C => ROOM 000C - leaked value
 ; STAIRS3   0x1D => ROOM 001D - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F344| dw RoomHeader_Room00B1.
 RoomHeader_Room00B1:
 |04FA14| db $00, $11, $0C, $1D, $00, $00, $00, $02, $00, $B2
 
@@ -9037,6 +9173,7 @@ RoomHeader_Room00B1:
 ; STAIRS2   0x27 => ROOM 0027 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F346| dw RoomHeader_Room00B2.
 RoomHeader_Room00B2:
 |04FA1E| db $C0, $11, $0C, $1D, $00, $03, $0E
 
@@ -9056,6 +9193,7 @@ RoomHeader_Room00B2:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F348| dw RoomHeader_Room00B3.
 RoomHeader_Room00B3:
 |04FA25| db $C0, $11, $0C, $1D, $00, $27, $00
 
@@ -9075,6 +9213,7 @@ RoomHeader_Room00B3:
 ; STAIRS2   0x18 => ROOM 0018 - leaked value
 ; STAIRS3   0x0D => ROOM 000D - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F34A| dw RoomHeader_Room00B4.
 RoomHeader_Room00B4:
 |04FA2C| db $00, $19, $0D, $17, $00, $00, $00, $00, $00, $00, $C4
 
@@ -9094,6 +9233,7 @@ RoomHeader_Room00B4:
 ; STAIRS2   0x18 => ROOM 0018 - leaked value
 ; STAIRS3   0x0D => ROOM 000D - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F34C| dw RoomHeader_Room00B5.
 RoomHeader_Room00B5:
 |04FA37| db $01, $18, $0D, $25, $00, $17, $00, $00, $00, $00, $04
 
@@ -9113,6 +9253,7 @@ RoomHeader_Room00B5:
 ; STAIRS2   0x0B => ROOM 000B - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F34E| dw RoomHeader_Room00B6.
 RoomHeader_Room00B6:
 |04FA42| db $00, $18, $0D, $1E, $00, $04, $3C, $00, $00, $00, $15
 
@@ -9132,6 +9273,7 @@ RoomHeader_Room00B6:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F352| dw RoomHeader_Room00B8.
 RoomHeader_Room00B8:
 |04FA4D| db $00, $0B, $05, $08, $00, $27, $00
 
@@ -9151,6 +9293,7 @@ RoomHeader_Room00B8:
 ; STAIRS2   0x17 => ROOM 0017 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F354| dw RoomHeader_Room00B9.
 RoomHeader_Room00B9:
 |04FA54| db $C0, $0B, $05, $08, $00, $00, $00
 
@@ -9170,6 +9313,7 @@ RoomHeader_Room00B9:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F356| dw RoomHeader_Room00BA.
 RoomHeader_Room00BA:
 |04FA5B| db $01, $0B, $05, $08, $00, $17, $00
 
@@ -9189,6 +9333,7 @@ RoomHeader_Room00BA:
 ; STAIRS2   0x17 => ROOM 0017 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F358| dw RoomHeader_Room00BB.
 RoomHeader_Room00BB:
 |04FA62| db $40, $17, $0A, $1B, $00, $00, $00
 
@@ -9208,6 +9353,7 @@ RoomHeader_Room00BB:
 ; STAIRS2   0x13 => ROOM 0013 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F35A| dw RoomHeader_Room00BC.
 RoomHeader_Room00BC:
 |04FA69| db $00, $17, $0A, $1B, $00, $17, $00, $00, $00, $00, $45
 
@@ -9228,6 +9374,7 @@ RoomHeader_Room00BC:
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00BD:
+; The pointer table entries are |04F35C| dw RoomHeader_Room00BD and |04F35E| dw RoomHeader_Room00BE.
 RoomHeader_Room00BE:
 |04FA74| db $00, $13, $0B, $29, $00, $16, $00, $00, $00, $4F, $9E
 
@@ -9247,6 +9394,7 @@ RoomHeader_Room00BE:
 ; STAIRS2   0x02 => ROOM 0002 - leaked value
 ; STAIRS3   0x0F => ROOM 000F - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F360| dw RoomHeader_Room00BF.
 RoomHeader_Room00BF:
 |04FA7F| db $00, $13, $0B, $29, $00, $00, $00
 
@@ -9266,6 +9414,7 @@ RoomHeader_Room00BF:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x11 => ROOM 0011 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F362| dw RoomHeader_Room00C0.
 RoomHeader_Room00C0:
 |04FA86| db $01, $00, $02, $27, $00, $02, $0F, $00, $00, $00, $B0, $D0
 
@@ -9285,6 +9434,7 @@ RoomHeader_Room00C0:
 ; STAIRS2   0x27 => ROOM 0027 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F364| dw RoomHeader_Room00C1.
 RoomHeader_Room00C1:
 |04FA92| db $00, $11, $0C, $1D, $00, $33, $00
 
@@ -9304,6 +9454,7 @@ RoomHeader_Room00C1:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F366| dw RoomHeader_Room00C2.
 RoomHeader_Room00C2:
 |04FA99| db $C0, $11, $0C, $1D, $00, $27, $00
 
@@ -9323,6 +9474,7 @@ RoomHeader_Room00C2:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F368| dw RoomHeader_Room00C3.
 RoomHeader_Room00C3:
 |04FAA0| db $C0, $11, $0C, $1D, $00, $00, $00
 
@@ -9342,6 +9494,7 @@ RoomHeader_Room00C3:
 ; STAIRS2   0x18 => ROOM 0018 - leaked value
 ; STAIRS3   0x0D => ROOM 000D - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F36A| dw RoomHeader_Room00C4.
 RoomHeader_Room00C4:
 |04FAA7| db $00, $18, $0D, $25, $00, $00, $00, $00, $00, $00, $B4
 
@@ -9362,6 +9515,7 @@ RoomHeader_Room00C4:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00C5:
+; The pointer table entries are |04F36C| dw RoomHeader_Room00C5 and |04F38C| dw RoomHeader_Room00D5.
 RoomHeader_Room00D5:
 |04FAB2| db $00, $18, $0D, $25, $00, $00, $00
 
@@ -9381,6 +9535,7 @@ RoomHeader_Room00D5:
 ; STAIRS2   0x15 => ROOM 0015 - leaked value
 ; STAIRS3   0x25 => ROOM 0025 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F370| dw RoomHeader_Room00C7.
 RoomHeader_Room00C7:
 |04FAB9| db $00, $18, $0D, $1E, $00, $33, $00
 
@@ -9400,6 +9555,7 @@ RoomHeader_Room00C7:
 ; STAIRS2   0x17 => ROOM 0017 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F372| dw RoomHeader_Room00C8.
 RoomHeader_Room00C8:
 |04FAC0| db $00, $0B, $05, $09, $00, $15, $25
 
@@ -9419,6 +9575,7 @@ RoomHeader_Room00C8:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F374| dw RoomHeader_Room00C9.
 RoomHeader_Room00C9:
 |04FAC7| db $00, $0B, $05, $08, $00, $17, $00
 
@@ -9442,6 +9599,7 @@ RoomHeader_Room00CA:
 RoomHeader_Room00CB:
 RoomHeader_Room00CC:
 RoomHeader_Room00DB:
+; The pointer table entries are |04F376| dw RoomHeader_Room00CA, |04F378| dw RoomHeader_Room00CB, |04F37A| dw RoomHeader_Room00CC, |04F398| dw RoomHeader_Room00DB, and |04F39A| dw RoomHeader_Room00DC.
 RoomHeader_Room00DC:
 |04FACE| db $C0, $17, $0A, $1B, $00, $00, $00
 
@@ -9462,6 +9620,7 @@ RoomHeader_Room00DC:
 ; STAIRS3   0x21 => ROOM 0021 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00CD:
+; The pointer table entries are |04F37C| dw RoomHeader_Room00CD and |04F37E| dw RoomHeader_Room00CE.
 RoomHeader_Room00CE:
 |04FAD5| db $20, $13, $0B, $29, $00, $14, $00, $00, $00, $DE
 
@@ -9482,6 +9641,7 @@ RoomHeader_Room00CE:
 ; STAIRS3   0x11 => ROOM 0011 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00CF:
+; The pointer table entries are |04F380| dw RoomHeader_Room00CF and |04F382| dw RoomHeader_Room00D0.
 RoomHeader_Room00D0:
 |04FADF| db $01, $00, $02, $21, $00, $0F, $00, $00, $00, $00, $C0, $E0
 
@@ -9501,6 +9661,7 @@ RoomHeader_Room00D0:
 ; STAIRS2   0x11 => ROOM 0011 - leaked value
 ; STAIRS3   0x0C => ROOM 000C - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F384| dw RoomHeader_Room00D1.
 RoomHeader_Room00D1:
 |04FAEB| db $00, $11, $0C, $1D, $00, $00, $00, $00, $00, $B1, $97
 
@@ -9520,6 +9681,7 @@ RoomHeader_Room00D1:
 ; STAIRS2   0x0B => ROOM 000B - leaked value
 ; STAIRS3   0x05 => ROOM 0005 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F386| dw RoomHeader_Room00D2.
 RoomHeader_Room00D2:
 |04FAF6| db $00, $11, $0C, $1D, $00, $0A, $00, $00, $00, $00, $98
 
@@ -9542,6 +9704,7 @@ RoomHeader_Room00D2:
 RoomHeader_Room00D3:
 RoomHeader_Room00D4:
 RoomHeader_Room00D7:
+; The pointer table entries are |04F388| dw RoomHeader_Room00D3, |04F38A| dw RoomHeader_Room00D4, |04F390| dw RoomHeader_Room00D7, and |04F392| dw RoomHeader_Room00D8.
 RoomHeader_Room00D8:
 |04FB01| db $00, $0B, $05, $08, $00, $06, $00
 
@@ -9561,6 +9724,7 @@ RoomHeader_Room00D8:
 ; STAIRS2   0x17 => ROOM 0017 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F394| dw RoomHeader_Room00D9.
 RoomHeader_Room00D9:
 |04FB08| db $00, $0B, $05, $08, $00, $17, $00
 
@@ -9580,6 +9744,7 @@ RoomHeader_Room00D9:
 ; STAIRS2   0x14 => ROOM 0014 - leaked value
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F396| dw RoomHeader_Room00DA.
 RoomHeader_Room00DA:
 |04FB0F| db $00, $0B, $05, $08, $00, $17, $00, $00, $00, $00, $99
 
@@ -9600,6 +9765,7 @@ RoomHeader_Room00DA:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00DD:
+; The pointer table entries are |04F39C| dw RoomHeader_Room00DD and |04F39E| dw RoomHeader_Room00DE.
 RoomHeader_Room00DE:
 |04FB1A| db $E0, $14, $0B, $16, $00, $25, $00
 
@@ -9619,6 +9785,7 @@ RoomHeader_Room00DE:
 ; STAIRS2   0x26 => ROOM 0026 - leaked value
 ; STAIRS3   0x02 => ROOM 0002 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3A0| dw RoomHeader_Room00DF.
 RoomHeader_Room00DF:
 |04FB21| db $C0, $20, $06, $13, $00, $00, $00, $00, $00, $00, $EF
 
@@ -9638,6 +9805,7 @@ RoomHeader_Room00DF:
 ; STAIRS2   0x07 => ROOM 0007 - leaked value
 ; STAIRS3   0x06 => ROOM 0006 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3A2| dw RoomHeader_Room00E0.
 RoomHeader_Room00E0:
 |04FB2C| db $00, $26, $02, $21, $00, $01, $2A, $00, $00, $00, $D0
 
@@ -9657,6 +9825,7 @@ RoomHeader_Room00E0:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3A4| dw RoomHeader_Room00E1.
 RoomHeader_Room00E1:
 |04FB37| db $C0, $07, $06, $28, $00, $00, $00
 
@@ -9676,6 +9845,7 @@ RoomHeader_Room00E1:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3A6| dw RoomHeader_Room00E2.
 RoomHeader_Room00E2:
 |04FB3E| db $00, $20, $06, $13, $00, $00, $00
 
@@ -9695,6 +9865,7 @@ RoomHeader_Room00E2:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3A8| dw RoomHeader_Room00E3.
 RoomHeader_Room00E3:
 |04FB45| db $C0, $20, $06, $09, $00, $00, $00
 
@@ -9715,6 +9886,7 @@ RoomHeader_Room00E3:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00E4:
+; The pointer table entries are |04F3AA| dw RoomHeader_Room00E4 and |04F3AC| dw RoomHeader_Room00E5.
 RoomHeader_Room00E5:
 |04FB4C| db $01, $07, $14, $01, $00, $00, $00
 
@@ -9737,6 +9909,7 @@ RoomHeader_Room00E5:
 RoomHeader_Room00E6:
 RoomHeader_Room00E7:
 RoomHeader_Room00F0:
+; The pointer table entries are |04F3AE| dw RoomHeader_Room00E6, |04F3B0| dw RoomHeader_Room00E7, |04F3C2| dw RoomHeader_Room00F0, and |04F3C4| dw RoomHeader_Room00F1.
 RoomHeader_Room00F1:
 |04FB53| db $01, $07, $06, $01, $00, $00, $00
 
@@ -9756,6 +9929,7 @@ RoomHeader_Room00F1:
 ; STAIRS2   0xF8 => ROOM 00F8
 ; STAIRS3   0xF8 => ROOM 00F8
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3B2| dw RoomHeader_Room00E8.
 RoomHeader_Room00E8:
 |04FB5A| db $20, $07, $06, $13, $00, $00, $00, $00, $00, $F8, $F8, $F8, $F8, $F8
 
@@ -9776,6 +9950,7 @@ RoomHeader_Room00E8:
 ; STAIRS3   0x06 => ROOM 0006 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00E9:
+; The pointer table entries are |04F3B4| dw RoomHeader_Room00E9 and |04F3B6| dw RoomHeader_Room00EA.
 RoomHeader_Room00EA:
 |04FB68| db $20, $20, $06, $13, $00, $00, $00, $00, $00, $FA, $FA
 
@@ -9795,6 +9970,7 @@ RoomHeader_Room00EA:
 ; STAIRS2   0x20 => ROOM 0020 - leaked value
 ; STAIRS3   0x06 => ROOM 0006 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3B8| dw RoomHeader_Room00EB.
 RoomHeader_Room00EB:
 |04FB73| db $20, $07, $06, $19, $00, $00, $00, $00, $00, $FB, $FB
 
@@ -9815,6 +9991,7 @@ RoomHeader_Room00EB:
 ; STAIRS3   0x20 => ROOM 0020 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00EC:
+; The pointer table entries are |04F3BA| dw RoomHeader_Room00EC and |04F3BC| dw RoomHeader_Room00ED.
 RoomHeader_Room00ED:
 |04FB7E| db $20, $20, $06, $13, $00, $00, $00, $00, $00, $FD, $FD, $FD
 
@@ -9834,6 +10011,7 @@ RoomHeader_Room00ED:
 ; STAIRS2   0x06 => ROOM 0006 - leaked value
 ; STAIRS3   0x13 => ROOM 0013 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3BE| dw RoomHeader_Room00EE.
 RoomHeader_Room00EE:
 |04FB8A| db $20, $20, $06, $13, $00, $00, $00, $00, $00, $FE
 
@@ -9853,6 +10031,7 @@ RoomHeader_Room00EE:
 ; STAIRS2   0x00 => ROOM 0000 - leaked value
 ; STAIRS3   0x02 => ROOM 0002 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3C0| dw RoomHeader_Room00EF.
 RoomHeader_Room00EF:
 |04FB94| db $20, $20, $06, $13, $00, $02, $00, $08, $00, $FF, $DF, $FF
 
@@ -9873,6 +10052,7 @@ RoomHeader_Room00EF:
 ; STAIRS3   0x07 => ROOM 0007 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00F2:
+; The pointer table entries are |04F3C6| dw RoomHeader_Room00F2 and |04F3C8| dw RoomHeader_Room00F3.
 RoomHeader_Room00F3:
 |04FBA0| db $00, $02, $03, $05, $00
 
@@ -9893,6 +10073,7 @@ RoomHeader_Room00F3:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00F4:
+; The pointer table entries are |04F3CA| dw RoomHeader_Room00F4 and |04F3CC| dw RoomHeader_Room00F5.
 RoomHeader_Room00F5:
 |04FBA5| db $00, $02, $03, $0F, $00, $00, $00
 
@@ -9914,6 +10095,7 @@ RoomHeader_Room00F5:
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00F6:
 RoomHeader_Room00F7:
+; The pointer table entries are |04F3CE| dw RoomHeader_Room00F6, |04F3D0| dw RoomHeader_Room00F7, and |04F3D2| dw RoomHeader_Room00F8.
 RoomHeader_Room00F8:
 |04FBAC| db $00, $07, $06, $13, $00, $00, $00, $00, $00, $00, $E8, $E8, $E8, $E8
 
@@ -9934,6 +10116,7 @@ RoomHeader_Room00F8:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00F9:
+; The pointer table entries are |04F3D4| dw RoomHeader_Room00F9 and |04F3DE| dw RoomHeader_Room00FE.
 RoomHeader_Room00FE:
 |04FBBA| db $00, $20, $06, $13, $00, $00, $00
 
@@ -9953,6 +10136,7 @@ RoomHeader_Room00FE:
 ; STAIRS2   0x07 => ROOM 0007 - leaked value
 ; STAIRS3   0x06 => ROOM 0006 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3D6| dw RoomHeader_Room00FA.
 RoomHeader_Room00FA:
 |04FBC1| db $C0, $20, $06, $13, $00, $00, $00, $00, $00, $00, $EA
 
@@ -9972,6 +10156,7 @@ RoomHeader_Room00FA:
 ; STAIRS2   0x20 => ROOM 0020 - leaked value
 ; STAIRS3   0x06 => ROOM 0006 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3D8| dw RoomHeader_Room00FB.
 RoomHeader_Room00FB:
 
 |04FBCC| db $00, $07, $06, $19, $00, $00, $00, $00, $00, $00, $EB
@@ -9992,6 +10177,7 @@ RoomHeader_Room00FB:
 ; STAIRS3   0x07 => ROOM 0007 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00FC:
+; The pointer table entries are |04F3DA| dw RoomHeader_Room00FC and |04F3DC| dw RoomHeader_Room00FD.
 RoomHeader_Room00FD:
 |04FBD7| db $00, $20, $06, $13, $00, $00, $00, $00, $00, $00, $ED, $ED
 
@@ -10011,6 +10197,7 @@ RoomHeader_Room00FD:
 ; STAIRS2   0x05 => ROOM 0005 - leaked value
 ; STAIRS3   0x03 => ROOM 0003 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3E0| dw RoomHeader_Room00FF.
 RoomHeader_Room00FF:
 |04FBE3| db $00, $07, $06, $05, $00, $00, $00, $00, $00, $00, $EF
 
@@ -10030,6 +10217,7 @@ RoomHeader_Room00FF:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3E2| dw RoomHeader_Room0100.
 RoomHeader_Room0100:
 |04FBEE| db $00, $05, $03, $28, $00, $00, $00
 
@@ -10051,6 +10239,7 @@ RoomHeader_Room0100:
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room010F:
 RoomHeader_Room0110:
+; The pointer table entries are |04F400| dw RoomHeader_Room010F, |04F402| dw RoomHeader_Room0110, and |04F41A| dw RoomHeader_Room011C.
 RoomHeader_Room011C:
 |04FBF5| db $00, $1F, $03, $05, $00, $00, $00
 
@@ -10070,6 +10259,7 @@ RoomHeader_Room011C:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3E4| dw RoomHeader_Room0101.
 RoomHeader_Room0101:
 |04FBFC| db $00, $02, $03, $0F, $00, $00, $00
 
@@ -10089,6 +10279,7 @@ RoomHeader_Room0101:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3E6| dw RoomHeader_Room0102.
 RoomHeader_Room0102:
 |04FC03| db $00, $15, $03, $0D, $00, $00, $00
 
@@ -10109,6 +10300,7 @@ RoomHeader_Room0102:
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0103:
+; The pointer table entries are |04F3E8| dw RoomHeader_Room0103 and |04F412| dw RoomHeader_Room0118.
 RoomHeader_Room0118:
 |04FC0A| db $00, $05, $03, $0F, $00, $00, $00
 
@@ -10128,6 +10320,7 @@ RoomHeader_Room0118:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3EA| dw RoomHeader_Room0104.
 RoomHeader_Room0104:
 |04FC11| db $01, $15, $03, $0D, $00, $00, $00
 
@@ -10147,6 +10340,7 @@ RoomHeader_Room0104:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3EC| dw RoomHeader_Room0105.
 RoomHeader_Room0105:
 |04FC18| db $00, $1C, $0F, $10, $00, $00, $00
 
@@ -10166,6 +10360,7 @@ RoomHeader_Room0105:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3EE| dw RoomHeader_Room0106.
 RoomHeader_Room0106:
 |04FC1F| db $00, $1F, $03, $0F, $00, $00, $00
 
@@ -10185,6 +10380,7 @@ RoomHeader_Room0106:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3F0| dw RoomHeader_Room0107.
 RoomHeader_Room0107:
 |04FC26| db $00, $02, $03, $01, $00, $00, $00
 
@@ -10204,6 +10400,7 @@ RoomHeader_Room0107:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3F2| dw RoomHeader_Room0108.
 RoomHeader_Room0108:
 |04FC2D| db $00, $02, $03, $0E, $00, $00, $00
 
@@ -10223,6 +10420,7 @@ RoomHeader_Room0108:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3F4| dw RoomHeader_Room0109.
 RoomHeader_Room0109:
 |04FC34| db $01, $05, $03, $05, $00, $00, $00
 
@@ -10242,6 +10440,7 @@ RoomHeader_Room0109:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x1A => ROOM 011A - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3F6| dw RoomHeader_Room010A.
 RoomHeader_Room010A:
 |04FC3B| db $01, $07, $06, $10, $00, $00, $00
 
@@ -10261,6 +10460,7 @@ RoomHeader_Room010A:
 ; STAIRS2   0x03 => ROOM 0103 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3F8| dw RoomHeader_Room010B.
 RoomHeader_Room010B:
 |04FC42| db $80, $0A, $08, $08, $00, $00, $1A
 
@@ -10280,6 +10480,7 @@ RoomHeader_Room010B:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3FA| dw RoomHeader_Room010C.
 RoomHeader_Room010C:
 |04FC49| db $00, $27, $06, $08, $00, $03, $00
 
@@ -10299,6 +10500,7 @@ RoomHeader_Room010C:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3FC| dw RoomHeader_Room010D.
 RoomHeader_Room010D:
 |04FC50| db $00, $0A, $08, $11, $00, $00, $00
 
@@ -10318,6 +10520,7 @@ RoomHeader_Room010D:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F3FE| dw RoomHeader_Room010E.
 RoomHeader_Room010E:
 |04FC57| db $00, $07, $14, $05, $00, $00, $00
 
@@ -10339,6 +10542,7 @@ RoomHeader_Room010E:
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0111:
 RoomHeader_Room0121:
+; The pointer table entries are |04F404| dw RoomHeader_Room0111, |04F424| dw RoomHeader_Room0121, and |04F426| dw RoomHeader_Room0122.
 RoomHeader_Room0122:
 |04FC5E| db $00, $1E, $11, $05, $00, $00, $00
 
@@ -10358,6 +10562,7 @@ RoomHeader_Room0122:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F406| dw RoomHeader_Room0112.
 RoomHeader_Room0112:
 |04FC65| db $00, $07, $14, $05, $00, $00, $00
 
@@ -10377,6 +10582,7 @@ RoomHeader_Room0112:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F408| dw RoomHeader_Room0113.
 RoomHeader_Room0113:
 |04FC6C| db $00, $03, $10, $08, $00, $00, $00
 
@@ -10399,6 +10605,7 @@ RoomHeader_Room0113:
 RoomHeader_Room0018:
 RoomHeader_Room002C:
 RoomHeader_Room0114:
+; The pointer table entries are |04F212| dw RoomHeader_Room0018, |04F23A| dw RoomHeader_Room002C, |04F40A| dw RoomHeader_Room0114, and |04F40C| dw RoomHeader_Room0115.
 RoomHeader_Room0115:
 |04FC73| db $00, $07, $06, $07, $00, $00, $00
 
@@ -10418,6 +10625,7 @@ RoomHeader_Room0115:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F40E| dw RoomHeader_Room0116.
 RoomHeader_Room0116:
 |04FC7A| db $00, $22, $12, $07, $00, $00, $00
 
@@ -10437,6 +10645,7 @@ RoomHeader_Room0116:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F410| dw RoomHeader_Room0117.
 RoomHeader_Room0117:
 |04FC81| db $00, $20, $14, $05, $00, $00, $00
 
@@ -10456,6 +10665,7 @@ RoomHeader_Room0117:
 ; STAIRS2   0x1C => ROOM 011C - leaked value
 ; STAIRS3   0x0F => ROOM 010F - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F414| dw RoomHeader_Room0119.
 RoomHeader_Room0119:
 |04FC88| db $E0, $23, $0A, $0F, $00, $00, $00, $00, $00, $00, $1D
 
@@ -10475,6 +10685,7 @@ RoomHeader_Room0119:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F416| dw RoomHeader_Room011A.
 RoomHeader_Room011A:
 |04FC93| db $00, $1C, $0F, $05, $00, $00, $00
 
@@ -10494,6 +10705,7 @@ RoomHeader_Room011A:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F418| dw RoomHeader_Room011B.
 RoomHeader_Room011B:
 |04FC9A| db $C0, $07, $06, $08, $00, $00, $00
 
@@ -10513,6 +10725,7 @@ RoomHeader_Room011B:
 ; STAIRS2   0x20 => ROOM 0120 - leaked value
 ; STAIRS3   0x06 => ROOM 0106 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F41C| dw RoomHeader_Room011D.
 RoomHeader_Room011D:
 |04FCA1| db $00, $23, $0A, $0F, $00, $00, $00, $00, $00, $00, $19
 
@@ -10533,6 +10746,7 @@ RoomHeader_Room011D:
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room011E:
+; The pointer table entries are |04F41E| dw RoomHeader_Room011E and |04F430| dw RoomHeader_Room0127.
 RoomHeader_Room0127:
 |04FCAC| db $00, $20, $06, $2A, $00, $00, $00
 
@@ -10552,6 +10766,7 @@ RoomHeader_Room0127:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F420| dw RoomHeader_Room011F.
 RoomHeader_Room011F:
 |04FCB3| db $00, $05, $03, $05, $00, $00, $00
 
@@ -10571,6 +10786,7 @@ RoomHeader_Room011F:
 ; STAIRS2   0x03 => ROOM 0103 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F422| dw RoomHeader_Room0120.
 RoomHeader_Room0120:
 |04FCBA| db $00, $13, $06, $13, $00, $00, $00
 
@@ -10590,6 +10806,7 @@ RoomHeader_Room0120:
 ; STAIRS2   0x00 => ROOM 0100 - leaked value
 ; STAIRS3   0x00 => ROOM 0100 - leaked value
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |04F428| dw RoomHeader_Room0123.
 RoomHeader_Room0123:
 |04FCC1| db $00, $07, $06, $28, $00, $03, $00
 
@@ -10611,6 +10828,7 @@ RoomHeader_Room0123:
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0124:
 RoomHeader_Room0125:
+; The pointer table entries are |04F42A| dw RoomHeader_Room0124, |04F42C| dw RoomHeader_Room0125, and |04F42E| dw RoomHeader_Room0126.
 RoomHeader_Room0126:
 |04FCC8| db $00, $07, $06, $28, $00, $00, $00
 
@@ -10653,6 +10871,7 @@ RoomHeader_Room013B:
 RoomHeader_Room013C:
 RoomHeader_Room013D:
 RoomHeader_Room013E:
+; The pointer table entries are |04F432| dw RoomHeader_Room0128, |04F434| dw RoomHeader_Room0129, |04F436| dw RoomHeader_Room012A, |04F438| dw RoomHeader_Room012B, |04F43A| dw RoomHeader_Room012C, |04F43C| dw RoomHeader_Room012D, |04F43E| dw RoomHeader_Room012E, |04F440| dw RoomHeader_Room012F, |04F442| dw RoomHeader_Room0130, |04F444| dw RoomHeader_Room0131, |04F446| dw RoomHeader_Room0132, |04F448| dw RoomHeader_Room0133, |04F44A| dw RoomHeader_Room0134, |04F44C| dw RoomHeader_Room0135, |04F44E| dw RoomHeader_Room0136, |04F450| dw RoomHeader_Room0137, |04F452| dw RoomHeader_Room0138, |04F454| dw RoomHeader_Room0139, |04F456| dw RoomHeader_Room013A, |04F458| dw RoomHeader_Room013B, |04F45A| dw RoomHeader_Room013C, |04F45C| dw RoomHeader_Room013D, |04F45E| dw RoomHeader_Room013E, and |04F460| dw RoomHeader_Room013F.
 RoomHeader_Room013F:
 
 ;===================================================================================================
