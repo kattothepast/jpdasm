@@ -231,6 +231,7 @@ org $188000
 
 ;===================================================================================================
 
+; The load table entries are |00D091| db ^GFX_D1, |00D170| db >GFX_D1, and |00D24F| db <GFX_D1.
 GFX_D1:
 |18829B| db $25 ; Repeat byte
 |18829C| db $00
@@ -708,6 +709,7 @@ GFX_D1:
 
 ;===================================================================================================
 
+; The load table entries are |00D092| db ^GFX_D2, |00D171| db >GFX_D2, and |00D250| db <GFX_D2.
 GFX_D2:
 |18865E| db $02 ; Raw block
 |18865F| db $1C, $00, $3E
@@ -1301,6 +1303,7 @@ GFX_D2:
 
 ;===================================================================================================
 
+; The load table entries are |00D093| db ^GFX_D3, |00D172| db >GFX_D3, and |00D251| db <GFX_D3.
 GFX_D3:
 |188A97| db $17 ; Raw block
 |188A98| db $00, $00, $18, $00, $24, $00, $4E, $0C
@@ -1676,6 +1679,7 @@ GFX_D3:
 
 ;===================================================================================================
 
+; The load table entries are |00D094| db ^GFX_D4, |00D173| db >GFX_D4, and |00D252| db <GFX_D4.
 GFX_D4:
 |188F0A| db $E4, $2B ; EXT Repeat byte
 |188F0C| db $00
@@ -1999,6 +2003,7 @@ GFX_D4:
 
 ;===================================================================================================
 
+; The load table entries are |00D095| db ^GFX_D5, |00D174| db >GFX_D5, and |00D253| db <GFX_D5.
 GFX_D5:
 |189151| db $05 ; Raw block
 |189152| db $00, $00, $66, $18, $7E, $00
@@ -2532,6 +2537,7 @@ GFX_D5:
 
 ;===================================================================================================
 
+; The load table entries are |00D096| db ^GFX_D6, |00D175| db >GFX_D6, and |00D254| db <GFX_D6.
 GFX_D6:
 |18941E| db $45 ; Repeat word
 |18941F| dw $007F
@@ -3041,6 +3047,7 @@ GFX_D6:
 
 ;===================================================================================================
 
+; The load table entries are |00D097| db ^GFX_D7, |00D176| db >GFX_D7, and |00D255| db <GFX_D7.
 GFX_D7:
 |1896CC| db $25 ; Repeat byte
 |1896CD| db $00
@@ -3248,6 +3255,7 @@ GFX_D7:
 
 ;===================================================================================================
 
+; The load table entries are |00D098| db ^GFX_D8, |00D177| db >GFX_D8, and |00D256| db <GFX_D8.
 GFX_D8:
 |189939| db $25 ; Repeat byte
 |18993A| db $00
@@ -3691,6 +3699,7 @@ GFX_D8:
 
 ;===================================================================================================
 
+; The load table entries are |00D099| db ^GFX_D9, |00D178| db >GFX_D9, and |00D257| db <GFX_D9.
 GFX_D9:
 |189DE7| db $E4, $8F ; EXT Repeat byte
 |189DE9| db $00
@@ -3896,6 +3905,7 @@ GFX_D9:
 
 ;===================================================================================================
 
+; The load table entries are |00D09A| db ^GFX_DA, |00D179| db >GFX_DA, and |00D258| db <GFX_DA.
 GFX_DA:
 |18A0B4| db $27 ; Repeat byte
 |18A0B5| db $FF
@@ -4427,6 +4437,7 @@ GFX_DA:
 
 ;===================================================================================================
 
+; The load table entries are |00D09B| db ^GFX_DB, |00D17A| db >GFX_DB, and |00D259| db <GFX_DB.
 GFX_DB:
 |18A7D9| db $0F ; Raw block
 |18A7DA| db $FE, $7F, $FD, $BF, $FB, $DF, $F7, $EF
@@ -4451,6 +4462,7 @@ GFX_DB:
 
 ;===================================================================================================
 
+; The load table entries are |00D09C| db ^GFX_DC, |00D17B| db >GFX_DC, and |00D25A| db <GFX_DC.
 GFX_DC:
 |18A807| db $22 ; Repeat byte
 |18A808| db $FF
@@ -6882,6 +6894,8 @@ Module0E_03_02_BrightenMap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |18BC06| BNE EXIT_18BC0B.
+; The source line is |18BC0E| BNE EXIT_18BC0B.
 #EXIT_18BC0B:
 |18BC0B| RTL
 
@@ -7091,6 +7105,7 @@ UnderworldMap_RecoverLightCone:
 
 ;===================================================================================================
 
+; The load table entries are |009395| db ^DungeonMap_BG3Tilemap, |00938C| db >DungeonMap_BG3Tilemap, and |009383| db DungeonMap_BG3Tilemap.
 DungeonMap_BG3Tilemap:
 |18BD5C| dw $4260, $0100 ; VRAM $C084 | 2 bytes | Horizontal
 |18BD60| dw $2100
@@ -7274,6 +7289,8 @@ NULL_18BFF1:
 
 ;===================================================================================================
 
+; The source line is |00E3D9| LDA.b #^WorldMap_Mode7TileGFX.
+; The source line is |00E3EA| LDY.w #WorldMap_Mode7TileGFX.
 WorldMap_Mode7TileGFX:
 ;---------------------------------------------------------------------------------------------------
 ; tile 00
