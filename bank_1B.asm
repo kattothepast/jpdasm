@@ -13487,6 +13487,7 @@ OverworldData_HiddenItems:
 ;===================================================================================================
 
 ; Lost Woods
+; The pointer table entries are |1BC2F9| dw OverworldData_HiddenItems_Screen_00, |1BC2FB| dw OverworldData_HiddenItems_Screen_00, |1BC309| dw OverworldData_HiddenItems_Screen_00, and |1BC30B| dw OverworldData_HiddenItems_Screen_00.
 OverworldData_HiddenItems_Screen_00:
 |1BC3F9| dw $036A : db $04 ; Random pack  xy:{ 0x350, 0x060 }
 |1BC3FC| dw $1914 : db $04 ; Random pack  xy:{ 0x0A0, 0x320 }
@@ -13497,6 +13498,7 @@ OverworldData_HiddenItems_Screen_00:
 ;===================================================================================================
 
 ; Lumberjacks
+; The pointer table entry is |1BC2FD| dw OverworldData_HiddenItems_Screen_02.
 OverworldData_HiddenItems_Screen_02:
 |1BC407| dw $04AE : db $01 ; Green rupee  xy:{ 0x170, 0x080 }
 |1BC40A| dw $0D16 : db $03 ; Bee          xy:{ 0x0B0, 0x1A0 }
@@ -13507,6 +13509,7 @@ OverworldData_HiddenItems_Screen_02:
 ;===================================================================================================
 
 ; West Death Mountain
+; The pointer table entries are |1BC2FF| dw OverworldData_HiddenItems_Screen_03, |1BC301| dw OverworldData_HiddenItems_Screen_03, |1BC30F| dw OverworldData_HiddenItems_Screen_03, and |1BC311| dw OverworldData_HiddenItems_Screen_03.
 OverworldData_HiddenItems_Screen_03:
 |1BC415| dw $186A : db $05 ; Bomb         xy:{ 0x350, 0x300 }
 |1BC418| dw $1872 : db $05 ; Bomb         xy:{ 0x390, 0x300 }
@@ -13518,18 +13521,21 @@ OverworldData_HiddenItems_Screen_03:
 ;===================================================================================================
 
 ; East Death Mountain
+; The pointer table entries are |1BC303| dw OverworldData_HiddenItems_Screen_05, |1BC305| dw OverworldData_HiddenItems_Screen_05, |1BC313| dw OverworldData_HiddenItems_Screen_05, and |1BC315| dw OverworldData_HiddenItems_Screen_05.
 OverworldData_HiddenItems_Screen_05:
 |1BC426| dw $1D4A : db $82 ; Warp         xy:{ 0x250, 0x3A0 }
 
 ;===================================================================================================
 
 ; Death Mountain peg puzzle
+; The pointer table entry is |1BC307| dw OverworldData_HiddenItems_Screen_07.
 OverworldData_HiddenItems_Screen_07:
 |1BC429| dw $FFFF
 
 ;===================================================================================================
 
 ; Death Mountain foot
+; The pointer table entry is |1BC30D| dw OverworldData_HiddenItems_Screen_0A.
 OverworldData_HiddenItems_Screen_0A:
 |1BC42B| dw $0730 : db $02 ; Hoarder      xy:{ 0x180, 0x0E0 }
 |1BC42E| dw $FFFF
@@ -13537,6 +13543,7 @@ OverworldData_HiddenItems_Screen_0A:
 ;===================================================================================================
 
 ; Waterfall of Wishing
+; The pointer table entry is |1BC317| dw OverworldData_HiddenItems_Screen_0F.
 OverworldData_HiddenItems_Screen_0F:
 |1BC430| dw $0618 : db $06 ; Heart        xy:{ 0x0C0, 0x0C0 }
 |1BC433| dw $FFFF
@@ -13544,6 +13551,7 @@ OverworldData_HiddenItems_Screen_0F:
 ;===================================================================================================
 
 ; Lost Woods grotto
+; The pointer table entry is |1BC319| dw OverworldData_HiddenItems_Screen_10.
 OverworldData_HiddenItems_Screen_10:
 |1BC435| dw $0B28 : db $04 ; Random pack  xy:{ 0x140, 0x160 }
 |1BC438| dw $0B2E : db $82 ; Warp         xy:{ 0x170, 0x160 }
@@ -13552,6 +13560,7 @@ OverworldData_HiddenItems_Screen_10:
 ;===================================================================================================
 
 ; Kakariko fortune teller
+; The pointer table entry is |1BC31B| dw OverworldData_HiddenItems_Screen_11.
 OverworldData_HiddenItems_Screen_11:
 |1BC43D| dw $0A34 : db $05 ; Bomb         xy:{ 0x1A0, 0x140 }
 |1BC440| dw $0D8E : db $06 ; Heart        xy:{ 0x070, 0x1A0 }
@@ -13560,6 +13569,7 @@ OverworldData_HiddenItems_Screen_11:
 ;===================================================================================================
 
 ; Northwest Pond
+; The pointer table entry is |1BC31D| dw OverworldData_HiddenItems_Screen_12.
 OverworldData_HiddenItems_Screen_12:
 |1BC445| dw $0530 : db $06 ; Heart        xy:{ 0x180, 0x0A0 }
 |1BC448| dw $0808 : db $04 ; Random pack  xy:{ 0x040, 0x100 }
@@ -13569,6 +13579,7 @@ OverworldData_HiddenItems_Screen_12:
 ;===================================================================================================
 
 ; Sanctuary
+; The pointer table entry is |1BC31F| dw OverworldData_HiddenItems_Screen_13.
 OverworldData_HiddenItems_Screen_13:
 |1BC450| dw $0506 : db $84 ; Staircase    xy:{ 0x030, 0x0A0 }
 |1BC453| dw $07A0 : db $03 ; Bee          xy:{ 0x100, 0x0E0 }
@@ -13581,6 +13592,7 @@ OverworldData_HiddenItems_Screen_13:
 ;===================================================================================================
 
 ; Graveyard
+; The pointer table entry is |1BC321| dw OverworldData_HiddenItems_Screen_14.
 OverworldData_HiddenItems_Screen_14:
 |1BC464| dw $0490 : db $01 ; Green rupee  xy:{ 0x080, 0x080 }
 |1BC467| dw $0492 : db $01 ; Green rupee  xy:{ 0x090, 0x080 }
@@ -13593,6 +13605,7 @@ OverworldData_HiddenItems_Screen_14:
 ;===================================================================================================
 
 ; Hylia River Bend
+; The pointer table entry is |1BC323| dw OverworldData_HiddenItems_Screen_15.
 OverworldData_HiddenItems_Screen_15:
 |1BC478| dw $0390 : db $05 ; Bomb         xy:{ 0x080, 0x060 }
 |1BC47B| dw $0788 : db $80 ; Hole         xy:{ 0x040, 0x0E0 }
@@ -13601,6 +13614,7 @@ OverworldData_HiddenItems_Screen_15:
 ;===================================================================================================
 
 ; Potion Shop
+; The pointer table entry is |1BC325| dw OverworldData_HiddenItems_Screen_16.
 OverworldData_HiddenItems_Screen_16:
 |1BC480| dw $079C : db $01 ; Green rupee  xy:{ 0x0E0, 0x0E0 }
 |1BC483| dw $0826 : db $03 ; Bee          xy:{ 0x130, 0x100 }
@@ -13611,6 +13625,7 @@ OverworldData_HiddenItems_Screen_16:
 ;===================================================================================================
 
 ; Octorok Pit
+; The pointer table entry is |1BC327| dw OverworldData_HiddenItems_Screen_17.
 OverworldData_HiddenItems_Screen_17:
 |1BC48E| dw $0E1C : db $06 ; Heart        xy:{ 0x0E0, 0x1C0 }
 |1BC491| dw $FFFF
@@ -13618,6 +13633,7 @@ OverworldData_HiddenItems_Screen_17:
 ;===================================================================================================
 
 ; Kakariko Village
+; The pointer table entries are |1BC329| dw OverworldData_HiddenItems_Screen_18, |1BC32B| dw OverworldData_HiddenItems_Screen_18, |1BC339| dw OverworldData_HiddenItems_Screen_18, and |1BC33B| dw OverworldData_HiddenItems_Screen_18.
 OverworldData_HiddenItems_Screen_18:
 |1BC493| dw $0AF8 : db $04 ; Random pack  xy:{ 0x3C0, 0x140 }
 |1BC496| dw $0AFA : db $05 ; Bomb         xy:{ 0x3D0, 0x140 }
@@ -13642,6 +13658,7 @@ OverworldData_HiddenItems_Screen_18:
 ;===================================================================================================
 
 ; Kakariko Orchard
+; The pointer table entry is |1BC32D| dw OverworldData_HiddenItems_Screen_1A.
 OverworldData_HiddenItems_Screen_1A:
 |1BC4CB| dw $04AA : db $03 ; Bee          xy:{ 0x150, 0x080 }
 |1BC4CE| dw $0A98 : db $05 ; Bomb         xy:{ 0x0C0, 0x140 }
@@ -13651,6 +13668,7 @@ OverworldData_HiddenItems_Screen_1A:
 ;===================================================================================================
 
 ; Hyrule Castle
+; The pointer table entries are |1BC32F| dw OverworldData_HiddenItems_Screen_1B, |1BC331| dw OverworldData_HiddenItems_Screen_1B, |1BC33F| dw OverworldData_HiddenItems_Screen_1B, and |1BC341| dw OverworldData_HiddenItems_Screen_1B.
 OverworldData_HiddenItems_Screen_1B:
 |1BC4D6| dw $028C : db $01 ; Green rupee  xy:{ 0x060, 0x040 }
 |1BC4D9| dw $040C : db $04 ; Random pack  xy:{ 0x060, 0x080 }
@@ -13685,6 +13703,7 @@ OverworldData_HiddenItems_Screen_1B:
 ;===================================================================================================
 
 ; Hylia River Wooden Bridge
+; The pointer table entry is |1BC333| dw OverworldData_HiddenItems_Screen_1D.
 OverworldData_HiddenItems_Screen_1D:
 |1BC52C| dw $0230 : db $01 ; Green rupee  xy:{ 0x180, 0x040 }
 |1BC52F| dw $0234 : db $05 ; Bomb         xy:{ 0x1A0, 0x040 }
@@ -13692,12 +13711,14 @@ OverworldData_HiddenItems_Screen_1D:
 ;===================================================================================================
 
 ; Eastern Ruins
+; The pointer table entries are |1BC335| dw OverworldData_HiddenItems_Screen_1E, |1BC337| dw OverworldData_HiddenItems_Screen_1E, |1BC345| dw OverworldData_HiddenItems_Screen_1E, and |1BC347| dw OverworldData_HiddenItems_Screen_1E.
 OverworldData_HiddenItems_Screen_1E:
 |1BC532| dw $FFFF
 
 ;===================================================================================================
 
 ; Smith's House
+; The pointer table entry is |1BC33D| dw OverworldData_HiddenItems_Screen_22.
 OverworldData_HiddenItems_Screen_22:
 |1BC534| dw $0428 : db $05 ; Bomb         xy:{ 0x140, 0x080 }
 |1BC537| dw $0B0E : db $01 ; Green rupee  xy:{ 0x070, 0x160 }
@@ -13709,6 +13730,7 @@ OverworldData_HiddenItems_Screen_22:
 ;===================================================================================================
 
 ; Boulder Field
+; The pointer table entry is |1BC343| dw OverworldData_HiddenItems_Screen_25.
 OverworldData_HiddenItems_Screen_25:
 |1BC545| dw $0908 : db $06 ; Heart        xy:{ 0x040, 0x120 }
 |1BC548| dw $FFFF
@@ -13716,6 +13738,7 @@ OverworldData_HiddenItems_Screen_25:
 ;===================================================================================================
 
 ; Racing Game
+; The pointer table entry is |1BC349| dw OverworldData_HiddenItems_Screen_28.
 OverworldData_HiddenItems_Screen_28:
 |1BC54A| dw $072A : db $04 ; Random pack  xy:{ 0x150, 0x0E0 }
 |1BC54D| dw $FFFF
@@ -13723,6 +13746,7 @@ OverworldData_HiddenItems_Screen_28:
 ;===================================================================================================
 
 ; South of Kakariko
+; The pointer table entry is |1BC34B| dw OverworldData_HiddenItems_Screen_29.
 OverworldData_HiddenItems_Screen_29:
 |1BC54F| dw $0308 : db $01 ; Green rupee  xy:{ 0x040, 0x060 }
 |1BC552| dw $0728 : db $03 ; Bee          xy:{ 0x140, 0x0E0 }
@@ -13732,12 +13756,14 @@ OverworldData_HiddenItems_Screen_29:
 ;===================================================================================================
 
 ; Haunted Grove
+; The pointer table entry is |1BC34D| dw OverworldData_HiddenItems_Screen_2A.
 OverworldData_HiddenItems_Screen_2A:
 |1BC55B| dw $FFFF
 
 ;===================================================================================================
 
 ; West of Link's House
+; The pointer table entry is |1BC34F| dw OverworldData_HiddenItems_Screen_2B.
 OverworldData_HiddenItems_Screen_2B:
 |1BC55D| dw $031E : db $01 ; Green rupee  xy:{ 0x0F0, 0x060 }
 |1BC560| dw $0330 : db $84 ; Staircase    xy:{ 0x180, 0x060 }
@@ -13751,6 +13777,7 @@ OverworldData_HiddenItems_Screen_2B:
 ;===================================================================================================
 
 ; Link's House
+; The pointer table entry is |1BC351| dw OverworldData_HiddenItems_Screen_2C.
 OverworldData_HiddenItems_Screen_2C:
 |1BC574| dw $0214 : db $01 ; Green rupee  xy:{ 0x0A0, 0x040 }
 |1BC577| dw $089E : db $01 ; Green rupee  xy:{ 0x0F0, 0x100 }
@@ -13773,6 +13800,7 @@ OverworldData_HiddenItems_Screen_2E:
 ;===================================================================================================
 
 ; Eastern Portalway
+; The pointer table entry is |1BC357| dw OverworldData_HiddenItems_Screen_2F.
 OverworldData_HiddenItems_Screen_2F:
 |1BC58E| dw $0BB2 : db $82 ; Warp         xy:{ 0x190, 0x160 }
 |1BC591| dw $0D12 : db $05 ; Bomb         xy:{ 0x090, 0x1A0 }
@@ -13781,6 +13809,7 @@ OverworldData_HiddenItems_Screen_2F:
 ;===================================================================================================
 
 ; Desert
+; The pointer table entries are |1BC359| dw OverworldData_HiddenItems_Screen_30, |1BC35B| dw OverworldData_HiddenItems_Screen_30, |1BC369| dw OverworldData_HiddenItems_Screen_30, and |1BC36B| dw OverworldData_HiddenItems_Screen_30.
 OverworldData_HiddenItems_Screen_30:
 |1BC596| dw $0358 : db $84 ; Staircase    xy:{ 0x2C0, 0x060 }
 |1BC599| dw $0A50 : db $04 ; Random pack  xy:{ 0x280, 0x140 }
@@ -13791,6 +13820,7 @@ OverworldData_HiddenItems_Screen_30:
 ;===================================================================================================
 
 ; Haunted Grove Entrance
+; The pointer table entry is |1BC35D| dw OverworldData_HiddenItems_Screen_32.
 OverworldData_HiddenItems_Screen_32:
 |1BC5A4| dw $051E : db $05 ; Bomb         xy:{ 0x0F0, 0x0A0 }
 |1BC5A7| dw $052A : db $04 ; Random pack  xy:{ 0x150, 0x0A0 }
@@ -13800,6 +13830,7 @@ OverworldData_HiddenItems_Screen_32:
 ;===================================================================================================
 
 ; Marshlands Portalway
+; The pointer table entry is |1BC35F| dw OverworldData_HiddenItems_Screen_33.
 OverworldData_HiddenItems_Screen_33:
 |1BC5AF| dw $02A8 : db $82 ; Warp         xy:{ 0x140, 0x040 }
 |1BC5B2| dw $0B14 : db $02 ; Hoarder      xy:{ 0x0A0, 0x160 }
@@ -13808,6 +13839,7 @@ OverworldData_HiddenItems_Screen_33:
 ;===================================================================================================
 
 ; Marshlands Totems
+; The pointer table entry is |1BC361| dw OverworldData_HiddenItems_Screen_34.
 OverworldData_HiddenItems_Screen_34:
 |1BC5B7| dw $03B0 : db $86 ; Bomb door    xy:{ 0x180, 0x060 }
 |1BC5BA| dw $048C : db $04 ; Random pack  xy:{ 0x060, 0x080 }
@@ -13816,6 +13848,7 @@ OverworldData_HiddenItems_Screen_34:
 ;===================================================================================================
 
 ; Lake Hylia
+; The pointer table entries are |1BC363| dw OverworldData_HiddenItems_Screen_35, |1BC365| dw OverworldData_HiddenItems_Screen_35, |1BC373| dw OverworldData_HiddenItems_Screen_35, and |1BC375| dw OverworldData_HiddenItems_Screen_35.
 OverworldData_HiddenItems_Screen_35:
 |1BC5BF| dw $0A30 : db $04 ; Random pack  xy:{ 0x180, 0x140 }
 |1BC5C2| dw $0C10 : db $06 ; Heart        xy:{ 0x080, 0x180 }
@@ -13827,6 +13860,7 @@ OverworldData_HiddenItems_Screen_35:
 ;===================================================================================================
 
 ; Lake Hylia River End
+; The pointer table entry is |1BC367| dw OverworldData_HiddenItems_Screen_37.
 OverworldData_HiddenItems_Screen_37:
 |1BC5D0| dw $0288 : db $86 ; Bomb door    xy:{ 0x040, 0x040 }
 |1BC5D3| dw $03AA : db $05 ; Bomb         xy:{ 0x150, 0x060 }
@@ -13836,6 +13870,7 @@ OverworldData_HiddenItems_Screen_37:
 ;===================================================================================================
 
 ; Desert Pass
+; The pointer table entry is |1BC36D| dw OverworldData_HiddenItems_Screen_3A.
 OverworldData_HiddenItems_Screen_3A:
 |1BC5DB| dw $081E : db $02 ; Hoarder      xy:{ 0x0F0, 0x100 }
 |1BC5DE| dw $09AC : db $06 ; Heart        xy:{ 0x160, 0x120 }
@@ -13845,6 +13880,7 @@ OverworldData_HiddenItems_Screen_3A:
 ;===================================================================================================
 
 ; Marshlands Dam Entrance
+; The pointer table entry is |1BC36F| dw OverworldData_HiddenItems_Screen_3B.
 OverworldData_HiddenItems_Screen_3B:
 |1BC5E6| dw $061A : db $03 ; Bee          xy:{ 0x0D0, 0x0C0 }
 |1BC5E9| dw $FFFF
@@ -13852,6 +13888,7 @@ OverworldData_HiddenItems_Screen_3B:
 ;===================================================================================================
 
 ; Marshlands Ravine
+; The pointer table entry is |1BC371| dw OverworldData_HiddenItems_Screen_3C.
 OverworldData_HiddenItems_Screen_3C:
 |1BC5EB| dw $0696 : db $03 ; Bee          xy:{ 0x0B0, 0x0C0 }
 |1BC5EE| dw $0710 : db $04 ; Random pack  xy:{ 0x080, 0x0E0 }
@@ -13860,6 +13897,7 @@ OverworldData_HiddenItems_Screen_3C:
 ;===================================================================================================
 
 ; Lake Hylia Waterfall
+; The pointer table entry is |1BC377| dw OverworldData_HiddenItems_Screen_3F.
 OverworldData_HiddenItems_Screen_3F:
 |1BC5F3| dw $0C28 : db $04 ; Random pack  xy:{ 0x140, 0x180 }
 |1BC5F6| dw $FFFF
@@ -13867,6 +13905,7 @@ OverworldData_HiddenItems_Screen_3F:
 ;---------------------------------------------------------------------------------------------------
 
 ; Skull Woods
+; The pointer table entries are |1BC379| dw OverworldData_HiddenItems_Screen_40, |1BC37B| dw OverworldData_HiddenItems_Screen_40, |1BC389| dw OverworldData_HiddenItems_Screen_40, and |1BC38B| dw OverworldData_HiddenItems_Screen_40.
 OverworldData_HiddenItems_Screen_40:
 |1BC5F8| dw $0338 : db $04 ; Random pack  xy:{ 0x1C0, 0x060 }
 |1BC5FB| dw $036A : db $01 ; Green rupee  xy:{ 0x350, 0x060 }
@@ -13883,6 +13922,7 @@ OverworldData_HiddenItems_Screen_40:
 ;===================================================================================================
 
 ; Dark Lumberjacks
+; The pointer table entry is |1BC37D| dw OverworldData_HiddenItems_Screen_42.
 OverworldData_HiddenItems_Screen_42:
 |1BC618| dw $04AC : db $01 ; Green rupee  xy:{ 0x160, 0x080 }
 |1BC61B| dw $05B4 : db $01 ; Green rupee  xy:{ 0x1A0, 0x0A0 }
@@ -13896,6 +13936,7 @@ OverworldData_HiddenItems_Screen_42:
 ;===================================================================================================
 
 ; West Dark Death Mountain
+; The pointer table entries are |1BC37F| dw OverworldData_HiddenItems_Screen_43, |1BC381| dw OverworldData_HiddenItems_Screen_43, |1BC38F| dw OverworldData_HiddenItems_Screen_43, and |1BC391| dw OverworldData_HiddenItems_Screen_43.
 OverworldData_HiddenItems_Screen_43:
 |1BC62F| dw $0A60 : db $04 ; Random pack  xy:{ 0x300, 0x140 }
 |1BC632| dw $0BDA : db $04 ; Random pack  xy:{ 0x2D0, 0x160 }
@@ -13912,6 +13953,7 @@ OverworldData_HiddenItems_Screen_43:
 ;===================================================================================================
 
 ; East Dark Death Mountain
+; The pointer table entries are |1BC383| dw OverworldData_HiddenItems_Screen_45, |1BC385| dw OverworldData_HiddenItems_Screen_45, |1BC393| dw OverworldData_HiddenItems_Screen_45, and |1BC395| dw OverworldData_HiddenItems_Screen_45.
 OverworldData_HiddenItems_Screen_45:
 |1BC64F| dw $0868 : db $84 ; Staircase    xy:{ 0x340, 0x100 }
 |1BC652| dw $13D8 : db $05 ; Bomb         xy:{ 0x2C0, 0x260 }
@@ -13929,6 +13971,7 @@ OverworldData_HiddenItems_Screen_4A:
 ;===================================================================================================
 
 ; Lake of Ill Omen
+; The pointer table entry is |1BC397| dw OverworldData_HiddenItems_Screen_4F.
 OverworldData_HiddenItems_Screen_4F:
 |1BC65A| dw $06AE : db $05 ; Bomb         xy:{ 0x170, 0x0C0 }
 |1BC65D| dw $06B4 : db $05 ; Bomb         xy:{ 0x1A0, 0x0C0 }
@@ -13940,6 +13983,7 @@ OverworldData_HiddenItems_Screen_4F:
 ;===================================================================================================
 
 ; Skull Woods Alcove
+; The pointer table entry is |1BC399| dw OverworldData_HiddenItems_Screen_50.
 OverworldData_HiddenItems_Screen_50:
 |1BC66B| dw $040C : db $01 ; Green rupee  xy:{ 0x060, 0x080 }
 |1BC66E| dw $0792 : db $01 ; Green rupee  xy:{ 0x090, 0x0E0 }
@@ -13952,6 +13996,7 @@ OverworldData_HiddenItems_Screen_50:
 ;===================================================================================================
 
 ; North of Outcasts
+; The pointer table entry is |1BC39B| dw OverworldData_HiddenItems_Screen_51.
 OverworldData_HiddenItems_Screen_51:
 |1BC67F| dw $0716 : db $03 ; Bee          xy:{ 0x0B0, 0x0E0 }
 |1BC682| dw $092A : db $01 ; Green rupee  xy:{ 0x150, 0x120 }
@@ -13966,6 +14011,7 @@ OverworldData_HiddenItems_Screen_51:
 ;===================================================================================================
 
 ; Dark Northwest Pond
+; The pointer table entry is |1BC39D| dw OverworldData_HiddenItems_Screen_52.
 OverworldData_HiddenItems_Screen_52:
 |1BC699| dw $04B2 : db $06 ; Heart        xy:{ 0x190, 0x080 }
 |1BC69C| dw $0530 : db $06 ; Heart        xy:{ 0x180, 0x0A0 }
@@ -13979,6 +14025,7 @@ OverworldData_HiddenItems_Screen_52:
 ;===================================================================================================
 
 ; Dark Sanctuary
+; The pointer table entry is |1BC39F| dw OverworldData_HiddenItems_Screen_53.
 OverworldData_HiddenItems_Screen_53:
 |1BC6B0| dw $0584 : db $05 ; Bomb         xy:{ 0x020, 0x0A0 }
 |1BC6B3| dw $05B8 : db $04 ; Random pack  xy:{ 0x1C0, 0x0A0 }
@@ -14001,6 +14048,7 @@ OverworldData_HiddenItems_Screen_53:
 ;===================================================================================================
 
 ; Dark Graveyard
+; The pointer table entry is |1BC3A1| dw OverworldData_HiddenItems_Screen_54.
 OverworldData_HiddenItems_Screen_54:
 |1BC6E2| dw $0490 : db $04 ; Random pack  xy:{ 0x080, 0x080 }
 |1BC6E5| dw $0492 : db $04 ; Random pack  xy:{ 0x090, 0x080 }
@@ -14011,12 +14059,14 @@ OverworldData_HiddenItems_Screen_54:
 ;===================================================================================================
 
 ; Dark Hylia River Bend
+; The pointer table entry is |1BC3A3| dw OverworldData_HiddenItems_Screen_55.
 OverworldData_HiddenItems_Screen_55:
 |1BC6F0| dw $038A : db $05 ; Bomb         xy:{ 0x050, 0x060 }
 |1BC6F3| dw $0788 : db $04 ; Random pack  xy:{ 0x040, 0x0E0 }
 |1BC6F6| dw $FFFF
 
 ; Dark Northeast Shop
+; The pointer table entry is |1BC3A5| dw OverworldData_HiddenItems_Screen_56.
 OverworldData_HiddenItems_Screen_56:
 |1BC6F8| dw $079C : db $04 ; Random pack  xy:{ 0x0E0, 0x0E0 }
 |1BC6FB| dw $08A6 : db $01 ; Green rupee  xy:{ 0x130, 0x100 }
@@ -14030,6 +14080,7 @@ OverworldData_HiddenItems_Screen_56:
 ;===================================================================================================
 
 ; Dark Octorok Pit
+; The pointer table entry is |1BC3A7| dw OverworldData_HiddenItems_Screen_57.
 OverworldData_HiddenItems_Screen_57:
 |1BC70F| dw $0E1C : db $06 ; Heart        xy:{ 0x0E0, 0x1C0 }
 |1BC712| dw $0E20 : db $06 ; Heart        xy:{ 0x100, 0x1C0 }
@@ -14038,6 +14089,7 @@ OverworldData_HiddenItems_Screen_57:
 ;===================================================================================================
 
 ; Village of Outcasts
+; The pointer table entries are |1BC3A9| dw OverworldData_HiddenItems_Screen_58, |1BC3AB| dw OverworldData_HiddenItems_Screen_58, |1BC3B9| dw OverworldData_HiddenItems_Screen_58, and |1BC3BB| dw OverworldData_HiddenItems_Screen_58.
 OverworldData_HiddenItems_Screen_58:
 |1BC717| dw $049A : db $04 ; Random pack  xy:{ 0x0D0, 0x080 }
 |1BC71A| dw $0C96 : db $03 ; Bee          xy:{ 0x0B0, 0x180 }
@@ -14070,6 +14122,7 @@ OverworldData_HiddenItems_Screen_58:
 ;===================================================================================================
 
 ; Outcasts Orchard
+; The pointer table entry is |1BC3AD| dw OverworldData_HiddenItems_Screen_5A.
 OverworldData_HiddenItems_Screen_5A:
 |1BC767| dw $041A : db $06 ; Heart        xy:{ 0x0D0, 0x080 }
 |1BC76A| dw $08B4 : db $01 ; Green rupee  xy:{ 0x1A0, 0x100 }
@@ -14086,6 +14139,7 @@ OverworldData_HiddenItems_Screen_5A:
 ;===================================================================================================
 
 ; Pyramid of Power
+; The pointer table entries are |1BC3AF| dw OverworldData_HiddenItems_Screen_5B, |1BC3B1| dw OverworldData_HiddenItems_Screen_5B, |1BC3BF| dw OverworldData_HiddenItems_Screen_5B, and |1BC3C1| dw OverworldData_HiddenItems_Screen_5B.
 OverworldData_HiddenItems_Screen_5B:
 |1BC787| dw $0E2E : db $86 ; Bomb door    xy:{ 0x170, 0x1C0 }
 |1BC78A| dw $1C88 : db $04 ; Random pack  xy:{ 0x040, 0x380 }
@@ -14107,6 +14161,7 @@ OverworldData_HiddenItems_Screen_5E:
 ;===================================================================================================
 
 ; Stake Garden
+; The pointer table entry is |1BC3BD| dw OverworldData_HiddenItems_Screen_62.
 OverworldData_HiddenItems_Screen_62:
 |1BC79E| dw $0428 : db $04 ; Random pack  xy:{ 0x140, 0x080 }
 |1BC7A1| dw $0B92 : db $01 ; Green rupee  xy:{ 0x090, 0x160 }
@@ -14119,6 +14174,7 @@ OverworldData_HiddenItems_Screen_62:
 ;===================================================================================================
 
 ; Dark Boulder Field
+; The pointer table entry is |1BC3C3| dw OverworldData_HiddenItems_Screen_65.
 OverworldData_HiddenItems_Screen_65:
 |1BC7B2| dw $0908 : db $06 ; Heart        xy:{ 0x040, 0x120 }
 |1BC7B5| dw $FFFF
@@ -14126,6 +14182,7 @@ OverworldData_HiddenItems_Screen_65:
 ;===================================================================================================
 
 ; Digging Game
+; The pointer table entry is |1BC3C9| dw OverworldData_HiddenItems_Screen_68.
 OverworldData_HiddenItems_Screen_68:
 |1BC7B7| dw $0420 : db $01 ; Green rupee  xy:{ 0x100, 0x080 }
 |1BC7BA| dw $0428 : db $01 ; Green rupee  xy:{ 0x140, 0x080 }
@@ -14136,6 +14193,7 @@ OverworldData_HiddenItems_Screen_68:
 ;===================================================================================================
 
 ; South of Outcasts
+; The pointer table entry is |1BC3CB| dw OverworldData_HiddenItems_Screen_69.
 OverworldData_HiddenItems_Screen_69:
 |1BC7C5| dw $0408 : db $01 ; Green rupee  xy:{ 0x040, 0x080 }
 |1BC7C8| dw $040C : db $01 ; Green rupee  xy:{ 0x060, 0x080 }
@@ -14147,12 +14205,14 @@ OverworldData_HiddenItems_Screen_69:
 ;===================================================================================================
 
 ; Stumpy Grove
+; The pointer table entry is |1BC3CD| dw OverworldData_HiddenItems_Screen_6A.
 OverworldData_HiddenItems_Screen_6A:
 |1BC7D7| dw $FFFF
 
 ;===================================================================================================
 
 ; West of Bomb Shop
+; The pointer table entry is |1BC3CF| dw OverworldData_HiddenItems_Screen_6B.
 OverworldData_HiddenItems_Screen_6B:
 |1BC7D9| dw $0320 : db $04 ; Random pack  xy:{ 0x100, 0x060 }
 |1BC7DC| dw $0330 : db $84 ; Staircase    xy:{ 0x180, 0x060 }
@@ -14165,6 +14225,7 @@ OverworldData_HiddenItems_Screen_6B:
 ;===================================================================================================
 
 ; Bomb Shop
+; The pointer table entry is |1BC3D1| dw OverworldData_HiddenItems_Screen_6C.
 OverworldData_HiddenItems_Screen_6C:
 |1BC7ED| dw $0226 : db $01 ; Green rupee  xy:{ 0x130, 0x040 }
 |1BC7F0| dw $0890 : db $01 ; Green rupee  xy:{ 0x080, 0x100 }
@@ -14189,6 +14250,7 @@ OverworldData_HiddenItems_Screen_6E:
 ;===================================================================================================
 
 ; East Dark World Portalway
+; The pointer table entry is |1BC3D7| dw OverworldData_HiddenItems_Screen_6F.
 OverworldData_HiddenItems_Screen_6F:
 |1BC80D| dw $0B24 : db $05 ; Bomb         xy:{ 0x120, 0x160 }
 |1BC810| dw $0B8C : db $05 ; Bomb         xy:{ 0x060, 0x160 }
@@ -14199,6 +14261,7 @@ OverworldData_HiddenItems_Screen_6F:
 ;===================================================================================================
 
 ; Misery Mire
+; The pointer table entries are |1BC3D9| dw OverworldData_HiddenItems_Screen_70, |1BC3DB| dw OverworldData_HiddenItems_Screen_70, |1BC3E9| dw OverworldData_HiddenItems_Screen_70, and |1BC3EB| dw OverworldData_HiddenItems_Screen_70.
 OverworldData_HiddenItems_Screen_70:
 |1BC81B| dw $1406 : db $06 ; Heart        xy:{ 0x030, 0x280 }
 |1BC81E| dw $1486 : db $06 ; Heart        xy:{ 0x030, 0x280 }
@@ -14207,6 +14270,7 @@ OverworldData_HiddenItems_Screen_70:
 ;===================================================================================================
 
 ; Stumpy Grove Entrance
+; The pointer table entry is |1BC3DD| dw OverworldData_HiddenItems_Screen_72.
 OverworldData_HiddenItems_Screen_72:
 |1BC823| dw $051C : db $04 ; Random pack  xy:{ 0x0E0, 0x0A0 }
 |1BC826| dw $051E : db $04 ; Random pack  xy:{ 0x0F0, 0x0A0 }
@@ -14221,12 +14285,14 @@ OverworldData_HiddenItems_Screen_72:
 ;===================================================================================================
 
 ; Swamplands Portalway
+; The pointer table entry is |1BC3DF| dw OverworldData_HiddenItems_Screen_73.
 OverworldData_HiddenItems_Screen_73:
 |1BC83E| dw $FFFF
 
 ;===================================================================================================
 
 ; Swamplands Totems
+; The pointer table entry is |1BC3E1| dw OverworldData_HiddenItems_Screen_74.
 OverworldData_HiddenItems_Screen_74:
 |1BC840| dw $03B0 : db $86 ; Bomb door    xy:{ 0x180, 0x060 }
 |1BC843| dw $040C : db $01 ; Green rupee  xy:{ 0x060, 0x080 }
@@ -14240,6 +14306,7 @@ OverworldData_HiddenItems_Screen_74:
 ;===================================================================================================
 
 ; Dark Lake Hylia
+; The pointer table entries are |1BC3E3| dw OverworldData_HiddenItems_Screen_75, |1BC3E5| dw OverworldData_HiddenItems_Screen_75, |1BC3F3| dw OverworldData_HiddenItems_Screen_75, and |1BC3F5| dw OverworldData_HiddenItems_Screen_75.
 OverworldData_HiddenItems_Screen_75:
 |1BC857| dw $0298 : db $06 ; Heart        xy:{ 0x0C0, 0x040 }
 |1BC85A| dw $0C10 : db $04 ; Random pack  xy:{ 0x080, 0x180 }
@@ -14248,6 +14315,7 @@ OverworldData_HiddenItems_Screen_75:
 ;===================================================================================================
 
 ; Dark Lake Hylia River End
+; The pointer table entry is |1BC3E7| dw OverworldData_HiddenItems_Screen_77.
 OverworldData_HiddenItems_Screen_77:
 |1BC85F| dw $0288 : db $86 ; Bomb door    xy:{ 0x040, 0x040 }
 |1BC862| dw $03AA : db $06 ; Heart        xy:{ 0x150, 0x060 }
@@ -14258,6 +14326,7 @@ OverworldData_HiddenItems_Screen_77:
 ;===================================================================================================
 
 ; West of Swamplands
+; The pointer table entry is |1BC3ED| dw OverworldData_HiddenItems_Screen_7A.
 OverworldData_HiddenItems_Screen_7A:
 |1BC86D| dw $0526 : db $05 ; Bomb         xy:{ 0x130, 0x0A0 }
 |1BC870| dw $052A : db $05 ; Bomb         xy:{ 0x150, 0x0A0 }
@@ -14268,6 +14337,7 @@ OverworldData_HiddenItems_Screen_7A:
 ;===================================================================================================
 
 ; Swamplands Palace Entrance
+; The pointer table entry is |1BC3EF| dw OverworldData_HiddenItems_Screen_7B.
 OverworldData_HiddenItems_Screen_7B:
 |1BC87B| dw $0420 : db $06 ; Heart        xy:{ 0x100, 0x080 }
 |1BC87E| dw $061A : db $04 ; Random pack  xy:{ 0x0D0, 0x0C0 }
@@ -14277,6 +14347,7 @@ OverworldData_HiddenItems_Screen_7B:
 ;===================================================================================================
 
 ; Swamplands Ravine
+; The pointer table entry is |1BC3F1| dw OverworldData_HiddenItems_Screen_7C.
 OverworldData_HiddenItems_Screen_7C:
 |1BC886| dw $02A8 : db $05 ; Bomb         xy:{ 0x140, 0x040 }
 |1BC889| dw $0316 : db $06 ; Heart        xy:{ 0x0B0, 0x060 }
@@ -14287,6 +14358,7 @@ OverworldData_HiddenItems_Screen_7C:
 ;===================================================================================================
 
 ; Dark Lake Hylia Waterfall
+; The pointer table entry is |1BC3F7| dw OverworldData_HiddenItems_Screen_7F.
 OverworldData_HiddenItems_Screen_7F:
 |1BC894| dw $02AE : db $04 ; Random pack  xy:{ 0x170, 0x040 }
 |1BC897| dw $0C28 : db $04 ; Random pack  xy:{ 0x140, 0x180 }
