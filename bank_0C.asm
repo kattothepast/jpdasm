@@ -2,6 +2,7 @@ org $0C8000
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7D7| dl OverworldMap32_Screen62_High.
 OverworldMap32_Screen62_High:
 |0C8000| db $01 ; Raw block
 |0C8001| db $0B, $04
@@ -93,6 +94,7 @@ OverworldMap32_Screen62_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9B7| dl OverworldMap32_Screen62_Low.
 OverworldMap32_Screen62_Low:
 |0C80D1| db $02 ; Raw block
 |0C80D2| db $C0, $1E, $0B
@@ -181,6 +183,7 @@ OverworldMap32_Screen62_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7DA| dl OverworldMap32_Screen63_High.
 OverworldMap32_Screen63_High:
 |0C81C3| db $04 ; Raw block
 |0C81C4| db $05, $07, $17, $19, $17
@@ -279,6 +282,7 @@ OverworldMap32_Screen63_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9BA| dl OverworldMap32_Screen63_Low.
 OverworldMap32_Screen63_Low:
 |0C8263| db $0C ; Raw block
 |0C8264| db $E1, $6E, $5C, $79, $59, $75, $7A, $6F
@@ -365,6 +369,7 @@ OverworldMap32_Screen63_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7DD| dl OverworldMap32_Screen64_High.
 OverworldMap32_Screen64_High:
 |0C831F| db $2B ; Repeat byte
 |0C8320| db $19
@@ -460,6 +465,7 @@ OverworldMap32_Screen64_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9BD| dl OverworldMap32_Screen64_Low.
 OverworldMap32_Screen64_Low:
 |0C83E4| db $00 ; Raw block
 |0C83E5| db $80
@@ -554,6 +560,7 @@ OverworldMap32_Screen64_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F720| dl OverworldMap32_Screen25_High and |02F7E0| dl OverworldMap32_Screen25_High.
 OverworldMap32_Screen25_High:
 |0C84BB| db $03 ; Raw block
 |0C84BC| db $07, $01, $0F, $02
@@ -686,6 +693,7 @@ OverworldMap32_Screen25_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F900| dl OverworldMap32_Screen25_Low and |02F9C0| dl OverworldMap32_Screen25_Low.
 OverworldMap32_Screen25_Low:
 |0C8596| db $13 ; Raw block
 |0C8597| db $4C, $93, $19, $4F, $56, $B2, $56, $B3
@@ -778,6 +786,7 @@ OverworldMap32_Screen25_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7E3| dl OverworldMap32_Screen66_High.
 OverworldMap32_Screen66_High:
 |0C8687| db $27 ; Repeat byte
 |0C8688| db $18
@@ -889,6 +898,7 @@ OverworldMap32_Screen66_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9C3| dl OverworldMap32_Screen66_Low.
 OverworldMap32_Screen66_Low:
 |0C872F| db $01 ; Raw block
 |0C8730| db $39, $96
@@ -990,6 +1000,7 @@ OverworldMap32_Screen66_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7E6| dl OverworldMap32_Screen67_High.
 OverworldMap32_Screen67_High:
 |0C8808| db $15 ; Raw block
 |0C8809| db $05, $18, $1A, $18, $18, $05, $18, $18
@@ -1125,6 +1136,7 @@ OverworldMap32_Screen67_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9C6| dl OverworldMap32_Screen67_Low.
 OverworldMap32_Screen67_Low:
 |0C88D6| db $E0, $2B ; EXT Raw block
 |0C88D8| db $FB, $F8, $5D, $A0, $A1, $FB, $E3, $A1
@@ -1224,6 +1236,7 @@ OverworldMap32_Screen67_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7E9| dl OverworldMap32_Screen68_High.
 OverworldMap32_Screen68_High:
 |0C89C5| db $0A ; Raw block
 |0C89C6| db $0D, $0D, $0A, $01, $0D, $08, $08, $04
@@ -1321,6 +1334,7 @@ OverworldMap32_Screen68_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9C9| dl OverworldMap32_Screen68_Low.
 OverworldMap32_Screen68_Low:
 |0C8A9D| db $0A ; Raw block
 |0C8A9E| db $4F, $50, $39, $E3, $51, $D2, $D3, $42
@@ -1408,6 +1422,7 @@ OverworldMap32_Screen68_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7EC| dl OverworldMap32_Screen69_High.
 OverworldMap32_Screen69_High:
 |0C8B93| db $06 ; Raw block
 |0C8B94| db $04, $08, $08, $04, $08, $08, $04
@@ -1507,6 +1522,7 @@ OverworldMap32_Screen69_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9CC| dl OverworldMap32_Screen69_Low.
 OverworldMap32_Screen69_Low:
 |0C8C6B| db $E0, $2F ; EXT Raw block
 |0C8C6D| db $42, $D2, $D3, $42, $D2, $D3, $42, $D2
@@ -1583,6 +1599,7 @@ OverworldMap32_Screen69_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F72F| dl OverworldMap32_Screen2A_High and |02F7EF| dl OverworldMap32_Screen2A_High.
 OverworldMap32_Screen2A_High:
 |0C8D64| db $05 ; Raw block
 |0C8D65| db $04, $08, $08, $04, $08, $08
@@ -1691,6 +1708,7 @@ OverworldMap32_Screen2A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F90F| dl OverworldMap32_Screen2A_Low and |02F9CF| dl OverworldMap32_Screen2A_Low.
 OverworldMap32_Screen2A_Low:
 |0C8E33| db $05 ; Raw block
 |0C8E34| db $42, $D2, $D3, $42, $D2, $D3
@@ -1767,6 +1785,7 @@ OverworldMap32_Screen2A_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F732| dl OverworldMap32_Screen2B_High and |02F7F2| dl OverworldMap32_Screen2B_High.
 OverworldMap32_Screen2B_High:
 |0C8F22| db $23 ; Repeat byte
 |0C8F23| db $08
@@ -1886,6 +1905,7 @@ OverworldMap32_Screen2B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F912| dl OverworldMap32_Screen2B_Low and |02F9D2| dl OverworldMap32_Screen2B_Low.
 OverworldMap32_Screen2B_Low:
 |0C9002| db $09 ; Raw block
 |0C9003| db $D2, $D3, $A4, $9D, $66, $4D, $43, $44
@@ -1984,6 +2004,7 @@ OverworldMap32_Screen2B_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F735| dl OverworldMap32_Screen2C_High and |02F7F5| dl OverworldMap32_Screen2C_High.
 OverworldMap32_Screen2C_High:
 |0C90FC| db $01 ; Raw block
 |0C90FD| db $08, $04
@@ -2093,6 +2114,7 @@ OverworldMap32_Screen2C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F915| dl OverworldMap32_Screen2C_Low and |02F9D5| dl OverworldMap32_Screen2C_Low.
 OverworldMap32_Screen2C_Low:
 |0C91E7| db $E0, $20 ; EXT Raw block
 |0C91E9| db $44, $4A, $99, $44, $9A, $1C, $2D, $8A
@@ -2177,6 +2199,7 @@ OverworldMap32_Screen2C_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F7F8| dl OverworldMap32_Screen6D_High.
 OverworldMap32_Screen6D_High:
 |0C92DF| db $04 ; Raw block
 |0C92E0| db $07, $01, $00, $00, $1B
@@ -2282,6 +2305,7 @@ OverworldMap32_Screen6D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9D8| dl OverworldMap32_Screen6D_Low.
 OverworldMap32_Screen6D_Low:
 |0C93C9| db $E0, $21 ; EXT Raw block
 |0C93CB| db $4C, $93, $1C, $1D, $66, $67, $85, $68
@@ -2354,6 +2378,7 @@ OverworldMap32_Screen6D_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F73B| dl OverworldMap32_Screen2E_High and |02F7FB| dl OverworldMap32_Screen2E_High.
 OverworldMap32_Screen2E_High:
 |0C94C5| db $06 ; Raw block
 |0C94C6| db $02, $1B, $16, $02, $06, $04, $05
@@ -2480,6 +2505,7 @@ OverworldMap32_Screen2E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F91B| dl OverworldMap32_Screen2E_Low and |02F9DB| dl OverworldMap32_Screen2E_Low.
 OverworldMap32_Screen2E_Low:
 |0C95B6| db $06 ; Raw block
 |0C95B7| db $7A, $9B, $AE, $DD, $66, $8D, $61
@@ -2573,6 +2599,7 @@ OverworldMap32_Screen2E_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F73E| dl OverworldMap32_Screen2F_High and |02F7FE| dl OverworldMap32_Screen2F_High.
 OverworldMap32_Screen2F_High:
 |0C96B3| db $22 ; Repeat byte
 |0C96B4| db $03
@@ -2675,6 +2702,7 @@ OverworldMap32_Screen2F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F91E| dl OverworldMap32_Screen2F_Low and |02F9DE| dl OverworldMap32_Screen2F_Low.
 OverworldMap32_Screen2F_Low:
 |0C97A7| db $22 ; Repeat byte
 |0C97A8| db $6C
@@ -2744,6 +2772,7 @@ OverworldMap32_Screen2F_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F801| dl OverworldMap32_Screen70_High.
 OverworldMap32_Screen70_High:
 |0C98A5| db $02 ; Raw block
 |0C98A6| db $1C, $03, $04
@@ -2851,6 +2880,7 @@ OverworldMap32_Screen70_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9E1| dl OverworldMap32_Screen70_Low.
 OverworldMap32_Screen70_Low:
 |0C9963| db $02 ; Raw block
 |0C9964| db $16, $6A, $92
@@ -2951,6 +2981,7 @@ OverworldMap32_Screen70_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F804| dl OverworldMap32_Screen71_High.
 OverworldMap32_Screen71_High:
 |0C9A3D| db $26 ; Repeat byte
 |0C9A3E| db $01
@@ -3076,6 +3107,7 @@ OverworldMap32_Screen71_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9E4| dl OverworldMap32_Screen71_Low.
 OverworldMap32_Screen71_Low:
 |0C9AE9| db $26 ; Repeat byte
 |0C9AEA| db $0A
@@ -3166,6 +3198,7 @@ OverworldMap32_Screen71_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F807| dl OverworldMap32_Screen72_High.
 OverworldMap32_Screen72_High:
 |0C9BB7| db $03 ; Raw block
 |0C9BB8| db $00, $01, $07, $01
@@ -3262,6 +3295,7 @@ OverworldMap32_Screen72_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9E7| dl OverworldMap32_Screen72_Low.
 OverworldMap32_Screen72_Low:
 |0C9CA7| db $E0, $28 ; EXT Raw block
 |0C9CA9| db $83, $1C, $41, $4D, $43, $44, $9A, $DE
@@ -3324,6 +3358,7 @@ OverworldMap32_Screen72_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F74A| dl OverworldMap32_Screen33_High and |02F80A| dl OverworldMap32_Screen33_High.
 OverworldMap32_Screen33_High:
 |0C9DA3| db $0B ; Raw block
 |0C9DA4| db $08, $08, $04, $08, $07, $06, $10, $01
@@ -3415,6 +3450,7 @@ OverworldMap32_Screen33_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F92A| dl OverworldMap32_Screen33_Low and |02F9EA| dl OverworldMap32_Screen33_Low.
 OverworldMap32_Screen33_Low:
 |0C9E75| db $0C ; Raw block
 |0C9E76| db $99, $44, $4A, $BB, $59, $8E, $6E, $06
@@ -3494,6 +3530,7 @@ OverworldMap32_Screen33_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F74D| dl OverworldMap32_Screen34_High and |02F80D| dl OverworldMap32_Screen34_High.
 OverworldMap32_Screen34_High:
 |0C9F64| db $0A ; Raw block
 |0C9F65| db $0B, $19, $0C, $0C, $19, $03, $02, $06
@@ -3593,6 +3630,7 @@ OverworldMap32_Screen34_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F92D| dl OverworldMap32_Screen34_Low and |02F9ED| dl OverworldMap32_Screen34_Low.
 OverworldMap32_Screen34_Low:
 |0CA038| db $0A ; Raw block
 |0CA039| db $56, $B2, $ED, $ED, $B2, $63, $E8, $66
@@ -3689,6 +3727,7 @@ OverworldMap32_Screen34_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F810| dl OverworldMap32_Screen75_High.
 OverworldMap32_Screen75_High:
 |0CA121| db $03 ; Raw block
 |0CA122| db $0D, $0B, $03, $01
@@ -3788,6 +3827,7 @@ OverworldMap32_Screen75_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9F0| dl OverworldMap32_Screen75_Low.
 OverworldMap32_Screen75_Low:
 |0CA215| db $05 ; Raw block
 |0CA216| db $4B, $56, $63, $E3, $1D, $1C
@@ -3847,6 +3887,7 @@ OverworldMap32_Screen75_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F813| dl OverworldMap32_Screen76_High.
 OverworldMap32_Screen76_High:
 |0CA318| db $12 ; Raw block
 |0CA319| db $03, $06, $0F, $03, $03, $01, $0B, $02
@@ -3933,6 +3974,7 @@ OverworldMap32_Screen76_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9F3| dl OverworldMap32_Screen76_Low.
 OverworldMap32_Screen76_Low:
 |0CA3CB| db $18 ; Raw block
 |0CA3CC| db $21, $A2, $4C, $20, $20, $0C, $4B, $DC
@@ -4015,6 +4057,7 @@ OverworldMap32_Screen76_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F756| dl OverworldMap32_Screen37_High and |02F816| dl OverworldMap32_Screen37_High.
 OverworldMap32_Screen37_High:
 |0CA4A9| db $01 ; Raw block
 |0CA4AA| db $01, $01
@@ -4114,6 +4157,7 @@ OverworldMap32_Screen37_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F936| dl OverworldMap32_Screen37_Low and |02F9F6| dl OverworldMap32_Screen37_Low.
 OverworldMap32_Screen37_Low:
 |0CA5A0| db $01 ; Raw block
 |0CA5A1| db $ED, $ED
@@ -4177,6 +4221,7 @@ OverworldMap32_Screen37_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F819| dl OverworldMap32_Screen78_High.
 OverworldMap32_Screen78_High:
 |0CA69F| db $07 ; Raw block
 |0CA6A0| db $0D, $03, $10, $03, $1C, $05, $1C, $0F
@@ -4268,6 +4313,7 @@ OverworldMap32_Screen78_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9F9| dl OverworldMap32_Screen78_Low.
 OverworldMap32_Screen78_Low:
 |0CA784| db $07 ; Raw block
 |0CA785| db $4C, $63, $C3, $63, $28, $A4, $2F, $86
@@ -4334,6 +4380,7 @@ OverworldMap32_Screen78_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F81C| dl OverworldMap32_Screen79_High.
 OverworldMap32_Screen79_High:
 |0CA883| db $08 ; Raw block
 |0CA884| db $1C, $05, $05, $1E, $1E, $1C, $05, $1E
@@ -4461,6 +4508,7 @@ OverworldMap32_Screen79_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9FC| dl OverworldMap32_Screen79_Low.
 OverworldMap32_Screen79_Low:
 |0CA95E| db $0A ; Raw block
 |0CA95F| db $32, $A4, $A4, $34, $16, $2B, $A4, $35
@@ -4536,6 +4584,7 @@ OverworldMap32_Screen79_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F81F| dl OverworldMap32_Screen7A_High.
 OverworldMap32_Screen7A_High:
 |0CAA5A| db $02 ; Raw block
 |0CAA5B| db $01, $01, $03
@@ -4632,6 +4681,7 @@ OverworldMap32_Screen7A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02F9FF| dl OverworldMap32_Screen7A_Low.
 OverworldMap32_Screen7A_Low:
 |0CAB50| db $02 ; Raw block
 |0CAB51| db $06, $06, $6A
@@ -4685,6 +4735,7 @@ OverworldMap32_Screen7A_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F762| dl OverworldMap32_Screen3B_High and |02F822| dl OverworldMap32_Screen3B_High.
 OverworldMap32_Screen3B_High:
 |0CAC4B| db $06 ; Raw block
 |0CAC4C| db $06, $01, $1E, $03, $01, $06, $07
@@ -4762,6 +4813,7 @@ OverworldMap32_Screen3B_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F942| dl OverworldMap32_Screen3B_Low and |02FA02| dl OverworldMap32_Screen3B_Low.
 OverworldMap32_Screen3B_Low:
 |0CAD36| db $06 ; Raw block
 |0CAD37| db $A2, $06, $88, $63, $E3, $90, $65
@@ -4832,6 +4884,7 @@ OverworldMap32_Screen3B_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F765| dl OverworldMap32_Screen3C_High and |02F825| dl OverworldMap32_Screen3C_High.
 OverworldMap32_Screen3C_High:
 |0CAE25| db $01 ; Raw block
 |0CAE26| db $1D, $1D
@@ -4921,6 +4974,7 @@ OverworldMap32_Screen3C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F945| dl OverworldMap32_Screen3C_Low and |02FA05| dl OverworldMap32_Screen3C_Low.
 OverworldMap32_Screen3C_Low:
 |0CAF12| db $01 ; Raw block
 |0CAF13| db $4D, $4E
@@ -4989,6 +5043,7 @@ OverworldMap32_Screen3C_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F828| dl OverworldMap32_Screen7D_High.
 OverworldMap32_Screen7D_High:
 |0CB004| db $E0, $40 ; EXT Raw block
 |0CB006| db $0F, $0F, $0B, $00, $06, $03, $10, $1E
@@ -5077,6 +5132,7 @@ OverworldMap32_Screen7D_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA08| dl OverworldMap32_Screen7D_Low.
 OverworldMap32_Screen7D_Low:
 |0CB0FC| db $E0, $4F ; EXT Raw block
 |0CB0FE| db $73, $2F, $46, $B2, $66, $B6, $A4, $FE
@@ -5133,6 +5189,7 @@ OverworldMap32_Screen7D_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F82B| dl OverworldMap32_Screen7E_High.
 OverworldMap32_Screen7E_High:
 |0CB1FB| db $05 ; Raw block
 |0CB1FC| db $1F, $1D, $1F, $1F, $1D, $1F
@@ -5242,6 +5299,7 @@ OverworldMap32_Screen7E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA0B| dl OverworldMap32_Screen7E_Low.
 OverworldMap32_Screen7E_Low:
 |0CB2D7| db $13 ; Raw block
 |0CB2D8| db $1F, $B7, $20, $21, $84, $22, $23, $84
@@ -5335,6 +5393,7 @@ OverworldMap32_Screen7E_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F76E| dl OverworldMap32_Screen3F_High and |02F82E| dl OverworldMap32_Screen3F_High.
 OverworldMap32_Screen3F_High:
 |0CB3C3| db $E0, $41 ; EXT Raw block
 |0CB3C5| db $01, $03, $05, $1F, $15, $1F, $0A, $05
@@ -5430,6 +5489,7 @@ OverworldMap32_Screen3F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02F94E| dl OverworldMap32_Screen3F_Low and |02FA0E| dl OverworldMap32_Screen3F_Low.
 OverworldMap32_Screen3F_Low:
 |0CB4B7| db $E0, $41 ; EXT Raw block
 |0CB4B9| db $06, $63, $8A, $76, $62, $77, $04, $FB
@@ -5492,6 +5552,7 @@ OverworldMap32_Screen3F_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F88B| dl OverworldMap32_Screen9E_High.
 OverworldMap32_Screen9E_High:
 |0CB5B8| db $E4, $FF ; EXT Repeat byte
 |0CB5BA| db $1F
@@ -5499,6 +5560,7 @@ OverworldMap32_Screen9E_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA6B| dl OverworldMap32_Screen9E_Low.
 OverworldMap32_Screen9E_Low:
 |0CB5BC| db $22 ; Repeat byte
 |0CB5BD| db $B4
@@ -5638,6 +5700,7 @@ OverworldMap32_Screen9E_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F876| dl OverworldMap32_Screen97_High and |02F888| dl OverworldMap32_Screen97_High.
 OverworldMap32_Screen97_High:
 |0CB66B| db $E4, $FF ; EXT Repeat byte
 |0CB66D| db $1F
@@ -5645,6 +5708,7 @@ OverworldMap32_Screen97_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02FA56| dl OverworldMap32_Screen97_Low and |02FA68| dl OverworldMap32_Screen97_Low.
 OverworldMap32_Screen97_Low:
 |0CB66F| db $67 ; Increment fill
 |0CB670| db $9B
@@ -5690,6 +5754,7 @@ OverworldMap32_Screen97_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F88E| dl OverworldMap32_Screen9F_High.
 OverworldMap32_Screen9F_High:
 |0CB6AE| db $E4, $B7 ; EXT Repeat byte
 |0CB6B0| db $1F
@@ -5735,6 +5800,7 @@ OverworldMap32_Screen9F_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA6E| dl OverworldMap32_Screen9F_Low.
 OverworldMap32_Screen9F_Low:
 |0CB6E0| db $66 ; Increment fill
 |0CB6E1| db $BD
@@ -5796,6 +5862,7 @@ OverworldMap32_Screen9F_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F831| dl OverworldMap32_Screen80_High and |02F86D| dl OverworldMap32_Screen80_High.
 OverworldMap32_Screen80_High:
 |0CB7D9| db $27 ; Repeat byte
 |0CB7DA| db $20
@@ -5863,6 +5930,7 @@ OverworldMap32_Screen80_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02FA11| dl OverworldMap32_Screen80_Low and |02FA4D| dl OverworldMap32_Screen80_Low.
 OverworldMap32_Screen80_Low:
 |0CB849| db $01 ; Raw block
 |0CB84A| db $12, $13
@@ -5979,6 +6047,7 @@ OverworldMap32_Screen80_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F834| dl OverworldMap32_Screen81_High.
 OverworldMap32_Screen81_High:
 |0CB919| db $E4, $2B ; EXT Repeat byte
 |0CB91B| db $20
@@ -6072,6 +6141,7 @@ OverworldMap32_Screen81_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA14| dl OverworldMap32_Screen81_Low.
 OverworldMap32_Screen81_Low:
 |0CB9AA| db $62 ; Increment fill
 |0CB9AB| db $12
@@ -6169,6 +6239,7 @@ OverworldMap32_Screen81_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F837| dl OverworldMap32_Screen82_High.
 OverworldMap32_Screen82_High:
 |0CBA86| db $29 ; Repeat byte
 |0CBA87| db $20
@@ -6297,6 +6368,7 @@ OverworldMap32_Screen82_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA17| dl OverworldMap32_Screen82_Low.
 OverworldMap32_Screen82_Low:
 |0CBB4A| db $62 ; Increment fill
 |0CBB4B| db $90
@@ -6375,6 +6447,7 @@ OverworldMap32_Screen82_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F84C| dl OverworldMap32_Screen89_High.
 OverworldMap32_Screen89_High:
 |0CBC3F| db $01 ; Raw block
 |0CBC40| db $21, $20
@@ -6501,6 +6574,7 @@ OverworldMap32_Screen89_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA2C| dl OverworldMap32_Screen89_Low.
 OverworldMap32_Screen89_Low:
 |0CBD08| db $01 ; Raw block
 |0CBD09| db $57, $D4
@@ -6598,6 +6672,7 @@ OverworldMap32_Screen89_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F84F| dl OverworldMap32_Screen8A_High.
 OverworldMap32_Screen8A_High:
 |0CBDF5| db $2B ; Repeat byte
 |0CBDF6| db $21
@@ -6693,6 +6768,7 @@ OverworldMap32_Screen8A_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA2F| dl OverworldMap32_Screen8A_Low.
 OverworldMap32_Screen8A_Low:
 |0CBEA5| db $00 ; Raw block
 |0CBEA6| db $C8
@@ -6783,6 +6859,7 @@ OverworldMap32_Screen8A_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F873| dl OverworldMap32_Screen96_High.
 OverworldMap32_Screen96_High:
 |0CBF76| db $E4, $5F ; EXT Repeat byte
 |0CBF78| db $22
@@ -6792,6 +6869,7 @@ OverworldMap32_Screen96_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA53| dl OverworldMap32_Screen96_Low.
 OverworldMap32_Screen96_Low:
 |0CBF7D| db $27 ; Repeat byte
 |0CBF7E| db $1E
@@ -6819,6 +6897,7 @@ OverworldMap32_Screen96_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F870| dl OverworldMap32_Screen95_High.
 OverworldMap32_Screen95_High:
 |0CBF99| db $E4, $20 ; EXT Repeat byte
 |0CBF9B| db $22
@@ -6890,6 +6969,7 @@ OverworldMap32_Screen95_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA50| dl OverworldMap32_Screen95_Low.
 OverworldMap32_Screen95_Low:
 |0CBFE3| db $67 ; Increment fill
 |0CBFE4| db $30
@@ -6945,6 +7025,7 @@ OverworldMap32_Screen95_Low:
 
 ;===================================================================================================
 
+; The pointer table entry is |02F885| dl OverworldMap32_Screen9C_High.
 OverworldMap32_Screen9C_High:
 |0CC04B| db $E4, $FF ; EXT Repeat byte
 |0CC04D| db $22
@@ -6952,6 +7033,7 @@ OverworldMap32_Screen9C_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02FA65| dl OverworldMap32_Screen9C_Low.
 OverworldMap32_Screen9C_Low:
 |0CC04F| db $E4, $FF ; EXT Repeat byte
 |0CC051| db $4F
@@ -6959,6 +7041,7 @@ OverworldMap32_Screen9C_Low:
 
 ;===================================================================================================
 
+; The pointer table entries are |02F849| dl OverworldMap32_Screen88_High and |02F86A| dl OverworldMap32_Screen88_High.
 OverworldMap32_Screen88_High:
 |0CC053| db $E4, $FF ; EXT Repeat byte
 |0CC055| db $22
@@ -6966,6 +7049,7 @@ OverworldMap32_Screen88_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |02FA29| dl OverworldMap32_Screen88_Low and |02FA4A| dl OverworldMap32_Screen88_Low.
 OverworldMap32_Screen88_Low:
 |0CC057| db $00 ; Raw block
 |0CC058| db $50
