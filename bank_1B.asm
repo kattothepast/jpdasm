@@ -16248,6 +16248,7 @@ PaletteData:
 
 .Link
 .link_00
+; The source line is |1BEC06| db (Palettes_GreenMail-PaletteData.Link)/2.
 #Palettes_GreenMail:
 ; #RRGGBB :          F8F8F8, F0D840, B86820, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  E860B0, 389068, 40D870, 509010, 78B820, E09050, 885828, C080F0
@@ -16255,6 +16256,7 @@ PaletteData:
 |1BD316| dw  $599D,  $3647,  $3B68,  $0A4A,  $12EF,  $2A5C,  $1571,  $7A18
 
 .link_01
+; The source line is |1BEC07| db (Palettes_BlueMail-PaletteData.Link)/2.
 #Palettes_BlueMail:
 ; #RRGGBB :          F8F8F8, F0D840, B86820, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  E860B0, 0060D0, 88A0E8, C0A848, F8D880, E09050, C86020, C080F0
@@ -16262,6 +16264,7 @@ PaletteData:
 |1BD334| dw  $599D,  $6980,  $7691,  $26B8,  $437F,  $2A5C,  $1199,  $7A18
 
 .link_02
+; The source line is |1BEC08| db (Palettes_RedMail-PaletteData.Link)/2.
 #Palettes_RedMail:
 ; #RRGGBB :          F8F8F8, F0D840, B86820, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  E860B0, B81020, F05888, 9878D8, C8A8F8, E09050, 388840, C080F0
@@ -16269,6 +16272,7 @@ PaletteData:
 |1BD352| dw  $599D,  $1057,  $457E,  $6DF3,  $7EB9,  $2A5C,  $2227,  $7A18
 
 .link_03
+; The source line is |1BEC09| db (Palettes_Bunny-PaletteData.Link)/2.
 #Palettes_Bunny:
 ; #RRGGBB :          F8F8F8, F0D840, D07020, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  B86078, 389068, 40D870, 509010, 78B820, F098A8, 901830, C080F0
@@ -16276,6 +16280,7 @@ PaletteData:
 |1BD370| dw  $3D97,  $3647,  $3B68,  $0A4A,  $12EF,  $567E,  $1872,  $7A18
 
 .link_04
+; The source line is |1BEC0A| db (Palettes_Zap-PaletteData.Link)/2.
 #Palettes_Zap:
 ; #RRGGBB :          000000, D0B818, 8870F8, 000000, D0C0F8, 000000, D0C0F8
 ; #RRGGBB :  7058E0, 8870F8, 382880, 8870F8, 382880, 483890, 7830A0, F8F8F8

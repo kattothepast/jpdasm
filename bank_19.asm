@@ -123,6 +123,7 @@ site INSTRUMENT_DATA
 NoteStacc:
 |19FBB2:3D96| db $32, $65, $7F, $98, $B2, $CB, $E5, $FC
 
+; The source line is |19FF81:0BB3| mov.w A, NoteAttack+Y.
 NoteAttack:
 |19FBBA:3D9E| db $19, $32, $4C, $65, $72, $7F, $8C, $98
 |19FBC2:3DA6| db $A5, $B2, $BF, $CB, $D8, $E5, $F2, $FC
