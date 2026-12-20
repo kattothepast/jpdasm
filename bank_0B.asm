@@ -17090,6 +17090,7 @@ Overworld_SetFixedColAndScroll:
 
 ;===================================================================================================
 
+; The source line is |1EAF06| JSL DragToLastEntrance.
 DragToLastEntrance:
 |0BFFA8| JSL SaveDungeonKeys
 |0BFFAC| JSL FullyUpdateRoomFlags
@@ -17136,6 +17137,7 @@ ResetSomeThingsAfterDeath:
 
 ;===================================================================================================
 
+; The source line is |029C53| JSL ResetAncillaAndLink.
 ResetAncillaAndLink:
 |0BFFEE| JSL TerminateSelectInteractives
 

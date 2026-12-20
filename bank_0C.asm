@@ -7295,12 +7295,14 @@ Intro_Clear1kbBlocksOfWRAM:
 
 ;===================================================================================================
 
+; The source line is |0CC185| BCS Intro_InitializeMemory_darken.
 Intro_InitializeMemory_darken:
 |0CC204| DEC.b $13
 |0CC206| BNE .still_darkening
 
 ;===================================================================================================
 
+; The source line is |0CF03E| JSL Intro_InitializeDefaultGFX.
 #Intro_InitializeDefaultGFX:
 |0CC208| JSL EnableForceBlank
 |0CC20C| JSL EraseTilemaps_normal
@@ -7437,6 +7439,8 @@ Intro_TrianglesBeforeAttract:
 
 ;===================================================================================================
 
+; The source line is |0CC110| JMP.w FadeMusicAndResetSRAMMirror.
+; The source line is |0CF679| JMP.w FadeMusicAndResetSRAMMirror.
 FadeMusicAndResetSRAMMirror:
 |0CC2B6| LDA.b #$FF
 |0CC2B8| STA.w $0128
@@ -7589,6 +7593,8 @@ TriforceInitializePolyhedralModule:
 
 ;===================================================================================================
 
+; The source line is |0CC339| JSR LoadTriforceSpritePalette.
+; The source line is |0CCC2D| JSR LoadTriforceSpritePalette.
 LoadTriforceSpritePalette:
 |0CC38B| REP #$20
 
@@ -7641,6 +7647,9 @@ Intro_HandleAllTriforceAnimations:
 
 ;===================================================================================================
 
+; The source line is |0CC3DB| JSR Scene_AnimateEverySprite.
+; The source line is |0CC9A6| JSR Scene_AnimateEverySprite.
+; The source line is |0CCA9A| JSR Scene_AnimateEverySprite.
 Scene_AnimateEverySprite:
 |0CC3E0| LDA.b #$00
 |0CC3E2| STA.w $1E08
@@ -7660,12 +7669,23 @@ Scene_AnimateEverySprite:
 
 ;===================================================================================================
 
+; The source line is |0CC38D| LDA.l Palettes_Triforce+0.
+; The source line is |0CC395| LDA.l Palettes_Triforce+2.
+; The source line is |0CC39D| LDA.l Palettes_Triforce+4.
+; The source line is |0CC3A5| LDA.l Palettes_Triforce+6.
+; The source line is |0CC3AD| LDA.l Palettes_Triforce+8.
+; The source line is |0CC3B5| LDA.l Palettes_Triforce+10.
+; The source line is |0CC3BD| LDA.l Palettes_Triforce+12.
+; The source line is |0CC3C5| LDA.l Palettes_Triforce+14.
+; The source line is |0CCA7B| LDA.l Palettes_Triforce+14.
+; The source line is |0CCA83| LDA.l Palettes_Triforce+15.
 Palettes_Triforce:
 ; #RRGGBB :  000000, 685000, 806800, 987800, B09000, C89800, E8B800, F8D000
 |0CC3F3| dw  $0000,  $014D,  $01B0,  $01F3,  $0256,  $0279,  $02FD,  $035F
 
 ;===================================================================================================
 
+; The source line is |0CC3D8| JSR Intro_AnimateTriforce.
 Intro_AnimateTriforce:
 |0CC403| LDA.b #$01
 |0CC405| STA.w $012A
@@ -7683,6 +7703,7 @@ Intro_AnimateTriforce:
 
 ;===================================================================================================
 
+; The source line is |0CC40D| JSR Intro_AnimateTriforceDanceMoves.
 Intro_AnimateTriforceDanceMoves:
 |0CC416| LDA.w $1E00
 |0CC419| JSL JumpTableLocal
@@ -7880,6 +7901,7 @@ Intro_TriforceDoNothing:
 
 ;===================================================================================================
 
+; The source line is |0CC3EC| JSR Scene_AnimateSingleSprite.
 Scene_AnimateSingleSprite:
 |0CC502| LDA.w $1E10,X
 |0CC505| BEQ .exit
@@ -7996,6 +8018,8 @@ AnimateSceneSprite_Triangle:
 
 ;===================================================================================================
 
+; The source line is |0CC567| LDA.w IntroTriangleSpeedX,X.
+; The source line is |0CC5AB| LDA.w IntroTriangleSpeedX,X.
 IntroTriangleSpeedX:
 |0CC598| db   1
 |0CC599| db   0
@@ -8113,6 +8137,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CC57F| JSR AnimateSceneSprite_DrawTriangle.
+; The source line is |0CCB02| JSR AnimateSceneSprite_DrawTriangle.
+; The source line is |0CCC30| JSR AnimateSceneSprite_DrawTriangle.
 AnimateSceneSprite_DrawTriangle:
 |0CC6DD| LDA.b #$10
 |0CC6DF| STA.b $06
@@ -8185,6 +8212,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CC711| JSR AnimateSceneSprite_DrawTitleCard.
 AnimateSceneSprite_DrawTitleCard:
 |0CC745| LDA.b #$06
 |0CC747| STA.b $06
@@ -8246,6 +8274,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CC76B| JSR AnimateSceneSprite_DrawCopyright.
 AnimateSceneSprite_DrawCopyright:
 |0CC7BF| LDA.b #$0A
 |0CC7C1| STA.b $06
@@ -8347,6 +8376,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CC7FC| JSR AnimateSceneSprite_DrawSparkle.
 AnimateSceneSprite_DrawSparkle:
 |0CC845| LDA.b #$01
 |0CC847| STA.b $06
@@ -8373,6 +8403,10 @@ AnimateSceneSprite_DrawSparkle:
 
 ;===================================================================================================
 
+; The source line is |0CC6F9| JSR AnimateSceneSprite_AddObjectsToOAMBuffer.
+; The source line is |0CC753| JSR AnimateSceneSprite_AddObjectsToOAMBuffer.
+; The source line is |0CC7CD| JSR AnimateSceneSprite_AddObjectsToOAMBuffer.
+; The source line is |0CC85D| JSR AnimateSceneSprite_AddObjectsToOAMBuffer.
 AnimateSceneSprite_AddObjectsToOAMBuffer:
 |0CC861| LDA.w $1E30,X
 |0CC864| STA.b $00
@@ -8482,6 +8516,9 @@ AnimateSceneSprite_AddObjectsToOAMBuffer:
 
 ;===================================================================================================
 
+; The source line is |0CC582| JSR AnimateSceneSprite_MoveTriangle.
+; The source line is |0CCB08| JSR AnimateSceneSprite_MoveTriangle.
+; The source line is |0CCC33| JSR AnimateSceneSprite_MoveTriangle.
 AnimateSceneSprite_MoveTriangle:
 |0CC8E0| LDA.w $1E58,X
 |0CC8E3| BEQ .no_x_speed
@@ -8563,6 +8600,7 @@ AnimateSceneSprite_MoveTriangle:
 
 ;===================================================================================================
 
+; The source line is |0CCB05| JSR AnimateSceneSprite_TerminateTriangle.
 AnimateSceneSprite_TerminateTriangle:
 |0CC93B| LDA.w $1E02
 |0CC93E| BEQ .exit
@@ -8575,6 +8613,7 @@ AnimateSceneSprite_TerminateTriangle:
 
 ;===================================================================================================
 
+; The source line is |029FF7| JSL TriforceRoom_PrepGFXSlotForPoly.
 TriforceRoom_PrepGFXSlotForPoly:
 |0CC943| LDA.b #$08
 |0CC945| STA.w $0AA4
@@ -8605,6 +8644,7 @@ TriforceRoom_PrepGFXSlotForPoly:
 
 ;===================================================================================================
 
+; The source line is |0EE659| JSL Credits_InitializePolyhedral.
 Credits_InitializePolyhedral:
 |0CC970| LDA.b #$08
 |0CC972| STA.w $0AA4
@@ -8637,6 +8677,11 @@ Credits_InitializePolyhedral:
 
 ;===================================================================================================
 
+; The source line is |02A018| JSL AdvancePolyhedral.
+; The source line is |02A02E| JSL AdvancePolyhedral.
+; The source line is |02A048| JSL AdvancePolyhedral.
+; The source line is |02A05B| JSL AdvancePolyhedral.
+; The source line is |02A06A| JSL AdvancePolyhedral.
 AdvancePolyhedral:
 |0CC9A0| PHB
 |0CC9A1| PHK
@@ -8822,11 +8867,15 @@ IntroPolyhedral_LockIntoPlace:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CC9D6| dw EXIT_0CCA90.
+; The source line is |0CCA79| BNE EXIT_0CCA90.
 #EXIT_0CCA90:
 |0CCA90| RTS
 
 ;===================================================================================================
 
+; The source line is |0EE76D| JSL Credits_AnimateTheTriangles.
+; The source line is |0EED6B| JSL Credits_AnimateTheTriangles.
 Credits_AnimateTheTriangles:
 |0CCA91| PHB
 |0CCA92| PHK
@@ -8843,6 +8892,7 @@ Credits_AnimateTheTriangles:
 
 ;===================================================================================================
 
+; The source line is |0CCA97| JSR CreditsTriangle_HandleRotation.
 CreditsTriangle_HandleRotation:
 |0CCA9F| LDA.b #$01
 |0CCAA1| STA.w $012A
@@ -8860,6 +8910,7 @@ CreditsTriangle_HandleRotation:
 
 ;===================================================================================================
 
+; The source line is |0CCAA9| JSR CreditsTriangle_ApplyRotation.
 CreditsTriangle_ApplyRotation:
 |0CCAB2| LDA.w $1F05
 |0CCAB5| CLC
@@ -9096,6 +9147,7 @@ AnimateTriforceRoomTriangle_Stopped:
 
 ;===================================================================================================
 
+; The source line is |0CCB61| JSR AnimateTriforceRoomTriangle_HandleContracting.
 AnimateTriforceRoomTriangle_HandleContracting:
 |0CCB9F| LDA.w .target_x,X
 |0CCBA2| CMP.w $1E30,X
@@ -9273,6 +9325,7 @@ UNREACHABLE_0CCC5F:
 
 ;===================================================================================================
 
+; The source line is |0CCE20| LDA.w FileSelect_FairyY,X.
 FileSelect_FairyY:
 |0CCC67| db $4A ; File 1
 |0CCC68| db $6A ; File 2
@@ -9523,6 +9576,7 @@ FileSelect_TriggerStripesAndAdvance:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCC83| dl FileSelect_TriggerNameStripesAndAdvance.
 #FileSelect_TriggerNameStripesAndAdvance:
 |0CCDBA| JSR FileSelect_SetUpNamesStripes
 
@@ -9547,6 +9601,7 @@ FileSelect_Main:
 
 ;===================================================================================================
 
+; The source line is |0CCDBA| JSR FileSelect_SetUpNamesStripes.
 FileSelect_SetUpNamesStripes:
 |0CCDD0| PHB
 |0CCDD1| PHK
@@ -9573,6 +9628,7 @@ FileSelect_SetUpNamesStripes:
 
 ;===================================================================================================
 
+; The source line is |0CCDC9| JSL FileSelect_HandleInput.
 FileSelect_HandleInput:
 |0CCDE5| LDA.b $C8
 |0CCDE7| CMP.b #$03
@@ -9758,6 +9814,8 @@ FileSelect_HandleInput:
 
 ;===================================================================================================
 
+; The source line is |09F5FC| JSL CopySaveToWRAM.
+; The source line is |0CCE8B| BRL CopySaveToWRAM.
 CopySaveToWRAM:
 |0CCEB2| LDX.b #$0F
 
@@ -9873,6 +9931,7 @@ CopyFile_FindFileIndices:
 
 ;===================================================================================================
 
+; The source line is |0CD373| JMP.w KILLFile_FindFileIndices.
 KILLFile_FindFileIndices:
 |0CCF64| STA.b $14
 
@@ -9922,6 +9981,14 @@ CopyFile_ChooseSelection:
 
 ;===================================================================================================
 
+; The source line is |0CCDCD| JMP.w FileSelect_TriggerTheStripes.
+; The source line is |0CCF86| BNE FileSelect_TriggerTheStripes.
+; The source line is |0CCF8C| BNE FileSelect_TriggerTheStripes.
+; The source line is |0CCFA7| BNE FileSelect_TriggerTheStripes.
+; The source line is |0CCFAC| BRA FileSelect_TriggerTheStripes.
+; The source line is |0CCFB4| JMP.w FileSelect_TriggerTheStripes.
+; The source line is |0CD385| JMP.w FileSelect_TriggerTheStripes.
+; The source line is |0CD38E| JMP.w FileSelect_TriggerTheStripes.
 FileSelect_TriggerTheStripes:
 |0CCF91| LDA.b #$01
 |0CCF93| STA.b $14
@@ -9976,6 +10043,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CCF8E| JSR FilePicker_DeleteHeaderStripe.
+; The source line is |0CCFA9| JSR FilePicker_DeleteHeaderStripe.
 FilePicker_DeleteHeaderStripe:
 |0CCFBB| REP #$30
 
@@ -10008,6 +10077,7 @@ FilePicker_DeleteHeaderStripe:
 
 ;===================================================================================================
 
+; The source line is |0CD089| LDA.w CopyFile_FairyHeight,X.
 CopyFile_FairyHeight:
 |0CCFDB| db $47 ; File 1
 |0CCFDC| db $67 ; File 2
@@ -10016,6 +10086,7 @@ CopyFile_FairyHeight:
 
 ;===================================================================================================
 
+; The source line is |0CD0F3| LDA.w CopyFile_CopyToMenuStripe-1,X.
 CopyFile_CopyToMenuStripe:
 |0CCFDF| dw $2561, $1040 ; VRAM $C24A | 18 bytes | Fixed horizontal
 |0CCFE3| dw $0188
@@ -10054,12 +10125,14 @@ CopyFile_CopyToMenuStripe:
 
 ;===================================================================================================
 
+; The source line is |0CD102| LDA.w CopyFile_TargetStripeOffsetAdjuster,X.
 CopyFile_TargetStripeOffsetAdjuster:
 |0CD026| db $00 ; File 1
 |0CD027| db $0C ; File 2
 
 ;===================================================================================================
 
+; The source line is |0CD053| LDA.w CopyFile_NameStripeBufferOffset,Y.
 CopyFile_NameStripeBufferOffset:
 |0CD028| dw $002C ; File 1
 |0CD02A| dw $0058 ; File 2
@@ -10067,6 +10140,7 @@ CopyFile_NameStripeBufferOffset:
 
 ;===================================================================================================
 
+; The source line is |0CCF7F| JSR CopyFile_SelectionAndBlinker.
 CopyFile_SelectionAndBlinker:
 |0CD02E| REP #$10
 
@@ -10272,6 +10346,12 @@ CopyFile_SelectionAndBlinker:
 
 ;===================================================================================================
 
+; The source line is |0CD0EA| BEQ ReturnToFileSelect.
+; The source line is |0CD25B| JSR ReturnToFileSelect.
+; The source line is |0CD2C8| JSR ReturnToFileSelect.
+; The source line is |0CD469| JSR ReturnToFileSelect.
+; The source line is |0CD506| JSR ReturnToFileSelect.
+; The source line is |0CDBDE| JSR ReturnToFileSelect.
 #ReturnToFileSelect:
 |0CD11D| LDA.b #$01
 |0CD11F| STA.b $10
@@ -10289,6 +10369,7 @@ CopyFile_SelectionAndBlinker:
 
 ;===================================================================================================
 
+; The source line is |0CD23F| LDA.w CopyFile_ConfirmationStripes,X.
 CopyFile_ConfirmationStripes:
 |0CD12A| dw $3461, $1040 ; VRAM $C268 | 18 bytes | Fixed horizontal
 |0CD12E| dw $0188
@@ -10308,6 +10389,7 @@ CopyFile_ConfirmationStripes:
 
 ;===================================================================================================
 
+; The source line is |0CD1F2| LDA.w CopyFile_TargetFairyX,X.
 CopyFile_TargetFairyX:
 |0CD163| db $8C ; 1
 |0CD164| db $8C ; 2
@@ -10332,6 +10414,7 @@ CopyFile_TargetNumerals:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CCF9A| JSR CopyFile_TargetSelectionAndBlink.
 CopyFile_TargetSelectionAndBlink:
 |0CD173| LDA.b #$04
 |0CD175| LDX.b #$01
@@ -10545,6 +10628,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CCFB1| JSR CopyFile_HandleConfirmation.
 CopyFile_HandleConfirmation:
 |0CD263| LDX.b $C8
 
@@ -10638,6 +10722,7 @@ CopyFile_HandleConfirmation:
 
 ;===================================================================================================
 
+; The source line is |0CD2BC| JSR CopyFile_CopyData.
 CopyFile_CopyData:
 |0CD2CE| SEP #$20
 
@@ -10689,6 +10774,7 @@ CopyFile_CopyData:
 
 ;===================================================================================================
 
+; The source line is |0CD3C6| LDA.w KILLFile_FairyY,X.
 KILLFile_FairyY:
 |0CD308| db $4A ; File 1
 |0CD309| db $6A ; File 2
@@ -10697,6 +10783,7 @@ KILLFile_FairyY:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CD437| LDA.w KILL_OK_stripes,X.
 KILL_OK_stripes:
 ; Deletes file names
 |0CD30C| dw $2861, $2C40 ; VRAM $C250 | 46 bytes | Fixed horizontal
@@ -10724,6 +10811,7 @@ KILL_OK_stripes:
 
 ;===================================================================================================
 
+; The source line is |0CD448| LDA.w KILL_OK_FileNameStripesAdjustment,X.
 KILL_OK_FileNameStripesAdjustment:
 |0CD35D| db $00 ; File 1
 |0CD35E| db $0C ; File 2
@@ -10781,6 +10869,7 @@ KILLFile_HandleConfirmation:
 
 ;===================================================================================================
 
+; The source line is |0CD382| JSR KILLFile_ChooseTarget.
 KILLFile_ChooseTarget:
 |0CD391| REP #$10
 
@@ -10988,6 +11077,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CD38B| JSR KILLFile_VerifyDeletion.
 KILLFile_VerifyDeletion:
 |0CD46F| LDA.b $B0
 |0CD471| ASL A
@@ -11124,6 +11214,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CCE0C| JSR FileSelect_CopyNameToStripes.
+; The source line is |0CD3B2| JSR FileSelect_CopyNameToStripes.
 FileSelect_CopyNameToStripes:
 |0CD518| PHX
 
@@ -11258,6 +11350,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CD474| JSR FileSelect_DrawLink.
+; The source line is |0CD519| JSR FileSelect_DrawLink.
 FileSelect_DrawLink:
 |0CD594| REP #$30
 
@@ -11459,6 +11553,12 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CCE25| JSR FileSelect_DrawFairy.
+; The source line is |0CD08E| JSR FileSelect_DrawFairy.
+; The source line is |0CD1FC| JSR FileSelect_DrawFairy.
+; The source line is |0CD26E| JSR FileSelect_DrawFairy.
+; The source line is |0CD3CB| JSR FileSelect_DrawFairy.
+; The source line is |0CD487| JSR FileSelect_DrawFairy.
 FileSelect_DrawFairy:
 |0CD687| LDA.b $00
 |0CD689| STA.w $0800
@@ -11490,6 +11590,7 @@ FileSelect_DrawFairy:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CD6CB| BEQ EXIT_0CD6AC.
 #EXIT_0CD6AC:
 |0CD6AC| RTS
 
@@ -11528,6 +11629,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CD477| JSR FileSelect_DrawDeaths.
+; The source line is |0CD51C| JSR FileSelect_DrawDeaths.
 FileSelect_DrawDeaths:
 |0CD6C0| REP #$30
 
@@ -11769,6 +11872,8 @@ NameFile_MakeScreenVisible:
 
 ;===================================================================================================
 
+; The source line is |0CDACD| LDA.l NameFile_CharacterLayout,X.
+; The source line is |0CDC67| LDA.l NameFile_CharacterLayout,X.
 NameFile_CharacterLayout:
 |0CD7DF| db $00, $01, $02, $03, $04, $CC, $CC   ; あ い う え お ␣ ␣
 |0CD7E6| db $15, $16, $17, $1D, $1E, $CC        ; が ぎ ぐ げ ご ␣
@@ -11832,6 +11937,7 @@ NameFile_CharacterLayout:
 
 ;===================================================================================================
 
+; The source line is |0CD9E2| CMP.l NameFile_CursorPositionX,X.
 NameFile_CursorPositionX:
 |0CD91F| dw $019C, $01AC, $01BC, $01CC
 |0CD927| dw $01DC, $01EC, $01FC, $000C
@@ -11859,6 +11965,7 @@ NameFile_CursorIndexWrapX:
 
 ;===================================================================================================
 
+; The source line is |0CDA29| CMP.l NameFile_CursorPositionY,X.
 NameFile_CursorPositionY:
 |0CD96B| db $3E, $4E, $5E, $6E
 |0CD96F| db $7E, $8E, $9E, $AE
@@ -11884,11 +11991,13 @@ NameFile_YtoXIndexOffset:
 
 ;===================================================================================================
 
+; The source line is |0CDA79| LDA.l NameFile_HeartXPosition,X.
 NameFile_HeartXPosition:
 |0CD98F| db $A8, $B8, $C8, $D8
 
 ;===================================================================================================
 
+; The source line is |0CDA0B| ADC.l NameFile_CursorMovement,X.
 NameFile_CursorMovement:
 |0CD993| dw  -1,   1
 |0CD997| dw  -1,   1
@@ -12205,6 +12314,7 @@ NameFile_DoTheNaming:
 
 ;===================================================================================================
 
+; The source line is |0CDB2C| BNE InitializeSaveFile.
 InitializeSaveFile:
 |0CDB3E| SEP #$30
 
@@ -12334,6 +12444,8 @@ InitializeSaveFile:
 
 ;===================================================================================================
 
+; The source line is |0CD9F8| JSR NameFile_CheckForScrollInputX.
+; The source line is |0CDA19| JSR NameFile_CheckForScrollInputX.
 NameFile_CheckForScrollInputX:
 |0CDBEE| SEP #$30
 
@@ -12374,6 +12486,8 @@ NameFile_CheckForScrollInputX:
 
 ;===================================================================================================
 
+; The source line is |0CDA32| JSR NameFile_CheckForScrollInputY.
+; The source line is |0CDA45| JSR NameFile_CheckForScrollInputY.
 NameFile_CheckForScrollInputY:
 |0CDC21| LDA.b $F0
 |0CDC23| AND.b #$0C
@@ -12464,6 +12578,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CDB15| JSR NameFile_DrawSelectedCharacter.
 NameFile_DrawSelectedCharacter:
 |0CDC8A| PHB
 |0CDC8B| PHK
@@ -12509,6 +12624,7 @@ NameFile_DrawSelectedCharacter:
 
 ;===================================================================================================
 
+; The load table entries are |00938F| db ^IntroLogoTilemap, |009386| db >IntroLogoTilemap, and |00937D| db IntroLogoTilemap.
 IntroLogoTilemap:
 |0CDCC7| dw $0010, $7E47 ; VRAM $2000 | 1920 bytes | Fixed horizontal
 |0CDCCB| dw $0976
@@ -12552,6 +12668,7 @@ IntroLogoTilemap:
 
 ;===================================================================================================
 
+; The load table entries are |009392| db ^FileSelectTilemap, |009389| db >FileSelectTilemap, and |009380| db FileSelectTilemap.
 FileSelectTilemap:
 |0CDDE8| dw $6260, $3700 ; VRAM $C0C4 | 56 bytes | Horizontal
 |0CDDEC| dw $1D8A, $0188, $1D69, $0188, $1D65, $0188, $1D4A, $0188
@@ -12585,6 +12702,7 @@ FileSelectTilemap:
 
 ;===================================================================================================
 
+; The source line is |0CCDD8| LDA.w FileSelectNamesTilemap-1,X.
 FileSelectNamesTilemap:
 |0CDED1| dw $2861, $2D00 ; VRAM $C250 | 46 bytes | Horizontal
 |0CDED5| dw $1D41, $0188, $0188, $0188, $0188, $0188, $0188, $0188
@@ -12620,6 +12738,7 @@ FileSelectNamesTilemap:
 
 ;===================================================================================================
 
+; The load table entries are |009394| db ^FileSelectKILLFileTilemap, |00938B| db >FileSelectKILLFileTilemap, and |009382| db FileSelectKILLFileTilemap.
 FileSelectKILLFileTilemap:
 |0CDFFE| dw $6760, $2100 ; VRAM $C0CE | 34 bytes | Horizontal
 |0CE002| dw $1D8A, $0188, $1D64, $0188, $1D62, $0188, $1D65, $0188
@@ -12655,6 +12774,7 @@ FileSelectKILLFileTilemap:
 
 ;===================================================================================================
 
+; The source line is |0CD396| LDA.w KILLFile_BlankNameStripes-1,X.
 KILLFile_BlankNameStripes:
 ; File 1
 |0CE0F7| dw $2861, $2D00 ; VRAM $C250 | 46 bytes | Horizontal
@@ -12693,6 +12813,7 @@ KILLFile_BlankNameStripes:
 
 ;===================================================================================================
 
+; The load table entries are |009393| db ^FileSelectCopyFileTilemap, |00938A| db >FileSelectCopyFileTilemap, and |009381| db FileSelectCopyFileTilemap.
 FileSelectCopyFileTilemap:
 |0CE224| dw $6860, $1D00 ; VRAM $C0D0 | 30 bytes | Horizontal
 |0CE228| dw $1D8A, $0188, $1CAC, $0188, $1D23, $0188, $1D89, $0188
@@ -12735,6 +12856,7 @@ FileSelectCopyFileTilemap:
 
 ;===================================================================================================
 
+; The source line is |0CD036| LDA.w CopyFile_HeaderStripe,X.
 CopyFile_HeaderStripe:
 |0CE2D7| dw $C560, $0D00 ; VRAM $C18A | 14 bytes | Horizontal
 |0CE2DB| dw $0C67, $0188, $0C6B, $0188, $0C0E, $0188, $0D86
@@ -12782,6 +12904,7 @@ CopyFile_HeaderStripe:
 
 ;===================================================================================================
 
+; The source line is |0CD189| LDA.w CopyFile_TargetHeaderStripes,X.
 CopyFile_TargetHeaderStripes:
 |0CE398| dw $D460, $0D00 ; VRAM $C1A8 | 14 bytes | Horizontal
 |0CE39C| dw $0C67, $0188, $0C0C, $0188, $0C41, $0188, $0D86
@@ -12809,6 +12932,7 @@ CopyFile_TargetHeaderStripes:
 
 ;===================================================================================================
 
+; The load table entries are |009391| db ^NamePlayerTilemap, |009388| db >NamePlayerTilemap, and |00937F| db NamePlayerTilemap.
 NamePlayerTilemap:
 |0CE415| dw $0010, $7E41 ; VRAM $2000 | 384 bytes | Fixed horizontal
 |0CE419| dw $0890
@@ -13138,6 +13262,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CC17C| JSR Intro_DisplayLogo.
 Intro_DisplayLogo:
 |0CECF6| PHB
 |0CECF7| PHK
@@ -13352,6 +13477,8 @@ Attract_Initialize:
 
 ;===================================================================================================
 
+; The source line is |0CF1D3| JSR Attract_FadeInStep.
+; The source line is |0CF383| JSR Attract_FadeInStep.
 Attract_FadeInStep:
 |0CEE04| LDA.b $13
 |0CEE06| CMP.b #$0F
@@ -13416,6 +13543,7 @@ Attract_FadeOutSequence:
 
 ;===================================================================================================
 
+; The source line is |0CEE1C| BEQ Attract_FadedSequenceAdvance.
 Attract_FadedSequenceAdvance:
 |0CEE40| INC.b $22
 
@@ -13596,6 +13724,8 @@ AttractScene_ThroneRoom:
 
 ;===================================================================================================
 
+; The source line is |0CEFAF| JMP.w AttractScene_AdvanceFromDungeon.
+; The source line is |0CF032| JMP.w AttractScene_AdvanceFromDungeon.
 AttractScene_AdvanceFromDungeon:
 |0CEF1D| INC.b $22
 
@@ -13804,6 +13934,7 @@ AttractScene_EndOfStory:
 
 ;===================================================================================================
 
+; The source line is |09F611| JSL InitializeTriforceIntro.
 InitializeTriforceIntro:
 |0CF03B| INC.w $0710
 
@@ -14290,6 +14421,8 @@ AttractDramatize_Prison:
 
 ;===================================================================================================
 
+; The source line is |0CF1E3| JMP.w AttractDramatize_Agahnim.
+; The source line is |0CF24F| BNE AttractDramatize_Agahnim.
 AttractDramatize_Agahnim:
 |0CF26C| LDA.b $60
 |0CF26E| ASL A
@@ -14303,6 +14436,8 @@ AttractDramatize_Agahnim:
 
 ;===================================================================================================
 
+; The source line is |0CF2F9| JMP.w Dramaghanim_AdvanceStory.
+; The source line is |0CF376| JMP.w Dramaghanim_AdvanceStory.
 Dramaghanim_AdvanceStory:
 |0CF277| INC.b $23
 
@@ -14804,12 +14939,16 @@ Dramagahnim_RaiseTheRoof:
 
 ;===================================================================================================
 
+; The source line is |0CF4F8| LDA.l DramagahnimSpellCharPointer,X.
+; The source line is |0CF591| LDA.w DramagahnimSpellCharPointer,X.
 DramagahnimSpellCharPointer:
 |0CF4D1| dw DramagahnimSpellOAM.char_step0
 |0CF4D3| dw DramagahnimSpellOAM.char_step1
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CF4FE| LDA.l DramagahnimSpellPropPointer,X.
+; The source line is |0CF59A| LDA.w DramagahnimSpellPropPointer,X.
 DramagahnimSpellPropPointer:
 |0CF4D5| dw DramagahnimSpellOAM.prop_step0
 |0CF4D7| dw DramagahnimSpellOAM.prop_step1
@@ -15229,6 +15368,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CF093| JSR Attract_BuildNextImageTilemap.
+; The source line is |0CF69D| LDX.b #^Attract_BuildNextImageTilemap.
 Attract_BuildNextImageTilemap:
 |0CF68D| REP #$20
 
@@ -15264,6 +15405,9 @@ Attract_BuildNextImageTilemap:
 
 ;===================================================================================================
 
+; The source line is |0CF13A| JSR Attract_DoTextInDungeonScene.
+; The source line is |0CF2D2| JSR Attract_DoTextInDungeonScene.
+; The source line is |0CF631| JSR Attract_DoTextInDungeonScene.
 Attract_DoTextInDungeonScene:
 |0CF6B5| LDA.b $E8
 |0CF6B7| STA.b $20
@@ -15287,6 +15431,8 @@ Attract_DoTextInDungeonScene:
 
 ;===================================================================================================
 
+; The source line is |0CEEA0| JSR Attract_ControlMapZoom.
+; The source line is |0CF0EB| JSR Attract_ControlMapZoom.
 Attract_ControlMapZoom:
 |0CF6CE| REP #$10
 
@@ -15331,6 +15477,7 @@ Attract_ControlMapZoom:
 
 ;===================================================================================================
 
+; The source line is |0CF74D| LDA.w #AttractBG1Tiles.
 AttractBG1Tiles:
 |0CF709| dw $01A0, $09A6, $89A5, $01A0
 |0CF711| dw $09A5, $01A0, $01A0, $89A6
@@ -15339,11 +15486,14 @@ AttractBG1Tiles:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CF786| LDA.w #AttractBG2Tiles.
+; The source line is |0CF7AE| ADC.w #AttractBG2Tiles.
 AttractBG2Tiles:
 |0CF729| dw $09A1, $09A2, $09A3, $09A4
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CEDAD| JSR Attract_BuildBackgrounds.
 Attract_BuildBackgrounds:
 |0CF731| LDA.b #$09
 |0CF733| STA.b $94
@@ -15469,6 +15619,8 @@ Attract_BuildBackgrounds:
 
 ;===================================================================================================
 
+; The source line is |0CF77E| JSR Attract_TriggerBGDMA.
+; The source line is |0CF7BD| JSR Attract_TriggerBGDMA.
 Attract_TriggerBGDMA:
 |0CF7C4| SEP #$10
 
@@ -15732,6 +15884,15 @@ AttractTelebubbleOAM:
 
 ;===================================================================================================
 
+; The source line is |0CF1AA| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF2B4| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF34C| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF424| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF466| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF49A| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF519| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF5B3| JSR Attract_DrawPreloadedSprite.
+; The source line is |0CF62B| JSR Attract_DrawPreloadedSprite.
 Attract_DrawPreloadedSprite:
 |0CF900| PHB
 |0CF901| PHK
@@ -15793,6 +15954,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CF1DA| JSR Attract_DrawZelda.
 Attract_DrawZelda:
 |0CF933| LDX.b $2A
 
@@ -15858,6 +16020,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CF205| JSR Attract_DrawKidnappedMaiden.
 Attract_DrawKidnappedMaiden:
 |0CF97B| PHB
 |0CF97C| PHK
@@ -15926,6 +16089,8 @@ Attract_DrawKidnappedMaiden:
 
 ;===================================================================================================
 
+; The source line is |0CF9F0| LDA.l Attract_WindowingHDMA.settings,X.
+; The source line is |0CF9FF| LDA.w #Attract_WindowingHDMA.table_b.
 Attract_WindowingHDMA:
 
 .table_a
@@ -15950,6 +16115,7 @@ Attract_WindowingHDMA:
 
 ;===================================================================================================
 
+; The source line is |0CEDCD| JSR Attract_SetUpWindowingHDMA.
 Attract_SetUpWindowingHDMA:
 |0CF9EE| LDX.b #$04
 
@@ -16142,6 +16308,12 @@ NULL_0CFD67:
 
 ;===================================================================================================
 
+; The source line is |01B625| LDA.l UnderworldPaletteSets+0,X.
+; The source line is |01B62C| LDA.l UnderworldPaletteSets+1,X.
+; The source line is |01B633| LDA.l UnderworldPaletteSets+2,X.
+; The source line is |01B63A| LDA.l UnderworldPaletteSets+3,X.
+; The source line is |02863E| LDA.l UnderworldPaletteSets+2,X.
+; The source line is |028645| LDA.l UnderworldPaletteSets+3,X.
 UnderworldPaletteSets:
 |0CFDD0| db $00, $00, $03, $01 ; 0x00
 |0CFDD4| db $02, $00, $03, $01 ; 0x01
@@ -16187,6 +16359,9 @@ UnderworldPaletteSets:
 
 ;===================================================================================================
 
+; The source line is |0CFF1E| LDA.l OverworldPaletteSet+0,X.
+; The source line is |0CFF27| LDA.l OverworldPaletteSet+1,X.
+; The source line is |0CFF30| LDA.l OverworldPaletteSet+2,X.
 OverworldPaletteSet:
 |0CFE74| db $00, $FF, $07, $FF ; 0x00
 |0CFE78| db $00, $01, $07, $FF ; 0x01
@@ -16222,6 +16397,8 @@ OverworldPaletteSet:
 
 ;===================================================================================================
 
+; The source line is |0CFF3D| LDA.l OverworldSpritesPaletteSet+0,X.
+; The source line is |0CFF46| LDA.l OverworldSpritesPaletteSet+1,X.
 OverworldSpritesPaletteSet:
 |0CFEF0| db $FF, $FF
 |0CFEF2| db $03, $0A
@@ -16246,6 +16423,17 @@ OverworldSpritesPaletteSet:
 
 ;===================================================================================================
 
+; The source line is |0283A3| JSL OverworldPalettesLoader.
+; The source line is |028568| JSL OverworldPalettesLoader.
+; The source line is |0285E1| JSL OverworldPalettesLoader.
+; The source line is |029F76| JSL OverworldPalettesLoader.
+; The source line is |02A9FF| JSL OverworldPalettesLoader.
+; The source line is |02B01B| JSL OverworldPalettesLoader.
+; The source line is |02B2DF| JSL OverworldPalettesLoader.
+; The source line is |02B416| JSL OverworldPalettesLoader.
+; The source line is |02E6AE| JSL OverworldPalettesLoader.
+; The source line is |02E813| JSL OverworldPalettesLoader.
+; The source line is |02EA50| JSL OverworldPalettesLoader.
 OverworldPalettesLoader:
 |0CFF18| ASL A
 |0CFF19| ASL A
@@ -16298,6 +16486,9 @@ OverworldPalettesLoader:
 
 ;===================================================================================================
 
+; The source line is |02C2CA| JSL SetBGandFixedColorBlack.
+; The source line is |02C35F| JSL SetBGandFixedColorBlack.
+; The source line is |02C397| JSL SetBGandFixedColorBlack.
 SetBGandFixedColorBlack:
 |0CFF64| REP #$20
 
@@ -16305,12 +16496,14 @@ SetBGandFixedColorBlack:
 
 ;===================================================================================================
 
+; The source line is |0CFFC1| BRA SetBGColorMainBuffer.
 SetBGColorMainBuffer:
 |0CFF69| STA.l $7EC500 ; bg color
 |0CFF6D| STA.l $7EC540
 
 ;===================================================================================================
 
+; The source line is |0CFFF3| JMP.w SetBGColorCacheOnly.
 SetBGColorCacheOnly:
 |0CFF71| STA.l $7EC300
 |0CFF75| STA.l $7EC340
@@ -16319,6 +16512,7 @@ SetBGColorCacheOnly:
 
 ;===================================================================================================
 
+; The source line is |0CC2C8| JSL FixedColorBlack.
 FixedColorBlack:
 |0CFF7B| LDA.b #$20 ; Fixed color RGB: #000000
 |0CFF7D| STA.b $9C
@@ -16341,6 +16535,10 @@ UNREACHABLE_0CFF88:
 
 ;===================================================================================================
 
+; The source line is |0283A7| JSL SetOverworldBackgroundColor.
+; The source line is |02858E| JSL SetOverworldBackgroundColor.
+; The source line is |02B41A| JSL SetOverworldBackgroundColor.
+; The source line is |02EA54| JSL SetOverworldBackgroundColor.
 SetOverworldBackgroundColor:
 |0CFF91| REP #$30
 
@@ -16381,6 +16579,9 @@ SetOverworldBackgroundColor:
 
 ;===================================================================================================
 
+; The source line is |02B2E3| JSL SetOverworldBackgroundColorCacheOnly.
+; The source line is |02E71B| JSL SetOverworldBackgroundColorCacheOnly.
+; The source line is |02E817| JSL SetOverworldBackgroundColorCacheOnly.
 SetOverworldBackgroundColorCacheOnly:
 |0CFFC3| REP #$30
 
