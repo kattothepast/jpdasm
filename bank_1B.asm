@@ -13766,7 +13766,7 @@ OverworldData_HiddenItems_Screen_2C:
 ; Eastern Bridge
 ; Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_2D:
-; The pointer table entry is |1BC355| dw OverworldData_HiddenItems_Screen_2E ; 0x2E - Lake Hylia River Bend
+; The pointer table entries are |1BC353| dw OverworldData_HiddenItems_Screen_2D ; 0x2D - Eastern Bridge and |1BC355| dw OverworldData_HiddenItems_Screen_2E ; 0x2E - Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_2E:
 |1BC58C| dw $FFFF
 
@@ -13922,7 +13922,7 @@ OverworldData_HiddenItems_Screen_45:
 ; Turtle Rock
 ; Bumper Ledge
 OverworldData_HiddenItems_Screen_47:
-; The pointer table entry is |1BC38D| dw OverworldData_HiddenItems_Screen_4A ; 0x4A - Bumper Ledge
+; The pointer table entries are |1BC387| dw OverworldData_HiddenItems_Screen_47 ; 0x47 - Turtle Rock and |1BC38D| dw OverworldData_HiddenItems_Screen_4A ; 0x4A - Bumper Ledge
 OverworldData_HiddenItems_Screen_4A:
 |1BC658| dw $FFFF
 
@@ -14100,7 +14100,7 @@ OverworldData_HiddenItems_Screen_5B:
 ; Dark Hylia River Broken Bridge
 ; Garden Maze
 OverworldData_HiddenItems_Screen_5D:
-; The pointer table entries are |1BC3B5| dw OverworldData_HiddenItems_Screen_5E ; 0x5E - Garden Maze, |1BC3B7| dw OverworldData_HiddenItems_Screen_5E ; 0x5F - Garden Maze, |1BC3C5| dw OverworldData_HiddenItems_Screen_5E ; 0x66 - Garden Maze, and |1BC3C7| dw OverworldData_HiddenItems_Screen_5E ; 0x67 - Garden Maze.
+; The pointer table entries are |1BC3B3| dw OverworldData_HiddenItems_Screen_5D ; 0x5D - Dark Hylia River Broken Bridge, |1BC3B5| dw OverworldData_HiddenItems_Screen_5E ; 0x5E - Garden Maze, |1BC3B7| dw OverworldData_HiddenItems_Screen_5E ; 0x5F - Garden Maze, |1BC3C5| dw OverworldData_HiddenItems_Screen_5E ; 0x66 - Garden Maze, and |1BC3C7| dw OverworldData_HiddenItems_Screen_5E ; 0x67 - Garden Maze.
 OverworldData_HiddenItems_Screen_5E:
 |1BC79C| dw $FFFF
 
@@ -14182,7 +14182,7 @@ OverworldData_HiddenItems_Screen_6C:
 ; Hammer Bridge
 ; Dark Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_6D:
-; The pointer table entry is |1BC3D5| dw OverworldData_HiddenItems_Screen_6E ; 0x6E - Dark Lake Hylia River Bend
+; The pointer table entries are |1BC3D3| dw OverworldData_HiddenItems_Screen_6D ; 0x6D - Hammer Bridge and |1BC3D5| dw OverworldData_HiddenItems_Screen_6E ; 0x6E - Dark Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_6E:
 |1BC80B| dw $FFFF
 
