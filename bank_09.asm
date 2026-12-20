@@ -11991,6 +11991,7 @@ SpawnFlyingTile:
 
 ;===================================================================================================
 
+; Shared entry for Pirogusu spawners $10-$13. Stores overlord ID minus $10 in $0FB5. Timer $80 takes the spawn path; otherwise the timer decrements and returns.
 Overlord10_PirogusuSpawner_left:
 Overlord11_PirogusuSpawner_right:
 Overlord12_PirogusuSpawner_top:
@@ -12186,6 +12187,7 @@ FallingTilesPattern:
 
 ;===================================================================================================
 
+; Shared entry for falling-tile overlords $0A-$0F. Timer zero drops a tile. Otherwise a zero $0B38 checks activeness; a nonzero $0B38 decrements the timer and returns.
 Overlord0A_FallingSquare:
 Overlord0B_FallingBridge:
 Overlord0C_FallingTiles_WestToEast:
@@ -12731,6 +12733,7 @@ OverlordAmbushTimers:
 
 ;===================================================================================================
 
+; Shared entry for BadSwitch snake and bomb. If $0B28 is zero and $0CF4 is nonzero, increments $0B28. Returns while waiting.
 Overlord06_BadSwitchSnake:
 Overlord1A_BadSwitchBomb:
 |09BE75| LDA.w $0B28,X

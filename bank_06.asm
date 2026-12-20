@@ -3051,6 +3051,7 @@ SpritePrep_MrsSahasrahla:
 
 ;===================================================================================================
 ; Move them okay
+; Shared with SpritePrep_MagicBat. Moves the sprite right 8 pixels, then jumps to SpritePrep_IgnoreProjectiles.
 ;===================================================================================================
 SpritePrep_MagicBat:
 SpritePrep_Lumberjacks:
@@ -6617,6 +6618,7 @@ BariAnimStep:
 
 ;===================================================================================================
 
+; Shared entry for Bari $23 and $24. $0DB0 zero jumps to Bari_Main; $0DB0 with bit 7 clear jumps to RedBiri; otherwise execution continues at Bari_UnderRock.
 Sprite_23_RedBari:
 Sprite_24_BlueBari:
 |06A244| LDA.w $0DB0,X
@@ -7143,6 +7145,7 @@ SpriteDraw_HardhatBeetle:
 
 ;===================================================================================================
 
+; Shared entry for antifairies $15 and $77. Draws, returns unless active, checks damage to Link, and skips the drain when $0DF0 is nonzero.
 Sprite_15_Antifairy:
 Sprite_77_Antifairy:
 |06A513| JSL SpriteDraw_Antifairy
@@ -7769,6 +7772,7 @@ endpool
 
 ;===================================================================================================
 
+; Shared entry for hoarders $17 and $3E. $0D80 zero falls through to Hoarder_Covered; otherwise jumps to Hoarder_Frantic.
 Sprite_17_Hoarder:
 Sprite_3E_Hoarder:
 |06A874| LDA.w $0D80,X
@@ -15404,6 +15408,7 @@ KeyRoomFlagMasks:
 
 ;===================================================================================================
 
+; Shared entry for small key and big key. Clears sprite state when the $0403 bit selected by KeyRoomFlagMasks is set; otherwise draws and continues in Absorbable.
 Sprite_E4_SmallKey:
 Sprite_E5_BigKey:
 |06D03A| LDY.w $0CBA,X
@@ -15424,6 +15429,7 @@ Sprite_E5_BigKey:
 
 ;===================================================================================================
 
+; Shared entry for these absorbable drops. Draws a water ripple and the transient absorbable sprite, then falls through to Absorbable.
 Sprite_D9_GreenRupee:
 Sprite_DA_BlueRupee:
 Sprite_DB_RedRupee:
@@ -16165,6 +16171,7 @@ endpool
 
 ;===================================================================================================
 
+; Shared entry for octoroks $08 and $0A. Saves $0DE0, and when $0E00 is nonzero replaces $0DE0 from the direction table.
 Sprite_08_Octorok:
 #Sprite_0A_Octorok4way:
 |06D37F| LDY.w $0DE0,X ; save direction

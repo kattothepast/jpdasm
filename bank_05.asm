@@ -120,6 +120,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Shared entry for wall cannons $66-$69. Sets $0DC0 from WallCannon.anim indexed by $0DE0, plus 1 when $0E10 is at least $01.
 Sprite_66_WallCannonVerticalLeft:
 Sprite_67_WallCannonVerticalRight:
 Sprite_68_WallCannonHorizontalTop:
@@ -2737,6 +2738,7 @@ RollerSpeed:
 
 ;===================================================================================================
 
+; Shared entry for rollers $5D-$60. Builds $0DC0 from $0DE0 bit 1 and $0E80 bit 1, then draws the roller.
 Sprite_5D_Roller_VerticalDownFirst:
 Sprite_5E_Roller_VerticalUpFirst:
 Sprite_5F_Roller_HorizontalRightFirst:
@@ -3727,6 +3729,7 @@ SparkDirection:
 
 ;===================================================================================================
 
+; Shared entry for sparks $5B and $5C. Draws, returns unless active, and on even frames toggles $0F50 bits $06.
 Sprite_5B_Spark_Clockwise:
 Sprite_5C_Spark_Counterclockwise:
 |05933F| JSL SpriteDraw_SingleLarge_long
@@ -10210,6 +10213,7 @@ SpriteDraw_ArmosStatue:
 
 ;===================================================================================================
 
+; Shared entry for Popo $4E and $4F. Draws, returns unless active, handles recoil, and increments $0E80.
 Sprite_4E_Popo:
 Sprite_4F_Popo:
 |05B80A| JSR SpriteDraw_Popo
@@ -11985,6 +11989,7 @@ SpriteDraw_SpriteBombExplosion:
 
 ;===================================================================================================
 
+; Shared entry for guards $41-$43. Jumps to Probe when $0DB0 is nonzero; otherwise jumps to Guard_Main.
 Sprite_41_BlueGuard:
 Sprite_42_GreenGuard:
 Sprite_43_RedGuard:
@@ -15449,6 +15454,7 @@ SpriteDraw_TutorialGuard:
 
 ;===================================================================================================
 
+; Shared entry for pull switches $04-$07. Sprite $07 or $05 calls PullSwitch_FacingUp; any other ID takes the facing-down path.
 Sprite_04_PullSwitch:
 Sprite_05_PullSwitch:
 Sprite_06_PullSwitch:
@@ -22248,6 +22254,7 @@ CheckIfActive_bank05:
 |05F951| CMP.b #$09 ; SPRITE STATE 09
 |05F953| BNE .inactive
 
+; Skips the SPR0STATE $09 test in CheckIfActive_bank05. Continues only when $0FC1 and $11 are zero and either $0CAA bit 7 is set or $0F00 is zero; otherwise returns to the caller.
 #CheckIfActivePermissive_bank05:
 |05F955| LDA.w $0FC1
 |05F958| BNE .inactive

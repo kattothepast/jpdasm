@@ -16055,6 +16055,7 @@ HandleLinkDiagonalKickback:
 ResetSlopeIntoFlagAndFailCache:
 |07CD5F| STZ.b $6D
 
+; Clears $6B and returns. ResetSlopeIntoFlagAndFailCache falls through here after clearing $6D.
 ResetSlopeIntoFlag:
 |07CD61| STZ.b $6B
 
