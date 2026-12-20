@@ -5673,6 +5673,7 @@ Module0E_0A_FluteMenu:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB759| dw FluteMenu_LoadMap.
 FluteMenu_LoadMap:
 |0AB76B| STZ.w $1AF0
 
@@ -5682,6 +5683,7 @@ FluteMenu_LoadMap:
 
 ;===================================================================================================
 ; Why does this need its own mode?
+; The pointer table entry is |0AB75F| dw FluteMenu_AdvanceMode.
 FluteMenu_AdvanceMode:
 |0AB773| LDA.b #$10
 |0AB775| STA.b $C8
@@ -5757,6 +5759,7 @@ FluteMenuNumbers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0AB761| dw FluteMenu_HandleSelection.
 FluteMenu_HandleSelection:
 |0AB7AB| LDA.b $C8
 |0AB7AD| BNE .delay
@@ -5986,6 +5989,7 @@ FluteMenu_HandleSelection:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB765| dw FluteMenu_LoadSelectedScreen.
 FluteMenu_LoadSelectedScreen:
 ; disable dam drain
 |0AB8E5| LDA.l $7EF2BB
@@ -6079,6 +6083,7 @@ FluteMenu_LoadSelectedScreen:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB767| dw Overworld_LoadOverlayAndMap.
 Overworld_LoadOverlayAndMap:
 |0AB96C| REP #$20
 
@@ -6107,6 +6112,7 @@ Overworld_LoadOverlayAndMap:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB769| dw FluteMenu_FadeInAndQuack.
 FluteMenu_FadeInAndQuack:
 |0AB988| INC.b $13
 
@@ -6157,6 +6163,7 @@ Module0E_07_OverworldMap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0AB757| dw WorldMap_FadeOut and |0AB9B6| dw WorldMap_FadeOut.
 WorldMap_FadeOut:
 |0AB9C7| DEC.b $13
 |0AB9C9| BNE EXIT_0AB9C6
@@ -6248,6 +6255,7 @@ WorldMap_FadeOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB9B8| dw WorldMap_LoadLightWorldMap.
 WorldMap_LoadLightWorldMap:
 |0ABA4F| JSR WorldMap_FillTilemapWithEF
 
@@ -6306,6 +6314,7 @@ WorldMap_LoadLightWorldMap:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB9BA| dw WorldMap_LoadDarkWorldMap.
 WorldMap_LoadDarkWorldMap:
 |0ABA99| LDA.b $8A
 |0ABA9B| AND.b #$40
@@ -6336,6 +6345,7 @@ WorldMap_LoadDarkWorldMap:
 
 ;===================================================================================================
 
+; The pointer table entries are |0AB75B| dw WorldMap_LoadSpriteGFX and |0AB9BC| dw WorldMap_LoadSpriteGFX.
 WorldMap_LoadSpriteGFX:
 |0ABAB9| LDA.b #$10
 |0ABABB| STA.w $0AAA
@@ -6350,6 +6360,7 @@ WorldMap_LoadSpriteGFX:
 
 ;===================================================================================================
 
+; The pointer table entries are |0AB75D| dw WorldMap_Brighten and |0AB9BE| dw WorldMap_Brighten.
 WorldMap_Brighten:
 |0ABAC9| INC.b $13
 
@@ -6405,6 +6416,7 @@ WorldMapHDMA_ZoomPointers:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB9C0| dw WorldMap_PlayerControl.
 WorldMap_PlayerControl:
 |0ABB05| LDA.w $0636
 |0ABB08| ASL A
@@ -6609,6 +6621,7 @@ WorldMap_PlayerControl:
 
 ;===================================================================================================
 
+; The pointer table entries are |0AB763| dw WorldMap_RestoreGraphics and |0AB9C2| dw WorldMap_RestoreGraphics.
 WorldMap_RestoreGraphics:
 |0ABBF5| DEC.b $13
 |0ABBF7| BNE EXIT_0ABBF4
@@ -6691,6 +6704,7 @@ Attract_SetUpConclusionHDMA:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AB9C4| dw WorldMap_ExitMap.
 WorldMap_ExitMap:
 |0ABC73| STZ.w $0AA9
 |0ABC76| STZ.w $0AB2
@@ -9894,6 +9908,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0AE0CA| dl Module0E_03_01_DrawMap.
 Module0E_03_01_DrawMap:
 |0AE0EC| LDA.w $020D
 |0AE0EF| ASL A
@@ -9903,6 +9918,7 @@ Module0E_03_01_DrawMap:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AE0E2| dw Module0E_03_01_00_PrepMapGraphics.
 Module0E_03_01_00_PrepMapGraphics:
 |0AE0F4| LDA.b $9B
 |0AE0F6| PHA
@@ -10009,6 +10025,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0AE0E4| dw Module0E_03_01_01_DrawLEVEL.
 Module0E_03_01_01_DrawLEVEL:
 |0AE1B4| PHB
 |0AE1B5| PHK
@@ -10083,6 +10100,7 @@ DungeonMap_BackdropFloorPosition:
 ; Sets up stripes at $1000 for the backdrop behind the floor window that's
 ; displayed on the left side of the dungeon map screen
 ;===================================================================================================
+; The pointer table entry is |0AE0E6| dw Module0E_03_01_02_DrawFloorsBackdrop.
 Module0E_03_01_02_DrawFloorsBackdrop:
 |0AE203| PHB
 |0AE204| PHK
@@ -10412,6 +10430,7 @@ DungeonMap_BuildFloorListBoxes:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AE0E8| dw Module0E_03_01_03_DrawRooms.
 Module0E_03_01_03_DrawRooms:
 |0AE394| PHB
 |0AE395| PHK
@@ -11377,6 +11396,7 @@ DungeonMapBossRooms:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0AE0EA| dw DungeonMap_DrawRoomMarkers.
 DungeonMap_DrawRoomMarkers:
 |0AE833| PHB
 |0AE834| PHK
@@ -11633,6 +11653,7 @@ DungeonMap_DrawRoomMarkers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0AE0D0| dl DungeonMap_HandleInputAndSprites.
 DungeonMap_HandleInputAndSprites:
 |0AE964| JSL DungeonMap_HandleInput
 
@@ -12886,6 +12907,7 @@ DungeonMap_DrawBossIconByFloor:
 ;===================================================================================================
 ; Appears completely unused
 ;===================================================================================================
+; The pointer table entry is |0AE0D3| dl Module0E_03_04_UnusedCrazyScroll.
 Module0E_03_04_UnusedCrazyScroll:
 |0AEF06| REP #$30
 
@@ -12914,6 +12936,7 @@ Module0E_03_04_UnusedCrazyScroll:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AE0D9| dl UnderworldMap_RecoverGFX.
 UnderworldMap_RecoverGFX:
 |0AEF29| LDA.b $9B
 |0AEF2B| PHA
@@ -13018,6 +13041,7 @@ UnderworldMap_RecoverGFX:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AE0DC| dl ToggleStarTilesAndAdvance.
 ToggleStarTilesAndAdvance:
 |0AEFD9| JSL ToggleStarTileGraphics
 
@@ -14396,11 +14420,13 @@ HandleRoomLayerEffect:
 
 ;===================================================================================================
 
+; The pointer table entries are |0AFE70| dw LayerEffect_Nothing and |0AFE72| dw LayerEffect_Nothing.
 LayerEffect_Nothing:
 |0AFE87| RTL
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFE74| dw LayerEffect_Scroll.
 LayerEffect_Scroll:
 |0AFE88| LDA.w $0403
 |0AFE8B| AND.b #$80
@@ -14481,6 +14507,7 @@ LayerEffect_Scroll:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFE78| dw LayerEffect_Trinexx.
 LayerEffect_Trinexx:
 |0AFEEE| REP #$20
 
@@ -14503,6 +14530,7 @@ LayerEffect_Trinexx:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFE7A| dw LayerEffect_Agahnim2.
 LayerEffect_Agahnim2:
 |0AFF0D| LDA.b $1A
 |0AFF0F| AND.b #$7F
@@ -14565,6 +14593,7 @@ LayerEffect_Agahnim2:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFE7C| dw LayerEffect_InvisibleFloor.
 LayerEffect_InvisibleFloor:
 |0AFF5D| REP #$30
 
@@ -14620,6 +14649,7 @@ LayerEffect_InvisibleFloor:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFE7E| dw LayerEffect_Ganon.
 LayerEffect_Ganon:
 |0AFFA4| STZ.w $04C5
 
@@ -14678,6 +14708,7 @@ LayerEffect_Ganon:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFE76| dw LayerEffect_WaterRapids.
 LayerEffect_WaterRapids:
 |0AFFDE| REP #$21
 
