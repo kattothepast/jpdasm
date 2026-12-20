@@ -24161,6 +24161,7 @@ SignTextUnderworld:
 ;===================================================================================================
 ; FREE ROM: 0x19
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_07F877:
 |07F877| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |07F87F| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -25352,6 +25353,8 @@ OverworldOverlay_MiseryMire:
 ;===================================================================================================
 ; FREE ROM: 0x0C
 ;===================================================================================================
+; ApplyOverworldOverlay indexes .vectors by OWSCR and calls the selected entry.
+; Entries $72-$76, $7A, and $7C-$7F point here. These bytes are $FF.
 NULL_07FFF4:
 |07FFF4| db $FF, $FF, $FF, $FF
 |07FFF8| db $FF, $FF, $FF, $FF

@@ -15483,6 +15483,7 @@ site *
 GARBAGE_1AD337:
 |1AD337| db $77, $00, $00, $00, $00, $01, $FF, $00, $00
 
+; No label references these $FF bytes.
 NULL_1AD340:
 |1AD340| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |1AD348| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -22791,6 +22792,7 @@ GARBAGE_1AF424:
 
 ;===================================================================================================
 
+; No label references these $FF bytes.
 NULL_1AF430:
 |1AF430| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |1AF438| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -24669,6 +24671,7 @@ SpawnHammeredSplash:
 ;===================================================================================================
 ; FREE ROM: 0x02
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_1AFFFE:
 |1AFFFE| db $FF, $FF
 

@@ -4801,6 +4801,7 @@ SpriteDraw_ArrghusWake:
 ; How cute! He's all by himself.
 ; FREE ROM: 0x01
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_03EB8F:
 |03EB8F| db $FF
 
@@ -6903,6 +6904,7 @@ RoomDataDoors_011F:
 ;===================================================================================================
 ; FREE ROM: 0x1B
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_03FFE5:
 |03FFE5| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |03FFED| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
