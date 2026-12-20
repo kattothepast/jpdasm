@@ -4,6 +4,7 @@
 ;===================================================================================================
 site $7E6000
 
+; bank_02 splits each packed byte and stores the high nibble at $7F6000+0,X and the low nibble at $7F6000+1,X. bank_06 loads $7F6000,X into $02. bank_0C stores zero at $7F6000,X as part of a WRAM clear.
 DMGTABLE:
 |7F6000| db $01, $01, $01, $01, $01, $01, $01, $02 ; 00 - RAVEN
 |7F6008| db $01, $01, $00, $03, $01, $03, $01, $01
