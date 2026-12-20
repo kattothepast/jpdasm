@@ -16027,6 +16027,7 @@ Sprite_04_PullSwitch:
 Sprite_05_PullSwitch:
 Sprite_06_PullSwitch:
 Sprite_07_PullSwitch:
+; The source line is |06C00B| JSL PullSwitch.
 PullSwitch:
 |05D6BC| PHB
 |05D6BD| PHK

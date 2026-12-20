@@ -9480,6 +9480,8 @@ WorldMap_DarkWorldTilemap:
 
 ;===================================================================================================
 
+; The source line is |0ABA60| LDA.b #^Palettes_OWMAP.
+; The source line is |0ABA76| LDA.w Palettes_OWMAP,Y.
 Palettes_OWMAP:
 
 ; Light World

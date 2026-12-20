@@ -16960,6 +16960,7 @@ endpool
 ; Shared entry for octoroks $08 and $0A. Saves $0DE0, and when $0E00 is nonzero replaces $0DE0 from the direction table.
 ; The pointer table entry is |06929A| dw Sprite_08_Octorok.
 Sprite_08_Octorok:
+; The pointer table entry is |06929E| dw Sprite_0A_Octorok4way.
 #Sprite_0A_Octorok4way:
 |06D37F| LDY.w $0DE0,X ; save direction
 |06D382| PHY

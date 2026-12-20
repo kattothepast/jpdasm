@@ -6334,6 +6334,8 @@ Module18_05_InitializeBat:
 ; No-op hold. BatCrash_StallTheInevitable advances INTSUB when the bat delay ends.
 ; The pointer table entry is |029DCD| dw Module18_06_HoldForBat.
 Module18_06_HoldForBat:
+; The source line is |029E91| BNE EXIT_029EB7.
+; The source line is |029EBA| BNE EXIT_029EB7.
 #EXIT_029EB7:
 |029EB7| RTS
 
