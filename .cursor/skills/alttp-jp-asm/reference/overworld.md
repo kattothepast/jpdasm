@@ -73,14 +73,14 @@ Both labels share `$02A36C` (`#Module0B_OverworldSpecial:`) and dispatch `SUBMOD
 | `$0A` | `Module09_0A_WalkFromExiting_FacingDown` | `$02AB8E` | Exit walk-out facing down. |
 | `$0B` | `Module09_0B_WalkFromExiting_FacingUp` | `$02ABC1` | Exit walk-out facing up. |
 | `$0C` | `Module09_0C_OpenBigDoor` | `$02AC6B` | Big door opening animation. |
-| `$1D` | `Module09_1D` | `$02ADF0` | Mosaic transition into `Module0A` (contains `Module09_1D_02_FBlankAndEnterModule0A` at `$02ADFF`). |
-| `$1E` | `Module09_1E` | `$02AE0C` | Mosaic transition into `SPOW` (contains `Module09_1E_02_FBlankAndLoadSPOW` at `$02AE1B`). |
+| `$1D` | `Module09_1D_MosaicEnterModule0A` | `$02ADF0` | Mosaic transition into `Module0A` (contains `Module09_1D_02_FBlankAndEnterModule0A` at `$02ADFF`). |
+| `$1E` | `Module09_1E_MosaicLoadSpecialOverworld` | `$02AE0C` | Mosaic transition into `SPOW` (contains `Module09_1E_02_FBlankAndLoadSPOW` at `$02AE1B`). |
 | `$23`, `$2C` | `Module09_MirrorWarp` | `$02B120` | Mirror warp transition (used in both `$23` and `$2C`). |
 | `$28` | `LoadAndBuildOverworldScreen` | `$02EABD` | Rebuilds overworld screen (also called via `JSR` inside `bank_02.asm`; external callers use `LoadAndBuildOverworldScreen_long` at `$02B116`). |
 | `$2A` | `Module09_2A_RecoverFromDrowning` | `$02B460` | Scrolls back to land after drowning. |
 | `$2D` | `Module09_2D_WaitForBird` | `$02B358` | Immediate `RTS` while waiting for the flute bird. |
 | `$2E` | `Module09_2E_Whirlpool` | `$02B359` | Whirlpool warp sequence. |
-| `$2F` | `Module09_2F` | `$02B459` | Calls `CreateTurtleRockPortal`. |
+| `$2F` | `Module09_2F_CreateTurtleRockPortal` | `$02B459` | Calls `CreateTurtleRockPortal`. |
 
 Other core `bank_02.asm` transition routines:
 - `HandleOverworldTransitions` (`$02A8BB`): dispatches overworld edge/screen transitions.

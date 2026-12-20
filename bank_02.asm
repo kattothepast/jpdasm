@@ -472,9 +472,10 @@ OverworldLoadSubmodules:
 
 ;===================================================================================================
 
+; MODE $08 and $0A share this entry; both dispatch SUBMODE ($11)
 Module08_OverworldLoad:
 Module0A_OverworldSpecialLoad:
-|0282C9| LDA.b $11
+|0282C9| LDA.b $11 ; SUBMODE
 |0282CB| ASL A
 |0282CC| TAX
 
@@ -817,7 +818,7 @@ endpool
 Module1B_SpawnSelect:
 |028484| JSL RenderText
 
-|028488| LDA.b $11
+|028488| LDA.b $11 ; SUBMODE
 |02848A| BNE .exit
 
 |02848C| STZ.b $14
@@ -1231,7 +1232,7 @@ Module07_Underworld:
 
 |0286A6| JSL HandleRoomLayerEffect
 
-|0286AA| LDA.b $11
+|0286AA| LDA.b $11 ; SUBMODE
 |0286AC| ASL A
 |0286AD| TAX
 
@@ -1710,27 +1711,27 @@ IntraroomTransition_TriggerShutters:
 |028907| RTS
 
 ;===================================================================================================
-; TODO names
+; Interroom transition steps indexed by SUBSUB ($B0)
 ;===================================================================================================
 pool Module07_02_InterroomTransition
 
 .subsubmodules
-|028908| dw Module07_02_00_InitializeTransition         ; 0x00
-|02890A| dw Module07_02_01_LoadNextRoom                 ; 0x01
-|02890C| dw Module07_02_FadedFilter                     ; 0x02
-|02890E| dw Module07_02_03                              ; 0x03
-|028910| dw Underworld_BuildBG2AndAdvance               ; 0x04
-|028912| dw Underworld_BuildBG1AndAdvance               ; 0x05
-|028914| dw Underworld_BuildBG2AndAdvance               ; 0x06
-|028916| dw Module07_02_07                              ; 0x07
-|028918| dw ScrollRoomDuringTransition                  ; 0x08
-|02891A| dw Module07_02_09                              ; 0x09
-|02891C| dw Module07_02_0A                              ; 0x0A
-|02891E| dw Module07_02_09                              ; 0x0B
-|028920| dw Module07_02_0C                              ; 0x0C
-|028922| dw Module07_02_0D                              ; 0x0D
-|028924| dw Module07_02_FadedFilter                     ; 0x0E
-|028926| dw Module07_02_0F                              ; 0x0F
+|028908| dw Module07_02_00_InitializeTransition              ; 0x00
+|02890A| dw Module07_02_01_LoadNextRoom                      ; 0x01
+|02890C| dw Module07_02_FadedFilter                          ; 0x02
+|02890E| dw Module07_02_03_LoadSpriteGFXAndBuildBG1          ; 0x03
+|028910| dw Underworld_BuildBG2AndAdvance                    ; 0x04
+|028912| dw Underworld_BuildBG1AndAdvance                    ; 0x05
+|028914| dw Underworld_BuildBG2AndAdvance                    ; 0x06
+|028916| dw Module07_02_07_SetScreensAndRunFiltering         ; 0x07
+|028918| dw ScrollRoomDuringTransition                       ; 0x08
+|02891A| dw Module07_02_09_FilterOrBuildBG2                  ; 0x09
+|02891C| dw Module07_02_0A_FilterOrBuildBG1                  ; 0x0A
+|02891E| dw Module07_02_09_FilterOrBuildBG2                  ; 0x0B
+|028920| dw Module07_02_0C_LandingCheckAndAdvance            ; 0x0C
+|028922| dw Module07_02_0D_FilterAndWalkOutOfDoor            ; 0x0D
+|028924| dw Module07_02_FadedFilter                          ; 0x0E
+|028926| dw Module07_02_0F_CacheEntryAndSetMusic             ; 0x0F
 
 endpool
 
@@ -1761,7 +1762,7 @@ Module07_02_InterroomTransition:
 .run_subsubsub
 |028946| JSL HandleLinkAnimation_FullLongEntry
 
-|02894A| LDA.b $B0
+|02894A| LDA.b $B0 ; SUBSUB
 |02894C| ASL A
 |02894D| TAX
 
@@ -1814,12 +1815,12 @@ Module07_02_01_LoadNextRoom:
 
 ;===================================================================================================
 
-Module07_02_03:
-|028989| LDA.l $7EC005
-|02898D| ORA.l $7EC006
+Module07_02_03_LoadSpriteGFXAndBuildBG1:
+|028989| LDA.l $7EC005 ; RMFADE
+|02898D| ORA.l $7EC006 ; RMFADE2
 |028991| BEQ .keep_subscreen_enable
 
-|028993| STZ.b $1D
+|028993| STZ.b $1D ; TSQ
 
 .keep_subscreen_enable
 |028995| JSL AdjustForRoomLayout
@@ -1834,7 +1835,7 @@ Module07_02_03:
 
 ;===================================================================================================
 
-Module07_02_0A:
+Module07_02_0A_FilterOrBuildBG1:
 |0289A7| LDA.l $7EC005
 |0289AB| ORA.l $7EC006
 |0289AF| BEQ Underworld_BuildBG1AndAdvance
@@ -1855,7 +1856,7 @@ Underworld_BuildBG1AndAdvance:
 
 ;===================================================================================================
 
-Module07_02_09:
+Module07_02_09_FilterOrBuildBG2:
 |0289BC| LDA.l $7EC005
 |0289C0| ORA.l $7EC006
 |0289C4| BEQ Underworld_BuildBG2AndAdvance
@@ -1876,12 +1877,12 @@ Underworld_BuildBG2AndAdvance:
 
 ;===================================================================================================
 
-Module07_02_0C:
-|0289D1| LDA.b $11
+Module07_02_0C_LandingCheckAndAdvance:
+|0289D1| LDA.b $11 ; SUBMODE
 |0289D3| CMP.b #$02
 |0289D5| BNE Underworld_AdvanceAndReset
 
-|0289D7| LDA.w $0200
+|0289D7| LDA.w $0200 ; INTSUB
 |0289DA| CMP.b #$05
 |0289DC| BNE EXIT_028A2F
 
@@ -1953,7 +1954,8 @@ DeleteCertainAncillaeStopDashing:
 
 ;===================================================================================================
 
-Module07_02_07:
+; Copies BG2 scroll into BG1, then may rewrite TMQ ($1C) from UWBGSUB ($0414)
+Module07_02_07_SetScreensAndRunFiltering:
 |028A30| REP #$10
 
 |028A32| LDX.b $E2
@@ -2050,13 +2052,14 @@ Module07_02_FadedFilter:
 
 ;===================================================================================================
 
-Module07_02_0F:
+; Caches the destination room, then either arms shutters or sets sanctuary/boss music
+Module07_02_0F_CacheEntryAndSetMusic:
 |028AB0| JSR ResetThenCacheRoomEntryProperties
 
-|028AB3| LDA.w $0468
+|028AB3| LDA.w $0468 ; SHUTTER
 |028AB6| BNE SetBossOrSancMusicUponEntry
 
-|028AB8| LDA.b $A0
+|028AB8| LDA.b $A0 ; ROOM
 |028ABA| CMP.b #$AC ; ROOM 00AC
 |028ABC| BNE .not_workable_blinds_room
 
@@ -2981,8 +2984,8 @@ Module07_0E_SpiralStairs:
 |028F8A| dw Underworld_FilterBuildBG2AndAdvance               ; 0x0E
 |028F8C| dw DoubleApplyAndIncrementGrayscale                  ; 0x0F
 |028F8E| dw AdvanceThenSetBossMusic                           ; 0x10
-|028F90| dw Module07_0E_11                                    ; 0x11
-|028F92| dw Module07_0E_12                                    ; 0x12
+|028F90| dw Module07_0E_11_CountdownStairStep                 ; 0x11
+|028F92| dw Module07_0E_12_FinishStairStep                    ; 0x12
 |028F94| dw Module07_0E_13_SetRoomAndLayerAndCache            ; 0x13
 
 ;===================================================================================================
@@ -3197,15 +3200,16 @@ SetBossMusic:
 
 ;===================================================================================================
 
-Module07_0E_11:
+; Finds the landing spot, then reloads STAIRSTEP ($0464) from STAIRATTR ($0462) direction
+Module07_0E_11_CountdownStairStep:
 |02909D| JSL FindSpiralStairsLandingSpot
 
-|0290A1| DEC.w $0464
+|0290A1| DEC.w $0464 ; STAIRSTEP
 |0290A4| BNE .exit
 
 |0290A6| LDX.b #$0A
 
-|0290A8| LDA.w $0462
+|0290A8| LDA.w $0462 ; STAIRATTR
 |0290AB| AND.b #$04
 |0290AD| BNE .going_down
 
@@ -3221,15 +3225,15 @@ Module07_0E_11:
 
 ;===================================================================================================
 
-Module07_0E_12:
+Module07_0E_12_FinishStairStep:
 |0290B7| JSL FindSpiralStairsLandingSpot
 
-|0290BB| DEC.w $0464
+|0290BB| DEC.w $0464 ; STAIRSTEP
 |0290BE| BNE .exit
 
-|0290C0| INC.b $B0
+|0290C0| INC.b $B0 ; SUBSUB
 
-|0290C2| STZ.w $0200
+|0290C2| STZ.w $0200 ; INTSUB
 
 .exit
 |0290C5| RTS
@@ -4679,6 +4683,7 @@ Module07_1A_OpenTriforceDoor:
 
 ;===================================================================================================
 
+; Unused MODE $0C: mosaic/filter, then restore MODE from MODECACHE ($010C)
 Module0C_Unused:
 |029816| JSR ConditionalMosaicControl
 |029819| JSR Module0C_RunSubmodule
@@ -4697,8 +4702,8 @@ Module0C_RunSubmodule:
 ;===================================================================================================
 
 Module0C_RestoreModule:
-|029829| LDA.w $010C
-|02982C| STA.b $10
+|029829| LDA.w $010C ; MODECACHE
+|02982C| STA.b $10 ; MODE
 
 |02982E| STZ.b $11
 |029830| STZ.b $B0
@@ -4707,8 +4712,9 @@ Module0C_RestoreModule:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Unused MODE $0D: steps mosaic from FADETIME ($7EC007), then restores the prior module
 Module0D_Unused:
-|029833| LDA.l $7EC007
+|029833| LDA.l $7EC007 ; FADETIME
 |029837| LSR A
 |029838| BCC .dont_adjust_mosaic
 
@@ -6944,59 +6950,59 @@ AdjustForTeleportDoors:
 |02A303| RTS
 
 ;===================================================================================================
-; TODO names
+; Overworld submodes indexed by SUBMODE ($11); MODE $09 and $0B share this table
 ;===================================================================================================
 pool Module09_Overworld
 
 .submodules
-|02A304| dw Module09_00_PlayerControl              ; 0x00
-|02A306| dw Module09_LoadAuxGFX                    ; 0x01
-|02A308| dw Module09_TriggerTilemapUpdate          ; 0x02
-|02A30A| dw Module09_LoadNewMapAndGFX              ; 0x03
-|02A30C| dw Module09_LoadNewSprites                ; 0x04
-|02A30E| dw StartOverworldScrollTransition         ; 0x05
-|02A310| dw RunScrollOverworldTransition           ; 0x06
-|02A312| dw Overworld_EaseOffScrollTransition      ; 0x07
-|02A314| dw Overworld_FinalizeEntryOntoScreen      ; 0x08
-|02A316| dw Module09_09_OpenBigDoorFromExiting     ; 0x09
-|02A318| dw Module09_0A_WalkFromExiting_FacingDown ; 0x0A
-|02A31A| dw Module09_0B_WalkFromExiting_FacingUp   ; 0x0B
-|02A31C| dw Module09_0C_OpenBigDoor                ; 0x0C
-|02A31E| dw StartOverworldMosaicTransition         ; 0x0D
-|02A320| dw Overworld_LoadSubscreenAndSilenceSFX1  ; 0x0E
-|02A322| dw Module09_LoadAuxGFX                    ; 0x0F
-|02A324| dw Module09_TriggerTilemapUpdate          ; 0x10
-|02A326| dw Module09_LoadNewMapAndGFX              ; 0x11
-|02A328| dw Module09_LoadNewSprites                ; 0x12
-|02A32A| dw StartOverworldScrollTransition         ; 0x13
-|02A32C| dw RunScrollOverworldTransition           ; 0x14
-|02A32E| dw Overworld_EaseOffScrollTransition      ; 0x15
-|02A330| dw Module09_FadeBackInFromMosaic          ; 0x16
-|02A332| dw StartOverworldMosaicTransition         ; 0x17
-|02A334| dw Module09_18                            ; 0x18
-|02A336| dw Module09_19                            ; 0x19
-|02A338| dw Module09_LoadAuxGFX                    ; 0x1A
-|02A33A| dw Module09_TriggerTilemapUpdate          ; 0x1B
-|02A33C| dw Module09_1C                            ; 0x1C
-|02A33E| dw Module09_1D                            ; 0x1D
-|02A340| dw Module09_1E                            ; 0x1E
-|02A342| dw Module09_1F                            ; 0x1F
-|02A344| dw ReloadSubscreenOverlay                 ; 0x20
-|02A346| dw Module09_21                            ; 0x21
-|02A348| dw Module09_22                            ; 0x22
-|02A34A| dw Module09_MirrorWarp                    ; 0x23
-|02A34C| dw StartOverworldMosaicTransition         ; 0x24
-|02A34E| dw Module09_25                            ; 0x25
-|02A350| dw Module09_LoadAuxGFX                    ; 0x26
-|02A352| dw Module09_TriggerTilemapUpdate          ; 0x27
-|02A354| dw LoadAndBuildOverworldScreen            ; 0x28
-|02A356| dw Module09_FadeBackInFromMosaic          ; 0x29
-|02A358| dw Module09_2A_RecoverFromDrowning        ; 0x2A
-|02A35A| dw Module09_2B                            ; 0x2B
-|02A35C| dw Module09_MirrorWarp                    ; 0x2C
-|02A35E| dw Module09_2D_WaitForBird                ; 0x2D
-|02A360| dw Module09_2E_Whirlpool                  ; 0x2E
-|02A362| dw Module09_2F                            ; 0x2F
+|02A304| dw Module09_00_PlayerControl                 ; 0x00
+|02A306| dw Module09_LoadAuxGFX                       ; 0x01
+|02A308| dw Module09_TriggerTilemapUpdate             ; 0x02
+|02A30A| dw Module09_LoadNewMapAndGFX                 ; 0x03
+|02A30C| dw Module09_LoadNewSprites                   ; 0x04
+|02A30E| dw StartOverworldScrollTransition            ; 0x05
+|02A310| dw RunScrollOverworldTransition              ; 0x06
+|02A312| dw Overworld_EaseOffScrollTransition         ; 0x07
+|02A314| dw Overworld_FinalizeEntryOntoScreen         ; 0x08
+|02A316| dw Module09_09_OpenBigDoorFromExiting        ; 0x09
+|02A318| dw Module09_0A_WalkFromExiting_FacingDown    ; 0x0A
+|02A31A| dw Module09_0B_WalkFromExiting_FacingUp      ; 0x0B
+|02A31C| dw Module09_0C_OpenBigDoor                   ; 0x0C
+|02A31E| dw StartOverworldMosaicTransition            ; 0x0D
+|02A320| dw Overworld_LoadSubscreenAndSilenceSFX1     ; 0x0E
+|02A322| dw Module09_LoadAuxGFX                       ; 0x0F
+|02A324| dw Module09_TriggerTilemapUpdate             ; 0x10
+|02A326| dw Module09_LoadNewMapAndGFX                 ; 0x11
+|02A328| dw Module09_LoadNewSprites                   ; 0x12
+|02A32A| dw StartOverworldScrollTransition            ; 0x13
+|02A32C| dw RunScrollOverworldTransition              ; 0x14
+|02A32E| dw Overworld_EaseOffScrollTransition         ; 0x15
+|02A330| dw Module09_FadeBackInFromMosaic             ; 0x16
+|02A332| dw StartOverworldMosaicTransition            ; 0x17
+|02A334| dw Module09_18_LoadSpecialOverworld          ; 0x18
+|02A336| dw Module09_19_LoadAndAdvance                ; 0x19
+|02A338| dw Module09_LoadAuxGFX                       ; 0x1A
+|02A33A| dw Module09_TriggerTilemapUpdate             ; 0x1B
+|02A33C| dw Module09_1C_MosaicReloadGraphics          ; 0x1C
+|02A33E| dw Module09_1D_MosaicEnterModule0A           ; 0x1D
+|02A340| dw Module09_1E_MosaicLoadSpecialOverworld    ; 0x1E
+|02A342| dw Module09_1F_WalkOutAndResume              ; 0x1F
+|02A344| dw ReloadSubscreenOverlay                    ; 0x20
+|02A346| dw Module09_21_RebuildMapForScreenSize       ; 0x21
+|02A348| dw Module09_22_BrightenThenResume            ; 0x22
+|02A34A| dw Module09_MirrorWarp                       ; 0x23
+|02A34C| dw StartOverworldMosaicTransition            ; 0x24
+|02A34E| dw Module09_25_ReloadSprites                 ; 0x25
+|02A350| dw Module09_LoadAuxGFX                       ; 0x26
+|02A352| dw Module09_TriggerTilemapUpdate             ; 0x27
+|02A354| dw LoadAndBuildOverworldScreen               ; 0x28
+|02A356| dw Module09_FadeBackInFromMosaic             ; 0x29
+|02A358| dw Module09_2A_RecoverFromDrowning           ; 0x2A
+|02A35A| dw Module09_2B_PaletteThenWaitForBird        ; 0x2B
+|02A35C| dw Module09_MirrorWarp                       ; 0x2C
+|02A35E| dw Module09_2D_WaitForBird                   ; 0x2D
+|02A360| dw Module09_2E_Whirlpool                     ; 0x2E
+|02A362| dw Module09_2F_CreateTurtleRockPortal        ; 0x2F
 
 endpool
 
@@ -7010,11 +7016,12 @@ OWOverlayVShift:
 
 ;===================================================================================================
 
+; MODE $09 and $0B share this entry
 Module09_Overworld:
 #Module0B_OverworldSpecial:
 |02A36C| SEP #$30
 
-|02A36E| LDA.b $11
+|02A36E| LDA.b $11 ; SUBMODE
 |02A370| ASL A
 |02A371| TAX
 
@@ -7814,20 +7821,20 @@ ScrollAndCheckForSOWExit:
 |02AA86| RTS
 
 ;===================================================================================================
-; TODO rename
+; Clears one-shot overlay flags, then loads transition auxiliary graphics
 Module09_LoadAuxGFX:
 ; disable dam drain
-|02AA87| LDA.l $7EF2BB
+|02AA87| LDA.l $7EF2BB ; OWFLG3B
 |02AA8B| AND.b #$DF
 |02AA8D| STA.l $7EF2BB
 
 ; disable swamp flood
-|02AA91| LDA.l $7EF2FB
+|02AA91| LDA.l $7EF2FB ; OWFLG7B
 |02AA95| AND.b #$DF
 |02AA97| STA.l $7EF2FB
 
 ; disable dam flood
-|02AA9B| LDA.l $7EF216
+|02AA9B| LDA.l $7EF216 ; RMFLG10B
 |02AA9F| AND.b #$7F
 |02AAA1| STA.l $7EF216
 
@@ -8424,10 +8431,11 @@ OverworldMosaicTransition_HandleScreensAndLoadShroom:
 
 ;===================================================================================================
 
-Module09_1D:
+; Mosaic/filter, then force-blank and enter MODE $0A (special overworld load)
+Module09_1D_MosaicEnterModule0A:
 |02ADF0| JSR ConditionalMosaicControl
 
-|02ADF3| LDA.b $B0
+|02ADF3| LDA.b $B0 ; SUBSUB
 |02ADF5| JSL JumpTableLocal
 |02ADF9| dw ResetTransitionPropsAndAdvance_ResetInterface ; 0x00
 |02ADFB| dw ApplyPaletteFilter_bounce                     ; 0x01
@@ -8449,10 +8457,11 @@ Module09_1D_02_FBlankAndEnterModule0A:
 
 ;===================================================================================================
 
-Module09_1E:
+; Mosaic/filter, then load the special-overworld destination and return to MODE $09
+Module09_1E_MosaicLoadSpecialOverworld:
 |02AE0C| JSR ConditionalMosaicControl
 
-|02AE0F| LDA.b $B0
+|02AE0F| LDA.b $B0 ; SUBSUB
 |02AE11| JSL JumpTableLocal
 |02AE15| dw ResetTransitionPropsAndAdvance_ResetInterface ; 0x00
 |02AE17| dw ApplyPaletteFilter_bounce                     ; 0x01
@@ -8478,7 +8487,8 @@ Module09_1E_02_FBlankAndLoadSPOW:
 
 ;===================================================================================================
 
-Module09_25:
+; Reloads overworld sprites, then falls into the shared subscreen/SFX1 loader
+Module09_25_ReloadSprites:
 |02AE2D| JSL InitializeSpriteSlots
 |02AE31| JSL ResetAndReloadOverworldSprites
 
@@ -8900,8 +8910,9 @@ OverworldMosaicTransition_RecoverSongAndSetMoving:
 
 ;===================================================================================================
 
-Module09_1C:
-|02B076| LDA.l $7EC007
+; Decrements mosaic from FADETIME ($7EC007), then reloads sprite graphics and music
+Module09_1C_MosaicReloadGraphics:
+|02B076| LDA.l $7EC007 ; FADETIME
 |02B07A| LSR A
 |02B07B| BCC .delay
 
@@ -8981,8 +8992,9 @@ Module09_1C_02_HandleMusic:
 
 ;===================================================================================================
 
-Module09_22:
-|02B0E1| INC.b $13
+; Brightens INIDISPQ ($13) to $0F, then returns to SUBMODE $00
+Module09_22_BrightenThenResume:
+|02B0E1| INC.b $13 ; INIDISPQ
 
 |02B0E3| LDA.b $13
 |02B0E5| CMP.b #$0F
@@ -8996,8 +9008,9 @@ Module09_22:
 
 ;===================================================================================================
 
-Module09_18:
-|02B0EE| STZ.w $032A
+; Loads the special overworld map, reloads sprites, then advances SUBMODE
+Module09_18_LoadSpecialOverworld:
+|02B0EE| STZ.w $032A ; STROKETIMECNT
 
 |02B0F1| LDA.b $10
 |02B0F3| PHA
@@ -9006,7 +9019,7 @@ Module09_18:
 |02B0F6| PHA
 
 |02B0F7| JSR LoadSpecialOverworld
-|02B0FA| JSR Module09_25
+|02B0FA| JSR Module09_25_ReloadSprites
 
 |02B0FD| PLA
 |02B0FE| INC A
@@ -9019,11 +9032,12 @@ Module09_18:
 
 ;===================================================================================================
 
-Module09_19:
-|02B105| LDA.b $10
+; Runs Module08_02_LoadAndAdvance while preserving MODE ($10)
+Module09_19_LoadAndAdvance:
+|02B105| LDA.b $10 ; MODE
 |02B107| PHA
 
-|02B108| LDA.b $11
+|02B108| LDA.b $11 ; SUBMODE
 |02B10A| PHA
 
 |02B10B| JSR Module08_02_LoadAndAdvance
@@ -9480,7 +9494,8 @@ MirrorWarp_LoadSpritesAndColors:
 
 ;===================================================================================================
 
-Module09_2B:
+; Converts palettes toward black and white, then waits in the bird submodule
+Module09_2B_PaletteThenWaitForBird:
 |02B354| JSL PaletteBlackAndWhiteSomething_Conditional
 
 ;===================================================================================================
@@ -9495,19 +9510,19 @@ Module09_2E_Whirlpool:
 
 |02B35C| LDA.b $B0
 |02B35E| JSL JumpTableLocal
-|02B362| dw Module09_2E_00_InitWhirlpool        ; 0x00
-|02B364| dw Module09_2E_01_FilterBlue           ; 0x01
-|02B366| dw Module09_2E_01_MoreBlue             ; 0x02
-|02B368| dw Module09_2E_03_FindDestination      ; 0x03
-|02B36A| dw Module09_2E_04                      ; 0x04
-|02B36C| dw Module09_2E_05_LoadDestinationMap   ; 0x05
-|02B36E| dw Module09_2E_04                      ; 0x06
-|02B370| dw Module09_2E_07_LoadAuxGraphics      ; 0x07
-|02B372| dw Module09_2E_08_TriggerTilemapUpdate ; 0x08
-|02B374| dw Module09_2E_09_LoadPalettes         ; 0x09
-|02B376| dw Module09_2E_0A                      ; 0x0A
-|02B378| dw Module09_2E_0B                      ; 0x0B
-|02B37A| dw Module09_2E_0C_FinalizeWarp         ; 0x0C
+|02B362| dw Module09_2E_00_InitWhirlpool           ; 0x00
+|02B364| dw Module09_2E_01_FilterBlue              ; 0x01
+|02B366| dw Module09_2E_01_MoreBlue                ; 0x02
+|02B368| dw Module09_2E_03_FindDestination         ; 0x03
+|02B36A| dw Module09_2E_04_SetScreenAndAdvance     ; 0x04
+|02B36C| dw Module09_2E_05_LoadDestinationMap      ; 0x05
+|02B36E| dw Module09_2E_04_SetScreenAndAdvance     ; 0x06
+|02B370| dw Module09_2E_07_LoadAuxGraphics         ; 0x07
+|02B372| dw Module09_2E_08_TriggerTilemapUpdate    ; 0x08
+|02B374| dw Module09_2E_09_LoadPalettes            ; 0x09
+|02B376| dw Module09_2E_0A_RestoreRedGreen         ; 0x0A
+|02B378| dw Module09_2E_0B_UploadAndRestoreBlue    ; 0x0B
+|02B37A| dw Module09_2E_0C_FinalizeWarp            ; 0x0C
 
 ;===================================================================================================
 
@@ -9541,7 +9556,7 @@ Module09_2E_01_MoreBlue:
 
 ;===================================================================================================
 
-Module09_2E_0B:
+Module09_2E_0B_UploadAndRestoreBlue:
 |02B39B| JSL IncrementalVRAMUpload
 |02B39F| JSL PaletteFilter_WhirlpoolRestoreBlue
 
@@ -9549,7 +9564,7 @@ Module09_2E_0B:
 
 ;===================================================================================================
 
-Module09_2E_0A:
+Module09_2E_0A_RestoreRedGreen:
 |02B3A4| JSL PaletteFilter_WhirlpoolRestoreRedGreen
 
 |02B3A8| LDA.l $7EC007
@@ -9584,9 +9599,10 @@ Module09_2E_03_FindDestination:
 
 ;===================================================================================================
 
-Module09_2E_04:
+; Queues DOTMAP ($17) = $0D, then advances the whirlpool submodule
+Module09_2E_04_SetScreenAndAdvance:
 |02B3CF| LDA.b #$0D
-|02B3D1| STA.b $17
+|02B3D1| STA.b $17 ; DOTMAP
 
 |02B3D3| BRA AdvanceWhirlpooling
 
@@ -9699,10 +9715,10 @@ Module09_2E_0C_FinalizeWarp:
 
 ;===================================================================================================
 
-Module09_2F:
+Module09_2F_CreateTurtleRockPortal:
 |02B459| JSL CreateTurtleRockPortal
 
-|02B45D| STZ.b $11
+|02B45D| STZ.b $11 ; SUBMODE
 
 |02B45F| RTS
 
@@ -12090,7 +12106,7 @@ IntraroomTransitionCalculateLanding:
 
 ;===================================================================================================
 
-Module07_02_0D:
+Module07_02_0D_FilterAndWalkOutOfDoor:
 |02C09A| LDA.l $7EC005
 |02C09E| ORA.l $7EC006
 |02C0A2| BEQ TransitionLinkOutOfDoor
@@ -12389,12 +12405,13 @@ Overworld_FinalizeEntryOntoScreen:
 
 ;===================================================================================================
 
-Module09_1F:
+; Walks Link one pixel per frame from OWTRANDIR ($069C) until WALKOUT ($069A) expires
+Module09_1F_WalkOutAndResume:
 |02C1DB| JSL HandleLinkAnimation_FullLongEntry
 
 |02C1DF| LDY.b #$01
 
-|02C1E1| LDA.w $069C
+|02C1E1| LDA.w $069C ; OWTRANDIR
 |02C1E4| LSR A
 |02C1E5| BCS .positive_velocity
 
@@ -12434,13 +12451,13 @@ Module09_1F:
 |02C206| LDA.b $00
 |02C208| STA.b $30,X
 
-|02C20A| DEC.w $069A
+|02C20A| DEC.w $069A ; WALKOUT
 |02C20D| BNE .delay_mode
 
 |02C20F| LDA.b #$09
-|02C211| STA.b $10
-|02C213| STZ.b $11
-|02C215| STZ.b $B0
+|02C211| STA.b $10 ; MODE
+|02C213| STZ.b $11 ; SUBMODE
+|02C215| STZ.b $B0 ; SUBSUB
 
 .delay_mode
 |02C217| JSR Overworld_OperateCameraScroll
@@ -18450,7 +18467,8 @@ FindPartnerWhirlpoolExit:
 
 ;===================================================================================================
 
-Module09_21:
+; When OverworldScreenSize is nonzero, recenters the Map16 build origin before OverworldBuildMapAndTrigger
+Module09_21_RebuildMapForScreenSize:
 |02EA89| REP #$20
 
 |02EA8B| LDA.b $84

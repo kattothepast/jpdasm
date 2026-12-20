@@ -10265,11 +10265,11 @@ pool LinkToss
 |07B186| dw $000A, $0017, $0012, $0012
 |07B18E| dw $0008, $0008, $FFFE, $0011
 
-; TODO name each
+; Compared against Link's facing tile; values.asm names $50–$57 as liftables
 .liftable_tiles
-|07B196| db $54, $52, $50, $FF
-|07B19A| db $51, $53, $55, $56
-|07B19E| db $57
+|07B196| db $54, $52, $50, $FF ; Hint tile / Sign, Gray rock, Green bush, $FF
+|07B19A| db $51, $53, $55, $56 ; Dark bush, Black rock, Big gray rock, Big black rock
+|07B19E| db $57 ; Bonk rocks
 
 .heavy_lift_animation_timers
 |07B19F| db   8,  24,   8,  24

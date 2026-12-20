@@ -46,7 +46,7 @@ Reset:
 ; repeat
 ;===================================================================================================
 MainGameLoop:
-|008034| LDA.b $12
+|008034| LDA.b $12 ; LAG
 |008036| BEQ MainGameLoop
 
 |008038| CLI
@@ -82,7 +82,7 @@ MainGameLoop:
 .skip_frame
 |00805A| JSR PrepareOAMForTransfer
 
-|00805D| STZ.b $12
+|00805D| STZ.b $12 ; LAG
 
 |00805F| BRA MainGameLoop
 
@@ -207,7 +207,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 RunModule:
-|0080B5| LDY.b $10
+|0080B5| LDY.b $10 ; MODE
 
 |0080B7| LDA.w .low,Y
 |0080BA| STA.b $03
@@ -10134,7 +10134,7 @@ Do3bppToWRAM4bpp_RightPal:
 |00D6AD| RTS
 
 ;===================================================================================================
-; TODO document routine/better name
+; Decompresses the four BGSET2 ($0AA2) auxiliary sheets into the $7E6000 buffer
 ;===================================================================================================
 LoadTransAuxGFX:
 |00D6AE| PHB
@@ -10151,7 +10151,7 @@ LoadTransAuxGFX:
 
 |00D6BB| REP #$30
 
-|00D6BD| LDA.w $0AA2
+|00D6BD| LDA.w $0AA2 ; BGSET2
 |00D6C0| AND.w #$00FF
 |00D6C3| ASL A
 |00D6C4| ASL A
@@ -11488,8 +11488,7 @@ IncrementalVRAMUpload:
 |00DF59| RTL
 
 ;===================================================================================================
-; TODO document routine
-; needs better name too
+; Expands the $7E6000 3bpp auxiliary sheets to 4bpp, choosing left/right palettes from BGSET2 ($0AA2)
 ;===================================================================================================
 PrepTransAuxGfx:
 |00DF5A| LDA.b #$7E
@@ -11505,7 +11504,7 @@ PrepTransAuxGfx:
 
 |00DF6E| LDY.w #$00C0
 
-|00DF71| LDA.w $0AA2
+|00DF71| LDA.w $0AA2 ; BGSET2
 |00DF74| AND.w #$00FF
 |00DF77| CMP.w #$0020
 |00DF7A| BCC .left_side_palettes
@@ -16054,15 +16053,15 @@ NULL_00F7E1:
 ; But don't get used to me explaining nomenclature differences
 ;===================================================================================================
 Module0E_Interface:
-|00F800| LDA.b $1B
+|00F800| LDA.b $1B ; INDOORS
 |00F802| BEQ .outdoors
 
-|00F804| LDA.b $11
+|00F804| LDA.b $11 ; SUBMODE
 |00F806| CMP.b #$03
 |00F808| BNE .not_dungeon_map
 
 ; subsubmodule for maps
-|00F80A| LDA.w $0200
+|00F80A| LDA.w $0200 ; INTSUB
 |00F80D| BEQ .continue
 
 |00F80F| CMP.b #$07
@@ -16080,7 +16079,7 @@ Module0E_Interface:
 ;---------------------------------------------------------------------------------------------------
 
 .outdoors
-|00F81B| LDA.b $11
+|00F81B| LDA.b $11 ; SUBMODE
 |00F81D| CMP.b #$07
 |00F81F| BEQ .overworld_map
 
@@ -16088,7 +16087,7 @@ Module0E_Interface:
 |00F823| BNE .continue
 
 .overworld_map
-|00F825| LDA.w $0200
+|00F825| LDA.w $0200 ; INTSUB
 |00F828| BNE .skip_core
 
 ;---------------------------------------------------------------------------------------------------
@@ -16202,7 +16201,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 RunInterface:
-|00F89A| LDX.b $11
+|00F89A| LDX.b $11 ; SUBMODE
 
 |00F89C| LDA.l .low,X
 |00F8A0| STA.b $00
@@ -16218,7 +16217,7 @@ RunInterface:
 ;===================================================================================================
 
 Module0E_05_DesertPrayer:
-|00F8B1| LDA.b $B0
+|00F8B1| LDA.b $B0 ; SUBSUB
 |00F8B3| JSL JumpTableLong
 |00F8B7| dl ResetTransitionPropsAndAdvance_ResetInterface_long
 |00F8BA| dl ApplyPaletteFilter

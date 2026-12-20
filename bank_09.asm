@@ -6915,35 +6915,35 @@ Follower_NoTimedMessage:
 |09A0CA| BRL NotLiterallyFollowing
 
 ;===================================================================================================
-; TODO name modes
+; Skips follower AI during flute, overworld mirror warp, item menu, and text
 FollowerGameModeTest:
 |09A0CD| SEP #$20
 
-|09A0CF| LDA.w $02E4
+|09A0CF| LDA.w $02E4 ; CUTSCENE
 |09A0D2| BNE .dont_do_anything
 
-|09A0D4| LDX.b $10
-|09A0D6| LDY.b $11
+|09A0D4| LDX.b $10 ; MODE
+|09A0D6| LDY.b $11 ; SUBMODE
 
-|09A0D8| CPY.b #$0A
+|09A0D8| CPY.b #$0A ; Module0E_0A_FluteMenu
 |09A0DA| BEQ .dont_do_anything
 
-|09A0DC| CPX.b #$09
+|09A0DC| CPX.b #$09 ; Module09_Overworld
 |09A0DE| BNE .not_overworld
 
-|09A0E0| CPY.b #$23
+|09A0E0| CPY.b #$23 ; Module09_MirrorWarp
 |09A0E2| BEQ .dont_do_anything
 
 ;---------------------------------------------------------------------------------------------------
 
 .not_overworld
-|09A0E4| CPX.b #$0E
+|09A0E4| CPX.b #$0E ; Module0E_Interface
 |09A0E6| BNE .not_text_mode
 
-|09A0E8| CPY.b #$01
+|09A0E8| CPY.b #$01 ; Module0E_01_ItemMenu
 |09A0EA| BEQ .dont_do_anything
 
-|09A0EC| CPY.b #$02
+|09A0EC| CPY.b #$02 ; Module0E_02_RenderText
 |09A0EE| BNE .not_text_mode
 
 .dont_do_anything
@@ -20957,7 +20957,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 Module12_GameOver:
-|09F290| LDA.b $11
+|09F290| LDA.b $11 ; SUBMODE
 |09F292| ASL A
 |09F293| TAX
 
@@ -21891,15 +21891,15 @@ GameOver_ResituateLink:
 pool Module17_SaveAndQuit
 
 .submodules
-|09F798| dw Module17_00
-|09F79A| dw Module17_01
+|09F798| dw Module17_00_AdvanceToFade
+|09F79A| dw Module17_01_FadeOut
 
 endpool
 
 ;---------------------------------------------------------------------------------------------------
 
 Module17_SaveAndQuit:
-|09F79C| LDA.b $11
+|09F79C| LDA.b $11 ; SUBMODE
 |09F79E| ASL A
 |09F79F| TAX
 
@@ -21915,13 +21915,13 @@ Module17_SaveAndQuit:
 ; This submodule is probably super short so that the submode is nonzero
 ; but really, they could have just written it every frame
 ; and skipped the submodulization
-Module17_00:
-|09F7AC| INC.b $11
+Module17_00_AdvanceToFade:
+|09F7AC| INC.b $11 ; SUBMODE
 
 ;===================================================================================================
 
-Module17_01:
-|09F7AE| DEC.b $13 ; darken the screen every frame
+Module17_01_FadeOut:
+|09F7AE| DEC.b $13 ; INIDISPQ; darken the screen every frame
 |09F7B0| BNE EXIT_09F797
 
 |09F7B2| LDA.b #$0F
