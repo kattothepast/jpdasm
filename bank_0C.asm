@@ -14443,6 +14443,7 @@ AttractDramatize_Agahnim:
 
 |0CF270| JMP.w (.vectors,X)
 
+; The jump table for |0CF270| JMP.w (.vectors,X) follows.
 .vectors
 |0CF273| dw Dramaghanim_WaitForCue
 |0CF275| dw Dramaghanim_MoveAndSpin

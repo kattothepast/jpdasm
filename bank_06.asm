@@ -17111,6 +17111,7 @@ Octorock_ShootEmUp:
 
 |06D452| RTS
 
+; The jump table for |06D44B| LDA.w .vectors,Y follows.
 .vectors
 |06D453| dw Octorok_ShootSingle ; Sprite 08
 |06D455| dw $0000
