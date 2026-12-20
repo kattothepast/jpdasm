@@ -214,6 +214,7 @@ LinkControlHandler:
 
 ;===================================================================================================
 
+; The pointer table entry is |078041| dw LinkState_Default.
 LinkState_Default:
 |078109| JSR CacheCameraPropertiesIfOutdoors
 
@@ -675,6 +676,7 @@ HandleBunnyTransformation:
 
 ;===================================================================================================
 
+; The pointer table entry is |078079| dw LinkState_TemporaryBunny.
 LinkState_TemporaryBunny:
 |07835F| LDA.w $03F5
 |078362| ORA.w $03F6
@@ -723,6 +725,7 @@ LinkState_TemporaryBunny:
 
 ;===================================================================================================
 
+; The pointer table entry is |07806F| dw LinkState_Bunny.
 LinkState_Bunny:
 |07839B| JSR CacheCameraPropertiesIfOutdoors
 
@@ -887,6 +890,7 @@ LinkState_Bunny:
 
 ;===================================================================================================
 
+; The pointer table entry is |078071| dw LinkState_HoldingBigRock.
 LinkState_HoldingBigRock:
 |07847B| LDA.b $4D
 |07847D| BEQ .no_recoil
@@ -1069,6 +1073,7 @@ StartEtherTabletCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |078073| dw LinkState_ReceivingEther.
 LinkState_ReceivingEther:
 |07856A| STZ.b $4D
 |07856C| STZ.b $46
@@ -1199,6 +1204,7 @@ StartBombosTabletCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |078075| dw LinkState_ReceivingBombos.
 LinkState_ReceivingBombos:
 |0785F5| STZ.b $4D
 |0785F7| STZ.b $46
@@ -1320,6 +1326,7 @@ InitiateDesertCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |078077| dw LinkState_ReadingDesertTablet.
 LinkState_ReadingDesertTablet:
 |078675| DEC.b $3C
 
@@ -1385,6 +1392,7 @@ HandleSomariaAndGraves:
 ;===================================================================================================
 ; State 0x02 and 0x06
 ;===================================================================================================
+; The pointer table entries are |078045| dw LinkState_Recoil and |07804D| dw LinkState_Recoil.
 LinkState_Recoil:
 ; Cache POSY/POSX. The stores look interleaved because CALC keeps the low bytes
 ; in $3E/$3F and the high bytes in $40/$41.
@@ -1743,6 +1751,7 @@ HandleLinkRecoilVelocity:
 ;===================================================================================================
 ; Appears completely unused
 ;===================================================================================================
+; The pointer table entry is |07804B| dw LinkState_OnIce.
 LinkState_OnIce:
 |07886C| LDA.b $1B
 |07886E| BNE .indoors
@@ -1949,6 +1958,7 @@ HandleChangeInZVelocity:
 
 ;===================================================================================================
 
+; The pointer table entry is |078057| dw LinkState_HoppingSouthOW.
 LinkState_HoppingSouthOW:
 |078948| LDA.b #$01
 |07894A| STA.b $66
@@ -2383,6 +2393,7 @@ FindTileToLandOnSouth:
 
 ;===================================================================================================
 
+; The pointer table entry is |078059| dw LinkState_HoppingHorizontallyOW.
 LinkState_HoppingHorizontallyOW:
 |078B6E| LDX.b #$01
 
@@ -2593,6 +2604,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |07805F| dw LinkState_0F and |078061| dw LinkState_0F.
 LinkState_0F:
 |078C63| LDY.b #$03
 
@@ -2861,6 +2873,7 @@ FindHorizontalHopTile:
 
 ;===================================================================================================
 
+; The pointer table entry is |07805B| dw LinkState_HoppingDiagonallyUpOW.
 LinkState_HoppingDiagonallyUpOW:
 |078DC0| STZ.w $0351
 
@@ -2917,6 +2930,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |07805D| dw LinkState_HoppingDiagonallyDownOW.
 LinkState_HoppingDiagonallyDownOW:
 |078E0F| LDY.b #$03
 
@@ -3255,6 +3269,7 @@ FollowerDashReplacement:
 
 ;===================================================================================================
 
+; The pointer table entry is |078063| dw LinkState_Dashing.
 LinkState_Dashing:
 |078F80| JSR CacheCameraPropertiesIfOutdoors
 
@@ -3616,6 +3631,7 @@ LinkState_Dashing:
 
 ;===================================================================================================
 
+; The pointer table entry is |078065| dw LinkState_ExitingDash.
 LinkState_ExitingDash:
 |079158| JSR CacheCameraPropertiesIfOutdoors
 
@@ -3927,6 +3943,7 @@ PitFallDetectionFlags:
 
 ;===================================================================================================
 
+; The pointer table entry is |078043| dw LinkState_Pits.
 LinkState_Pits:
 |0792CD| STZ.b $67
 
@@ -4621,6 +4638,7 @@ MaxSwimAcceleration:
 
 ;===================================================================================================
 
+; The pointer table entry is |078049| dw LinkState_Swimming.
 LinkState_Swimming:
 |079632| LDA.b $4D
 |079634| BEQ .not_diving
@@ -5248,6 +5266,7 @@ SetMaxAccel:
 
 ;===================================================================================================
 
+; The pointer table entry is |07804F| dw LinkState_Zapped.
 LinkState_Zapped:
 |07995C| JSR CacheCameraPropertiesIfOutdoors
 |07995F| JSL HandleZapMosaic
@@ -5291,6 +5310,7 @@ LinkState_Zapped:
 
 ;===================================================================================================
 
+; The pointer table entry is |07806B| dw LinkState_ShowingOffItem.
 LinkState_ShowingOffItem:
 |07999C| RTS
 
@@ -5456,6 +5476,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |07806D| dw LinkState_Sleeping.
 LinkState_Sleeping:
 |079A4A| LDA.w $037C
 |079A4D| ASL A
@@ -6454,6 +6475,7 @@ RodAndCaneAnimationTimer:
 
 ;===================================================================================================
 
+; The pointer table entries are |079ADE| dw LinkItem_Rod and |079AE0| dw LinkItem_Rod.
 LinkItem_Rod:
 |079EDF| BIT.b $3A
 |079EE1| BVS .in_action
@@ -6581,6 +6603,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079ADC| dw LinkItem_Hammer.
 LinkItem_Hammer:
 |079F6B| LDA.w $0301
 |079F6E| AND.b #$10
@@ -6696,6 +6719,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079ADA| dw LinkItem_Bow.
 LinkItem_Bow:
 |079FF6| BIT.b $3A
 |079FF8| BVS .in_action
@@ -6833,6 +6857,7 @@ LinkItem_Bow:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AD8| dw LinkItem_Boomerang.
 LinkItem_Boomerang:
 |07A0AB| BIT.b $3A
 |07A0AD| BVS .in_action
@@ -6928,6 +6953,7 @@ LinkItem_Boomerang:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AD6| dw LinkItem_Bombs.
 LinkItem_Bombs:
 |07A128| LDA.b $6C
 |07A12A| BNE EXIT_07A14A
@@ -6957,6 +6983,7 @@ LinkItem_Bombs:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AEA| dw LinkItem_Bottle.
 LinkItem_Bottle:
 |07A14B| JSR TestYButton
 |07A14E| BCC EXIT_07A14A
@@ -7142,6 +7169,7 @@ UNREACHABLE_07A23A:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AE6| dw LinkItem_Lamp.
 LinkItem_Lamp:
 |07A23D| LDA.b $6C
 |07A23F| BNE EXIT_07A278
@@ -7205,6 +7233,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |079AE8| dw LinkItem_Powder.
 LinkItem_Powder:
 |07A283| BIT.b $3A
 |07A285| BVS .in_use
@@ -7304,6 +7333,7 @@ LinkItem_Powder:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AE4| dw LinkItem_ShovelAndFlute.
 LinkItem_ShovelAndFlute:
 |07A303| LDA.l $7EF34C
 |07A307| BEQ EXIT_07A302
@@ -7599,6 +7629,7 @@ CallForDuckIndoors:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AEC| dw LinkItem_Book.
 LinkItem_Book:
 |07A461| BIT.b $3A
 |07A463| BVS .exit
@@ -7632,6 +7663,7 @@ LinkItem_Book:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AF4| dw LinkItem_Ether.
 LinkItem_Ether:
 |07A484| JSR TestYButton
 |07A487| BCC .exit
@@ -7714,6 +7746,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |078051| dw LinkState_UsingEther.
 LinkState_UsingEther:
 |07A4FF| INC.w $0FC1
 
@@ -7789,6 +7822,7 @@ LinkState_UsingEther:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AF2| dw LinkItem_Bombos.
 LinkItem_Bombos:
 |07A559| JSR TestYButton
 |07A55C| BCC .exit
@@ -7877,6 +7911,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |078053| dw LinkState_UsingBombos.
 LinkState_UsingBombos:
 |07A5E7| INC.w $0FC1
 
@@ -7946,6 +7981,7 @@ LinkState_UsingBombos:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AF6| dw LinkItem_Quake.
 LinkItem_Quake:
 |07A63B| JSR TestYButton
 |07A63E| BCC .exit
@@ -8037,6 +8073,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |078055| dw LinkState_UsingQuake.
 LinkState_UsingQuake:
 |07A6C6| INC.w $0FC1
 
@@ -8252,6 +8289,7 @@ SpinAttack:
 
 ;===================================================================================================
 
+; The pointer table entries are |078047| dw LinkState_SpinAttack and |07807D| dw LinkState_SpinAttack.
 LinkState_SpinAttack:
 |07A7F4| JSR CacheCameraPropertiesIfOutdoors
 
@@ -8481,6 +8519,7 @@ UNREACHABLE_07A8DC:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AFC| dw LinkItem_Mirror.
 LinkItem_Mirror:
 |07A90A| BIT.b $3A
 |07A90C| BVS .continue
@@ -8601,6 +8640,7 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; The pointer table entry is |078069| dw LinkState_CrossingWorlds.
 LinkState_CrossingWorlds:
 |07A99A| JSL ResetLinkProperties_B
 
@@ -8916,6 +8956,7 @@ HandleFollowersAfterMirroring:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AF0| dw LinkItem_Hookshot.
 LinkItem_Hookshot:
 ; y press?
 |07AB0E| LDA.b $3A
@@ -9004,6 +9045,7 @@ Hookdrag:
 
 ;===================================================================================================
 
+; The pointer table entry is |078067| dw LinkState_Hookshotting.
 LinkState_Hookshotting:
 |07AB65| STZ.w $0373
 |07AB68| STZ.b $4D
@@ -9456,6 +9498,7 @@ CapeSapTimers:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AFA| dw LinkItem_Cape.
 LinkItem_Cape:
 |07ADAA| LDA.b $55
 |07ADAC| BNE .cape_active
@@ -9660,6 +9703,7 @@ HandleCapePassive:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AF8| dw LinkItem_CaneOfSomaria.
 LinkItem_CaneOfSomaria:
 |07AEA9| BIT.b $3A
 |07AEAB| BVS .in_action
@@ -9763,6 +9807,7 @@ ByrnaAnimationTimers:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AEE| dw LinkItem_CaneOfByrna.
 LinkItem_CaneOfByrna:
 |07AF27| JSR SearchForByrnaSpark
 |07AF2A| BCS EXIT_07AF23
@@ -9905,6 +9950,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |079AE2| dw LinkItem_Net.
 LinkItem_Net:
 |07AFE1| BIT.b $3A
 |07AFE3| BVS .in_action
@@ -10773,6 +10819,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; GRABBING ($0376) nonzero starts the strain timers; releasing A returns to LINKSTATE 00
+; The pointer table entry is |07807B| dw LinkState_TreePull.
 LinkState_TreePull:
 |07B3FF| JSR CacheCameraPropertiesIfOutdoors
 
@@ -18753,6 +18800,7 @@ ExecuteTileDetection_overworld:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7C3| dw TileBehavior_StandardCollision, |07D7C5| dw TileBehavior_StandardCollision, |07D7C7| dw TileBehavior_StandardCollision, |07D7C9| dw TileBehavior_StandardCollision, |07D7D7| dw TileBehavior_StandardCollision, |07D80D| dw TileBehavior_StandardCollision, |07D847| dw TileBehavior_StandardCollision, |07D899| dw TileBehavior_StandardCollision, |07D89B| dw TileBehavior_StandardCollision, |07D89D| dw TileBehavior_StandardCollision, |07D89F| dw TileBehavior_StandardCollision, |07DA15| dw TileBehavior_StandardCollision, |07DA17| dw TileBehavior_StandardCollision, |07DA19| dw TileBehavior_StandardCollision, |07DA5F| dw TileBehavior_StandardCollision, and |07DA99| dw TileBehavior_StandardCollision.
 TileBehavior_StandardCollision:
 |07DC39| LDA.b $0A
 |07DC3B| TSB.b $0E
@@ -18760,6 +18808,7 @@ TileBehavior_StandardCollision:
 ;===================================================================================================
 ; These do absolutely nothing.
 ;===================================================================================================
+; The pointer table entries are |07D7C1| dw TileBehavior_Nothing, |07D7CB| dw TileBehavior_Nothing, |07D7CD| dw TileBehavior_Nothing, |07D7CF| dw TileBehavior_Nothing, |07D7E9| dw TileBehavior_Nothing, |07D7EB| dw TileBehavior_Nothing, |07D7ED| dw TileBehavior_Nothing, |07D7EF| dw TileBehavior_Nothing, |07D803| dw TileBehavior_Nothing, |07D807| dw TileBehavior_Nothing, |07D809| dw TileBehavior_Nothing, |07D80B| dw TileBehavior_Nothing, |07D831| dw TileBehavior_Nothing, |07D833| dw TileBehavior_Nothing, |07D835| dw TileBehavior_Nothing, |07D837| dw TileBehavior_Nothing, |07D839| dw TileBehavior_Nothing, |07D843| dw TileBehavior_Nothing, |07D845| dw TileBehavior_Nothing, |07D84B| dw TileBehavior_Nothing, |07D84F| dw TileBehavior_Nothing, |07D853| dw TileBehavior_Nothing, |07D859| dw TileBehavior_Nothing, |07D85B| dw TileBehavior_Nothing, |07D85D| dw TileBehavior_Nothing, |07D85F| dw TileBehavior_Nothing, |07D87D| dw TileBehavior_Nothing, |07D87F| dw TileBehavior_Nothing, |07D883| dw TileBehavior_Nothing, |07D885| dw TileBehavior_Nothing, |07D889| dw TileBehavior_Nothing, |07D88B| dw TileBehavior_Nothing, |07D88D| dw TileBehavior_Nothing, |07D90D| dw TileBehavior_Nothing, |07D90F| dw TileBehavior_Nothing, |07D93D| dw TileBehavior_Nothing, |07D93F| dw TileBehavior_Nothing, |07D961| dw TileBehavior_Nothing, |07D963| dw TileBehavior_Nothing, |07D965| dw TileBehavior_Nothing, |07D967| dw TileBehavior_Nothing, |07D969| dw TileBehavior_Nothing, |07D96B| dw TileBehavior_Nothing, |07D96D| dw TileBehavior_Nothing, |07D96F| dw TileBehavior_Nothing, |07D971| dw TileBehavior_Nothing, |07D973| dw TileBehavior_Nothing, |07D975| dw TileBehavior_Nothing, |07D977| dw TileBehavior_Nothing, |07D979| dw TileBehavior_Nothing, |07D97B| dw TileBehavior_Nothing, |07D97D| dw TileBehavior_Nothing, |07D97F| dw TileBehavior_Nothing, |07D981| dw TileBehavior_Nothing, |07D983| dw TileBehavior_Nothing, |07D985| dw TileBehavior_Nothing, |07D987| dw TileBehavior_Nothing, |07D989| dw TileBehavior_Nothing, |07D98B| dw TileBehavior_Nothing, |07D98D| dw TileBehavior_Nothing, |07D98F| dw TileBehavior_Nothing, |07D991| dw TileBehavior_Nothing, |07D993| dw TileBehavior_Nothing, |07D995| dw TileBehavior_Nothing, |07D997| dw TileBehavior_Nothing, |07D999| dw TileBehavior_Nothing, |07D99B| dw TileBehavior_Nothing, |07D99D| dw TileBehavior_Nothing, and |07D99F| dw TileBehavior_Nothing.
 TileBehavior_Nothing:
 |07DC3D| RTS
 
@@ -18773,12 +18822,14 @@ TileBehavior_SlopeMasks:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7F1| dw TileBehavior_SlopeOuter, |07D7F3| dw TileBehavior_SlopeOuter, |07D7F5| dw TileBehavior_SlopeOuter, |07D7F7| dw TileBehavior_SlopeOuter, |07DA43| dw TileBehavior_SlopeOuter, |07DA45| dw TileBehavior_SlopeOuter, |07DA47| dw TileBehavior_SlopeOuter, and |07DA49| dw TileBehavior_SlopeOuter.
 TileBehavior_SlopeOuter:
 |07DC46| LDA.b $0A
 |07DC48| TSB.b $38
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7E1| dw TileBehavior_Slope, |07D7E3| dw TileBehavior_Slope, |07D7E5| dw TileBehavior_Slope, |07D7E7| dw TileBehavior_Slope, |07DA33| dw TileBehavior_Slope, |07DA35| dw TileBehavior_Slope, |07DA37| dw TileBehavior_Slope, and |07DA39| dw TileBehavior_Slope.
 TileBehavior_Slope:
 |07DC4A| LDA.b $0A
 |07DC4C| TSB.b $0C
@@ -18795,6 +18846,7 @@ TileBehavior_Slope:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7FB| dw TileBehavior_NorthSingleLayerStairs and |07DA4D| dw TileBehavior_NorthSingleLayerStairs.
 TileBehavior_NorthSingleLayerStairs:
 |07DC5B| LDA.b $06
 |07DC5D| STA.b $76
@@ -18806,6 +18858,7 @@ TileBehavior_NorthSingleLayerStairs:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7FD| dw TileBehavior_NorthSwapLayerStairs, |07D7FF| dw TileBehavior_NorthSwapLayerStairs, |07DA4F| dw TileBehavior_NorthSwapLayerStairs, and |07DA51| dw TileBehavior_NorthSwapLayerStairs.
 TileBehavior_NorthSwapLayerStairs:
 |07DC66| LDA.b $06
 |07DC68| STA.b $76
@@ -18815,6 +18868,7 @@ TileBehavior_NorthSwapLayerStairs:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D805| dw TileBehavior_ManualStairs, |07D821| dw TileBehavior_ManualStairs, |07D823| dw TileBehavior_ManualStairs, |07D825| dw TileBehavior_ManualStairs, |07D827| dw TileBehavior_ManualStairs, |07D829| dw TileBehavior_ManualStairs, |07D82B| dw TileBehavior_ManualStairs, |07D82D| dw TileBehavior_ManualStairs, |07D82F| dw TileBehavior_ManualStairs, |07DA57| dw TileBehavior_ManualStairs, |07DA73| dw TileBehavior_ManualStairs, |07DA75| dw TileBehavior_ManualStairs, |07DA77| dw TileBehavior_ManualStairs, |07DA79| dw TileBehavior_ManualStairs, |07DA7B| dw TileBehavior_ManualStairs, |07DA7D| dw TileBehavior_ManualStairs, |07DA7F| dw TileBehavior_ManualStairs, and |07DA81| dw TileBehavior_ManualStairs.
 TileBehavior_ManualStairs:
 |07DC6F| LDA.b $0A
 |07DC71| TSB.b $58
@@ -18823,6 +18877,7 @@ TileBehavior_ManualStairs:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D801| dw TileBehavior_Pit, |07D921| dw TileBehavior_Pit, |07D923| dw TileBehavior_Pit, |07D925| dw TileBehavior_Pit, |07D927| dw TileBehavior_Pit, |07D929| dw TileBehavior_Pit, |07D92B| dw TileBehavior_Pit, |07D92D| dw TileBehavior_Pit, |07D92F| dw TileBehavior_Pit, |07D931| dw TileBehavior_Pit, |07D933| dw TileBehavior_Pit, |07D935| dw TileBehavior_Pit, |07D937| dw TileBehavior_Pit, |07D939| dw TileBehavior_Pit, |07D93B| dw TileBehavior_Pit, |07DA53| dw TileBehavior_Pit, |07DB73| dw TileBehavior_Pit, |07DB75| dw TileBehavior_Pit, |07DB77| dw TileBehavior_Pit, |07DB79| dw TileBehavior_Pit, |07DB7B| dw TileBehavior_Pit, |07DB7D| dw TileBehavior_Pit, |07DB7F| dw TileBehavior_Pit, |07DB81| dw TileBehavior_Pit, |07DB83| dw TileBehavior_Pit, |07DB85| dw TileBehavior_Pit, |07DB87| dw TileBehavior_Pit, |07DB89| dw TileBehavior_Pit, |07DB8B| dw TileBehavior_Pit, and |07DB8D| dw TileBehavior_Pit.
 TileBehavior_Pit:
 |07DC74| LDA.w $02F5
 |07DC77| AND.w #$00FF
@@ -18836,6 +18891,7 @@ TileBehavior_Pit:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7D9| dw TileBehavior_OverlayMask_0C and |07DA2B| dw TileBehavior_OverlayMask_0C.
 TileBehavior_OverlayMask_0C:
 |07DC81| LDA.b $0A
 |07DC83| TSB.w $0320
@@ -18844,6 +18900,7 @@ TileBehavior_OverlayMask_0C:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7DD| dw TileBehavior_GanonIce and |07DA2F| dw TileBehavior_GanonIce.
 TileBehavior_GanonIce:
 |07DC87| LDA.b $0A
 |07DC89| TSB.w $0348
@@ -18852,6 +18909,7 @@ TileBehavior_GanonIce:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7DF| dw TileBehavior_PalaceIce and |07DA31| dw TileBehavior_PalaceIce.
 TileBehavior_PalaceIce:
 |07DC8D| LDA.b $0A
 
@@ -18866,6 +18924,7 @@ TileBehavior_PalaceIce:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D941| dw TileBehavior_LightableTorch, |07D943| dw TileBehavior_LightableTorch, |07D945| dw TileBehavior_LightableTorch, |07D947| dw TileBehavior_LightableTorch, |07D949| dw TileBehavior_LightableTorch, |07D94B| dw TileBehavior_LightableTorch, |07D94D| dw TileBehavior_LightableTorch, |07D94F| dw TileBehavior_LightableTorch, |07D951| dw TileBehavior_LightableTorch, |07D953| dw TileBehavior_LightableTorch, |07D955| dw TileBehavior_LightableTorch, |07D957| dw TileBehavior_LightableTorch, |07D959| dw TileBehavior_LightableTorch, |07D95B| dw TileBehavior_LightableTorch, |07D95D| dw TileBehavior_LightableTorch, |07D95F| dw TileBehavior_LightableTorch, |07DB93| dw TileBehavior_LightableTorch, |07DB95| dw TileBehavior_LightableTorch, |07DB97| dw TileBehavior_LightableTorch, |07DB99| dw TileBehavior_LightableTorch, |07DB9B| dw TileBehavior_LightableTorch, |07DB9D| dw TileBehavior_LightableTorch, |07DB9F| dw TileBehavior_LightableTorch, |07DBA1| dw TileBehavior_LightableTorch, |07DBA3| dw TileBehavior_LightableTorch, |07DBA5| dw TileBehavior_LightableTorch, |07DBA7| dw TileBehavior_LightableTorch, |07DBA9| dw TileBehavior_LightableTorch, |07DBAB| dw TileBehavior_LightableTorch, |07DBAD| dw TileBehavior_LightableTorch, |07DBAF| dw TileBehavior_LightableTorch, and |07DBB1| dw TileBehavior_LightableTorch.
 TileBehavior_LightableTorch:
 |07DC97| LDA.b $0A
 |07DC99| TSB.b $0E
@@ -18875,6 +18934,7 @@ TileBehavior_LightableTorch:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7D1| dw TileBehavior_DeepWater and |07DA23| dw TileBehavior_DeepWater.
 TileBehavior_DeepWater:
 |07DC9F| LDA.b $0A
 |07DCA1| TSB.w $0341
@@ -18883,6 +18943,7 @@ TileBehavior_DeepWater:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7D5| dw TileBehavior_ShortWaterLadder and |07DA27| dw TileBehavior_ShortWaterLadder.
 TileBehavior_ShortWaterLadder:
 |07DCA5| LDA.b $0A
 |07DCA7| TSB.w $0343
@@ -18891,6 +18952,7 @@ TileBehavior_ShortWaterLadder:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7F9| dw TileBehavior_OverlayMask_1C and |07DA4B| dw TileBehavior_OverlayMask_1C.
 TileBehavior_OverlayMask_1C:
 |07DCAB| LDA.b $0A
 |07DCAD| TSB.w $034C
@@ -18899,6 +18961,7 @@ TileBehavior_OverlayMask_1C:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D8E1| dw TileBehavior_LayerToggleShutterDoor, |07D8E3| dw TileBehavior_LayerToggleShutterDoor, |07D8E5| dw TileBehavior_LayerToggleShutterDoor, |07D8E7| dw TileBehavior_LayerToggleShutterDoor, |07D8E9| dw TileBehavior_LayerToggleShutterDoor, |07D8EB| dw TileBehavior_LayerToggleShutterDoor, |07D8ED| dw TileBehavior_LayerToggleShutterDoor, |07D8EF| dw TileBehavior_LayerToggleShutterDoor, |07DB33| dw TileBehavior_LayerToggleShutterDoor, |07DB35| dw TileBehavior_LayerToggleShutterDoor, |07DB37| dw TileBehavior_LayerToggleShutterDoor, |07DB39| dw TileBehavior_LayerToggleShutterDoor, |07DB3B| dw TileBehavior_LayerToggleShutterDoor, |07DB3D| dw TileBehavior_LayerToggleShutterDoor, |07DB3F| dw TileBehavior_LayerToggleShutterDoor, and |07DB41| dw TileBehavior_LayerToggleShutterDoor.
 TileBehavior_LayerToggleShutterDoor:
 |07DCB1| LDA.b $EF
 |07DCB3| AND.w #$FF00
@@ -18909,6 +18972,7 @@ TileBehavior_LayerToggleShutterDoor:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D8F1| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F3| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F5| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F7| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F9| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8FB| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8FD| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8FF| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D911| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D913| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D915| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D917| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D919| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D91B| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D91D| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D91F| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB43| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB45| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB47| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB49| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB4B| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB4D| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB4F| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB51| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB63| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB65| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB67| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB69| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB6B| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB6D| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB6F| dw TileBehavior_LayerAndDungeonToggleShutterDoor, and |07DB71| dw TileBehavior_LayerAndDungeonToggleShutterDoor.
 TileBehavior_LayerAndDungeonToggleShutterDoor:
 |07DCBD| LDA.b $EF
 |07DCBF| AND.w #$FF00
@@ -18919,6 +18983,7 @@ TileBehavior_LayerAndDungeonToggleShutterDoor:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D905| dw TileBehavior_DungeonToggleShutterDoor, |07D907| dw TileBehavior_DungeonToggleShutterDoor, |07DB57| dw TileBehavior_DungeonToggleShutterDoor, and |07DB59| dw TileBehavior_DungeonToggleShutterDoor.
 TileBehavior_DungeonToggleShutterDoor:
 |07DCC9| LDA.b $EF
 |07DCCB| AND.w #$FF00
@@ -18927,6 +18992,7 @@ TileBehavior_DungeonToggleShutterDoor:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D8C5| dw TileBehavior_ShutterDoor, |07D8C7| dw TileBehavior_ShutterDoor, |07DB17| dw TileBehavior_ShutterDoor, and |07DB19| dw TileBehavior_ShutterDoor.
 TileBehavior_ShutterDoor:
 |07DCD3| LDA.b $0A
 |07DCD5| ASL A
@@ -18948,6 +19014,7 @@ TileBehavior_ShutterDoor:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D901| dw TileBehavior_DungeonToggleManualDoor, |07D903| dw TileBehavior_DungeonToggleManualDoor, |07D909| dw TileBehavior_DungeonToggleManualDoor, |07D90B| dw TileBehavior_DungeonToggleManualDoor, |07DB53| dw TileBehavior_DungeonToggleManualDoor, |07DB55| dw TileBehavior_DungeonToggleManualDoor, |07DB5B| dw TileBehavior_DungeonToggleManualDoor, and |07DB5D| dw TileBehavior_DungeonToggleManualDoor.
 TileBehavior_DungeonToggleManualDoor:
 |07DCE9| LDA.b $EF
 |07DCEB| AND.w #$FF00
@@ -18956,6 +19023,7 @@ TileBehavior_DungeonToggleManualDoor:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D8C1| dw TileBehavior_Door, |07D8C3| dw TileBehavior_Door, |07D8C9| dw TileBehavior_Door, |07D8CB| dw TileBehavior_Door, |07D8CD| dw TileBehavior_Door, |07D8CF| dw TileBehavior_Door, |07D8D1| dw TileBehavior_Door, |07D8D3| dw TileBehavior_Door, |07D8D5| dw TileBehavior_Door, |07D8D7| dw TileBehavior_Door, |07D8D9| dw TileBehavior_Door, |07D8DB| dw TileBehavior_Door, |07DB13| dw TileBehavior_Door, |07DB15| dw TileBehavior_Door, |07DB1B| dw TileBehavior_Door, |07DB1D| dw TileBehavior_Door, |07DB1F| dw TileBehavior_Door, |07DB21| dw TileBehavior_Door, |07DB23| dw TileBehavior_Door, |07DB25| dw TileBehavior_Door, |07DB27| dw TileBehavior_Door, |07DB29| dw TileBehavior_Door, |07DB2B| dw TileBehavior_Door, and |07DB2D| dw TileBehavior_Door.
 TileBehavior_Door:
 |07DCF3| LDA.b $0A
 |07DCF5| ASL A
@@ -18973,6 +19041,7 @@ TileBehavior_Door:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7D3| dw TileBehavior_ShallowWater and |07DA25| dw TileBehavior_ShallowWater.
 TileBehavior_ShallowWater:
 |07DD04| LDA.b $0A
 |07DD06| TSB.w $0359
@@ -19006,6 +19075,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |07D8A1| dw TileBehavior_ManipulablyReplaced, |07D8A3| dw TileBehavior_ManipulablyReplaced, |07D8A5| dw TileBehavior_ManipulablyReplaced, |07D8A7| dw TileBehavior_ManipulablyReplaced, |07D8A9| dw TileBehavior_ManipulablyReplaced, |07D8AB| dw TileBehavior_ManipulablyReplaced, |07D8AD| dw TileBehavior_ManipulablyReplaced, |07D8AF| dw TileBehavior_ManipulablyReplaced, |07D8B1| dw TileBehavior_ManipulablyReplaced, |07D8B3| dw TileBehavior_ManipulablyReplaced, |07D8B5| dw TileBehavior_ManipulablyReplaced, |07D8B7| dw TileBehavior_ManipulablyReplaced, |07D8B9| dw TileBehavior_ManipulablyReplaced, |07D8BB| dw TileBehavior_ManipulablyReplaced, |07D8BD| dw TileBehavior_ManipulablyReplaced, |07D8BF| dw TileBehavior_ManipulablyReplaced, |07DAF3| dw TileBehavior_ManipulablyReplaced, |07DAF5| dw TileBehavior_ManipulablyReplaced, |07DAF7| dw TileBehavior_ManipulablyReplaced, |07DAF9| dw TileBehavior_ManipulablyReplaced, |07DAFB| dw TileBehavior_ManipulablyReplaced, |07DAFD| dw TileBehavior_ManipulablyReplaced, |07DAFF| dw TileBehavior_ManipulablyReplaced, |07DB01| dw TileBehavior_ManipulablyReplaced, |07DB03| dw TileBehavior_ManipulablyReplaced, |07DB05| dw TileBehavior_ManipulablyReplaced, |07DB07| dw TileBehavior_ManipulablyReplaced, |07DB09| dw TileBehavior_ManipulablyReplaced, |07DB0B| dw TileBehavior_ManipulablyReplaced, |07DB0D| dw TileBehavior_ManipulablyReplaced, |07DB0F| dw TileBehavior_ManipulablyReplaced, and |07DB11| dw TileBehavior_ManipulablyReplaced.
 TileBehavior_ManipulablyReplaced:
 |07DD2A| LDA.b $0A
 |07DD2C| AND.w #$0002
@@ -19029,6 +19099,7 @@ TileBehavior_ManipulablyReplaced:
 
 ;===================================================================================================
 
+; The pointer table entry is |07DA29| dw TileBehavior_UnusedDeepWater.
 TileBehavior_UnusedDeepWater:
 |07DD45| LDA.b $06
 |07DD47| STA.b $76
@@ -19044,6 +19115,7 @@ TileBehavior_UnusedDeepWater:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D871| dw TileBehavior_Chest, |07D873| dw TileBehavior_Chest, |07D875| dw TileBehavior_Chest, |07D877| dw TileBehavior_Chest, |07D879| dw TileBehavior_Chest, |07D87B| dw TileBehavior_Chest, |07DAC3| dw TileBehavior_Chest, |07DAC5| dw TileBehavior_Chest, |07DAC7| dw TileBehavior_Chest, |07DAC9| dw TileBehavior_Chest, |07DACB| dw TileBehavior_Chest, and |07DACD| dw TileBehavior_Chest.
 TileBehavior_Chest:
 |07DD53| JSR TileBehavior_FlagManipulable
 
@@ -19087,12 +19159,14 @@ TileBehavior_FinishChest:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D83B| dw TileBehavior_SouthSingleLayerStairs and |07DA8D| dw TileBehavior_SouthSingleLayerStairs.
 TileBehavior_SouthSingleLayerStairs:
 |07DD86| LDA.b $06
 |07DD88| BRA TileBehavior_SouthAutoStairs
 
 ;===================================================================================================
 
+; The pointer table entries are |07D83D| dw TileBehavior_SouthSwapLayerStairs, |07D83F| dw TileBehavior_SouthSwapLayerStairs, |07DA8F| dw TileBehavior_SouthSwapLayerStairs, and |07DA91| dw TileBehavior_SouthSwapLayerStairs.
 TileBehavior_SouthSwapLayerStairs:
 |07DD8A| LDA.b $06
 
@@ -19114,6 +19188,7 @@ TileBehavior_SouthAutoStairs:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D849| dw TileBehavior_Spike and |07DA9B| dw TileBehavior_Spike.
 TileBehavior_Spike:
 ; [BUG] technically, this makes spike damage impossible with boulders on death mountain
 |07DD9A| LDA.w $0FFC
@@ -19140,6 +19215,7 @@ TileBehavior_Spike:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D7DB| dw TileBehavior_SpikeFloor and |07DA2D| dw TileBehavior_SpikeFloor.
 TileBehavior_SpikeFloor:
 |07DDB3| LDA.w $0FFC
 |07DDB6| BNE .no_damage
@@ -19160,6 +19236,7 @@ TileBehavior_SpikeFloor:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D80F| dw TileBehavior_Hookshottables and |07DA61| dw TileBehavior_Hookshottables.
 TileBehavior_Hookshottables:
 |07DDCA| LDA.b $0A
 |07DDCC| TSB.b $0E
@@ -19174,6 +19251,7 @@ TileBehavior_FlagManipulable:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D9A1| dw TileBehavior_FlaggableDoor, |07D9A3| dw TileBehavior_FlaggableDoor, |07D9A5| dw TileBehavior_FlaggableDoor, |07D9A7| dw TileBehavior_FlaggableDoor, |07D9A9| dw TileBehavior_FlaggableDoor, |07D9AB| dw TileBehavior_FlaggableDoor, |07D9AD| dw TileBehavior_FlaggableDoor, |07D9AF| dw TileBehavior_FlaggableDoor, |07D9B1| dw TileBehavior_FlaggableDoor, |07D9B3| dw TileBehavior_FlaggableDoor, |07D9B5| dw TileBehavior_FlaggableDoor, |07D9B7| dw TileBehavior_FlaggableDoor, |07D9B9| dw TileBehavior_FlaggableDoor, |07D9BB| dw TileBehavior_FlaggableDoor, |07D9BD| dw TileBehavior_FlaggableDoor, |07D9BF| dw TileBehavior_FlaggableDoor, |07DBF3| dw TileBehavior_FlaggableDoor, |07DBF5| dw TileBehavior_FlaggableDoor, |07DBF7| dw TileBehavior_FlaggableDoor, |07DBF9| dw TileBehavior_FlaggableDoor, |07DBFB| dw TileBehavior_FlaggableDoor, |07DBFD| dw TileBehavior_FlaggableDoor, |07DBFF| dw TileBehavior_FlaggableDoor, |07DC01| dw TileBehavior_FlaggableDoor, |07DC03| dw TileBehavior_FlaggableDoor, |07DC05| dw TileBehavior_FlaggableDoor, |07DC07| dw TileBehavior_FlaggableDoor, |07DC09| dw TileBehavior_FlaggableDoor, |07DC0B| dw TileBehavior_FlaggableDoor, |07DC0D| dw TileBehavior_FlaggableDoor, |07DC0F| dw TileBehavior_FlaggableDoor, and |07DC11| dw TileBehavior_FlaggableDoor.
 TileBehavior_FlaggableDoor:
 |07DDD4| LDA.b $0A
 |07DDD6| TSB.b $0E
@@ -19188,6 +19266,7 @@ TileBehavior_FlaggableDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |07D881| dw TileBehavior_RupeeTile.
 TileBehavior_RupeeTile:
 |07DDE0| LDX.b $BD
 
@@ -19219,6 +19298,7 @@ TileBehavior_RupeeTile:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D88F| dw TileBehavior_CrystalPeg_Up and |07DAE1| dw TileBehavior_CrystalPeg_Up.
 TileBehavior_CrystalPeg_Up:
 |07DE00| LDA.b $0A
 |07DE02| TSB.b $0E
@@ -19238,6 +19318,7 @@ TileBehavior_CrystalPeg_Up:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D891| dw TileBehavior_Conveyor_Upwards and |07DAE3| dw TileBehavior_Conveyor_Upwards.
 TileBehavior_Conveyor_Upwards:
 |07DE12| LDA.b $0A
 
@@ -19245,6 +19326,7 @@ TileBehavior_Conveyor_Upwards:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D893| dw TileBehavior_Conveyor_Downwards and |07DAE5| dw TileBehavior_Conveyor_Downwards.
 TileBehavior_Conveyor_Downwards:
 |07DE16| LDA.b $0A
 |07DE18| ASL A
@@ -19256,6 +19338,7 @@ TileBehavior_Conveyor_Downwards:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D895| dw TileBehavior_Conveyor_Leftwards and |07DAE7| dw TileBehavior_Conveyor_Leftwards.
 TileBehavior_Conveyor_Leftwards:
 |07DE1E| LDA.b $0A
 |07DE20| XBA
@@ -19264,6 +19347,7 @@ TileBehavior_Conveyor_Leftwards:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D897| dw TileBehavior_Conveyor_Rightwards and |07DAE9| dw TileBehavior_Conveyor_Rightwards.
 TileBehavior_Conveyor_Rightwards:
 |07DE23| LDA.b $0A
 |07DE25| XBA
@@ -19282,6 +19366,7 @@ TileBehavior_Conveyor:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D887| dw TileBehavior_MinigameChest and |07DAD9| dw TileBehavior_MinigameChest.
 TileBehavior_MinigameChest:
 |07DE2E| JSR TileBehavior_FlagManipulable
 
@@ -19292,6 +19377,7 @@ TileBehavior_MinigameChest:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D8DD| dw TileBehavior_Entrance, |07D8DF| dw TileBehavior_Entrance, |07DB2F| dw TileBehavior_Entrance, and |07DB31| dw TileBehavior_Entrance.
 TileBehavior_Entrance:
 |07DE38| JSR TileBehavior_Door
 
@@ -19305,6 +19391,7 @@ TileBehavior_Entrance:
 
 ;===================================================================================================
 
+; The pointer table entries are |07DA13| dw TileBehavior_NothingOW, |07DA1D| dw TileBehavior_NothingOW, |07DA1F| dw TileBehavior_NothingOW, |07DA21| dw TileBehavior_NothingOW, |07DA3B| dw TileBehavior_NothingOW, |07DA3D| dw TileBehavior_NothingOW, |07DA3F| dw TileBehavior_NothingOW, |07DA41| dw TileBehavior_NothingOW, |07DA55| dw TileBehavior_NothingOW, |07DA59| dw TileBehavior_NothingOW, |07DA5B| dw TileBehavior_NothingOW, |07DA5D| dw TileBehavior_NothingOW, |07DA83| dw TileBehavior_NothingOW, |07DA85| dw TileBehavior_NothingOW, |07DA87| dw TileBehavior_NothingOW, |07DA89| dw TileBehavior_NothingOW, |07DA8B| dw TileBehavior_NothingOW, |07DA95| dw TileBehavior_NothingOW, |07DA9D| dw TileBehavior_NothingOW, |07DAA1| dw TileBehavior_NothingOW, |07DAA5| dw TileBehavior_NothingOW, |07DACF| dw TileBehavior_NothingOW, |07DAD1| dw TileBehavior_NothingOW, |07DAD3| dw TileBehavior_NothingOW, |07DAD5| dw TileBehavior_NothingOW, |07DAD7| dw TileBehavior_NothingOW, |07DADB| dw TileBehavior_NothingOW, |07DADD| dw TileBehavior_NothingOW, |07DADF| dw TileBehavior_NothingOW, |07DAEB| dw TileBehavior_NothingOW, |07DAED| dw TileBehavior_NothingOW, |07DAEF| dw TileBehavior_NothingOW, |07DAF1| dw TileBehavior_NothingOW, |07DB5F| dw TileBehavior_NothingOW, |07DB61| dw TileBehavior_NothingOW, |07DB8F| dw TileBehavior_NothingOW, |07DB91| dw TileBehavior_NothingOW, |07DBB3| dw TileBehavior_NothingOW, |07DBB5| dw TileBehavior_NothingOW, |07DBB7| dw TileBehavior_NothingOW, |07DBB9| dw TileBehavior_NothingOW, |07DBBB| dw TileBehavior_NothingOW, |07DBBD| dw TileBehavior_NothingOW, |07DBBF| dw TileBehavior_NothingOW, |07DBC1| dw TileBehavior_NothingOW, |07DBC3| dw TileBehavior_NothingOW, |07DBC5| dw TileBehavior_NothingOW, |07DBC7| dw TileBehavior_NothingOW, |07DBC9| dw TileBehavior_NothingOW, |07DBCB| dw TileBehavior_NothingOW, |07DBCD| dw TileBehavior_NothingOW, |07DBCF| dw TileBehavior_NothingOW, |07DBD1| dw TileBehavior_NothingOW, |07DBD3| dw TileBehavior_NothingOW, |07DBD5| dw TileBehavior_NothingOW, |07DBD7| dw TileBehavior_NothingOW, |07DBD9| dw TileBehavior_NothingOW, |07DBDB| dw TileBehavior_NothingOW, |07DBDD| dw TileBehavior_NothingOW, |07DBDF| dw TileBehavior_NothingOW, |07DBE1| dw TileBehavior_NothingOW, |07DBE3| dw TileBehavior_NothingOW, |07DBE5| dw TileBehavior_NothingOW, |07DBE7| dw TileBehavior_NothingOW, |07DBE9| dw TileBehavior_NothingOW, |07DBEB| dw TileBehavior_NothingOW, |07DBED| dw TileBehavior_NothingOW, |07DBEF| dw TileBehavior_NothingOW, and |07DBF1| dw TileBehavior_NothingOW.
 TileBehavior_NothingOW:
 |07DE44| LDA.b $0A
 |07DE46| TSB.w $0343
@@ -19313,6 +19400,7 @@ TileBehavior_NothingOW:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D841| dw TileBehavior_ThickGrass, |07DA1B| dw TileBehavior_ThickGrass, and |07DA93| dw TileBehavior_ThickGrass.
 TileBehavior_ThickGrass:
 |07DE4A| LDA.b $0A
 |07DE4C| TSB.w $0357
@@ -19321,6 +19409,7 @@ TileBehavior_ThickGrass:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D851| dw TileBehavior_DiggableGround, |07D855| dw TileBehavior_DiggableGround, |07DAA3| dw TileBehavior_DiggableGround, and |07DAA7| dw TileBehavior_DiggableGround.
 TileBehavior_DiggableGround:
 |07DE50| LDA.b $0A
 |07DE52| TSB.w $035B
@@ -19346,6 +19435,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |07D861| dw TileBehavior_Liftable, |07D863| dw TileBehavior_Liftable, |07D865| dw TileBehavior_Liftable, |07D867| dw TileBehavior_Liftable, |07D869| dw TileBehavior_Liftable, |07D86B| dw TileBehavior_Liftable, |07D86D| dw TileBehavior_Liftable, |07DAB3| dw TileBehavior_Liftable, |07DAB5| dw TileBehavior_Liftable, |07DAB7| dw TileBehavior_Liftable, |07DAB9| dw TileBehavior_Liftable, |07DABB| dw TileBehavior_Liftable, |07DABD| dw TileBehavior_Liftable, and |07DABF| dw TileBehavior_Liftable.
 TileBehavior_Liftable:
 |07DE67| LDX.w #$000C
 
@@ -19389,6 +19479,7 @@ TileBehavior_Liftable:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D813| dw TileBehavior_Ledge_South and |07DA65| dw TileBehavior_Ledge_South.
 TileBehavior_Ledge_South:
 |07DE96| LDA.b $06
 |07DE98| STA.b $76
@@ -19404,6 +19495,7 @@ TileBehavior_Ledge_South:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D811| dw TileBehavior_Ledge_North and |07DA63| dw TileBehavior_Ledge_North.
 TileBehavior_Ledge_North:
 |07DEA4| LDA.b $06
 |07DEA6| STA.b $76
@@ -19415,6 +19507,7 @@ TileBehavior_Ledge_North:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D815| dw TileBehavior_Ledge_EastWest, |07D817| dw TileBehavior_Ledge_EastWest, |07DA67| dw TileBehavior_Ledge_EastWest, and |07DA69| dw TileBehavior_Ledge_EastWest.
 TileBehavior_Ledge_EastWest:
 |07DEAE| LDA.b $06
 |07DEB0| STA.b $76
@@ -19426,6 +19519,7 @@ TileBehavior_Ledge_EastWest:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D819| dw TileBehavior_Ledge_NorthDiagonal, |07D81D| dw TileBehavior_Ledge_NorthDiagonal, |07DA6B| dw TileBehavior_Ledge_NorthDiagonal, and |07DA6F| dw TileBehavior_Ledge_NorthDiagonal.
 TileBehavior_Ledge_NorthDiagonal:
 |07DEB8| LDA.b $06
 |07DEBA| STA.b $76
@@ -19441,6 +19535,7 @@ TileBehavior_Ledge_NorthDiagonal:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D81B| dw TileBehavior_Ledge_SouthDiagonal, |07D81F| dw TileBehavior_Ledge_SouthDiagonal, |07DA6D| dw TileBehavior_Ledge_SouthDiagonal, and |07DA71| dw TileBehavior_Ledge_SouthDiagonal.
 TileBehavior_Ledge_SouthDiagonal:
 |07DEC6| LDA.b $06
 |07DEC8| STA.b $76
@@ -19452,6 +19547,7 @@ TileBehavior_Ledge_SouthDiagonal:
 
 ;===================================================================================================
 
+; The pointer table entries are |07DAAB| dw TileBehavior_UnusedCornerType and |07DAAD| dw TileBehavior_UnusedCornerType.
 TileBehavior_UnusedCornerType:
 |07DED0| LDA.b $06
 |07DED2| STA.b $76
@@ -19463,6 +19559,7 @@ TileBehavior_UnusedCornerType:
 
 ;===================================================================================================
 
+; The pointer table entries are |07DAAF| dw TileBehavior_EasternRuinsCorner and |07DAB1| dw TileBehavior_EasternRuinsCorner.
 TileBehavior_EasternRuinsCorner:
 |07DEDA| LDA.b $06
 |07DEDC| STA.b $76
@@ -19478,6 +19575,7 @@ TileBehavior_EasternRuinsCorner:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D857| dw TileBehavior_Warp and |07DAA9| dw TileBehavior_Warp.
 TileBehavior_Warp:
 |07DEE8| LDA.b $0A
 |07DEEA| ASL A
@@ -19490,6 +19588,7 @@ TileBehavior_Warp:
 
 ;===================================================================================================
 
+; The pointer table entry is |07DA97| dw TileBehavior_GraveStone.
 TileBehavior_GraveStone:
 |07DEF2| LDA.b $0A
 |07DEF4| TSB.w $02E7
@@ -19499,6 +19598,7 @@ TileBehavior_GraveStone:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D84D| dw TileBehavior_HylianPlaque and |07DA9F| dw TileBehavior_HylianPlaque.
 TileBehavior_HylianPlaque:
 |07DEFA| LDA.b $0A
 |07DEFC| TSB.w $02EE
@@ -19508,6 +19608,7 @@ TileBehavior_HylianPlaque:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D86F| dw TileBehavior_BonkRocks and |07DAC1| dw TileBehavior_BonkRocks.
 TileBehavior_BonkRocks:
 |07DF02| LDA.b $0A
 |07DF04| TSB.b $0E
@@ -24707,6 +24808,7 @@ ApplyOverworldOverlay:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FAF4| dw OverworldOverlay_LumberjackTree, |07FAF6| dw OverworldOverlay_LumberjackTree, and |07FAF8| dw OverworldOverlay_LumberjackTree.
 OverworldOverlay_LumberjackTree:
 |07FBF4| LDA.w #$0E2C
 |07FBF7| STA.w $7E2816
@@ -24756,6 +24858,7 @@ OverworldOverlay_LumberjackTree:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FAFA| dw OverworldOverlay_TurtleRockPortal, |07FAFC| dw OverworldOverlay_TurtleRockPortal, |07FAFE| dw OverworldOverlay_TurtleRockPortal, |07FB00| dw OverworldOverlay_TurtleRockPortal, and |07FB02| dw OverworldOverlay_TurtleRockPortal.
 OverworldOverlay_TurtleRockPortal:
 |07FC3A| LDA.w #$0212 ; Portal
 |07FC3D| STA.w $7E2720
@@ -24764,6 +24867,7 @@ OverworldOverlay_TurtleRockPortal:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB04| dw OverworldOverlay_BonkRocks, |07FB06| dw OverworldOverlay_BonkRocks, |07FB08| dw OverworldOverlay_BonkRocks, |07FB0A| dw OverworldOverlay_BonkRocks, |07FB0C| dw OverworldOverlay_BonkRocks, |07FB0E| dw OverworldOverlay_BonkRocks, |07FB10| dw OverworldOverlay_BonkRocks, |07FB12| dw OverworldOverlay_BonkRocks, |07FB14| dw OverworldOverlay_BonkRocks, |07FB16| dw OverworldOverlay_BonkRocks, |07FB18| dw OverworldOverlay_BonkRocks, and |07FB1A| dw OverworldOverlay_BonkRocks.
 OverworldOverlay_BonkRocks:
 |07FC41| LDX.w #$0506
 
@@ -24786,6 +24890,7 @@ OverworldOverlay_DrawRevealedStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |07FB1C| dw OverworldOverlay_KingsTomb.
 OverworldOverlay_KingsTomb:
 |07FC57| LDA.w #$0DCB ; Grave on grass left
 |07FC5A| STA.w $7E2532
@@ -24809,6 +24914,7 @@ OverworldOverlay_KingsTomb:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB1E| dw OverworldOverlay_WeatherVane, |07FB20| dw OverworldOverlay_WeatherVane, |07FB22| dw OverworldOverlay_WeatherVane, |07FB24| dw OverworldOverlay_WeatherVane, |07FB26| dw OverworldOverlay_WeatherVane, |07FB34| dw OverworldOverlay_WeatherVane, and |07FB36| dw OverworldOverlay_WeatherVane.
 OverworldOverlay_WeatherVane:
 |07FC74| LDA.w #$0E1B ; Gray path stones
 |07FC77| STA.w $7E2C3E
@@ -24830,6 +24936,7 @@ OverworldOverlay_WeatherVane:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB28| dw OverworldOverlay_CastleGate, |07FB2A| dw OverworldOverlay_CastleGate, |07FB2C| dw OverworldOverlay_CastleGate, |07FB3A| dw OverworldOverlay_CastleGate, and |07FB3C| dw OverworldOverlay_CastleGate.
 OverworldOverlay_CastleGate:
 |07FC8E| LDA.w #$0DBB
 |07FC91| STA.w $7E33BC
@@ -24859,30 +24966,35 @@ OverworldOverlay_CastleGate:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB2E| dw OverworldOverlay_LinksHouseBonkRocks, |07FB30| dw OverworldOverlay_LinksHouseBonkRocks, |07FB32| dw OverworldOverlay_LinksHouseBonkRocks, |07FB38| dw OverworldOverlay_LinksHouseBonkRocks, |07FB3E| dw OverworldOverlay_LinksHouseBonkRocks, |07FB40| dw OverworldOverlay_LinksHouseBonkRocks, |07FB42| dw OverworldOverlay_LinksHouseBonkRocks, |07FB44| dw OverworldOverlay_LinksHouseBonkRocks, |07FB46| dw OverworldOverlay_LinksHouseBonkRocks, |07FB48| dw OverworldOverlay_LinksHouseBonkRocks, |07FB4A| dw OverworldOverlay_LinksHouseBonkRocks, and |07FBCA| dw OverworldOverlay_LinksHouseBonkRocks.
 OverworldOverlay_LinksHouseBonkRocks:
 |07FCB7| LDX.w #$0330
 |07FCBA| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB4C| dw OverworldOverlay_CheckerBoardCave, |07FB4E| dw OverworldOverlay_CheckerBoardCave, |07FB50| dw OverworldOverlay_CheckerBoardCave, |07FB52| dw OverworldOverlay_CheckerBoardCave, |07FB54| dw OverworldOverlay_CheckerBoardCave, |07FB56| dw OverworldOverlay_CheckerBoardCave, |07FB64| dw OverworldOverlay_CheckerBoardCave, and |07FB66| dw OverworldOverlay_CheckerBoardCave.
 OverworldOverlay_CheckerBoardCave:
 |07FCBD| LDX.w #$0358
 |07FCC0| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB58| dw OverworldOverlay_IceRodThief, |07FB5A| dw OverworldOverlay_IceRodThief, |07FB5C| dw OverworldOverlay_IceRodThief, |07FB5E| dw OverworldOverlay_IceRodThief, |07FB60| dw OverworldOverlay_IceRodThief, |07FB62| dw OverworldOverlay_IceRodThief, and |07FBE2| dw OverworldOverlay_IceRodThief.
 OverworldOverlay_IceRodThief:
 |07FCC3| LDX.w #$040C
 |07FCC6| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; The pointer table entry is |07FB68| dw OverworldOverlay_DesertThief.
 OverworldOverlay_DesertThief:
 |07FCC9| LDX.w #$0A1E
 |07FCCC| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB6A| dw OverworldOverlay_DrainedDam and |07FBEA| dw OverworldOverlay_DrainedDam.
 OverworldOverlay_DrainedDam:
 |07FCCF| LDA.w #$0DD9
 |07FCD2| STA.w $7E23AC
@@ -25095,6 +25207,7 @@ OverworldOverlay_DrainedDam:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB6C| dw OverworldOverlay_SkullWoods, |07FB6E| dw OverworldOverlay_SkullWoods, |07FB70| dw OverworldOverlay_SkullWoods, |07FB72| dw OverworldOverlay_SkullWoods, |07FB74| dw OverworldOverlay_SkullWoods, |07FB76| dw OverworldOverlay_SkullWoods, |07FB84| dw OverworldOverlay_SkullWoods, and |07FB86| dw OverworldOverlay_SkullWoods.
 OverworldOverlay_SkullWoods:
 |07FE76| LDA.w #$0E0D
 |07FE79| STA.w $7E2590
@@ -25144,6 +25257,7 @@ OverworldOverlay_SkullWoods:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB78| dw OverworldOverlay_GanonsTower, |07FB7A| dw OverworldOverlay_GanonsTower, |07FB7C| dw OverworldOverlay_GanonsTower, |07FB8A| dw OverworldOverlay_GanonsTower, and |07FB8C| dw OverworldOverlay_GanonsTower.
 OverworldOverlay_GanonsTower:
 |07FEBE| LDA.w #$0E90
 |07FEC1| STA.l $7E245E
@@ -25171,12 +25285,14 @@ OverworldOverlay_GanonsTower:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB7E| dw OverworldOverlay_HookshotCave, |07FB80| dw OverworldOverlay_HookshotCave, |07FB8E| dw OverworldOverlay_HookshotCave, and |07FB90| dw OverworldOverlay_HookshotCave.
 OverworldOverlay_HookshotCave:
 |07FEEB| LDX.w #$0868
 |07FEEE| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; The pointer table entry is |07FB82| dw OverworldOverlay_TurtleRock.
 OverworldOverlay_TurtleRock:
 |07FEF1| LDA.w #$0E72
 |07FEF4| STA.l $7E299E
@@ -25230,6 +25346,7 @@ OverworldOverlay_TurtleRock:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FB88| dw OverworldOverlay_GargoylesDomain, |07FB92| dw OverworldOverlay_GargoylesDomain, |07FB94| dw OverworldOverlay_GargoylesDomain, |07FB96| dw OverworldOverlay_GargoylesDomain, |07FB98| dw OverworldOverlay_GargoylesDomain, |07FB9A| dw OverworldOverlay_GargoylesDomain, |07FB9C| dw OverworldOverlay_GargoylesDomain, |07FB9E| dw OverworldOverlay_GargoylesDomain, |07FBA0| dw OverworldOverlay_GargoylesDomain, |07FBA2| dw OverworldOverlay_GargoylesDomain, |07FBA4| dw OverworldOverlay_GargoylesDomain, |07FBA6| dw OverworldOverlay_GargoylesDomain, |07FBB4| dw OverworldOverlay_GargoylesDomain, and |07FBB6| dw OverworldOverlay_GargoylesDomain.
 OverworldOverlay_GargoylesDomain:
 |07FF44| LDA.w #$0E15
 |07FF47| STA.w $7E2D3E
@@ -25253,6 +25370,7 @@ OverworldOverlay_GargoylesDomain:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FBA8| dw OverworldOverlay_PyramidHole, |07FBAA| dw OverworldOverlay_PyramidHole, |07FBAC| dw OverworldOverlay_PyramidHole, |07FBBA| dw OverworldOverlay_PyramidHole, and |07FBBC| dw OverworldOverlay_PyramidHole.
 OverworldOverlay_PyramidHole:
 |07FF5F| LDA.w #$0E39
 |07FF62| STA.w $7E23BC
@@ -25285,6 +25403,7 @@ OverworldOverlay_PyramidHole:
 
 ;===================================================================================================
 
+; The pointer table entries are |07FBAE| dw OverworldOverlay_POD, |07FBB0| dw OverworldOverlay_POD, |07FBB2| dw OverworldOverlay_POD, |07FBC0| dw OverworldOverlay_POD, and |07FBC2| dw OverworldOverlay_POD.
 OverworldOverlay_POD:
 |07FF86| LDA.w #$0E2B
 |07FF89| STA.w $7E21E6
@@ -25302,12 +25421,14 @@ OverworldOverlay_POD:
 
 ;===================================================================================================
 
+; The pointer table entry is |07FBB8| dw OverworldOverlay_PegPuzzle.
 OverworldOverlay_PegPuzzle:
 |07FF9B| LDX.w #$0D20
 |07FF9E| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; The pointer table entries are |07FBBE| dw OverworldOverlay_MiseryMire, |07FBC4| dw OverworldOverlay_MiseryMire, |07FBC6| dw OverworldOverlay_MiseryMire, |07FBC8| dw OverworldOverlay_MiseryMire, |07FBCC| dw OverworldOverlay_MiseryMire, |07FBCE| dw OverworldOverlay_MiseryMire, |07FBD0| dw OverworldOverlay_MiseryMire, |07FBD2| dw OverworldOverlay_MiseryMire, |07FBD4| dw OverworldOverlay_MiseryMire, |07FBD6| dw OverworldOverlay_MiseryMire, |07FBE4| dw OverworldOverlay_MiseryMire, and |07FBE6| dw OverworldOverlay_MiseryMire.
 OverworldOverlay_MiseryMire:
 |07FFA1| LDA.w #$0E5E
 |07FFA4| STA.w $7E2522
