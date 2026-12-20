@@ -25376,6 +25376,7 @@ OverworldOverlay_MiseryMire:
 ;===================================================================================================
 ; ApplyOverworldOverlay indexes .vectors by OWSCR and calls the selected entry.
 ; Entries $72-$76, $7A, and $7C-$7F point here. These bytes are $FF.
+; The pointer table entries are |07FBD8| dw NULL_07FFF4, |07FBDA| dw NULL_07FFF4, |07FBDC| dw NULL_07FFF4, |07FBDE| dw NULL_07FFF4, |07FBE0| dw NULL_07FFF4, |07FBE8| dw NULL_07FFF4, |07FBEC| dw NULL_07FFF4, |07FBEE| dw NULL_07FFF4, |07FBF0| dw NULL_07FFF4, and |07FBF2| dw NULL_07FFF4.
 NULL_07FFF4:
 |07FFF4| db $FF, $FF, $FF, $FF
 |07FFF8| db $FF, $FF, $FF, $FF

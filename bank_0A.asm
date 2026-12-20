@@ -6957,6 +6957,7 @@ WorldMap_FillTilemapWithEF:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ABB01| dw WorldMapHDMA_ZoomedOut.
 WorldMapHDMA_ZoomedOut:
 |0ABDE1| db $F0 : dw WorldMapHDMA_ZoomedOut_Part1 ; 112 lines, continuous
 |0ABDE4| db $F0 : dw WorldMapHDMA_ZoomedOut_Part2 ; 112 lines, continuous
@@ -6964,6 +6965,7 @@ WorldMapHDMA_ZoomedOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ABB03| dw WorldMapHDMA_ZoomedIn.
 WorldMapHDMA_ZoomedIn:
 |0ABDE8| db $F0 : dw WorldMapHDMA_ZoomedIn_Part1 ; 112 lines, continuous
 |0ABDEB| db $F0 : dw WorldMapHDMA_ZoomedIn_Part2 ; 112 lines, continuous
@@ -6971,6 +6973,7 @@ WorldMapHDMA_ZoomedIn:
 
 ;===================================================================================================
 
+; Loaded by |0ABC52| LDA.w #WorldMapHDMA_AttractMode, |0ABC58| LDX.b #^WorldMapHDMA_AttractMode, |0ABD73| LDA.w #WorldMapHDMA_AttractMode, and |0ABD7C| LDX.b #^WorldMapHDMA_AttractMode.
 WorldMapHDMA_AttractMode:
 |0ABDEF| db $F0 : dw $1B00 ; 112 lines, continuous
 |0ABDF2| db $F0 : dw $1BE0 ; 112 lines, continuous
@@ -9388,6 +9391,7 @@ Palettes_DWMAP:
 
 ;===================================================================================================
 
+; The reference is |0ABDE1| db $F0 : dw WorldMapHDMA_ZoomedOut_Part1.
 WorldMapHDMA_ZoomedOut_Part1:
 |0ADD39| dw $0177 ; scanline   0
 |0ADD3B| dw $0176 ; scanline   1
@@ -9504,6 +9508,7 @@ WorldMapHDMA_ZoomedOut_Part1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The reference is |0ABDE4| db $F0 : dw WorldMapHDMA_ZoomedOut_Part2.
 WorldMapHDMA_ZoomedOut_Part2:
 |0ADE19| dw $0135 ; scanline 112
 |0ADE1B| dw $0135 ; scanline 113
@@ -9620,6 +9625,7 @@ WorldMapHDMA_ZoomedOut_Part2:
 
 ;===================================================================================================
 
+; The reference is |0ABDE8| db $F0 : dw WorldMapHDMA_ZoomedIn_Part1.
 WorldMapHDMA_ZoomedIn_Part1:
 |0ADEF9| dw $0088 ; scanline   0
 |0ADEFB| dw $0088 ; scanline   1
@@ -9736,6 +9742,7 @@ WorldMapHDMA_ZoomedIn_Part1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The reference is |0ABDEB| db $F0 : dw WorldMapHDMA_ZoomedIn_Part2.
 WorldMapHDMA_ZoomedIn_Part2:
 |0ADFD9| dw $0070 ; scanline 112
 |0ADFDB| dw $0070 ; scanline 113

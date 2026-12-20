@@ -23824,6 +23824,7 @@ PolyhedralPropertyTable:
 
 ;===================================================================================================
 
+; The pointer table entry is |09FF8E| dw CrystalVertices.
 CrystalVertices:
 |09FF98| db   0,  65,   0
 |09FF9B| db   0, -65,   0
@@ -23834,6 +23835,7 @@ CrystalVertices:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09FF90| dw CrystalFaces.
 CrystalFaces:
 |09FFAA| db   3,   0,   5,   2,   4
 |09FFAF| db   3,   0,   2,   3,   1
@@ -23847,6 +23849,7 @@ CrystalFaces:
 
 ;===================================================================================================
 
+; The pointer table entry is |09FF94| dw TriforceVertices.
 TriforceVertices:
 |09FFD2| db   0,  40,  10
 |09FFD5| db  40, -40,  10
@@ -23857,6 +23860,7 @@ TriforceVertices:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09FF96| dw TriforceFaces.
 TriforceFaces:
 |09FFE4| db   3,   0,   1,   2,   7
 |09FFE9| db   3,   3,   4,   5,   6

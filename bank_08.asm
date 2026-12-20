@@ -8243,6 +8243,7 @@ AncillaDraw_Explosion:
 ; 08A836: WDM #$DE
 ; 08A838: LDA.b ($03),Y
 ;===================================================================================================
+; The pointer table entry is |0883A5| dw JumpSplash_char.
 JumpSplash_char:
 |08A831| db $AC, $AE
 
@@ -8439,6 +8440,7 @@ AncillaDraw_JumpSplash:
 ; 08A89C: ADC.b #$0C
 ; 08A89E: BRK #$38
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |0883C7| dw HitStar_char.
 HitStar_char:
 |08A907| db $90, $91
 

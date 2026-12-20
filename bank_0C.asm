@@ -15870,6 +15870,7 @@ Attract_SetUpWindowingHDMA:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF67D| dw AttractImage0Stripes.
 AttractImage0Stripes:
 |0CFA0D| dw $6561, $2840 ; VRAM $C2CA | 42 bytes | Fixed horizontal
 |0CFA11| dw $3500
@@ -15899,6 +15900,7 @@ AttractImage0Stripes:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF67F| dw AttractImage1Stripes.
 AttractImage1Stripes:
 |0CFAAA| dw $6561, $2840 ; VRAM $C2CA | 42 bytes | Fixed horizontal
 |0CFAAE| dw $3500
@@ -15937,6 +15939,7 @@ AttractImage1Stripes:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF681| dw AttractImage2Stripes.
 AttractImage2Stripes:
 |0CFB97| dw $6561, $2840 ; VRAM $C2CA | 42 bytes | Fixed horizontal
 |0CFB9B| dw $3500
@@ -15973,6 +15976,7 @@ AttractImage2Stripes:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF683| dw AttractImage3Stripes.
 AttractImage3Stripes:
 |0CFC5E| dw $6561, $2900 ; VRAM $C2CA | 42 bytes | Horizontal
 |0CFC62| dw $3500, $3500, $351B, $3530, $3531, $3532, $3500, $3500

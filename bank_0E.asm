@@ -13597,6 +13597,7 @@ RenderText_Choose2HighOr3:
 
 ;===================================================================================================
 
+; The pointer table entry is |0EF234| dw Choose3_ArrowMessageID.
 Choose3_ArrowMessageID:
 |0EF867| dw $0006 ; MESSAGE 0006
 |0EF869| dw $0007 ; MESSAGE 0007
