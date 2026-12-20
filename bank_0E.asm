@@ -13018,6 +13018,7 @@ RenderText_DrawSingleChar:
 
 ;===================================================================================================
 
+; RenderText_DecompressAndDrawSingle can add the word to TextGFX and find that glyph.
 ; The source line is |0EF30F| JSR RenderText_DecompressAndDrawSingle.
 ; The source line is |0EF583| JSR RenderText_DecompressAndDrawSingle.
 RenderText_DecompressAndDrawSingle:

@@ -12843,6 +12843,11 @@ OrthogonalNextDirections:
 
 ;===================================================================================================
 
+; The spark caller indexes by $0DE0 and stores $0D40. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D40.
+; The spark caller indexes by $0DE0, shifts the byte left once, and stores $0D50. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D50 without that shift.
+; The spark caller indexes by $0DE0, shifts the byte left once, and stores $0D40. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D40 without that shift.
+; The spark caller indexes by $0DE0 and ANDs the byte with $0E70. A zero result sets $0E10 to $0A. Guard_ShootProbeAndStuff indexes by $0DA0; a zero result sets $0E10 to $58.
+; The spark caller indexes by $0DE0 when $0E10 is $06 and stores the byte in $0DE0. Guard_ShootProbeAndStuff indexes by $0DA0 when $0E10 is $2C and stores the byte in $0DA0.
 ; The source line is |05C40F| JMP.w Guard_ShootProbeAndStuff.
 Guard_ShootProbeAndStuff:
 |05C3A1| LDY.w $0DA0,X

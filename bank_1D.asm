@@ -6921,6 +6921,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Blind_Animate indexes .step by Link X >> 5 and .head_dir by facing and BLINDDIR. Blind_AnimateRobes indexes .robe
 ; The source line is |1DA55E| JSR Blind_Animate.
 ; The source line is |1DA570| JSR Blind_Animate.
 Blind_Animate:
@@ -6978,6 +6979,7 @@ Blind_Animate:
 
 ;===================================================================================================
 
+; Blind_Animate indexes .step by Link X >> 5 and .head_dir by facing and BLINDDIR. Blind_AnimateRobes indexes .robe
 ; The source line is |1DA498| JSR Blind_AnimateRobes.
 ; The source line is |1DA657| JSR Blind_AnimateRobes.
 ; The source line is |1DA6F2| BNE Blind_AnimateRobes.
@@ -22569,6 +22571,7 @@ CompensationPrizeTable:
 
 ;---------------------------------------------------------------------------------------------------
 
+; DiggingGamePrize_CompensationPrize loads the byte at Y and branches to the spawn path.
 ; The pointer table entries are |1DFD72| dw DiggingGamePrize_CompensationPrize, |1DFD74| dw DiggingGamePrize_CompensationPrize, |1DFD76| dw DiggingGamePrize_CompensationPrize, and |1DFD78| dw DiggingGamePrize_CompensationPrize.
 DiggingGamePrize_CompensationPrize:
 |1DFD8A| LDA.w CompensationPrizeTable,Y

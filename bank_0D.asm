@@ -5054,6 +5054,7 @@ DrawLinksShadow:
 
 ;===================================================================================================
 
+; ElfOAMBufferOffsetPointers holds this label. DrawLinksBody selects that pointer with $72 after REP #$30, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
 ; The source line is |0DA85F| BRL DrawLinksBody.
 ; The source line is |0DA898| BRL DrawLinksBody.
 DrawLinksBody:

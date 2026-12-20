@@ -5115,6 +5115,7 @@ Sluggula_Normal:
 
 ;===================================================================================================
 
+; Sluggula_SetSpeed indexes by the direction in A and stores the byte in $0D40. The Moblin caller indexes by $0EB0 and stores $0D40.
 ; The source line is |069676| JMP.w Sluggula_SetSpeed.
 #Sluggula_SetSpeed:
 |06963A| TAY
@@ -6933,6 +6934,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; OAM groups selected by SpriteDraw_Hinox through .oam_group_pointers
 ; The source line is |069F0C| JSR SpriteDraw_Hinox.
 SpriteDraw_Hinox:
 |06A200| LDA.w $0DC0,X
@@ -14145,6 +14147,7 @@ LakeHyliaFairy_WaitForLink:
 
 ;===================================================================================================
 
+; One caller indexes by $0DC0 and stores two consecutive bytes in $1CF2 and $1CF3. LakeHyliaFairy_BegForDonation indexes by $1CE8 plus $0DC0 and stores the byte in $1CF3.
 ; The pointer table entry is |06C45F| dw LakeHyliaFairy_BegForDonation.
 LakeHyliaFairy_BegForDonation:
 |06C578| LDA.w $1CE8

@@ -8397,6 +8397,7 @@ Ancilla_RestoreIndex:
 
 ;===================================================================================================
 
+; Two callers index by $0C5E,X. AncillaDraw_BlastWallBlast indexes by $7F0000,X. Each caller uses the loaded byte as the index for BombDraw.data_offset.
 ; The source line is |08A74E| JSR AncillaDraw_BlastWallBlast.
 AncillaDraw_BlastWallBlast:
 |08A77A| PHX

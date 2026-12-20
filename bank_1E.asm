@@ -1565,6 +1565,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; HelmasaurKing_OperateTail indexes .multiplier_a, adding $10 to the index when SPR0MISCI ($0EC0) is nonzero, which reaches the bytes at .multiplier_b. The label .multiplier_b itself is unreferenced. .multiplier_c is multiplied separately
 ; The source line is |1E854C| JSR HelmasaurKing_OperateTail.
 HelmasaurKing_OperateTail:
 |1E8920| STZ.w $0FB5
@@ -6292,6 +6293,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Pengator_Accelerate uses the same pair as speed caps. HelmasaurKing_SwingTail
 ; The pointer table entry is |1EA1E4| dw Pengator_Accelerate.
 Pengator_Accelerate:
 |1EA1FB| TXA
@@ -11765,6 +11767,7 @@ Kodongo_MakeDecision:
 
 ;===================================================================================================
 
+; One caller indexes by Y and stores $0D40,X. A second indexes by X and stores $0D40,Y. A third indexes by $0EB0,X and stores $0D40,X. A fourth compares $0D40,X with the byte at Y. Kodongo_SetDirection and the later $0DE0,X caller each index by Y and store $0D40,X.
 ; The source line is |1EC145| BEQ Kodongo_SetDirection.
 ; The source line is |1EC182| JSR Kodongo_SetDirection.
 Kodongo_SetDirection:
@@ -11934,6 +11937,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Six bytes stepping down by 8. Kodongo_SpawnFire indexes the four-entry offset
+; and speed tables above by direction and does not read these bytes.
 ; The source line is |1EC1EF| JSR Kodongo_SpawnFire.
 Kodongo_SpawnFire:
 |1EC21D| LDA.b #$87 ; SPRITE 87

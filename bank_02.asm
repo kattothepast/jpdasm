@@ -20523,6 +20523,7 @@ BufferAndBuildMap16Stripes_Horizontal:
 
 ;===================================================================================================
 
+; Loaded at $02F195, $02F26A, and $02FB57. CreateMap16Stripes_Horizontal, CreateMap16Stripes_Vertical, and CopyOneMap16Segment each store the word in $02.
 ; The source line is |02F18E| JSR CreateMap16Stripes_Horizontal.
 CreateMap16Stripes_Horizontal:
 |02F199| STA.b $02
@@ -20704,6 +20705,7 @@ BufferAndBuildMap16Stripes_Vertical:
 
 ;===================================================================================================
 
+; Loaded at $02F195, $02F26A, and $02FB57. CreateMap16Stripes_Horizontal, CreateMap16Stripes_Vertical, and CopyOneMap16Segment each store the word in $02.
 ; The source line is |02F25E| JSR CreateMap16Stripes_Vertical.
 CreateMap16Stripes_Vertical:
 |02F26E| STA.b $02
@@ -22124,6 +22126,7 @@ CopyMap16ToBuffer:
 
 ;===================================================================================================
 
+; Loaded at $02F195, $02F26A, and $02FB57. CreateMap16Stripes_Horizontal, CreateMap16Stripes_Vertical, and CopyOneMap16Segment each store the word in $02.
 ; The source line is |02FB4C| JSR CopyOneMap16Segment.
 CopyOneMap16Segment:
 |02FB5B| STA.b $02

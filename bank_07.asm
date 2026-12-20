@@ -16797,6 +16797,7 @@ DiagonalKickback:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Signed pixel offsets indexed by the absolute X or Y velocity. HandleLinkDiagonalKickback adds the X offset to POSX and the Y offset to POSY
 ; The source line is |07B7BA| JSR HandleLinkDiagonalKickback.
 HandleLinkDiagonalKickback:
 |07CC94| LDA.b $30
@@ -18190,6 +18191,7 @@ LiftableTypeID:
 
 ;===================================================================================================
 
+; HandleLiftables indexes by $2F, adds the word to $22, ANDs $EC, shifts right 3, and stores $02. GetLinkMap16Coords indexes by $2F AND $00FF, adds the word to $22, ANDs $FFF0, and stores $02.
 ; The source line is |079C1C| JSR HandleLiftables.
 HandleLiftables:
 |07D36C| STZ.b $59
@@ -20726,6 +20728,8 @@ FlagFor6BLowNibble:
 
 ;===================================================================================================
 
+; Slope height table. FlagMovingIntoSlopes_Vertical loads a byte and subtracts the pixel offset into $00
+; FlagMovingIntoSlopes_Vertical indexes Y as 2, or 3 when $0C AND $04 is zero, then ORs the byte with $10 and TSBs $6B. FlagMovingIntoSlopes_Horizontal indexes Y as 0, or 1 when $6E AND $02 is zero, then ORs the byte with $20 and TSBs $6B.
 ; The source line is |07BAEC| JSR FlagMovingIntoSlopes_Vertical.
 ; The source line is |07C0E6| JSR FlagMovingIntoSlopes_Vertical.
 ; The source line is |07CCF6| JSR FlagMovingIntoSlopes_Vertical.
@@ -20865,6 +20869,7 @@ FlagMovingIntoSlopes_Vertical:
 
 ;===================================================================================================
 
+; FlagMovingIntoSlopes_Vertical indexes Y as 2, or 3 when $0C AND $04 is zero, then ORs the byte with $10 and TSBs $6B. FlagMovingIntoSlopes_Horizontal indexes Y as 0, or 1 when $6E AND $02 is zero, then ORs the byte with $20 and TSBs $6B.
 ; The source line is |07C596| JSR FlagMovingIntoSlopes_Horizontal.
 ; The source line is |07CB24| JSR FlagMovingIntoSlopes_Horizontal.
 ; The source line is |07CCC4| JSR FlagMovingIntoSlopes_Horizontal.
@@ -22429,6 +22434,8 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny and stored in $00 as the animation timer.
+; Index is $2F>>1, plus 4 when $5E is $06 or when ICEFLOOR is nonzero and JOY1AALL low nibble is nonzero, or $0C for straight stair doors and grabbing. If ICEFLOOR is nonzero and JOY1AALL low nibble is zero, the add is skipped.
 ; The source line is |07E726| BEQ HandleLinkAnimation_General.
 ; The source line is |07E732| BRA HandleLinkAnimation_General.
 ; The source line is |07E739| BNE HandleLinkAnimation_General.
@@ -22531,6 +22538,8 @@ HandleLinkAnimation_SwordPrimed:
 
 ;===================================================================================================
 
+; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny and stored in $00 as the animation timer.
+; Index is $2F>>1, plus 4 when $5E is $06 or when ICEFLOOR is nonzero and JOY1AALL low nibble is nonzero, or $0C for straight stair doors and grabbing. If ICEFLOOR is nonzero and JOY1AALL low nibble is zero, the add is skipped.
 ; The source line is |07E71F| BRL HandleLinkAnimation_Bunny.
 HandleLinkAnimation_Bunny:
 |07E7B7| LDA.b $2E
@@ -22673,6 +22682,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; HandleLinkAnimation_Dash selects an index from $0374 against .thresholds, then loads
+; .timers_a_idk (index shifted left 3) or .timers_charge and compares that byte with the incremented $2D counter.
 ; The source line is |07E6F5| BRL HandleLinkAnimation_Dash.
 HandleLinkAnimation_Dash:
 |07E878| LDX.b #$06
@@ -25874,6 +25885,7 @@ FlashGanonTowerPalette:
 
 ;===================================================================================================
 
+; ApplyOverworldOverlay indexes .vectors by OWSCR and calls the selected entry.
 ; The source line is |02ECB4| JSL ApplyOverworldOverlay.
 ApplyOverworldOverlay:
 |07FAE2| PHB

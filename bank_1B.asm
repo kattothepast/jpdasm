@@ -19499,6 +19499,7 @@ PaletteLoadForFileSelect_Sword:
 
 ;===================================================================================================
 
+; PaletteLoad_Shield indexes by $7EF35A AND $00FF after REP #$21, masks the byte with $00FF, adds PaletteData.shield_00, and stores $00. PaletteLoadForFileSelect_Shield indexes by the incoming value AND $00FF, masks the byte with $00FF, and adds PaletteData.shield-PaletteData. The bank_02 caller indexes by $0D, masks the byte with $00FF, and adds PaletteData.shield_00.
 ; The source line is |1BEFBE| JSR PaletteLoadForFileSelect_Shield.
 ; The source line is |1BEFE2| JSR PaletteLoadForFileSelect_Shield.
 ; The source line is |1BF006| JSR PaletteLoadForFileSelect_Shield.

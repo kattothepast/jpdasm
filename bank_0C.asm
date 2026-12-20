@@ -8051,6 +8051,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Both callers index by X, add the byte to $1E60,X, and store the sum back in $1E60,X. IntroTriangle_MoveIntoPlace does this only when $1E0A AND $1F is zero.
 ; The pointer table entries are |0CC58C| dw IntroTriangle_MoveIntoPlace, |0CC58E| dw IntroTriangle_MoveIntoPlace, |0CC590| dw IntroTriangle_MoveIntoPlace, |0CC592| dw IntroTriangle_MoveIntoPlace, and |0CC594| dw IntroTriangle_MoveIntoPlace.
 IntroTriangle_MoveIntoPlace:
 |0CC5A4| LDA.w $1E0A
