@@ -1154,12 +1154,14 @@ HandleSingleSprite:
 ;===================================================================================================
 ; Why is this here?
 ;===================================================================================================
+; The pointer table entry is |068833| dw SpritePrep_DoNothingI.
 SpritePrep_DoNothingI:
 |06850F| RTS
 
 ;===================================================================================================
 ; Sprite is dead and doesn't exist
 ;===================================================================================================
+; The pointer table entry is |0684F4| dw SpriteModule_Inactive.
 SpriteModule_Inactive:
 |068510| LDA.b $1B
 |068512| BNE .indoors
@@ -1196,6 +1198,7 @@ SpriteModule_Active_long:
 
 ;===================================================================================================
 
+; The pointer table entry is |0684F6| dw SpriteModule_Fall1.
 SpriteModule_Fall1:
 |06852E| LDA.w $0DF0,X
 |068531| BNE .fall_longer
@@ -1214,6 +1217,7 @@ SpriteModule_Fall1:
 
 ;===================================================================================================
 
+; The pointer table entry is |068502| dw SpriteModule_Burn_bounce.
 SpriteModule_Burn_bounce:
 |068543| JSL SpriteModule_Burn
 
@@ -1221,6 +1225,7 @@ SpriteModule_Burn_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0684FC| dw SpriteModule_Explode_bounce.
 SpriteModule_Explode_bounce:
 |068548| JSL SpriteModule_Explode
 
@@ -1264,6 +1269,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0684FA| dw SpriteModule_Drown.
 SpriteModule_Drown:
 |06859C| LDA.w $0D80,X
 |06859F| BEQ DrawDrowningSprite
@@ -1400,6 +1406,7 @@ DrawDrowningSprite:
 
 ;===================================================================================================
 
+; The pointer table entry is |068504| dw SpriteModule_Initialize.
 SpriteModule_Initialize:
 |06864D| JSL LoadSpriteProperties
 
@@ -1654,6 +1661,7 @@ SpriteModule_Initialize:
 ;===================================================================================================
 ; Moves 3 pixels down and 8 pixels right
 ;===================================================================================================
+; The pointer table entry is |068837| dw SpritePrep_Mantle.
 SpritePrep_Mantle:
 |068841| LDA.w $0D00,X
 |068844| CLC
@@ -1673,6 +1681,7 @@ SpritePrep_MoveRight8px:
 
 ;===================================================================================================
 
+; The pointer table entry is |06883F| dw SpritePrep_MedallionTablet_bounce.
 SpritePrep_MedallionTablet_bounce:
 |068854| JSL SpritePrep_MedallionTablet
 
@@ -1681,6 +1690,7 @@ SpritePrep_MedallionTablet_bounce:
 ;===================================================================================================
 ; Checks room ID for rooms that need to be tongue switches
 ;===================================================================================================
+; The pointer table entries are |068663| dw SpritePrep_Switch and |068667| dw SpritePrep_Switch.
 SpritePrep_Switch:
 |068859| LDA.w $048E
 
@@ -1703,12 +1713,14 @@ SpritePrep_Switch:
 ;===================================================================================================
 ; Appears to do nothing
 ;===================================================================================================
+; The pointer table entry is |068669| dw SpritePrep_DoNothingB.
 SpritePrep_DoNothingB:
 |06886D| RTS
 
 ;===================================================================================================
 ; Each bounce entry JSLs SpritePrep_Snitch and returns.
 ;===================================================================================================
+; The pointer table entry is |0686D5| dw SpritePrep_Snitch_bounce_1.
 SpritePrep_Snitch_bounce_1:
 |06886E| JSL SpritePrep_Snitch
 
@@ -1717,6 +1729,7 @@ SpritePrep_Snitch_bounce_1:
 ;===================================================================================================
 ; I'll need to investigate this in full later.
 ;===================================================================================================
+; The pointer table entries are |06865F| dw SpritePrep_DoNothingA, |068665| dw SpritePrep_DoNothingA, |068671| dw SpritePrep_DoNothingA, |068673| dw SpritePrep_DoNothingA, |068675| dw SpritePrep_DoNothingA, |068677| dw SpritePrep_DoNothingA, |06867B| dw SpritePrep_DoNothingA, |06867D| dw SpritePrep_DoNothingA, |06867F| dw SpritePrep_DoNothingA, |068689| dw SpritePrep_DoNothingA, |068691| dw SpritePrep_DoNothingA, |06869B| dw SpritePrep_DoNothingA, |06869F| dw SpritePrep_DoNothingA, |0686A9| dw SpritePrep_DoNothingA, |0686CB| dw SpritePrep_DoNothingA, |0686D7| dw SpritePrep_DoNothingA, |0686D9| dw SpritePrep_DoNothingA, |0686FB| dw SpritePrep_DoNothingA, |06870B| dw SpritePrep_DoNothingA, |06871D| dw SpritePrep_DoNothingA, |06872F| dw SpritePrep_DoNothingA, |068731| dw SpritePrep_DoNothingA, |068733| dw SpritePrep_DoNothingA, |068783| dw SpritePrep_DoNothingA, |06878D| dw SpritePrep_DoNothingA, |068791| dw SpritePrep_DoNothingA, |0687B7| dw SpritePrep_DoNothingA, |0687B9| dw SpritePrep_DoNothingA, |0687BB| dw SpritePrep_DoNothingA, |0687BD| dw SpritePrep_DoNothingA, |0687CB| dw SpritePrep_DoNothingA, |0687D9| dw SpritePrep_DoNothingA, |0687DF| dw SpritePrep_DoNothingA, |0687E3| dw SpritePrep_DoNothingA, |0687FB| dw SpritePrep_DoNothingA, |0687FD| dw SpritePrep_DoNothingA, |068835| dw SpritePrep_DoNothingA, |068839| dw SpritePrep_DoNothingA, |06883B| dw SpritePrep_DoNothingA, and |06883D| dw SpritePrep_DoNothingA.
 SpritePrep_DoNothingA:
 |068873| RTS
 
@@ -1735,6 +1748,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068735| dw SpritePrep_Rat.
 SpritePrep_Rat:
 |068878| LDY.w $0FFF
 
@@ -1764,6 +1778,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068739| dw SpritePrep_Keese.
 SpritePrep_Keese:
 |06888E| LDY.w $0FFF
 
@@ -1796,6 +1811,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068737| dw SpritePrep_Rope.
 SpritePrep_Rope:
 |0688AA| LDY.w $0FFF
 
@@ -1812,6 +1828,7 @@ SpritePrep_Rope:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687F9| dw SpritePrep_Swamola.
 SpritePrep_Swamola:
 |0688C0| JSL InitializeSwamolaSegments
 
@@ -1819,6 +1836,7 @@ SpritePrep_Swamola:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687F7| dw SpritePrep_Blind.
 SpritePrep_Blind:
 |0688C7| JSR SpritePrep_Boss
 |0688CA| JSL SpritePrep_Blind_PrepareBattle
@@ -1827,6 +1845,7 @@ SpritePrep_Blind:
 
 ;===================================================================================================
 
+; The pointer table entries are |068807| dw SpritePrep_Ganon and |068809| dw SpritePrep_Ganon.
 SpritePrep_Ganon:
 |0688CF| JSR SpritePrep_Boss
 |0688D2| JSL SpritePrep_Ganon_PrepareBattle
@@ -1847,6 +1866,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0687E9| dw SpritePrep_Pokey.
 SpritePrep_Pokey:
 |0688DF| LDA.b #$03
 |0688E1| STA.w $0D90,X
@@ -1870,6 +1890,7 @@ SpritePrep_Pokey:
 ; Coulda saved 4 bytes here
 ; for shame
 ;===================================================================================================
+; The pointer table entry is |0687D7| dw SpritePrep_MiniVitreous.
 SpritePrep_MiniVitreous:
 |0688FD| JSR SpritePrep_Boss
 
@@ -1878,6 +1899,7 @@ SpritePrep_MiniVitreous:
 ;===================================================================================================
 ; Make it float and initialize its thing
 ;===================================================================================================
+; The pointer table entry is |0687E1| dw SpritePrep_Gibo.
 SpritePrep_Gibo:
 |068901| LDA.b #$10
 |068903| STA.w $0F70,X
@@ -1900,6 +1922,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068679| dw SpritePrep_Octoballoon.
 SpritePrep_Octoballoon:
 |068910| TXA ; why...?
 |068911| AND.b #$03
@@ -1915,6 +1938,7 @@ SpritePrep_Octoballoon:
 ; moves it up 4 pixels and right 8 pixels
 ; Ignores projectiles
 ;===================================================================================================
+; The pointer table entry is |0686DB| dw SpritePrep_LightningGate.
 SpritePrep_LightningGate:
 |06891B| PHX
 
@@ -1933,6 +1957,7 @@ SpritePrep_LightningGate:
 ;===================================================================================================
 ; Moves catfish up by 4 pixels and right 8 pixels
 ;===================================================================================================
+; The pointer table entry is |0687DB| dw SpritePrep_Catfish.
 SpritePrep_Catfish:
 |06892C| JSR SpritePrep_MoveDown8pxRight8px
 
@@ -1947,6 +1972,7 @@ SpritePrep_Catfish:
 ; Kills Aga if cutscene has been viewed
 ; Prepares cutscene if it hasn't
 ;===================================================================================================
+; The pointer table entry is |0687DD| dw SpritePrep_CutsceneAgahnim.
 SpritePrep_CutsceneAgahnim:
 |06893B| LDA.w $0403
 |06893E| AND.b #$40
@@ -1964,6 +1990,7 @@ SpritePrep_CutsceneAgahnim:
 ;===================================================================================================
 ; Movies up a net of 8 pixels. Just use the MoveRight_8px next time.
 ;===================================================================================================
+; The pointer table entry is |0687D5| dw SpritePrep_Vitreous.
 SpritePrep_Vitreous:
 |06894D| JSR SpritePrep_Boss
 |068950| JSR SpritePrep_MoveDown8pxRight8px
@@ -1996,6 +2023,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06865B| dw SpritePrep_Raven.
 SpritePrep_Raven:
 |068969| LDY.w $0FFF
 
@@ -2010,6 +2038,7 @@ SpritePrep_Raven:
 
 ;===================================================================================================
 
+; The pointer table entry is |06865D| dw SpritePrep_Vulture.
 SpritePrep_Vulture:
 |06897E| LDA.b #$00
 |068980| STA.w $0F70,X
@@ -2028,6 +2057,7 @@ SpritePrep_Vulture:
 
 ;===================================================================================================
 
+; The pointer table entry is |06868D| dw SpritePrep_Poe.
 SpritePrep_Poe:
 |068991| LDA.b #$0C
 |068993| STA.w $0F70,X
@@ -2042,11 +2072,13 @@ SpritePrep_SetAuxToFE:
 ; This routine differs greatly from the JP1.0 version of Super Mario World
 ; on account of that being a completely different game.
 ;===================================================================================================
+; The pointer table entry is |0687AF| dw SpritePrep_DoNothingC.
 SpritePrep_DoNothingC:
 |06899B| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |0687C9| dw SpritePrep_BlindMaiden.
 SpritePrep_BlindMaiden:
 |06899C| LDA.l $7EF159 ; Check boss room flag
 |0689A0| AND.b #$08
@@ -2082,6 +2114,7 @@ SpritePrep_BlindMaiden:
 
 ;===================================================================================================
 
+; The pointer table entry is |06868B| dw SpritePrep_MiniMoldorm_bounce.
 SpritePrep_MiniMoldorm_bounce:
 |0689CD| JSL SpritePrep_MiniMoldorm
 
@@ -2090,6 +2123,7 @@ SpritePrep_MiniMoldorm_bounce:
 ;===================================================================================================
 ; Makes them float
 ;===================================================================================================
+; The pointer table entries are |0687AB| dw SpritePrep_Zirro and |0687AD| dw SpritePrep_Zirro.
 SpritePrep_Zirro:
 |0689D2| LDA.b #$10
 |0689D4| STA.w $0F70,X
@@ -2098,6 +2132,7 @@ SpritePrep_Zirro:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687C5| dw SpritePrep_BombShop.
 SpritePrep_BombShop:
 |0689D9| INC.w $0BA0,X
 
@@ -2170,6 +2205,7 @@ SpritePrep_BombShop:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687CD| dw SpritePrep_BullyAndVictim.
 SpritePrep_BullyAndVictim:
 |068A4B| JSL SpawnBully
 
@@ -2179,6 +2215,7 @@ SpritePrep_BullyAndVictim:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687C3| dw SpritePrep_PurpleChest.
 SpritePrep_PurpleChest:
 |068A53| LDA.l $7EF3CC
 |068A57| CMP.b #$0C ; FOLLOWER 0C
@@ -2205,6 +2242,7 @@ NoFriendForYou:
 
 ;===================================================================================================
 
+; The pointer table entry is |06868F| dw SpritePrep_Smithy.
 SpritePrep_Smithy:
 |068A73| INC.w $0BA0,X
 
@@ -2289,12 +2327,14 @@ SpritePrep_Smithy:
 
 ;===================================================================================================
 
+; The pointer table entry is |068795| dw SpritePrep_Babasu.
 SpritePrep_Babasu:
 |068AEA| JSR SpritePrep_MoveDown8px
 
 ;===================================================================================================
 ; Sprite ID determines subtype.
 ;===================================================================================================
+; The pointer table entry is |068793| dw SpritePrep_Zoro.
 SpritePrep_Zoro:
 |068AED| LDA.w $0E20,X
 |068AF0| SEC
@@ -2314,6 +2354,7 @@ UNREACHABLE_068AFB:
 
 ;===================================================================================================
 
+; The pointer table entries are |068785| dw SpritePrep_LaserEye_bounce, |068787| dw SpritePrep_LaserEye_bounce, |068789| dw SpritePrep_LaserEye_bounce, and |06878B| dw SpritePrep_LaserEye_bounce.
 SpritePrep_LaserEye_bounce:
 |068AFD| JSL SpritePrep_LaserEye
 
@@ -2321,6 +2362,7 @@ SpritePrep_LaserEye_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686F7| dw SpritePrep_Popo.
 SpritePrep_Popo:
 |068B02| LDA.b #$07
 |068B04| BRA .set_movement_mask
@@ -2340,6 +2382,7 @@ SpritePrep_Popo:
 ;===================================================================================================
 ; Move down 7 pixels
 ;===================================================================================================
+; The pointer table entry is |068693| dw SpritePrep_Statue.
 SpritePrep_Statue:
 |068B0C| LDA.w $0D00,X
 |068B0F| CLC
@@ -2352,6 +2395,7 @@ SpritePrep_Statue:
 ; Float 6 pixels high
 ; Make the ones before Kholdstare live under a rock
 ;===================================================================================================
+; The pointer table entries are |0686A1| dw SpritePrep_Bari and |0686A3| dw SpritePrep_Bari.
 SpritePrep_Bari:
 |068B16| LDA.b #$06
 |068B18| STA.w $0F70,X
@@ -2369,6 +2413,7 @@ SpritePrep_Bari:
 ;===================================================================================================
 ; Make it float 9 pixels
 ;===================================================================================================
+; The pointer table entry is |068753| dw SpritePrep_GreenStalfos.
 SpritePrep_GreenStalfos:
 |068B28| LDA.b #$09
 |068B2A| STA.w $0F70,X
@@ -2378,6 +2423,7 @@ SpritePrep_GreenStalfos:
 ;===================================================================================================
 ; Move down 5 pixels
 ;===================================================================================================
+; The pointer table entry is |06869D| dw SpritePrep_WaterSwitch.
 SpritePrep_WaterSwitch:
 |068B2E| LDA.w $0D00,X
 |068B31| CLC
@@ -2391,6 +2437,7 @@ SpritePrep_WaterSwitch:
 ; Sprite 64 becomes a red debirando
 ; Both are changed to 63 then spawn sprite 64
 ;===================================================================================================
+; The pointer table entry is |068723| dw SpritePrep_Debirando.
 SpritePrep_Debirando:
 |068B38| LDA.b #$63 ; SPRITE 63
 |068B3A| STA.w $0E20,X
@@ -2400,6 +2447,7 @@ SpritePrep_Debirando:
 
 ;===================================================================================================
 
+; The pointer table entry is |068721| dw SpritePrep_DebirandoPit.
 SpritePrep_DebirandoPit:
 |068B44| INC.w $0ED0,X
 
@@ -2447,6 +2495,7 @@ SpritePrep_DebirandoPit:
 ;===================================================================================================
 ; Puny dagger man
 ;===================================================================================================
+; The pointer table entry is |0686F1| dw SpritePrep_WeakGuard.
 SpritePrep_WeakGuard:
 |068B7B| JSL GetRandomNumber
 |068B7F| AND.b #$03
@@ -2461,6 +2510,7 @@ SpritePrep_WeakGuard:
 ;===================================================================================================
 ; Use sprite ID to determine direction and character.
 ;===================================================================================================
+; The pointer table entries are |068727| dw SpritePrep_WallCannon, |068729| dw SpritePrep_WallCannon, |06872B| dw SpritePrep_WallCannon, and |06872D| dw SpritePrep_WallCannon.
 SpritePrep_WallCannon:
 |068B8D| LDA.w $0E20,X
 |068B90| SEC
@@ -2474,6 +2524,7 @@ SpritePrep_WallCannon:
 
 ;===================================================================================================
 
+; The pointer table entry is |068725| dw SpritePrep_ArcheryGame_bounce.
 SpritePrep_ArcheryGame_bounce:
 |068B9C| JSL SpritePrep_ArcheryGame
 
@@ -2482,6 +2533,7 @@ SpritePrep_ArcheryGame_bounce:
 ;===================================================================================================
 ; Ignore arrows and stuff
 ;===================================================================================================
+; The pointer table entries are |068695| dw SpritePrep_IgnoreProjectiles, |0686AF| dw SpritePrep_IgnoreProjectiles, |0686B5| dw SpritePrep_IgnoreProjectiles, |0686B9| dw SpritePrep_IgnoreProjectiles, |0686BB| dw SpritePrep_IgnoreProjectiles, |0686BF| dw SpritePrep_IgnoreProjectiles, |0686C7| dw SpritePrep_IgnoreProjectiles, |0686C9| dw SpritePrep_IgnoreProjectiles, |0686D3| dw SpritePrep_IgnoreProjectiles, |06873F| dw SpritePrep_IgnoreProjectiles, |068745| dw SpritePrep_IgnoreProjectiles, |0687D3| dw SpritePrep_IgnoreProjectiles, |0687E5| dw SpritePrep_IgnoreProjectiles, |0687E7| dw SpritePrep_IgnoreProjectiles, |0687FF| dw SpritePrep_IgnoreProjectiles, and |068803| dw SpritePrep_IgnoreProjectiles.
 SpritePrep_IgnoreProjectiles:
 |068BA1| INC.w $0BA0,X
 
@@ -2490,6 +2542,7 @@ SpritePrep_IgnoreProjectiles:
 ;===================================================================================================
 ; If you have the flute, then the animals die.
 ;===================================================================================================
+; The pointer table entries are |068799| dw SpritePrep_HauntedGroveAnimal and |06879B| dw SpritePrep_HauntedGroveAnimal.
 SpritePrep_HauntedGroveAnimal:
 |068BA5| JSR GetXDisplacementFromLink
 
@@ -2498,6 +2551,7 @@ SpritePrep_HauntedGroveAnimal:
 
 ;===================================================================================================
 
+; The pointer table entry is |068797| dw SpritePrep_HauntedGroveOstrich.
 SpritePrep_HauntedGroveOstrich:
 |068BAC| LDA.l $7EF34C
 |068BB0| CMP.b #$02
@@ -2510,6 +2564,7 @@ SpritePrep_HauntedGroveOstrich:
 
 ;===================================================================================================
 
+; The pointer table entry is |068805| dw SpritePrep_DiggingGameGuy_bounce.
 SpritePrep_DiggingGameGuy_bounce:
 |068BB9| JSL SpritePrep_DiggingGameGuy
 
@@ -2517,6 +2572,7 @@ SpritePrep_DiggingGameGuy_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068683| dw SpritePrep_ThievesTownGrate.
 SpritePrep_ThievesTownGrate:
 ; Check VoO screen for this being pulled already
 |068BBE| LDA.l $7EF2D8
@@ -2527,6 +2583,7 @@ SpritePrep_ThievesTownGrate:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686C1| dw SpritePrep_RupeePull.
 SpritePrep_RupeePull:
 |068BC9| INC.w $0BA0,X
 
@@ -2564,6 +2621,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0687D1| dw SpritePrep_Shopkeeper.
 SpritePrep_Shopkeeper:
 |068BEB| INC.w $0BA0,X
 
@@ -2611,6 +2669,7 @@ SpritePrep_Shopkeeper:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C17| dw SpritePrep_Shopkeeper_DarkWorldStock.
 SpritePrep_Shopkeeper_DarkWorldStock:
 |068C31| LDA.b #$00
 |068C33| LDY.b #$07 ; Red potion
@@ -2628,6 +2687,7 @@ SpritePrep_Shopkeeper_DarkWorldStock:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C19| dw SpritePrep_Shopkeeper_EastOfOutcasts.
 SpritePrep_Shopkeeper_EastOfOutcasts:
 |068C4A| LDA.b #$00
 |068C4C| LDY.b #$09 ; Fire shield
@@ -2645,6 +2705,7 @@ SpritePrep_Shopkeeper_EastOfOutcasts:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C1B| dw SpritePrep_LostWoodsChestGame.
 SpritePrep_LostWoodsChestGame:
 |068C63| LDA.b #$04
 
@@ -2652,6 +2713,7 @@ SpritePrep_LostWoodsChestGame:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C1D| dw SpritePrep_ChestGameGuy.
 SpritePrep_ChestGameGuy:
 |068C67| LDA.b #$01
 |068C69| STA.w $0DC0,X
@@ -2660,6 +2722,7 @@ SpritePrep_ChestGameGuy:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C1F| dw SpritePrep_KakChestGame.
 SpritePrep_KakChestGame:
 |068C6E| LDA.b #$03
 
@@ -2675,6 +2738,7 @@ SpritePrep_Shopkeeper_SetType:
 
 ;===================================================================================================
 
+; The pointer table entries are |068C21| dw SpritePrep_Shopkeeper_StandardStock, |068C25| dw SpritePrep_Shopkeeper_StandardStock, and |068C27| dw SpritePrep_Shopkeeper_StandardStock.
 SpritePrep_Shopkeeper_StandardStock:
 |068C79| LDA.b #$00
 |068C7B| LDY.b #$07 ; Red potion
@@ -2692,6 +2756,7 @@ SpritePrep_Shopkeeper_StandardStock:
 
 ;===================================================================================================
 
+; The pointer table entries are |068C23| dw SpritePrep_NiceThief_WithGift, |068C29| dw SpritePrep_NiceThief_WithGift, and |068C2F| dw SpritePrep_NiceThief_WithGift.
 SpritePrep_NiceThief_WithGift:
 |068C92| LDA.b #$02
 
@@ -2704,6 +2769,7 @@ SpritePrep_NiceThief_SetType:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C2B| dw SpritePrep_NiceThief_Desert.
 SpritePrep_NiceThief_Desert:
 |068C98| LDA.b #$05
 
@@ -2711,6 +2777,7 @@ SpritePrep_NiceThief_Desert:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C2D| dw SpritePrep_NiceThief_Ice.
 SpritePrep_NiceThief_Ice:
 |068C9C| LDA.b #$06
 
@@ -2731,6 +2798,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0686AB| dw SpritePrep_Storyteller.
 SpritePrep_Storyteller:
 |068CA5| INC.w $0BA0,X
 
@@ -2774,6 +2842,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0686AD| dw SpritePrep_Adult.
 SpritePrep_Adult:
 |068CC8| INC.w $0BA0,X
 
@@ -2796,6 +2865,7 @@ SpritePrep_Adult:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687CF| dw SpritePrep_Whirlpool.
 SpritePrep_Whirlpool:
 |068CDC| INC.w $0BA0,X
 
@@ -2806,6 +2876,7 @@ SpritePrep_Whirlpool:
 
 ;===================================================================================================
 
+; The pointer table entry is |068687| dw SpritePrep_Elder.
 SpritePrep_Elder:
 |068CE5| INC.w $0BA0,X
 
@@ -2832,6 +2903,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0686D1| dw SpritePrep_BonkItem.
 SpritePrep_BonkItem:
 |068CF9| LDA.b $1B
 |068CFB| BEQ SpritePrep_LumberjackTree
@@ -2907,6 +2979,7 @@ SpritePrep_LumberjackTree:
 ;===================================================================================================
 ; Check screen flags to see if POD is already open
 ;===================================================================================================
+; The pointer table entry is |0687C7| dw SpritePrep_Kiki.
 SpritePrep_Kiki:
 |068D4D| INC.w $0BA0,X
 
@@ -2927,6 +3000,7 @@ SpritePrep_Kiki:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686CD| dw SpritePrep_Locksmith.
 SpritePrep_Locksmith:
 |068D60| INC.w $0BA0,X
 
@@ -2961,6 +3035,7 @@ SpritePrep_Locksmith:
 ;===================================================================================================
 ; Set up AI based on net ownership
 ;===================================================================================================
+; The pointer table entry is |068699| dw SpritePrep_SickKid.
 SpritePrep_SickKid:
 |068D86| LDA.l $7EF34D
 |068D8A| BEQ .no_net
@@ -2990,6 +3065,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0687ED| dw SpritePrep_Tektite.
 SpritePrep_Tektite:
 |068D9B| LDA.w $0D10,X
 
@@ -3024,6 +3100,7 @@ SpritePrep_Tektite:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687EF| dw SpritePrep_Chainchomp_bounce.
 SpritePrep_Chainchomp_bounce:
 |068DC8| JSL SpritePrep_Chainchomp
 
@@ -3032,6 +3109,7 @@ SpritePrep_Chainchomp_bounce:
 ;===================================================================================================
 ; Make her floaty and move her and make her bulletproof
 ;===================================================================================================
+; The pointer table entry is |0687EB| dw SpritePrep_BigFairy.
 SpritePrep_BigFairy:
 |068DCD| LDA.b #$18
 |068DCF| STA.w $0F70,X
@@ -3043,6 +3121,7 @@ SpritePrep_BigFairy:
 ;===================================================================================================
 ; Move her down and right 8 pixels even though there's already a routine for that
 ;===================================================================================================
+; The pointer table entry is |06874B| dw SpritePrep_MrsSahasrahla.
 SpritePrep_MrsSahasrahla:
 |068DD8| LDA.w $0D00,X
 |068DDB| CLC
@@ -3054,6 +3133,7 @@ SpritePrep_MrsSahasrahla:
 ; Shared with SpritePrep_MagicBat. Moves the sprite right 8 pixels, then jumps to SpritePrep_IgnoreProjectiles.
 ;===================================================================================================
 SpritePrep_MagicBat:
+; The pointer table entries are |0686B3| dw SpritePrep_Lumberjacks and |0686CF| dw SpritePrep_MagicBat.
 SpritePrep_Lumberjacks:
 |068DE1| JSR SpritePrep_MoveRight8px
 
@@ -3062,6 +3142,7 @@ SpritePrep_Lumberjacks:
 ;===================================================================================================
 ; JUST MOVE IT
 ;===================================================================================================
+; The pointer table entry is |0686BD| dw SpritePrep_FortuneTeller.
 SpritePrep_FortuneTeller:
 |068DE7| JSR SpritePrep_MoveDown8pxRight8px
 
@@ -3080,6 +3161,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06873D| dw SpritePrep_Leever.
 SpritePrep_Leever:
 |068DF0| LDA.w $0D10,X
 
@@ -3101,6 +3183,7 @@ SpritePrep_Leever:
 ;===================================================================================================
 ; Calls SpawnBonusHobo 15 times, then clears $0DD0 in slots whose id is $2B.
 ;===================================================================================================
+; The pointer table entry is |0686B1| dw SpritePrep_Hobo.
 SpritePrep_Hobo:
 |068E04| LDY.b #$0F
 
@@ -3153,6 +3236,7 @@ SpritePrep_Hobo:
 ;===================================================================================================
 ; Move down and right 6 pixels
 ;===================================================================================================
+; The pointer table entry is |06871F| dw SpritePrep_MasterSword.
 SpritePrep_MasterSword:
 |068E37| LDA.w $0D10,X
 |068E3A| CLC
@@ -3167,6 +3251,7 @@ SpritePrep_MasterSword:
 
 ;===================================================================================================
 
+; The pointer table entry is |068719| dw SpritePrep_Roller_HorizontalRightFirst.
 SpritePrep_Roller_HorizontalRightFirst:
 |068E49| LDY.b #$00
 |068E4B| BRA .get_x_position
@@ -3184,6 +3269,7 @@ SpritePrep_Roller_HorizontalRightFirst:
 
 ;===================================================================================================
 
+; The pointer table entry is |068715| dw SpritePrep_Roller_VerticalDownFirst.
 SpritePrep_Roller_VerticalDownFirst:
 |068E56| LDY.b #$02
 |068E58| BRA .get_y_position
@@ -3225,6 +3311,7 @@ SpritePrep_Roller:
 ; Move right 4 pixels
 ; Move up 5 pixels
 ;===================================================================================================
+; The pointer table entry is |068767| dw SpritePrep_Kodongo.
 SpritePrep_Kodongo:
 |068E72| LDA.w $0D10,X
 |068E75| CLC
@@ -3242,6 +3329,7 @@ SpritePrep_Kodongo:
 
 ;===================================================================================================
 
+; The pointer table entries are |068711| dw SpritePrep_Spark and |068713| dw SpritePrep_Spark.
 SpritePrep_Spark:
 |068E8C| DEC.w $0E30,X
 
@@ -3261,6 +3349,7 @@ UNREACHABLE_068E90:
 
 ;===================================================================================================
 
+; The pointer table entry is |06870D| dw SpritePrep_LostWoodsBird.
 SpritePrep_LostWoodsBird:
 |068EC8| JSL GetRandomNumber
 |068ECC| AND.b #$1F
@@ -3273,6 +3362,7 @@ SpritePrep_LostWoodsBird:
 
 ;===================================================================================================
 
+; The pointer table entry is |06870F| dw SpritePrep_LostWoodsSquirrel.
 SpritePrep_LostWoodsSquirrel:
 |068ED9| JSR GetXDisplacementFromLink
 
@@ -3310,6 +3400,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |068685| dw SpritePrep_Antifairy and |068749| dw SpritePrep_Antifairy.
 SpritePrep_Antifairy:
 |068EF9| LDA.w $0D10,X
 |068EFC| LSR A
@@ -3329,6 +3420,7 @@ SpritePrep_Antifairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687A3| dw SpritePrep_FallingIce.
 SpritePrep_FallingIce:
 |068F0F| JSR SpritePrep_Boss
 
@@ -3339,6 +3431,7 @@ SpritePrep_FallingIce:
 ;===================================================================================================
 ; King Zora might file for bankruptcy
 ;===================================================================================================
+; The pointer table entry is |0686FF| dw SpritePrep_KingZora.
 SpritePrep_KingZora:
 |068F16| LDA.l $7EF356
 |068F1A| BEQ .finger_webs_for_sale
@@ -3394,6 +3487,7 @@ SpritePrep_Boss:
 ;===================================================================================================
 ; Big timer and tally number of knights
 ;===================================================================================================
+; The pointer table entry is |068701| dw SpritePrep_ArmosKnight.
 SpritePrep_ArmosKnight:
 |068F46| JSR SpritePrep_Boss
 
@@ -3406,6 +3500,7 @@ SpritePrep_ArmosKnight:
 
 ;===================================================================================================
 
+; The pointer table entry is |068709| dw SpritePrep_DesertStatue.
 SpritePrep_DesertStatue:
 |068F54| LDA.w $0B6A
 |068F57| STA.w $0D90,X
@@ -3435,6 +3530,7 @@ SpritePrep_DesertStatue:
 ;===================================================================================================
 ; It's technically possible for this to end up executing open bus.
 ;===================================================================================================
+; The pointer table entry is |0686FD| dw SpritePrep_DoNothingD.
 SpritePrep_DoNothingD:
 |068F73| RTS
 
@@ -3453,6 +3549,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |06866B| dw SpritePrep_Octorok and |06866F| dw SpritePrep_Octorok.
 SpritePrep_Octorok:
 |068F78| LDY.w $0FFF ; decide stats by light/dark world
 
@@ -3471,6 +3568,7 @@ SpritePrep_Octorok:
 ;===================================================================================================
 ; No, not that one.
 ;===================================================================================================
+; The pointer table entry is |06866D| dw SpritePrep_Moldorm_bounce.
 SpritePrep_Moldorm_bounce:
 |068F91| JSR SpritePrep_Boss
 
@@ -3482,6 +3580,7 @@ SpritePrep_Moldorm_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068703| dw SpritePrep_Lanmolas_bounce.
 SpritePrep_Lanmolas_bounce:
 |068F9C| JSR SpritePrep_Boss
 |068F9F| JSL SpritePrep_Lanmolas
@@ -3491,6 +3590,7 @@ SpritePrep_Lanmolas_bounce:
 ;===================================================================================================
 ; The big yellow ones
 ;===================================================================================================
+; The pointer table entry is |068755| dw SpritePrep_BigSpike.
 SpritePrep_BigSpike:
 |068FA4| JSR SpritePrep_MoveDown8pxRight8px
 
@@ -3499,6 +3599,7 @@ SpritePrep_BigSpike:
 ;===================================================================================================
 ; 64 frame timer
 ;===================================================================================================
+; The pointer table entry is |068705| dw SpritePrep_SwimmingZora.
 SpritePrep_SwimmingZora:
 |068FA9| LDA.b #$40
 |068FAB| STA.w $0DF0,X
@@ -3508,6 +3609,7 @@ SpritePrep_SwimmingZora:
 ; This whole trio could have jumped to the move down routine
 ; and spikes alone could have called the move right routine
 ;===================================================================================================
+; The pointer table entry is |0686F3| dw SpritePrep_Geldman.
 SpritePrep_Geldman:
 |068FAE| LDA.b #$08
 |068FB0| CLC
@@ -3517,6 +3619,7 @@ SpritePrep_Geldman:
 ;===================================================================================================
 ; Saves the sprite's coordinates that it spawned with for use later
 ;===================================================================================================
+; The pointer table entries are |0686F5| dw SpritePrep_CacheOriginalCoordinates and |06878F| dw SpritePrep_CacheOriginalCoordinates.
 SpritePrep_CacheOriginalCoordinates:
 |068FB7| LDA.w $0D10,X
 |068FBA| STA.w $0D90,X
@@ -3535,6 +3638,7 @@ SpritePrep_CacheOriginalCoordinates:
 ;===================================================================================================
 ; 96 frame timer
 ;===================================================================================================
+; The pointer table entry is |068707| dw SpritePrep_WalkingZora.
 SpritePrep_WalkingZora:
 |068FD0| LDA.b #$60
 |068FD2| STA.w $0DF0,X
@@ -3551,6 +3655,7 @@ SpritePrep_StandardGuard_Indoors:
 
 ;===================================================================================================
 
+; The pointer table entries are |0686DD| dw SpritePrep_StandardGuard, |0686DF| dw SpritePrep_StandardGuard, and |0686E1| dw SpritePrep_StandardGuard.
 SpritePrep_StandardGuard:
 |068FDD| LDA.w $0E30,X ; SPR0MISCE
 |068FE0| BEQ .dont_turn
@@ -3647,6 +3752,7 @@ SpritePrep_StandardGuard:
 ;===================================================================================================
 ; tree warp
 ;===================================================================================================
+; The pointer table entry is |0686A5| dw SpritePrep_TalkingTree.
 SpritePrep_TalkingTree:
 |06904A| INC.w $0BA0,X
 
@@ -3670,6 +3776,7 @@ SpritePrep_TalkingTree:
 ;===================================================================================================
 ; Change color based on peg situation
 ;===================================================================================================
+; The pointer table entry is |068697| dw SpritePrep_CrystalSwitch.
 SpritePrep_CrystalSwitch:
 |06906B| LDA.l $7EC172
 |06906F| AND.b #$01
@@ -3683,6 +3790,7 @@ SpritePrep_CrystalSwitch:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686B7| dw SpritePrep_FluteKid.
 SpritePrep_FluteKid:
 |06907C| INC.w $0BA0,X
 
@@ -3756,6 +3864,7 @@ SpritePrep_MoveRight7px:
 
 ;===================================================================================================
 
+; The pointer table entry is |06879D| dw SpritePrep_MoveDown8px.
 SpritePrep_MoveDown8px:
 |0690D3| LDA.w $0D00,X
 |0690D6| CLC
@@ -3765,12 +3874,14 @@ SpritePrep_MoveDown8px:
 ;===================================================================================================
 ; E
 ;===================================================================================================
+; The pointer table entries are |0687A5| dw SpritePrep_DoNothingE and |0687A7| dw SpritePrep_DoNothingE.
 SpritePrep_DoNothingE:
 |0690DC| RTS
 
 ;===================================================================================================
 ; Move right, but only in desert
 ;===================================================================================================
+; The pointer table entry is |0687C1| dw SpritePrep_PedestalPlaque.
 SpritePrep_PedestalPlaque:
 |0690DD| INC.w $0BA0,X
 
@@ -3782,6 +3893,7 @@ SpritePrep_PedestalPlaque:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687A9| dw SpritePrep_Stalfos.
 SpritePrep_Stalfos:
 |0690E7| LDA.w $0D10,X
 |0690EA| AND.b #$10
@@ -3797,6 +3909,7 @@ SpritePrep_Stalfos:
 ;===================================================================================================
 ; 192 frame timer
 ;===================================================================================================
+; The pointer table entry is |0687A1| dw SpritePrep_KholdstareShell.
 SpritePrep_KholdstareShell:
 |0690F7| JSR SpritePrep_Boss
 
@@ -3807,6 +3920,7 @@ SpritePrep_KholdstareShell:
 
 ;===================================================================================================
 
+; The pointer table entry is |06879F| dw SpritePrep_Kholdstare.
 SpritePrep_Kholdstare:
 |069101| JSR SpritePrep_Boss
 
@@ -3819,6 +3933,7 @@ SpritePrep_Kholdstare:
 
 ;===================================================================================================
 
+; The pointer table entry is |068781| dw SpritePrep_Bumper.
 SpritePrep_Bumper:
 |06910E| JSR SpritePrep_IgnoreProjectiles
 
@@ -3864,6 +3979,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0686A7| dw SpritePrep_HardhatBeetle.
 SpritePrep_HardhatBeetle:
 |069129| LDY.b #$00
 
@@ -3896,6 +4012,7 @@ SpritePrep_HardhatBeetle:
 
 ;===================================================================================================
 
+; The pointer table entry is |068681| dw SpritePrep_MiniHelmasaur.
 SpritePrep_MiniHelmasaur:
 |069158| LDA.b #$10
 |06915A| STA.w $0D90,X
@@ -3907,6 +4024,7 @@ SpritePrep_MiniHelmasaur:
 
 ;===================================================================================================
 
+; The pointer table entry is |068821| dw SpritePrep_Fairy.
 SpritePrep_Fairy:
 |069163| JSL GetRandomNumber
 |069167| AND.b #$01
@@ -3917,12 +4035,14 @@ SpritePrep_Fairy:
 
 ;===================================================================================================
 
+; The pointer table entries are |06880B| dw SpritePrep_Absorbable, |06880D| dw SpritePrep_Absorbable, |06880F| dw SpritePrep_Absorbable, |068811| dw SpritePrep_Absorbable, |068813| dw SpritePrep_Absorbable, |068815| dw SpritePrep_Absorbable, |068817| dw SpritePrep_Absorbable, |068819| dw SpritePrep_Absorbable, |06881B| dw SpritePrep_Absorbable, |06881D| dw SpritePrep_Absorbable, and |06881F| dw SpritePrep_Absorbable.
 SpritePrep_Absorbable:
 |069171| LDA.b $1B
 |069173| BNE SpritePrep_DoNothingF
 
 ;===================================================================================================
 
+; The pointer table entries are |06874D| dw SpritePrep_OverworldBonkItem and |0687B3| dw SpritePrep_OverworldBonkItem.
 SpritePrep_OverworldBonkItem:
 |069175| INC.w $0E90,X
 |069178| INC.w $0BA0,X
@@ -3930,12 +4050,14 @@ SpritePrep_OverworldBonkItem:
 ;===================================================================================================
 ; If you know literally no ASM, this doesn't make any sense.
 ;===================================================================================================
+; The pointer table entry is |068827| dw SpritePrep_DoNothingF.
 SpritePrep_DoNothingF:
 |06917B| RTS
 
 ;===================================================================================================
 ; Don't spawn if you have a good bee
 ;===================================================================================================
+; The pointer table entry is |0687BF| dw SpritePrep_GoodBee.
 SpritePrep_GoodBee:
 |06917C| LDA.l $7EF35C
 |069180| ORA.l $7EF35D
@@ -3963,6 +4085,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06874F| dw SpritePrep_Agahnim.
 SpritePrep_Agahnim:
 |06919C| JSR SpritePrep_Boss
 
@@ -3982,11 +4105,13 @@ SpritePrep_Agahnim:
 ;===================================================================================================
 ; Not to be confused with SpritePrep_DoNothingC
 ;===================================================================================================
+; The pointer table entries are |06873B| dw SpritePrep_DoNothingG, |068751| dw SpritePrep_DoNothingG, |06875B| dw SpritePrep_DoNothingG, |06875D| dw SpritePrep_DoNothingG, |068765| dw SpritePrep_DoNothingG, |068769| dw SpritePrep_DoNothingG, |06876D| dw SpritePrep_DoNothingG, |068771| dw SpritePrep_DoNothingG, |068777| dw SpritePrep_DoNothingG, |06877B| dw SpritePrep_DoNothingG, and |06877D| dw SpritePrep_DoNothingG.
 SpritePrep_DoNothingG:
 |0691B5| RTS
 
 ;===================================================================================================
 
+; The pointer table entries are |068761| dw SpritePrep_Eyegore_bounce and |068763| dw SpritePrep_Eyegore_bounce.
 SpritePrep_Eyegore_bounce:
 |0691B6| JSL SpritePrep_Eyegore
 
@@ -3994,6 +4119,7 @@ SpritePrep_Eyegore_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |068757| dw SpritePrep_FireBar and |068759| dw SpritePrep_FireBar.
 SpritePrep_FireBar:
 |0691BB| INC.w $0DA0,X
 
@@ -4001,6 +4127,7 @@ SpritePrep_FireBar:
 
 ;===================================================================================================
 
+; The pointer table entries are |0687F1| dw SpritePrep_Trinexx, |0687F3| dw SpritePrep_Trinexx, and |0687F5| dw SpritePrep_Trinexx.
 SpritePrep_Trinexx:
 |0691C1| JSR SpritePrep_Boss
 |0691C4| JSL Trinexx_Initialize
@@ -4010,6 +4137,7 @@ SpritePrep_Trinexx:
 
 ;===================================================================================================
 
+; The pointer table entry is |06877F| dw SpritePrep_HelmasaurKing.
 SpritePrep_HelmasaurKing:
 |0691CC| JSR SpritePrep_Boss
 |0691CF| JSL HelmasaurKing_Initialize
@@ -4032,6 +4160,7 @@ RemoveCachedSprites:
 ; Moves up 1
 ; Initialize X speed to 32
 ;===================================================================================================
+; The pointer table entry is |06876F| dw SpritePrep_Spike.
 SpritePrep_Spike:
 |0691DE| LDA.b #$20
 |0691E0| STA.w $0D50,X
@@ -4039,6 +4168,7 @@ SpritePrep_Spike:
 ;===================================================================================================
 ; Moves up 1
 ;===================================================================================================
+; The pointer table entry is |068801| dw SpritePrep_RockStal.
 SpritePrep_RockStal:
 |0691E3| LDA.b #$F0
 |0691E5| STA.w $0D40,X
@@ -4052,6 +4182,7 @@ SpritePrep_RockStal:
 ;===================================================================================================
 ; Underground
 ;===================================================================================================
+; The pointer table entry is |068779| dw SpritePrep_Blob.
 SpritePrep_Blob:
 |0691EF| LDA.b #$04
 |0691F1| STA.w $0DC0,X
@@ -4063,6 +4194,7 @@ SpritePrep_Blob:
 ;===================================================================================================
 ; Best octopus
 ;===================================================================================================
+; The pointer table entry is |068773| dw SpritePrep_Arrghus.
 SpritePrep_Arrghus:
 |0691F8| JSR SpritePrep_Boss
 
@@ -4074,6 +4206,7 @@ SpritePrep_Arrghus:
 ;===================================================================================================
 ; Looks like it quickly handles every puff when it's done?
 ;===================================================================================================
+; The pointer table entry is |068775| dw SpritePrep_Arrghi.
 SpritePrep_Arrghi:
 |069201| JSR SpritePrep_Boss
 
@@ -4112,6 +4245,7 @@ SpritePrep_Arrghi:
 ;===================================================================================================
 ; Watch the tutorial
 ;===================================================================================================
+; The pointer table entry is |06876B| dw SpritePrep_Mothula.
 SpritePrep_Mothula:
 |069236| JSR SpritePrep_Boss
 
@@ -4132,6 +4266,7 @@ SpritePrep_Mothula:
 
 ;===================================================================================================
 
+; The pointer table entry is |06875F| dw SpritePrep_AntifairyCircle_bounce.
 SpritePrep_AntifairyCircle_bounce:
 |06924F| JSL SpritePrep_AntifairyCircle
 
@@ -4140,11 +4275,13 @@ SpritePrep_AntifairyCircle_bounce:
 ;===================================================================================================
 ; This routine is found at SNES $06:9254.
 ;===================================================================================================
+; The pointer table entry is |0687B1| dw SpritePrep_DoNothingH.
 SpritePrep_DoNothingH:
 |069254| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |068825| dw SpritePrep_BigKey.
 SpritePrep_BigKey:
 |069255| JSR SpritePrep_MoveRight8px
 
@@ -4167,6 +4304,7 @@ LoadBigKeyGraphics:
 
 ;===================================================================================================
 
+; The pointer table entry is |068823| dw SpritePrep_SmallKey.
 SpritePrep_SmallKey:
 |069269| LDA.b #$FF
 |06926B| STA.w $0E30,X
@@ -4183,6 +4321,7 @@ SetKeyIndex:
 
 ;===================================================================================================
 
+; The pointer table entry is |068506| dw SpriteModule_Active.
 SpriteModule_Active:
 |069278| LDA.w $0E20,X
 
@@ -12199,6 +12338,7 @@ Sprite_73_UncleAndPriest_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068741| dw SpritePrep_UncleAndPriest_bounce.
 SpritePrep_UncleAndPriest_bounce:
 |06BFED| JSL SpritePrep_UncleAndPriest
 
@@ -12206,6 +12346,7 @@ SpritePrep_UncleAndPriest_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |06930C| dw SpriteModule_Active_bank05_bounce, |06930E| dw SpriteModule_Active_bank05_bounce, |069310| dw SpriteModule_Active_bank05_bounce, |069312| dw SpriteModule_Active_bank05_bounce, |069314| dw SpriteModule_Active_bank05_bounce, |069316| dw SpriteModule_Active_bank05_bounce, |069318| dw SpriteModule_Active_bank05_bounce, |06931A| dw SpriteModule_Active_bank05_bounce, |06931C| dw SpriteModule_Active_bank05_bounce, |06931E| dw SpriteModule_Active_bank05_bounce, |069320| dw SpriteModule_Active_bank05_bounce, |069322| dw SpriteModule_Active_bank05_bounce, |069324| dw SpriteModule_Active_bank05_bounce, |069326| dw SpriteModule_Active_bank05_bounce, |069328| dw SpriteModule_Active_bank05_bounce, |06932A| dw SpriteModule_Active_bank05_bounce, |06932C| dw SpriteModule_Active_bank05_bounce, |06932E| dw SpriteModule_Active_bank05_bounce, |069330| dw SpriteModule_Active_bank05_bounce, |069332| dw SpriteModule_Active_bank05_bounce, |069334| dw SpriteModule_Active_bank05_bounce, |069336| dw SpriteModule_Active_bank05_bounce, |069338| dw SpriteModule_Active_bank05_bounce, |06933A| dw SpriteModule_Active_bank05_bounce, |06933C| dw SpriteModule_Active_bank05_bounce, |06933E| dw SpriteModule_Active_bank05_bounce, |069340| dw SpriteModule_Active_bank05_bounce, |069342| dw SpriteModule_Active_bank05_bounce, |069344| dw SpriteModule_Active_bank05_bounce, |069346| dw SpriteModule_Active_bank05_bounce, |069348| dw SpriteModule_Active_bank05_bounce, |06934A| dw SpriteModule_Active_bank05_bounce, |06934C| dw SpriteModule_Active_bank05_bounce, |06934E| dw SpriteModule_Active_bank05_bounce, |069350| dw SpriteModule_Active_bank05_bounce, |069352| dw SpriteModule_Active_bank05_bounce, |069354| dw SpriteModule_Active_bank05_bounce, |069356| dw SpriteModule_Active_bank05_bounce, |069358| dw SpriteModule_Active_bank05_bounce, |06935A| dw SpriteModule_Active_bank05_bounce, |06935C| dw SpriteModule_Active_bank05_bounce, |06935E| dw SpriteModule_Active_bank05_bounce, |069360| dw SpriteModule_Active_bank05_bounce, |069362| dw SpriteModule_Active_bank05_bounce, |069364| dw SpriteModule_Active_bank05_bounce, |069366| dw SpriteModule_Active_bank05_bounce, |069368| dw SpriteModule_Active_bank05_bounce, and |06936A| dw SpriteModule_Active_bank05_bounce.
 SpriteModule_Active_bank05_bounce:
 |06BFF2| JSL SpriteModule_Active_bank05
 
@@ -12213,6 +12354,7 @@ SpriteModule_Active_bank05_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |06937C| dw SpriteModule_Active_bank1E_bounce, |06937E| dw SpriteModule_Active_bank1E_bounce, |069380| dw SpriteModule_Active_bank1E_bounce, |069382| dw SpriteModule_Active_bank1E_bounce, |069384| dw SpriteModule_Active_bank1E_bounce, |069386| dw SpriteModule_Active_bank1E_bounce, |069388| dw SpriteModule_Active_bank1E_bounce, |06938A| dw SpriteModule_Active_bank1E_bounce, |06938C| dw SpriteModule_Active_bank1E_bounce, |06938E| dw SpriteModule_Active_bank1E_bounce, |069390| dw SpriteModule_Active_bank1E_bounce, |069392| dw SpriteModule_Active_bank1E_bounce, |069394| dw SpriteModule_Active_bank1E_bounce, |069396| dw SpriteModule_Active_bank1E_bounce, |069398| dw SpriteModule_Active_bank1E_bounce, |06939A| dw SpriteModule_Active_bank1E_bounce, |06939C| dw SpriteModule_Active_bank1E_bounce, |06939E| dw SpriteModule_Active_bank1E_bounce, |0693A0| dw SpriteModule_Active_bank1E_bounce, |0693A2| dw SpriteModule_Active_bank1E_bounce, |0693A4| dw SpriteModule_Active_bank1E_bounce, |0693A6| dw SpriteModule_Active_bank1E_bounce, |0693A8| dw SpriteModule_Active_bank1E_bounce, |0693AA| dw SpriteModule_Active_bank1E_bounce, |0693AC| dw SpriteModule_Active_bank1E_bounce, |0693AE| dw SpriteModule_Active_bank1E_bounce, |0693B0| dw SpriteModule_Active_bank1E_bounce, |0693B2| dw SpriteModule_Active_bank1E_bounce, |0693B4| dw SpriteModule_Active_bank1E_bounce, |0693B6| dw SpriteModule_Active_bank1E_bounce, |0693B8| dw SpriteModule_Active_bank1E_bounce, |0693BA| dw SpriteModule_Active_bank1E_bounce, |0693BC| dw SpriteModule_Active_bank1E_bounce, |0693BE| dw SpriteModule_Active_bank1E_bounce, |0693C0| dw SpriteModule_Active_bank1E_bounce, |0693C2| dw SpriteModule_Active_bank1E_bounce, |0693C4| dw SpriteModule_Active_bank1E_bounce, |0693C6| dw SpriteModule_Active_bank1E_bounce, |0693C8| dw SpriteModule_Active_bank1E_bounce, |0693CA| dw SpriteModule_Active_bank1E_bounce, |0693CC| dw SpriteModule_Active_bank1E_bounce, |0693CE| dw SpriteModule_Active_bank1E_bounce, |0693D0| dw SpriteModule_Active_bank1E_bounce, |0693D2| dw SpriteModule_Active_bank1E_bounce, |0693D4| dw SpriteModule_Active_bank1E_bounce, |0693D6| dw SpriteModule_Active_bank1E_bounce, |0693D8| dw SpriteModule_Active_bank1E_bounce, |0693DA| dw SpriteModule_Active_bank1E_bounce, |0693DC| dw SpriteModule_Active_bank1E_bounce, |0693DE| dw SpriteModule_Active_bank1E_bounce, |0693E0| dw SpriteModule_Active_bank1E_bounce, |0693E2| dw SpriteModule_Active_bank1E_bounce, |0693E4| dw SpriteModule_Active_bank1E_bounce, |0693E6| dw SpriteModule_Active_bank1E_bounce, |0693E8| dw SpriteModule_Active_bank1E_bounce, |0693EA| dw SpriteModule_Active_bank1E_bounce, |0693EC| dw SpriteModule_Active_bank1E_bounce, |0693EE| dw SpriteModule_Active_bank1E_bounce, |0693F0| dw SpriteModule_Active_bank1E_bounce, |0693F2| dw SpriteModule_Active_bank1E_bounce, |0693F4| dw SpriteModule_Active_bank1E_bounce, |0693F6| dw SpriteModule_Active_bank1E_bounce, |0693F8| dw SpriteModule_Active_bank1E_bounce, |0693FA| dw SpriteModule_Active_bank1E_bounce, |0693FC| dw SpriteModule_Active_bank1E_bounce, |0693FE| dw SpriteModule_Active_bank1E_bounce, |069400| dw SpriteModule_Active_bank1E_bounce, and |069402| dw SpriteModule_Active_bank1E_bounce.
 SpriteModule_Active_bank1E_bounce:
 |06BFF7| JSL SpriteModule_Active_bank1E
 
@@ -12220,6 +12362,7 @@ SpriteModule_Active_bank1E_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |069404| dw SpriteModule_Active_bank1D_bounce, |069406| dw SpriteModule_Active_bank1D_bounce, |069408| dw SpriteModule_Active_bank1D_bounce, |06940A| dw SpriteModule_Active_bank1D_bounce, |06940C| dw SpriteModule_Active_bank1D_bounce, |06940E| dw SpriteModule_Active_bank1D_bounce, |069410| dw SpriteModule_Active_bank1D_bounce, |069412| dw SpriteModule_Active_bank1D_bounce, |069414| dw SpriteModule_Active_bank1D_bounce, |069416| dw SpriteModule_Active_bank1D_bounce, |069418| dw SpriteModule_Active_bank1D_bounce, |06941A| dw SpriteModule_Active_bank1D_bounce, |06941C| dw SpriteModule_Active_bank1D_bounce, |06941E| dw SpriteModule_Active_bank1D_bounce, |069420| dw SpriteModule_Active_bank1D_bounce, |069422| dw SpriteModule_Active_bank1D_bounce, |069424| dw SpriteModule_Active_bank1D_bounce, |069426| dw SpriteModule_Active_bank1D_bounce, |069428| dw SpriteModule_Active_bank1D_bounce, |06942A| dw SpriteModule_Active_bank1D_bounce, |06942C| dw SpriteModule_Active_bank1D_bounce, |06942E| dw SpriteModule_Active_bank1D_bounce, |069430| dw SpriteModule_Active_bank1D_bounce, |069432| dw SpriteModule_Active_bank1D_bounce, |069434| dw SpriteModule_Active_bank1D_bounce, |069436| dw SpriteModule_Active_bank1D_bounce, and |069438| dw SpriteModule_Active_bank1D_bounce.
 SpriteModule_Active_bank1D_bounce:
 |06BFFC| JSL SpriteModule_Active_bank1D
 
@@ -12227,6 +12370,7 @@ SpriteModule_Active_bank1D_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687B5| dw SpritePrep_OldMan_bounce.
 SpritePrep_OldMan_bounce:
 |06C001| JSL SpritePrep_OldMan
 
@@ -12290,6 +12434,7 @@ Sprite_34_YoungSnitch_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686C3| dw SpritePrep_Snitch_bounce_2.
 SpritePrep_Snitch_bounce_2:
 |06C02E| JSL SpritePrep_Snitch
 
@@ -12304,6 +12449,7 @@ Sprite_35_Innkeeper_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686C5| dw SpritePrep_Snitch_bounce_3.
 SpritePrep_Snitch_bounce_3:
 |06C038| JSL SpritePrep_Snitch
 
@@ -12367,6 +12513,7 @@ Sprite_74_RunningMan_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068743| dw SpritePrep_RunningMan_bounce.
 SpritePrep_RunningMan_bounce:
 |06C065| JSL SpritePrep_RunningMan
 
@@ -12388,6 +12535,7 @@ Sprite_76_Zelda_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068747| dw SpritePrep_Zelda_bounce.
 SpritePrep_Zelda_bounce:
 |06C074| JSL SpritePrep_Zelda
 
@@ -12409,6 +12557,7 @@ Sprite_E7_Mushroom_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068829| dw SpritePrep_Mushroom_bounce.
 SpritePrep_Mushroom_bounce:
 |06C083| JSL SpritePrep_Mushroom
 
@@ -12423,6 +12572,7 @@ Sprite_E8_FakeMasterSword_bounce:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06882B| dw SpritePrep_FakeMasterSword_bounce.
 SpritePrep_FakeMasterSword_bounce:
 |06C08D| JSL SpritePrep_FakeMasterSword
 
@@ -12444,6 +12594,7 @@ Sprite_E9_MagicShopAssistant_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06882D| dw SpritePrep_MagicShopAssistant_bounce.
 SpritePrep_MagicShopAssistant_bounce:
 |06C09C| JSL SpritePrep_MagicShopAssistant
 
@@ -12458,6 +12609,7 @@ Sprite_EA_HeartContainer_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06882F| dw SpritePrep_HeartContainer_bounce.
 SpritePrep_HeartContainer_bounce:
 |06C0A6| JSL SpritePrep_HeartContainer
 
@@ -12472,6 +12624,7 @@ Sprite_EB_HeartPiece_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068831| dw SpritePrep_HeartPiece.
 SpritePrep_HeartPiece:
 |06C0B0| JSL SpritePrep_HeartContainer
 
@@ -18540,6 +18693,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068508| dw SpriteModule_Carried.
 SpriteModule_Carried:
 |06DE8B| LDA.w $040A
 |06DE8E| STA.w $0C9A,X
@@ -18826,6 +18980,7 @@ ThrownSprite_TileAndSpriteInteraction_long:
 
 ;===================================================================================================
 
+; The pointer table entry is |06850A| dw SpriteModule_Stunned.
 SpriteModule_Stunned:
 |06E000| JSR HandleFreezeAndStunTimer
 |06E003| JSR CheckIfActivePermissive_bank06
@@ -19533,6 +19688,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 ; When being hit with hammer when frozen
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |0684F8| dw SpriteModule_Shatter.
 SpriteModule_Shatter:
 |06E399| LDA.w $0DF0,X
 |06E39C| BNE .delay
@@ -24329,6 +24485,7 @@ AllocateOAMDeferToPlayer:
 ;===================================================================================================
 ; Die
 ;===================================================================================================
+; The pointer table entry is |068500| dw SpriteModule_Die.
 SpriteModule_Die:
 |06F8A8| LDA.w $0E20,X
 |06F8AB| CMP.b #$EC ; SPRITE EC
@@ -25003,6 +25160,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0684FE| dw SpriteModule_Fall2.
 SpriteModule_Fall2:
 |06FBF0| LDA.w $0DF0,X
 |06FBF3| BNE .falling
