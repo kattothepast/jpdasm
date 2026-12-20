@@ -7079,6 +7079,7 @@ UNREACHABLE_09A182:
 
 ;===================================================================================================
 
+; The pointer table entries are |099F85| dw Follower_BasicMover, |099F8F| dw Follower_BasicMover, |099F91| dw Follower_BasicMover, |099F93| dw Follower_BasicMover, |099F95| dw Follower_BasicMover, |099F97| dw Follower_BasicMover, |099F9B| dw Follower_BasicMover, and |099F9D| dw Follower_BasicMover.
 Follower_BasicMover:
 |09A183| LDA.w $02E4
 |09A186| BNE .not_in_cutscene
@@ -7387,6 +7388,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |099F87| dw Follower_OldMan and |099F8B| dw Follower_OldMan.
 Follower_OldMan:
 |09A304| LDA.w $02E4
 |09A307| BNE .proceed_to_just_draw
@@ -7608,6 +7610,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |099F89| dw Follower_OldManUnused and |099F99| dw Follower_OldManUnused.
 Follower_OldManUnused:
 |09A40B| LDA.b #$10
 |09A40D| STA.b $5E
@@ -10080,6 +10083,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B14C| dw Garnish15_ArrghusSplash.
 Garnish15_ArrghusSplash:
 |09B178| JSR Garnish_PrepOAMCoord
 
@@ -10210,6 +10214,7 @@ PyramidDebris_DeleteSelf:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B148| dw Garnish13_PyramidDebris.
 Garnish13_PyramidDebris:
 |09B216| JSR Garnish_MoveXY
 
@@ -10325,6 +10330,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |09B144| dw Garnish11_WitheringGanonBatFlame.
 Garnish11_WitheringGanonBatFlame:
 |09B2B2| LDA.b $11
 |09B2B4| ORA.w $0FC1
@@ -10379,6 +10385,7 @@ Garnish11_WitheringGanonBatFlame:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B142| dw Garnish10_GanonBatFlame.
 Garnish10_GanonBatFlame:
 |09B306| LDA.l $7FF90E,X
 |09B30A| CMP.b #$08
@@ -10438,6 +10445,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B13A| dw Garnish0C_TrinexxIceBreath.
 Garnish0C_TrinexxIceBreath:
 |09B34F| LDA.l $7FF90E,X
 |09B353| CMP.b #$50
@@ -10533,6 +10541,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B14A| dw Garnish14_KakKidDashDust.
 Garnish14_KakKidDashDust:
 |09B3BC| LDA.l $7FF90E,X
 
@@ -10588,6 +10597,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B136| dw Garnish0A_CannonSmoke.
 Garnish0A_CannonSmoke:
 |09B3EE| JSR Garnish_PrepOAMCoord
 
@@ -10640,6 +10650,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B134| dw Garnish09_LightningTrail.
 Garnish09_LightningTrail:
 |09B429| JSR Garnish_PrepOAMCoord
 
@@ -10740,6 +10751,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B130| dw Garnish07_BabasuFlash.
 Garnish07_BabasuFlash:
 |09B49E| JSR Garnish_PrepOAMCoord
 
@@ -10783,6 +10795,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B132| dw Garnish08_KholdstareTrail.
 Garnish08_KholdstareTrail:
 |09B4C6| JSR Garnish_PrepOAMCoord
 
@@ -10827,6 +10840,7 @@ Garnish08_KholdstareTrail:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B12E| dw Garnish06_ZoroTrail.
 Garnish06_ZoroTrail:
 |09B4FB| JSR Garnish_PrepOAMCoord
 
@@ -10864,12 +10878,14 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |09B146| dw Garnish12_Sparkle.
 Garnish12_Sparkle:
 |09B520| LDA.l $7FF90E,X
 |09B524| BRA GarnishSparkle
 
 ;===================================================================================================
 
+; The pointer table entry is |09B12C| dw Garnish05_SimpleSparkle.
 Garnish05_SimpleSparkle:
 |09B526| LDA.l $7FF90E,X
 |09B52A| LSR A
@@ -10925,6 +10941,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B13E| dw Garnish0E_TrinexxFireBreath.
 Garnish0E_TrinexxFireBreath:
 |09B55D| JSR Garnish_PrepOAMCoord
 
@@ -10976,6 +10993,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B140| dw Garnish0F_BlindLaserTrail.
 Garnish0F_BlindLaserTrail:
 |09B591| JSR Garnish_PrepOAMCoord
 
@@ -11021,6 +11039,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B12A| dw Garnish04_LaserTrail.
 Garnish04_LaserTrail:
 |09B5BB| JSR Garnish_PrepOAMCoord
 
@@ -11124,6 +11143,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B128| dw Garnish03_FallingTile.
 Garnish03_FallingTile:
 |09B627| LDA.l $7FF90E,X
 |09B62B| CMP.b #$1E
@@ -11246,6 +11266,7 @@ Garnish03_FallingTile:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B124| dw Garnish01_FireSnakeTail.
 Garnish01_FireSnakeTail:
 |09B6C0| JSR Garnish_PrepOAMCoord
 
@@ -11276,6 +11297,7 @@ Garnish01_FireSnakeTail:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B126| dw Garnish02_MothulaBeamTrail.
 Garnish02_MothulaBeamTrail:
 |09B6E1| LDY.b #$00
 
@@ -11476,6 +11498,7 @@ Overlord_ExecuteSingle:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7D8| dw Overlord19_ArmosCoordinator_bounce.
 Overlord19_ArmosCoordinator_bounce:
 |09B7DC| JSL Overlord19_ArmosCoordinator
 
@@ -11504,6 +11527,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7D6| dw Overlord18_InvisibleStalfos.
 Overlord18_InvisibleStalfos:
 |09B7F5| LDA.w $0B08,X
 |09B7F8| STA.b $00
@@ -11602,6 +11626,7 @@ Overlord18_InvisibleStalfos:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7D4| dw Overlord17_PotTrap.
 Overlord17_PotTrap:
 |09B884| LDA.w $0B08,X
 |09B887| STA.b $00
@@ -11662,6 +11687,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7D2| dw Overlord16_ZoroSpawner.
 Overlord16_ZoroSpawner:
 |09B8D1| DEC.w $0B30,X
 
@@ -11787,6 +11813,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7D0| dw Overlord15_WizzrobeSpawner.
 Overlord15_WizzrobeSpawner:
 |09B986| LDA.w $0B30,X
 |09B989| CMP.b #$80
@@ -11857,6 +11884,7 @@ Overlord15_WizzrobeSpawner:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7CE| dw Overlord14_TileRoom.
 Overlord14_TileRoom:
 |09B9E8| LDA.w $0B08,X
 |09B9EB| CMP.b $E2
@@ -11995,6 +12023,7 @@ SpawnFlyingTile:
 Overlord10_PirogusuSpawner_left:
 Overlord11_PirogusuSpawner_right:
 Overlord12_PirogusuSpawner_top:
+; The pointer table entries are |09B7C6| dw Overlord10_PirogusuSpawner_left, |09B7C8| dw Overlord11_PirogusuSpawner_right, |09B7CA| dw Overlord12_PirogusuSpawner_top, and |09B7CC| dw Overlord13_PirogusuSpawner_bottom.
 Overlord13_PirogusuSpawner_bottom:
 |09BAAC| LDA.w $0B00,X
 |09BAAF| SEC
@@ -12193,6 +12222,7 @@ Overlord0B_FallingBridge:
 Overlord0C_FallingTiles_WestToEast:
 Overlord0D_FallingTiles_NorthToSouth:
 Overlord0E_FallingTiles_EastToWest:
+; The pointer table entries are |09B7BA| dw Overlord0A_FallingSquare, |09B7BC| dw Overlord0B_FallingBridge, |09B7BE| dw Overlord0C_FallingTiles_WestToEast, |09B7C0| dw Overlord0D_FallingTiles_NorthToSouth, |09B7C2| dw Overlord0E_FallingTiles_EastToWest, and |09B7C4| dw Overlord0F_FallingTiles_SouthToNorth.
 Overlord0F_FallingTiles_SouthToNorth:
 |09BBB2| LDA.w $0B30,X
 |09BBB5| BEQ .drop_tile
@@ -12336,6 +12366,7 @@ SpawnFallingTile:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7B8| dw Overlord09_WallmasterSpawner.
 Overlord09_WallmasterSpawner:
 |09BC7B| LDA.w $0B30,X
 |09BC7E| CMP.b #$80
@@ -12393,6 +12424,7 @@ Overlord09_WallmasterSpawner:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7B6| dw Overlord08_BlobSpawner.
 Overlord08_BlobSpawner:
 |09BCC3| LDA.w $0B30,X
 |09BCC6| BEQ .spawn_blob
@@ -12481,6 +12513,7 @@ Overlord08_BlobSpawner:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7B4| dw Overlord07_MovingFloor.
 Overlord07_MovingFloor:
 |09BD3F| LDA.w $0DD0 ; [HARDCODED] slot check
 |09BD42| CMP.b #$04 ; SPRITE STATE 04
@@ -12565,6 +12598,7 @@ BlobSpawner:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7AE| dw Overlord04_Unused.
 Overlord04_Unused:
 |09BD9D| LDA.w $0B30,X
 |09BDA0| BEQ .spawn
@@ -12661,6 +12695,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7B0| dw Overlord05_FallingStalfos.
 Overlord05_FallingStalfos:
 |09BE0F| LDA.w $0B08,X
 |09BE12| CMP.b $E2
@@ -12735,6 +12770,7 @@ OverlordAmbushTimers:
 
 ; Shared entry for BadSwitch snake and bomb. If $0B28 is zero and $0CF4 is nonzero, increments $0B28. Returns while waiting.
 Overlord06_BadSwitchSnake:
+; The pointer table entries are |09B7B2| dw Overlord06_BadSwitchSnake and |09B7DA| dw Overlord1A_BadSwitchBomb.
 Overlord1A_BadSwitchBomb:
 |09BE75| LDA.w $0B28,X
 |09BE78| BNE .active
@@ -12826,6 +12862,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7AA| dw Overlord02_FullRoomCannons.
 Overlord02_FullRoomCannons:
 |09BF09| LDA.w $0B08,X
 |09BF0C| CMP.b $E2
@@ -12878,6 +12915,7 @@ Overlord02_FullRoomCannons:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7AC| dw Overlord03_VerticalCannon.
 Overlord03_VerticalCannon:
 |09BF5B| LDA.w $0B08,X
 |09BF5E| CMP.b $E2
@@ -13031,6 +13069,7 @@ Overlord_SpawnCannonBall:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7A8| dw Overlord01_PositionTarget.
 Overlord01_PositionTarget:
 |09C01E| TXA
 |09C01F| STA.w $0FDE
@@ -20968,6 +21007,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B14E| dw Garnish16_ThrownItemDebris.
 Garnish16_ThrownItemDebris:
 |09F0CB| JSR Garnish_PrepOAMCoord
 
@@ -21366,11 +21406,13 @@ Module12_GameOver:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F270| dw GameOver_AdvanceImmediately.
 GameOver_AdvanceImmediately:
 |09F2A2| INC.b $11
 
 ;===================================================================================================
 
+; The pointer table entry is |09F272| dw GameOver_InitializeAndFadeMusic.
 GameOver_InitializeAndFadeMusic:
 |09F2A4| LDA.w $0130
 |09F2A7| STA.l $7EC227
@@ -21458,6 +21500,7 @@ GameOver_InitializeAndFadeMusic:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F274| dw GameOver_DelayBeforeIris.
 GameOver_DelayBeforeIris:
 |09F33B| DEC.b $C8
 |09F33D| BNE .exit
@@ -21476,6 +21519,7 @@ GameOver_DelayBeforeIris:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F276| dw GameOver_IrisWipe.
 GameOver_IrisWipe:
 |09F350| JSL PaletteFilter_RestoreBGSubstractiveStrict
 
@@ -21574,6 +21618,7 @@ GameOver_IrisWipe:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F27A| dw GameOver_SplatAndFade.
 GameOver_SplatAndFade:
 |09F3DE| LDA.b $C8
 |09F3E0| BNE .delay
@@ -21666,6 +21711,7 @@ GameOver_SplatAndFade:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F27C| dw GameOver_LoadGAMEOVR.
 GameOver_LoadGAMEOVR:
 |09F45C| LDA.b #$0C
 |09F45E| STA.b $C8
@@ -21692,6 +21738,7 @@ GameOver_LoadGAMEOVR:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F278| dw SpinAndDie_bounce.
 SpinAndDie_bounce:
 |09F47E| JSL SpinAndDie
 
@@ -21699,6 +21746,7 @@ SpinAndDie_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F27E| dw Animate_GAMEOVER_Letters_bounce.
 Animate_GAMEOVER_Letters_bounce:
 |09F483| JSL Animate_GAMEOVER_Letters
 
@@ -21706,6 +21754,7 @@ Animate_GAMEOVER_Letters_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F280| dw GameOver_Finalize_GAMEOVR.
 GameOver_Finalize_GAMEOVR:
 |09F488| JSL Animate_GAMEOVER_Letters
 
@@ -21747,6 +21796,7 @@ MaxHealthBasedSpawnHP:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F282| dw GameOver_SaveAndOrContinue.
 GameOver_SaveAndOrContinue:
 |09F4C1| JSR GameOver_AnimateChoiceFairy
 
@@ -22113,6 +22163,7 @@ GameOver_AnimateChoiceFairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F284| dw GameOver_InitializeRevivalFairy.
 GameOver_InitializeRevivalFairy:
 |09F6A1| JSL ConfigureRevivalAncillae
 
@@ -22128,6 +22179,7 @@ GameOver_InitializeRevivalFairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F286| dw RevivalFairy_bounce.
 RevivalFairy_bounce:
 |09F6B1| JSL RevivalFairy
 
@@ -22135,6 +22187,7 @@ RevivalFairy_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F288| dw GameOver_RiseALittle.
 GameOver_RiseALittle:
 |09F6B6| LDA.l $7EF372
 |09F6BA| BNE GameOver_RunFairyRefill
@@ -22198,6 +22251,7 @@ GameOver_RunFairyRefill:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F28A| dw GameOver_Restore0D.
 GameOver_Restore0D:
 |09F71A| LDA.w $020A
 |09F71D| BNE GameOver_RunFairyRefill
@@ -22214,6 +22268,7 @@ GameOver_Restore0D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F28C| dw GameOver_Restore0E.
 GameOver_Restore0E:
 |09F732| JSL SwapSpriteSheet1
 
@@ -22226,6 +22281,7 @@ GameOver_Restore0E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F28E| dw GameOver_ResituateLink.
 GameOver_ResituateLink:
 |09F73F| JSL PaletteFilter_RestoreBGAdditiveStrict
 
@@ -22307,11 +22363,13 @@ Module17_SaveAndQuit:
 ; This submodule is probably super short so that the submode is nonzero
 ; but really, they could have just written it every frame
 ; and skipped the submodulization
+; The pointer table entry is |09F798| dw Module17_00_AdvanceToFade.
 Module17_00_AdvanceToFade:
 |09F7AC| INC.b $11 ; SUBMODE
 
 ;===================================================================================================
 
+; The pointer table entry is |09F79A| dw Module17_01_FadeOut.
 Module17_01_FadeOut:
 |09F7AE| DEC.b $13 ; INIDISPQ; darken the screen every frame
 |09F7B0| BNE EXIT_09F797
@@ -22389,6 +22447,7 @@ Polyhedral_InitializeThread:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F81A| dl Polyhedral_RunThread.
 Polyhedral_RunThread:
 
 .wait
