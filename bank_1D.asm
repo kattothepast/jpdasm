@@ -1132,6 +1132,8 @@ Chimney:
 
 ;===================================================================================================
 
+; so bunny beams always exist
+; but once collision is gone, they activate
 ; The source line is |1D858D| BNE BunnyBeam.
 BunnyBeam:
 |1D85E0| LDA.w $0D80,X
@@ -1568,6 +1570,7 @@ SpawnPhantomGanon:
 
 ;===================================================================================================
 
+; move it up 20 pixels
 ; The pointer table entry is |1DC289| dw PhantomGanon.
 PhantomGanon:
 |1D88BC| LDA.w $0D80,X
@@ -1638,6 +1641,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Die when off screen
+; Set room flag
 ; The source line is |1D88BF| BNE GanonBat.
 GanonBat:
 |1D890E| JSR SpriteDraw_GanonBat
@@ -2011,6 +2016,8 @@ FireBat_Trailer:
 
 ;===================================================================================================
 
+; invert x speed
+; invert y speed
 ; The pointer table entry is |1DC28D| dw FireBat_Spiral.
 FireBat_Spiral:
 |1D8B52| JSR SpriteDraw_FireBat
@@ -2053,6 +2060,9 @@ FireBat_Spiral:
 
 ;===================================================================================================
 
+; this is mostly redundant
+; but it forces a fire ball to spawn in slot $0E
+; Set a timer, with trailing bats using a longer timer
 ; The source line is |1D8B4F| JMP.w FireBat_Move.
 FireBat_Move:
 |1D8B90| JSR FireBat_Animate
@@ -2142,6 +2152,7 @@ FireBat_Launched:
 
 ;===================================================================================================
 
+; Y offset is always negative, so it doesn't use a table
 ; The source line is |1D8C17| JSR GetPositionRelativeToTheGreatOverlordGanon.
 ; The source line is |1D8C38| JSR GetPositionRelativeToTheGreatOverlordGanon.
 GetPositionRelativeToTheGreatOverlordGanon:
@@ -3948,6 +3959,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; be invisible
 ; The pointer table entry is |1D8F66| dw Ganon_Phase1_WaitForTrident.
 Ganon_Phase1_WaitForTrident:
 |1D93FD| LDA.w $0E50,X
@@ -5564,6 +5576,7 @@ SpriteDraw_Swamola:
 
 ;===================================================================================================
 
+; flag as spawned
 ; The source line is |09A20F| JSL Blind_SpawnFromMaiden.
 Blind_SpawnFromMaiden:
 |1DA03C| LDX.b #$00
@@ -5736,6 +5749,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; every 5th fire ball is aimed at Link
+; aim fireball at Link
+; check if moving left or right
+; check if moving up or down
 ; The source line is |1DA2CF| JMP.w Blind_Head.
 Blind_Head:
 |1DA118| LDA.w $0B89,X
@@ -8210,6 +8227,8 @@ Trinexx_NotEvenMyFinalPhase:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Move the shell away
+; removes shell scroll
 ; The source line is |1DB0E1| BMI Trinexx_RetreatIntoShell.
 Trinexx_RetreatIntoShell:
 |1DB0E6| STA.w $0FFC
@@ -8371,6 +8390,8 @@ Trinexx_RetreatIntoShell:
 
 ;===================================================================================================
 
+; Look towards Link every 64 frames
+; Check if the heads are breathing
 ; The source line is |1DB0E3| JMP.w Trinexx_RockHead_Phase1.
 Trinexx_RockHead_Phase1:
 |1DB1D1| LDA.w $0DD1 ; [HARDCODED] slot
@@ -8483,6 +8504,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Do nothing if moving to the same location
+; recover the location
+; Bit 7 of $0E30,X determines the speed of the movement
+; (0: 0x08 | 1: 0x10)
 ; The pointer table entry is |1DB241| dw Trinexx_ChooseNextAction.
 Trinexx_ChooseNextAction:
 |1DB252| LDA.w $0DF0,X
@@ -8733,6 +8758,7 @@ Trinexx_PrepareLunge:
 
 ;===================================================================================================
 
+; at 32 frames left, reverse the neck velocity
 ; The pointer table entry is |1DB247| dw Trinexx_LungeHead.
 Trinexx_LungeHead:
 |1DB388| JSR MoveSpriteXY_bank1D
@@ -8991,6 +9017,23 @@ SpriteDraw_TrinexxRockHead:
 
 ;===================================================================================================
 
+; Get X absolute offset of neck relative to the cached coordinates
+; Get Y absolute offset of neck relative to the cached coordinates
+; 8 segments
+; Multiply segment by offset
+; make sure the sign matches
+; Now do the same for Y coord
+; make sure the sign matches
+; now add the char
+; add properties
+; add size and x.8
+; save offset
+; decrement counter
+; draw feet
+; Draw tail
+; get wag index*5
+; Used for Y to calculate the OAM slot of each segment
+; based on how far the neck is stuck out
 ; The source line is |1DB0D8| JSR SpriteDraw_TrinexxRockHeadAndBody.
 SpriteDraw_TrinexxRockHeadAndBody:
 |1DB587| LDA.w $0EB0,X
@@ -9712,6 +9755,11 @@ Sidenexx_Dormant:
 
 ;===================================================================================================
 
+; roll a new position
+; don't get an out of bounds head position
+; check if in breathing position
+; randomly breathe
+; skip if main body is moving
 ; The pointer table entry is |1DB923| dw Sidenexx_Think.
 Sidenexx_Think:
 |1DB9A6| LDA.w $0DF0,X
@@ -9773,6 +9821,7 @@ Sidenexx_Think:
 
 ;===================================================================================================
 
+; $01 is set when any segment is not on its boundary. Only when $01 stays 0 does this decrement SPR0AI ($0D80) and reload SPR0TIMERA ($0DF0)
 ; The pointer table entry is |1DB925| dw Sidenexx_Move.
 Sidenexx_Move:
 |1DB9F2| STZ.b $01
@@ -10116,6 +10165,7 @@ Sidenexx_SegmentIndexOffset:
 
 ;===================================================================================================
 
+; check sprite slot
 ; The source line is |1DB8DA| JSR SpriteDraw_Sidenexx.
 SpriteDraw_Sidenexx:
 |1DBB70| LDA.w $0D90,X
@@ -10860,6 +10910,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; pick a new meander speed
 ; The pointer table entry is |1DBF04| dw ChainChomp_Idle.
 ChainChomp_Idle:
 |1DBF2C| LDA.w $0DF0,X
@@ -11637,6 +11688,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; jump towards link
 ; The pointer table entry is |1DC2C8| dw Tektite_Idle.
 Tektite_Idle:
 |1DC2D2| JSR GetDirectionTowardsLink_bank1D
@@ -11929,6 +11981,7 @@ FairyCloud:
 
 ;===================================================================================================
 
+; It adds health even though $A0 is the max.
 ; The pointer table entry is |1DC43D| dw FairyCloud_ApproachLink.
 FairyCloud_ApproachLink:
 |1DC443| LDA.b #$00
@@ -11994,6 +12047,7 @@ FairyCloud_WaitForHeal:
 
 ;===================================================================================================
 
+; Shift a 1 bit through SPR0MISCA. Bit 7 set ends the cloud.
 ; The pointer table entry is |1DC441| dw FairyCloud_Dissipate.
 FairyCloud_Dissipate:
 |1DC49C| LDA.w $0E80,X
@@ -12070,6 +12124,7 @@ BigFairy:
 
 ;===================================================================================================
 
+; set cutscene flag
 ; The pointer table entry is |1DC4F5| dw BigFairy_WaitForLink.
 BigFairy_WaitForLink:
 |1DC4F9| JSR SpawnFairySparkle
@@ -12310,6 +12365,7 @@ PokeyPart:
 
 ;===================================================================================================
 
+; spawn a segment
 ; The source line is |1DC652| BEQ Pokey_FullStack.
 Pokey_FullStack:
 |1DC69A| JSR SpriteDraw_Pokey
@@ -12839,6 +12895,7 @@ Sprite_C4_Thief:
 
 ;===================================================================================================
 
+; don't look at Link unless he's close
 ; The pointer table entry is |1DC906| dw Thief_Loitering.
 Thief_Loitering:
 |1DC90E| JSR Thief_CheckCollisionWithLink
@@ -13298,6 +13355,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Interestingly, this short circuits on any failure, even the first.
 ; The source line is |1DC9D5| JSR Thief_SpillItems.
 Thief_SpillItems:
 |1DCB30| LDA.b #$05
@@ -13668,6 +13726,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; target link every 3 splits
 ; The pointer table entry is |1DCD5C| dw Gibo_Mitosis.
 Gibo_Mitosis:
 |1DCD72| LDA.w $0DF0,X
@@ -14380,6 +14439,7 @@ Sprite_C1_CutsceneAgahnim:
 
 ;===================================================================================================
 
+; This keeps Agahnim in his pre-cutscene state while the game is paused
 ; The pointer table entry is |1DD23B| dw CutsceneAgahnim_Agahnim.
 CutsceneAgahnim_Agahnim:
 |1DD23F| LDA.w $0DB0,X
@@ -14707,6 +14767,9 @@ Agahnim_ApplyMotionBlur:
 
 ;===================================================================================================
 
+; disable cutscene flag
+; die
+; set room flag
 ; The pointer table entry is |1DD283| dw CutsceneAgahnim_ExistNoMore.
 CutsceneAgahnim_ExistNoMore:
 |1DD3B9| LDA.w $0F10,X
@@ -14882,6 +14945,7 @@ endpool
 
 ;===================================================================================================
 
+; $0A points at .oam_sizes, so the size byte is read through that pointer.
 ; The source line is |1DD257| JSR SpriteDraw_CutsceneAgahnimSpell.
 SpriteDraw_CutsceneAgahnimSpell:
 |1DD516| LDA.b #$38
@@ -15254,6 +15318,7 @@ SpritePrep_Moldorm:
 
 ;===================================================================================================
 
+; frenzy mode at 3 hp left
 ; The source line is |069470| JSL Sprite_09_Moldorm.
 Sprite_09_Moldorm:
 |1DD6F6| PHB
@@ -15418,6 +15483,7 @@ Sprite_09_Moldorm:
 
 ;===================================================================================================
 
+; chase link every 4th move
 ; The pointer table entry is |1DD7F8| dw Moldorm_Move.
 Moldorm_Move:
 |1DD7FE| LDA.w $0DF0,X
@@ -15456,6 +15522,7 @@ Moldorm_Move:
 
 ;===================================================================================================
 
+; move straight now
 ; The pointer table entry is |1DD7FA| dw Moldorm_Turn.
 Moldorm_Turn:
 |1DD82D| LDA.w $0DF0,X
@@ -15488,6 +15555,7 @@ Moldorm_Turn:
 
 ;===================================================================================================
 
+; +2 so the -1 is a net +1
 ; The pointer table entry is |1DD7FC| dw Moldorm_Charge.
 Moldorm_Charge:
 |1DD852| TXA
@@ -16516,6 +16584,7 @@ Raven_Rise:
 
 ;===================================================================================================
 
+; Always flee in light world
 ; The pointer table entry is |1DDDA8| dw Raven_Attack.
 Raven_Attack:
 |1DDE09| LDA.w $0DF0,X
@@ -16624,6 +16693,8 @@ Raven_Flee:
 
 ;===================================================================================================
 
+; Every eyeball is written manually regardless.
+; It does put Vitty's coordinates in direct page though.
 ; The source line is |06895C| JSL Vitreous_SpawnMinions.
 Vitreous_SpawnMinions:
 |1DDE82| PHB
@@ -16873,6 +16944,8 @@ TheCatfishHimself:
 
 ;===================================================================================================
 
+; Search for a sprite within bounds
+; skip catfish himself
 ; The pointer table entry is |1DDFDE| dw Catfish_Sleep.
 Catfish_Sleep:
 |1DDFE6| LDY.b #$0F
@@ -17874,6 +17947,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Shakes first
 ; The pointer table entry is |1DE4E9| dw Vitreous_Bouncing.
 Vitreous_Bouncing:
 |1DE58B| JSR Vitreous_Animate
@@ -18142,6 +18216,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; They don't do damage.
+; Interesting: short recoil timers for mini vitty.
 ; The pointer table entry is |1DC239| dw Sprite_BE_VitreousEye.
 Sprite_BE_VitreousEye:
 |1DE773| LDA.w $0E80,X
@@ -19625,6 +19701,7 @@ ArmosCoordinator_DisableCoercion:
 
 ;===================================================================================================
 
+; Don't let fire balls get too far off screen.
 ; The source line is |05807F| JSL Sprite_70_HelmasaurKingFireball.
 Sprite_70_HelmasaurKingFireball:
 |1DEDD6| PHB
@@ -20186,6 +20263,7 @@ RedArmosCrusher_Slam:
 
 ;===================================================================================================
 
+; mastersword or above means don't zap
 ; The source line is |05D543| JSL Sprite_40_LightningGate.
 Sprite_40_LightningGate:
 |1DF063| PHB
@@ -20471,6 +20549,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; reset animation step
 ; The source line is |06A513| JSL SpriteDraw_Antifairy.
 ; The source line is |1D8600| JSL SpriteDraw_Antifairy.
 ; The source line is |1ECB91| JSL SpriteDraw_Antifairy.
@@ -20526,6 +20605,8 @@ SpriteDraw_Antifairy:
 
 ;===================================================================================================
 
+; Catch counter $0E30 has reached $10. Clear the prize byte, set sprite state 06,
+; and spawn sprite $4D so ForcePrizeDrop can replace that new sprite with a prize.
 ; The source line is |05BB6D| JSL Toppo_Flustered.
 Toppo_Flustered:
 |1DF3D4| PHB
@@ -21456,6 +21537,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; copy parent coords
 ; The source line is |06980F| JSL SpriteDraw_MiniMoldorm.
 SpriteDraw_MiniMoldorm:
 |1DF822| JSL GetScreenCoordinates_long
@@ -22204,6 +22286,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; zero kills => nothing
+; reset counters
 ; The source line is |05E283| JSL RupeePull_SpawnPrize.
 RupeePull_SpawnPrize:
 |1DFBD7| PHB
@@ -22303,6 +22387,7 @@ Sprite_D5_DiggingGameGuy:
 
 ;===================================================================================================
 
+; Have to talk to him from below
 ; The pointer table entry is |1DFC4F| dw DiggingGameGuy_Idle.
 DiggingGameGuy_Idle:
 |1DFC5B| LDA.w $0D00,X
@@ -22463,6 +22548,7 @@ DiggingGameGuy_SetTimer:
 
 ;===================================================================================================
 
+; let Link finish shoveling
 ; The pointer table entry is |1DFC57| dw DiggingGameGuy_Proctor.
 DiggingGameGuy_Proctor:
 |1DFD18| LDA.w $04B4
@@ -22508,6 +22594,7 @@ DiggingGameGuy_ThankYouComeAgain:
 
 ;===================================================================================================
 
+; make sure you're in the field
 ; The source line is |07A3A7| JSL SpawnDiggingGamePrize.
 SpawnDiggingGamePrize:
 |1DFD4B| PHB

@@ -6179,6 +6179,8 @@ Module0E_07_OverworldMap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; clip to black inside color window
+; half color math, enabled for BG1 and CG0
 ; The pointer table entries are |0AB757| dw WorldMap_FadeOut and |0AB9B6| dw WorldMap_FadeOut.
 WorldMap_FadeOut:
 |0AB9C7| DEC.b $13
@@ -6330,6 +6332,7 @@ WorldMap_LoadLightWorldMap:
 
 ;===================================================================================================
 
+; Trigger dark world tilemap update
 ; The pointer table entry is |0AB9BA| dw WorldMap_LoadDarkWorldMap.
 WorldMap_LoadDarkWorldMap:
 |0ABA99| LDA.b $8A
@@ -6439,6 +6442,10 @@ WorldMapHDMA_ZoomPointers:
 
 ;===================================================================================================
 
+; check for X
+; short timer to prevent fast changing
+; check for lr
+; check for lr
 ; The pointer table entry is |0AB9C0| dw WorldMap_PlayerControl.
 WorldMap_PlayerControl:
 |0ABB05| LDA.w $0636
@@ -6767,6 +6774,8 @@ WorldMap_ExitMap:
 
 ;===================================================================================================
 
+; Get link's position on overworld
+; Enable HDMA channels 6 and 7
 ; The source line is |0ABA5C| JSR WorldMap_SetUpHDMA.
 WorldMap_SetUpHDMA:
 |0ABCA8| REP #$20
@@ -6969,6 +6978,7 @@ WorldMap_SetUpHDMA:
 
 ;===================================================================================================
 
+; Use this character to empty everything
 ; The source line is |0ABA4F| JSR WorldMap_FillTilemapWithEF.
 WorldMap_FillTilemapWithEF:
 |0ABDB7| REP #$20
@@ -7362,6 +7372,15 @@ WorldMap_PortalProps:
 
 ;===================================================================================================
 
+; check for mirror portal
+; checks for green pendant or crystal 1
+; crystals will be based on pendant number
+; checks for red pendant or crystal 3
+; checks for blue pendant or crystal 7
+; checks for crystal 4
+; checks for crystal 6
+; checks for crystal 5
+; checks for crystal 2
 ; The source line is |0ABBF1| JSR WorldMap_HandleSprites.
 WorldMap_HandleSprites:
 |0ABF78| LDA.b $1A
@@ -10475,6 +10494,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; get the total number of floors
 ; The source line is |0AE2DD| JSR DungeonMap_BuildFloorListBoxes.
 DungeonMap_BuildFloorListBoxes:
 |0AE305| REP #$20
@@ -10593,6 +10613,8 @@ DungeonMap_BuildFloorListBoxes:
 
 ;===================================================================================================
 
+; Draw the top room
+; Draw the bottom room
 ; The pointer table entry is |0AE0E8| dw Module0E_03_01_03_DrawRooms.
 Module0E_03_01_03_DrawRooms:
 |0AE394| PHB
@@ -10878,6 +10900,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Delete the existing characters
+; Draw the floor number
+; Otherwise, write the floor number
+; Write first character (digit or B)
+; Check floor again for basementitude
 ; The source line is |0AE3EB| JSR DungeonMap_DrawFloorNumbersByRoom.
 ; The source line is |0AE419| JSR DungeonMap_DrawFloorNumbersByRoom.
 ; The source line is |0AEA4A| JSR DungeonMap_DrawFloorNumbersByRoom.
@@ -11034,6 +11061,21 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Get row number
+; Add in room number
+; Get number of basement floors in dungeon
+; Add in current floor
+; So (basements+current)*2
+; So that means the lowest floor is where the data starts
+; Check SRAM for room visits
+; Get index of room in layout data
+; get the room's stripe
+; NW quadrant
+; Empty character
+; Quadrant not visited
+; NE quadrant
+; SW quadrant
+; SE quadrant
 ; The source line is |0AE59B| JSR DungeonMap_DrawSingleRowOfRooms.
 DungeonMap_DrawSingleRowOfRooms:
 |0AE5CC| REP #$30
@@ -12460,6 +12502,10 @@ DungeonMap_DrawLocationMarker:
 
 ;===================================================================================================
 
+; floors above ground
+; floors below ground
+; if 8 floors total, just go
+; if >=4 above, just go
 ; The source line is |0AEAF6| JSR DungeonMap_DrawFloorNumberObjects.
 DungeonMap_DrawFloorNumberObjects:
 |0AEC1A| REP #$10
@@ -12647,6 +12693,8 @@ FloorNumberBlinkProps:
 
 ;===================================================================================================
 
+; floors above ground
+; Draws 8 objects for each floor level box to highlight
 ; The source line is |0AEAF9| JSR DungeonMap_DrawFloorBlinker.
 DungeonMap_DrawFloorBlinker:
 |0AECDF| LDA.b $00

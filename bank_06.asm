@@ -2145,6 +2145,8 @@ SpritePrep_Raven:
 
 ;===================================================================================================
 
+; For Dark World ravens, this picks whether they ever flee
+; For vultures, this value is never read
 ; The pointer table entry is |06865D| dw SpritePrep_Vulture.
 SpritePrep_Vulture:
 |06897E| LDA.b #$00
@@ -2562,6 +2564,7 @@ SpritePrep_Debirando:
 
 ;===================================================================================================
 
+; get parent slot
 ; The pointer table entry is |068721| dw SpritePrep_DebirandoPit.
 SpritePrep_DebirandoPit:
 |068B44| INC.w $0ED0,X
@@ -3023,6 +3026,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check if library
 ; The pointer table entry is |0686D1| dw SpritePrep_BonkItem.
 SpritePrep_BonkItem:
 |068CF9| LDA.b $1B
@@ -3799,6 +3803,7 @@ SpritePrep_StandardGuard_Indoors:
 
 ;===================================================================================================
 
+; Low 3 bits >= 5 take the special turn path
 ; The pointer table entries are |0686DD| dw SpritePrep_StandardGuard, |0686DF| dw SpritePrep_StandardGuard, and |0686E1| dw SpritePrep_StandardGuard.
 SpritePrep_StandardGuard:
 |068FDD| LDA.w $0E30,X ; SPR0MISCE
@@ -6039,6 +6044,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Dumb code to delete the spear
+; dumb code to turn the head
 ; The source line is |0698EB| JSR SpriteDraw_Moblin.
 SpriteDraw_Moblin:
 |069BCB| LDA.b #$00
@@ -6247,6 +6254,7 @@ Snapdragon_Halted:
 
 ;===================================================================================================
 
+; turn around
 ; The pointer table entry is |069C50| dw Snapdragon_MoveAround.
 Snapdragon_MoveAround:
 |069CB0| INC.w $0DA0,X
@@ -10657,6 +10665,9 @@ Smithy_ForRealsies:
 
 ;===================================================================================================
 
+; 10 rupees
+; Credit not accepted
+; take 10 rupees
 ; The pointer table entry is |06B3D9| dw Smithy_ItAintFreeKid.
 Smithy_ItAintFreeKid:
 |06B4B5| LDA.w $1CE8
@@ -12439,6 +12450,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; wake up when animation is done at $FF
 ; The pointer table entry is |06BDFC| dw Hobo_Awoken.
 Hobo_Awoken:
 |06BE41| LDA.w $0DF0,X
@@ -14182,6 +14194,8 @@ LakeHyliaFairy_BegForDonation:
 
 ;===================================================================================================
 
+; check for 100 donated
+; BCD tens for high nibble
 ; The pointer table entry is |06C461| dw LakeHyliaFairy_AcceptDonation.
 LakeHyliaFairy_AcceptDonation:
 |06C5A7| LDA.b #$50
@@ -19777,6 +19791,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for shadow
 ; The source line is |06DF2D| JSR CarriedSprite_CheckForThrow.
 CarriedSprite_CheckForThrow:
 |06DF73| LDA.w $0010
@@ -21396,6 +21411,11 @@ CheckTileInDirection:
 
 ;===================================================================================================
 
+; Fairy
+; Arrghus
+; Kyameron
+; Hover
+; Calls .succeed_and_exit, which sets carry. This path may then clear the sprite and CLC.
 ; The source line is |06E049| JSR CheckSpriteTileProperty.
 ; The source line is |06E4EA| JSR CheckSpriteTileProperty.
 ; The source line is |06E538| JSR CheckSpriteTileProperty.
@@ -22822,6 +22842,8 @@ ParrySwordAttacks:
 
 ;===================================================================================================
 
+; Aga always zaps
+; sword 4+ means no zap
 ; The source line is |06EC02| BCS TestSwordDamage.
 ; The source line is |06F343| JSR TestSwordDamage.
 ; The source line is |06F3AF| JSR TestSwordDamage.
@@ -23128,6 +23150,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; if dashing, use same as slash
+; force class 3 damage for hammer
 ; The source line is |06EC5D| JSL CheckSwordDamageToSprite.
 CheckSwordDamageToSprite:
 |06ED45| LDA.w $0E60,X
@@ -23194,6 +23218,7 @@ CheckSwordDamageToSprite:
 
 ;===================================================================================================
 
+; These high ID sprites just take no damage
 ; The source line is |06ED37| BRA ApplyDamageToSprite.
 ApplyDamageToSprite:
 |06ED8F| STA.b $00
@@ -23253,6 +23278,7 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; [WEIRD] powder can reset damage, and it's intentional
 ; The source line is |1EDAC3| JSL DamageAgahnimWithBalls.
 #DamageAgahnimWithBalls:
 |06EDCB| CMP.b #$F9
@@ -23460,6 +23486,9 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; Sprite $23 RED BARI becomes $24 BLUE BARI on this stun path
+; but they can only be stunned by quake
+; which doesn't work on floating enemies
 ; The source line is |06847E| JSR HandleSpriteDamageApplication.
 HandleSpriteDamageApplication:
 |06EECE| LDA.w $0DD0,X
@@ -24489,6 +24518,7 @@ CheckDamageFromLink_long:
 
 ;===================================================================================================
 
+; skip Ganon or higher
 ; The source line is |0694C4| JSR CheckDamageFromLink.
 ; The source line is |06A670| JSR CheckDamageFromLink.
 ; The source line is |06A8BB| JSR CheckDamageFromLink.
@@ -24596,6 +24626,16 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; Hardhat beetle
+; Mini helmasaur
+; Stalfos head
+; Trinexx rock head
+; Trinexx ice head
+; Trinexx fire head
+; Ganon
+; Ganon
+; Blind
+; Lanmolas
 ; The source line is |06F335| BNE CheckDamageFromLink_with_recoil.
 ; The source line is |06F337| JSR CheckDamageFromLink_with_recoil.
 ; The source line is |06F375| BEQ CheckDamageFromLink_with_recoil.
@@ -25272,6 +25312,7 @@ SetupActionHitbox_spinning:
 
 ;===================================================================================================
 
+; 16 pixels big
 ; The source line is |06F5E9| BNE SetupActionHitbox_dashing.
 SetupActionHitbox_dashing:
 |06F5BD| LDA.b $2F
@@ -25305,6 +25346,7 @@ SetupActionHitbox_dashing:
 
 ;===================================================================================================
 
+; Technically it just exists off screen
 ; The source line is |06EB9E| JSR SetupActionHitbox.
 ; The source line is |06F2CE| JSR SetupActionHitbox.
 ; The source line is |06F587| JSR SetupActionHitbox.
@@ -26190,6 +26232,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; [HARDCODED] counter decrement for vitreous eyeballs
+; override item drop with pikit loot
+; saves shield level
+; Cache this to flag absorbables
 ; The source line is |06E3CE| JMP.w MeetYourDemise.
 ; The source line is |06F8CD| BEQ MeetYourDemise.
 ; The source line is |06F920| JSR MeetYourDemise.
@@ -26757,6 +26803,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; When SPR0OAMPROP ($0F50) is 5, the fall timer $0DF0 is set to $3F (.not_frozen is the other path)
 ; The pointer table entry is |0684FE| dw SpriteModule_Fall2.
 SpriteModule_Fall2:
 |06FBF0| LDA.w $0DF0,X

@@ -2402,6 +2402,7 @@ UNREACHABLE_11DB:
 
 ;===================================================================================================
 
+; clear ports 0123, start timer 0
 ; The source line is |19FDE1:0A13| call Data_Loader.
 Data_Loader:
 |1A85B4:11E6| mov.b A, #$AA

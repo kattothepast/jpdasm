@@ -6011,6 +6011,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Draw portal
 ; The pointer table entry is |0EC3DD| dw Epilogue_SpriteDraw_Hera.
 Epilogue_SpriteDraw_Hera:
 |0EC983| PHX
@@ -8544,6 +8545,10 @@ endpool
 
 ;===================================================================================================
 
+; Look for fog overlays
+; Check for fog overlays
+; Dark DM overlay
+; Grove fog overlay
 ; The source line is |0285B5| JSL Epilogue_HandleCameraScrollControl.
 Epilogue_HandleCameraScrollControl:
 |0ED8D6| PHB
@@ -11690,6 +11695,16 @@ RenderText_Initialize_IgnoreAttract:
 
 ;===================================================================================================
 
+; initialize with a terminator for failsafe
+; space
+; kanji
+; scroll
+; row 1
+; row 2
+; row 3
+; wait for key
+; end of message
+; change speed
 ; The source line is |0EEE71| JSR RenderText_ParseMessage.
 ; The source line is |0EF757| JSR RenderText_ParseMessage.
 ; The source line is |0EF8C9| JSR RenderText_ParseMessage.
@@ -12233,6 +12248,7 @@ RenderText_Draw:
 
 ;===================================================================================================
 
+; skip to submodule02
 ; The pointer table entry is |0EF0FF| dw RenderText_InitializeWindow.
 RenderText_InitializeWindow:
 |0EF109| JSR RenderText_SetDrawParameters
@@ -12366,6 +12382,7 @@ RenderText_DrawCharacterTilemap:
 
 ;===================================================================================================
 
+; or above 79
 ; The pointer table entry is |0EF105| dw RenderText_DrawMessageCharacters.
 RenderText_DrawMessageCharacters:
 .next_char

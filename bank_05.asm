@@ -4502,6 +4502,7 @@ Sprite_55_Zora:
 
 ;===================================================================================================
 
+; separate index for when sword is out
 ; The source line is |05967E| BNE Fireball.
 Fireball:
 |059683| STA.w $0BA0,X
@@ -4658,6 +4659,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Only spawn on water
+; Keep trying until water is selected
 ; The source line is |059739| BEQ Zora_Submerged.
 Zora_Submerged:
 |05975A| LDA.w $0DF0,X
@@ -5758,6 +5761,7 @@ SpriteDraw_KingZora:
 
 ;===================================================================================================
 
+; Effectively an arithmetic shift right on $0D50,X
 ; The pointer table entry is |05B612| dw Sprite_56_WalkingZora.
 Sprite_56_WalkingZora:
 |059D4A| LDA.w $0EA0,X
@@ -6407,6 +6411,10 @@ ArmosKnight_Dying:
 
 ;===================================================================================================
 
+; Handle gravity
+; Handle stomp noise
+; Skip when 1 knight remains
+; Skip when dormant
 ; The source line is |05A049| BEQ ArmosKnight_Alive.
 ArmosKnight_Alive:
 |05A098| JSR MoveSpriteXY_bank05
@@ -8944,6 +8952,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; change to red palette for cannon
 ; The source line is |05ABFB| JSR SpriteDraw_CannonGuard.
 SpriteDraw_CannonGuard:
 |05AEF9| JSR GetScreenCoordinates_bank05
@@ -12389,6 +12398,7 @@ Sprite_43_RedGuard:
 
 ;===================================================================================================
 
+; Don't change Blind's timer
 ; The source line is |05C158| BNE Probe.
 Probe:
 |05C15D| LDY.b #$00
@@ -12910,6 +12920,7 @@ Guard_ShootProbeAndStuff:
 
 ;===================================================================================================
 
+; SPR0MISCE ($0E30) low 3 bits >= 5 sends the guard to Guard_ShootProbeAndStuff
 ; The pointer table entry is |05C2C8| dw Guard_OnPatrol.
 Guard_OnPatrol:
 |05C403| JSR Guard_SendOutProbe
@@ -16753,6 +16764,8 @@ UncleOrPriestPrepCheck:
 
 ;===================================================================================================
 
+; Hyrule Castle overlay
+; Zelda dialog counter
 ; The source line is |05DA41| BEQ SpritePrep_Priest.
 SpritePrep_Priest:
 |05DA46| JSR Priest_SpawnMantle
@@ -18061,6 +18074,7 @@ TabulatedSpriteDraw:
 
 ;===================================================================================================
 
+; Checks for ROOM 00F4 or ROOM 00F5
 ; The source line is |06C01A| JSL Sprite_32_ArguingBrothers.
 Sprite_32_ArguingBrothers:
 |05E00B| PHB
@@ -21504,6 +21518,7 @@ HeartSetFlagUnderWorld:
 
 ;===================================================================================================
 
+; Heart pieces can technically move and bounce, but never in practice
 ; The source line is |06C0AB| JSL Sprite_EB_HeartPiece.
 Sprite_EB_HeartPiece:
 |05F018| PHB
@@ -24009,6 +24024,8 @@ MagicBat:
 
 ;===================================================================================================
 
+; Only checks for powder existing while touching.
+; The dust doesn't actually have to hit the altar.
 ; The pointer table entry is |05FAF5| dw MagicBat_Dormant.
 MagicBat_Dormant:
 |05FAFF| LDA.l $7EF37B

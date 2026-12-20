@@ -1007,6 +1007,7 @@ RoomData_TilemapPointers:
 
 ;===================================================================================================
 
+; Draw floor and template layout
 ; The source line is |02895D| JSL LoadAndBuildRoom.
 ; The source line is |028BE7| JSL LoadAndBuildRoom.
 ; The source line is |029309| JSL LoadAndBuildRoom.
@@ -5280,6 +5281,7 @@ RoomDraw_HorizontalTurtleRockPipe:
 
 ;===================================================================================================
 
+; Lower layer
 ; The pointer table entry is |018614| dw RoomDraw_RupeeFloor.
 RoomDraw_RupeeFloor:
 |019AA9| LDA.w $0402
@@ -10527,6 +10529,20 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; BG2PROP
+; Palette
+; Block set
+; Sprite set
+; Layer effect
+; Room tag 1
+; Room tag 2
+; PLANES1
+; PLANES2
+; Warp
+; Stairs 0
+; Stairs 1
+; Stairs 2
+; Stairs 3
 ; The source line is |01873A| JSR LoadRoomHeader.
 LoadRoomHeader:
 |01B564| STZ.w $0642
@@ -12921,6 +12937,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; tag 1
+; tag 2
 ; The source line is |0286C7| JSL HandleRoomTags.
 HandleRoomTags:
 |01C2FD| LDA.w $04C7
@@ -13614,6 +13632,8 @@ RoomTag_SwitchTrigger_ToggleDoor:
 
 ;===================================================================================================
 
+; Pressure plate switch
+; pressure switch down
 ; The source line is |01C5B4| JSR PushPressurePlate.
 PushPressurePlate:
 |01C5CF| STA.b $11
@@ -14747,6 +14767,9 @@ RoomTag_WaterOn:
 
 ;===================================================================================================
 
+; Dam overlay
+; Swamp overlay
+; Swamp entrance water
 ; The pointer table entry is |01C2B1| dw RoomTag_WaterGate.
 RoomTag_WaterGate:
 |01CB49| LDA.w $0403
@@ -15730,6 +15753,7 @@ OperateDashBashWall:
 
 ;===================================================================================================
 
+; eye door for tr compass
 ; The source line is |01CE9D| JMP.w DontOpenDoor.
 ; The source line is |01CF41| JMP.w DontOpenDoor.
 ; The source line is |01CF47| JMP.w DontOpenDoor.
@@ -15924,6 +15948,7 @@ DontOpenDoor:
 
 ;===================================================================================================
 
+; Check if vine door
 ; The source line is |01D09F| BEQ SlashSwordAgainstVinesAndDoors.
 ; The source line is |01D0A7| BEQ SlashSwordAgainstVinesAndDoors.
 ; The source line is |01D0B5| BEQ SlashSwordAgainstVinesAndDoors.
@@ -20952,6 +20977,7 @@ OpenChestForItem:
 
 ;===================================================================================================
 
+; check room
 ; The source line is |01EB6B| BNE OpenItemChest.
 OpenItemChest:
 |01EB70| REP #$30
@@ -21726,6 +21752,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; vertical window
+; horizontal window
 ; The pointer table entry is |028F3A| dl IncrementallyDrainSwampPool.
 IncrementallyDrainSwampPool:
 |01EF52| LDA.w $0424
@@ -22122,6 +22150,9 @@ AdjustWaterVomit:
 
 ;===================================================================================================
 
+; enable BG1 for subscreen and subscreen window
+; use subscreen for color math
+; half color math on CGRAM0 and BG2
 ; The pointer table entry is |01F08B| dw FloodSwampWater_SpillToFloor.
 FloodSwampWater_SpillToFloor:
 |01F16B| LDA.b #$03

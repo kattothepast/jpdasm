@@ -56,6 +56,8 @@ AnimatedTileSheets:
 
 ;===================================================================================================
 
+; 3 choice message
+; 2 choice message
 ; The load table entries are |00809E| db ^Module05_LoadFile, |008082| db >Module05_LoadFile, and |008066| db <Module05_LoadFile.
 Module05_LoadFile:
 |028046| JSL EnableForceBlank
@@ -439,6 +441,7 @@ Module06_UnderworldLoad:
 
 ;===================================================================================================
 
+; check sanctuary rooms
 ; The source line is |029ACA| JSL UnderworldAdjustRainSFX.
 UnderworldAdjustRainSFX:
 |028296| LDA.l $7EF3C5 ; is it raining?
@@ -504,6 +507,23 @@ Module0A_OverworldSpecialLoad:
 
 ;===================================================================================================
 
+; hide keys
+; Check for death mountain screens
+; check for dark death mountain screens
+; kak well
+; This shop shares a room with the Bumpkin's house
+; check if we're exiting to Kakariko
+; Check for master sword
+; If the last command was the cut the volume in half, turn it back up.
+; Light World song once Zelda is rescued (GAMESTATE >= 2)
+; Before Zelda is rescued, use the rain song
+; check for dark world
+; Check for pearl
+; mushroom
+; Skip portal in DW
+; Delete the maiden if that's our current follower
+; Check for pearl
+; Check for dw
 ; The pointer table entry is |0282C3| dw Module08_00_LoadProperties.
 Module08_00_LoadProperties:
 |0282D1| LDA.b #$82
@@ -961,6 +981,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Zora's Domain
+; Master Sword pedestal
 ; The pointer table entry is |0284B2| dw Epilogue_LoadOverworldScene_PrepGFX.
 Epilogue_LoadOverworldScene_PrepGFX:
 |028502| JSL EnableForceBlank
@@ -1503,6 +1525,7 @@ Underworld_HandleEdgeTransitionMovement:
 
 ;===================================================================================================
 
+; no mapping in Ganon
 ; The pointer table entry is |02866E| dw Module07_00_PlayerControl.
 Module07_00_PlayerControl:
 |0287E0| LDA.w $0112 ; various freeze flags
@@ -3291,6 +3314,7 @@ AdvanceThenSetBossMusic:
 
 ;===================================================================================================
 
+; Check for red pendant
 ; The source line is |028DB8| JSR SetBossMusic.
 SetBossMusic:
 |029067| REP #$20
@@ -5130,6 +5154,7 @@ Spotlight_ExitToOverworld:
 
 ;===================================================================================================
 
+; REPLTMAPH ($0699) bit 7 selects walk delay $18; the bit is then cleared. LoadOverworldFromUnderworld stores UnderworldExitData.door_graphic_location as a 16-bit word into $0698; table words including $8124, $87BE, $8158, and $82BE set that high bit
 ; The source line is |029926| BNE ExitToOverworld.
 ; The source line is |029DBE| JMP.w ExitToOverworld.
 ExitToOverworld:
@@ -5312,6 +5337,7 @@ Module11_UnderworldFallingEntrance:
 
 ;===================================================================================================
 
+; Song 03 is the overworld rain song. Keep it while GAMESTATE is below Zelda rescued.
 ; The pointer table entry is |0299E8| dw Module11_00_SetSongAndInit.
 Module11_00_SetSongAndInit:
 |0299FC| LDX.w $010E ; ENTRANCE
@@ -5983,6 +6009,7 @@ Module15_03_RunMirrorWarp_Part2:
 
 ;===================================================================================================
 
+; set hyrule castle overlay
 ; The pointer table entry is |029BF5| dw Module15_0C_ReturnControl.
 Module15_0C_ReturnControl:
 |029D1D| DEC.b $B0
@@ -7413,6 +7440,9 @@ Module09_Overworld:
 
 ;===================================================================================================
 
+; half color math, subtraction
+; enabled on CG0, OBJ, BG2
+; enable color math on CG0, OBJ, BG2
 ; The source line is |00F836| JSL OverworldOverlay_HandleRain.
 OverworldOverlay_HandleRain:
 |02A3C4| LDA.b $8A
@@ -7502,6 +7532,7 @@ UNREACHABLE_02A424:
 
 ;===================================================================================================
 
+; No buttons pressed or none allowed
 ; The pointer table entry is |02A304| dw Module09_00_PlayerControl.
 Module09_00_PlayerControl:
 |02A433| LDA.w $0112
@@ -7819,6 +7850,11 @@ OverworldTransitionPositionX:
 
 ;===================================================================================================
 
+; Transition triggers for north
+; Transition triggers for south
+; Transition triggers for west
+; Transition triggers for south
+; Check if Kakariko
 ; The source line is |02A4D8| JSR HandleOverworldTransitions.
 HandleOverworldTransitions:
 |02A8BB| LDA.w $0416
@@ -8744,6 +8780,8 @@ OverworldMosaicTransition_HandleSong:
 
 ;===================================================================================================
 
+; Load mushroom graphics into 4BPP buffer
+; mushroom
 ; The pointer table entry is |02AD6A| dw OverworldMosaicTransition_HandleScreensAndLoadShroom.
 OverworldMosaicTransition_HandleScreensAndLoadShroom:
 |02ADA8| LDA.b #$80
@@ -8888,6 +8926,7 @@ Overworld_LoadSubscreenAndSilenceSFX1:
 
 ;===================================================================================================
 
+; Clip to black inside color window; use subscreen
 ; The pointer table entry is |02A344| dw ReloadSubscreenOverlay.
 ReloadSubscreenOverlay:
 |02AE40| REP #$30
@@ -9540,6 +9579,11 @@ MirrorWarp_Initialize:
 
 ;===================================================================================================
 
+; check screen ID for dark world too
+; check for kak screen
+; check for rain state
+; skull woods screen
+; check for dark dm screens
 ; The pointer table entry is |02B13A| dl MirrorWarp_FinalizeAndLoadDestination.
 MirrorWarp_FinalizeAndLoadDestination:
 |02B186| REP #$20
@@ -9748,6 +9792,7 @@ DrawScreenAtCurrentMirrorPosition:
 
 ;===================================================================================================
 
+; no mirror in dark world
 ; The source line is |00D8FB| JSL MirrorWarp_LoadSpritesAndColors.
 MirrorWarp_LoadSpritesAndColors:
 |02B27E| LDA.b #$90
@@ -10412,6 +10457,7 @@ HandleEdgeTransitionMovementEast_Right8:
 
 ;===================================================================================================
 
+; swap dungeon id
 ; The pointer table entry is |0287D4| dl HandleEdgeTransitionMovementEast.
 HandleEdgeTransitionMovementEast:
 |02B572| PHB
@@ -11601,6 +11647,8 @@ OverworldTransitionDirections:
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for fog overlays
+; check for mountain overlays
 ; The source line is |02A4C7| JSR Overworld_OperateCameraScroll.
 ; The source line is |02ABB5| JSR Overworld_OperateCameraScroll.
 ; The source line is |02B4D8| JSR Overworld_OperateCameraScroll.
@@ -13414,6 +13462,7 @@ OverworldLoadScreensPaletteSet_Preloaded:
 
 ;===================================================================================================
 
+; Full mosaic on BG1, BG2, BG3
 ; The source line is |0283B6| JSR SpecialOverworld_CopyPalettesToCache.
 ; The source line is |029F7A| JSR SpecialOverworld_CopyPalettesToCache.
 SpecialOverworld_CopyPalettesToCache:
@@ -13535,6 +13584,8 @@ Overworld_CopyPalettesToCache:
 
 ;===================================================================================================
 
+; Enable inverse windowing logic on everything
+; Enable HDMA channel 7
 ; The source line is |07E9EF| JSL CleanUpAndPrepDesertPrayerHDMA.
 CleanUpAndPrepDesertPrayerHDMA:
 |02C51C| PHB
@@ -16004,6 +16055,9 @@ EntranceData:
 
 ;===================================================================================================
 
+; Song 03 is rain. After Zelda is rescued, replace it with the caves song.
+; change it to caves theme
+; Single entrance rooms are always floor 1F
 ; The source line is |028154| JSR LoadUnderworldEntrance.
 ; The source line is |028614| JSR LoadUnderworldEntrance.
 ; The source line is |029A1F| JSR LoadUnderworldEntrance.
@@ -18184,6 +18238,7 @@ LoadOverworldScreenProperties:
 
 ;===================================================================================================
 
+; These rooms are all stairs on the overworld
 ; The source line is |02E232| JSR LoadCachedEntranceProperties.
 LoadCachedEntranceProperties:
 |02E338| REP #$20
@@ -22235,6 +22290,7 @@ RecoverTilesFromMirrorBonk:
 
 ;===================================================================================================
 
+; split each entry into the constituent nibbles
 ; The source line is |0CCD57| JML DecompressEnemyDamageSubclasses.
 DecompressEnemyDamageSubclasses:
 |02FBD5| LDA.b #$7F4000
@@ -22305,6 +22361,8 @@ DecompressEnemyDamageSubclasses:
 
 ;===================================================================================================
 
+; Stop at $FF
+; Check for -1
 ; The source line is |02F323| JSR Decompress_bank02.
 ; The source line is |02F345| JSR Decompress_bank02.
 ; The source line is |02F569| JSR Decompress_bank02.

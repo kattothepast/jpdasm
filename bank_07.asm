@@ -195,6 +195,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; kill Link if he has 0 HP or >=21
 ; The source line is |078019| JSR LinkControlHandler.
 LinkControlHandler:
 |07807F| LDA.w $0373 ; is damage queued for Link?
@@ -300,6 +301,7 @@ LinkControlHandler:
 
 ;===================================================================================================
 
+; check player 2 B for debug cheats
 ; The pointer table entry is |078041| dw LinkState_Default.
 LinkState_Default:
 |078109| JSR CacheCameraPropertiesIfOutdoors
@@ -815,6 +817,7 @@ LinkState_TemporaryBunny:
 
 ;===================================================================================================
 
+; check for ice
 ; The pointer table entry is |07806F| dw LinkState_Bunny.
 LinkState_Bunny:
 |07839B| JSR CacheCameraPropertiesIfOutdoors
@@ -2213,6 +2216,7 @@ LinkState_HoppingSouthOW:
 
 ;===================================================================================================
 
+; we won't be swimming
 ; The source line is |078B82| BRL LinkState_HandlingJump.
 ; The source line is |078CE6| BRL LinkState_HandlingJump.
 ; The source line is |078E64| BRL LinkState_HandlingJump.
@@ -3281,6 +3285,9 @@ FindLandingSpotDiagonallyDown:
 
 ;===================================================================================================
 
+; check for deep water
+; check for some type of recoil
+; set to swim state
 ; The source line is |078748| JSR SplashUponLanding.
 ; The source line is |0789A7| JSR SplashUponLanding.
 ; The source line is |078A73| JSR SplashUponLanding.
@@ -4174,6 +4181,9 @@ PitFallDetectionFlags:
 
 ;===================================================================================================
 
+; Reached while COLLIDE is set; PUSHFALL counts up and clamps at $1F
+; check for udlr
+; cache udlr
 ; The pointer table entry is |078043| dw LinkState_Pits.
 LinkState_Pits:
 |0792CD| STZ.b $67
@@ -4659,6 +4669,8 @@ UNREACHABLE_079515:
 
 ;===================================================================================================
 
+; Unused old man
+; Delete super bomb follower
 ; The source line is |028DE2| JSL HandleUnderworldLandingFromPit.
 ; The source line is |029B17| JSL HandleUnderworldLandingFromPit.
 HandleUnderworldLandingFromPit:
@@ -4887,6 +4899,11 @@ MaxSwimAcceleration:
 
 ;===================================================================================================
 
+; Treading water
+; Actual swimming animation
+; Movement handler
+; Increment the counter
+; reset stroke
 ; The pointer table entry is |078049| dw LinkState_Swimming.
 LinkState_Swimming:
 |079632| LDA.b $4D
@@ -5129,6 +5146,7 @@ HandleAcceleratedMovement:
 
 ;===================================================================================================
 
+; check for ice
 ; The source line is |079715| JSR FlagIceAcceleration.
 FlagIceAcceleration:
 |079775| REP #$20
@@ -5608,6 +5626,9 @@ LinkState_ShowingOffItem:
 
 ;===================================================================================================
 
+; Checks for prizes
+; crystal
+; pendants
 ; The source line is |0589B4| JSL GrantItemReceipt.
 ; The source line is |05DF49| JSL GrantItemReceipt.
 ; The source line is |05E45B| JSL GrantItemReceipt.
@@ -6099,6 +6120,10 @@ AbilityChecks:
 
 ;===================================================================================================
 
+; Rupee pull sprite will set this flag
+; Make sure we're facing up
+; And statues will set this flag
+; Reached when USEY1 ($0301) or USEY2 ($037A) was set; clears the boomerang slot if ANCILLA 05 is active
 ; The source line is |0781B0| JSR HandleAPress.
 ; The source line is |07850A| JSR HandleAPress.
 HandleAPress:
@@ -6265,6 +6290,7 @@ UNREACHABLE_079C53:
 
 ;===================================================================================================
 
+; Look for a free slot to make beam
 ; The source line is |079CEA| JSR HandleSwordSFXAndBeam.
 ; The source line is |079D5B| BRL HandleSwordSFXAndBeam.
 HandleSwordSFXAndBeam:
@@ -7112,6 +7138,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; This caches Link's coordinates and direction for use with the arrow add routine
+; but nothing else ever adds arrows, so there's no reason to cache these
+; over just using Link's properties directly
 ; The pointer table entry is |079ADA| dw LinkItem_Bow.
 LinkItem_Bow:
 |079FF6| BIT.b $3A
@@ -7352,6 +7381,7 @@ LinkItem_Boomerang:
 
 ;===================================================================================================
 
+; can't use with super bombs
 ; The pointer table entry is |079AD6| dw LinkItem_Bombs.
 LinkItem_Bombs:
 |07A128| LDA.b $6C
@@ -7582,6 +7612,9 @@ UNREACHABLE_07A23A:
 
 ;===================================================================================================
 
+; Powder ancilla $1A checks the tile and writes FIRETILE. For the lamp, the
+; powder routine then clears that ancilla slot, and LightTorch reads FIRETILE.
+; Reset sword, for whatever reason
 ; The pointer table entry is |079AE6| dw LinkItem_Lamp.
 LinkItem_Lamp:
 |07A23D| LDA.b $6C
@@ -8969,6 +9002,7 @@ UNREACHABLE_07A8DC:
 
 ;===================================================================================================
 
+; check for kiki
 ; The pointer table entry is |079AFC| dw LinkItem_Mirror.
 LinkItem_Mirror:
 |07A90A| BIT.b $3A
@@ -9033,6 +9067,7 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; cache dark worldness
 ; The source line is |07A939| BNE AttemptMirrorWarp.
 ; The source line is |07A93D| BNE AttemptMirrorWarp.
 ; The source line is |07A943| BNE AttemptMirrorWarp.
@@ -9104,6 +9139,10 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; check for world and original world
+; bonk if worlds didn't match
+; check for world and original world
+; become bunny
 ; The pointer table entry is |078069| dw LinkState_CrossingWorlds.
 LinkState_CrossingWorlds:
 |07A99A| JSL ResetLinkProperties_B
@@ -9521,6 +9560,9 @@ Hookdrag:
 
 ;===================================================================================================
 
+; artificial delay to force a minimum stutter
+; reset link state
+; no movement when it's 0 or 1 pixels
 ; The pointer table entry is |078067| dw LinkState_Hookshotting.
 LinkState_Hookshotting:
 |07AB65| STZ.w $0373
@@ -9715,6 +9757,7 @@ LinkState_Hookshotting:
 
 ;===================================================================================================
 
+; Low nibble of TACTPIT ($59) starts pit fall: LINKSTATE 01, FALLTM ($5C) = 9, FALLPOSE ($5A) = 0, SLIP ($5B) = 1
 ; The source line is |07ABCF| BRL DeleteHookshot.
 ; The source line is |07AC55| BEQ DeleteHookshot.
 DeleteHookshot:
@@ -9878,6 +9921,7 @@ DeleteHookshot:
 
 ;===================================================================================================
 
+; different SFX in mire
 ; The source line is |07AC57| BRL DragLinkWithHookshot.
 ; The source line is |07AD22| BRL DragLinkWithHookshot.go_backwards.
 DragLinkWithHookshot:
@@ -10193,6 +10237,7 @@ HandleCapePassive_LiftCheck:
 
 ;===================================================================================================
 
+; check if we have no magic, both before and after draining
 ; The source line is |0780FF| JSR HandleCapePassive.
 HandleCapePassive:
 |07AE78| LDA.b $55
@@ -10492,6 +10537,7 @@ endpool
 
 ;===================================================================================================
 
+; in door
 ; The pointer table entry is |079AE2| dw LinkItem_Net.
 LinkItem_Net:
 |07AFE1| BIT.b $3A
@@ -10667,6 +10713,7 @@ ItemMagicCost:
 
 ;===================================================================================================
 
+; unused doesn't get a message
 ; The source line is |079EEE| JSR CheckMagicCost.
 ; The source line is |07A24E| JSR CheckMagicCost.
 ; The source line is |07A2A1| JSR CheckMagicCost.
@@ -10777,6 +10824,7 @@ ResetBasicActions:
 
 ;===================================================================================================
 
+; Match the facing tile against LinkToss.liftable_tiles, then spawn the throwable
 ; The pointer table entry is |079C41| dw PerformThrow.
 PerformThrow:
 |07B105| LDA.w $0314
@@ -11214,6 +11262,8 @@ LinkStrain:
 
 ;===================================================================================================
 
+; check for udlr
+; check for A
 ; The pointer table entry is |079B88| dw HandleDO_PullObject.
 HandleDO_PullObject:
 |07B30B| LDA.b $67
@@ -11301,6 +11351,8 @@ PerformStatueDrag:
 
 ;===================================================================================================
 
+; check for udlr
+; check for A
 ; The pointer table entry is |079B8E| dw HandleDO_StatueDrag.
 HandleDO_StatueDrag:
 |07B372| LDA.b #$14
@@ -11997,6 +12049,9 @@ FlagObstructions:
 
 ;===================================================================================================
 
+; checks doors
+; moving left
+; moving right
 ; The source line is |07B655| BNE FlagObstructions_vertical_component.
 FlagObstructions_vertical_component:
 |07B65A| INC.b $6A
@@ -12104,6 +12159,9 @@ FlagObstructions_vertical_component:
 
 ;===================================================================================================
 
+; checks doors
+; moving up
+; moving down
 ; The source line is |07B69E| BRA FlagObstructions_horizontal_component.
 ; The source line is |07B6B0| BEQ FlagObstructions_horizontal_component.
 FlagObstructions_horizontal_component:
@@ -13020,6 +13078,7 @@ CheckForMasksRupeesConveyors_Vertical:
 
 ;===================================================================================================
 
+; check for spikes
 ; The source line is |07BAE1| BNE HandleMasksRupeesConveyors_Vertical.
 ; The source line is |07BAE7| BEQ HandleMasksRupeesConveyors_Vertical.
 ; The source line is |07BAF3| BEQ HandleMasksRupeesConveyors_Vertical.
@@ -13269,6 +13328,8 @@ CheckForWaterTiles_Vertical:
 
 ;===================================================================================================
 
+; If TACTSTAIR ($58) low 3 bits are not 7, run HandleLinkStairDetection
+; TACTAUTOST ($02C0) bits: SUBMODE $08 when bits $70 are clear, otherwise SUBMODE $10; MODE becomes $07
 ; The source line is |07BBF1| BRA HandleUnderworldHopOntoWater_Vertical.
 ; The source line is |07BC0C| BRA HandleUnderworldHopOntoWater_Vertical.
 #HandleUnderworldHopOntoWater_Vertical:
@@ -18062,6 +18123,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; special case for shallow water
+; special case for shallow water
 ; The source line is |07ED81| JSR AttemptToPushTheBlock.
 AttemptToPushTheBlock:
 |07D2ED| REP #$20
@@ -18577,6 +18640,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; save room ID
+; save layer
+; Down a room if EG0
+; Otherwise, swap layers
+; Cache coordinates and direction
 ; The source line is |07D5F8| ADC.w Hookshot_CheckTileCollision.offsets_a+0,Y.
 ; The source line is |07D602| ADC.w Hookshot_CheckTileCollision.offsets_a+2,Y.
 ; The source line is |07D60C| ADC.w Hookshot_CheckTileCollision.offsets_b+0,Y.
@@ -18726,6 +18794,9 @@ Hookshot_CheckTileCollision:
 
 ;===================================================================================================
 
+; add offsets for each direction
+; Detect to right
+; Detect to left
 ; The source line is |07D5D3| JSR Hookshot_CheckSingleLayerTileCollision.
 ; The source line is |07D5E4| JSR Hookshot_CheckSingleLayerTileCollision.
 Hookshot_CheckSingleLayerTileCollision:
@@ -18983,6 +19054,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Detect to right
+; Detect to left
 ; The source line is |079CDB| JSR TileDetect_SwordSwingDeepInDoor.
 TileDetect_SwordSwingDeepInDoor:
 |07D727| STZ.b $59
@@ -20108,6 +20181,7 @@ TileBehavior_UnusedDeepWater:
 
 ;===================================================================================================
 
+; Big chests
 ; The pointer table entries are |07D871| dw TileBehavior_Chest, |07D873| dw TileBehavior_Chest, |07D875| dw TileBehavior_Chest, |07D877| dw TileBehavior_Chest, |07D879| dw TileBehavior_Chest, |07D87B| dw TileBehavior_Chest, |07DAC3| dw TileBehavior_Chest, |07DAC5| dw TileBehavior_Chest, |07DAC7| dw TileBehavior_Chest, |07DAC9| dw TileBehavior_Chest, |07DACB| dw TileBehavior_Chest, and |07DACD| dw TileBehavior_Chest.
 TileBehavior_Chest:
 |07DD53| JSR TileBehavior_FlagManipulable
@@ -20265,6 +20339,7 @@ TileBehavior_FlaggableDoor:
 
 ;===================================================================================================
 
+; makes sure the tile below it is also a rupee tile
 ; The pointer table entry is |07D881| dw TileBehavior_RupeeTile.
 TileBehavior_RupeeTile:
 |07DDE0| LDX.b $BD
@@ -21156,6 +21231,10 @@ SubVelocityValues:
 
 ;===================================================================================================
 
+; this all appears to prevent Link from moving
+; by setting everything to his coordinates
+; dashing on ice
+; +1 if moving diagonally
 ; The source line is |028B47| JSL HandleLinkVelocity.
 ; The source line is |028E1E| JSL HandleLinkVelocity.
 ; The source line is |028E9A| JSL HandleLinkVelocity.
@@ -22042,6 +22121,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; When DASHSTOP ($02F1) is $20, skip the conveyor if its direction bit is set in WALKDIR ($67)
 ; The source line is |0790AC| JSR ApplyConveyorToLink.
 ; The source line is |07E3C1| JSR ApplyConveyorToLink.
 ApplyConveyorToLink:
@@ -22332,6 +22412,7 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; check if on ice
 ; The source line is |07F2EE| JSL HandleLinkAnimation_StartWithDash.
 ; The source line is |07F3BA| JSL HandleLinkAnimation_StartWithDash.
 ; The source line is |07F403| JSL HandleLinkAnimation_StartWithDash.
@@ -23293,6 +23374,7 @@ NextDesertHDMALine:
 
 ;===================================================================================================
 
+; check for ABXY
 ; The source line is |07EA7D| BRL DesertHDMATableFinished.
 ; The source line is |07EB3B| BCS DesertHDMATableFinished.
 DesertHDMATableFinished:
@@ -24898,6 +24980,7 @@ HandleLinkOnSpiralStairs:
 
 ;===================================================================================================
 
+; STRAIN ($030A) == 2 sets KNBY ($27) to $10 and clears $28
 ; The source line is |02909D| JSL FindSpiralStairsLandingSpot.
 ; The source line is |0290B7| JSL FindSpiralStairsLandingSpot.
 FindSpiralStairsLandingSpot:
@@ -25061,6 +25144,9 @@ HandleIndoorCameraAndDoors_long:
 
 ;===================================================================================================
 
+; check for spin attack
+; check for medallion use
+; check for recoil
 ; The source line is |0287A6| JSL CheckForEdgeScreenTransition.
 ; The source line is |02A92C| JSL CheckForEdgeScreenTransition.
 CheckForEdgeScreenTransition:
@@ -25211,6 +25297,7 @@ ApproachTheTriforce:
 
 ;===================================================================================================
 
+; look for a duck
 ; The source line is |058908| JSL CheckIfLinkIsBusy.
 ; The source line is |05AFA8| JSL CheckIfLinkIsBusy.
 ; The source line is |05E1B3| JSL CheckIfLinkIsBusy.
@@ -25273,6 +25360,7 @@ CheckIfLinkIsBusy:
 
 ;===================================================================================================
 
+; look for and delete byrna spark
 ; The source line is |1EFBC0| JSL ValidatePipeEntry.
 ValidatePipeEntry:
 |07F4CB| LDX.b #$04

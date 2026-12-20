@@ -694,6 +694,8 @@ HelmasaurKing_TailSwingRotationDirection:
 
 ;===================================================================================================
 
+; The projected X/Y speeds in $00/$01 are stored as the tink spark coordinates
+; TINKX/TINKY. That is why a spark can appear at the bottom of the screen.
 ; The source line is |1E814F| JSR HelmasaurKing_CheckMaskDamageFromHammer.
 HelmasaurKing_CheckMaskDamageFromHammer:
 |1E8385| LDA.w $0DB0,X
@@ -852,6 +854,8 @@ HelmasaurKing_ChipAwayAtMask:
 
 ;===================================================================================================
 
+; Deletes all sprites except king helma
+; Spawn 8 debris sprites
 ; The source line is |1E8132| JSR HelmasaurKing_ExplodeMask.
 #HelmasaurKing_ExplodeMask:
 |1E848C| LDY.b #$0F
@@ -1371,6 +1375,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Each iteration does 2 objects
 ; The source line is |1E8558| JSR SpriteDraw_HelmasaurKing_Legs.
 SpriteDraw_HelmasaurKing_Legs:
 |1E8805| REP #$20
@@ -1733,6 +1738,10 @@ HelmasaurKing_OperateTail:
 
 ;===================================================================================================
 
+; check for player contact
+; If any segment touches link, it sets this flag
+; vestigial knockback code that gets overridden
+; but causes extreme recoil when bonking over the tail as helma explodes
 ; The source line is |1E89F8| BEQ SpriteDraw_HelmasaurKingTailSegment.
 SpriteDraw_HelmasaurKingTailSegment:
 |1E89FD| LDA.w $0EC0,X
@@ -5142,6 +5151,8 @@ Sprite_9D_Babasu:
 
 ;===================================================================================================
 
+; Flag as initialized
+; Don't spawn if Link is above
 ; The source line is |1E9BCB| BNE Zoro.
 Zoro:
 |1E9BD0| LDA.w $0DB0,X
@@ -5603,6 +5614,7 @@ Wizzrobe_Attack:
 
 ;===================================================================================================
 
+; Used by overlords to flag temporary wizzrobes
 ; The pointer table entry is |1E9D78| dw Wizzrobe_Disappear.
 Wizzrobe_Disappear:
 |1E9DF3| LDA.w $0DF0,X
@@ -5883,6 +5895,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Horizontal and vertical tile collision each increment SPR0MISCI ($0EC0); at 3 the sprite takes the damage path
+; sparkles on a frame rule
 ; The pointer table entry is |1E9EA1| dw Kyameron_Moving.
 Kyameron_Moving:
 |1E9F59| STZ.w $0BA0,X
@@ -7551,6 +7565,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Each sprite is checked, but nothing prevents bumpers from hitting themselves,
+; except for their statis bit.
 ; The pointer table entry is |1E8B67| dw Sprite_93_Bumper.
 Sprite_93_Bumper:
 |1EA982| JSR SpriteDraw_Bumper
@@ -7739,6 +7755,7 @@ SpriteDraw_Bumper:
 
 ;===================================================================================================
 
+; Directly modifes the damage value for bombs
 ; The pointer table entry is |1E8B63| dw Sprite_91_StalfosKnight.
 Sprite_91_StalfosKnight:
 |1EAAA7| LDA.w $0D80,X
@@ -8096,6 +8113,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; randomly celebrate
 ; The pointer table entry is |1EAAF0| dw StalfosKnight_Crumble.
 StalfosKnight_Crumble:
 |1EAC77| JSR MoveSpriteXYZ_bank1E
@@ -8887,6 +8905,7 @@ Blob_Falling:
 
 ;===================================================================================================
 
+; SPR0MISCJ ($0ED0) counts up until it equals SPR0MISCH ($0EB0); equality clears $0ED0 and loads a random SPR0TIMERC ($0E10)
 ; The pointer table entry is |1EB04D| dw Blob_Active.
 Blob_Active:
 |1EB13E| JSR CheckDamageToLink_bank1E
@@ -11618,6 +11637,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; This makes those last 2 blocks slightly less likely to occur
+; prevent spawns on empty tiles
 ; The source line is |1EBE7E| JSR Mothula_HandleSpikes.
 Mothula_HandleSpikes:
 |1EC082| DEC.w $0EB0,X
@@ -12791,6 +12812,10 @@ SpriteDraw_YellowStalfos:
 
 ;===================================================================================================
 
+; mimic cave
+; pod mimics 2
+; pod mimics 1
+; gt mimics
 ; The source line is |0691B6| JSL SpritePrep_Eyegore.
 SpritePrep_Eyegore:
 |1EC6FA| LDA.w $048E
@@ -13768,6 +13793,7 @@ CrystalCutscene_Initialize:
 
 ;===================================================================================================
 
+; If we're in turtle rock, use zelda graphics
 ; The source line is |1ECD3B| JSR CrystalCutscene_SpawnMaiden.
 CrystalCutscene_SpawnMaiden:
 |1ECD42| LDY.b #$0F
@@ -14084,6 +14110,8 @@ CrystalMaiden_Messages:
 
 ;---------------------------------------------------------------------------------------------------
 
+; don't change to crystals icon if we're past that
+; map icon to gt
 ; The pointer table entry is |1ECE55| dw CrystalMaiden_GiveSpeech.
 CrystalMaiden_GiveSpeech:
 |1ECEC8| LDA.w $040C
@@ -14392,6 +14420,7 @@ Sprite_7F_Firebar_Counterclockwise:
 
 ;===================================================================================================
 
+; This determines the spacing of the fire bar
 ; The source line is |1ED014| JSR Firebar_Main.
 Firebar_Main:
 |1ED043| JSR GetScreenCoordinates_bank1E
@@ -14728,6 +14757,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Nonzero SPR0MISCA holds the snake in this kill path. SPR0TIMERA is copied to
+; SPR0BPF, and the sprite state is cleared when that timer reaches 0.
 ; The pointer table entry is |1E8B41| dw Sprite_80_Firesnake.
 Sprite_80_Firesnake:
 |1ED1CB| JSL SpriteDraw_SingleLarge_long
@@ -14980,6 +15011,7 @@ Agahnim_DirectionStepOffset:
 
 ;===================================================================================================
 
+; Continually reset timers and direction while off screen
 ; The pointer table entry is |1E8B35| dw Sprite_7A_Agahnim.
 Sprite_7A_Agahnim:
 |1ED32A| JSR SpriteDraw_Agahnim
@@ -15444,6 +15476,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Force Agahnim to face down during lightning.
 ; The pointer table entry is |1ED359| dw Agahnim_Attack.
 Agahnim_Attack:
 |1ED560| LDA.w $0DF0,X
@@ -16398,6 +16431,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; [BUG] technically...
+; this clobbers Y
+; though it will always be 0, which gives the same value as the index for 6
 ; The source line is |1EDA61| JMP.w AgahnimBalls_DrawTrail.
 AgahnimBalls_DrawTrail:
 |1EDB4E| LDA.w $0DC0,X
@@ -17585,6 +17621,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check for crystals 5 and 6
+; Check for dwarf rescue
 ; The pointer table entry is |1EE112| dw BombShop_Clerk.
 BombShop_Clerk:
 |1EE12E| JSR SpriteDraw_BombShop
@@ -17652,6 +17690,8 @@ BombShop_Clerk:
 
 ;===================================================================================================
 
+; 100 rupees
+; only 27 bombs, because you've already got 3 from the bomb item
 ; The pointer table entry is |1EE114| dw BombShop_Bomb.
 BombShop_Bomb:
 |1EE18A| JSR SpriteDraw_BombShop
@@ -17710,6 +17750,7 @@ BombShop_Bomb:
 
 ;===================================================================================================
 
+; 100 rupees
 ; The pointer table entry is |1EE116| dw BombShop_SuperBomb.
 BombShop_SuperBomb:
 |1EE1D9| JSR SpriteDraw_BombShop
@@ -17917,6 +17958,7 @@ Sprite_B6_Kiki:
 
 ;===================================================================================================
 
+; Clears sprite state when scratch $01 or $03 is nonzero. While sprite Z is zero, the window test writes $FFFF into $01 when both screen axes are within $D0 of the flee window. TODO: the values of $01 and $03 on entry
 ; The pointer table entry is |1EE2F6| dw Kiki_Flee.
 Kiki_Flee:
 |1EE2F8| JSR SpriteDraw_Kiki
@@ -18096,6 +18138,7 @@ Kiki_OfferToFollow:
 
 ;===================================================================================================
 
+; 10 rupees
 ; The pointer table entry is |1EE3DA| dw Kiki_OfferToFollowTransaction.
 Kiki_OfferToFollowTransaction:
 |1EE3EE| LDA.w $1CE8
@@ -18302,6 +18345,7 @@ Kiki_OfferToOpenPOD:
 
 ;===================================================================================================
 
+; 100 rupees
 ; The pointer table entry is |1EE4E3| dw Kiki_VerifyPurchase.
 Kiki_VerifyPurchase:
 |1EE503| LDA.w $1CE8
@@ -19131,6 +19175,7 @@ OldMan_Returning:
 
 ;===================================================================================================
 
+; It's why rescuing old man in rain state spawns you in sanc.
 ; The pointer table entry is |1EE9EE| dw OldMan_GiveMirror.
 OldMan_GiveMirror:
 |1EE9F6| INC.w $0D80,X
@@ -19282,6 +19327,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check for pearl
 ; The pointer table entry is |1EE99E| dw OldMan_Home.
 OldMan_Home:
 |1EEAAD| JSL BehaveAsBarrier
@@ -19475,6 +19521,7 @@ PinkBall:
 
 ;===================================================================================================
 
+; Always go to the same block of map that Link is at.
 ; The source line is |1EEBAB| BEQ PinkBall_RightSideUp.
 PinkBall_RightSideUp:
 |1EEBB0| JSR PinkBall_Distress
@@ -20293,6 +20340,7 @@ ChestGameGuy_OfferGame:
 
 ;===================================================================================================
 
+; 30 rupees
 ; The pointer table entry is |1EEFAF| dw ChestGameGuy_HandlePayment.
 ChestGameGuy_HandlePayment:
 |1EEFC9| LDA.w $1CE8
@@ -20476,6 +20524,7 @@ MiniChestGameGuy_OfferGame:
 
 ;===================================================================================================
 
+; 20 rupees
 ; The pointer table entry is |1EF08C| dw MiniChestGameGuy_VerifyPurchase.
 MiniChestGameGuy_VerifyPurchase:
 |1EF0A6| LDA.w $1CE8
@@ -20577,6 +20626,7 @@ LostWoodsChestGameGuy_OfferGame:
 
 ;===================================================================================================
 
+; 100 rupees
 ; The pointer table entry is |1EF0FA| dw LostWoodsChestGameGuy_VerifyPurchase.
 LostWoodsChestGameGuy_VerifyPurchase:
 |1EF114| LDA.w $1CE8
@@ -20649,6 +20699,7 @@ NiceThiefUnderRock:
 
 ;===================================================================================================
 
+; 150 rupees
 ; The pointer table entry is |1EEEF8| dw ShopItem_RedPotion150.
 ShopItem_RedPotion150:
 |1EF162| JSR SpriteDraw_ShopItem
@@ -20766,6 +20817,8 @@ Shopkeeper_SpawnShopItem:
 
 ;===================================================================================================
 
+; 50 rupees
+; [HARDCODED] hitbox set every frame
 ; The pointer table entry is |1EEEFA| dw ShopItem_FighterShield.
 ShopItem_FighterShield:
 |1EF1E6| JSR SpriteDraw_ShopItem
@@ -20821,6 +20874,7 @@ TooPoorForAShield:
 
 ;===================================================================================================
 
+; 500 rupees
 ; The pointer table entry is |1EEEFC| dw ShopItem_FireShield.
 ShopItem_FireShield:
 |1EF224| JSR SpriteDraw_ShopItem
@@ -20879,6 +20933,7 @@ ShopItem_MakeShieldsDeflect:
 
 ;===================================================================================================
 
+; 10 rupees
 ; The pointer table entry is |1EEEFE| dw ShopItem_Heart.
 ShopItem_Heart:
 |1EF271| JSR SpriteDraw_ShopItem
@@ -20917,6 +20972,7 @@ ShopItem_Heart:
 
 ;===================================================================================================
 
+; 30 rupees
 ; The pointer table entry is |1EEF00| dw ShopItem_Arrows.
 ShopItem_Arrows:
 |1EF2A3| JSR SpriteDraw_ShopItem
@@ -20975,6 +21031,7 @@ RejectMunitionsPurchase:
 
 ;===================================================================================================
 
+; 50 rupees
 ; The pointer table entry is |1EEF02| dw ShopItem_Bombs.
 ShopItem_Bombs:
 |1EF2E4| JSR SpriteDraw_ShopItem
@@ -21011,6 +21068,7 @@ ShopItem_Bombs:
 
 ;===================================================================================================
 
+; 10 rupees
 ; The pointer table entry is |1EEF04| dw ShopItem_Bee.
 ShopItem_Bee:
 |1EF316| JSR SpriteDraw_ShopItem
@@ -21467,6 +21525,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; +1 heart of health
 ; The source line is |1EF50C| BNE Apple.
 Apple:
 |1EF570| LDA.w $0D90,X
@@ -21781,6 +21840,7 @@ SomariaPlatform_Spawn:
 
 ;===================================================================================================
 
+; [HARDCODED] check for room 0024 to skip drag.
 ; The pointer table entry is |1EF6D1| dw SomariaPlatformAndPipe_Main.
 SomariaPlatformAndPipe_Main:
 |1EF6FD| JSR SpriteDraw_SomariaPlatform
@@ -23447,6 +23507,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; [HARDCODED] Agahnim recoils, but he keeps going.
 ; The source line is |1E8BC5| JSR HandleSpriteRecoil_bank1E.
 ; The source line is |1E8E4E| JSR HandleSpriteRecoil_bank1E.
 ; The source line is |1E915A| JSR HandleSpriteRecoil_bank1E.

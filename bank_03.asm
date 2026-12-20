@@ -4655,6 +4655,8 @@ NRURURU:
 
 ;===================================================================================================
 
+; check for player 2 R button
+; get player 2 AXLR
 ; The source line is |03EA23| JMP.w DebugHandleNonBAGE.
 ; The source line is |03EA2F| BNE DebugHandleNonBAGE.
 ; The source line is |03EA38| BNE DebugHandleNonBAGE.

@@ -336,6 +336,7 @@ NMI:
 
 ;===================================================================================================
 
+; enable NMI, IRQ, auto joypad
 ; The source line is |008147| BEQ NoIRQThread.
 NoIRQThread:
 |00814C| LDA.b $96
@@ -1641,6 +1642,8 @@ JumpTableLong:
 
 ;===================================================================================================
 
+; recover return address
+; Enable force blank
 ; The source line is |00802C| JSR InitializeMemoryAndSRAM.
 InitializeMemoryAndSRAM:
 |0087C0| REP #$30
@@ -1782,6 +1785,8 @@ GetOverworldTileType:
 
 ;===================================================================================================
 
+; This will set the overflow flag if X>0
+; if X>0, transfer more
 ; The source line is |00890E| JSR LoadSongBank.
 ; The source line is |008920| JSR LoadSongBank.
 LoadSongBank:
@@ -2111,6 +2116,36 @@ NULL_0089C2:
 
 ;===================================================================================================
 
+; all of these DMAs are writing to VMDATA in mode 1
+; DMAs 0, 1, 2 are Link graphics
+; bottom of Link's head
+; bottom of Link's body
+; auxiliary Link part 2
+; top row next, so it can bleed into sword
+; top of head
+; top of body
+; aux 1
+; sword graphics top
+; shield graphics top
+; volatile item gfx top
+; rupee animation
+; push blocks
+; bottoms
+; sword bottom
+; shield bottom
+; item bottom
+; rupee bottom
+; bottom of block
+; follower graphics next
+; follower head top
+; follower body top
+; item get
+; now the bottom parts of those
+; follower head bottom
+; follower body bottom
+; item get bottom
+; top
+; bottom
 ; The source line is |00813E| JSR DoNMIUpdates.
 DoNMIUpdates:
 |0089E0| REP #$10
@@ -2892,6 +2927,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; each chunk is 32 rows
 ; The pointer table entry is |008C8C| dw NMI_UpdateLoadLightWorldMap.
 NMI_UpdateLoadLightWorldMap:
 |008E54| STZ.w VMAIN
@@ -9800,6 +9836,18 @@ endpool
 
 ;===================================================================================================
 
+; rods
+; hammer
+; bow
+; shovel
+; Zzz ♪
+; powder dust
+; hookshot
+; net
+; cane
+; book
+; push blocks
+; animated rupees
 ; The pointer table entry is |0CC1A9| dl LoadItemGFXIntoWRAM4BPPBuffer.
 LoadItemGFXIntoWRAM4BPPBuffer:
 |00D271| PHB
@@ -16536,6 +16584,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; If DOORWAY ($6C) is set, pick the lamp cone from door orientation and Link's position
+; clear bit 0 so we have either
+; 0 - vertical door
+; 4 - horizontal door
+; use Link's X coordinate+8
 ; The source line is |00F844| JSL OrientLampLightCone.
 ; The source line is |0286E3| JSL OrientLampLightCone.
 ; The source line is |028F16| JSL OrientLampLightCone.
@@ -17358,6 +17411,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Lumberjack overlay
 ; The source line is |01C762| JSL PrepareDungeonExitFromBossFight.
 ; The source line is |08C52B| JSL PrepareDungeonExitFromBossFight.
 ; The source line is |09EE3C| JSL PrepareDungeonExitFromBossFight.
@@ -17940,6 +17994,7 @@ MirrorWarp_BuildAndEnableHDMATable:
 
 ;===================================================================================================
 
+; $00 and $02 count the IRIS copies before each counter reloads at $0008.
 ; The pointer table entry is |02B134| dl MirrorWarp_BuildWavingHDMATable.
 MirrorWarp_BuildWavingHDMATable:
 |00FE64| JSL MirrorWarp_RunAnimationSubmodules
@@ -18091,6 +18146,9 @@ MirrorWarp_BuildWavingHDMATable:
 
 ;===================================================================================================
 
+; $00 and $02 count the IRIS copies before each counter reloads at $0008.
+; After the dewaving copy, ORs the IRIS words at $1C80, $1C90, $1CA0, and $1CB0.
+; If that value equals BG2H, clears HDMAENQ and advances SUBSUB.
 ; The pointer table entry is |02B137| dl MirrorWarp_BuildDewavingHDMATable.
 MirrorWarp_BuildDewavingHDMATable:
 |00FF2F| JSL MirrorWarp_RunAnimationSubmodules

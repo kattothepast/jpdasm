@@ -233,6 +233,8 @@ AncillaObjectAllocation:
 
 ;===================================================================================================
 
+; Ancilla $01 uses the somaria bullet speeds; other ids use the flame speeds.
+; Somaria bullet speed index is SWORD minus 2. This path is AncillaAdd_FireRodShot.
 ; The source line is |079F63| JSL AncillaAdd_FireRodShot.
 AncillaAdd_FireRodShot:
 |0880B3| LDY.b #$01
@@ -893,6 +895,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; We're looking for an ice rod shot to steal OAM properties from
+; uses slot 255 if nothing is found, but that doesn't matter much
 ; The pointer table entry is |0883A3| dw Ancilla13_IceRodSparkle.
 Ancilla13_IceRodSparkle:
 |088435| LDA.w $0C68,X ; timer for being alive
@@ -1026,6 +1030,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; copy some properties from parent
 ; The source line is |08A557| BRL AncillaAdd_IceRodSparkle.
 AncillaAdd_IceRodSparkle:
 |0884C8| LDA.b $11
@@ -5317,6 +5322,8 @@ endpool
 
 ;===================================================================================================
 
+; No damage if boss heart is collecteed
+; use mail to get damage
 ; The source line is |08971B| JSR Bomb_CheckSpriteAndPlayerDamage.
 Bomb_CheckSpriteAndPlayerDamage:
 |08980E| LDA.w $0C5E,X
@@ -8306,6 +8313,8 @@ Ancilla33_BlastWallExplosion:
 
 ;===================================================================================================
 
+; Look for an active component
+; Die if there are none
 ; The source line is |08A680| BRL AncillaDraw_BlastWallExplosion.
 ; The source line is |08A6A2| BRL AncillaDraw_BlastWallExplosion.
 AncillaDraw_BlastWallExplosion:
@@ -10187,6 +10196,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Y is the frame counter. Bytes >= $E0 are masked with $7F, then stored to both buffers.
 ; The source line is |078656| JSL AncillaAdd_BombosSpell.
 ; The source line is |07A631| JSL AncillaAdd_BombosSpell.
 AncillaAdd_BombosSpell:
@@ -12639,6 +12649,12 @@ endpool
 
 ;===================================================================================================
 
+; Play the chain SFX every 8 frames
+; If it is, just draw.
+; This flags whether the hook is extending or retracting
+; Tick the growth level
+; Delete self when fully retracted
+; Effectively acts as a timer
 ; The pointer table entry is |0883BB| dw Ancilla1F_Hookshot.
 Ancilla1F_Hookshot:
 |08BD98| LDA.b $11
@@ -19503,6 +19519,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Look for a somaria block
 ; The source line is |07AED7| JSL AncillaAdd_SomariaBlock.
 AncillaAdd_SomariaBlock:
 |08E08A| PHB
@@ -19774,6 +19791,7 @@ SomariaBlock_CheckForTransitTile:
 
 ;===================================================================================================
 
+; Crystal switch v Somaria block
 ; The source line is |0887EC| JSR Ancilla_CheckBasicSpriteCollision.
 ; The source line is |08E608| JSR Ancilla_CheckBasicSpriteCollision.
 Ancilla_CheckBasicSpriteCollision:
@@ -20847,6 +20865,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; TILETYPE $3B, star tile active on load, also counts as a switch.
 ; The source line is |08E454| JSR SomariaBlock_CheckForSwitch.
 SomariaBlock_CheckForSwitch:
 |08E76E| STZ.w $0646
@@ -22009,6 +22028,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; ANIMSTEP values 6 and above are reduced by 6.
 ; The pointer table entry is |0883FF| dw Ancilla41_WaterfallSplash.
 Ancilla41_WaterfallSplash:
 |08ECC1| LDY.b #$00
@@ -22187,6 +22207,7 @@ Ancilla41_WaterfallSplash:
 
 ;===================================================================================================
 
+; UPDATE32ID ($0692) becomes $48 when REPLTMAP is $0532, $60 when it is $0488, otherwise $40
 ; The source line is |078695| JSL Gravestone_Move.
 Gravestone_Move:
 |08ED9B| PHB
@@ -25104,6 +25125,13 @@ Hookshot_AllowTileCollision:
 
 ;===================================================================================================
 
+; Check direction
+; This just checks if the hookshot is within the bounds of the super tile.
+; This also checks if the hookshot is within the bounds of the super tile.
+; They make sure the hookshot's 9th bit matches Link's.
+; This appears to be an extra sanity check for if the hookshot goes
+; offscreen at the edge of the room, since the above bitmasks only
+; check for 8 bits of precision.
 ; The source line is |08FA57| BNE Hookshot_CheckForTileAllowanceUnderworld.
 Hookshot_CheckForTileAllowanceUnderworld:
 |08FA99| REP #$20

@@ -6022,6 +6022,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; A is shifted twice, then FindMostSignificantBit selects .offset.
 ; The source line is |0DA5D6| JSR UnusedWeaponSettings.
 UnusedWeaponSettings:
 |0DADB6| SEP #$30
@@ -6294,6 +6295,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; find foot object
 ; The source line is |0DA874| JSR DrawFootObject.
 DrawFootObject:
 |0DAED1| LDA.w $0356
@@ -13474,6 +13476,7 @@ SpriteDraw_ZirroBomb:
 
 ;===================================================================================================
 
+; ignore other bosses
 ; The source line is |1EDFF2| JSL PlayerBee_HoneInOnTarget.
 PlayerBee_HoneInOnTarget:
 |0DD621| LDA.w $0E20,Y
@@ -14737,6 +14740,7 @@ HandleItemMenu:
 
 ;===================================================================================================
 
+; trigger an update and tell it where to update from
 ; The pointer table entry is |0DDD40| dw ItemMenu_ClearTilemap.
 ItemMenu_ClearTilemap:
 |0DDD5A| REP #$20
@@ -14790,6 +14794,10 @@ ItemMenu_ClearTilemap:
 
 ;===================================================================================================
 
+; Loops through every item looking for any nonzero value
+; try to find our selected item
+; otherwise, look further
+; trigger vram update
 ; The pointer table entry is |0DDD42| dw ItemMenu_Initialize.
 ItemMenu_Initialize:
 |0DDDAB| JSR SearchForEquippedItem
@@ -15638,6 +15646,10 @@ BottleMenuCursorPosition:
 
 ;===================================================================================================
 
+; Bottle 1
+; Bottle 2
+; Bottle 3
+; Bottle 4
 ; The source line is |0DE12A| JSR UpdateBottleMenu.
 UpdateBottleMenu:
 |0DE17F| REP #$30
@@ -16118,6 +16130,11 @@ GetPaletteMask:
 
 ;===================================================================================================
 
+; draw menu corners
+; draw edges
+; fill with black
+; Y
+; Draw each item
 ; The source line is |0DDDB3| JSR DrawYItems.
 ; The source line is |0DDF8D| JSR DrawYItems.
 ; The source line is |0DE11D| JSR DrawYItems.
@@ -17260,6 +17277,7 @@ DrawCrystalsWindow:
 
 ;===================================================================================================
 
+; These "ROM" writes end up in the $1100 range
 ; The source line is |0DDE35| JSR DrawEquippedYItem.
 ; The source line is |0DDE90| JSR DrawEquippedYItem.
 ; The source line is |0DDF90| JSR DrawEquippedYItem.
@@ -17621,6 +17639,7 @@ DUNGEONITEM:
 
 ;===================================================================================================
 
+; Draw corners
 ; The source line is |0DDDD7| JSR DrawEquipmentWindow.
 ; The source line is |0DE354| JSR DrawEquipmentWindow.
 DrawEquipmentWindow:
@@ -18125,6 +18144,8 @@ DrawCompass:
 
 ;===================================================================================================
 
+; Draw corners
+; Draw selected bottle
 ; The source line is |0DDE44| JSR DrawBottleSubmenu.
 DrawBottleSubmenu:
 |0DEF67| REP #$30
@@ -19415,6 +19436,10 @@ UpdateHUDBuffer:
 
 ;===================================================================================================
 
+; Rupees
+; Bombs
+; Arrows
+; Keys
 ; The source line is |0DDD0E| JSR UpdateHUDBuffer_skip_hearts.
 #UpdateHUDBuffer_skip_hearts:
 |0DFC29| REP #$30

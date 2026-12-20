@@ -9631,6 +9631,8 @@ FileSelect_SetUpNamesStripes:
 
 ;===================================================================================================
 
+; check for AX
+; check for BYSsud
 ; The source line is |0CCDC9| JSL FileSelect_HandleInput.
 FileSelect_HandleInput:
 |0CCDE5| LDA.b $C8
@@ -10143,6 +10145,8 @@ CopyFile_NameStripeBufferOffset:
 
 ;===================================================================================================
 
+; check for AX
+; check for BYSsud
 ; The source line is |0CCF7F| JSR CopyFile_SelectionAndBlinker.
 CopyFile_SelectionAndBlinker:
 |0CD02E| REP #$10
@@ -10420,6 +10424,9 @@ CopyFile_TargetNumerals:
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for AX
+; check for BYSsud
+; Which file name is erased on tilemap
 ; The source line is |0CCF9A| JSR CopyFile_TargetSelectionAndBlink.
 CopyFile_TargetSelectionAndBlink:
 |0CD173| LDA.b #$04
@@ -10634,6 +10641,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for AX
+; check for BYSsud
 ; The source line is |0CCFB1| JSR CopyFile_HandleConfirmation.
 CopyFile_HandleConfirmation:
 |0CD263| LDX.b $C8
@@ -10875,6 +10884,11 @@ KILLFile_HandleConfirmation:
 
 ;===================================================================================================
 
+; Check for select
+; Check for up or down
+; check for down
+; check for AX
+; Check for BYS
 ; The source line is |0CD382| JSR KILLFile_ChooseTarget.
 KILLFile_ChooseTarget:
 |0CD391| REP #$10
@@ -11083,6 +11097,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for select, up, down
+; check for select or down
+; check for AX
+; check for BYSsud
 ; The source line is |0CD38B| JSR KILLFile_VerifyDeletion.
 KILLFile_VerifyDeletion:
 |0CD46F| LDA.b $B0
@@ -12029,6 +12047,9 @@ NameFile_CursorMovement:
 
 ;===================================================================================================
 
+; check for start
+; check for BY
+; check for AC
 ; The pointer table entry is |0CD761| dl NameFile_DoTheNaming.
 NameFile_DoTheNaming:
 .check_x_scroll
@@ -12328,6 +12349,7 @@ NameFile_DoTheNaming:
 
 ;===================================================================================================
 
+; Open the bomb walls for red rang hut and kak restock hut
 ; The source line is |0CDB2C| BNE InitializeSaveFile.
 InitializeSaveFile:
 |0CDB3E| SEP #$30
@@ -12458,6 +12480,7 @@ InitializeSaveFile:
 
 ;===================================================================================================
 
+; check for L or R input
 ; The source line is |0CD9F8| JSR NameFile_CheckForScrollInputX.
 ; The source line is |0CDA19| JSR NameFile_CheckForScrollInputX.
 NameFile_CheckForScrollInputX:
@@ -13315,6 +13338,7 @@ Intro_DisplayLogo:
 
 ;===================================================================================================
 
+; Check for B or Start
 ; The load table entries are |0080AD| db ^Module14_Attract, |008091| db >Module14_Attract, and |008075| db <Module14_Attract.
 Module14_Attract:
 |0CED21| LDA.b $13
@@ -14157,6 +14181,7 @@ endpool
 
 ;===================================================================================================
 
+; this flags brightness being maxed
 ; The pointer table entry is |0CF077| dw AttractDramatize_ThroneRoom.
 AttractDramatize_ThroneRoom:
 |0CF11F| STZ.b $2A

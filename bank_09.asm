@@ -1376,6 +1376,21 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; add in fighter shield too
+; reset to human graphics
+; set dash or swim ability, for boots and flippers respectively
+; Load new palettes for glove upgrades
+; check for every pendant being obtained
+; update world map icons
+; delete bombs and somaria
+; 1 small key
+; Don't add extra for items from sprites
+; 1 bomb
+; 3 bombs
+; 10 bombs
+; don't go over 99
+; testing item gfx, not itemget ID
+; testing item gfx, not itemget ID
 ; The source line is |06C4DE| LDA.l AncillaAdd_ItemReceipt.prop,X.
 ; The source line is |06C4EE| LDA.l AncillaAdd_ItemReceipt.width,X.
 ; The source line is |0799F7| JSL AncillaAdd_ItemReceipt.
@@ -2156,6 +2171,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Look for an empty bottle to refill
 ; The source line is |098763| JSR ItemReceipt_GiveBottledItem.
 ItemReceipt_GiveBottledItem:
 |09892A| STY.b $0C
@@ -2277,6 +2293,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check if fire shield
 ; The source line is |06C82A| JSL AncillaAdd_TossedPondItem.
 AncillaAdd_TossedPondItem:
 |098A1E| PHB
@@ -5028,6 +5045,8 @@ AncillaAdd_BlastWall:
 
 ;===================================================================================================
 
+; $00 = ($0A) * -1 + ($00) - 4 + ($04)
+; $02 = ($02) + ($06) + 2
 ; The source line is |089175| JSL AncillaAdd_SwordChargeSparkle.
 ; The source line is |08CCBE| JSL AncillaAdd_SwordChargeSparkle.
 ; The source line is |1CFD87| JSL AncillaAdd_SwordChargeSparkle.
@@ -6465,6 +6484,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Y = 2*(A*2+A)+A = 7*A
 ; The source line is |088106| JSL Ancilla_CheckInitialTile_A.
 ; The source line is |0982FC| JSL Ancilla_CheckInitialTile_A.
 ; The source line is |099897| JSL Ancilla_CheckInitialTile_A.
@@ -7031,6 +7051,8 @@ HandleFollower:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check for jumping states
+; Bomb timer
 ; The source line is |099FCC| BRL Follower_NoTimedMessage.
 ; The source line is |09A014| BNE Follower_NoTimedMessage.
 Follower_NoTimedMessage:
@@ -7342,6 +7364,11 @@ UNREACHABLE_09A182:
 
 ;===================================================================================================
 
+; Recoiling
+; Check room ID
+; Hole not opened
+; Check coordinates
+; FLWHOOK ($02D0) skips the hookshot-drag check
 ; The pointer table entries are |099F85| dw Follower_BasicMover, |099F8F| dw Follower_BasicMover, |099F91| dw Follower_BasicMover, |099F93| dw Follower_BasicMover, |099F95| dw Follower_BasicMover, |099F97| dw Follower_BasicMover, |099F9B| dw Follower_BasicMover, and |099F9D| dw Follower_BasicMover.
 Follower_BasicMover:
 |09A183| LDA.w $02E4
@@ -7915,6 +7942,7 @@ Follower_OldManUnused:
 
 ;===================================================================================================
 
+; If it doesn't match, continue
 ; The source line is |09A2F2| BRL DoFollowerLayers.
 ; The source line is |09A412| BNE DoFollowerLayers.
 ; The source line is |09A416| BNE DoFollowerLayers.
@@ -8080,6 +8108,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; MS Telepathy
 ; The source line is |099FBB| BRL HandleFollowerMessageTrigger.
 ; The source line is |09A1A7| JSR HandleFollowerMessageTrigger.
 ; The source line is |09A332| JSR HandleFollowerMessageTrigger.
@@ -8485,6 +8514,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; SUBMODE ($11) $0E copies follower priority from LAYER ($EE)
 ; The source line is |09A29A| BRL AnimateAndDrawFollower.
 ; The source line is |09A2D0| BRL AnimateAndDrawFollower.
 ; The source line is |09A3F8| BRL AnimateAndDrawFollower.
@@ -12138,6 +12168,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check if door
 ; The pointer table entry is |09B7D2| dw Overlord16_ZoroSpawner.
 Overlord16_ZoroSpawner:
 |09B8D1| DEC.w $0B30,X
@@ -13068,6 +13099,7 @@ BlobSpawner:
 
 ;===================================================================================================
 
+; OL0TA ($0B28,X) counts spawns. On step 4 it resets and writes $D0 to OL0TB ($0B30,X); otherwise OL0TB is $30. Spawn coordinates come from Link plus BlobSpawner offsets
 ; The pointer table entry is |09B7AE| dw Overlord04_Unused.
 Overlord04_Unused:
 |09BD9D| LDA.w $0B30,X
@@ -13962,6 +13994,8 @@ Underworld_CacheTransSprites:
 
 ;===================================================================================================
 
+; delete when indoors regardless
+; don't delete mirror portal
 ; The source line is |09C120| JSL DisableAllEntities.
 ; The source line is |09C44E| JSL DisableAllEntities.
 ; The source line is |09C499| JSL DisableAllEntities.
@@ -14448,6 +14482,8 @@ ResetAllSprites:
 
 ;===================================================================================================
 
+; Resets death flag of every sprite
+; Forget our previous 4 rooms
 ; The source line is |09C49D| JSL ResetSpriteBuffers.
 ResetSpriteBuffers:
 |09C452| STZ.w $0FDD
@@ -15069,6 +15105,12 @@ LoadProximaSpriteIfAlive:
 
 ;===================================================================================================
 
+; Different sprites are allowed to spawn in different slots
+; Sprite IDs are -1 of value
+; Heart containers
+; King Zora
+; Medallion tablets
+; if it's a probe, we can replace it
 ; The source line is |09C76C| JSR LoadSingleOverworldSprite.
 LoadSingleOverworldSprite:
 |09C770| LDA.b [$05]
@@ -21166,6 +21208,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Heart container spawn
 ; The source line is |09EDAA| BEQ VerifyExplosionPrize.
 VerifyExplosionPrize:
 |09EE0F| LDA.b #$02
@@ -22353,6 +22396,7 @@ MaxHealthBasedSpawnHP:
 
 ;===================================================================================================
 
+; or up!
 ; The pointer table entry is |09F282| dw GameOver_SaveAndOrContinue.
 GameOver_SaveAndOrContinue:
 |09F4C1| JSR GameOver_AnimateChoiceFairy
@@ -22420,6 +22464,8 @@ GameOver_SaveAndOrContinue:
 
 ;===================================================================================================
 
+; handle keys
+; merge castle and sewers keys
 ; The source line is |09F7BA| JMP.w GameOver_FadeAndRevive.
 GameOver_FadeAndRevive:
 |09F50F| LDA.b #$F1 ; SONG F1 - fade
@@ -22723,6 +22769,7 @@ GameOver_AnimateChoiceFairy:
 
 ;===================================================================================================
 
+; heal 7 hearts
 ; The pointer table entry is |09F284| dw GameOver_InitializeRevivalFairy.
 GameOver_InitializeRevivalFairy:
 |09F6A1| JSL ConfigureRevivalAncillae

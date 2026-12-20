@@ -15534,6 +15534,7 @@ RushToTerminateReceiveItem:
 
 ;===================================================================================================
 
+; Skip when indoors
 ; The source line is |08BBF9| JSL DashTremor_Twiddle.
 DashTremor_Twiddle:
 |1CFABE| LDY.w $0C72,X
@@ -15812,6 +15813,9 @@ Ancilla_TerminateOffScreen:
 
 ;===================================================================================================
 
+; Byrna spark dies
+; Other byrna spark dies
+; Boomerang dies
 ; The source line is |0582E0| JSL PrepAndSetForcedYItem.
 ; The source line is |1DFCC8| JSL PrepAndSetForcedYItem.
 PrepAndSetForcedYItem:

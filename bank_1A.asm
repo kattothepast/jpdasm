@@ -24202,6 +24202,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Play this sound on the last frame
 ; The pointer table entry is |1AF5B6| dw BatCrash.
 BatCrash:
 |1AF5D9| JSR SpriteDraw_BatCrash
@@ -24482,6 +24483,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; This does the smaller table properties
 ; The source line is |1AF5E3| JSR BatCrash_DrawHardcodedGarbageMask.
 BatCrash_DrawHardcodedGarbageMask:
 |1AF750| REP #$20
@@ -24829,6 +24831,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The sprite module handlers are being used to determine how much is spawned!
+; If any worm is alive (9) and another isn't gone, Y=7
+; Or if 2 are dying and 1 is not gone (4+4+n)
 ; The source line is |05A3EB| JSL Lanmola_SpawnShrapnel.
 Lanmola_SpawnShrapnel:
 |1AF981| LDY.b #$03
@@ -25203,6 +25208,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Count the number of nonempty slots
+; skips mirror portal
+; Get screen ID, ignoring world of screen
 ; The source line is |0681DE| JSL SubstituteAlternateSecret.
 SubstituteAlternateSecret:
 |1AFBDB| PHB
@@ -25633,6 +25641,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; spawns 5 sprites
+; all red rupees
 ; The source line is |05EB68| JSL PurchaseGoldenBee.
 PurchaseGoldenBee:
 |1AFE88| PHB

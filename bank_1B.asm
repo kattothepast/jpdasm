@@ -12150,6 +12150,13 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Calculate map16 offset
+; Y portion
+; X portion
+; Loop each entrance
+; Check map16 and screen for a match
+; Default to Houlihan entrance
+; Set to light world
 ; The source line is |0794DB| JSL GetPitEntranceDestination.
 GetPitEntranceDestination:
 |1BB860| PHB
@@ -13892,6 +13899,7 @@ BombOverworldTiles:
 
 ;===================================================================================================
 
+; Kakariko overlay
 ; The source line is |08D0B5| JSL AlterWeathervane.
 AlterWeathervane:
 |1BC21D| REP #$30
@@ -13934,6 +13942,7 @@ AlterWeathervane:
 
 ;===================================================================================================
 
+; Village of Outcast overlay
 ; The source line is |05E2C6| JSL OpenGargoylesDomain.
 OpenGargoylesDomain:
 |1BC264| REP #$30
@@ -15269,6 +15278,7 @@ DrawMap16:
 
 ;---------------------------------------------------------------------------------------------------
 
+; builds stripes
 ; The source line is |02ACAB| JSL DrawMap16Anywhere.
 ; The source line is |02ACD5| JSL DrawMap16Anywhere.
 ; The source line is |02AD01| JSL DrawMap16Anywhere.
@@ -15639,6 +15649,7 @@ EntranceCutscene_PoD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; PoD overlay
 ; The pointer table entry is |1BCAD4| dw AnimateEntrance_PoD_step1.
 #AnimateEntrance_PoD_step1:
 |1BCAE5| INC.b $C8
@@ -16248,6 +16259,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Shake on a frame rule
 ; The pointer table entry is |1BCAC0| dw EntranceCutscene_TurtleRock.
 EntranceCutscene_TurtleRock:
 |1BCE28| REP #$20
@@ -16366,6 +16378,9 @@ EntranceCutscene_TurtleRock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; BG1 on subscreen
+; Use subscreen for color math
+; Enable color math on BG2 and CGRAM0
 ; The pointer table entry is |1BCE20| dw AnimateEntrance_TurtleRock_step6.
 #AnimateEntrance_TurtleRock_step6:
 |1BCEAC| JSR OverworldEntrance_DrawManyTR
@@ -16673,6 +16688,7 @@ OverworldEntrance_AdvanceAndBoom:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Tilemap offset $055E
 ; The pointer table entry is |1BCFC5| dw AnimateEntrance_GanonsTower_step03.
 AnimateEntrance_GanonsTower_step03:
 |1BD01D| INC.b $C8
@@ -16894,6 +16910,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Tilemap offset $05E0
 ; The pointer table entry is |1BCFD3| dw AnimateEntrance_GanonsTower_step10.
 #AnimateEntrance_GanonsTower_step10:
 |1BD16D| INC.b $C8
@@ -19316,6 +19333,10 @@ PaletteLoadMultiple_Arbitrary:
 
 ;===================================================================================================
 
+; File 1
+; File 2
+; File 3
+; Loads the low colors shared by every mail
 ; The source line is |0CCDA5| JSL PaletteLoadForFileSelect.
 PaletteLoadForFileSelect:
 |1BEF96| PHB
