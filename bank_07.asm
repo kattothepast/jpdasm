@@ -3704,12 +3704,15 @@ CancelDash_long:
 RepelBonkSpeedY:
 |0791B7| db $18, $E8, $00, $00
 
+; Indexed by $66. The loaded byte is stored in $28.
 RepelBonkSpeedX:
 |0791BB| db $00, $00, $18, $E8
 
+; Indexed by $66 when $034A is nonzero. The loaded byte is stored in $0338.
 TileReboundAFlaggingY:
 |0791BF| db $01, $00, $00, $00
 
+; Indexed by $66 when $034A is nonzero. The loaded byte is stored in $033A.
 TileReboundAFlaggingX:
 |0791C3| db $00, $00, $01, $00
 
@@ -3719,6 +3722,7 @@ IceRepelAccelY:
 |0791C7| dw $0180, $0180, $0000, $0000
 |0791CF| dw $0100, $0100, $0000, $0000
 
+; Indexed by $66 doubled, plus ($034A minus 1) times 8. The loaded word is stored in $033E.
 IceRepelAccelX:
 |0791D7| dw $0000, $0000, $0180, $0180
 |0791DF| dw $0000, $0000, $0100, $0100
@@ -3913,9 +3917,11 @@ FlagWalkDirections:
 PitFallAnimationFlags:
 |0792B9| db $0A, $09, $06, $05, $08, $04, $02, $01
 
+; Indexed by the flag index stored in $02C9. $67 is ANDed with the loaded byte.
 PitFallDirectionFlags:
 |0792C1| db $05, $06, $09, $0A, $04, $08, $01, $02
 
+; The loop compares $59 AND $0F with each byte, starting at index 3.
 PitFallDetectionFlags:
 |0792C9| db $0C, $03, $0A, $05
 
@@ -12043,6 +12049,7 @@ RupeeTileOffset_y:
 |07B9E4| dw $0010 ; left
 |07B9E6| dw $0010 ; right
 
+; Both callers index by $66 doubled. The loaded word is added to $22 and stored in $02.
 RupeeTileOffset_x:
 |07B9E8| dw $0008 ; up
 |07B9EA| dw $0008 ; down
@@ -17171,6 +17178,7 @@ LiftableCheckOffset_Y:
 |07D352| dw 12
 |07D354| dw 12
 
+; HandleLiftables indexes by $2F, adds the word to $22, ANDs $EC, shifts right 3, and stores $02. GetLinkMap16Coords indexes by $2F AND $00FF, adds the word to $22, ANDs $FFF0, and stores $02.
 LiftableCheckOffset_X:
 |07D356| dw  7
 |07D358| dw  7
@@ -17188,6 +17196,7 @@ LiftableGloveLevels:
 |07D363| db $01 ; big gray rock
 |07D364| db $02 ; big black rock
 
+; Indexed by the low nibble returned by TestAndIDLiftableObject. The loaded byte is stored in $0368.
 LiftableTypeID:
 |07D365| db $02 ; sign
 |07D366| db $03 ; small gray rock
