@@ -836,6 +836,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883A3| dw Ancilla13_IceRodSparkle.
 Ancilla13_IceRodSparkle:
 |088435| LDA.w $0C68,X ; timer for being alive
 |088438| BNE .active
@@ -1040,6 +1041,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |08837F| dw Ancilla01_SomariaBullet.
 Ancilla01_SomariaBullet:
 |08851B| LDA.b $11
 |08851D| BNE .draw
@@ -1368,6 +1370,7 @@ SomariaBlast_Draw:
 
 ;===================================================================================================
 
+; The pointer table entry is |088381| dw Ancilla02_FireRodShot.
 Ancilla02_FireRodShot:
 |0886D2| LDA.w $0C54,X
 |0886D5| BEQ FireRodShot_Moving
@@ -1685,6 +1688,7 @@ FireRodShot_Halted:
 
 ;===================================================================================================
 
+; The pointer table entry is |088383| dw Ancilla03.
 Ancilla03:
 |088852| RTS
 
@@ -2809,6 +2813,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |088385| dw Ancilla04_BeamHit.
 Ancilla04_BeamHit:
 |088D19| JSR Ancilla_KillOffscreen
 
@@ -3707,6 +3712,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |088387| dw Ancilla05_Boomerang.
 Ancilla05_Boomerang:
 |0890FC| LDY.b #$04
 
@@ -4323,6 +4329,7 @@ AncillaDraw_Boomerang:
 
 ;===================================================================================================
 
+; The pointer table entry is |088389| dw Ancilla06_WallHit.
 Ancilla06_WallHit:
 |0893E8| DEC.w $039F,X
 |0893EB| BPL WallHit_JustDraw
@@ -4341,6 +4348,7 @@ Ancilla06_WallHit:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B3| dw Ancilla1B_SwordWallHit.
 Ancilla1B_SwordWallHit:
 |0893FF| JSR AlertSprites
 
@@ -4527,6 +4535,7 @@ BombAnimationSteps:
 
 ;===================================================================================================
 
+; The pointer table entry is |08838B| dw Ancilla07_Bomb.
 Ancilla07_Bomb:
 |08955A| LDA.b $11
 |08955C| BEQ .main
@@ -6538,6 +6547,7 @@ AncillaDraw_Bomb:
 
 ;===================================================================================================
 
+; The pointer table entry is |08838D| dw Ancilla08_DoorDebris.
 Ancilla08_DoorDebris:
 |089FDA| JSR AncillaDraw_DoorDebris
 
@@ -6840,6 +6850,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |08838F| dw Ancilla09_Arrow.
 Ancilla09_Arrow:
 |08A155| LDA.b $11
 |08A157| BEQ .good_submode
@@ -7459,6 +7470,7 @@ AncillaDraw_Arrow:
 
 ;===================================================================================================
 
+; The pointer table entry is |088391| dw Ancilla0A_LodgedArrow.
 Ancilla0A_LodgedArrow:
 |08A47F| LDY.w $03A9,X
 |08A482| BMI .not_sprite_collided
@@ -7560,6 +7572,7 @@ Arrow_DeleteSelf:
 
 ;===================================================================================================
 
+; The pointer table entry is |088393| dw Ancilla0B_IceRodShot.
 Ancilla0B_IceRodShot:
 |08A501| LDA.b $11
 |08A503| BEQ .continue
@@ -7627,6 +7640,7 @@ Ancilla0B_IceRodShot:
 
 ;===================================================================================================
 
+; The pointer table entry is |08839F| dw Ancilla11_IceRodWallHit.
 Ancilla11_IceRodWallHit:
 |08A55A| DEC.w $03B1,X
 |08A55D| BPL .delay
@@ -7821,6 +7835,7 @@ AncillaDraw_IceRodWallHit:
 
 ;===================================================================================================
 
+; The pointer table entries are |088399| dw Ancilla33_BlastWallExplosion, |08839B| dw Ancilla33_BlastWallExplosion, |08839D| dw Ancilla33_BlastWallExplosion, |0883A1| dw Ancilla33_BlastWallExplosion, and |0883E3| dw Ancilla33_BlastWallExplosion.
 Ancilla33_BlastWallExplosion:
 |08A632| LDA.b $11
 |08A634| BNE .proceed_to_draw
@@ -8249,6 +8264,7 @@ JumpSplash_char:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883A7| dw Ancilla15_JumpSplash.
 Ancilla15_JumpSplash:
 |08A833| LDA.b $11
 |08A835| BNE AncillaDraw_JumpSplash
@@ -8446,6 +8462,7 @@ HitStar_char:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883A9| dw Ancilla16_HitStars.
 Ancilla16_HitStars:
 |08A909| DEC.w $039F,X
 |08A90C| BMI .continue
@@ -8611,6 +8628,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883AB| dw Ancilla17_ShovelDirt.
 Ancilla17_ShovelDirt:
 |08A9CD| JSR Ancilla_PrepOAMCoord
 
@@ -8743,6 +8761,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0883E1| dw Ancilla32_BlastWallFireball.
 Ancilla32_BlastWallFireball:
 |08AA59| LDA.b $11
 |08AA5B| BNE AncillaDraw_BlastWallFireball
@@ -8825,6 +8844,7 @@ AncillaDraw_BlastWallFireball:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883AD| dw Ancilla18_EtherSpell.
 Ancilla18_EtherSpell:
 |08AAC4| LDA.b $11
 |08AAC6| BEQ .submode_fine
@@ -10053,6 +10073,7 @@ AncillaAdd_BombosSpell:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883AF| dw Ancilla19_BombosSpell.
 Ancilla19_BombosSpell:
 |08B0F2| LDA.l $7F5934
 |08B0F6| BNE .no_new_columns
@@ -11060,6 +11081,7 @@ AncillaDraw_BombosBlast:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B5| dw Ancilla1C_QuakeSpell.
 Ancilla1C_QuakeSpell:
 |08B68E| LDA.b $11
 |08B690| BNE .only_draw
@@ -11726,6 +11748,7 @@ PowderDraw:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B1| dw Ancilla1A_PowderDust.
 Ancilla1A_PowderDust:
 |08BAD4| LDA.b $11
 |08BAD6| BNE .just_draw
@@ -11963,6 +11986,7 @@ Powder_CheckDamageToSprites:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B7| dw Ancilla1D_ScreenShake.
 Ancilla1D_ScreenShake:
 |08BBE0| LDA.b $11
 |08BBE2| BNE .alert
@@ -12053,6 +12077,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883B9| dw Ancilla1E_DashDust.
 Ancilla1E_DashDust:
 |08BCB6| LDA.w $0C54,X
 |08BCB9| BEQ .stationary
@@ -12250,6 +12275,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0883BB| dw Ancilla1F_Hookshot.
 Ancilla1F_Hookshot:
 |08BD98| LDA.b $11
 |08BD9A| BNE .just_draw
@@ -12830,6 +12856,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883BD| dw Ancilla20_Blanket.
 Ancilla20_Blanket:
 |08C037| JSR Ancilla_PrepOAMCoord
 
@@ -12956,6 +12983,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883BF| dw Ancilla21_Snore.
 Ancilla21_Snore:
 |08C0B8| DEC.w $03B1,X
 |08C0BB| BPL .delay
@@ -13076,6 +13104,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883F3| dw Ancilla3B_SwordUpSparkle.
 Ancilla3B_SwordUpSparkle:
 |08C18B| LDA.w $03B1,X
 |08C18E| BNE .delay
@@ -13206,6 +13235,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883F5| dw Ancilla3C_SpinAttackChargeSparkle.
 Ancilla3C_SpinAttackChargeSparkle:
 |08C20E| LDA.b $11
 |08C210| BNE .continue
@@ -13286,6 +13316,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883E7| dw Ancilla35_MasterSwordCutscene.
 Ancilla35_MasterSwordCutscene:
 |08C283| LDA.w $0C68,X
 |08C286| BNE .stay_around
@@ -13513,6 +13544,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C1| dw Ancilla22_ItemReceipt.
 Ancilla22_ItemReceipt:
 |08C3AE| LDA.w $02E4
 |08C3B1| CMP.b #$02
@@ -14208,6 +14240,7 @@ AncillaDraw_ItemReceipt:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883CD| dw Ancilla28_WishPondItem.
 Ancilla28_WishPondItem:
 |08C716| LDA.b #$10
 |08C718| JSR AllocateOAMInRegionsADF
@@ -14385,6 +14418,7 @@ AncillaDraw_WishPondItem:
 
 ;===================================================================================================
 
+; The pointer table entry is |088401| dw Ancilla42_HappinessPondRupees.
 Ancilla42_HappinessPondRupees:
 |08C802| LDA.b #$02
 |08C804| STA.w $0309
@@ -14728,6 +14762,7 @@ Ancilla_TransmuteToSplash:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883F7| dw Ancilla3D_ItemSplash.
 Ancilla3D_ItemSplash:
 |08CA25| LDA.b #$08
 |08CA27| JSR AllocateOAMInRegionsADF
@@ -14872,6 +14907,7 @@ MilestoneItemReceiptIDs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883CF| dw Ancilla29_MilestoneItemReceipt.
 Ancilla29_MilestoneItemReceipt:
 |08CAB0| LDA.w $0C5E,X
 |08CAB3| CMP.w MilestoneItemReceiptIDs.ether
@@ -15157,6 +15193,7 @@ ItemReceipt_TransmuteToRisingCrystal:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883F9| dw Ancilla3E_RisingCrystal.
 Ancilla3E_RisingCrystal:
 |08CC16| STZ.w $029E,X
 
@@ -15285,6 +15322,7 @@ AncillaAdd_OccasionalSparkle:
 
 ;===================================================================================================
 
+; The pointer table entry is |088403| dw Ancilla43_GanonsTowerCutscene.
 Ancilla43_GanonsTowerCutscene:
 |08CCC4| LDA.w $0C54,X
 |08CCC7| BNE .not_first_state
@@ -15858,6 +15896,7 @@ FluteBounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883E9| dw Ancilla36_Flute.
 Ancilla36_Flute:
 |08CFCE| LDA.b $11
 |08CFD0| BNE .no_collision_check
@@ -15980,6 +16019,7 @@ AncillaDraw_Flute:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883EB| dw Ancilla37_WeathervaneExplosion.
 Ancilla37_WeathervaneExplosion:
 |08D061| REP #$20
 
@@ -16287,6 +16327,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883ED| dw Ancilla38_CutsceneDuck.
 Ancilla38_CutsceneDuck:
 |08D1FC| LDA.b $1A
 |08D1FE| AND.b #$1F
@@ -16643,6 +16684,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C3| dw Ancilla23_LinkPoof.
 Ancilla23_LinkPoof:
 |08D3E0| DEC.w $03B1,X
 |08D3E3| BPL AncillaDraw_LinkPoof
@@ -16841,6 +16883,7 @@ AncillaDraw_LinkPoof:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883FD| dw Ancilla40_DwarfPoof.
 Ancilla40_DwarfPoof:
 |08D4BE| DEC.w $03B1,X
 |08D4C1| BPL .draw
@@ -16907,6 +16950,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883FB| dw Ancilla3F_BushPoof.
 Ancilla3F_BushPoof:
 |08D53D| LDA.w $0C68,X
 |08D540| BNE .draw
@@ -17112,6 +17156,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C9| dw Ancilla26_SwordSwingSparkle.
 Ancilla26_SwordSwingSparkle:
 |08D67E| DEC.w $03B1,X
 |08D681| BPL .draw
@@ -17305,6 +17350,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883D1| dw Ancilla2A_SpinAttackSparkleA.
 Ancilla2A_SpinAttackSparkleA:
 |08D7D6| LDA.b $11
 |08D7D8| BNE .just_draw
@@ -17570,6 +17616,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883D3| dw Ancilla2B_SpinAttackSparkleB.
 Ancilla2B_SpinAttackSparkleB:
 |08D921| LDA.w $0385,X
 |08D924| BEQ .continue
@@ -17933,6 +17980,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883DD| dw Ancilla30_ByrnaWindupSpark.
 Ancilla30_ByrnaWindupSpark:
 |08DB48| LDA.b $11
 |08DB4A| BNE .delay
@@ -18198,6 +18246,7 @@ ByrnaWindupSpark_TransmuteToNormal:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883DF| dw Ancilla31_ByrnaSpark.
 Ancilla31_ByrnaSpark:
 |08DC94| PHX
 
@@ -18465,6 +18514,7 @@ ByrnaSpark_Animate:
 
 ;===================================================================================================
 
+; The pointer table entry is |088395| dw Ancilla0C_SwordBeam_bounce.
 Ancilla0C_SwordBeam_bounce:
 |08DDE9| JSL Ancilla0C_SwordBeam
 
@@ -18472,6 +18522,7 @@ Ancilla0C_SwordBeam_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |088397| dw Ancilla0D_SpinAttackFullChargeSpark.
 Ancilla0D_SpinAttackFullChargeSpark:
 |08DDEE| LDA.b #$04
 |08DDF0| JSR AllocateOAMInRegionsADF
@@ -18506,6 +18557,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883CB| dw Ancilla27_Duck.
 Ancilla27_Duck:
 |08DE0C| LDA.b $11
 |08DE0E| BEQ .continue
@@ -19510,6 +19562,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883D5| dw Ancilla2C_SomariaBlock.
 Ancilla2C_SomariaBlock:
 |08E377| DEC.w $0394,X
 |08E37A| BPL EXIT_08E30A
@@ -20870,6 +20923,7 @@ SomariaBlock_FizzleAway:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883D7| dw Ancilla2D_SomariaBlockFizz.
 Ancilla2D_SomariaBlockFizz:
 |08E9FA| DEC.w $03B1,X
 |08E9FD| BPL .continue
@@ -21018,6 +21072,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883EF| dw Ancilla39_SomariaPlatformPoof.
 Ancilla39_SomariaPlatformPoof:
 |08EA95| DEC.w $03B1,X
 |08EA98| BMI .continue
@@ -21158,6 +21213,7 @@ Ancilla39_SomariaPlatformPoof:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883D9| dw Ancilla2E_SomariaBlockFission.
 Ancilla2E_SomariaBlockFission:
 |08EB50| DEC.w $03B1,X
 |08EB53| BPL .delay_explosion
@@ -21335,6 +21391,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883DB| dw Ancilla2F_LampFlame.
 Ancilla2F_LampFlame:
 |08EC25| JSR Ancilla_PrepOAMCoord.adjusted
 
@@ -21472,6 +21529,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883FF| dw Ancilla41_WaterfallSplash.
 Ancilla41_WaterfallSplash:
 |08ECC1| LDY.b #$00
 
@@ -21751,6 +21809,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C5| dw Ancilla24_Gravestone.
 Ancilla24_Gravestone:
 |08EE13| PHX
 
@@ -22016,6 +22075,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0883E5| dw Ancilla34_SkullWoodsFire.
 Ancilla34_SkullWoodsFire:
 |08EFAC| LDA.l $7F0010
 |08EFB0| BEQ .inactive
@@ -22397,6 +22457,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883F1| dw Ancilla3A_BigBombExplosion.
 Ancilla3A_BigBombExplosion:
 |08F19F| LDA.b $11
 |08F1A1| BNE .just_draw
