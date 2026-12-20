@@ -1635,6 +1635,7 @@ RoomDraw_A_Many32x32Blocks:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182C2| dw RoomDraw_Downwards4x2_1to15or26, |0182C4| dw RoomDraw_Downwards4x2_1to15or26, |018320| dw RoomDraw_Downwards4x2_1to15or26, and |018322| dw RoomDraw_Downwards4x2_1to15or26.
 RoomDraw_Downwards4x2_1to15or26:
 |018A89| JSR RoomDraw_GetSize_1to15or26
 
@@ -1643,6 +1644,7 @@ RoomDraw_Downwards4x2_1to15or26:
 
 ;===================================================================================================
 
+; The pointer table entries are |018202| dw RoomDraw_Rightwards2x4_1to15or26, |018204| dw RoomDraw_Rightwards2x4_1to15or26, |01836C| dw RoomDraw_Rightwards2x4_1to15or26, and |01836E| dw RoomDraw_Rightwards2x4_1to15or26.
 RoomDraw_Rightwards2x4_1to15or26:
 |018A92| JSR RoomDraw_GetSize_1to15or26
 
@@ -1659,11 +1661,13 @@ RoomDraw_Rightwards2x4_1to15or26:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182A8| dw RoomDraw_Nothing_B, |0182E4| dw RoomDraw_Nothing_B, |0182FC| dw RoomDraw_Nothing_B, |01832E| dw RoomDraw_Nothing_B, |018330| dw RoomDraw_Nothing_B, |018332| dw RoomDraw_Nothing_B, |018334| dw RoomDraw_Nothing_B, |018336| dw RoomDraw_Nothing_B, |018338| dw RoomDraw_Nothing_B, |01833A| dw RoomDraw_Nothing_B, |01833C| dw RoomDraw_Nothing_B, |01833E| dw RoomDraw_Nothing_B, |01835A| dw RoomDraw_Nothing_B, |01835C| dw RoomDraw_Nothing_B, |01835E| dw RoomDraw_Nothing_B, |01837C| dw RoomDraw_Nothing_B, |01837E| dw RoomDraw_Nothing_B, |0183D2| dw RoomDraw_Nothing_B, |0183D4| dw RoomDraw_Nothing_B, |0183D6| dw RoomDraw_Nothing_B, |0183D8| dw RoomDraw_Nothing_B, |0183DA| dw RoomDraw_Nothing_B, |0183DC| dw RoomDraw_Nothing_B, |0183DE| dw RoomDraw_Nothing_B, |0183E0| dw RoomDraw_Nothing_B, |0183E2| dw RoomDraw_Nothing_B, |0183E4| dw RoomDraw_Nothing_B, |0183E6| dw RoomDraw_Nothing_B, |0183E8| dw RoomDraw_Nothing_B, |0183EA| dw RoomDraw_Nothing_B, |0183EC| dw RoomDraw_Nothing_B, |0183EE| dw RoomDraw_Nothing_B, and |0186EE| dw RoomDraw_Nothing_B.
 RoomDraw_Nothing_B:
 |018AA3| RTS
 
 ;===================================================================================================
 
+; The pointer table entries are |0182C6| dw RoomDraw_Downwards4x2_1to16_BothBG and |0182C8| dw RoomDraw_Downwards4x2_1to16_BothBG.
 RoomDraw_Downwards4x2_1to16_BothBG:
 |018AA4| TXA
 |018AA5| TYX
@@ -1716,6 +1720,7 @@ RoomDraw_Downwards4x2_1to16_BothBG:
 
 ;===================================================================================================
 
+; The pointer table entries are |018206| dw RoomDraw_Rightwards2x4_1to16 and |018208| dw RoomDraw_Rightwards2x4_1to16.
 RoomDraw_Rightwards2x4_1to16:
 |018B0D| TXA
 |018B0E| TYX
@@ -1768,6 +1773,7 @@ RoomDraw_Rightwards2x4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182CE| dw RoomDraw_Downwards2x2_1to16, |0182D0| dw RoomDraw_Downwards2x2_1to16, and |0182FA| dw RoomDraw_Downwards2x2_1to16.
 RoomDraw_Downwards2x2_1to16:
 |018B74| JSR RoomDraw_GetSize_1to16
 
@@ -1775,6 +1781,7 @@ RoomDraw_Downwards2x2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |01820E| dw RoomDraw_Rightwards2x2_1to16, |018210| dw RoomDraw_Rightwards2x2_1to16, and |0182A6| dw RoomDraw_Rightwards2x2_1to16.
 RoomDraw_Rightwards2x2_1to16:
 |018B79| JSR RoomDraw_GetSize_1to16
 
@@ -1782,6 +1789,7 @@ RoomDraw_Rightwards2x2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182C0| dw RoomDraw_Downwards2x2_1to15or32, |018324| dw RoomDraw_Downwards2x2_1to15or32, and |018326| dw RoomDraw_Downwards2x2_1to15or32.
 RoomDraw_Downwards2x2_1to15or32:
 |018B7E| JSR RoomDraw_GetSize_1to15or32
 
@@ -1795,6 +1803,7 @@ RoomDraw_Downwards2x2_1to15or32:
 
 ;===================================================================================================
 
+; The pointer table entries are |018200| dw RoomDraw_Rightwards2x2_1to15or32, |018370| dw RoomDraw_Rightwards2x2_1to15or32, and |018372| dw RoomDraw_Rightwards2x2_1to15or32.
 RoomDraw_Rightwards2x2_1to15or32:
 |018B89| JSR RoomDraw_GetSize_1to15or32
 
@@ -1808,6 +1817,7 @@ RoomDraw_Rightwards2x2_1to15or32:
 
 ;===================================================================================================
 
+; The pointer table entries are |018380| dw RoomDraw_4x4BlocksIn4x4SuperSquare and |018384| dw RoomDraw_4x4BlocksIn4x4SuperSquare.
 RoomDraw_4x4BlocksIn4x4SuperSquare:
 |018B94| INC.b $B2
 |018B96| INC.b $B4
@@ -1864,6 +1874,7 @@ RoomDraw_4x4BlocksIn4x4SuperSquare:
 
 ;===================================================================================================
 
+; The pointer table entry is |018340| dw RoomDraw_DiagonalCeilingTopLeftA.
 RoomDraw_DiagonalCeilingTopLeftA:
 |018BE0| LDA.w #$0004
 |018BE3| JSR RoomDraw_GetSize_1to16_timesA
@@ -1882,6 +1893,7 @@ RoomDraw_DiagonalCeilingTopLeftA:
 
 ;===================================================================================================
 
+; The pointer table entry is |018342| dw RoomDraw_DiagonalCeilingBottomLeftA.
 RoomDraw_DiagonalCeilingBottomLeftA:
 |018BF4| LDA.w #$0004
 |018BF7| JSR RoomDraw_GetSize_1to16_timesA
@@ -1906,6 +1918,7 @@ RoomDraw_DiagonalCeilingBottomLeftA:
 
 ;===================================================================================================
 
+; The pointer table entry is |018344| dw RoomDraw_DiagonalCeilingTopRightA.
 RoomDraw_DiagonalCeilingTopRightA:
 |018C0E| LDA.w #$0004
 |018C11| JSR RoomDraw_GetSize_1to16_timesA
@@ -1924,6 +1937,7 @@ RoomDraw_DiagonalCeilingTopRightA:
 
 ;===================================================================================================
 
+; The pointer table entry is |018346| dw RoomDraw_DiagonalCeilingBottomRightA.
 RoomDraw_DiagonalCeilingBottomRightA:
 |018C22| LDA.w #$0004
 |018C25| JSR RoomDraw_GetSize_1to16_timesA
@@ -1943,6 +1957,7 @@ RoomDraw_DiagonalCeilingBottomRightA:
 
 ;===================================================================================================
 
+; The pointer table entries are |01820A| dw RoomDraw_Rightwards2x4spaced4_1to16_BothBG and |01820C| dw RoomDraw_Rightwards2x4spaced4_1to16_BothBG.
 RoomDraw_Rightwards2x4spaced4_1to16_BothBG:
 |018C37| JSR RoomDraw_GetSize_1to16
 
@@ -1966,6 +1981,7 @@ RoomDraw_Rightwards2x4spaced4_1to16_BothBG:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182CA| dw RoomDraw_DownwardsDecor4x2spaced4_1to16 and |0182CC| dw RoomDraw_DownwardsDecor4x2spaced4_1to16.
 RoomDraw_DownwardsDecor4x2spaced4_1to16:
 |018C4F| JSR RoomDraw_GetSize_1to16
 
@@ -1974,6 +1990,7 @@ RoomDraw_DownwardsDecor4x2spaced4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |018212| dw RoomDraw_DiagonalAcute_1to16, |018218| dw RoomDraw_DiagonalAcute_1to16, |01821A| dw RoomDraw_DiagonalAcute_1to16, |018220| dw RoomDraw_DiagonalAcute_1to16, |018222| dw RoomDraw_DiagonalAcute_1to16, and |018228| dw RoomDraw_DiagonalAcute_1to16.
 RoomDraw_DiagonalAcute_1to16:
 |018C58| LDA.w #$0007
 |018C5B| JSR RoomDraw_GetSize_1to16_timesA
@@ -1982,6 +1999,7 @@ RoomDraw_DiagonalAcute_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |018214| dw RoomDraw_DiagonalGrave_1to16, |018216| dw RoomDraw_DiagonalGrave_1to16, |01821C| dw RoomDraw_DiagonalGrave_1to16, |01821E| dw RoomDraw_DiagonalGrave_1to16, |018224| dw RoomDraw_DiagonalGrave_1to16, and |018226| dw RoomDraw_DiagonalGrave_1to16.
 RoomDraw_DiagonalGrave_1to16:
 |018C61| LDA.w #$0007
 |018C64| JSR RoomDraw_GetSize_1to16_timesA
@@ -1990,6 +2008,7 @@ RoomDraw_DiagonalGrave_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |01822A| dw RoomDraw_DiagonalAcute_1to16_BothBG, |018230| dw RoomDraw_DiagonalAcute_1to16_BothBG, |018232| dw RoomDraw_DiagonalAcute_1to16_BothBG, |018238| dw RoomDraw_DiagonalAcute_1to16_BothBG, |01823A| dw RoomDraw_DiagonalAcute_1to16_BothBG, and |018240| dw RoomDraw_DiagonalAcute_1to16_BothBG.
 RoomDraw_DiagonalAcute_1to16_BothBG:
 |018C6A| TXA
 |018C6B| TYX
@@ -2050,6 +2069,7 @@ RoomDraw_DiagonalAcute_1to16_BothBG:
 
 ;===================================================================================================
 
+; The pointer table entry is |018382| dw RoomDraw_ClosedChestPlatform.
 RoomDraw_ClosedChestPlatform:
 |018CC7| LDA.b $B2
 |018CC9| CLC
@@ -2173,6 +2193,7 @@ RoomDraw_ChestPlatformHorizontalWallWithCorners:
 
 ;===================================================================================================
 
+; The pointer table entry is |018242| dw RoomDraw_Rightwards1x2_1to16_plus2.
 RoomDraw_Rightwards1x2_1to16_plus2:
 |018D5D| LDA.b $B2
 |018D5F| ASL A
@@ -2231,6 +2252,7 @@ RoomDraw_1x3N_rightwards:
 
 ;===================================================================================================
 
+; The pointer table entries are |018386| dw RoomDraw_3x3FloorIn4x4SuperSquare and |0183AE| dw RoomDraw_3x3FloorIn4x4SuperSquare.
 RoomDraw_3x3FloorIn4x4SuperSquare:
 |018D9E| INC.b $B2
 |018DA0| INC.b $B4
@@ -2280,6 +2302,7 @@ RoomDraw_3x3FloorIn4x4SuperSquare:
 
 ;===================================================================================================
 
+; The pointer table entry is |018348| dw RoomDraw_BigHole4x4_1to16.
 RoomDraw_BigHole4x4_1to16:
 |018DDC| LDA.w #$0004
 |018DDF| JSR RoomDraw_GetSize_1to16_timesA
@@ -2407,6 +2430,7 @@ RoomDraw_BigHole4x4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |01834A| dw RoomDraw_DiagonalCeilingTopLeftB and |018352| dw RoomDraw_DiagonalCeilingTopLeftB.
 RoomDraw_DiagonalCeilingTopLeftB:
 |018E67| LDA.w #$0004
 |018E6A| JSR RoomDraw_GetSize_1to16_timesA
@@ -2425,6 +2449,7 @@ RoomDraw_DiagonalCeilingTopLeftB:
 
 ;===================================================================================================
 
+; The pointer table entries are |01834C| dw RoomDraw_DiagonalCeilingBottomLeftB and |018354| dw RoomDraw_DiagonalCeilingBottomLeftB.
 RoomDraw_DiagonalCeilingBottomLeftB:
 |018E7B| LDA.w #$0004
 |018E7E| JSR RoomDraw_GetSize_1to16_timesA
@@ -2448,6 +2473,7 @@ RoomDraw_DiagonalCeilingBottomLeftB:
 
 ;===================================================================================================
 
+; The pointer table entries are |01834E| dw RoomDraw_DiagonalCeilingTopRightB and |018356| dw RoomDraw_DiagonalCeilingTopRightB.
 RoomDraw_DiagonalCeilingTopRightB:
 |018E95| LDA.w #$0004
 |018E98| JSR RoomDraw_GetSize_1to16_timesA
@@ -2466,6 +2492,7 @@ RoomDraw_DiagonalCeilingTopRightB:
 
 ;===================================================================================================
 
+; The pointer table entries are |018350| dw RoomDraw_DiagonalCeilingBottomRightB and |018358| dw RoomDraw_DiagonalCeilingBottomRightB.
 RoomDraw_DiagonalCeilingBottomRightB:
 |018EA9| LDA.w #$0004
 |018EAC| JSR RoomDraw_GetSize_1to16_timesA
@@ -2485,12 +2512,14 @@ RoomDraw_DiagonalCeilingBottomRightB:
 
 ;===================================================================================================
 
+; The pointer table entry is |018314| dw RoomDraw_DownwardsHasEdge1x1_1to16_plus23.
 RoomDraw_DownwardsHasEdge1x1_1to16_plus23:
 |018EBE| LDA.w #$0015
 |018EC1| BRA RoomDraw_DownwardsHasEdge1x1_1to16
 
 ;===================================================================================================
 
+; The pointer table entry is |0182D2| dw RoomDraw_DownwardsHasEdge1x1_1to16_plus3.
 RoomDraw_DownwardsHasEdge1x1_1to16_plus3:
 |018EC3| LDA.w #$0002
 
@@ -2526,12 +2555,14 @@ RoomDraw_DownwardsHasEdge1x1_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0182BE| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus23.
 RoomDraw_RightwardsHasEdge1x1_1to16_plus23:
 |018EEB| LDA.w #$0015
 |018EEE| BRA RoomDraw_RightwardsHasEdge1x1_1to16
 
 ;===================================================================================================
 
+; The pointer table entry is |018244| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus3.
 RoomDraw_RightwardsHasEdge1x1_1to16_plus3:
 |018EF0| LDA.w #$0002
 
@@ -2557,6 +2588,7 @@ RoomDraw_RightwardsHasEdge1x1_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |018310| dw RoomDraw_DownwardsBigRail3x1_1to16plus5.
 RoomDraw_DownwardsBigRail3x1_1to16plus5:
 |018F0C| JSR RoomDraw_GetSize_1to16
 |018F0F| JSR RoomDraw_Downwards2x2
@@ -2588,12 +2620,14 @@ RoomDraw_DownwardsBigRail3x1_1to16plus5:
 
 ;===================================================================================================
 
+; The pointer table entries are |0184AA| dw RoomDraw_Single2x3Pillar, |0184B2| dw RoomDraw_Single2x3Pillar, and |0184BC| dw RoomDraw_Single2x3Pillar.
 RoomDraw_Single2x3Pillar:
 |018F30| LDA.w #$0002
 |018F33| JMP.w RoomDraw_1x3N_rightwards
 
 ;===================================================================================================
 
+; The pointer table entry is |0182BA| dw RoomDraw_RightwardsBigRail1x3_1to16plus5.
 RoomDraw_RightwardsBigRail1x3_1to16plus5:
 |018F36| JSR RoomDraw_GetSize_1to16
 
@@ -2631,6 +2665,7 @@ RoomDraw_RightwardsBigRail1x3_1to16plus5:
 
 ;===================================================================================================
 
+; The pointer table entries are |018246| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018248| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01824A| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01824C| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01824E| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018250| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018252| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018254| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018256| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018258| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01825A| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01825C| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01827E| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018280| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018282| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018284| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018286| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018288| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01828A| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |01828C| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, |018366| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2, and |018368| dw RoomDraw_RightwardsHasEdge1x1_1to16_plus2.
 RoomDraw_RightwardsHasEdge1x1_1to16_plus2:
 |018F62| JSR RoomDraw_GetSize_1to16
 
@@ -2660,6 +2695,7 @@ RoomDraw_RightwardsHasEdge1x1_1to16_plus2:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182D4| dw RoomDraw_DownwardsEdge1x1_1to16, |0182D6| dw RoomDraw_DownwardsEdge1x1_1to16, |0182F2| dw RoomDraw_DownwardsEdge1x1_1to16, |0182F4| dw RoomDraw_DownwardsEdge1x1_1to16, |01831A| dw RoomDraw_DownwardsEdge1x1_1to16, and |01831C| dw RoomDraw_DownwardsEdge1x1_1to16.
 RoomDraw_DownwardsEdge1x1_1to16:
 |018F8A| JSR RoomDraw_GetSize_1to16
 
@@ -2679,17 +2715,20 @@ RoomDraw_DownwardsEdge1x1_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0183B6| dw RoomDraw_4x4FloorTwoIn4x4SuperSquare.
 RoomDraw_4x4FloorTwoIn4x4SuperSquare:
 |018F9D| LDX.w $0490
 |018FA0| BRA RoomDraw_4x4FloorIn4x4SuperSquare
 
 ;===================================================================================================
 
+; The pointer table entry is |018388| dw RoomDraw_4x4FloorOneIn4x4SuperSquare.
 RoomDraw_4x4FloorOneIn4x4SuperSquare:
 |018FA2| LDX.w $046A
 
 ;===================================================================================================
 
+; The pointer table entries are |01838A| dw RoomDraw_4x4FloorIn4x4SuperSquare, |01838C| dw RoomDraw_4x4FloorIn4x4SuperSquare, |01838E| dw RoomDraw_4x4FloorIn4x4SuperSquare, |018390| dw RoomDraw_4x4FloorIn4x4SuperSquare, |018392| dw RoomDraw_4x4FloorIn4x4SuperSquare, |018394| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183A2| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183A4| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183B2| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183BE| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C0| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C2| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C4| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C6| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183C8| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183CA| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183CC| dw RoomDraw_4x4FloorIn4x4SuperSquare, |0183CE| dw RoomDraw_4x4FloorIn4x4SuperSquare, and |0183D0| dw RoomDraw_4x4FloorIn4x4SuperSquare.
 RoomDraw_4x4FloorIn4x4SuperSquare:
 |018FA5| INC.b $B2
 |018FA7| INC.b $B4
@@ -2712,11 +2751,13 @@ RoomDraw_4x4FloorIn4x4SuperSquare:
 
 ;===================================================================================================
 
+; The pointer table entries are |01839E| dw RoomDraw_Nothing_D and |0183A0| dw RoomDraw_Nothing_D.
 RoomDraw_Nothing_D:
 |018FBC| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |01825E| dw RoomDraw_RightwardsTopCorners1x2_1to16_plus13.
 RoomDraw_RightwardsTopCorners1x2_1to16_plus13:
 |018FBD| LDA.w #$000A
 |018FC0| JSR RoomDraw_GetSize_1to16_timesA
@@ -2778,6 +2819,7 @@ RoomDraw_RightwardsTopCorners1x2_1to16_plus13:
 
 ;===================================================================================================
 
+; The pointer table entry is |018260| dw RoomDraw_RightwardsBottomCorners1x2_1to16_plus13.
 RoomDraw_RightwardsBottomCorners1x2_1to16_plus13:
 |019001| LDA.w #$000A
 |019004| JSR RoomDraw_GetSize_1to16_timesA
@@ -2839,6 +2881,7 @@ RoomDraw_RightwardsBottomCorners1x2_1to16_plus13:
 
 ;===================================================================================================
 
+; The pointer table entry is |0182D8| dw RoomDraw_DownwardsLeftCorners2x1_1to16_plus12.
 RoomDraw_DownwardsLeftCorners2x1_1to16_plus12:
 |019045| LDA.w #$000A
 |019048| JSR RoomDraw_GetSize_1to16_timesA
@@ -2902,6 +2945,7 @@ RoomDraw_DownwardsLeftCorners2x1_1to16_plus12:
 
 ;===================================================================================================
 
+; The pointer table entry is |0182DA| dw RoomDraw_DownwardsRightCorners2x1_1to16_plus12.
 RoomDraw_DownwardsRightCorners2x1_1to16_plus12:
 |01908F| LDA.w #$000A
 |019092| JSR RoomDraw_GetSize_1to16_timesA
@@ -2965,6 +3009,7 @@ RoomDraw_DownwardsRightCorners2x1_1to16_plus12:
 
 ;===================================================================================================
 
+; The pointer table entries are |018360| dw RoomDraw_RightwardsEdge1x1_1to16plus7 and |018362| dw RoomDraw_RightwardsEdge1x1_1to16plus7.
 RoomDraw_RightwardsEdge1x1_1to16plus7:
 |0190D9| LDA.w #$0008
 |0190DC| JSR RoomDraw_GetSize_1to16_timesA
@@ -2973,6 +3018,7 @@ RoomDraw_RightwardsEdge1x1_1to16plus7:
 
 ;===================================================================================================
 
+; The pointer table entries are |018316| dw RoomDraw_DownwardsEdge1x1_1to16plus7 and |018318| dw RoomDraw_DownwardsEdge1x1_1to16plus7.
 RoomDraw_DownwardsEdge1x1_1to16plus7:
 |0190E2| LDA.w #$0008
 |0190E5| JSR RoomDraw_GetSize_1to16_timesA
@@ -2993,11 +3039,13 @@ RoomDraw_DownwardsEdge1x1_1to16plus7:
 
 ;===================================================================================================
 
+; The pointer table entries are |018262| dw RoomDraw_Nothing_A, |018264| dw RoomDraw_Nothing_A, |0182DC| dw RoomDraw_Nothing_A, and |0182DE| dw RoomDraw_Nothing_A.
 RoomDraw_Nothing_A:
 |0190F8| RTS
 
 ;===================================================================================================
 
+; The pointer table entries are |0182E0| dw RoomDraw_DownwardsFloor4x4_1to16 and |018328| dw RoomDraw_DownwardsFloor4x4_1to16.
 RoomDraw_DownwardsFloor4x4_1to16:
 |0190F9| STX.b $0A
 
@@ -3021,6 +3069,7 @@ RoomDraw_DownwardsFloor4x4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |018266| dw RoomDraw_Rightwards4x4_1to16, |018364| dw RoomDraw_Rightwards4x4_1to16, and |018374| dw RoomDraw_Rightwards4x4_1to16.
 RoomDraw_Rightwards4x4_1to16:
 |019111| STX.b $0A
 
@@ -3038,6 +3087,7 @@ RoomDraw_Rightwards4x4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0182E2| dw RoomDraw_Downwards1x1Solid_1to16_plus3.
 RoomDraw_Downwards1x1Solid_1to16_plus3:
 |019120| LDA.w #$0004
 |019123| JSR RoomDraw_GetSize_1to16_timesA
@@ -3058,6 +3108,7 @@ RoomDraw_Downwards1x1Solid_1to16_plus3:
 
 ;===================================================================================================
 
+; The pointer table entry is |018268| dw RoomDraw_Rightwards1x1Solid_1to16_plus3.
 RoomDraw_Rightwards1x1Solid_1to16_plus3:
 |019136| LDA.w #$0004
 |019139| JSR RoomDraw_GetSize_1to16_timesA
@@ -3068,6 +3119,7 @@ RoomDraw_Rightwards1x1Solid_1to16_plus3:
 ; Weird unused object. Uses east and west door draw routines.
 ; Checks tag 1 to turn into a switch on load.
 ;===================================================================================================
+; The pointer table entry is |01826A| dw RoomDraw_DoorSwitcherer.
 RoomDraw_DoorSwitcherer:
 |01913F| STY.w $04B0
 
@@ -3128,11 +3180,13 @@ RoomDraw_DoorSwitcherer:
 
 ;===================================================================================================
 
+; The pointer table entries are |018396| dw RoomDraw_Nothing_E and |018398| dw RoomDraw_Nothing_E.
 RoomDraw_Nothing_E:
 |01918F| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |01839A| dw RoomDraw_MovingWallWest.
 RoomDraw_MovingWallWest:
 |019190| JSR RoomDraw_CheckIfWallIsMoved
 |019193| BCS .continue
@@ -3268,6 +3322,7 @@ RoomDraw_ChestPlatformCorner:
 
 ;===================================================================================================
 
+; The pointer table entry is |01839C| dw RoomDraw_MovingWallEast.
 RoomDraw_MovingWallEast:
 |01921C| JSR RoomDraw_CheckIfWallIsMoved
 |01921F| BCS .continue
@@ -3372,6 +3427,7 @@ RoomDraw_MovingWallEast:
 
 ;===================================================================================================
 
+; The pointer table entries are |0183A6| dw RoomDraw_CheckIfWallIsMoved, |0183A8| dw RoomDraw_CheckIfWallIsMoved, |0183AA| dw RoomDraw_CheckIfWallIsMoved, and |0183AC| dw RoomDraw_CheckIfWallIsMoved.
 RoomDraw_CheckIfWallIsMoved:
 |019298| STZ.w $041C
 |01929B| STZ.w $041A
@@ -3456,6 +3512,7 @@ FillMovingWallReplacementBuffer:
 
 ;===================================================================================================
 
+; The pointer table entries are |01826C| dw RoomDraw_RightwardsDecor4x4spaced2_1to16 and |01826E| dw RoomDraw_RightwardsDecor4x4spaced2_1to16.
 RoomDraw_RightwardsDecor4x4spaced2_1to16:
 |0192FB| JSR RoomDraw_GetSize_1to16
 
@@ -3477,6 +3534,7 @@ RoomDraw_RightwardsDecor4x4spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182E6| dw RoomDraw_DownwardsDecor4x4spaced2_1to16 and |0182E8| dw RoomDraw_DownwardsDecor4x4spaced2_1to16.
 RoomDraw_DownwardsDecor4x4spaced2_1to16:
 |01930E| JSR RoomDraw_GetSize_1to16
 
@@ -3498,6 +3556,7 @@ RoomDraw_DownwardsDecor4x4spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |018270| dw RoomDraw_RightwardsStatue2x3spaced2_1to16.
 RoomDraw_RightwardsStatue2x3spaced2_1to16:
 |019323| JSR RoomDraw_GetSize_1to16
 
@@ -3518,6 +3577,7 @@ RoomDraw_RightwardsStatue2x3spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182BC| dw RoomDraw_RightwardsBlock2x2spaced2_1to16 and |018376| dw RoomDraw_RightwardsBlock2x2spaced2_1to16.
 RoomDraw_RightwardsBlock2x2spaced2_1to16:
 |019338| JSR RoomDraw_GetSize_1to16
 
@@ -3536,6 +3596,7 @@ RoomDraw_RightwardsBlock2x2spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |018312| dw RoomDraw_DownwardsBlock2x2spaced2_1to16.
 RoomDraw_DownwardsBlock2x2spaced2_1to16:
 |019347| JSR RoomDraw_GetSize_1to16
 
@@ -3553,6 +3614,7 @@ RoomDraw_DownwardsBlock2x2spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182EA| dw RoomDraw_DownwardsPillar2x4spaced2_1to16 and |01830E| dw RoomDraw_DownwardsPillar2x4spaced2_1to16.
 RoomDraw_DownwardsPillar2x4spaced2_1to16:
 |019357| JSR RoomDraw_GetSize_1to16
 
@@ -3575,6 +3637,7 @@ RoomDraw_DownwardsPillar2x4spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |018272| dw RoomDraw_RightwardsPillar2x4spaced4_1to16 and |01827A| dw RoomDraw_RightwardsPillar2x4spaced4_1to16.
 RoomDraw_RightwardsPillar2x4spaced4_1to16:
 |01936F| JSR RoomDraw_GetSize_1to16
 
@@ -3597,6 +3660,7 @@ RoomDraw_RightwardsPillar2x4spaced4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |018274| dw RoomDraw_RightwardsDecor4x3spaced4_1to16 and |018276| dw RoomDraw_RightwardsDecor4x3spaced4_1to16.
 RoomDraw_RightwardsDecor4x3spaced4_1to16:
 |019387| STX.b $0A
 
@@ -3619,6 +3683,7 @@ RoomDraw_RightwardsDecor4x3spaced4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182EC| dw RoomDraw_DownwardsDecor3x4spaced4_1to16 and |0182EE| dw RoomDraw_DownwardsDecor3x4spaced4_1to16.
 RoomDraw_DownwardsDecor3x4spaced4_1to16:
 |01939F| STX.b $0A
 
@@ -3641,6 +3706,7 @@ RoomDraw_DownwardsDecor3x4spaced4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |018278| dw RoomDraw_RightwardsDoubled2x2spaced2_1to16.
 RoomDraw_RightwardsDoubled2x2spaced2_1to16:
 |0193B7| JSR RoomDraw_GetSize_1to16
 
@@ -3673,6 +3739,7 @@ RoomDraw_RightwardsDoubled2x2spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0183BA| dw RoomDraw_TableRock4x4_1to16.
 RoomDraw_TableRock4x4_1to16:
 |0193DC| INC.b $B2
 
@@ -3752,6 +3819,7 @@ RoomDraw_TableRock4x4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0183BC| dw RoomDraw_Spike2x2In4x4SuperSquare.
 RoomDraw_Spike2x2In4x4SuperSquare:
 |019429| INC.b $B2
 |01942B| INC.b $B4
@@ -3780,6 +3848,7 @@ RoomDraw_Spike2x2In4x4SuperSquare:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182F0| dw RoomDraw_DownwardsDecor2x2spaced12_1to16 and |0182F6| dw RoomDraw_DownwardsDecor2x2spaced12_1to16.
 RoomDraw_DownwardsDecor2x2spaced12_1to16:
 |019446| JSR RoomDraw_GetSize_1to16
 
@@ -3797,6 +3866,7 @@ RoomDraw_DownwardsDecor2x2spaced12_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |01827C| dw RoomDraw_RightwardsDecor2x2spaced12_1to16 and |018296| dw RoomDraw_RightwardsDecor2x2spaced12_1to16.
 RoomDraw_RightwardsDecor2x2spaced12_1to16:
 |019456| JSR RoomDraw_GetSize_1to16
 
@@ -3814,6 +3884,7 @@ RoomDraw_RightwardsDecor2x2spaced12_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |01828E| dw RoomDraw_Waterfall47.
 RoomDraw_Waterfall47:
 |019466| JSR RoomDraw_GetSize_1to16
 
@@ -3847,6 +3918,7 @@ RoomDraw_Waterfall47:
 
 ;===================================================================================================
 
+; The pointer table entry is |018290| dw RoomDraw_Waterfall48.
 RoomDraw_Waterfall48:
 |019488| JSR RoomDraw_GetSize_1to16
 
@@ -3883,6 +3955,7 @@ RoomDraw_Waterfall48:
 
 ;===================================================================================================
 
+; The pointer table entries are |018292| dw RoomDraw_RightwardsFloorTile4x2_1to16 and |018294| dw RoomDraw_RightwardsFloorTile4x2_1to16.
 RoomDraw_RightwardsFloorTile4x2_1to16:
 |0194B4| JSR RoomDraw_GetSize_1to16
 
@@ -3891,6 +3964,7 @@ RoomDraw_RightwardsFloorTile4x2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |018298| dw RoomDraw_RightwardsBar4x3_1to16.
 RoomDraw_RightwardsBar4x3_1to16:
 |0194BD| JSR RoomDraw_GetSize_1to16
 
@@ -3924,6 +3998,7 @@ RoomDraw_RightwardsBar4x3_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |01829A| dw RoomDraw_RightwardsShelf4x4_1to16, |01829C| dw RoomDraw_RightwardsShelf4x4_1to16, and |01829E| dw RoomDraw_RightwardsShelf4x4_1to16.
 RoomDraw_RightwardsShelf4x4_1to16:
 |0194DF| JSR RoomDraw_GetSize_1to16
 
@@ -3951,6 +4026,7 @@ RoomDraw_RightwardsShelf4x4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0183B0| dw RoomDraw_WaterOverlayA8x8_1to16.
 RoomDraw_WaterOverlayA8x8_1to16:
 |019501| LDA.b $B2
 |019503| ASL A
@@ -4127,6 +4203,7 @@ RoomDraw_WaterOverlayA8x8_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0183B4| dw RoomDraw_WaterOverlayB8x8_1to16.
 RoomDraw_WaterOverlayB8x8_1to16:
 |0195EF| LDA.b $B2
 |0195F1| ASL A
@@ -4306,6 +4383,7 @@ RoomDraw_WaterOverlayB8x8_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0182A0| dw RoomDraw_RightwardsLine1x1_1to16plus1.
 RoomDraw_RightwardsLine1x1_1to16plus1:
 |0196DC| JSR RoomDraw_GetSize_1to16
 
@@ -4315,6 +4393,7 @@ RoomDraw_RightwardsLine1x1_1to16plus1:
 
 ;===================================================================================================
 
+; The pointer table entry is |0182F8| dw RoomDraw_DownwardsLine1x1_1to16plus1.
 RoomDraw_DownwardsLine1x1_1to16plus1:
 |0196E4| JSR RoomDraw_GetSize_1to16
 
@@ -4336,6 +4415,7 @@ RoomDraw_DownwardsLine1x1_1to16plus1:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182AA| dw RoomDraw_RightwardsDecor4x2spaced8_1to16 and |0182AC| dw RoomDraw_RightwardsDecor4x2spaced8_1to16.
 RoomDraw_RightwardsDecor4x2spaced8_1to16:
 |0196F9| JSR RoomDraw_GetSize_1to16
 
@@ -4344,6 +4424,7 @@ RoomDraw_RightwardsDecor4x2spaced8_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182FE| dw RoomDraw_DownwardsDecor2x4spaced8_1to16 and |018300| dw RoomDraw_DownwardsDecor2x4spaced8_1to16.
 RoomDraw_DownwardsDecor2x4spaced8_1to16:
 |019702| STX.b $0A
 
@@ -4367,11 +4448,13 @@ RoomDraw_DownwardsDecor2x4spaced8_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182AE| dw RoomDraw_Nothing_C, |0182B0| dw RoomDraw_Nothing_C, |0182B2| dw RoomDraw_Nothing_C, and |0182B4| dw RoomDraw_Nothing_C.
 RoomDraw_Nothing_C:
 |01971A| RTS
 
 ;===================================================================================================
 
+; The pointer table entries are |018302| dw RoomDraw_DownwardsDecor3x4spaced2_1to16, |018304| dw RoomDraw_DownwardsDecor3x4spaced2_1to16, |018306| dw RoomDraw_DownwardsDecor3x4spaced2_1to16, and |018308| dw RoomDraw_DownwardsDecor3x4spaced2_1to16.
 RoomDraw_DownwardsDecor3x4spaced2_1to16:
 |01971B| STX.b $0A
 
@@ -4395,6 +4478,7 @@ RoomDraw_DownwardsDecor3x4spaced2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0183B8| dw RoomDraw_OpenChestPlatform.
 RoomDraw_OpenChestPlatform:
 |019733| LDA.b $BF
 |019735| CMP.w #$4000
@@ -4501,6 +4585,7 @@ RoomDraw_OpenChestPlatform:
 
 ;===================================================================================================
 
+; The pointer table entry is |01831E| dw RoomDraw_DownwardsBar2x5_1to16.
 RoomDraw_DownwardsBar2x5_1to16:
 |0197B5| LDA.w #$0002
 |0197B8| JSR RoomDraw_GetSize_1to16_timesA
@@ -4532,6 +4617,7 @@ RoomDraw_DownwardsBar2x5_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |01836A| dw RoomDraw_Weird2x4_1_to_16.
 RoomDraw_Weird2x4_1_to_16:
 |0197DC| JSR RoomDraw_GetSize_1to16
 
@@ -4547,6 +4633,7 @@ RoomDraw_Weird2x4_1_to_16:
 
 ;===================================================================================================
 
+; The pointer table entries are |018470| dw RoomDraw_4x4, |018472| dw RoomDraw_4x4, |018474| dw RoomDraw_4x4, |018476| dw RoomDraw_4x4, |018478| dw RoomDraw_4x4, |01847A| dw RoomDraw_4x4, |01847C| dw RoomDraw_4x4, |01847E| dw RoomDraw_4x4, |0184A8| dw RoomDraw_4x4, |0184B8| dw RoomDraw_4x4, |0184BA| dw RoomDraw_4x4, |0184C2| dw RoomDraw_4x4, |018680| dw RoomDraw_4x4, |0186BC| dw RoomDraw_4x4, |0186C6| dw RoomDraw_4x4, and |0186E4| dw RoomDraw_4x4.
 RoomDraw_4x4:
 |0197ED| LDA.w #$0004
 
@@ -4583,6 +4670,7 @@ RoomDraw_Nx4:
 
 ;===================================================================================================
 
+; The pointer table entries are |018480| dw RoomDraw_4x4Corner_BothBG, |018482| dw RoomDraw_4x4Corner_BothBG, |018484| dw RoomDraw_4x4Corner_BothBG, |018486| dw RoomDraw_4x4Corner_BothBG, |018488| dw RoomDraw_4x4Corner_BothBG, |01848A| dw RoomDraw_4x4Corner_BothBG, |01848C| dw RoomDraw_4x4Corner_BothBG, and |01848E| dw RoomDraw_4x4Corner_BothBG.
 RoomDraw_4x4Corner_BothBG:
 |019813| TXA
 |019814| TYX
@@ -4627,6 +4715,7 @@ RoomDraw_4x4Corner_BothBG:
 
 ;===================================================================================================
 
+; The pointer table entries are |018490| dw RoomDraw_WeirdCornerBottom_BothBG, |018492| dw RoomDraw_WeirdCornerBottom_BothBG, |018494| dw RoomDraw_WeirdCornerBottom_BothBG, and |018496| dw RoomDraw_WeirdCornerBottom_BothBG.
 RoomDraw_WeirdCornerBottom_BothBG:
 |019854| TXA
 |019855| TYX
@@ -4637,6 +4726,7 @@ RoomDraw_WeirdCornerBottom_BothBG:
 
 ;===================================================================================================
 
+; The pointer table entries are |018498| dw RoomDraw_WeirdCornerTop_BothBG, |01849A| dw RoomDraw_WeirdCornerTop_BothBG, |01849C| dw RoomDraw_WeirdCornerTop_BothBG, and |01849E| dw RoomDraw_WeirdCornerTop_BothBG.
 RoomDraw_WeirdCornerTop_BothBG:
 |01985C| TXA
 |01985D| TYX
@@ -4673,11 +4763,13 @@ RoomDraw_WeirdCornerTop_BothBG:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184B0| dw RoomDraw_LitTorch.
 RoomDraw_LitTorch:
 |019892| INC.w $045A
 
 ;===================================================================================================
 
+; The pointer table entries are |0184A0| dw RoomDraw_Rightwards2x2, |0184A2| dw RoomDraw_Rightwards2x2, |0184A4| dw RoomDraw_Rightwards2x2, |0184A6| dw RoomDraw_Rightwards2x2, |0184BE| dw RoomDraw_Rightwards2x2, |0184C6| dw RoomDraw_Rightwards2x2, |0184D8| dw RoomDraw_Rightwards2x2, |018610| dw RoomDraw_Rightwards2x2, |018612| dw RoomDraw_Rightwards2x2, |018616| dw RoomDraw_Rightwards2x2, |018634| dw RoomDraw_Rightwards2x2, |018636| dw RoomDraw_Rightwards2x2, |018638| dw RoomDraw_Rightwards2x2, |01863A| dw RoomDraw_Rightwards2x2, |01866C| dw RoomDraw_Rightwards2x2, |01866E| dw RoomDraw_Rightwards2x2, |018670| dw RoomDraw_Rightwards2x2, |018672| dw RoomDraw_Rightwards2x2, |018674| dw RoomDraw_Rightwards2x2, |018676| dw RoomDraw_Rightwards2x2, |018678| dw RoomDraw_Rightwards2x2, |01867A| dw RoomDraw_Rightwards2x2, |01867C| dw RoomDraw_Rightwards2x2, |018682| dw RoomDraw_Rightwards2x2, |018684| dw RoomDraw_Rightwards2x2, |01868E| dw RoomDraw_Rightwards2x2, |018692| dw RoomDraw_Rightwards2x2, |018694| dw RoomDraw_Rightwards2x2, |018696| dw RoomDraw_Rightwards2x2, |01869C| dw RoomDraw_Rightwards2x2, |01869E| dw RoomDraw_Rightwards2x2, |0186A0| dw RoomDraw_Rightwards2x2, |0186A2| dw RoomDraw_Rightwards2x2, |0186AC| dw RoomDraw_Rightwards2x2, |0186AE| dw RoomDraw_Rightwards2x2, |0186B6| dw RoomDraw_Rightwards2x2, |0186B8| dw RoomDraw_Rightwards2x2, |0186BA| dw RoomDraw_Rightwards2x2, |0186DA| dw RoomDraw_Rightwards2x2, |0186E8| dw RoomDraw_Rightwards2x2, |0186EA| dw RoomDraw_Rightwards2x2, and |0186EC| dw RoomDraw_Rightwards2x2.
 RoomDraw_Rightwards2x2:
 |019895| LDA.w RoomDrawObjectData+0,X
 |019898| STA.b [$BF],Y
@@ -4700,6 +4792,7 @@ RoomDraw_Rightwards2x2:
 
 ;===================================================================================================
 
+; The pointer table entry is |018620| dw RoomDraw_BigKeyLock.
 RoomDraw_BigKeyLock:
 |0198AE| LDX.w $0498
 
@@ -4731,6 +4824,7 @@ RoomDraw_BigKeyLock:
 
 ;===================================================================================================
 
+; The pointer table entry is |018622| dw RoomDraw_Chest.
 RoomDraw_Chest:
 ; Don't draw chests during credits
 |0198D0| LDA.b $10
@@ -4893,11 +4987,13 @@ RoomDraw_Chest_opened:
 
 ;===================================================================================================
 
+; The pointer table entry is |018624| dw RoomDraw_OpenChest.
 RoomDraw_OpenChest:
 |0199B8| JMP.w RoomDraw_Rightwards2x2
 
 ;===================================================================================================
 
+; The pointer table entry is |018652| dw RoomDraw_BigChest.
 RoomDraw_BigChest:
 |0199BB| LDX.w $0496
 
@@ -4927,12 +5023,14 @@ RoomDraw_BigChest:
 
 ;===================================================================================================
 
+; The pointer table entries are |0184B6| dw RoomDraw_TableRock4x3, |0184EA| dw RoomDraw_TableRock4x3, |018618| dw RoomDraw_TableRock4x3, |01868C| dw RoomDraw_TableRock4x3, |0186BE| dw RoomDraw_TableRock4x3, |0186C0| dw RoomDraw_TableRock4x3, |0186C8| dw RoomDraw_TableRock4x3, |0186CA| dw RoomDraw_TableRock4x3, and |0186E2| dw RoomDraw_TableRock4x3.
 RoomDraw_TableRock4x3:
 |0199E6| LDA.w #$0004
 |0199E9| JMP.w RoomDraw_1x3N_rightwards
 
 ;===================================================================================================
 
+; The pointer table entries are |0186C2| dw RoomDraw_SolidWallDecor3x4, |0186C4| dw RoomDraw_SolidWallDecor3x4, |0186CC| dw RoomDraw_SolidWallDecor3x4, and |0186CE| dw RoomDraw_SolidWallDecor3x4.
 RoomDraw_SolidWallDecor3x4:
 |0199EC| LDA.w #$0003
 |0199EF| JMP.w RoomDraw_Nx4
@@ -4951,24 +5049,28 @@ RoomDraw_BigChest_opened:
 
 ;===================================================================================================
 
+; The pointer table entry is |018654| dw RoomDraw_OpenBigChest.
 RoomDraw_OpenBigChest:
 |019A00| LDA.w #$0004
 |019A03| JMP.w RoomDraw_1x3N_rightwards
 
 ;===================================================================================================
 
+; The pointer table entries are |018686| dw RoomDraw_BigWallDecor, |0186DC| dw RoomDraw_BigWallDecor, and |0186DE| dw RoomDraw_BigWallDecor.
 RoomDraw_BigWallDecor:
 |019A06| LDA.w #$0008
 |019A09| JMP.w RoomDraw_1x3N_rightwards
 
 ;===================================================================================================
 
+; The pointer table entries are |0184EC| dw RoomDraw_Utility6x3, |01868A| dw RoomDraw_Utility6x3, and |0186AA| dw RoomDraw_Utility6x3.
 RoomDraw_Utility6x3:
 |019A0C| LDA.w #$0006
 |019A0F| JMP.w RoomDraw_1x3N_rightwards
 
 ;===================================================================================================
 
+; The pointer table entry is |0184EE| dw RoomDraw_MagicBatAltar.
 RoomDraw_MagicBatAltar:
 |019A12| TXY
 
@@ -5025,6 +5127,7 @@ RoomDraw_MagicBatAltar:
 
 ;===================================================================================================
 
+; The pointer table entry is |018688| dw RoomDraw_SmithyFurnace.
 RoomDraw_SmithyFurnace:
 |019A66| LDY.w #RoomDrawObjectData.obj1F92
 |019A69| LDA.w #$0006
@@ -5032,6 +5135,7 @@ RoomDraw_SmithyFurnace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184AE| dw RoomDraw_EnabledStarSwitch.
 RoomDraw_EnabledStarSwitch:
 |019A6F| PHX
 
@@ -5059,11 +5163,13 @@ RoomDraw_EnabledStarSwitch:
 
 ;===================================================================================================
 
+; The pointer table entries are |0184AC| dw RoomDraw_Single2x2 and |018690| dw RoomDraw_Single2x2.
 RoomDraw_Single2x2:
 |019A8D| JMP.w RoomDraw_Downwards2x2
 
 ;===================================================================================================
 
+; The pointer table entries are |018664| dw RoomDraw_VerticalTurtleRockPipe and |018666| dw RoomDraw_VerticalTurtleRockPipe.
 RoomDraw_VerticalTurtleRockPipe:
 |019A90| LDA.w #$0004
 |019A93| JSR RoomDraw_1x3N_rightwards
@@ -5078,12 +5184,14 @@ RoomDraw_VerticalTurtleRockPipe:
 
 ;===================================================================================================
 
+; The pointer table entries are |018668| dw RoomDraw_HorizontalTurtleRockPipe, |01866A| dw RoomDraw_HorizontalTurtleRockPipe, and |0186A8| dw RoomDraw_HorizontalTurtleRockPipe.
 RoomDraw_HorizontalTurtleRockPipe:
 |019AA3| LDA.w #$0006
 |019AA6| JMP.w RoomDraw_Nx4
 
 ;===================================================================================================
 
+; The pointer table entry is |018614| dw RoomDraw_RupeeFloor.
 RoomDraw_RupeeFloor:
 |019AA9| LDA.w $0402
 |019AAC| AND.w #$1000
@@ -5130,6 +5238,7 @@ RoomDraw_RupeeFloor:
 
 ;===================================================================================================
 
+; The pointer table entries are |0184B4| dw RoomDraw_Bed4x5 and |0184C0| dw RoomDraw_Bed4x5.
 RoomDraw_Bed4x5:
 |019AEE| LDA.w #$0005
 |019AF1| STA.b $0E
@@ -5171,6 +5280,7 @@ UNREACHABLE_019B18:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184DA| dw RoomDraw_WaterLadderNorth_TagCheck.
 RoomDraw_WaterLadderNorth_TagCheck:
 |019B1E| LDA.b $AF
 |019B20| AND.w #$00FF
@@ -5204,6 +5314,7 @@ RoomDraw_WaterLadderNorth_TagCheck:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184C4| dw RoomDraw_PortraitOfMario.
 RoomDraw_PortraitOfMario:
 |019B48| LDA.w #$0001
 |019B4B| STA.b $B2
@@ -5212,12 +5323,14 @@ RoomDraw_PortraitOfMario:
 
 ;===================================================================================================
 
+; The pointer table entries are |0184C8| dw RoomDraw_DrawRightwards3x6, |01865C| dw RoomDraw_DrawRightwards3x6, and |01865E| dw RoomDraw_DrawRightwards3x6.
 RoomDraw_DrawRightwards3x6:
 |019B50| LDA.w #$0006
 |019B53| JMP.w RoomDraw_1x3N_rightwards
 
 ;===================================================================================================
 
+; The pointer table entry is |0184E8| dw RoomDraw_SanctuaryWall.
 RoomDraw_SanctuaryWall:
 |019B56| TXY
 
@@ -5283,6 +5396,7 @@ RoomDraw_SanctuaryWall:
 
 ;===================================================================================================
 
+; The pointer table entries are |018658| dw RoomDraw_ChestPlatformVerticalWall, |01865A| dw RoomDraw_ChestPlatformVerticalWall, |018660| dw RoomDraw_ChestPlatformVerticalWall, and |018662| dw RoomDraw_ChestPlatformVerticalWall.
 RoomDraw_ChestPlatformVerticalWall:
 |019BD9| LDA.w RoomDrawObjectData+0,X
 |019BDC| STA.b [$BF],Y
@@ -5306,6 +5420,7 @@ RoomDraw_ChestPlatformVerticalWall:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184DE| dw RoomDraw_DamFloodGate.
 RoomDraw_DamFloodGate:
 |019BF8| LDA.w $0402
 |019BFB| AND.w #$0800
@@ -5359,11 +5474,13 @@ RoomDraw_DamFloodGate:
 
 ;===================================================================================================
 
+; The pointer table entries are |0185F6| dw RoomDraw_SomariaLine_increment_count and |01860C| dw RoomDraw_SomariaLine_increment_count.
 RoomDraw_SomariaLine_increment_count:
 |019C3B| INC.w $03F4
 
 ;===================================================================================================
 
+; The pointer table entries are |0185F8| dw RoomDraw_SomariaLine, |0185FA| dw RoomDraw_SomariaLine, |0185FC| dw RoomDraw_SomariaLine, |0185FE| dw RoomDraw_SomariaLine, |018600| dw RoomDraw_SomariaLine, |018602| dw RoomDraw_SomariaLine, |018604| dw RoomDraw_SomariaLine, |018606| dw RoomDraw_SomariaLine, |018608| dw RoomDraw_SomariaLine, and |01860E| dw RoomDraw_SomariaLine.
 RoomDraw_SomariaLine:
 |019C3E| LDA.w RoomDrawObjectData+0,X
 |019C41| STA.b [$BF],Y
@@ -5372,6 +5489,7 @@ RoomDraw_SomariaLine:
 
 ;===================================================================================================
 
+; The pointer table entries are |01860A| dw RoomDraw_PrisonCell and |01861E| dw RoomDraw_PrisonCell.
 RoomDraw_PrisonCell:
 |019C44| TYX
 
@@ -5448,6 +5566,7 @@ RoomDraw_PrisonCell:
 
 ;===================================================================================================
 
+; The pointer table entries are |0182A2| dw RoomDraw_RightwardsCannonHole4x3_1to16, |0182A4| dw RoomDraw_RightwardsCannonHole4x3_1to16, |0182B6| dw RoomDraw_RightwardsCannonHole4x3_1to16, and |0182B8| dw RoomDraw_RightwardsCannonHole4x3_1to16.
 RoomDraw_RightwardsCannonHole4x3_1to16:
 |019CC6| JSR RoomDraw_GetSize_1to16
 
@@ -5481,6 +5600,7 @@ RoomDraw_RightwardsCannonHole4x3_1to16:
 
 ;===================================================================================================
 
+; The pointer table entries are |01830A| dw RoomDraw_DownwardsCannonHole3x4_1to16 and |01830C| dw RoomDraw_DownwardsCannonHole3x4_1to16.
 RoomDraw_DownwardsCannonHole3x4_1to16:
 |019CEB| JSR RoomDraw_GetSize_1to16
 |019CEE| JSR .draw_segment
@@ -5539,6 +5659,7 @@ RoomDraw_DownwardsCannonHole3x4_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |0185F0| dw RoomDraw_EmptyWaterFace.
 RoomDraw_EmptyWaterFace:
 |019D29| LDA.b $AF
 |019D2B| AND.w #$00FF
@@ -5578,6 +5699,7 @@ RoomDraw_EmptyWaterFace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0185F2| dw RoomDraw_SpittingWaterFace.
 RoomDraw_SpittingWaterFace:
 |019D5D| REP #$20
 
@@ -5588,6 +5710,7 @@ RoomDraw_SpittingWaterFace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0185F4| dw RoomDraw_DrenchingWaterFace.
 RoomDraw_DrenchingWaterFace:
 |019D67| LDA.w #$0007
 
@@ -5596,6 +5719,7 @@ RoomDraw_DrenchingWaterFace:
 ;===================================================================================================
 ; Bowls can hold water!
 ;===================================================================================================
+; The pointer table entry is |0186A4| dw RoomDraw_TableBowl.
 RoomDraw_TableBowl:
 |019D6C| LDA.w #$0002
 
@@ -5634,6 +5758,7 @@ RoomDraw_WaterHoldingObject:
 
 ;===================================================================================================
 
+; The pointer table entry is |01861A| dw RoomDraw_KholdstareShell.
 RoomDraw_KholdstareShell:
 |019D96| LDA.w $0402
 |019D99| ASL A
@@ -5695,6 +5820,7 @@ RoomDraw_SomeBigDecors:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186D4| dw RoomDraw_TrinexxShell.
 RoomDraw_TrinexxShell:
 |019DD9| LDA.w $0402
 |019DDC| ASL A
@@ -5707,6 +5833,7 @@ RoomDraw_TrinexxShell:
 
 ;===================================================================================================
 
+; The pointer table entry is |018644| dw RoomDraw_LampCones.
 RoomDraw_LampCones:
 |019DE5| LDY.w #RoomDrawObjectData.obj16DC
 |019DE8| LDA.w #$0514
@@ -5762,6 +5889,7 @@ RoomDraw_SingleLampCone:
 
 ;===================================================================================================
 
+; The pointer table entry is |01864A| dw RoomDraw_AgahnimsAltar.
 RoomDraw_AgahnimsAltar:
 |019E30| LDA.w #$000E
 |019E33| STA.b $0E
@@ -5823,6 +5951,7 @@ RoomDraw_AgahnimsAltar:
 
 ;===================================================================================================
 
+; The pointer table entry is |01864C| dw RoomDraw_AgahnimsWindows.
 RoomDraw_AgahnimsWindows:
 |019EA3| LDA.w #$0006
 |019EA6| STA.b $0E
@@ -6090,6 +6219,7 @@ RoomDraw_AgahnimsWindows:
 
 ;===================================================================================================
 
+; The pointer table entry is |018698| dw RoomDraw_FortuneTellerRoom.
 RoomDraw_FortuneTellerRoom:
 |01A095| LDA.w #$0006
 |01A098| STA.b $0E
@@ -6225,6 +6355,7 @@ RoomDraw_FortuneTellerRoom:
 
 ;===================================================================================================
 
+; The pointer table entries are |01869A| dw RoomDraw_Utility3x5 and |0186A6| dw RoomDraw_Utility3x5.
 RoomDraw_Utility3x5:
 |01A194| LDA.w #$0003
 |01A197| STA.b $0E
@@ -6273,6 +6404,7 @@ RoomDraw_Utility3x5:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186B4| dw RoomDraw_VitreousGooGraphics.
 RoomDraw_VitreousGooGraphics:
 |01A1D1| LDY.w #RoomDrawObjectData.obj20F6
 |01A1D4| LDX.b $08
@@ -6353,6 +6485,7 @@ RoomDraw_VitreousGooGraphics:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186D6| dw RoomDraw_BG2MaskFull.
 RoomDraw_BG2MaskFull:
 |01A255| STZ.b $0C
 
@@ -6361,6 +6494,7 @@ RoomDraw_BG2MaskFull:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184D0| dw RoomDraw_AutoStairsNorthMultiLayerEG0.
 RoomDraw_AutoStairsNorthMultiLayerEG0:
 |01A25D| PHX
 
@@ -6378,6 +6512,7 @@ RoomDraw_AutoStairsNorthMultiLayerEG0:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184D2| dw RoomDraw_AutoStairsNorthMultiLayer.
 RoomDraw_AutoStairsNorthMultiLayer:
 |01A26D| PHX
 
@@ -6445,6 +6580,7 @@ AutoStairsNorthMergedStart:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184D4| dw RoomDraw_AutoStairsNorthMergedLayer.
 RoomDraw_AutoStairsNorthMergedLayer:
 |01A2C7| PHX
 
@@ -6467,6 +6603,7 @@ RoomDraw_AutoStairsNorthMergedLayer:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184D6| dw RoomDraw_AutoStairsNorthWater.
 RoomDraw_AutoStairsNorthWater:
 ; check for dam gate
 |01A2DF| LDA.b $AF
@@ -6501,6 +6638,7 @@ RoomDraw_AutoStairsNorthWater:
 
 ;===================================================================================================
 
+; The pointer table entry is |018626| dw RoomDraw_AutoStairsSouthMultiLayerEG0.
 RoomDraw_AutoStairsSouthMultiLayerEG0:
 |01A30C| PHX
 
@@ -6518,6 +6656,7 @@ RoomDraw_AutoStairsSouthMultiLayerEG0:
 
 ;===================================================================================================
 
+; The pointer table entry is |018628| dw RoomDraw_AutoStairsSouthMultiLayer.
 RoomDraw_AutoStairsSouthMultiLayer:
 |01A31C| PHX
 
@@ -6580,6 +6719,7 @@ BecomeNormalSouthStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |01862A| dw RoomDraw_AutoStairsSouthMergedLayers.
 RoomDraw_AutoStairsSouthMergedLayers:
 |01A36E| PHX
 
@@ -6599,6 +6739,7 @@ RoomDraw_AutoStairsSouthMergedLayers:
 
 ;===================================================================================================
 
+; The pointer table entry is |018656| dw RoomDraw_AutoStairsSouthWater.
 RoomDraw_AutoStairsSouthWater:
 |01A380| PHX
 
@@ -6637,6 +6778,7 @@ RoomDraw_AutoStairsSouthWater:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184DC| dw RoomDraw_WaterLadderNorth.
 RoomDraw_WaterLadderNorth:
 |01A3AE| LDX.w $0446
 
@@ -6690,6 +6832,7 @@ RoomDraw_WaterLadderNorth:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184CA| dw RoomDraw_InterRoomFatStairsUp.
 RoomDraw_InterRoomFatStairsUp:
 |01A41B| LDX.w $0438
 
@@ -6731,6 +6874,7 @@ RoomDraw_InterRoomFatStairsUp:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184CC| dw RoomDraw_InterRoomFatStairsDownA.
 RoomDraw_InterRoomFatStairsDownA:
 |01A458| LDX.w $043A
 
@@ -6765,6 +6909,7 @@ RoomDraw_InterRoomFatStairsDownA:
 ;===================================================================================================
 ; [USELESS] Literally identical to the above and only used in POD
 ;===================================================================================================
+; The pointer table entry is |0184CE| dw RoomDraw_InterRoomFatStairsDownB.
 RoomDraw_InterRoomFatStairsDownB:
 |01A486| LDX.w $043A
 
@@ -6798,6 +6943,7 @@ RoomDraw_InterRoomFatStairsDownB:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184E0| dw RoomDraw_SpiralStairsGoingUpUpper.
 RoomDraw_SpiralStairsGoingUpUpper:
 |01A4B4| LDX.w $047E
 
@@ -6841,6 +6987,7 @@ RoomDraw_SpiralStairsGoingUpUpper:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184E4| dw RoomDraw_SpiralStairsGoingUpLower.
 RoomDraw_SpiralStairsGoingUpLower:
 |01A4F5| LDX.w $0482
 
@@ -6883,6 +7030,7 @@ RoomDraw_SpiralStairsGoingUpLower:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184E2| dw RoomDraw_SpiralStairsGoingDownUpper.
 RoomDraw_SpiralStairsGoingDownUpper:
 |01A533| LDX.w $0480
 
@@ -6937,6 +7085,7 @@ RoomDraw_SpiralStairsUpper:
 
 ;===================================================================================================
 
+; The pointer table entry is |0184E6| dw RoomDraw_SpiralStairsGoingDownLower.
 RoomDraw_SpiralStairsGoingDownLower:
 |01A584| LDX.w $0484
 
@@ -6990,6 +7139,7 @@ RoomDraw_SpiralStairsGoingDownLower:
 
 ;===================================================================================================
 
+; The pointer table entry is |01862C| dw RoomDraw_StraightInterroomStairsGoingUpNorthUpper.
 RoomDraw_StraightInterroomStairsGoingUpNorthUpper:
 |01A5D2| PHX
 
@@ -7017,6 +7167,7 @@ RoomDraw_StraightInterroomStairsGoingUpNorthUpper:
 
 ;===================================================================================================
 
+; The pointer table entry is |01862E| dw RoomDraw_StraightInterroomStairsGoingDownNorthUpper.
 RoomDraw_StraightInterroomStairsGoingDownNorthUpper:
 |01A5F4| PHX
 
@@ -7035,6 +7186,7 @@ RoomDraw_StraightInterroomStairsGoingDownNorthUpper:
 
 ;===================================================================================================
 
+; The pointer table entry is |018630| dw RoomDraw_StraightInterroomStairsGoingUpSouthUpper.
 RoomDraw_StraightInterroomStairsGoingUpSouthUpper:
 |01A607| PHX
 
@@ -7059,6 +7211,7 @@ RoomDraw_StraightInterroomStairsGoingUpSouthUpper:
 
 ;===================================================================================================
 
+; The pointer table entry is |018632| dw RoomDraw_StraightInterroomStairsGoingDownSouthUpper.
 RoomDraw_StraightInterroomStairsGoingDownSouthUpper:
 |01A626| PHX
 
@@ -7110,6 +7263,7 @@ RoomDraw_StraightInterroomStairsUpper:
 
 ;===================================================================================================
 
+; The pointer table entry is |01863C| dw RoomDraw_StraightInterroomStairsGoingUpNorthLower.
 RoomDraw_StraightInterroomStairsGoingUpNorthLower:
 |01A664| PHX
 
@@ -7147,6 +7301,7 @@ RoomDraw_StraightInterroomStairsGoingUpNorthLower:
 
 ;===================================================================================================
 
+; The pointer table entry is |01863E| dw RoomDraw_StraightInterroomStairsGoingDownNorthLower.
 RoomDraw_StraightInterroomStairsGoingDownNorthLower:
 |01A695| PHX
 
@@ -7237,6 +7392,7 @@ StraightInterroomStairsLower_finish_up:
 
 ;===================================================================================================
 
+; The pointer table entry is |018640| dw RoomDraw_StraightInterroomStairsGoingUpSouthLower.
 RoomDraw_StraightInterroomStairsGoingUpSouthLower:
 |01A71C| PHX
 
@@ -7273,6 +7429,7 @@ RoomDraw_StraightInterroomStairsGoingUpSouthLower:
 
 ;===================================================================================================
 
+; The pointer table entry is |018642| dw RoomDraw_StraightInterroomStairsGoingDownSouthLower.
 RoomDraw_StraightInterroomStairsGoingDownSouthLower:
 |01A74A| PHX
 
@@ -7341,6 +7498,7 @@ StraightInterroomStairsLower_continue:
 
 ;===================================================================================================
 
+; The pointer table entries are |0186B0| dw RoomDraw_ArcheryGameTargetDoor and |0186B2| dw RoomDraw_ArcheryGameTargetDoor.
 RoomDraw_ArcheryGameTargetDoor:
 |01A7A3| LDA.w #$0003
 |01A7A6| JSR RoomDraw_1x3N_rightwards
@@ -7355,6 +7513,7 @@ RoomDraw_ArcheryGameTargetDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186D0| dw RoomDraw_LightBeamOnFloor.
 RoomDraw_LightBeamOnFloor:
 |01A7B6| JSR RoomDraw_4x4
 
@@ -7376,6 +7535,7 @@ RoomDraw_LightBeamOnFloor:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186D2| dw RoomDraw_BigLightBeamOnFloor.
 RoomDraw_BigLightBeamOnFloor:
 |01A7D3| LDA.l $7EF0CA
 |01A7D7| AND.w #$0100
@@ -7383,6 +7543,7 @@ RoomDraw_BigLightBeamOnFloor:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186D8| dw RoomDraw_FloorLight.
 RoomDraw_FloorLight:
 |01A7DC| JSR RoomDraw_4x4
 |01A7DF| JSR RoomDraw_4x4
@@ -7402,6 +7563,7 @@ RoomDraw_FloorLight:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186E0| dw RoomDraw_GanonTriforceFloorDecor.
 RoomDraw_GanonTriforceFloorDecor:
 |01A7F0| JSR RoomDraw_4x4
 
@@ -7425,6 +7587,7 @@ RoomDraw_GanonTriforceFloorDecor:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186E6| dw RoomDraw_VitreousGooDamage.
 RoomDraw_VitreousGooDamage:
 |01A809| LDA.w #$0005
 |01A80C| JSR RoomDraw_A_Many32x32Blocks
@@ -7439,6 +7602,7 @@ RoomDraw_VitreousGooDamage:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186F0| dw RoomDraw_Door_North.
 RoomDraw_Door_North:
 |01A81C| LDY.w DoorTilemapPositions_NorthWall,X
 |01A81F| STY.b $08
@@ -7726,6 +7890,7 @@ RoomDraw_OneSidedShutters_North:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186F2| dw RoomDraw_Door_South.
 RoomDraw_Door_South:
 |01A984| LDY.w DoorTilemapPositions_SouthMiddle,X
 |01A987| STY.b $08
@@ -7992,6 +8157,7 @@ RoomDraw_OneSidedShutters_South:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186F4| dw RoomDraw_Door_West.
 RoomDraw_Door_West:
 |01AAD7| LDY.w DoorTilemapPositions_WestWall,X
 |01AADA| STY.b $08
@@ -8151,6 +8317,7 @@ RoomDraw_NormalRangedDoors_West:
 
 ;===================================================================================================
 
+; The pointer table entry is |0186F6| dw RoomDraw_Door_East.
 RoomDraw_Door_East:
 |01AB99| LDY.w DoorTilemapPositions_EastMiddle,X
 |01AB9C| STY.b $08
@@ -9596,18 +9763,21 @@ RoomDraw_1x3:
 
 ;===================================================================================================
 
+; The pointer table entry is |018646| dw RoomDraw_WeirdGloveRequiredPot.
 RoomDraw_WeirdGloveRequiredPot:
 |01B306| LDA.w #$1010
 |01B309| BRA DrawBigGraySegment
 
 ;===================================================================================================
 
+; The pointer table entry is |018650| dw RoomDraw_WeirdUglyPot.
 RoomDraw_WeirdUglyPot:
 |01B30B| LDA.w #$1212
 |01B30E| BRA DrawBigGraySegment
 
 ;===================================================================================================
 
+; The pointer table entry is |018648| dw RoomDraw_BigGrayRock.
 RoomDraw_BigGrayRock:
 |01B310| STY.b $08
 
@@ -9676,6 +9846,7 @@ DrawBigGraySegment:
 
 ;===================================================================================================
 
+; The pointer table entry is |018378| dw RoomDraw_RightwardsPots2x2_1to16.
 RoomDraw_RightwardsPots2x2_1to16:
 |01B376| JSR RoomDraw_GetSize_1to16
 
@@ -9689,6 +9860,7 @@ RoomDraw_RightwardsPots2x2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |01832A| dw RoomDraw_DownwardsPots2x2_1to16.
 RoomDraw_DownwardsPots2x2_1to16:
 |01B381| JSR RoomDraw_GetSize_1to16
 
@@ -9709,6 +9881,7 @@ RoomDraw_DownwardsPots2x2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |01864E| dw RoomDraw_SinglePot.
 RoomDraw_SinglePot:
 |01B395| PHX
 
@@ -9759,6 +9932,7 @@ RoomDraw_SinglePot:
 
 ;===================================================================================================
 
+; The pointer table entry is |01867E| dw RoomDraw_BombableFloor.
 RoomDraw_BombableFloor:
 |01B3E1| LDA.b $A0
 |01B3E3| CMP.w #$0065 ; ROOM 0065
@@ -9857,6 +10031,7 @@ RoomDraw_BombableFloor:
 
 ;===================================================================================================
 
+; The pointer table entry is |01837A| dw RoomDraw_RightwardsHammerPegs2x2_1to16.
 RoomDraw_RightwardsHammerPegs2x2_1to16:
 |01B474| JSR RoomDraw_GetSize_1to16
 
@@ -9870,6 +10045,7 @@ RoomDraw_RightwardsHammerPegs2x2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |01832C| dw RoomDraw_DownwardsHammerPegs2x2_1to16.
 RoomDraw_DownwardsHammerPegs2x2_1to16:
 |01B47F| JSR RoomDraw_GetSize_1to16
 
@@ -9890,6 +10066,7 @@ RoomDraw_DownwardsHammerPegs2x2_1to16:
 
 ;===================================================================================================
 
+; The pointer table entry is |01861C| dw RoomDraw_HammerPegSingle.
 RoomDraw_HammerPegSingle:
 |01B493| PHX
 
