@@ -2,6 +2,7 @@ org $0A8000
 
 ;===================================================================================================
 
+; The pointer table entry is |1F830C| dl RoomDataTiles_0104.
 RoomDataTiles_0104:
 |0A8000| db $E3, $00 ; Floors and Layout
 |0A8002| db $FF, $AA, $02 ; OBJ 102 - Corner (top, concave) ▜ | { 3A, 28 }
@@ -29,6 +30,7 @@ RoomDataTiles_0104:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86CC| dl RoomDataDoors_0104.
 RoomDataDoors_0104:
 |0A8041| db $81, $00 ; DOORTYPE 00 | South 10
 |0A8043| db $81, $12 ; DOORTYPE 12 | South 10
@@ -36,6 +38,7 @@ RoomDataDoors_0104:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F80FF| dl RoomDataTiles_0055.
 RoomDataTiles_0055:
 |0A8047| db $E5, $10 ; Floors and Layout
 |0A8049| db $FC, $82, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 08, 08 }
@@ -137,6 +140,7 @@ RoomDataTiles_0055:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F84BF| dl RoomDataDoors_0055.
 RoomDataDoors_0055:
 |0A8166| db $90, $02 ; DOORTYPE 02 | North 12
 |0A8168| db $61, $00 ; DOORTYPE 00 | South 0C
@@ -145,6 +149,7 @@ RoomDataDoors_0055:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82A3| dl RoomDataTiles_00E1.
 RoomDataTiles_00E1:
 |0A816E| db $51, $04 ; Floors and Layout
 |0A8170| db $19, $84, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 06, 21 } | Size: 04
@@ -219,6 +224,7 @@ RoomDataTiles_00E1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8663| dl RoomDataDoors_00E1.
 RoomDataDoors_00E1:
 |0A823C| db $A2, $40 ; DOORTYPE 40 | West 14
 |0A823E| db $61, $0E ; DOORTYPE 0E | South 0C
@@ -226,6 +232,7 @@ RoomDataDoors_00E1:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82A9| dl RoomDataTiles_00E3.
 RoomDataTiles_00E3:
 |0A8242| db $51, $00 ; Floors and Layout
 |0A8244| db $09, $C0, $0E ; OBJ 00E - Diagonal wall B ◣ (top) | { 02, 30 } | Size: 04
@@ -309,6 +316,7 @@ RoomDataTiles_00E3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8669| dl RoomDataDoors_00E3.
 RoomDataDoors_00E3:
 |0A832B| db $B2, $4A ; DOORTYPE 4A | West 16
 |0A832D| db $B0, $40 ; DOORTYPE 40 | North 16
@@ -317,6 +325,7 @@ RoomDataDoors_00E3:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82A6| dl RoomDataTiles_00E2.
 RoomDataTiles_00E2:
 |0A8333| db $51, $04 ; Floors and Layout
 |0A8335| db $FC, $61, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 06, 04 }
@@ -424,6 +433,7 @@ RoomDataTiles_00E2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8666| dl RoomDataDoors_00E2.
 RoomDataDoors_00E2:
 |0A8464| db $72, $00 ; DOORTYPE 00 | West 0E
 |0A8466| db $81, $0E ; DOORTYPE 0E | South 10
@@ -431,6 +441,7 @@ RoomDataDoors_00E2:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8000| dl RoomDataTiles_0000.
 RoomDataTiles_0000:
 |0A846A| db $E6, $00 ; Floors and Layout
 |0A846C| db $FE, $00, $80 ; OBJ 100 - Corner (top, concave) ▛ | { 20, 02 }
@@ -462,11 +473,13 @@ RoomDataTiles_0000:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83C0| dl RoomDataDoors_0000.
 RoomDataDoors_0000:
 |0A84B7| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8030| dl RoomDataTiles_0010.
 RoomDataTiles_0010:
 |0A84B9| db $E1, $04 ; Floors and Layout
 |0A84BB| db $FC, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0A, 04 }
@@ -546,6 +559,7 @@ RoomDataTiles_0010:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83F0| dl RoomDataDoors_0010.
 RoomDataDoors_0010:
 |0A8596| db $61, $0A ; DOORTYPE 0A | South 0C
 |0A8598| db $82, $00 ; DOORTYPE 00 | West 10
@@ -553,6 +567,7 @@ RoomDataDoors_0010:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8018| dl RoomDataTiles_0008.
 RoomDataTiles_0008:
 |0A859C| db $51, $00 ; Floors and Layout
 |0A859E| db $08, $B3, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 02, 2C } | Size: 03
@@ -618,6 +633,7 @@ RoomDataTiles_0008:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83D8| dl RoomDataDoors_0008.
 RoomDataDoors_0008:
 |0A864F| db $B2, $48 ; DOORTYPE 48 | West 16
 |0A8651| db $81, $0E ; DOORTYPE 0E | South 10
@@ -627,6 +643,7 @@ RoomDataDoors_0008:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8048| dl RoomDataTiles_0018.
 RoomDataTiles_0018:
 |0A8659| db $E5, $04 ; Floors and Layout
 |0A865B| db $FC, $81, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 08, 04 }
@@ -679,6 +696,7 @@ RoomDataTiles_0018:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8408| dl RoomDataDoors_0018.
 RoomDataDoors_0018:
 |0A86E5| db $30, $02 ; DOORTYPE 02 | North 06
 |0A86E7| db $30, $16 ; DOORTYPE 16 | North 06
@@ -686,6 +704,7 @@ RoomDataDoors_0018:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F808D| dl RoomDataTiles_002F.
 RoomDataTiles_002F:
 |0A86EB| db $51, $14 ; Floors and Layout
 |0A86ED| db $FC, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0A, 04 }
@@ -768,6 +787,7 @@ RoomDataTiles_002F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F844D| dl RoomDataDoors_002F.
 RoomDataDoors_002F:
 |0A87D1| db $60, $2E ; DOORTYPE 2E | North 0C
 |0A87D3| db $81, $0E ; DOORTYPE 0E | South 10
@@ -775,6 +795,7 @@ RoomDataDoors_002F:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8084| dl RoomDataTiles_002C.
 RoomDataTiles_002C:
 |0A87D7| db $E0, $00 ; Floors and Layout
 |0A87D9| db $FC, $25, $01 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 14 }
@@ -863,6 +884,7 @@ RoomDataTiles_002C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8444| dl RoomDataDoors_002C.
 RoomDataDoors_002C:
 |0A88CF| db $60, $2E ; DOORTYPE 2E | North 0C
 |0A88D1| db $80, $2E ; DOORTYPE 2E | North 10
@@ -873,6 +895,7 @@ RoomDataDoors_002C:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F80B4| dl RoomDataTiles_003C.
 RoomDataTiles_003C:
 |0A88DB| db $E0, $1C ; Floors and Layout
 |0A88DD| db $1B, $23, $C2 ; OBJ 0C2 - Layer 2 pit mask (large) ⇲ | { 06, 08 } | Size: 0F
@@ -945,6 +968,7 @@ RoomDataTiles_003C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8474| dl RoomDataDoors_003C.
 RoomDataDoors_003C:
 |0A89A3| db $20, $2E ; DOORTYPE 2E | North 04
 |0A89A5| db $81, $0E ; DOORTYPE 0E | South 10
@@ -952,6 +976,7 @@ RoomDataDoors_003C:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8009| dl RoomDataTiles_0003.
 RoomDataTiles_0003:
 |0A89A9| db $E1, $00 ; Floors and Layout
 |0A89AB| db $3F, $94, $F9 ; OBJ 213 - Telepathy tile | { 0F, 25 }
@@ -970,12 +995,14 @@ RoomDataTiles_0003:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83C9| dl RoomDataDoors_0003.
 RoomDataDoors_0003:
 |0A89CF| db $61, $0E ; DOORTYPE 0E | South 0C
 |0A89D1| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8036| dl RoomDataTiles_0012.
 RoomDataTiles_0012:
 |0A89D3| db $E2, $1C ; Floors and Layout
 |0A89D5| db $FC, $E1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0E, 04 }
@@ -1048,6 +1075,7 @@ RoomDataTiles_0012:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83F6| dl RoomDataDoors_0012.
 RoomDataDoors_0012:
 |0A8A9B| db $40, $02 ; DOORTYPE 02 | North 08
 |0A8A9D| db $40, $16 ; DOORTYPE 16 | North 08
@@ -1057,6 +1085,7 @@ RoomDataDoors_0012:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8006| dl RoomDataTiles_0002.
 RoomDataTiles_0002:
 |0A8AA5| db $77, $10 ; Floors and Layout
 |0A8AA7| db $FC, $C1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0C, 04 }
@@ -1143,6 +1172,7 @@ RoomDataTiles_0002:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83C6| dl RoomDataDoors_0002.
 RoomDataDoors_0002:
 |0A8B97| db $A1, $44 ; DOORTYPE 44 | South 14
 |0A8B99| db $A0, $40 ; DOORTYPE 40 | North 14
@@ -1151,6 +1181,7 @@ RoomDataDoors_0002:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8033| dl RoomDataTiles_0011.
 RoomDataTiles_0011:
 |0A8B9F| db $E1, $04 ; Floors and Layout
 |0A8BA1| db $FE, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 2A, 04 }
@@ -1216,6 +1247,7 @@ RoomDataTiles_0011:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83F3| dl RoomDataDoors_0011.
 RoomDataDoors_0011:
 |0A8C52| db $62, $28 ; DOORTYPE 28 | West 0C
 |0A8C54| db $82, $28 ; DOORTYPE 28 | West 10
@@ -1224,6 +1256,7 @@ RoomDataDoors_0011:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8063| dl RoomDataTiles_0021.
 RoomDataTiles_0021:
 |0A8C5A| db $E1, $10 ; Floors and Layout
 |0A8C5C| db $23, $AC, $C8 ; OBJ 0C8 - Water floor ⇲ | { 08, 2B } | Size: 0C
@@ -1300,6 +1333,7 @@ RoomDataTiles_0021:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8423| dl RoomDataDoors_0021.
 RoomDataDoors_0021:
 |0A8D2E| db $20, $1C ; DOORTYPE 1C | North 04
 |0A8D30| db $70, $00 ; DOORTYPE 00 | North 0E
@@ -1308,6 +1342,7 @@ RoomDataDoors_0021:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8066| dl RoomDataTiles_0022.
 RoomDataTiles_0022:
 |0A8D36| db $E1, $10 ; Floors and Layout
 |0A8D38| db $18, $DB, $02 ; OBJ 002 - Wall (top, south) ↔ | { 06, 36 } | Size: 03
@@ -1365,6 +1400,7 @@ RoomDataTiles_0022:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8426| dl RoomDataDoors_0022.
 RoomDataDoors_0022:
 |0A8DD1| db $71, $1C ; DOORTYPE 1C | South 0E
 |0A8DD3| db $22, $00 ; DOORTYPE 00 | West 04
@@ -1372,6 +1408,7 @@ RoomDataDoors_0022:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8096| dl RoomDataTiles_0032.
 RoomDataTiles_0032:
 |0A8DD7| db $E1, $1C ; Floors and Layout
 |0A8DD9| db $FD, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 1A, 04 }
@@ -1416,12 +1453,14 @@ RoomDataTiles_0032:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8456| dl RoomDataDoors_0032.
 RoomDataDoors_0032:
 |0A8E4B| db $10, $1C ; DOORTYPE 1C | North 02
 |0A8E4D| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F80C6| dl RoomDataTiles_0042.
 RoomDataTiles_0042:
 |0A8E4F| db $E1, $10 ; Floors and Layout
 |0A8E51| db $FE, $31, $02 ; OBJ 102 - Corner (top, concave) ▜ | { 23, 04 }
@@ -1450,11 +1489,13 @@ RoomDataTiles_0042:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8486| dl RoomDataDoors_0042.
 RoomDataDoors_0042:
 |0A8E93| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F80C3| dl RoomDataTiles_0041.
 RoomDataTiles_0041:
 |0A8E95| db $E1, $1C ; Floors and Layout
 |0A8E97| db $FD, $61, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 16, 04 }
@@ -1503,12 +1544,14 @@ RoomDataTiles_0041:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8483| dl RoomDataDoors_0041.
 RoomDataDoors_0041:
 |0A8F15| db $71, $18 ; DOORTYPE 18 | South 0E
 |0A8F17| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F80F3| dl RoomDataTiles_0051.
 RoomDataTiles_0051:
 |0A8F19| db $73, $1C ; Floors and Layout
 |0A8F1B| db $FD, $09, $04 ; OBJ 104 - Corner (top, convex) ▟ | { 10, 24 }
@@ -1605,6 +1648,7 @@ RoomDataTiles_0051:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F84B3| dl RoomDataDoors_0051.
 RoomDataDoors_0051:
 |0A9029| db $10, $00 ; DOORTYPE 00 | North 02
 |0A902B| db $10, $14 ; DOORTYPE 14 | North 02
@@ -1612,6 +1656,7 @@ RoomDataDoors_0051:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F80F0| dl RoomDataTiles_0050.
 RoomDataTiles_0050:
 |0A902F| db $66, $04 ; Floors and Layout
 |0A9031| db $FE, $61, $80 ; OBJ 100 - Corner (top, concave) ▛ | { 26, 06 }
@@ -1675,6 +1720,7 @@ RoomDataTiles_0050:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F84B0| dl RoomDataDoors_0050.
 RoomDataDoors_0050:
 |0A90DC| db $93, $46 ; DOORTYPE 46 | East 12
 |0A90DE| db $B1, $40 ; DOORTYPE 40 | South 16
@@ -1682,6 +1728,7 @@ RoomDataDoors_0050:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8003| dl RoomDataTiles_0001.
 RoomDataTiles_0001:
 |0A90E2| db $66, $10 ; Floors and Layout
 |0A90E4| db $FC, $21, $C0 ; OBJ 100 - Corner (top, concave) ▛ | { 02, 07 }
@@ -1732,6 +1779,7 @@ RoomDataTiles_0001:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F83C3| dl RoomDataDoors_0001.
 RoomDataDoors_0001:
 |0A9168| db $32, $46 ; DOORTYPE 46 | West 06
 |0A916A| db $93, $46 ; DOORTYPE 46 | East 12
@@ -1739,6 +1787,7 @@ RoomDataDoors_0001:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F80F6| dl RoomDataTiles_0052.
 RoomDataTiles_0052:
 |0A916E| db $62, $1C ; Floors and Layout
 |0A9170| db $FC, $26, $01 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 18 }
@@ -1809,6 +1858,7 @@ RoomDataTiles_0052:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F84B6| dl RoomDataDoors_0052.
 RoomDataDoors_0052:
 |0A9230| db $32, $46 ; DOORTYPE 46 | West 06
 |0A9232| db $91, $40 ; DOORTYPE 40 | South 12
@@ -1817,6 +1867,7 @@ RoomDataDoors_0052:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8120| dl RoomDataTiles_0060.
 RoomDataTiles_0060:
 |0A9238| db $62, $04 ; Floors and Layout
 |0A923A| db $FE, $21, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 22, 04 }
@@ -1892,6 +1943,7 @@ RoomDataTiles_0060:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F84E0| dl RoomDataDoors_0060.
 RoomDataDoors_0060:
 |0A9309| db $50, $40 ; DOORTYPE 40 | North 0A
 |0A930B| db $A3, $40 ; DOORTYPE 40 | East 14
@@ -1903,6 +1955,7 @@ RoomDataDoors_0060:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8123| dl RoomDataTiles_0061.
 RoomDataTiles_0061:
 |0A9317| db $62, $1C ; Floors and Layout
 |0A9319| db $23, $98, $DB ; OBJ 0DB - Floor 2 ⇲ | { 08, 26 } | Size: 0C
@@ -2014,6 +2067,7 @@ RoomDataTiles_0061:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F84E3| dl RoomDataDoors_0061.
 RoomDataDoors_0061:
 |0A9454| db $42, $02 ; DOORTYPE 02 | West 08
 |0A9456| db $42, $16 ; DOORTYPE 16 | West 08
@@ -2026,6 +2080,7 @@ RoomDataDoors_0061:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8126| dl RoomDataTiles_0062.
 RoomDataTiles_0062:
 |0A9464| db $62, $1C ; Floors and Layout
 |0A9466| db $FC, $61, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 06, 04 }
@@ -2123,6 +2178,7 @@ RoomDataTiles_0062:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F84E6| dl RoomDataDoors_0062.
 RoomDataDoors_0062:
 |0A9577| db $42, $40 ; DOORTYPE 40 | West 08
 |0A9579| db $42, $16 ; DOORTYPE 16 | West 08
@@ -2134,6 +2190,7 @@ RoomDataDoors_0062:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8258| dl RoomDataTiles_00C8.
 RoomDataTiles_00C8:
 |0A9585| db $E1, $00 ; Floors and Layout
 |0A9587| db $98, $92, $3A ; OBJ 03A - Wall decors (north) ↔ | { 26, 24 } | Size: 02
@@ -2145,12 +2202,14 @@ RoomDataTiles_00C8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8618| dl RoomDataDoors_00C8.
 RoomDataDoors_00C8:
 |0A9596| db $81, $18 ; DOORTYPE 18 | South 10
 |0A9598| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8288| dl RoomDataTiles_00D8.
 RoomDataTiles_00D8:
 |0A959A| db $E1, $0C ; Floors and Layout
 |0A959C| db $FE, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 2A, 04 }
@@ -2184,6 +2243,7 @@ RoomDataTiles_00D8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8648| dl RoomDataDoors_00D8.
 RoomDataDoors_00D8:
 |0A95ED| db $20, $18 ; DOORTYPE 18 | North 04
 |0A95EF| db $80, $36 ; DOORTYPE 36 | North 10
@@ -2192,6 +2252,7 @@ RoomDataDoors_00D8:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F828B| dl RoomDataTiles_00D9.
 RoomDataTiles_00D9:
 |0A95F5| db $E1, $18 ; Floors and Layout
 |0A95F7| db $1C, $90, $51 ; OBJ 051 - Cannon hole (bottom, north) ↔ | { 07, 24 } | Size: 00
@@ -2238,6 +2299,7 @@ RoomDataTiles_00D9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F864B| dl RoomDataDoors_00D9.
 RoomDataDoors_00D9:
 |0A966F| db $22, $18 ; DOORTYPE 18 | West 04
 |0A9671| db $82, $18 ; DOORTYPE 18 | West 10
@@ -2246,6 +2308,7 @@ RoomDataDoors_00D9:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F828E| dl RoomDataTiles_00DA.
 RoomDataTiles_00DA:
 |0A9677| db $E1, $18 ; Floors and Layout
 |0A9679| db $FC, $E9, $39 ; OBJ 139 - Interroom spiral stairs down (top) | { 0E, 24 }
@@ -2264,12 +2327,14 @@ RoomDataTiles_00DA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F864E| dl RoomDataDoors_00DA.
 RoomDataDoors_00DA:
 |0A969D| db $22, $18 ; DOORTYPE 18 | West 04
 |0A969F| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F81CB| dl RoomDataTiles_0099.
 RoomDataTiles_0099:
 |0A96A1| db $E1, $14 ; Floors and Layout
 |0A96A3| db $FC, $E9, $38 ; OBJ 138 - Interroom spiral stairs up (top) | { 0E, 24 }
@@ -2321,6 +2386,7 @@ RoomDataTiles_0099:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F858B| dl RoomDataDoors_0099.
 RoomDataDoors_0099:
 |0A972A| db $60, $20 ; DOORTYPE 20 | North 0C
 |0A972C| db $71, $1C ; DOORTYPE 1C | South 0E
@@ -2329,6 +2395,7 @@ RoomDataDoors_0099:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F81F8| dl RoomDataTiles_00A8.
 RoomDataTiles_00A8:
 |0A9732| db $51, $08 ; Floors and Layout
 |0A9734| db $FC, $61, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 06, 04 }
@@ -2448,6 +2515,7 @@ RoomDataTiles_00A8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F85B8| dl RoomDataDoors_00A8.
 RoomDataDoors_00A8:
 |0A9887| db $82, $38 ; DOORTYPE 38 | West 10
 |0A9889| db $60, $36 ; DOORTYPE 36 | North 0C
@@ -2459,6 +2527,7 @@ RoomDataDoors_00A8:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F81FB| dl RoomDataTiles_00A9.
 RoomDataTiles_00A9:
 |0A9895| db $61, $1C ; Floors and Layout
 |0A9897| db $09, $34, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 02, 0D } | Size: 04
@@ -2567,6 +2636,7 @@ RoomDataTiles_00A9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F85BB| dl RoomDataDoors_00A9.
 RoomDataDoors_00A9:
 |0A99C9| db $12, $18 ; DOORTYPE 18 | West 02
 |0A99CB| db $73, $18 ; DOORTYPE 18 | East 0E
@@ -2578,6 +2648,7 @@ RoomDataDoors_00A9:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F81FE| dl RoomDataTiles_00AA.
 RoomDataTiles_00AA:
 |0A99D7| db $51, $0C ; Floors and Layout
 |0A99D9| db $FC, $2C, $C1 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 33 }
@@ -2696,6 +2767,7 @@ RoomDataTiles_00AA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F85BE| dl RoomDataDoors_00AA.
 RoomDataDoors_00AA:
 |0A9B29| db $80, $38 ; DOORTYPE 38 | North 10
 |0A9B2B| db $32, $40 ; DOORTYPE 40 | West 06
@@ -2707,6 +2779,7 @@ RoomDataDoors_00AA:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8228| dl RoomDataTiles_00B8.
 RoomDataTiles_00B8:
 |0A9B37| db $E1, $04 ; Floors and Layout
 |0A9B39| db $FE, $41, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 24, 04 }
@@ -2733,6 +2806,7 @@ RoomDataTiles_00B8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F85E8| dl RoomDataDoors_00B8.
 RoomDataDoors_00B8:
 |0A9B75| db $20, $1E ; DOORTYPE 1E | North 04
 |0A9B77| db $63, $00 ; DOORTYPE 00 | East 0C
@@ -2740,6 +2814,7 @@ RoomDataDoors_00B8:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F822B| dl RoomDataTiles_00B9.
 RoomDataTiles_00B9:
 |0A9B7B| db $51, $1C ; Floors and Layout
 |0A9B7D| db $FD, $51, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 15, 04 }
@@ -2878,6 +2953,7 @@ RoomDataTiles_00B9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F85EB| dl RoomDataDoors_00B9.
 RoomDataDoors_00B9:
 |0A9D09| db $63, $1C ; DOORTYPE 1C | East 0C
 |0A9D0B| db $10, $00 ; DOORTYPE 00 | North 02
@@ -2887,6 +2963,7 @@ RoomDataDoors_00B9:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F822E| dl RoomDataTiles_00BA.
 RoomDataTiles_00BA:
 |0A9D13| db $E1, $00 ; Floors and Layout
 |0A9D15| db $FC, $82, $87 ; OBJ 107 - Corner (top, convex) ▛ | { 08, 0A }
@@ -2915,6 +2992,7 @@ RoomDataTiles_00BA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F85EE| dl RoomDataDoors_00BA.
 RoomDataDoors_00BA:
 |0A9D57| db $02, $1C ; DOORTYPE 1C | West 00
 |0A9D59| db $00, $18 ; DOORTYPE 18 | North 00
@@ -2923,6 +3001,7 @@ RoomDataDoors_00BA:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F825B| dl RoomDataTiles_00C9.
 RoomDataTiles_00C9:
 |0A9D5F| db $E1, $10 ; Floors and Layout
 |0A9D61| db $FC, $A9, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0A, 24 }
@@ -3012,6 +3091,7 @@ RoomDataTiles_00C9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F861B| dl RoomDataDoors_00C9.
 RoomDataDoors_00C9:
 |0A9E5A| db $70, $18 ; DOORTYPE 18 | North 0E
 |0A9E5C| db $10, $18 ; DOORTYPE 18 | North 02
@@ -3022,6 +3102,7 @@ RoomDataDoors_00C9:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F819B| dl RoomDataTiles_0089.
 RoomDataTiles_0089:
 |0A9E66| db $E4, $1C ; Floors and Layout
 |0A9E68| db $57, $37, $22 ; OBJ 022 - Rail ↔ | { 15, 0D } | Size: 0F
@@ -3061,11 +3142,13 @@ RoomDataTiles_0089:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F855B| dl RoomDataDoors_0089.
 RoomDataDoors_0089:
 |0A9ECB| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8156| dl RoomDataTiles_0072.
 RoomDataTiles_0072:
 |0A9ECD| db $51, $10 ; Floors and Layout
 |0A9ECF| db $FD, $61, $C0 ; OBJ 100 - Corner (top, concave) ▛ | { 16, 07 }
@@ -3161,12 +3244,14 @@ RoomDataTiles_0072:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8516| dl RoomDataDoors_0072.
 RoomDataDoors_0072:
 |0A9FDA| db $70, $1C ; DOORTYPE 1C | North 0E
 |0A9FDC| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8186| dl RoomDataTiles_0082.
 RoomDataTiles_0082:
 |0A9FDE| db $51, $1C ; Floors and Layout
 |0A9FE0| db $18, $01, $C4 ; OBJ 0C4 - Floor 1 ⇲ | { 06, 00 } | Size: 01
@@ -3279,11 +3364,13 @@ RoomDataTiles_0082:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8546| dl RoomDataDoors_0082.
 RoomDataDoors_0082:
 |0AA11E| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8183| dl RoomDataTiles_0081.
 RoomDataTiles_0081:
 |0AA120| db $51, $1C ; Floors and Layout
 |0AA122| db $FC, $61, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 06, 04 }
@@ -3389,12 +3476,14 @@ RoomDataTiles_0081:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8543| dl RoomDataDoors_0081.
 RoomDataDoors_0081:
 |0AA24B| db $30, $40 ; DOORTYPE 40 | North 06
 |0AA24D| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8153| dl RoomDataTiles_0071.
 RoomDataTiles_0071:
 |0AA24F| db $51, $00 ; Floors and Layout
 |0AA251| db $FC, $C1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0C, 04 }
@@ -3481,6 +3570,7 @@ RoomDataTiles_0071:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8513| dl RoomDataDoors_0071.
 RoomDataDoors_0071:
 |0AA341| db $60, $1C ; DOORTYPE 1C | North 0C
 |0AA343| db $91, $44 ; DOORTYPE 44 | South 12
@@ -3489,6 +3579,7 @@ RoomDataDoors_0071:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8150| dl RoomDataTiles_0070.
 RoomDataTiles_0070:
 |0AA349| db $E1, $00 ; Floors and Layout
 |0AA34B| db $FD, $31, $38 ; OBJ 138 - Interroom spiral stairs up (top) | { 13, 04 }
@@ -3511,11 +3602,13 @@ RoomDataTiles_0070:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8510| dl RoomDataDoors_0070.
 RoomDataDoors_0070:
 |0AA37B| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8180| dl RoomDataTiles_0080.
 RoomDataTiles_0080:
 |0AA37D| db $E1, $10 ; Floors and Layout
 |0AA37F| db $FC, $51, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 05, 04 }
@@ -3573,11 +3666,13 @@ RoomDataTiles_0080:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8540| dl RoomDataDoors_0080.
 RoomDataDoors_0080:
 |0AA418| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82D0| dl RoomDataTiles_00F0.
 RoomDataTiles_00F0:
 |0AA41A| db $E5, $1C ; Floors and Layout
 |0AA41C| db $08, $2E, $09 ; OBJ 009 - Diagonal wall A ◤ (top) | { 02, 0B } | Size: 02
@@ -3706,6 +3801,7 @@ RoomDataTiles_00F0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8690| dl RoomDataDoors_00F0.
 RoomDataDoors_00F0:
 |0AA58A| db $61, $0E ; DOORTYPE 0E | South 0C
 |0AA58C| db $A3, $02 ; DOORTYPE 02 | East 14
@@ -3713,6 +3809,7 @@ RoomDataDoors_00F0:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82D3| dl RoomDataTiles_00F1.
 RoomDataTiles_00F1:
 |0AA590| db $E5, $1C ; Floors and Layout
 |0AA592| db $FC, $26, $40 ; OBJ 100 - Corner (top, concave) ▛ | { 02, 19 }
@@ -3842,6 +3939,7 @@ RoomDataTiles_00F1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8693| dl RoomDataDoors_00F1.
 RoomDataDoors_00F1:
 |0AA703| db $B1, $10 ; DOORTYPE 10 | South 16
 |0AA705| db $42, $02 ; DOORTYPE 02 | West 08
@@ -3849,6 +3947,7 @@ RoomDataDoors_00F1:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82D6| dl RoomDataTiles_00F2.
 RoomDataTiles_00F2:
 |0AA709| db $E3, $00 ; Floors and Layout
 |0AA70B| db $A0, $91, $3E ; OBJ 03E - Supports (north) ↔ | { 28, 24 } | Size: 01
@@ -3876,6 +3975,7 @@ RoomDataTiles_00F2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8696| dl RoomDataDoors_00F2.
 RoomDataDoors_00F2:
 |0AA74A| db $83, $00 ; DOORTYPE 00 | East 10
 |0AA74C| db $81, $00 ; DOORTYPE 00 | South 10
@@ -3884,6 +3984,7 @@ RoomDataDoors_00F2:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82D9| dl RoomDataTiles_00F3.
 RoomDataTiles_00F3:
 |0AA752| db $E3, $00 ; Floors and Layout
 |0AA754| db $20, $91, $3E ; OBJ 03E - Supports (north) ↔ | { 08, 24 } | Size: 01
@@ -3913,6 +4014,7 @@ RoomDataTiles_00F3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8699| dl RoomDataDoors_00F3.
 RoomDataDoors_00F3:
 |0AA799| db $22, $00 ; DOORTYPE 00 | West 04
 |0AA79B| db $61, $00 ; DOORTYPE 00 | South 0C
@@ -3921,6 +4023,7 @@ RoomDataDoors_00F3:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82DC| dl RoomDataTiles_00F4.
 RoomDataTiles_00F4:
 |0AA7A1| db $E3, $00 ; Floors and Layout
 |0AA7A3| db $A0, $91, $3E ; OBJ 03E - Supports (north) ↔ | { 28, 24 } | Size: 01
@@ -3943,6 +4046,7 @@ RoomDataTiles_00F4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F869C| dl RoomDataDoors_00F4.
 RoomDataDoors_00F4:
 |0AA7D3| db $83, $28 ; DOORTYPE 28 | East 10
 |0AA7D5| db $81, $00 ; DOORTYPE 00 | South 10
@@ -3951,6 +4055,7 @@ RoomDataDoors_00F4:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82DF| dl RoomDataTiles_00F5.
 RoomDataTiles_00F5:
 |0AA7DB| db $E3, $00 ; Floors and Layout
 |0AA7DD| db $20, $91, $3E ; OBJ 03E - Supports (north) ↔ | { 08, 24 } | Size: 01
@@ -3975,6 +4080,7 @@ RoomDataTiles_00F5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F869F| dl RoomDataDoors_00F5.
 RoomDataDoors_00F5:
 |0AA813| db $22, $28 ; DOORTYPE 28 | West 04
 |0AA815| db $61, $00 ; DOORTYPE 00 | South 0C
@@ -3983,6 +4089,7 @@ RoomDataDoors_00F5:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82E8| dl RoomDataTiles_00F8.
 RoomDataTiles_00F8:
 |0AA81B| db $E1, $1C ; Floors and Layout
 |0AA81D| db $FC, $22, $81 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 0A }
@@ -4064,12 +4171,14 @@ RoomDataTiles_00F8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86A8| dl RoomDataDoors_00F8.
 RoomDataDoors_00F8:
 |0AA8FE| db $71, $0E ; DOORTYPE 0E | South 0E
 |0AA900| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82B8| dl RoomDataTiles_00E8.
 RoomDataTiles_00E8:
 |0AA902| db $81, $1C ; Floors and Layout
 |0AA904| db $FC, $22, $81 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 0A }
@@ -4145,12 +4254,14 @@ RoomDataTiles_00E8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8678| dl RoomDataDoors_00E8.
 RoomDataDoors_00E8:
 |0AA9D3| db $81, $0E ; DOORTYPE 0E | South 10
 |0AA9D5| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82F7| dl RoomDataTiles_00FD.
 RoomDataTiles_00FD:
 |0AA9D7| db $E1, $1C ; Floors and Layout
 |0AA9D9| db $FC, $81, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 08, 04 }
@@ -4229,12 +4340,14 @@ RoomDataTiles_00FD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86B7| dl RoomDataDoors_00FD.
 RoomDataDoors_00FD:
 |0AAAB1| db $A1, $10 ; DOORTYPE 10 | South 14
 |0AAAB3| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82C7| dl RoomDataTiles_00ED.
 RoomDataTiles_00ED:
 |0AAAB5| db $81, $1C ; Floors and Layout
 |0AAAB7| db $FC, $91, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 09, 04 }
@@ -4344,12 +4457,14 @@ RoomDataTiles_00ED:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8687| dl RoomDataDoors_00ED.
 RoomDataDoors_00ED:
 |0AABEC| db $81, $0E ; DOORTYPE 0E | South 10
 |0AABEE| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82FD| dl RoomDataTiles_00FF.
 RoomDataTiles_00FF:
 |0AABF0| db $E1, $14 ; Floors and Layout
 |0AABF2| db $FC, $25, $01 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 14 }
@@ -4412,6 +4527,7 @@ RoomDataTiles_00FF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86BD| dl RoomDataDoors_00FF.
 RoomDataDoors_00FF:
 |0AAC9A| db $60, $2E ; DOORTYPE 2E | North 0C
 |0AAC9C| db $80, $2E ; DOORTYPE 2E | North 10
@@ -4420,6 +4536,7 @@ RoomDataDoors_00FF:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82CD| dl RoomDataTiles_00EF.
 RoomDataTiles_00EF:
 |0AACA2| db $81, $14 ; Floors and Layout
 |0AACA4| db $88, $4A, $0E ; OBJ 00E - Diagonal wall B ◣ (top) | { 22, 12 } | Size: 02
@@ -4475,6 +4592,7 @@ RoomDataTiles_00EF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F868D| dl RoomDataDoors_00EF.
 RoomDataDoors_00EF:
 |0AAD37| db $80, $38 ; DOORTYPE 38 | North 10
 |0AAD39| db $71, $0E ; DOORTYPE 0E | South 0E
@@ -4482,6 +4600,7 @@ RoomDataDoors_00EF:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F829D| dl RoomDataTiles_00DF.
 RoomDataTiles_00DF:
 |0AAD3D| db $51, $14 ; Floors and Layout
 |0AAD3F| db $FC, $89, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 08, 24 }
@@ -4527,12 +4646,14 @@ RoomDataTiles_00DF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F865D| dl RoomDataDoors_00DF.
 RoomDataDoors_00DF:
 |0AADB4| db $71, $0E ; DOORTYPE 0E | South 0E
 |0AADB6| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82C1| dl RoomDataTiles_00EB.
 RoomDataTiles_00EB:
 |0AADB8| db $81, $04 ; Floors and Layout
 |0AADBA| db $FE, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 2A, 04 }
@@ -4571,12 +4692,14 @@ RoomDataTiles_00EB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8681| dl RoomDataDoors_00EB.
 RoomDataDoors_00EB:
 |0AAE1A| db $81, $0E ; DOORTYPE 0E | South 10
 |0AAE1C| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82F1| dl RoomDataTiles_00FB.
 RoomDataTiles_00FB:
 |0AAE1E| db $E1, $1C ; Floors and Layout
 |0AAE20| db $FE, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 2A, 04 }
@@ -4627,12 +4750,14 @@ RoomDataTiles_00FB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86B1| dl RoomDataDoors_00FB.
 RoomDataDoors_00FB:
 |0AAEA4| db $71, $0E ; DOORTYPE 0E | South 0E
 |0AAEA6| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82CA| dl RoomDataTiles_00EE.
 RoomDataTiles_00EE:
 |0AAEA8| db $81, $1C ; Floors and Layout
 |0AAEAA| db $09, $34, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 02, 0D } | Size: 04
@@ -4707,12 +4832,14 @@ RoomDataTiles_00EE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F868A| dl RoomDataDoors_00EE.
 RoomDataDoors_00EE:
 |0AAF76| db $81, $0E ; DOORTYPE 0E | South 10
 |0AAF78| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82FA| dl RoomDataTiles_00FE.
 RoomDataTiles_00FE:
 |0AAF7A| db $E5, $1C ; Floors and Layout
 |0AAF7C| db $FE, $04, $C0 ; OBJ 100 - Corner (top, concave) ▛ | { 20, 13 }
@@ -4758,12 +4885,14 @@ RoomDataTiles_00FE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86BA| dl RoomDataDoors_00FE.
 RoomDataDoors_00FE:
 |0AAFF1| db $B1, $10 ; DOORTYPE 10 | South 16
 |0AAFF3| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82EB| dl RoomDataTiles_00F9.
 RoomDataTiles_00F9:
 |0AAFF5| db $E1, $1C ; Floors and Layout
 |0AAFF7| db $2B, $D7, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 0A, 35 } | Size: 0F
@@ -4803,12 +4932,14 @@ RoomDataTiles_00F9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86AB| dl RoomDataDoors_00F9.
 RoomDataDoors_00F9:
 |0AB05A| db $61, $0E ; DOORTYPE 0E | South 0C
 |0AB05C| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82EE| dl RoomDataTiles_00FA.
 RoomDataTiles_00FA:
 |0AB05E| db $51, $1C ; Floors and Layout
 |0AB060| db $01, $20, $C4 ; OBJ 0C4 - Floor 1 ⇲ | { 00, 08 } | Size: 04
@@ -4902,12 +5033,14 @@ RoomDataTiles_00FA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F86AE| dl RoomDataDoors_00FA.
 RoomDataDoors_00FA:
 |0AB165| db $91, $04 ; DOORTYPE 04 | South 12
 |0AB167| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82BE| dl RoomDataTiles_00EA.
 RoomDataTiles_00EA:
 |0AB169| db $81, $1C ; Floors and Layout
 |0AB16B| db $FC, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 0A, 04 }
@@ -4960,12 +5093,14 @@ RoomDataTiles_00EA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F867E| dl RoomDataDoors_00EA.
 RoomDataDoors_00EA:
 |0AB1F5| db $61, $0E ; DOORTYPE 0E | South 0C
 |0AB1F7| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82B2| dl RoomDataTiles_00E6.
 RoomDataTiles_00E6:
 |0AB1F9| db $E5, $1C ; Floors and Layout
 |0AB1FB| db $23, $CF, $09 ; OBJ 009 - Diagonal wall A ◤ (top) | { 08, 33 } | Size: 0F
@@ -5053,6 +5188,7 @@ RoomDataTiles_00E6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8672| dl RoomDataDoors_00E6.
 RoomDataDoors_00E6:
 |0AB2EE| db $91, $10 ; DOORTYPE 10 | South 12
 |0AB2F0| db $93, $02 ; DOORTYPE 02 | East 12
@@ -5060,6 +5196,7 @@ RoomDataDoors_00E6:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82B5| dl RoomDataTiles_00E7.
 RoomDataTiles_00E7:
 |0AB2F4| db $E5, $1C ; Floors and Layout
 |0AB2F6| db $FC, $22, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 02, 08 }
@@ -5138,6 +5275,7 @@ RoomDataTiles_00E7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8675| dl RoomDataDoors_00E7.
 RoomDataDoors_00E7:
 |0AB3CE| db $B1, $10 ; DOORTYPE 10 | South 16
 |0AB3D0| db $32, $02 ; DOORTYPE 02 | West 06
@@ -5145,6 +5283,7 @@ RoomDataDoors_00E7:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82AC| dl RoomDataTiles_00E4.
 RoomDataTiles_00E4:
 |0AB3D4| db $51, $04 ; Floors and Layout
 |0AB3D6| db $0A, $7C, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 02, 1F } | Size: 08
@@ -5224,6 +5363,7 @@ RoomDataTiles_00E4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F866C| dl RoomDataDoors_00E4.
 RoomDataDoors_00E4:
 |0AB4B1| db $91, $10 ; DOORTYPE 10 | South 12
 |0AB4B3| db $62, $00 ; DOORTYPE 00 | West 0C
@@ -5232,6 +5372,7 @@ RoomDataDoors_00E4:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F82AF| dl RoomDataTiles_00E5.
 RoomDataTiles_00E5:
 |0AB4B9| db $E1, $1C ; Floors and Layout
 |0AB4BB| db $15, $70, $01 ; OBJ 001 - Wall (top, north) ↔ | { 05, 1C } | Size: 04
@@ -5323,6 +5464,7 @@ RoomDataTiles_00E5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F866F| dl RoomDataDoors_00E5.
 RoomDataDoors_00E5:
 |0AB5BA| db $12, $00 ; DOORTYPE 00 | West 02
 |0AB5BC| db $71, $0E ; DOORTYPE 0E | South 0E
@@ -5330,6 +5472,7 @@ RoomDataDoors_00E5:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F836C| dl RoomDataTiles_0124.
 RoomDataTiles_0124:
 |0AB5C0| db $E1, $00 ; Floors and Layout
 |0AB5C2| db $2B, $A3, $FA ; OBJ 22F - Pot | { 0A, 28 }
@@ -5354,6 +5497,7 @@ RoomDataTiles_0124:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F872C| dl RoomDataDoors_0124.
 RoomDataDoors_0124:
 |0AB5F8| db $61, $0E ; DOORTYPE 0E | South 0C
 |0AB5FA| db $81, $0E ; DOORTYPE 0E | South 10
@@ -5403,6 +5547,7 @@ RoomDataDoors_0127:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8372| dl RoomDataTiles_0126.
 RoomDataTiles_0126:
 |0AB651| db $E1, $00 ; Floors and Layout
 |0AB653| db $FC, $2C, $81 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 32 }
@@ -5449,6 +5594,7 @@ RoomDataTiles_0126:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8732| dl RoomDataDoors_0126.
 RoomDataDoors_0126:
 |0AB6CB| db $61, $0E ; DOORTYPE 0E | South 0C
 |0AB6CD| db $81, $0E ; DOORTYPE 0E | South 10
@@ -5456,6 +5602,7 @@ RoomDataDoors_0126:
 
 ;===================================================================================================
 
+; The pointer table entry is |1F8369| dl RoomDataTiles_0123.
 RoomDataTiles_0123:
 |0AB6D1| db $E1, $00 ; Floors and Layout
 |0AB6D3| db $FC, $25, $01 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 14 }
@@ -5489,6 +5636,7 @@ RoomDataTiles_0123:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1F8729| dl RoomDataDoors_0123.
 RoomDataDoors_0123:
 |0AB724| db $60, $36 ; DOORTYPE 36 | North 0C
 |0AB726| db $61, $0E ; DOORTYPE 0E | South 0C
