@@ -95,6 +95,7 @@ SpawnBeeSparkle:
 ;===================================================================================================
 ; Why even put this in bank 05 then...?
 ;===================================================================================================
+; The pointer table entry is |05B646| dw Sprite_70_HelmasaurKingFireball_bounce.
 Sprite_70_HelmasaurKingFireball_bounce:
 |05807F| JSL Sprite_70_HelmasaurKingFireball
 
@@ -124,6 +125,7 @@ endpool
 Sprite_66_WallCannonVerticalLeft:
 Sprite_67_WallCannonVerticalRight:
 Sprite_68_WallCannonHorizontalTop:
+; The pointer table entries are |05B632| dw Sprite_66_WallCannonVerticalLeft, |05B634| dw Sprite_67_WallCannonVerticalRight, |05B636| dw Sprite_68_WallCannonHorizontalTop, and |05B638| dw Sprite_69_WallCannonHorizontalBottom.
 Sprite_69_WallCannonHorizontalBottom:
 |058090| LDY.w $0DE0,X
 
@@ -384,6 +386,7 @@ SpritePrep_ArcheryGame:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B630| dw Sprite_65_ArcheryGame.
 Sprite_65_ArcheryGame:
 |0581FF| LDA.w $0E30,X
 |058202| STA.l $7EF377
@@ -1071,6 +1074,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05B62C| dw Sprite_63_DebirandoPit.
 Sprite_63_DebirandoPit:
 |058531| JSR GetDirectionTowardsLink_bank05
 
@@ -1457,6 +1461,7 @@ SpriteDraw_DebirandoPit:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B62E| dw Sprite_64_Debirando.
 Sprite_64_Debirando:
 |05874D| JSR SpriteDraw_Debirando
 |058750| JSR CheckIfActive_bank05
@@ -1741,6 +1746,7 @@ SpriteDraw_Debirando:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B62A| dw Sprite_62_MasterSword.
 Sprite_62_MasterSword:
 |0588C5| LDA.w $0E80,X
 |0588C8| JSL JumpTableLocal
@@ -2742,6 +2748,7 @@ RollerSpeed:
 Sprite_5D_Roller_VerticalDownFirst:
 Sprite_5E_Roller_VerticalUpFirst:
 Sprite_5F_Roller_HorizontalRightFirst:
+; The pointer table entries are |05B620| dw Sprite_5D_Roller_VerticalDownFirst, |05B622| dw Sprite_5E_Roller_VerticalUpFirst, |05B624| dw Sprite_5F_Roller_HorizontalRightFirst, and |05B626| dw Sprite_60_Roller_HorizontalLeftFirst.
 Sprite_60_Roller_HorizontalLeftFirst:
 |058DDE| LDA.w $0DE0,X
 |058DE1| AND.b #$02
@@ -2950,6 +2957,7 @@ SpriteDraw_Roller:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B628| dw Sprite_61_Beamos.
 Sprite_61_Beamos:
 |058F54| LDA.w $0DB0,X
 |058F57| BEQ Beamos_Turret
@@ -3732,6 +3740,7 @@ SparkDirection:
 
 ; Shared entry for sparks $5B and $5C. Draws, returns unless active, and on even frames toggles $0F50 bits $06.
 Sprite_5B_Spark_Clockwise:
+; The pointer table entries are |05B61C| dw Sprite_5B_Spark_Clockwise and |05B61E| dw Sprite_5C_Spark_Counterclockwise.
 Sprite_5C_Spark_Counterclockwise:
 |05933F| JSL SpriteDraw_SingleLarge_long
 |059343| JSR CheckIfActive_bank05
@@ -3881,6 +3890,7 @@ Spark_Main:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B618| dw Sprite_59_LostWoodsBird.
 Sprite_59_LostWoodsBird:
 |05940E| LDA.w $0E00,X
 |059411| BNE EXIT_05944B
@@ -3950,6 +3960,7 @@ LostWoodsBird_Ascend:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B61A| dw Sprite_5A_LostWoodsSquirrel.
 Sprite_5A_LostWoodsSquirrel:
 |059468| LDA.w $0E00,X
 |05946B| BNE .exit
@@ -4016,6 +4027,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05B616| dw Sprite_58_Crab.
 Sprite_58_Crab:
 |0594B5| JSR SpriteDraw_Crab
 
@@ -4172,6 +4184,7 @@ SpriteDraw_Crab:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B614| dw Sprite_57_DesertStatue.
 Sprite_57_DesertStatue:
 |05956D| JSR SpriteDraw_DesertStatue
 |059570| JSR CheckIfActive_bank05
@@ -4372,6 +4385,7 @@ BlockFireball:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B610| dw Sprite_55_Zora.
 Sprite_55_Zora:
 |05967B| LDA.w $0E90,X
 |05967E| BNE Fireball
@@ -4884,6 +4898,7 @@ SpriteDraw_Zora:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B60A| dw Sprite_52_KingZora.
 Sprite_52_KingZora:
 |05995B| JSR SpriteDraw_KingZora
 |05995E| JSR CheckIfActive_bank05
@@ -5600,6 +5615,7 @@ SpriteDraw_KingZora:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B612| dw Sprite_56_WalkingZora.
 Sprite_56_WalkingZora:
 |059D4A| LDA.w $0EA0,X
 |059D4D| BEQ .not_recoiling
@@ -6156,6 +6172,7 @@ ArmosKnight_death_anim_step:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B60C| dw Sprite_53_ArmosKnight.
 Sprite_53_ArmosKnight:
 |05A036| LDA.w $0B89,X
 |05A039| ORA.b #$30
@@ -6755,6 +6772,7 @@ UNREACHABLE_05A3A0:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B60E| dw Sprite_54_Lanmolas.
 Sprite_54_Lanmolas:
 |05A3A2| JSL GetScreenCoordinates_long
 |05A3A6| JSR SpriteDraw_Lanmola
@@ -7703,6 +7721,7 @@ RatAnimControl:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B640| dw Sprite_6D_Rat.
 Sprite_6D_Rat:
 |05A8B0| LDY.w $0D90,X
 
@@ -7845,6 +7864,7 @@ RopeAnimControl:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B642| dw Sprite_6E_Rope.
 Sprite_6E_Rope:
 |05A973| LDY.w $0D90,X
 
@@ -8059,6 +8079,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05B644| dw Sprite_6F_Keese.
 Sprite_6F_Keese:
 |05AA8B| LDA.w $0B89,X
 |05AA8E| ORA.b #$30
@@ -8290,6 +8311,7 @@ SpawnPoofGarnish:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B63C| dw Sprite_6B_Cannonball.
 Sprite_6B_Cannonball:
 |05ABE4| LDA.w $0DB0,X
 |05ABE7| BEQ CannonGuard
@@ -8795,6 +8817,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05B63E| dw Sprite_6C_MirrorPortal.
 Sprite_6C_MirrorPortal:
 |05AF75| LDA.l $7EF3CA
 |05AF79| BNE .in_dark_world
@@ -8922,6 +8945,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05B63A| dw Sprite_6A_BallNChain.
 Sprite_6A_BallNChain:
 |05B01B| JSR SpriteDraw_BallNChain
 
@@ -9874,6 +9898,7 @@ SpriteModule_Active_bank05:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B606| dw Sprite_50_Cannonball.
 Sprite_50_Cannonball:
 |05B648| LDA.w $0D80,X
 |05B64B| BNE .big_ball
@@ -10033,6 +10058,7 @@ SpriteDraw_BigCannonball:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B608| dw Sprite_51_ArmosStatue.
 Sprite_51_ArmosStatue:
 |05B703| JSR SpriteDraw_ArmosStatue
 
@@ -10218,6 +10244,7 @@ SpriteDraw_ArmosStatue:
 
 ; Shared entry for Popo $4E and $4F. Draws, returns unless active, handles recoil, and increments $0E80.
 Sprite_4E_Popo:
+; The pointer table entries are |05B602| dw Sprite_4E_Popo and |05B604| dw Sprite_4F_Popo.
 Sprite_4F_Popo:
 |05B80A| JSR SpriteDraw_Popo
 |05B80D| JSR CheckIfActive_bank05
@@ -10353,6 +10380,7 @@ SpriteDraw_Popo:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5FE| dw Sprite_4C_Geldman.
 Sprite_4C_Geldman:
 |05B8B3| LDA.w $0D80,X
 |05B8B6| CMP.b #$02
@@ -10693,6 +10721,7 @@ SpriteDraw_Geldman:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B600| dw Sprite_4D_Toppo.
 Sprite_4D_Toppo:
 |05BA85| LDA.w $0D80,X
 |05BA88| BEQ .hidden
@@ -11099,6 +11128,7 @@ ZoraAndGuardAnimationState:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5FC| dw Sprite_4B_GreenKnifeGuard.
 Sprite_4B_GreenKnifeGuard:
 |05BCA2| LDA.w $0E80,X
 |05BCA5| AND.b #$08
@@ -11371,6 +11401,7 @@ SpriteDraw_GreenKnifeGuard:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5FA| dw Sprite_4A_BombGuard.
 Sprite_4A_BombGuard:
 |05BE0A| LDA.w $0DB0,X
 |05BE0D| BNE SpriteBomb
@@ -11996,6 +12027,7 @@ SpriteDraw_SpriteBombExplosion:
 ; Shared entry for guards $41-$43. Jumps to Probe when $0DB0 is nonzero; otherwise jumps to Guard_Main.
 Sprite_41_BlueGuard:
 Sprite_42_GreenGuard:
+; The pointer table entries are |05B5E8| dw Sprite_41_BlueGuard, |05B5EA| dw Sprite_42_GreenGuard, and |05B5EC| dw Sprite_43_RedGuard.
 Sprite_43_RedGuard:
 |05C155| LDA.w $0DB0,X
 |05C158| BNE Probe
@@ -13549,6 +13581,7 @@ Guard_AnimateWeapon:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5F0| dw Sprite_45_UsainBolt.
 Sprite_45_UsainBolt:
 |05CBE0| JSR Guard_HandleAllAnimation
 |05CBE3| JSR CheckIfActive_bank05
@@ -13643,6 +13676,7 @@ BoltGuard_TriggerChaseTheme:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5EE| dw Sprite_44_BluesainBolt.
 Sprite_44_BluesainBolt:
 |05CC65| JSR SpriteDraw_BluesainBolt
 |05CC68| JSR CheckIfActive_bank05
@@ -13934,6 +13968,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05B5F6| dw Sprite_48_RedJavelinGuard.
 Sprite_48_RedJavelinGuard:
 |05CDE1| LDA.w $0DC0,X
 |05CDE4| PHA
@@ -13957,6 +13992,7 @@ Sprite_48_RedJavelinGuard:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5F2| dw Sprite_46_BlueArcher.
 Sprite_46_BlueArcher:
 |05CDFF| LDA.w $0DC0,X
 |05CE02| PHA
@@ -14619,6 +14655,7 @@ SpriteDraw_RedJavelinGuard:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5F8| dw Sprite_49_RedBushGuard.
 Sprite_49_RedBushGuard:
 |05D1AC| LDA.w $0D80,X
 |05D1AF| BEQ .continue
@@ -14637,6 +14674,7 @@ Sprite_49_RedBushGuard:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B5F4| dw Sprite_47_GreenBushGuard.
 Sprite_47_GreenBushGuard:
 |05D1BF| LDA.w $0D80,X
 |05D1C2| BEQ BushGuard_Main

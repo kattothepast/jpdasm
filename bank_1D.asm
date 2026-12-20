@@ -144,6 +144,7 @@ CheckSpriteTileCollision_bank1D:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC265| dw Sprite_D4_Landmine.
 Sprite_D4_Landmine:
 |1D8099| JSR SpriteDraw_Landmine
 |1D809C| JSR CheckIfActive_bank1D
@@ -255,6 +256,7 @@ SpriteDraw_Landmine:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC263| dw Sprite_D3_Stal.
 Sprite_D3_Stal:
 |1D8129| LDA.w $0FC6
 |1D812C| CMP.b #$03
@@ -437,6 +439,7 @@ SpriteDraw_Stal:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC261| dw Sprite_D2_FloppingFish.
 Sprite_D2_FloppingFish:
 |1D8235| LDA.w $0FC6
 |1D8238| CMP.b #$03
@@ -972,6 +975,7 @@ ChimneySmoke:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC25F| dw Sprite_D1_BunnyBeam.
 Sprite_D1_BunnyBeam:
 |1D858B| LDA.b $1B
 |1D858D| BNE BunnyBeam
@@ -1132,6 +1136,7 @@ BunnyBeam:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC25D| dw Sprite_D0_Lynel.
 Sprite_D0_Lynel:
 |1D866A| JSR SpriteDraw_Lynel
 |1D866D| JSR CheckIfActive_bank1D
@@ -2584,6 +2589,7 @@ Ganon_SpawnSpiralBat:
 
 ; Shared entry for Ganon $D6 and $D7. When $0D80 bit 7 is set, returns unless active, and clears $0DD0 when $0DF0 is zero.
 Sprite_D6_Ganon:
+; The pointer table entries are |1DC269| dw Sprite_D6_Ganon and |1DC26B| dw Sprite_D7_Ganon.
 Sprite_D7_Ganon:
 |1D8EB4| LDA.w $0D80,X
 |1D8EB7| BPL .not_dying
@@ -4704,6 +4710,7 @@ UNREACHABLE_1D9CAD:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC25B| dw Sprite_CF_Swamola.
 Sprite_CF_Swamola:
 |1D9CB0| LDA.w $0D80,X
 |1D9CB3| BEQ .no_draw
@@ -5707,6 +5714,7 @@ Blind_draw:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1DC259| dw Sprite_CE_Blind.
 Sprite_CE_Blind:
 |1DA263| LDA.w $0D90,X
 |1DA266| BPL Blind_Blind
@@ -7858,6 +7866,7 @@ Trinexx_RockHeadDirections:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC253| dw Sprite_CB_TrinexxRockHead.
 Sprite_CB_TrinexxRockHead:
 |1DB0CA| LDA.w $0B10
 |1DB0CD| BEQ Trinexx_NotEvenMyFinalPhase
@@ -9157,6 +9166,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC255| dw Sprite_CC_TrinexxFireHead.
 Sprite_CC_TrinexxFireHead:
 |1DB897| LDA.w $0E90,X
 |1DB89A| BEQ Sidenexx
@@ -9165,6 +9175,7 @@ Sprite_CC_TrinexxFireHead:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC257| dw Sprite_CD_TrinexxIceHead.
 Sprite_CD_TrinexxIceHead:
 |1DB89F| LDA.w $0E90,X
 |1DB8A2| BEQ Sidenexx
@@ -10375,6 +10386,7 @@ SpritePrep_Chainchomp:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC251| dw Sprite_CA_ChainChomp.
 Sprite_CA_ChainChomp:
 |1DBE7D| JSR SpriteDraw_ChainChomp
 |1DBE80| JSR CheckIfActive_bank1D
@@ -11156,6 +11168,7 @@ TektiteSpeed:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1DC24F| dw Sprite_C9_Tektite.
 Sprite_C9_Tektite:
 |1DC275| LDA.w $0EC0,X
 |1DC278| BEQ Tektite
@@ -11466,6 +11479,7 @@ UNREACHABLE_1DC412:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC24D| dw Sprite_C8_BigFairy.
 Sprite_C8_BigFairy:
 |1DC414| LDA.w $0EB0,X
 |1DC417| BNE FairyCloud
@@ -11818,6 +11832,7 @@ SpawnFairySparkle:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC24B| dw Sprite_C7_Pokey.
 Sprite_C7_Pokey:
 |1DC64F| LDA.w $0DB0,X
 |1DC652| BEQ Pokey_FullStack
@@ -12157,6 +12172,7 @@ SpriteDraw_Pokey:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC247| dw Sprite_C5_Medusa.
 Sprite_C5_Medusa:
 |1DC7EB| JSL GetScreenCoordinates_long
 
@@ -12262,6 +12278,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1DC249| dw Sprite_C6_YomoMedusa.
 Sprite_C6_YomoMedusa:
 |1DC869| JSL GetScreenCoordinates_long
 |1DC86D| JSR CheckIfActive_bank1D
@@ -12339,6 +12356,7 @@ ThiefAnimationStep:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC245| dw Sprite_C4_Thief.
 Sprite_C4_Thief:
 |1DC8D8| JSL SpriteDraw_Thief
 
@@ -13072,6 +13090,7 @@ Gibo_OAMPal:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1DC243| dw Sprite_C3_Gibo.
 Sprite_C3_Gibo:
 |1DCCE1| LDA.w $0DA0,X
 |1DCCE4| BEQ Gibo_Body
@@ -13513,6 +13532,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC241| dw Sprite_C2_Boulder.
 Sprite_C2_Boulder:
 |1DCFCB| LDA.b $1B
 |1DCFCD| BEQ Boulder
@@ -13866,6 +13886,7 @@ CutsceneAgahnim_SpawnZeldaOnAltar:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC23F| dw Sprite_C1_CutsceneAgahnim.
 Sprite_C1_CutsceneAgahnim:
 |1DD234| LDA.w $0D90,X
 |1DD237| JSL JumpTableLocal
@@ -16186,6 +16207,7 @@ QuakeBounceSpeeds:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC23D| dw Sprite_C0_Catfish.
 Sprite_C0_Catfish:
 |1DDF49| LDA.w $0D90,X
 |1DDF4C| BPL .not_splash
@@ -16945,6 +16967,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1DC23B| dw Sprite_BF_Lightning.
 Sprite_BF_Lightning:
 |1DE3ED| LDA.b $1A
 |1DE3EF| ASL A
@@ -17107,6 +17130,7 @@ SpawnLightningTrail:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC237| dw Sprite_BD_Vitreous.
 Sprite_BD_Vitreous:
 |1DE4C8| LDA.w $0F10,X
 |1DE4CB| BEQ .not_lightningening
@@ -17533,6 +17557,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1DC239| dw Sprite_BE_VitreousEye.
 Sprite_BE_VitreousEye:
 |1DE773| LDA.w $0E80,X
 
@@ -21296,6 +21321,7 @@ RupeePull_SpawnPrize:
 
 ;===================================================================================================
 
+; The pointer table entry is |1DC267| dw Sprite_D5_DiggingGameGuy.
 Sprite_D5_DiggingGameGuy:
 |1DFC38| JSR SpriteDraw_DiggingGameGuy
 |1DFC3B| JSR CheckIfActive_bank1D

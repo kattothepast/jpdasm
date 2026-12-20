@@ -49,6 +49,7 @@ HelmasaurKing_Reinitialize:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B65| dw Sprite_92_HelmasaurKing.
 Sprite_92_HelmasaurKing:
 |1E8039| LDA.w $0DB0,X
 |1E803C| BPL HelmasaurKing_Main
@@ -2036,6 +2037,7 @@ UNREACHABLE_1E8BBB:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B95| dw Sprite_AA_Pikit.
 Sprite_AA_Pikit:
 |1E8BBF| JSR Pikit_PrepDraw
 |1E8BC2| JSR CheckIfActive_bank1E
@@ -2389,6 +2391,7 @@ Pikit_PrepDraw:
 
 ; Shared entry for Zirro $A8 and $A9. Stores $30 in $0B89. $0D90 zero jumps to Zirro_Main; otherwise execution continues at Zirro_Bomb.
 Sprite_A8_GreenZirro:
+; The pointer table entries are |1E8B91| dw Sprite_A8_GreenZirro and |1E8B93| dw Sprite_A9_BlueZirro.
 Sprite_A9_BlueZirro:
 |1E8DD2| LDA.b #$30
 |1E8DD4| STA.w $0B89,X
@@ -2855,6 +2858,7 @@ StalfosDrawStepsB:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B8F| dw Sprite_A7_Stalfos.
 Sprite_A7_Stalfos:
 |1E906C| LDA.w $0D90,X
 |1E906F| BEQ Stalfos
@@ -3080,6 +3084,7 @@ Stalfos_Skellington:
 ; Shared entry for Zazak $A5 and $A6. $0DA0 zero jumps to TrueZazak; otherwise execution continues at ZazakPhlegm.
 Zazak_Main:
 Sprite_A5_BlueZazak:
+; The pointer table entries are |1E8B8B| dw Sprite_A5_BlueZazak and |1E8B8D| dw Sprite_A6_RedZazak.
 Sprite_A6_RedZazak:
 |1E919F| LDA.w $0DA0,X
 |1E91A2| BEQ TrueZazak
@@ -3531,6 +3536,7 @@ SpriteDraw_Phlegm:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B87| dw Sprite_A3_KholdstareShell.
 Sprite_A3_KholdstareShell:
 |1E9460| JSR CheckIfActivePermissive_bank1E
 |1E9463| JSR GetDirectionTowardsLink_bank1E
@@ -3671,6 +3677,7 @@ GenerateIceball:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B85| dw Sprite_A2_Kholdstare.
 Sprite_A2_Kholdstare:
 |1E9518| JSL SpriteDraw_Kholdstare
 |1E951C| JSR CheckIfActive_bank1E
@@ -4039,6 +4046,7 @@ SpawnPuffCloudGarnish:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B89| dw Sprite_A4_FallingIce.
 Sprite_A4_FallingIce:
 |1E9710| LDA.w $0DB0,X
 |1E9713| BNE IceBall
@@ -4240,6 +4248,7 @@ IceBall_Split:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B83| dw Sprite_A1_Freezor.
 Sprite_A1_Freezor:
 |1E981D| JSL SpriteDraw_Freezor
 
@@ -4480,6 +4489,7 @@ ImMelllltiiiinnnnggggg:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B7D| dw Sprite_9E_HauntedGroveOstrich.
 Sprite_9E_HauntedGroveOstrich:
 |1E995B| JSR SpriteDraw_HauntedGroveOstrich
 |1E995E| JSR CheckIfActive_bank1E
@@ -4632,6 +4642,7 @@ HauntedGroveFlip:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B7F| dw Sprite_9F_HauntedGroveRabbit.
 Sprite_9F_HauntedGroveRabbit:
 |1E9A6D| LDY.w $0DE0,X
 
@@ -4724,6 +4735,7 @@ HauntedGroveRabbit_Flee:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B81| dw Sprite_A0_HauntedGroveBird.
 Sprite_A0_HauntedGroveBird:
 |1E9AEC| LDA.w $0DC0,X
 |1E9AEF| CMP.b #$03
@@ -4904,6 +4916,7 @@ HauntedGroveBird_Blink:
 ; Shared entry. $0E90 nonzero jumps to Zoro; otherwise jumps to Babasu.
 ;===================================================================================================
 Sprite_9C_Zoro:
+; The pointer table entries are |1E8B79| dw Sprite_9C_Zoro and |1E8B7B| dw Sprite_9D_Babasu.
 Sprite_9D_Babasu:
 |1E9BC8| LDA.w $0E90,X
 |1E9BCB| BNE Zoro
@@ -5175,6 +5188,7 @@ UNREACHABLE_1E9D17:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B77| dw Sprite_9B_Wizzrobe.
 Sprite_9B_Wizzrobe:
 |1E9D1B| LDA.w $0DB0,X
 |1E9D1E| BEQ Wizzrobe
@@ -5464,6 +5478,7 @@ Wizzrobe_FireBeam:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B75| dw Sprite_9A_Kyameron.
 Sprite_9A_Kyameron:
 |1E9E7B| LDA.w $0D80,X
 |1E9E7E| BNE .visible
@@ -5958,6 +5973,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B73| dw Sprite_99_Pengator.
 Sprite_99_Pengator:
 |1EA196| LDY.w $0DE0,X
 
@@ -6522,6 +6538,7 @@ SpritePrep_LaserEye:
 Sprite_95_LaserEyeLeft:
 Sprite_96_LaserEyeRight:
 Sprite_97_LaserEyeTop:
+; The pointer table entries are |1E8B6B| dw Sprite_95_LaserEyeLeft, |1E8B6D| dw Sprite_96_LaserEyeRight, |1E8B6F| dw Sprite_97_LaserEyeTop, and |1E8B71| dw Sprite_98_LaserEyeBottom.
 Sprite_98_LaserEyeBottom:
 |1EA541| LDA.w $0D90,X
 |1EA544| BEQ LaserEye
@@ -6833,6 +6850,7 @@ Sprite_94_Tile_bounce:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B69| dw Sprite_94_Pirogusu.
 Sprite_94_Pirogusu:
 |1EA742| LDA.w $0E90,X
 |1EA745| BNE Sprite_94_Tile_bounce
@@ -7257,6 +7275,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B67| dw Sprite_93_Bumper.
 Sprite_93_Bumper:
 |1EA982| JSR SpriteDraw_Bumper
 |1EA985| JSR CheckIfActive_bank1E
@@ -7443,6 +7462,7 @@ SpriteDraw_Bumper:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B63| dw Sprite_91_StalfosKnight.
 Sprite_91_StalfosKnight:
 |1EAAA7| LDA.w $0D80,X
 |1EAAAA| BNE .dropped
@@ -8083,6 +8103,7 @@ SpriteDraw_StalfosKnight_Head:
 ; Comin' in CLUTCH!
 ; (that's its player guide name)
 ;===================================================================================================
+; The pointer table entry is |1E8B61| dw Sprite_90_Wallmaster.
 Sprite_90_Wallmaster:
 |1EAEA4| LDA.w $0B89,X
 |1EAEA7| ORA.b #$30
@@ -8316,6 +8337,7 @@ SpriteDraw_WallMaster:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B5F| dw Sprite_8F_Blob.
 Sprite_8F_Blob:
 |1EAFFC| LDA.w $0DD0,X
 |1EAFFF| CMP.b #$09 ; SPRITE STATE 09
@@ -8768,6 +8790,7 @@ SpriteDraw_Blob:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B5D| dw Sprite_8E_Terrorpin.
 Sprite_8E_Terrorpin:
 |1EB269| JSL SpriteDraw_SingleLarge_long
 |1EB26D| JSR CheckSpriteTileCollision_bank1E
@@ -9097,6 +9120,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B59| dw Sprite_8C_Arrghus.
 Sprite_8C_Arrghus:
 |1EB42D| LDA.w $0B89,X
 |1EB430| ORA.b #$30
@@ -9911,6 +9935,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B5B| dw Sprite_8D_Arrghi.
 Sprite_8D_Arrghi:
 |1EB8BE| LDA.w $0B89,X
 |1EB8C1| ORA.b #$30
@@ -10061,6 +10086,7 @@ Sprite_8D_Arrghi:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B57| dw Sprite_8B_Gibdo.
 Sprite_8B_Gibdo:
 |1EB9A3| JSR SpriteDraw_Gibdo
 |1EB9A6| JSR CheckIfActive_bank1E
@@ -10284,6 +10310,7 @@ SpriteDraw_Gibdo:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B53| dw Sprite_89_MothulaBeam.
 Sprite_89_MothulaBeam:
 |1EBB3C| JSL SpriteDraw_SingleLarge_long
 |1EBB40| JSR CheckIfActive_bank1E
@@ -10568,6 +10595,7 @@ SpriteDraw_Tile:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B55| dw Sprite_8A_SpikeBlock.
 Sprite_8A_SpikeBlock:
 |1EBCE2| LDA.w $0E90,X
 |1EBCE5| BNE SpikeBlock_ByMothula
@@ -10868,6 +10896,7 @@ SpikeBlock_CheckStatueCollision:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B51| dw Sprite_88_Mothula.
 Sprite_88_Mothula:
 |1EBE78| JSR Mothula
 
@@ -11321,6 +11350,7 @@ Mothula_HandleSpikes:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B4D| dw Sprite_86_Kodongo.
 Sprite_86_Kodongo:
 |1EC0FD| JSL SpriteDraw_SingleLarge_long
 |1EC101| JSR CheckIfActive_bank1E
@@ -11612,6 +11642,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B4F| dw Sprite_87_KodongoFire.
 Sprite_87_KodongoFire:
 |1EC26E| LDA.w $0DF0,X
 |1EC271| BNE LingeringFlame
@@ -11764,6 +11795,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B4B| dw Sprite_85_YellowStalfos.
 Sprite_85_YellowStalfos:
 |1EC379| LDA.w $0D90,X
 |1EC37C| BNE .tile_already_checked
@@ -12407,6 +12439,7 @@ Mimic_Stationary:
 
 ; Shared entry for eyegores $83 and $84. $0DA0 nonzero jumps to Mimic; otherwise jumps to Eyegore.
 Sprite_83_GreenEyegore:
+; The pointer table entries are |1E8B47| dw Sprite_83_GreenEyegore and |1E8B49| dw Sprite_84_RedEyegore.
 Sprite_84_RedEyegore:
 |1EC795| LDA.w $0DA0,X
 |1EC798| BNE Mimic
@@ -12979,6 +13012,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B45| dw Sprite_82_AntifairyCircle.
 Sprite_82_AntifairyCircle:
 |1ECB91| JSL SpriteDraw_Antifairy
 |1ECB95| JSR CheckIfActive_bank1E
@@ -13053,6 +13087,7 @@ Sprite_82_AntifairyCircle:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B43| dw Sprite_81_Hover.
 Sprite_81_Hover:
 |1ECBFC| LDA.w $0B89,X
 |1ECBFF| ORA.b #$30
@@ -13403,6 +13438,7 @@ CrystalCutscene_InitializePolyhedral:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B97| dw Sprite_AB_CrystalMaiden.
 Sprite_AB_CrystalMaiden:
 |1ECDFD| REP #$20
 
@@ -13677,6 +13713,7 @@ CrystalMaiden_KickOutOfDungeon:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B3B| dw Sprite_7D_BigSpike.
 Sprite_7D_BigSpike:
 |1ECF41| JSR SpriteDraw_BigSpike
 |1ECF44| JSR CheckIfActive_bank1E
@@ -13836,6 +13873,7 @@ endpool
 
 ; Shared entry for firebars $7E and $7F. Calls Firebar_Main, returns unless active, increments $0E80, and subtracts $7E from the sprite ID.
 Sprite_7E_Firebar_Clockwise:
+; The pointer table entries are |1E8B3D| dw Sprite_7E_Firebar_Clockwise and |1E8B3F| dw Sprite_7F_Firebar_Counterclockwise.
 Sprite_7F_Firebar_Counterclockwise:
 |1ED014| JSR Firebar_Main
 |1ED017| JSR CheckIfActive_bank1E
@@ -14205,6 +14243,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8B41| dw Sprite_80_Firesnake.
 Sprite_80_Firesnake:
 |1ED1CB| JSL SpriteDraw_SingleLarge_long
 |1ED1CF| JSR CheckIfActive_bank1E
@@ -14359,6 +14398,7 @@ endpool
 ; Actually, they're only green in Misery Mire.
 ; They're orange in Turtle Rock.
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |1E8B39| dw Sprite_7C_GreenStalfos.
 Sprite_7C_GreenStalfos:
 |1ED293| LDY.w $0DE0,X
 
@@ -14452,6 +14492,7 @@ Agahnim_DirectionStepOffset:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B35| dw Sprite_7A_Agahnim.
 Sprite_7A_Agahnim:
 |1ED32A| JSR SpriteDraw_Agahnim
 
@@ -15647,6 +15688,7 @@ SpriteDraw_Agahnim:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B37| dw Sprite_7B_AgahnimBalls.
 Sprite_7B_AgahnimBalls:
 |1EDA3C| LDA.w $0DA0,X
 |1EDA3F| BEQ YellowBall
@@ -16017,6 +16059,7 @@ SpriteDraw_BlueBalls:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B33| dw Sprite_79_Bee.
 Sprite_79_Bee:
 |1EDC55| LDA.w $0D80,X
 |1EDC58| JSL JumpTableLocal
@@ -16413,6 +16456,7 @@ Bee_HandleInteractions:
 ;===================================================================================================
 ; Encompasses both the hidden golden bee and the player bee.
 ;===================================================================================================
+; The pointer table entry is |1E8BA5| dw Sprite_B2_PlayerBee.
 Sprite_B2_PlayerBee:
 |1EDE5D| LDA.w $0D80,X
 |1EDE60| JSL JumpTableLocal
@@ -16791,6 +16835,7 @@ PlaqueMessages:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8BA7| dw Sprite_B3_PedestalPlaque.
 Sprite_B3_PedestalPlaque:
 |1EE03E| JSL GetScreenCoordinates_long
 |1EE042| JSR CheckIfActive_bank1E
@@ -16913,6 +16958,7 @@ DesertTablet:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8BA9| dw Sprite_B4_PurpleChest.
 Sprite_B4_PurpleChest:
 |1EE0D7| JSL SpriteDraw_SingleLarge_long
 |1EE0DB| JSR CheckIfActive_bank1E
@@ -16951,6 +16997,7 @@ Sprite_B4_PurpleChest:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8BAB| dw Sprite_B5_BombShop.
 Sprite_B5_BombShop:
 |1EE10B| LDA.w $0E80,X
 |1EE10E| JSL JumpTableLocal
@@ -17293,6 +17340,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8BAD| dw Sprite_B6_Kiki.
 Sprite_B6_Kiki:
 |1EE2E9| LDA.w $0E80,X
 |1EE2EC| JSL JumpTableLocal
@@ -18235,6 +18283,7 @@ SpriteDraw_Kiki:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8BAF| dw Sprite_B7_BlindMaiden.
 Sprite_B7_BlindMaiden:
 |1EE8B0| JSL SpriteDraw_Maiden
 |1EE8B4| JSR CheckIfActive_bank1E
@@ -18402,6 +18451,7 @@ OldMan_EnableCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B9B| dw Sprite_AD_OldMan.
 Sprite_AD_OldMan:
 |1EE98C| JSL SpriteDraw_OldMan
 |1EE990| JSR CheckIfActive_bank1E
@@ -18663,6 +18713,7 @@ OldMan_Home:
 ; [UNUSED]
 ; Was used to, as the name implies, test every text in game.
 ;===================================================================================================
+; The pointer table entry is |1E8BB1| dw Sprite_B8_DialogueTester.
 Sprite_B8_DialogueTester:
 |1EEAE1| JSL SpriteDraw_Priest
 
@@ -18720,6 +18771,7 @@ DialogueTester_NextMessage:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8BB3| dw Sprite_B9_BullyAndPinkBall.
 Sprite_B9_BullyAndPinkBall:
 |1EEB2D| LDA.w $0E80,X
 |1EEB30| JSL JumpTableLocal
@@ -19321,6 +19373,7 @@ WhirlpoolFlip:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1E8BB5| dw Sprite_BA_Whirlpool.
 Sprite_BA_Whirlpool:
 |1EEE54| LDA.b $8A
 |1EEE56| CMP.b #$1B ; OW 1B
@@ -19424,6 +19477,7 @@ Whirlpool:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8BB7| dw Sprite_BB_Shopkeeper.
 Sprite_BB_Shopkeeper:
 |1EEEE3| LDA.w $0E80,X
 |1EEEE6| JSL JumpTableLocal
@@ -20533,6 +20587,7 @@ HaltAllMovement:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8B99| dw Sprite_AC_Apple.
 Sprite_AC_Apple:
 |1EF509| LDA.w $0D80,X
 |1EF50C| BNE Apple
@@ -20731,6 +20786,7 @@ Apple:
 
 ;===================================================================================================
 
+; The pointer table entry is |1E8BB9| dw Sprite_BC_Drunkard.
 Sprite_BC_Drunkard:
 |1EF5F7| JSL SpriteDraw_Drunkard
 |1EF5FB| JSR CheckIfActive_bank1E
@@ -21766,6 +21822,7 @@ UNREACHABLE_1EFB6C:
 Sprite_AE_Pipe_Down:
 Sprite_AF_Pipe_Up:
 Sprite_B0_Pipe_Right:
+; The pointer table entries are |1E8B9D| dw Sprite_AE_Pipe_Down, |1E8B9F| dw Sprite_AF_Pipe_Up, |1E8BA1| dw Sprite_B0_Pipe_Right, and |1E8BA3| dw Sprite_B1_Pipe_Left.
 Sprite_B1_Pipe_Left:
 |1EFB72| JSR CheckIfActive_bank1E
 
