@@ -17458,6 +17458,7 @@ RoomData_PotItems_Pointers:
 RoomData_PotItems_Room0000:
 RoomData_PotItems_Room0001:
 RoomData_PotItems_Room0002:
+; The pointer table entries are |01DB67| dw RoomData_PotItems_Room0000, |01DB69| dw RoomData_PotItems_Room0001, |01DB6B| dw RoomData_PotItems_Room0002, and |01DB6D| dw RoomData_PotItems_Room0003.
 RoomData_PotItems_Room0003:
 |01DDE7| dw $FFFF
 
@@ -17472,6 +17473,7 @@ RoomData_PotItems_Room0004:
 RoomData_PotItems_Room0005:
 RoomData_PotItems_Room0006:
 RoomData_PotItems_Room0007:
+; The pointer table entries are |01DB71| dw RoomData_PotItems_Room0005, |01DB73| dw RoomData_PotItems_Room0006, |01DB75| dw RoomData_PotItems_Room0007, and |01DB77| dw RoomData_PotItems_Room0008.
 RoomData_PotItems_Room0008:
 |01DDEF| dw $FFFF
 
@@ -17505,6 +17507,7 @@ RoomData_PotItems_Room000C:
 RoomData_PotItems_Room000D:
 RoomData_PotItems_Room000E:
 RoomData_PotItems_Room000F:
+; The pointer table entries are |01DB7F| dw RoomData_PotItems_Room000C, |01DB81| dw RoomData_PotItems_Room000D, |01DB83| dw RoomData_PotItems_Room000E, |01DB85| dw RoomData_PotItems_Room000F, and |01DB87| dw RoomData_PotItems_Room0010.
 RoomData_PotItems_Room0010:
 |01DE13| dw $FFFF
 
@@ -17520,6 +17523,7 @@ RoomData_PotItems_Room0011:
 
 RoomData_PotItems_Room0012:
 RoomData_PotItems_Room0013:
+; The pointer table entries are |01DB8B| dw RoomData_PotItems_Room0012, |01DB8D| dw RoomData_PotItems_Room0013, and |01DB8F| dw RoomData_PotItems_Room0014.
 RoomData_PotItems_Room0014:
 |01DE21| dw $FFFF
 
@@ -17570,6 +17574,7 @@ RoomData_PotItems_Room0017:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0018:
+; The pointer table entries are |01DB97| dw RoomData_PotItems_Room0018 and |01DB99| dw RoomData_PotItems_Room0019.
 RoomData_PotItems_Room0019:
 |01DE81| dw $FFFF
 
@@ -17591,6 +17596,7 @@ RoomData_PotItems_Room001B:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room001C:
+; The pointer table entries are |01DB9F| dw RoomData_PotItems_Room001C and |01DBA1| dw RoomData_PotItems_Room001D.
 RoomData_PotItems_Room001D:
 |01DE97| dw $FFFF
 
@@ -17668,6 +17674,7 @@ RoomData_PotItems_Room0027:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0028:
+; The pointer table entries are |01DBB7| dw RoomData_PotItems_Room0028 and |01DBB9| dw RoomData_PotItems_Room0029.
 RoomData_PotItems_Room0029:
 |01DEF0| dw $FFFF
 
@@ -17702,6 +17709,7 @@ RoomData_PotItems_Room002C:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room002D:
+; The pointer table entries are |01DBC1| dw RoomData_PotItems_Room002D and |01DBC3| dw RoomData_PotItems_Room002E.
 RoomData_PotItems_Room002E:
 |01DF20| dw $FFFF
 
@@ -17794,6 +17802,7 @@ RoomData_PotItems_Room0039:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room003A:
+; The pointer table entries are |01DBDB| dw RoomData_PotItems_Room003A and |01DBDD| dw RoomData_PotItems_Room003B.
 RoomData_PotItems_Room003B:
 |01DF98| dw $FFFF
 
@@ -17892,6 +17901,7 @@ RoomData_PotItems_Room0046:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0047:
+; The pointer table entries are |01DBF5| dw RoomData_PotItems_Room0047 and |01DBF7| dw RoomData_PotItems_Room0048.
 RoomData_PotItems_Room0048:
 |01E023| dw $FFFF
 
@@ -17930,6 +17940,7 @@ RoomData_PotItems_Room004B:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room004C:
+; The pointer table entries are |01DBFF| dw RoomData_PotItems_Room004C and |01DC01| dw RoomData_PotItems_Room004D.
 RoomData_PotItems_Room004D:
 |01E05F| dw $FFFF
 
@@ -17951,6 +17962,7 @@ RoomData_PotItems_Room0050:
 |01E06C| dw $2660 : db $0B ; Heart        xyz:{ 0x180, 0x060, L }
 |01E06F| dw $2664 : db $0B ; Heart        xyz:{ 0x190, 0x060, L }
 
+; The pointer table entry is |01DC09| dw RoomData_PotItems_Room0051.
 RoomData_PotItems_Room0051:
 |01E072| dw $FFFF
 
@@ -18161,6 +18173,7 @@ RoomData_PotItems_Room0068:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0069:
+; The pointer table entries are |01DC39| dw RoomData_PotItems_Room0069 and |01DC3B| dw RoomData_PotItems_Room006A.
 RoomData_PotItems_Room006A:
 |01E1B0| dw $FFFF
 
@@ -18196,6 +18209,7 @@ RoomData_PotItems_Room006E:
 RoomData_PotItems_Room006F:
 RoomData_PotItems_Room0070:
 RoomData_PotItems_Room0071:
+; The pointer table entries are |01DC43| dw RoomData_PotItems_Room006E, |01DC45| dw RoomData_PotItems_Room006F, |01DC47| dw RoomData_PotItems_Room0070, |01DC49| dw RoomData_PotItems_Room0071, and |01DC4B| dw RoomData_PotItems_Room0072.
 RoomData_PotItems_Room0072:
 |01E1DA| dw $FFFF
 
@@ -18246,6 +18260,7 @@ RoomData_PotItems_Room0076:
 RoomData_PotItems_Room0077:
 RoomData_PotItems_Room0078:
 RoomData_PotItems_Room0079:
+; The pointer table entries are |01DC57| dw RoomData_PotItems_Room0078, |01DC59| dw RoomData_PotItems_Room0079, and |01DC5B| dw RoomData_PotItems_Room007A.
 RoomData_PotItems_Room007A:
 |01E227| dw $FFFF
 
@@ -18339,6 +18354,7 @@ RoomData_PotItems_Room0087:
 
 RoomData_PotItems_Room0088:
 RoomData_PotItems_Room0089:
+; The pointer table entries are |01DC77| dw RoomData_PotItems_Room0088, |01DC79| dw RoomData_PotItems_Room0089, and |01DC7B| dw RoomData_PotItems_Room008A.
 RoomData_PotItems_Room008A:
 |01E286| dw $FFFF
 
@@ -18379,6 +18395,7 @@ RoomData_PotItems_Room008E:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room008F:
+; The pointer table entries are |01DC85| dw RoomData_PotItems_Room008F and |01DC87| dw RoomData_PotItems_Room0090.
 RoomData_PotItems_Room0090:
 |01E2BB| dw $FFFF
 
@@ -18402,6 +18419,7 @@ RoomData_PotItems_Room0093:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0094:
+; The pointer table entries are |01DC8F| dw RoomData_PotItems_Room0094 and |01DC91| dw RoomData_PotItems_Room0095.
 RoomData_PotItems_Room0095:
 |01E2CB| dw $FFFF
 
@@ -18416,6 +18434,7 @@ RoomData_PotItems_Room0096:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0097:
+; The pointer table entries are |01DC95| dw RoomData_PotItems_Room0097 and |01DC97| dw RoomData_PotItems_Room0098.
 RoomData_PotItems_Room0098:
 |01E2D9| dw $FFFF
 
@@ -18493,6 +18512,7 @@ RoomData_PotItems_Room00A3:
 RoomData_PotItems_Room00A4:
 RoomData_PotItems_Room00A5:
 RoomData_PotItems_Room00A6:
+; The pointer table entries are |01DCAD| dw RoomData_PotItems_Room00A3, |01DCAF| dw RoomData_PotItems_Room00A4, |01DCB1| dw RoomData_PotItems_Room00A5, |01DCB3| dw RoomData_PotItems_Room00A6, and |01DCB5| dw RoomData_PotItems_Room00A7.
 RoomData_PotItems_Room00A7:
 |01E329| dw $FFFF
 
@@ -18532,6 +18552,7 @@ RoomData_PotItems_Room00AB:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room00AC:
+; The pointer table entries are |01DCBF| dw RoomData_PotItems_Room00AC and |01DCC1| dw RoomData_PotItems_Room00AD.
 RoomData_PotItems_Room00AD:
 |01E35B| dw $FFFF
 
@@ -18819,6 +18840,7 @@ RoomData_PotItems_Room00D1:
 RoomData_PotItems_Room00D2:
 RoomData_PotItems_Room00D3:
 RoomData_PotItems_Room00D4:
+; The pointer table entries are |01DD0B| dw RoomData_PotItems_Room00D2, |01DD0D| dw RoomData_PotItems_Room00D3, |01DD0F| dw RoomData_PotItems_Room00D4, and |01DD11| dw RoomData_PotItems_Room00D5.
 RoomData_PotItems_Room00D5:
 |01E4D9| dw $FFFF
 
@@ -18881,6 +18903,7 @@ RoomData_PotItems_Room00DC:
 
 RoomData_PotItems_Room00DD:
 RoomData_PotItems_Room00DE:
+; The pointer table entries are |01DD21| dw RoomData_PotItems_Room00DD, |01DD23| dw RoomData_PotItems_Room00DE, and |01DD25| dw RoomData_PotItems_Room00DF.
 RoomData_PotItems_Room00DF:
 |01E527| dw $FFFF
 
@@ -18892,6 +18915,7 @@ RoomData_PotItems_Room00E0:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room00E1:
+; The pointer table entries are |01DD29| dw RoomData_PotItems_Room00E1 and |01DD2B| dw RoomData_PotItems_Room00E2.
 RoomData_PotItems_Room00E2:
 |01E52C| dw $FFFF
 
@@ -18940,6 +18964,7 @@ RoomData_PotItems_Room00E8:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room00E9:
+; The pointer table entries are |01DD39| dw RoomData_PotItems_Room00E9 and |01DD3B| dw RoomData_PotItems_Room00EA.
 RoomData_PotItems_Room00EA:
 |01E55F| dw $FFFF
 
@@ -18958,6 +18983,7 @@ RoomData_PotItems_Room00EC:
 RoomData_PotItems_Room00ED:
 RoomData_PotItems_Room00EE:
 RoomData_PotItems_Room00EF:
+; The pointer table entries are |01DD3F| dw RoomData_PotItems_Room00EC, |01DD41| dw RoomData_PotItems_Room00ED, |01DD43| dw RoomData_PotItems_Room00EE, |01DD45| dw RoomData_PotItems_Room00EF, and |01DD47| dw RoomData_PotItems_Room00F0.
 RoomData_PotItems_Room00F0:
 |01E570| dw $FFFF
 
@@ -18973,6 +18999,7 @@ RoomData_PotItems_Room00F3:
 RoomData_PotItems_Room00F4:
 RoomData_PotItems_Room00F5:
 RoomData_PotItems_Room00F6:
+; The pointer table entries are |01DD4B| dw RoomData_PotItems_Room00F2, |01DD4D| dw RoomData_PotItems_Room00F3, |01DD4F| dw RoomData_PotItems_Room00F4, |01DD51| dw RoomData_PotItems_Room00F5, |01DD53| dw RoomData_PotItems_Room00F6, and |01DD55| dw RoomData_PotItems_Room00F7.
 RoomData_PotItems_Room00F7:
 |01E575| dw $FFFF
 
@@ -18986,6 +19013,7 @@ RoomData_PotItems_Room00F8:
 RoomData_PotItems_Room00F9:
 RoomData_PotItems_Room00FA:
 RoomData_PotItems_Room00FB:
+; The pointer table entries are |01DD59| dw RoomData_PotItems_Room00F9, |01DD5B| dw RoomData_PotItems_Room00FA, |01DD5D| dw RoomData_PotItems_Room00FB, and |01DD5F| dw RoomData_PotItems_Room00FC.
 RoomData_PotItems_Room00FC:
 |01E57A| dw $FFFF
 
@@ -19077,6 +19105,7 @@ RoomData_PotItems_Room0108:
 
 RoomData_PotItems_Room0109:
 RoomData_PotItems_Room010A:
+; The pointer table entries are |01DD79| dw RoomData_PotItems_Room0109, |01DD7B| dw RoomData_PotItems_Room010A, and |01DD7D| dw RoomData_PotItems_Room010B.
 RoomData_PotItems_Room010B:
 |01E5E0| dw $FFFF
 
@@ -19093,6 +19122,7 @@ RoomData_PotItems_Room010F:
 RoomData_PotItems_Room0110:
 RoomData_PotItems_Room0111:
 RoomData_PotItems_Room0112:
+; The pointer table entries are |01DD81| dw RoomData_PotItems_Room010D, |01DD83| dw RoomData_PotItems_Room010E, |01DD85| dw RoomData_PotItems_Room010F, |01DD87| dw RoomData_PotItems_Room0110, |01DD89| dw RoomData_PotItems_Room0111, |01DD8B| dw RoomData_PotItems_Room0112, and |01DD8D| dw RoomData_PotItems_Room0113.
 RoomData_PotItems_Room0113:
 |01E5E5| dw $FFFF
 
@@ -19109,6 +19139,7 @@ RoomData_PotItems_Room0114:
 ;---------------------------------------------------------------------------------------------------
 
 RoomData_PotItems_Room0115:
+; The pointer table entries are |01DD91| dw RoomData_PotItems_Room0115 and |01DD93| dw RoomData_PotItems_Room0116.
 RoomData_PotItems_Room0116:
 |01E5F9| dw $FFFF
 
@@ -19195,6 +19226,7 @@ RoomData_PotItems_Room011F:
 RoomData_PotItems_Room0120:
 RoomData_PotItems_Room0121:
 RoomData_PotItems_Room0122:
+; The pointer table entries are |01DDA7| dw RoomData_PotItems_Room0120, |01DDA9| dw RoomData_PotItems_Room0121, |01DDAB| dw RoomData_PotItems_Room0122, and |01DDAD| dw RoomData_PotItems_Room0123.
 RoomData_PotItems_Room0123:
 |01E674| dw $FFFF
 
@@ -19252,6 +19284,7 @@ RoomData_PotItems_Room013B:
 RoomData_PotItems_Room013C:
 RoomData_PotItems_Room013D:
 RoomData_PotItems_Room013E:
+; The pointer table entries are |01DDD9| dw RoomData_PotItems_Room0139, |01DDDB| dw RoomData_PotItems_Room013A, |01DDDD| dw RoomData_PotItems_Room013B, |01DDDF| dw RoomData_PotItems_Room013C, |01DDE1| dw RoomData_PotItems_Room013D, |01DDE3| dw RoomData_PotItems_Room013E, and |01DDE5| dw RoomData_PotItems_Room013F.
 RoomData_PotItems_Room013F:
 |01E6AE| dw $FFFF
 

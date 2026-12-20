@@ -664,6 +664,7 @@ RoomDataDoors_Empty:
 ;===================================================================================================
 
 RoomDataTiles_0033:
+; The pointer table entries are |1F8099| dl RoomDataTiles_0033, |1F8378| dl RoomDataTiles_LanmolasClone, |1F837B| dl RoomDataTiles_LanmolasClone, |1F837E| dl RoomDataTiles_LanmolasClone, |1F8381| dl RoomDataTiles_LanmolasClone, |1F8390| dl RoomDataTiles_LanmolasClone, |1F8393| dl RoomDataTiles_LanmolasClone, |1F8396| dl RoomDataTiles_LanmolasClone, |1F8399| dl RoomDataTiles_LanmolasClone, |1F839C| dl RoomDataTiles_LanmolasClone, |1F839F| dl RoomDataTiles_LanmolasClone, |1F83A2| dl RoomDataTiles_LanmolasClone, |1F83A5| dl RoomDataTiles_LanmolasClone, |1F83A8| dl RoomDataTiles_LanmolasClone, |1F83AB| dl RoomDataTiles_LanmolasClone, |1F83AE| dl RoomDataTiles_LanmolasClone, and |1F83B1| dl RoomDataTiles_LanmolasClone.
 RoomDataTiles_LanmolasClone:
 |1F878A| db $E9, $00 ; Floors and Layout
 |1F878C| db $FF, $FF ; Layer 1
@@ -673,6 +674,7 @@ RoomDataTiles_LanmolasClone:
 ;---------------------------------------------------------------------------------------------------
 
 RoomDataDoors_0033:
+; The pointer table entries are |1F8459| dl RoomDataDoors_0033, |1F8738| dl RoomDataDoors_LanmolasClone, |1F873B| dl RoomDataDoors_LanmolasClone, |1F873E| dl RoomDataDoors_LanmolasClone, |1F8741| dl RoomDataDoors_LanmolasClone, |1F8750| dl RoomDataDoors_LanmolasClone, |1F8753| dl RoomDataDoors_LanmolasClone, |1F8756| dl RoomDataDoors_LanmolasClone, |1F8759| dl RoomDataDoors_LanmolasClone, |1F875C| dl RoomDataDoors_LanmolasClone, |1F875F| dl RoomDataDoors_LanmolasClone, |1F8762| dl RoomDataDoors_LanmolasClone, |1F8765| dl RoomDataDoors_LanmolasClone, |1F8768| dl RoomDataDoors_LanmolasClone, |1F876B| dl RoomDataDoors_LanmolasClone, |1F876E| dl RoomDataDoors_LanmolasClone, and |1F8771| dl RoomDataDoors_LanmolasClone.
 RoomDataDoors_LanmolasClone:
 |1F8792| db $61, $18 ; DOORTYPE 18 | South 0C
 |1F8794| db $FF, $FF ; End
@@ -1669,6 +1671,7 @@ RoomDataDoors_00E0:
 ;===================================================================================================
 
 RoomDataTiles_000D:
+; The pointer table entries are |1F8027| dl RoomDataTiles_000D and |1F8060| dl RoomDataTiles_0020.
 RoomDataTiles_0020:
 |1F9153| db $A9, $00 ; Floors and Layout
 |1F9155| db $03, $80, $DB ; OBJ 0DB - Floor 2 ⇲ | { 00, 20 } | Size: 0C
@@ -1694,6 +1697,7 @@ RoomDataTiles_0020:
 ;---------------------------------------------------------------------------------------------------
 
 RoomDataDoors_000D:
+; The pointer table entries are |1F83E7| dl RoomDataDoors_000D and |1F8420| dl RoomDataDoors_0020.
 RoomDataDoors_0020:
 |1F918B| db $61, $18 ; DOORTYPE 18 | South 0C
 |1F918D| db $FF, $FF ; End
@@ -7336,6 +7340,7 @@ RoomDataDoors_00BE:
 ;===================================================================================================
 
 RoomDataTiles_004F:
+; The pointer table entries are |1F80ED| dl RoomDataTiles_004F and |1F823D| dl RoomDataTiles_00BF.
 RoomDataTiles_00BF:
 |1FCA30| db $E1, $00 ; Floors and Layout
 |1FCA32| db $FC, $2B, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 02, 2C }
@@ -7372,6 +7377,7 @@ RoomDataTiles_00BF:
 ;---------------------------------------------------------------------------------------------------
 
 RoomDataDoors_004F:
+; The pointer table entries are |1F84AD| dl RoomDataDoors_004F and |1F85FD| dl RoomDataDoors_00BF.
 RoomDataDoors_00BF:
 |1FCA89| db $22, $1C ; DOORTYPE 1C | West 04
 |1FCA8B| db $FF, $FF ; End

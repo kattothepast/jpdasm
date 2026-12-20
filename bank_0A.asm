@@ -5362,6 +5362,7 @@ RoomDataDoors_0124:
 ;===================================================================================================
 
 RoomDataTiles_0125:
+; The pointer table entries are |1F836F| dl RoomDataTiles_0125 and |1F8375| dl RoomDataTiles_0127.
 RoomDataTiles_0127:
 |0AB5FE| db $E1, $00 ; Floors and Layout
 |0AB600| db $FE, $89, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 28, 24 }
@@ -5394,6 +5395,7 @@ RoomDataTiles_0127:
 ;---------------------------------------------------------------------------------------------------
 
 RoomDataDoors_0125:
+; The pointer table entries are |1F872F| dl RoomDataDoors_0125 and |1F8735| dl RoomDataDoors_0127.
 RoomDataDoors_0127:
 |0AB64B| db $61, $0E ; DOORTYPE 0E | South 0C
 |0AB64D| db $81, $0E ; DOORTYPE 0E | South 10
