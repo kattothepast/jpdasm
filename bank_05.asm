@@ -17385,7 +17385,8 @@ Sprite_32_ArguingBrothers:
 |05E051| RTS
 
 ;===================================================================================================
-; Presumably related to the arguing brothers
+; No label references this entry. It moves the sprite, checks tile collision,
+; and dispatches SPR0AI to the two routines below.
 ;===================================================================================================
 UNREACHABLE_05E052:
 |05E052| JSR MoveSpriteXY_bank05
@@ -17410,6 +17411,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; SPR0AI 0: when SPR0TIMERA expires, reload it from $40 plus a random low 5 bits
+; and flip SPR0MISCD. A tile hit advances SPR0AI and sets the timer to $60.
+; SPR0VX and SPR0VY come from the tables indexed by SPR0MISCD, and SPR0MISCA receives SPR0MISCD.
 UNREACHABLE_05E06B:
 |05E06B| LDA.w $0DF0,X
 |05E06E| BNE .delay
@@ -17460,6 +17464,9 @@ UNREACHABLE_05E06B:
 
 ;===================================================================================================
 
+; SPR0AI 1: when SPR0TIMERA expires, reload it from $60 plus a random low 5 bits,
+; clear SPR0AI, and flip SPR0MISCD. Speed is cleared. SPR0MISCA is either
+; SPR0MISCD or that value flipped from the slot and frame counter.
 UNREACHABLE_05E0B6:
 |05E0B6| LDA.w $0DF0,X
 |05E0B9| BNE .delay
