@@ -5164,6 +5164,7 @@ RoomDraw_Bed4x5:
 
 ;===================================================================================================
 
+; No label references this entry. It jumps to RoomDraw_Nx4 with A = 2.
 UNREACHABLE_019B18:
 |019B18| LDA.w #$0002
 |019B1B| JMP.w RoomDraw_Nx4
@@ -9275,6 +9276,7 @@ RoomDraw_SmallRailCorner:
 
 ;===================================================================================================
 
+; No label references this entry. It enters the vertical door-priority loop with size 7.
 UNREACHABLE_01B19E:
 |01B19E| TAX
 
@@ -9320,6 +9322,7 @@ MakeDoorPartsHighPriority_Vertical:
 
 ;===================================================================================================
 
+; No label references this entry. It enters the horizontal door-priority loop with size 7.
 UNREACHABLE_01B1E1:
 |01B1E1| TAX
 
@@ -9403,6 +9406,7 @@ RoomDraw_Downwards4x2VariableSpacing:
 
 ;===================================================================================================
 
+; No label references this entry. A is the repeat count for RoomDraw_Downwards2x2, stepping X by 8.
 UNREACHABLE_01B254:
 |01B254| STA.b $0E
 
@@ -9421,6 +9425,7 @@ UNREACHABLE_01B254:
 
 ;===================================================================================================
 
+; No label references this entry. While $B2 is nonzero it draws RoomDraw_Nx4 with A = 2 and steps X back by $10.
 UNREACHABLE_01B264:
 |01B264| LDA.b $B2
 |01B266| BEQ .exit
@@ -11855,6 +11860,8 @@ LoadSingleDoorAttribute:
 
 ;===================================================================================================
 
+; No label references this entry.
+; If $068C has the bit selected by Y, it continues at LoadBlastWallAttribute.
 UNREACHABLE_01BFB3:
 |01BFB3| TYA
 |01BFB4| AND.w #$000F
@@ -21330,6 +21337,7 @@ FloodSwampWater_RiseInLevel:
 
 ;===================================================================================================
 
+; No label references these words.
 UNREACHABLE_01F2D8:
 |01F2D8| dw $0008, $0010, $0018, $0020
 |01F2E0| dw $0000, $FFF8, $FFF8
@@ -21541,6 +21549,8 @@ FAIL_01F3D9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry.
+; It uses the same FIRETILE high-nibble check as LightTorch, then enters LightTorch.continue with A = 0.
 UNREACHABLE_01F3DD:
 |01F3DD| LDA.w $0333
 |01F3E0| AND.b #$F0
@@ -22081,6 +22091,7 @@ OpenTriforceDoor:
 
 ;===================================================================================================
 
+; No label references this entry. It sets $0A to 4 and $06 to $80, then increments $06 when $08 masked with $3F is at least $3A.
 UNREACHABLE_01F6B2:
 |01F6B2| LDA.w #$0004
 |01F6B5| STA.b $0A
@@ -22493,6 +22504,7 @@ ClearAndStripeExplodingWall:
 
 ;===================================================================================================
 
+; No label references this entry. It stores A in $0C and Y in $0E and $0A, then masks X.
 UNREACHABLE_01F906:
 |01F906| STA.b $0C
 

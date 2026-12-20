@@ -3066,7 +3066,8 @@ NMI_UpdateOWScroll_long:
 |0090EA| RTL
 
 ;===================================================================================================
-; Unused stripes routine
+; No label references this entry.
+; A indexes StripesSource, HandleStripes14 runs, and source index 1 clears $1000.
 ;===================================================================================================
 UNREACHABLE_0090EB:
 |0090EB| STA.b $14
@@ -4665,6 +4666,7 @@ WaterOverlayObjectCount:
 
 ;===================================================================================================
 
+; No label references these four words.
 UNREACHABLE_009B4A:
 |009B4A| dw $0003, $0005, $0007, $0009
 
@@ -9938,7 +9940,8 @@ LoadItemGFX:
 |00D5C4| RTS
 
 ;===================================================================================================
-; Unused 3BPP to WRAM 4BPP routine
+; No label references this entry.
+; Eight tiles: each word from [$00] goes to $7E9000,X and the low byte from [$03] goes to $7E9010,X.
 ;===================================================================================================
 UNREACHABLE_00D5C5:
 |00D5C5| LDY.w #$0008
@@ -13513,7 +13516,8 @@ PaletteFilter_FilterColors:
 |00EA78| RTS
 
 ;===================================================================================================
-; Unused palette filter
+; No label references this entry.
+; It selects PaletteFilterColorMasks from $7EC007, then calls FilterColorsInRange with X = $0040 and A = $0200.
 ;===================================================================================================
 UNREACHABLE_00EA79:
 |00EA79| REP #$30

@@ -6659,6 +6659,8 @@ HandleRoomTranslucencyAndPalettes:
 
 ;===================================================================================================
 
+; Module0E_06 reaches this through the long wrapper.
+; ApplyPaletteFilter runs, and when $7EC007 is 0 it clears $7EC005, restores MODE from $010C, and clears SUBMODE and SUBSUB.
 UnusedInterfacePaletteRecovery:
 |02A178| JSL ApplyPaletteFilter
 
@@ -6713,7 +6715,8 @@ UnusedInterfacePaletteRecovery_long:
 |02A1A7| RTL
 
 ;===================================================================================================
-; Seems to be a staircase adjustment that only operates on the Y-axis
+; No label references this entry.
+; The high nibble of ROOM replaces the high nibble of $21, $E9, $0605, $0607, $0601, and $0603.
 ;===================================================================================================
 UNREACHABLE_02A1A8:
 |02A1A8| LDA.b $A0
@@ -7190,6 +7193,7 @@ OverworldOverlay_HandleRain:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_02A424:
 |02A424| db $08, $09, $02, $04, $02, $02, $02, $02
 |02A42C| db $02, $02, $02, $02, $02, $02, $02
@@ -8151,6 +8155,8 @@ BigMap16Update_long:
 
 ;===================================================================================================
 
+; No label references this entry.
+; It sets 16-bit mode, calls BigMap16Update_16bit_already, clears $0692, and returns long.
 UNREACHABLE_02AC62:
 |02AC62| REP #$30
 
@@ -18942,6 +18948,8 @@ CreateInitialNewScreenMapToScroll:
 
 ;===================================================================================================
 
+; No label references this entry.
+; $84 minus $0400 becomes $88, and $84 minus $0010 becomes $86, each masked to 5 bits.
 UNREACHABLE_02EDAF:
 |02EDAF| LDA.b $84
 |02EDB1| SEC
@@ -20650,6 +20658,7 @@ LoadSubOverlayMap32:
 
 ;===================================================================================================
 
+; No label references these two words.
 UNREACHABLE_02F5E3:
 |02F5E3| dw $0002, $0004
 
@@ -21774,6 +21783,7 @@ AssertTranslucencySwap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry. It clears LAYER and continues into RevertTranslucencySwap.
 #UNREACHABLE_02FD66:
 |02FD66| STZ.b $EE
 
