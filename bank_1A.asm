@@ -3421,6 +3421,7 @@ site *
 
 ;===================================================================================================
 
+;                   VOLL VOLR      Pitch      SRCN   ADSR   GAIN  Mult
 SFXInstruments:
 |1A9C00| dw $00E1, INSTRUMENT_DATA_SFX ; Transfer size, transfer address
 

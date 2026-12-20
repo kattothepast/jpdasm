@@ -88,6 +88,7 @@ site *
 
 ;===================================================================================================
 
+; SRCN, ADSR1, ADSR2, GAIN, MULT (big endian)
 InstrumentData:
 |19FB18| dw $00AE, INSTRUMENT_DATA ; Transfer size, transfer address
 

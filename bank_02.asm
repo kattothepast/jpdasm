@@ -16446,6 +16446,7 @@ PullBlocksTorchesFromROM:
 
 ;===================================================================================================
 
+; clears pot items that have been grabbed
 ResetPotTracking:
 |02D894| LDX.b #$3E
 |02D896| LDA.w #$0000

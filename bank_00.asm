@@ -18256,6 +18256,12 @@ NULL_00FFB7:
 
 ;===================================================================================================
 
+; native mode interrupt vectors
+; emulation mode interrupt vectors
+; Due to the high byte of the IRQ vector
+; the unused and BRK vectors essentially point to
+; |00FFFF| BRL ????
+; where ???? is the memory mirrored from $7E:0000
 InternalROMHeader:
 |00FFC0| db "ZELDANODENSETSU      "
 
