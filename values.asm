@@ -975,7 +975,7 @@
 ; 032 - Nothing
 ; 033 - Carpet ↔
 ; 034 - Carpet trim ↔
-; 035 - 	TODO: WEIRD DOOR OBJECT NEEDS INVESTIGATION
+; 035 - Dispatches to RoomDraw_DoorSwitcherer. Object data is dw $0000. Draws only when RMFLGCUR bit $1000 is set; otherwise sets bit $8000 of $04B0
 ; 036 - Drapes (north) ↔
 ; 037 - Drapes (west, odd) ↔
 ; 038 - Statues ↔
@@ -1091,10 +1091,10 @@
 ; 0A6 - Diagonal layer 2 mask A ◣
 ; 0A7 - Diagonal layer 2 mask A ◥
 ; 0A8 - Diagonal layer 2 mask A ◢
-; 0A9 - Diagonal layer 2 mask B ◤			TODO: VERIFY
-; 0AA - Diagonal layer 2 mask B ◣			TODO: VERIFY
-; 0AB - Diagonal layer 2 mask B ◥			TODO: VERIFY
-; 0AC - Diagonal layer 2 mask B ◢			TODO: VERIFY
+; 0A9 - Diagonal layer 2 mask B ◤. Dispatches to RoomDraw_DiagonalCeilingTopLeftB, the same routine as $0A5
+; 0AA - Diagonal layer 2 mask B ◣. Dispatches to RoomDraw_DiagonalCeilingBottomLeftB, the same routine as $0A6
+; 0AB - Diagonal layer 2 mask B ◥. Dispatches to RoomDraw_DiagonalCeilingTopRightB, the same routine as $0A7
+; 0AC - Diagonal layer 2 mask B ◢. Dispatches to RoomDraw_DiagonalCeilingBottomRightB, the same routine as $0A8
 ; 0AD - Nothing
 ; 0AE - Nothing
 ; 0AF - Nothing
@@ -1133,10 +1133,10 @@
 ; 0D0 - Nothing
 ; 0D1 - Icy floor A ⇲
 ; 0D2 - Icy floor B ⇲
-; 0D3 - Moving wall flag	TODO: WTF IS THIS?
-; 0D4 - Moving wall flag	TODO: WTF IS THIS?
-; 0D5 - Moving wall flag	TODO: WTF IS THIS?
-; 0D6 - Moving wall flag	TODO: WTF IS THIS?
+; 0D3 - Moving wall flag. Dispatches to RoomDraw_CheckIfWallIsMoved. Carry clear when $AE or $AF is $1C-$1F and the matching TAKEN bit is set; carry set otherwise. RoomDraw_MovingWallWest returns when carry is clear
+; 0D4 - Moving wall flag. Dispatches to RoomDraw_CheckIfWallIsMoved. Carry clear when $AE or $AF is $1C-$1F and the matching TAKEN bit is set; carry set otherwise. RoomDraw_MovingWallWest returns when carry is clear
+; 0D5 - Moving wall flag. Dispatches to RoomDraw_CheckIfWallIsMoved. Carry clear when $AE or $AF is $1C-$1F and the matching TAKEN bit is set; carry set otherwise. RoomDraw_MovingWallWest returns when carry is clear
+; 0D6 - Moving wall flag. Dispatches to RoomDraw_CheckIfWallIsMoved. Carry clear when $AE or $AF is $1C-$1F and the matching TAKEN bit is set; carry set otherwise. RoomDraw_MovingWallWest returns when carry is clear
 ; 0D7 - Layer 2 mask (medium) ⇲
 ; 0D8 - Flood water (large) ⇲
 ; 0D9 - Layer 2 swim mask ⇲
