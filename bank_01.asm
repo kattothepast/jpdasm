@@ -17464,6 +17464,7 @@ RoomData_PotItems_Room0003:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB6F| dw RoomData_PotItems_Room0004.
 RoomData_PotItems_Room0004:
 |01DDE9| dw $13CC : db $0A ; Bomb         xyz:{ 0x130, 0x130, U }
 |01DDEC| dw $13F0 : db $0A ; Bomb         xyz:{ 0x1C0, 0x130, U }
@@ -17479,6 +17480,7 @@ RoomData_PotItems_Room0008:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB79| dw RoomData_PotItems_Room0009.
 RoomData_PotItems_Room0009:
 |01DDF1| dw $040C : db $01 ; Green rupee  xyz:{ 0x030, 0x040, U }
 |01DDF4| dw $0430 : db $0B ; Heart        xyz:{ 0x0C0, 0x040, U }
@@ -17487,6 +17489,7 @@ RoomData_PotItems_Room0009:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB7B| dw RoomData_PotItems_Room000A.
 RoomData_PotItems_Room000A:
 |01DDFC| dw $0860 : db $0B ; Heart        xyz:{ 0x180, 0x080, U }
 |01DDFF| dw $0868 : db $0B ; Heart        xyz:{ 0x1A0, 0x080, U }
@@ -17497,6 +17500,7 @@ RoomData_PotItems_Room000A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB7D| dw RoomData_PotItems_Room000B.
 RoomData_PotItems_Room000B:
 |01DE0D| dw $03CA : db $0A ; Bomb         xyz:{ 0x128, 0x030, U }
 |01DE10| dw $0CCA : db $0A ; Bomb         xyz:{ 0x128, 0x0C0, U }
@@ -17513,6 +17517,7 @@ RoomData_PotItems_Room0010:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB89| dw RoomData_PotItems_Room0011.
 RoomData_PotItems_Room0011:
 |01DE15| dw $0F90 : db $0B ; Heart        xyz:{ 0x040, 0x0F0, U }
 |01DE18| dw $0FA0 : db $0B ; Heart        xyz:{ 0x080, 0x0F0, U }
@@ -17529,6 +17534,7 @@ RoomData_PotItems_Room0014:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB91| dw RoomData_PotItems_Room0015.
 RoomData_PotItems_Room0015:
 |01DE23| dw $0460 : db $0A ; Bomb         xyz:{ 0x180, 0x040, U }
 |01DE26| dw $0464 : db $0C ; Small magic  xyz:{ 0x190, 0x040, U }
@@ -17543,6 +17549,7 @@ RoomData_PotItems_Room0015:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB93| dw RoomData_PotItems_Room0016.
 RoomData_PotItems_Room0016:
 |01DE40| dw $03BC : db $0B ; Heart        xyz:{ 0x0F0, 0x030, U }
 |01DE43| dw $03C0 : db $0B ; Heart        xyz:{ 0x100, 0x030, U }
@@ -17557,6 +17564,7 @@ RoomData_PotItems_Room0016:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB95| dw RoomData_PotItems_Room0017.
 RoomData_PotItems_Room0017:
 |01DE5D| dw $0D64 : db $0B ; Heart        xyz:{ 0x190, 0x0D0, U }
 |01DE60| dw $0E64 : db $0B ; Heart        xyz:{ 0x190, 0x0E0, U }
@@ -17580,6 +17588,7 @@ RoomData_PotItems_Room0019:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB9B| dw RoomData_PotItems_Room001A.
 RoomData_PotItems_Room001A:
 |01DE83| dw $051C : db $0A ; Bomb         xyz:{ 0x070, 0x050, U }
 |01DE86| dw $0520 : db $0A ; Bomb         xyz:{ 0x080, 0x050, U }
@@ -17589,6 +17598,7 @@ RoomData_PotItems_Room001A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DB9D| dw RoomData_PotItems_Room001B.
 RoomData_PotItems_Room001B:
 |01DE91| dw $1714 : db $09 ; 5 arrows     xyz:{ 0x050, 0x170, U }
 |01DE94| dw $1728 : db $09 ; 5 arrows     xyz:{ 0x0A0, 0x170, U }
@@ -17602,22 +17612,26 @@ RoomData_PotItems_Room001D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBA3| dw RoomData_PotItems_Room001E.
 RoomData_PotItems_Room001E:
 |01DE99| dw $0954 : db $0A ; Bomb         xyz:{ 0x150, 0x090, U }
 |01DE9C| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBA5| dw RoomData_PotItems_Room001F.
 RoomData_PotItems_Room001F:
 |01DE9E| dw $191C : db $88 ; Switch       xyz:{ 0x070, 0x190, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBA7| dw RoomData_PotItems_Room0020.
 RoomData_PotItems_Room0020:
 |01DEA1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBA9| dw RoomData_PotItems_Room0021.
 RoomData_PotItems_Room0021:
 |01DEA3| dw $18A8 : db $0C ; Small magic  xyz:{ 0x0A0, 0x180, U }
 |01DEA6| dw $1C30 : db $0B ; Heart        xyz:{ 0x0C0, 0x1C0, U }
@@ -17625,11 +17639,13 @@ RoomData_PotItems_Room0021:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBAB| dw RoomData_PotItems_Room0022.
 RoomData_PotItems_Room0022:
 |01DEAC| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBAD| dw RoomData_PotItems_Room0023.
 RoomData_PotItems_Room0023:
 |01DEAE| dw $1A56 : db $01 ; Green rupee  xyz:{ 0x158, 0x1A0, U }
 |01DEB1| dw $1A5A : db $0B ; Heart        xyz:{ 0x168, 0x1A0, U }
@@ -17640,6 +17656,7 @@ RoomData_PotItems_Room0023:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBAF| dw RoomData_PotItems_Room0024.
 RoomData_PotItems_Room0024:
 |01DEBF| dw $040C : db $07 ; Blue rupee   xyz:{ 0x030, 0x040, U }
 |01DEC2| dw $0430 : db $0B ; Heart        xyz:{ 0x0C0, 0x040, U }
@@ -17648,11 +17665,13 @@ RoomData_PotItems_Room0024:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBB1| dw RoomData_PotItems_Room0025.
 RoomData_PotItems_Room0025:
 |01DECB| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBB3| dw RoomData_PotItems_Room0026.
 RoomData_PotItems_Room0026:
 |01DECD| dw $041C : db $0A ; Bomb         xyz:{ 0x070, 0x040, U }
 |01DED0| dw $080C : db $0C ; Small magic  xyz:{ 0x030, 0x080, U }
@@ -17663,6 +17682,7 @@ RoomData_PotItems_Room0026:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBB5| dw RoomData_PotItems_Room0027.
 RoomData_PotItems_Room0027:
 |01DEDE| dw $14A6 : db $0A ; Bomb         xyz:{ 0x098, 0x140, U }
 |01DEE1| dw $15D6 : db $0B ; Heart        xyz:{ 0x158, 0x150, U }
@@ -17680,6 +17700,7 @@ RoomData_PotItems_Room0029:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBBB| dw RoomData_PotItems_Room002A.
 RoomData_PotItems_Room002A:
 |01DEF2| dw $0C50 : db $01 ; Green rupee  xyz:{ 0x140, 0x0C0, U }
 |01DEF5| dw $1350 : db $0B ; Heart        xyz:{ 0x140, 0x130, U }
@@ -17687,6 +17708,7 @@ RoomData_PotItems_Room002A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBBD| dw RoomData_PotItems_Room002B.
 RoomData_PotItems_Room002B:
 |01DEFA| dw $0510 : db $0B ; Heart        xyz:{ 0x040, 0x050, U }
 |01DEFD| dw $052C : db $88 ; Switch       xyz:{ 0x0B0, 0x050, U }
@@ -17702,6 +17724,7 @@ RoomData_PotItems_Room002B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBBF| dw RoomData_PotItems_Room002C.
 RoomData_PotItems_Room002C:
 |01DF1A| dw $186C : db $0B ; Heart        xyz:{ 0x1B0, 0x180, U }
 |01DF1D| dw $1870 : db $0B ; Heart        xyz:{ 0x1C0, 0x180, U }
@@ -17715,6 +17738,7 @@ RoomData_PotItems_Room002E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBC5| dw RoomData_PotItems_Room002F.
 RoomData_PotItems_Room002F:
 |01DF22| dw $071C : db $0B ; Heart        xyz:{ 0x070, 0x070, U }
 |01DF25| dw $0720 : db $0B ; Heart        xyz:{ 0x080, 0x070, U }
@@ -17727,27 +17751,32 @@ RoomData_PotItems_Room002F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBC7| dw RoomData_PotItems_Room0030.
 RoomData_PotItems_Room0030:
 |01DF3A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBC9| dw RoomData_PotItems_Room0031.
 RoomData_PotItems_Room0031:
 |01DF3C| dw $1C5C : db $0A ; Bomb         xyz:{ 0x170, 0x1C0, U }
 |01DF3F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBCB| dw RoomData_PotItems_Room0032.
 RoomData_PotItems_Room0032:
 |01DF41| dw $0D1C : db $0C ; Small magic  xyz:{ 0x070, 0x0D0, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBCD| dw RoomData_PotItems_Room0033.
 RoomData_PotItems_Room0033:
 |01DF44| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBCF| dw RoomData_PotItems_Room0034.
 RoomData_PotItems_Room0034:
 |01DF46| dw $084E : db $07 ; Blue rupee   xyz:{ 0x138, 0x080, U }
 |01DF49| dw $085C : db $07 ; Blue rupee   xyz:{ 0x170, 0x080, U }
@@ -17755,6 +17784,7 @@ RoomData_PotItems_Room0034:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBD1| dw RoomData_PotItems_Room0035.
 RoomData_PotItems_Room0035:
 |01DF4E| dw $063C : db $08 ; Small key    xyz:{ 0x0F0, 0x060, U }
 |01DF51| dw $0814 : db $07 ; Blue rupee   xyz:{ 0x050, 0x080, U }
@@ -17769,6 +17799,7 @@ RoomData_PotItems_Room0035:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBD3| dw RoomData_PotItems_Room0036.
 RoomData_PotItems_Room0036:
 |01DF6B| dw $046C : db $0A ; Bomb         xyz:{ 0x1B0, 0x040, U }
 |01DF6E| dw $0470 : db $07 ; Blue rupee   xyz:{ 0x1C0, 0x040, U }
@@ -17778,12 +17809,14 @@ RoomData_PotItems_Room0036:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBD5| dw RoomData_PotItems_Room0037.
 RoomData_PotItems_Room0037:
 |01DF79| dw $063C : db $08 ; Small key    xyz:{ 0x0F0, 0x060, U }
 |01DF7C| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBD7| dw RoomData_PotItems_Room0038.
 RoomData_PotItems_Room0038:
 |01DF7E| dw $0CA4 : db $0A ; Bomb         xyz:{ 0x090, 0x0C0, U }
 |01DF81| dw $0DA4 : db $07 ; Blue rupee   xyz:{ 0x090, 0x0D0, U }
@@ -17793,6 +17826,7 @@ RoomData_PotItems_Room0038:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBD9| dw RoomData_PotItems_Room0039.
 RoomData_PotItems_Room0039:
 |01DF8C| dw $140C : db $0B ; Heart        xyz:{ 0x030, 0x140, U }
 |01DF8F| dw $1664 : db $0C ; Small magic  xyz:{ 0x190, 0x160, U }
@@ -17808,6 +17842,7 @@ RoomData_PotItems_Room003B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBDF| dw RoomData_PotItems_Room003C.
 RoomData_PotItems_Room003C:
 |01DF9A| dw $0818 : db $0C ; Small magic  xyz:{ 0x060, 0x080, U }
 |01DF9D| dw $0C40 : db $07 ; Blue rupee   xyz:{ 0x100, 0x0C0, U }
@@ -17820,6 +17855,7 @@ RoomData_PotItems_Room003C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBE1| dw RoomData_PotItems_Room003D.
 RoomData_PotItems_Room003D:
 |01DFB1| dw $0C4C : db $0A ; Bomb         xyz:{ 0x130, 0x0C0, U }
 |01DFB4| dw $0C70 : db $0A ; Bomb         xyz:{ 0x1C0, 0x0C0, U }
@@ -17832,6 +17868,7 @@ RoomData_PotItems_Room003D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBE3| dw RoomData_PotItems_Room003E.
 RoomData_PotItems_Room003E:
 |01DFC8| dw $0660 : db $0A ; Bomb         xyz:{ 0x180, 0x060, U }
 |01DFCB| dw $0664 : db $0C ; Small magic  xyz:{ 0x190, 0x060, U }
@@ -17841,6 +17878,7 @@ RoomData_PotItems_Room003E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBE5| dw RoomData_PotItems_Room003F.
 RoomData_PotItems_Room003F:
 |01DFD6| dw $190C : db $01 ; Green rupee  xyz:{ 0x030, 0x190, U }
 |01DFD9| dw $1914 : db $01 ; Green rupee  xyz:{ 0x050, 0x190, U }
@@ -17852,11 +17890,13 @@ RoomData_PotItems_Room003F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBE7| dw RoomData_PotItems_Room0040.
 RoomData_PotItems_Room0040:
 |01DFEB| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBE9| dw RoomData_PotItems_Room0041.
 RoomData_PotItems_Room0041:
 |01DFED| dw $0A64 : db $0B ; Heart        xyz:{ 0x190, 0x0A0, U }
 |01DFF0| dw $0F34 : db $01 ; Green rupee  xyz:{ 0x0D0, 0x0F0, U }
@@ -17865,11 +17905,13 @@ RoomData_PotItems_Room0041:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBEB| dw RoomData_PotItems_Room0042.
 RoomData_PotItems_Room0042:
 |01DFF9| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBED| dw RoomData_PotItems_Room0043.
 RoomData_PotItems_Room0043:
 |01DFFB| dw $0442 : db $09 ; 5 arrows     xyz:{ 0x108, 0x040, U }
 |01DFFE| dw $044E : db $0C ; Small magic  xyz:{ 0x138, 0x040, U }
@@ -17879,11 +17921,13 @@ RoomData_PotItems_Room0043:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBEF| dw RoomData_PotItems_Room0044.
 RoomData_PotItems_Room0044:
 |01E00A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBF1| dw RoomData_PotItems_Room0045.
 RoomData_PotItems_Room0045:
 |01E00C| dw $040C : db $09 ; 5 arrows     xyz:{ 0x030, 0x040, U }
 |01E00F| dw $0B6C : db $0B ; Heart        xyz:{ 0x1B0, 0x0B0, U }
@@ -17894,6 +17938,7 @@ RoomData_PotItems_Room0045:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBF3| dw RoomData_PotItems_Room0046.
 RoomData_PotItems_Room0046:
 |01E01D| dw $0560 : db $0B ; Heart        xyz:{ 0x180, 0x050, U }
 |01E020| dw $1B1C : db $0B ; Heart        xyz:{ 0x070, 0x1B0, U }
@@ -17907,6 +17952,7 @@ RoomData_PotItems_Room0048:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBF9| dw RoomData_PotItems_Room0049.
 RoomData_PotItems_Room0049:
 |01E025| dw $0F68 : db $0C ; Small magic  xyz:{ 0x1A0, 0x0F0, U }
 |01E028| dw $1068 : db $0C ; Small magic  xyz:{ 0x1A0, 0x100, U }
@@ -17918,6 +17964,7 @@ RoomData_PotItems_Room0049:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBFB| dw RoomData_PotItems_Room004A.
 RoomData_PotItems_Room004A:
 |01E039| dw $050E : db $88 ; Switch       xyz:{ 0x038, 0x050, U }
 |01E03C| dw $0520 : db $0A ; Bomb         xyz:{ 0x080, 0x050, U }
@@ -17933,6 +17980,7 @@ RoomData_PotItems_Room004A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DBFD| dw RoomData_PotItems_Room004B.
 RoomData_PotItems_Room004B:
 |01E059| dw $0614 : db $09 ; 5 arrows     xyz:{ 0x050, 0x060, U }
 |01E05C| dw $0628 : db $0B ; Heart        xyz:{ 0x0A0, 0x060, U }
@@ -17946,6 +17994,7 @@ RoomData_PotItems_Room004D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC03| dw RoomData_PotItems_Room004E.
 RoomData_PotItems_Room004E:
 |01E061| dw $0B8C : db $88 ; Switch       xyz:{ 0x030, 0x0B0, U }
 |01E064| dw $0C1C : db $0B ; Heart        xyz:{ 0x070, 0x0C0, U }
@@ -17953,11 +18002,13 @@ RoomData_PotItems_Room004E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC05| dw RoomData_PotItems_Room004F.
 RoomData_PotItems_Room004F:
 |01E06A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC07| dw RoomData_PotItems_Room0050.
 RoomData_PotItems_Room0050:
 |01E06C| dw $2660 : db $0B ; Heart        xyz:{ 0x180, 0x060, L }
 |01E06F| dw $2664 : db $0B ; Heart        xyz:{ 0x190, 0x060, L }
@@ -17968,6 +18019,7 @@ RoomData_PotItems_Room0051:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC0B| dw RoomData_PotItems_Room0052.
 RoomData_PotItems_Room0052:
 |01E074| dw $038A : db $0B ; Heart        xyz:{ 0x028, 0x030, U }
 |01E077| dw $1AC2 : db $0B ; Heart        xyz:{ 0x108, 0x1A0, U }
@@ -17975,6 +18027,7 @@ RoomData_PotItems_Room0052:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC0D| dw RoomData_PotItems_Room0053.
 RoomData_PotItems_Room0053:
 |01E07C| dw $0B5C : db $0B ; Heart        xyz:{ 0x170, 0x0B0, U }
 |01E07F| dw $0B60 : db $0C ; Small magic  xyz:{ 0x180, 0x0B0, U }
@@ -17984,6 +18037,7 @@ RoomData_PotItems_Room0053:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC0F| dw RoomData_PotItems_Room0054.
 RoomData_PotItems_Room0054:
 |01E08A| dw $19BA : db $07 ; Blue rupee   xyz:{ 0x0E8, 0x190, U }
 |01E08D| dw $1ABA : db $0B ; Heart        xyz:{ 0x0E8, 0x1A0, U }
@@ -17993,6 +18047,7 @@ RoomData_PotItems_Room0054:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC11| dw RoomData_PotItems_Room0055.
 RoomData_PotItems_Room0055:
 |01E098| dw $18E6 : db $0C ; Small magic  xyz:{ 0x198, 0x180, U }
 |01E09B| dw $19E6 : db $0C ; Small magic  xyz:{ 0x198, 0x190, U }
@@ -18000,6 +18055,7 @@ RoomData_PotItems_Room0055:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC13| dw RoomData_PotItems_Room0056.
 RoomData_PotItems_Room0056:
 |01E0A0| dw $0614 : db $0C ; Small magic  xyz:{ 0x050, 0x060, U }
 |01E0A3| dw $0628 : db $0C ; Small magic  xyz:{ 0x0A0, 0x060, U }
@@ -18016,6 +18072,7 @@ RoomData_PotItems_Room0056:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC15| dw RoomData_PotItems_Room0057.
 RoomData_PotItems_Room0057:
 |01E0C3| dw $075C : db $0D ; Full magic   xyz:{ 0x170, 0x070, U }
 |01E0C6| dw $140C : db $0C ; Small magic  xyz:{ 0x030, 0x140, U }
@@ -18029,6 +18086,7 @@ RoomData_PotItems_Room0057:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC17| dw RoomData_PotItems_Room0058.
 RoomData_PotItems_Room0058:
 |01E0DD| dw $0560 : db $0A ; Bomb         xyz:{ 0x180, 0x050, U }
 |01E0E0| dw $0564 : db $0C ; Small magic  xyz:{ 0x190, 0x050, U }
@@ -18042,22 +18100,26 @@ RoomData_PotItems_Room0058:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC19| dw RoomData_PotItems_Room0059.
 RoomData_PotItems_Room0059:
 |01E0F7| dw $2B1A : db $0B ; Heart        xyz:{ 0x068, 0x0B0, L }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC1B| dw RoomData_PotItems_Room005A.
 RoomData_PotItems_Room005A:
 |01E0FA| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC1D| dw RoomData_PotItems_Room005B.
 RoomData_PotItems_Room005B:
 |01E0FC| dw $25DE : db $88 ; Switch       xyz:{ 0x178, 0x050, L }
 |01E0FF| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC1F| dw RoomData_PotItems_Room005C.
 RoomData_PotItems_Room005C:
 |01E101| dw $165E : db $0A ; Bomb         xyz:{ 0x178, 0x160, U }
 |01E104| dw $1A5E : db $0D ; Full magic   xyz:{ 0x178, 0x1A0, U }
@@ -18065,6 +18127,7 @@ RoomData_PotItems_Room005C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC21| dw RoomData_PotItems_Room005D.
 RoomData_PotItems_Room005D:
 |01E109| dw $0510 : db $0A ; Bomb         xyz:{ 0x040, 0x050, U }
 |01E10C| dw $052C : db $07 ; Blue rupee   xyz:{ 0x0B0, 0x050, U }
@@ -18078,6 +18141,7 @@ RoomData_PotItems_Room005D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC23| dw RoomData_PotItems_Room005E.
 RoomData_PotItems_Room005E:
 |01E123| dw $045C : db $0C ; Small magic  xyz:{ 0x170, 0x040, U }
 |01E126| dw $0460 : db $0C ; Small magic  xyz:{ 0x180, 0x040, U }
@@ -18087,29 +18151,34 @@ RoomData_PotItems_Room005E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC25| dw RoomData_PotItems_Room005F.
 RoomData_PotItems_Room005F:
 |01E131| dw $1B2C : db $88 ; Switch       xyz:{ 0x0B0, 0x1B0, U }
 |01E134| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC27| dw RoomData_PotItems_Room0060.
 RoomData_PotItems_Room0060:
 |01E136| dw $044C : db $0B ; Heart        xyz:{ 0x130, 0x040, U }
 |01E139| dw $0470 : db $0B ; Heart        xyz:{ 0x1C0, 0x040, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC29| dw RoomData_PotItems_Room0061.
 RoomData_PotItems_Room0061:
 |01E13C| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC2B| dw RoomData_PotItems_Room0062.
 RoomData_PotItems_Room0062:
 |01E13E| dw $15D0 : db $0B ; Heart        xyz:{ 0x140, 0x150, U }
 |01E141| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC2D| dw RoomData_PotItems_Room0063.
 RoomData_PotItems_Room0063:
 |01E143| dw $0830 : db $0B ; Heart        xyz:{ 0x0C0, 0x080, U }
 |01E146| dw $0C0C : db $08 ; Small key    xyz:{ 0x030, 0x0C0, U }
@@ -18117,6 +18186,7 @@ RoomData_PotItems_Room0063:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC2F| dw RoomData_PotItems_Room0064.
 RoomData_PotItems_Room0064:
 |01E14B| dw $160C : db $0A ; Bomb         xyz:{ 0x030, 0x160, U }
 |01E14E| dw $1610 : db $0A ; Bomb         xyz:{ 0x040, 0x160, U }
@@ -18129,6 +18199,7 @@ RoomData_PotItems_Room0064:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC31| dw RoomData_PotItems_Room0065.
 RoomData_PotItems_Room0065:
 |01E162| dw $1C64 : db $0A ; Bomb         xyz:{ 0x190, 0x1C0, U }
 |01E165| dw $1C68 : db $0A ; Bomb         xyz:{ 0x1A0, 0x1C0, U }
@@ -18136,6 +18207,7 @@ RoomData_PotItems_Room0065:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC33| dw RoomData_PotItems_Room0066.
 RoomData_PotItems_Room0066:
 |01E16A| dw $2530 : db $09 ; 5 arrows     xyz:{ 0x0C0, 0x050, L }
 |01E16D| dw $2534 : db $0A ; Bomb         xyz:{ 0x0D0, 0x050, L }
@@ -18151,6 +18223,7 @@ RoomData_PotItems_Room0066:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC35| dw RoomData_PotItems_Room0067.
 RoomData_PotItems_Room0067:
 |01E18A| dw $070C : db $09 ; 5 arrows     xyz:{ 0x030, 0x070, U }
 |01E18D| dw $0730 : db $0C ; Small magic  xyz:{ 0x0C0, 0x070, U }
@@ -18163,6 +18236,7 @@ RoomData_PotItems_Room0067:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC37| dw RoomData_PotItems_Room0068.
 RoomData_PotItems_Room0068:
 |01E1A1| dw $0740 : db $0B ; Heart        xyz:{ 0x100, 0x070, U }
 |01E1A4| dw $0758 : db $0C ; Small magic  xyz:{ 0x160, 0x070, U }
@@ -18179,6 +18253,7 @@ RoomData_PotItems_Room006A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC3D| dw RoomData_PotItems_Room006B.
 RoomData_PotItems_Room006B:
 |01E1B2| dw $051C : db $0B ; Heart        xyz:{ 0x070, 0x050, U }
 |01E1B5| dw $082C : db $0C ; Small magic  xyz:{ 0x0B0, 0x080, U }
@@ -18188,6 +18263,7 @@ RoomData_PotItems_Room006B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC3F| dw RoomData_PotItems_Room006C.
 RoomData_PotItems_Room006C:
 |01E1C0| dw $0614 : db $0B ; Heart        xyz:{ 0x050, 0x060, U }
 |01E1C3| dw $0628 : db $09 ; 5 arrows     xyz:{ 0x0A0, 0x060, U }
@@ -18197,6 +18273,7 @@ RoomData_PotItems_Room006C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC41| dw RoomData_PotItems_Room006D.
 RoomData_PotItems_Room006D:
 |01E1CE| dw $1A1C : db $0B ; Heart        xyz:{ 0x070, 0x1A0, U }
 |01E1D1| dw $1A20 : db $0B ; Heart        xyz:{ 0x080, 0x1A0, U }
@@ -18215,6 +18292,7 @@ RoomData_PotItems_Room0072:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC4D| dw RoomData_PotItems_Room0073.
 RoomData_PotItems_Room0073:
 |01E1DC| dw $159A : db $09 ; 5 arrows     xyz:{ 0x068, 0x150, U }
 |01E1DF| dw $159E : db $01 ; Green rupee  xyz:{ 0x078, 0x150, U }
@@ -18230,6 +18308,7 @@ RoomData_PotItems_Room0073:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC4F| dw RoomData_PotItems_Room0074.
 RoomData_PotItems_Room0074:
 |01E1FC| dw $051E : db $0C ; Small magic  xyz:{ 0x078, 0x050, U }
 |01E1FF| dw $053E : db $88 ; Switch       xyz:{ 0x0F8, 0x050, U }
@@ -18242,6 +18321,7 @@ RoomData_PotItems_Room0074:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC51| dw RoomData_PotItems_Room0075.
 RoomData_PotItems_Room0075:
 |01E213| dw $1694 : db $0C ; Small magic  xyz:{ 0x050, 0x160, U }
 |01E216| dw $16A0 : db $09 ; 5 arrows     xyz:{ 0x080, 0x160, U }
@@ -18250,6 +18330,7 @@ RoomData_PotItems_Room0075:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC53| dw RoomData_PotItems_Room0076.
 RoomData_PotItems_Room0076:
 |01E21E| dw $0C70 : db $0B ; Heart        xyz:{ 0x1C0, 0x0C0, U }
 |01E221| dw $1754 : db $0B ; Heart        xyz:{ 0x150, 0x170, U }
@@ -18266,6 +18347,7 @@ RoomData_PotItems_Room007A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC5D| dw RoomData_PotItems_Room007B.
 RoomData_PotItems_Room007B:
 |01E229| dw $043C : db $0B ; Heart        xyz:{ 0x0F0, 0x040, U }
 |01E22C| dw $0440 : db $08 ; Small key    xyz:{ 0x100, 0x040, U }
@@ -18273,6 +18355,7 @@ RoomData_PotItems_Room007B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC5F| dw RoomData_PotItems_Room007C.
 RoomData_PotItems_Room007C:
 |01E231| dw $041C : db $0B ; Heart        xyz:{ 0x070, 0x040, U }
 |01E234| dw $0420 : db $0B ; Heart        xyz:{ 0x080, 0x040, U }
@@ -18280,6 +18363,7 @@ RoomData_PotItems_Room007C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC61| dw RoomData_PotItems_Room007D.
 RoomData_PotItems_Room007D:
 |01E239| dw $0670 : db $0B ; Heart        xyz:{ 0x1C0, 0x060, U }
 |01E23C| dw $146C : db $09 ; 5 arrows     xyz:{ 0x1B0, 0x140, U }
@@ -18289,6 +18373,7 @@ RoomData_PotItems_Room007D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC63| dw RoomData_PotItems_Room007E.
 RoomData_PotItems_Room007E:
 |01E247| dw $0F56 : db $0B ; Heart        xyz:{ 0x158, 0x0F0, U }
 |01E24A| dw $1A52 : db $0C ; Small magic  xyz:{ 0x148, 0x1A0, U }
@@ -18296,11 +18381,13 @@ RoomData_PotItems_Room007E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC65| dw RoomData_PotItems_Room007F.
 RoomData_PotItems_Room007F:
 |01E250| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC67| dw RoomData_PotItems_Room0080.
 RoomData_PotItems_Room0080:
 |01E252| dw $0430 : db $0B ; Heart        xyz:{ 0x0C0, 0x040, U }
 |01E255| dw $0434 : db $0B ; Heart        xyz:{ 0x0D0, 0x040, U }
@@ -18308,17 +18395,20 @@ RoomData_PotItems_Room0080:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC69| dw RoomData_PotItems_Room0081.
 RoomData_PotItems_Room0081:
 |01E25B| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC6B| dw RoomData_PotItems_Room0082.
 RoomData_PotItems_Room0082:
 |01E25D| dw $324C : db $0B ; Heart        xyz:{ 0x130, 0x120, L }
 |01E260| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC6D| dw RoomData_PotItems_Room0083.
 RoomData_PotItems_Room0083:
 |01E262| dw $044C : db $09 ; 5 arrows     xyz:{ 0x130, 0x040, U }
 |01E265| dw $0450 : db $01 ; Green rupee  xyz:{ 0x140, 0x040, U }
@@ -18328,6 +18418,7 @@ RoomData_PotItems_Room0083:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC6F| dw RoomData_PotItems_Room0084.
 RoomData_PotItems_Room0084:
 |01E270| dw $0718 : db $09 ; 5 arrows     xyz:{ 0x060, 0x070, U }
 |01E273| dw $0764 : db $09 ; 5 arrows     xyz:{ 0x190, 0x070, U }
@@ -18335,17 +18426,20 @@ RoomData_PotItems_Room0084:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC71| dw RoomData_PotItems_Room0085.
 RoomData_PotItems_Room0085:
 |01E278| dw $1C2C : db $0B ; Heart        xyz:{ 0x0B0, 0x1C0, U }
 |01E27B| dw $1C30 : db $09 ; 5 arrows     xyz:{ 0x0C0, 0x1C0, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC73| dw RoomData_PotItems_Room0086.
 RoomData_PotItems_Room0086:
 |01E27E| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC75| dw RoomData_PotItems_Room0087.
 RoomData_PotItems_Room0087:
 |01E280| dw $144C : db $0C ; Small magic  xyz:{ 0x130, 0x140, U }
 |01E283| dw $1470 : db $0D ; Full magic   xyz:{ 0x1C0, 0x140, U }
@@ -18360,6 +18454,7 @@ RoomData_PotItems_Room008A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC7D| dw RoomData_PotItems_Room008B.
 RoomData_PotItems_Room008B:
 |01E288| dw $0C70 : db $08 ; Small key    xyz:{ 0x1C0, 0x0C0, U }
 |01E28B| dw $0920 : db $0C ; Small magic  xyz:{ 0x080, 0x090, U }
@@ -18368,6 +18463,7 @@ RoomData_PotItems_Room008B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC7F| dw RoomData_PotItems_Room008C.
 RoomData_PotItems_Room008C:
 |01E293| dw $0C4C : db $88 ; Switch       xyz:{ 0x130, 0x0C0, U }
 |01E296| dw $0C70 : db $0C ; Small magic  xyz:{ 0x1C0, 0x0C0, U }
@@ -18380,6 +18476,7 @@ RoomData_PotItems_Room008C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC81| dw RoomData_PotItems_Room008D.
 RoomData_PotItems_Room008D:
 |01E2AA| dw $0ECC : db $0D ; Full magic   xyz:{ 0x130, 0x0E0, U }
 |01E2AD| dw $171C : db $0B ; Heart        xyz:{ 0x070, 0x170, U }
@@ -18389,6 +18486,7 @@ RoomData_PotItems_Room008D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC83| dw RoomData_PotItems_Room008E.
 RoomData_PotItems_Room008E:
 |01E2B8| dw $0550 : db $09 ; 5 arrows     xyz:{ 0x140, 0x050, U }
 
@@ -18401,17 +18499,20 @@ RoomData_PotItems_Room0090:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC89| dw RoomData_PotItems_Room0091.
 RoomData_PotItems_Room0091:
 |01E2BD| dw $0454 : db $0B ; Heart        xyz:{ 0x150, 0x040, U }
 |01E2C0| dw $0468 : db $0C ; Small magic  xyz:{ 0x1A0, 0x040, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC8B| dw RoomData_PotItems_Room0092.
 RoomData_PotItems_Room0092:
 |01E2C3| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC8D| dw RoomData_PotItems_Room0093.
 RoomData_PotItems_Room0093:
 |01E2C5| dw $071C : db $88 ; Switch       xyz:{ 0x070, 0x070, U }
 |01E2C8| dw $0760 : db $0B ; Heart        xyz:{ 0x180, 0x070, U }
@@ -18425,6 +18526,7 @@ RoomData_PotItems_Room0095:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC93| dw RoomData_PotItems_Room0096.
 RoomData_PotItems_Room0096:
 |01E2CD| dw $1120 : db $0C ; Small magic  xyz:{ 0x080, 0x110, U }
 |01E2D0| dw $1820 : db $0C ; Small magic  xyz:{ 0x080, 0x180, U }
@@ -18440,17 +18542,20 @@ RoomData_PotItems_Room0098:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC99| dw RoomData_PotItems_Room0099.
 RoomData_PotItems_Room0099:
 |01E2DB| dw $1428 : db $0C ; Small magic  xyz:{ 0x0A0, 0x140, U }
 |01E2DE| dw $1454 : db $0B ; Heart        xyz:{ 0x150, 0x140, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC9B| dw RoomData_PotItems_Room009A.
 RoomData_PotItems_Room009A:
 |01E2E1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC9D| dw RoomData_PotItems_Room009B.
 RoomData_PotItems_Room009B:
 |01E2E3| dw $0430 : db $0C ; Small magic  xyz:{ 0x0C0, 0x040, U }
 |01E2E6| dw $0C30 : db $08 ; Small key    xyz:{ 0x0C0, 0x0C0, U }
@@ -18458,6 +18563,7 @@ RoomData_PotItems_Room009B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DC9F| dw RoomData_PotItems_Room009C.
 RoomData_PotItems_Room009C:
 |01E2EB| dw $0838 : db $0C ; Small magic  xyz:{ 0x0E0, 0x080, U }
 |01E2EE| dw $0938 : db $09 ; 5 arrows     xyz:{ 0x0E0, 0x090, U }
@@ -18465,17 +18571,20 @@ RoomData_PotItems_Room009C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCA1| dw RoomData_PotItems_Room009D.
 RoomData_PotItems_Room009D:
 |01E2F3| dw $044C : db $0A ; Bomb         xyz:{ 0x130, 0x040, U }
 |01E2F6| dw $0454 : db $0C ; Small magic  xyz:{ 0x150, 0x040, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCA3| dw RoomData_PotItems_Room009E.
 RoomData_PotItems_Room009E:
 |01E2F9| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCA5| dw RoomData_PotItems_Room009F.
 RoomData_PotItems_Room009F:
 |01E2FB| dw $138A : db $0B ; Heart        xyz:{ 0x028, 0x130, U }
 |01E2FE| dw $13B2 : db $0B ; Heart        xyz:{ 0x0C8, 0x130, U }
@@ -18487,11 +18596,13 @@ RoomData_PotItems_Room009F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCA7| dw RoomData_PotItems_Room00A0.
 RoomData_PotItems_Room00A0:
 |01E310| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCA9| dw RoomData_PotItems_Room00A1.
 RoomData_PotItems_Room00A1:
 |01E312| dw $0696 : db $08 ; Small key    xyz:{ 0x058, 0x060, U }
 |01E315| dw $0B64 : db $0C ; Small magic  xyz:{ 0x190, 0x0B0, U }
@@ -18503,6 +18614,7 @@ RoomData_PotItems_Room00A1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCAB| dw RoomData_PotItems_Room00A2.
 RoomData_PotItems_Room00A2:
 |01E326| dw $1C0C : db $0D ; Full magic   xyz:{ 0x030, 0x1C0, U }
 
@@ -18518,6 +18630,7 @@ RoomData_PotItems_Room00A7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCB7| dw RoomData_PotItems_Room00A8.
 RoomData_PotItems_Room00A8:
 |01E32B| dw $138A : db $0B ; Heart        xyz:{ 0x028, 0x130, U }
 |01E32E| dw $181E : db $01 ; Green rupee  xyz:{ 0x078, 0x180, U }
@@ -18525,6 +18638,7 @@ RoomData_PotItems_Room00A8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCB9| dw RoomData_PotItems_Room00A9.
 RoomData_PotItems_Room00A9:
 |01E333| dw $2B90 : db $09 ; 5 arrows     xyz:{ 0x040, 0x0B0, L }
 |01E336| dw $2BEC : db $09 ; 5 arrows     xyz:{ 0x1B0, 0x0B0, L }
@@ -18536,6 +18650,7 @@ RoomData_PotItems_Room00A9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCBB| dw RoomData_PotItems_Room00AA.
 RoomData_PotItems_Room00AA:
 |01E347| dw $05D4 : db $0B ; Heart        xyz:{ 0x150, 0x050, U }
 |01E34A| dw $085E : db $88 ; Switch       xyz:{ 0x178, 0x080, U }
@@ -18546,6 +18661,7 @@ RoomData_PotItems_Room00AA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCBD| dw RoomData_PotItems_Room00AB.
 RoomData_PotItems_Room00AB:
 |01E358| dw $1814 : db $08 ; Small key    xyz:{ 0x050, 0x180, U }
 
@@ -18558,16 +18674,19 @@ RoomData_PotItems_Room00AD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCC3| dw RoomData_PotItems_Room00AE.
 RoomData_PotItems_Room00AE:
 |01E35D| dw $0C4C : db $88 ; Switch       xyz:{ 0x130, 0x0C0, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCC5| dw RoomData_PotItems_Room00AF.
 RoomData_PotItems_Room00AF:
 |01E360| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCC7| dw RoomData_PotItems_Room00B0.
 RoomData_PotItems_Room00B0:
 |01E362| dw $1514 : db $0A ; Bomb         xyz:{ 0x050, 0x150, U }
 |01E365| dw $151C : db $01 ; Green rupee  xyz:{ 0x070, 0x150, U }
@@ -18583,6 +18702,7 @@ RoomData_PotItems_Room00B0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCC9| dw RoomData_PotItems_Room00B1.
 RoomData_PotItems_Room00B1:
 |01E382| dw $044C : db $0B ; Heart        xyz:{ 0x130, 0x040, U }
 |01E385| dw $0470 : db $01 ; Green rupee  xyz:{ 0x1C0, 0x040, U }
@@ -18590,6 +18710,7 @@ RoomData_PotItems_Room00B1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCCB| dw RoomData_PotItems_Room00B2.
 RoomData_PotItems_Room00B2:
 |01E38A| dw $2830 : db $01 ; Green rupee  xyz:{ 0x0C0, 0x080, L }
 |01E38D| dw $284C : db $01 ; Green rupee  xyz:{ 0x130, 0x080, L }
@@ -18598,6 +18719,7 @@ RoomData_PotItems_Room00B2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCCD| dw RoomData_PotItems_Room00B3.
 RoomData_PotItems_Room00B3:
 |01E395| dw $140C : db $08 ; Small key    xyz:{ 0x030, 0x140, U }
 |01E398| dw $1430 : db $0C ; Small magic  xyz:{ 0x0C0, 0x140, U }
@@ -18606,6 +18728,7 @@ RoomData_PotItems_Room00B3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCCF| dw RoomData_PotItems_Room00B4.
 RoomData_PotItems_Room00B4:
 |01E3A0| dw $1C2C : db $0D ; Full magic   xyz:{ 0x0B0, 0x1C0, U }
 |01E3A3| dw $1C30 : db $0B ; Heart        xyz:{ 0x0C0, 0x1C0, U }
@@ -18613,6 +18736,7 @@ RoomData_PotItems_Room00B4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCD1| dw RoomData_PotItems_Room00B5.
 RoomData_PotItems_Room00B5:
 |01E3A8| dw $0470 : db $07 ; Blue rupee   xyz:{ 0x1C0, 0x040, U }
 |01E3AB| dw $0F70 : db $0B ; Heart        xyz:{ 0x1C0, 0x0F0, U }
@@ -18624,18 +18748,21 @@ RoomData_PotItems_Room00B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCD3| dw RoomData_PotItems_Room00B6.
 RoomData_PotItems_Room00B6:
 |01E3BC| dw $095E : db $0D ; Full magic   xyz:{ 0x178, 0x090, U }
 |01E3BF| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCD5| dw RoomData_PotItems_Room00B7.
 RoomData_PotItems_Room00B7:
 |01E3C1| dw $051E : db $0C ; Small magic  xyz:{ 0x078, 0x050, U }
 |01E3C4| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCD7| dw RoomData_PotItems_Room00B8.
 RoomData_PotItems_Room00B8:
 |01E3C6| dw $0D60 : db $88 ; Switch       xyz:{ 0x180, 0x0D0, U }
 |01E3C9| dw $1058 : db $0B ; Heart        xyz:{ 0x160, 0x100, U }
@@ -18644,6 +18771,7 @@ RoomData_PotItems_Room00B8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCD9| dw RoomData_PotItems_Room00B9.
 RoomData_PotItems_Room00B9:
 |01E3D1| dw $125C : db $01 ; Green rupee  xyz:{ 0x170, 0x120, U }
 |01E3D4| dw $1260 : db $07 ; Blue rupee   xyz:{ 0x180, 0x120, U }
@@ -18653,6 +18781,7 @@ RoomData_PotItems_Room00B9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCDB| dw RoomData_PotItems_Room00BA.
 RoomData_PotItems_Room00BA:
 |01E3DF| dw $045E : db $01 ; Green rupee  xyz:{ 0x178, 0x040, U }
 |01E3E2| dw $064C : db $0B ; Heart        xyz:{ 0x130, 0x060, U }
@@ -18663,11 +18792,13 @@ RoomData_PotItems_Room00BA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCDD| dw RoomData_PotItems_Room00BB.
 RoomData_PotItems_Room00BB:
 |01E3F1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCDF| dw RoomData_PotItems_Room00BC.
 RoomData_PotItems_Room00BC:
 |01E3F3| dw $038A : db $0A ; Bomb         xyz:{ 0x028, 0x030, U }
 |01E3F6| dw $03B2 : db $88 ; Switch       xyz:{ 0x0C8, 0x030, U }
@@ -18685,17 +18816,20 @@ RoomData_PotItems_Room00BC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCE1| dw RoomData_PotItems_Room00BD.
 RoomData_PotItems_Room00BD:
 |01E41A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCE3| dw RoomData_PotItems_Room00BE.
 RoomData_PotItems_Room00BE:
 |01E41C| dw $195C : db $88 ; Switch       xyz:{ 0x170, 0x190, U }
 |01E41F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCE5| dw RoomData_PotItems_Room00BF.
 RoomData_PotItems_Room00BF:
 |01E421| dw $1428 : db $09 ; 5 arrows     xyz:{ 0x0A0, 0x140, U }
 |01E424| dw $142C : db $0B ; Heart        xyz:{ 0x0B0, 0x140, U }
@@ -18707,6 +18841,7 @@ RoomData_PotItems_Room00BF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCE7| dw RoomData_PotItems_Room00C0.
 RoomData_PotItems_Room00C0:
 |01E435| dw $0A30 : db $0A ; Bomb         xyz:{ 0x0C0, 0x0A0, U }
 |01E438| dw $0E0C : db $07 ; Blue rupee   xyz:{ 0x030, 0x0E0, U }
@@ -18715,11 +18850,13 @@ RoomData_PotItems_Room00C0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCE9| dw RoomData_PotItems_Room00C1.
 RoomData_PotItems_Room00C1:
 |01E441| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCEB| dw RoomData_PotItems_Room00C2.
 RoomData_PotItems_Room00C2:
 |01E443| dw $07B4 : db $88 ; Switch       xyz:{ 0x0D0, 0x070, U }
 |01E446| dw $2E64 : db $0C ; Small magic  xyz:{ 0x190, 0x0E0, L }
@@ -18728,11 +18865,13 @@ RoomData_PotItems_Room00C2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCED| dw RoomData_PotItems_Room00C3.
 RoomData_PotItems_Room00C3:
 |01E44F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCEF| dw RoomData_PotItems_Room00C4.
 RoomData_PotItems_Room00C4:
 |01E451| dw $0954 : db $0A ; Bomb         xyz:{ 0x150, 0x090, U }
 |01E454| dw $0E18 : db $0B ; Heart        xyz:{ 0x060, 0x0E0, U }
@@ -18745,11 +18884,13 @@ RoomData_PotItems_Room00C4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCF1| dw RoomData_PotItems_Room00C5.
 RoomData_PotItems_Room00C5:
 |01E469| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCF3| dw RoomData_PotItems_Room00C6.
 RoomData_PotItems_Room00C6:
 |01E46B| dw $070C : db $0D ; Full magic   xyz:{ 0x030, 0x070, U }
 |01E46E| dw $190C : db $0B ; Heart        xyz:{ 0x030, 0x190, U }
@@ -18757,6 +18898,7 @@ RoomData_PotItems_Room00C6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCF5| dw RoomData_PotItems_Room00C7.
 RoomData_PotItems_Room00C7:
 |01E473| dw $0A0C : db $0B ; Heart        xyz:{ 0x030, 0x0A0, U }
 |01E476| dw $0B0C : db $0D ; Full magic   xyz:{ 0x030, 0x0B0, U }
@@ -18765,11 +18907,13 @@ RoomData_PotItems_Room00C7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCF7| dw RoomData_PotItems_Room00C8.
 RoomData_PotItems_Room00C8:
 |01E47F| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCF9| dw RoomData_PotItems_Room00C9.
 RoomData_PotItems_Room00C9:
 |01E481| dw $161E : db $01 ; Green rupee  xyz:{ 0x078, 0x160, U }
 |01E484| dw $165E : db $01 ; Green rupee  xyz:{ 0x178, 0x160, U }
@@ -18777,11 +18921,13 @@ RoomData_PotItems_Room00C9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCFB| dw RoomData_PotItems_Room00CA.
 RoomData_PotItems_Room00CA:
 |01E48A| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCFD| dw RoomData_PotItems_Room00CB.
 RoomData_PotItems_Room00CB:
 |01E48C| dw $1058 : db $0B ; Heart        xyz:{ 0x160, 0x100, U }
 |01E48F| dw $1C58 : db $07 ; Blue rupee   xyz:{ 0x160, 0x1C0, U }
@@ -18789,6 +18935,7 @@ RoomData_PotItems_Room00CB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DCFF| dw RoomData_PotItems_Room00CC.
 RoomData_PotItems_Room00CC:
 |01E494| dw $0424 : db $07 ; Blue rupee   xyz:{ 0x090, 0x040, U }
 |01E497| dw $0470 : db $0B ; Heart        xyz:{ 0x1C0, 0x040, U }
@@ -18797,11 +18944,13 @@ RoomData_PotItems_Room00CC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD01| dw RoomData_PotItems_Room00CD.
 RoomData_PotItems_Room00CD:
 |01E4A0| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD03| dw RoomData_PotItems_Room00CE.
 RoomData_PotItems_Room00CE:
 |01E4A2| dw $084C : db $0C ; Small magic  xyz:{ 0x130, 0x080, U }
 |01E4A5| dw $0850 : db $0C ; Small magic  xyz:{ 0x140, 0x080, U }
@@ -18811,11 +18960,13 @@ RoomData_PotItems_Room00CE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD05| dw RoomData_PotItems_Room00CF.
 RoomData_PotItems_Room00CF:
 |01E4B1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD07| dw RoomData_PotItems_Room00D0.
 RoomData_PotItems_Room00D0:
 |01E4B3| dw $059E : db $0C ; Small magic  xyz:{ 0x078, 0x050, U }
 |01E4B6| dw $0B8C : db $01 ; Green rupee  xyz:{ 0x030, 0x0B0, U }
@@ -18828,6 +18979,7 @@ RoomData_PotItems_Room00D0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD09| dw RoomData_PotItems_Room00D1.
 RoomData_PotItems_Room00D1:
 |01E4CA| dw $0430 : db $0D ; Full magic   xyz:{ 0x0C0, 0x040, U }
 |01E4CD| dw $044C : db $01 ; Green rupee  xyz:{ 0x130, 0x040, U }
@@ -18846,17 +18998,20 @@ RoomData_PotItems_Room00D5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD13| dw RoomData_PotItems_Room00D6.
 RoomData_PotItems_Room00D6:
 |01E4DB| dw $165C : db $0D ; Full magic   xyz:{ 0x170, 0x160, U }
 |01E4DE| dw $1660 : db $0A ; Bomb         xyz:{ 0x180, 0x160, U }
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD15| dw RoomData_PotItems_Room00D7.
 RoomData_PotItems_Room00D7:
 |01E4E1| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD17| dw RoomData_PotItems_Room00D8.
 RoomData_PotItems_Room00D8:
 |01E4E3| dw $08CA : db $0B ; Heart        xyz:{ 0x128, 0x080, U }
 |01E4E6| dw $08F2 : db $09 ; 5 arrows     xyz:{ 0x1C8, 0x080, U }
@@ -18870,6 +19025,7 @@ RoomData_PotItems_Room00D8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD19| dw RoomData_PotItems_Room00D9.
 RoomData_PotItems_Room00D9:
 |01E4FD| dw $145C : db $09 ; 5 arrows     xyz:{ 0x170, 0x140, U }
 |01E500| dw $1C5C : db $0B ; Heart        xyz:{ 0x170, 0x1C0, U }
@@ -18877,6 +19033,7 @@ RoomData_PotItems_Room00D9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD1B| dw RoomData_PotItems_Room00DA.
 RoomData_PotItems_Room00DA:
 |01E505| dw $1718 : db $09 ; 5 arrows     xyz:{ 0x060, 0x170, U }
 |01E508| dw $1724 : db $09 ; 5 arrows     xyz:{ 0x090, 0x170, U }
@@ -18886,6 +19043,7 @@ RoomData_PotItems_Room00DA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD1D| dw RoomData_PotItems_Room00DB.
 RoomData_PotItems_Room00DB:
 |01E513| dw $0470 : db $07 ; Blue rupee   xyz:{ 0x1C0, 0x040, U }
 |01E516| dw $1058 : db $0B ; Heart        xyz:{ 0x160, 0x100, U }
@@ -18893,6 +19051,7 @@ RoomData_PotItems_Room00DB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD1F| dw RoomData_PotItems_Room00DC.
 RoomData_PotItems_Room00DC:
 |01E51B| dw $0438 : db $07 ; Blue rupee   xyz:{ 0x0E0, 0x040, U }
 |01E51E| dw $0470 : db $0A ; Bomb         xyz:{ 0x1C0, 0x040, U }
@@ -18909,6 +19068,7 @@ RoomData_PotItems_Room00DF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD27| dw RoomData_PotItems_Room00E0.
 RoomData_PotItems_Room00E0:
 |01E529| dw $0818 : db $0B ; Heart        xyz:{ 0x060, 0x080, U }
 
@@ -18921,12 +19081,14 @@ RoomData_PotItems_Room00E2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD2D| dw RoomData_PotItems_Room00E3.
 RoomData_PotItems_Room00E3:
 |01E52E| dw $3964 : db $01 ; Green rupee  xyz:{ 0x190, 0x190, L }
 |01E531| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD2F| dw RoomData_PotItems_Room00E4.
 RoomData_PotItems_Room00E4:
 |01E533| dw $0920 : db $07 ; Blue rupee   xyz:{ 0x080, 0x090, U }
 |01E536| dw $0A70 : db $01 ; Green rupee  xyz:{ 0x1C0, 0x0A0, U }
@@ -18934,6 +19096,7 @@ RoomData_PotItems_Room00E4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD31| dw RoomData_PotItems_Room00E5.
 RoomData_PotItems_Room00E5:
 |01E53B| dw $0430 : db $01 ; Green rupee  xyz:{ 0x0C0, 0x040, U }
 |01E53E| dw $044C : db $01 ; Green rupee  xyz:{ 0x130, 0x040, U }
@@ -18943,6 +19106,7 @@ RoomData_PotItems_Room00E5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD33| dw RoomData_PotItems_Room00E6.
 RoomData_PotItems_Room00E6:
 |01E549| dw $0C6C : db $09 ; 5 arrows     xyz:{ 0x1B0, 0x0C0, U }
 |01E54C| dw $1058 : db $0B ; Heart        xyz:{ 0x160, 0x100, U }
@@ -18951,6 +19115,7 @@ RoomData_PotItems_Room00E6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD35| dw RoomData_PotItems_Room00E7.
 RoomData_PotItems_Room00E7:
 |01E554| dw $0544 : db $01 ; Green rupee  xyz:{ 0x110, 0x050, U }
 |01E557| dw $0548 : db $01 ; Green rupee  xyz:{ 0x120, 0x050, U }
@@ -18958,6 +19123,7 @@ RoomData_PotItems_Room00E7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD37| dw RoomData_PotItems_Room00E8.
 RoomData_PotItems_Room00E8:
 |01E55C| dw $0460 : db $0B ; Heart        xyz:{ 0x180, 0x040, U }
 
@@ -18970,6 +19136,7 @@ RoomData_PotItems_Room00EA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD3D| dw RoomData_PotItems_Room00EB.
 RoomData_PotItems_Room00EB:
 |01E561| dw $08CE : db $07 ; Blue rupee   xyz:{ 0x138, 0x080, U }
 |01E564| dw $08D2 : db $07 ; Blue rupee   xyz:{ 0x148, 0x080, U }
@@ -18989,6 +19156,7 @@ RoomData_PotItems_Room00F0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD49| dw RoomData_PotItems_Room00F1.
 RoomData_PotItems_Room00F1:
 |01E572| dw $0540 : db $0B ; Heart        xyz:{ 0x100, 0x050, U }
 
@@ -19005,6 +19173,7 @@ RoomData_PotItems_Room00F7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD57| dw RoomData_PotItems_Room00F8.
 RoomData_PotItems_Room00F8:
 |01E577| dw $0DF2 : db $0D ; Full magic   xyz:{ 0x1C8, 0x0D0, U }
 
@@ -19019,6 +19188,7 @@ RoomData_PotItems_Room00FC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD61| dw RoomData_PotItems_Room00FD.
 RoomData_PotItems_Room00FD:
 |01E57C| dw $0658 : db $07 ; Blue rupee   xyz:{ 0x160, 0x060, U }
 |01E57F| dw $0664 : db $07 ; Blue rupee   xyz:{ 0x190, 0x060, U }
@@ -19027,11 +19197,13 @@ RoomData_PotItems_Room00FD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD63| dw RoomData_PotItems_Room00FE.
 RoomData_PotItems_Room00FE:
 |01E588| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD65| dw RoomData_PotItems_Room00FF.
 RoomData_PotItems_Room00FF:
 |01E58A| dw $085C : db $0B ; Heart        xyz:{ 0x170, 0x080, U }
 |01E58D| dw $0860 : db $0B ; Heart        xyz:{ 0x180, 0x080, U }
@@ -19039,11 +19211,13 @@ RoomData_PotItems_Room00FF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD67| dw RoomData_PotItems_Room0100.
 RoomData_PotItems_Room0100:
 |01E593| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD69| dw RoomData_PotItems_Room0101.
 RoomData_PotItems_Room0101:
 |01E595| dw $140C : db $0B ; Heart        xyz:{ 0x030, 0x140, U }
 |01E598| dw $13E0 : db $0E ; Cucco        xyz:{ 0x180, 0x130, U }
@@ -19052,6 +19226,7 @@ RoomData_PotItems_Room0101:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD6B| dw RoomData_PotItems_Room0102.
 RoomData_PotItems_Room0102:
 |01E5A0| dw $1392 : db $0B ; Heart        xyz:{ 0x048, 0x130, U }
 |01E5A3| dw $1396 : db $0B ; Heart        xyz:{ 0x058, 0x130, U }
@@ -19059,6 +19234,7 @@ RoomData_PotItems_Room0102:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD6D| dw RoomData_PotItems_Room0103.
 RoomData_PotItems_Room0103:
 |01E5A8| dw $078C : db $0E ; Cucco        xyz:{ 0x030, 0x070, U }
 |01E5AB| dw $0C0C : db $0B ; Heart        xyz:{ 0x030, 0x0C0, U }
@@ -19066,6 +19242,7 @@ RoomData_PotItems_Room0103:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD6F| dw RoomData_PotItems_Room0104.
 RoomData_PotItems_Room0104:
 |01E5B0| dw $15CA : db $0B ; Heart        xyz:{ 0x128, 0x150, U }
 |01E5B3| dw $16CA : db $0B ; Heart        xyz:{ 0x128, 0x160, U }
@@ -19074,6 +19251,7 @@ RoomData_PotItems_Room0104:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD71| dw RoomData_PotItems_Room0105.
 RoomData_PotItems_Room0105:
 |01E5BB| dw $141E : db $0B ; Heart        xyz:{ 0x078, 0x140, U }
 |01E5BE| dw $151C : db $0B ; Heart        xyz:{ 0x070, 0x150, U }
@@ -19081,11 +19259,13 @@ RoomData_PotItems_Room0105:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD73| dw RoomData_PotItems_Room0106.
 RoomData_PotItems_Room0106:
 |01E5C4| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD75| dw RoomData_PotItems_Room0107.
 RoomData_PotItems_Room0107:
 |01E5C6| dw $17D6 : db $0A ; Bomb         xyz:{ 0x158, 0x170, U }
 |01E5C9| dw $17DE : db $09 ; 5 arrows     xyz:{ 0x178, 0x170, U }
@@ -19098,6 +19278,7 @@ RoomData_PotItems_Room0107:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD77| dw RoomData_PotItems_Room0108.
 RoomData_PotItems_Room0108:
 |01E5DD| dw $13A6 : db $0E ; Cucco        xyz:{ 0x098, 0x130, U }
 
@@ -19111,6 +19292,7 @@ RoomData_PotItems_Room010B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD7F| dw RoomData_PotItems_Room010C.
 RoomData_PotItems_Room010C:
 |01E5E2| dw $0E58 : db $0B ; Heart        xyz:{ 0x160, 0x0E0, U }
 
@@ -19128,6 +19310,7 @@ RoomData_PotItems_Room0113:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD8F| dw RoomData_PotItems_Room0114.
 RoomData_PotItems_Room0114:
 |01E5E7| dw $045C : db $0B ; Heart        xyz:{ 0x170, 0x040, U }
 |01E5EA| dw $0460 : db $0B ; Heart        xyz:{ 0x180, 0x040, U }
@@ -19145,6 +19328,7 @@ RoomData_PotItems_Room0116:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD95| dw RoomData_PotItems_Room0117.
 RoomData_PotItems_Room0117:
 |01E5FB| dw $038A : db $0B ; Heart        xyz:{ 0x028, 0x030, U }
 |01E5FE| dw $038E : db $0B ; Heart        xyz:{ 0x038, 0x030, U }
@@ -19157,11 +19341,13 @@ RoomData_PotItems_Room0117:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD97| dw RoomData_PotItems_Room0118.
 RoomData_PotItems_Room0118:
 |01E613| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD99| dw RoomData_PotItems_Room0119.
 RoomData_PotItems_Room0119:
 |01E615| dw $1C2C : db $0B ; Heart        xyz:{ 0x0B0, 0x1C0, U }
 |01E618| dw $1C30 : db $01 ; Green rupee  xyz:{ 0x0C0, 0x1C0, U }
@@ -19171,6 +19357,7 @@ RoomData_PotItems_Room0119:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD9B| dw RoomData_PotItems_Room011A.
 RoomData_PotItems_Room011A:
 |01E623| dw $0AD6 : db $0B ; Heart        xyz:{ 0x158, 0x0A0, U }
 |01E626| dw $0ADA : db $0B ; Heart        xyz:{ 0x168, 0x0A0, U }
@@ -19180,6 +19367,7 @@ RoomData_PotItems_Room011A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD9D| dw RoomData_PotItems_Room011B.
 RoomData_PotItems_Room011B:
 |01E631| dw $3618 : db $0B ; Heart        xyz:{ 0x060, 0x160, L }
 |01E634| dw $3620 : db $0B ; Heart        xyz:{ 0x080, 0x160, L }
@@ -19197,11 +19385,13 @@ RoomData_PotItems_Room011B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DD9F| dw RoomData_PotItems_Room011C.
 RoomData_PotItems_Room011C:
 |01E658| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DDA1| dw RoomData_PotItems_Room011D.
 RoomData_PotItems_Room011D:
 |01E65A| dw $063C : db $07 ; Blue rupee   xyz:{ 0x0F0, 0x060, U }
 |01E65D| dw $0640 : db $07 ; Blue rupee   xyz:{ 0x100, 0x060, U }
@@ -19212,11 +19402,13 @@ RoomData_PotItems_Room011D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DDA3| dw RoomData_PotItems_Room011E.
 RoomData_PotItems_Room011E:
 |01E66C| dw $FFFF
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DDA5| dw RoomData_PotItems_Room011F.
 RoomData_PotItems_Room011F:
 |01E66E| dw $1CAE : db $0B ; Heart        xyz:{ 0x0B8, 0x1C0, U }
 |01E671| dw $1CB2 : db $0B ; Heart        xyz:{ 0x0C8, 0x1C0, U }
@@ -19232,6 +19424,7 @@ RoomData_PotItems_Room0123:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DDAF| dw RoomData_PotItems_Room0124.
 RoomData_PotItems_Room0124:
 |01E676| dw $1414 : db $07 ; Blue rupee   xyz:{ 0x050, 0x140, U }
 |01E679| dw $1428 : db $07 ; Blue rupee   xyz:{ 0x0A0, 0x140, U }
@@ -19247,6 +19440,7 @@ RoomData_PotItems_Room0124:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01DDB1| dw RoomData_PotItems_Room0125.
 RoomData_PotItems_Room0125:
 |01E696| dw $1918 : db $07 ; Blue rupee   xyz:{ 0x060, 0x190, U }
 |01E699| dw $191C : db $07 ; Blue rupee   xyz:{ 0x070, 0x190, U }
