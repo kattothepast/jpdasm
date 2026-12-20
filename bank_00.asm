@@ -334,6 +334,7 @@ NMI:
 
 ;===================================================================================================
 
+; The source line is |008147| BEQ NoIRQThread.
 NoIRQThread:
 |00814C| LDA.b $96
 |00814E| STA.w W12SEL
@@ -481,6 +482,7 @@ Interrupt_Unused:
 
 ;===================================================================================================
 
+; The source line is |008149| JMP.w SwitchThread.
 SwitchThread:
 |00822D| JSR UpdateIRQGFX
 
@@ -681,6 +683,8 @@ IRQ:
 
 ;===================================================================================================
 
+; The source line is |0CCDA1| JSL EraseTilemaps_bg3.
+; The source line is |0EE649| JSL EraseTilemaps_bg3.
 EraseTilemaps_bg3:
 |008333| REP #$20
 
@@ -693,6 +697,7 @@ EraseTilemaps_bg3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AE138| JSL EraseTilemaps_dungeonmap.
 EraseTilemaps_dungeonmap:
 |00833F| REP #$20
 
@@ -705,6 +710,16 @@ EraseTilemaps_dungeonmap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02805F| JSL EraseTilemaps_normal.
+; The source line is |028492| JSL EraseTilemaps_normal.
+; The source line is |028506| JSL EraseTilemaps_normal.
+; The source line is |028603| JSL EraseTilemaps_normal.
+; The source line is |029F4A| JSL EraseTilemaps_normal.
+; The source line is |0AEF31| JSL EraseTilemaps_normal.
+; The source line is |0CC20C| JSL EraseTilemaps_normal.
+; The source line is |0CED7A| JSL EraseTilemaps_normal.
+; The source line is |0CEE3C| JSL EraseTilemaps_normal.
+; The source line is |0CF0FA| JSL EraseTilemaps_normal.
 EraseTilemaps_normal:
 |00834B| REP #$20
 
@@ -923,11 +938,26 @@ ClearOAMBuffer:
 
 ;===================================================================================================
 
+; The source line is |008954| LDA.l SaveFileOffsets,X.
+; The source line is |0CDB51| LDA.l SaveFileOffsets,X.
+; The source line is |0EEFF0| LDA.l SaveFileOffsets,X.
 SaveFileOffsets:
 |00848A| dw $700000
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F5F1| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CCCD2| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CCDF5| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CCE7A| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD04D| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD1BF| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD2B0| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD2B7| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD3AD| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD4CA| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD5A3| LDA.l SaveFileCopyOffsets,X.
+; The source line is |0CD78F| LDA.l SaveFileCopyOffsets,X.
 SaveFileCopyOffsets:
 |00848C| dw $700000, $700500
 |008490| dw $700A00, $700F00
@@ -943,12 +973,14 @@ PushblockGfxPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |008691| LDA.w SwordGfxPointers,X.
 SwordGfxPointers:
 |00849C| dw $7E9000, $7E9020, $7E9060, $7E91E0 ; vertical, slash1, left-up, horizontal
 |0084A4| dw $7E90A0, $7E90C0, $7E9100, $7E9140 ; up-left, slash2, slash whiff, slash3
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0086A1| LDA.w ShieldGfxPointers,X.
 ShieldGfxPointers:
 |0084AC| dw $7E9300 ; down
 |0084AE| dw $7E9340 ; up
@@ -956,6 +988,8 @@ ShieldGfxPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0086BC| LDA.w LinkItemGfxPointers,X.
+; The source line is |0086C4| ADC.w LinkItemGfxPointers.offsets,X.
 LinkItemGfxPointers:
 |0084B2| dw $7E9480, $7E94C0, $7E94E0, $7E95C0 ; rod
 |0084BA| dw $7E9500, $7E9520, $7E9540, $7E9480 ; rod
@@ -1007,6 +1041,8 @@ LinkItemGfxPointers:
 
 ;===================================================================================================
 
+; The source line is |008736| LDA.w RupeeTile.step,X.
+; The source line is |008741| ADC.w RupeeTile.offset,X.
 RupeeTile:
 
 .step
@@ -1383,6 +1419,7 @@ JumpTableLong:
 
 ;===================================================================================================
 
+; The source line is |00802C| JSR InitializeMemoryAndSRAM.
 InitializeMemoryAndSRAM:
 |0087C0| REP #$30
 
@@ -1452,6 +1489,10 @@ InitializeMemoryAndSRAM:
 
 ;===================================================================================================
 
+; The source line is |06E8D0| JSL GetOverworldTileType.
+; The source line is |07DC13| JSL GetOverworldTileType.
+; The source line is |088A4F| JSL GetOverworldTileType.
+; The source line is |088C91| JSL GetOverworldTileType.
 GetOverworldTileType:
 |00882E| REP #$30
 
@@ -1519,6 +1560,8 @@ GetOverworldTileType:
 
 ;===================================================================================================
 
+; The source line is |00890E| JSR LoadSongBank.
+; The source line is |008920| JSR LoadSongBank.
 LoadSongBank:
 |008888| PHP
 
@@ -1657,6 +1700,8 @@ LoadIntroSongBank:
 
 ;===================================================================================================
 
+; The source line is |02845E| JSL LoadOverworldSongs.
+; The source line is |09F668| JSL LoadOverworldSongs.
 LoadOverworldSongs:
 |008913| LDA.b #SongBank_Overworld_Main
 |008915| STA.b $00
@@ -1668,6 +1713,8 @@ LoadOverworldSongs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00892F| BRA PrepareAPUTransfer.
+; The source line is |00893B| BRA PrepareAPUTransfer.
 PrepareAPUTransfer:
 |00891D| STA.b $02
 
@@ -1681,6 +1728,7 @@ PrepareAPUTransfer:
 
 ;===================================================================================================
 
+; The source line is |029AFD| JSL LoadUnderworldSongs.
 LoadUnderworldSongs:
 |008925| LDA.b #SongBank_Underworld_Main
 |008927| STA.b $00
@@ -1693,6 +1741,7 @@ LoadUnderworldSongs:
 
 ;===================================================================================================
 
+; The source line is |029F39| JSL LoadCreditsSongs.
 LoadCreditsSongs:
 |008931| LDA.b #SongBank_Credits_Main
 |008933| STA.b $00
@@ -1719,6 +1768,9 @@ EnableForceBlank:
 
 ;===================================================================================================
 
+; The source line is |09F5DB| JSL SaveGameFile.
+; The source line is |09F607| JSL SaveGameFile.
+; The source line is |0EE6B1| JSL SaveGameFile.
 SaveGameFile:
 |00894A| PHB
 
@@ -1815,6 +1867,7 @@ NULL_0089C2:
 
 ;===================================================================================================
 
+; The source line is |00813E| JSR DoNMIUpdates.
 DoNMIUpdates:
 |0089E0| REP #$10
 
@@ -2884,6 +2937,11 @@ NMI_UpdateObjChar3:
 
 ;===================================================================================================
 
+; The source line is |008F77| BRA NMI_RunTilemapUpdateDMA.
+; The source line is |008F7E| BRA NMI_RunTilemapUpdateDMA.
+; The source line is |008F85| BRA NMI_RunTilemapUpdateDMA.
+; The source line is |008F8C| BRA NMI_RunTilemapUpdateDMA.
+; The source line is |008FC2| BRA NMI_RunTilemapUpdateDMA.
 NMI_RunTilemapUpdateDMA:
 |008FC9| STA.w VMADDR
 
@@ -3084,6 +3142,10 @@ NMI_UpdateStarTiles:
 
 ;===================================================================================================
 
+; The source line is |02C304| JSL NMI_UploadTilemap_long.
+; The source line is |02C30C| JSL NMI_UploadTilemap_long.
+; The source line is |0AEF70| JSL NMI_UploadTilemap_long.
+; The source line is |0AEF78| JSL NMI_UploadTilemap_long.
 NMI_UploadTilemap_long:
 |0090E3| JSR NMI_UploadTilemap
 
@@ -3130,6 +3192,8 @@ UNREACHABLE_0090EB:
 
 ;===================================================================================================
 
+; The source line is |00914D| LDX.w UnderworldTilemapQuadrantOffset,Y.
+; The source line is |0091E1| LDX.w UnderworldTilemapQuadrantOffset,Y.
 UnderworldTilemapQuadrantOffset:
 |00910F| dw $0000, $1000, $0000, $0040
 |009117| dw $0040, $1040, $1000, $1040
@@ -3138,6 +3202,9 @@ UnderworldTilemapQuadrantOffset:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0091B6| LDA.w UnderworldTilemapQuadrantVRAMIndex,X.
+; The source line is |009241| LDA.w UnderworldTilemapQuadrantVRAMIndex,X.
+; The source line is |009297| LDA.w UnderworldTilemapQuadrantVRAMIndex,X.
 UnderworldTilemapQuadrantVRAMIndex:
 |00912F| db $01, $05, $09, $0D
 |009133| db $02, $06, $0A, $0E
@@ -3146,6 +3213,9 @@ UnderworldTilemapQuadrantVRAMIndex:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0289CA| JSL BuildBG2QuadrantForUpload.
+; The source line is |02C308| JSL BuildBG2QuadrantForUpload.
+; The source line is |0AEF74| JSL BuildBG2QuadrantForUpload.
 BuildBG2QuadrantForUpload:
 |00913F| REP #$31
 
@@ -3237,6 +3307,14 @@ BuildBG2QuadrantForUpload:
 
 ;===================================================================================================
 
+; The source line is |01F044| JSL BuildBG1QuadrantForUpload.
+; The source line is |01F3AB| JSL BuildBG1QuadrantForUpload.
+; The source line is |0289A0| JSL BuildBG1QuadrantForUpload.
+; The source line is |0289B5| JSL BuildBG1QuadrantForUpload.
+; The source line is |028D9C| JSL BuildBG1QuadrantForUpload.
+; The source line is |0295E0| JSL BuildBG1QuadrantForUpload.
+; The source line is |02BD9C| JSL BuildBG1QuadrantForUpload.
+; The source line is |0AEF6C| JSL BuildBG1QuadrantForUpload.
 BuildBG1QuadrantForUpload:
 ; This tag never even appears as effect 1
 |0091C4| LDA.b $AE
@@ -3250,6 +3328,8 @@ BuildBG1QuadrantForUpload:
 
 ;===================================================================================================
 
+; The source line is |0091C8| BNE TilemapPrep_NotWaterOnTag.
+; The source line is |02C300| JSL TilemapPrep_NotWaterOnTag.
 TilemapPrep_NotWaterOnTag:
 |0091D3| REP #$31
 
@@ -3338,6 +3418,7 @@ TilemapPrep_NotWaterOnTag:
 
 ;===================================================================================================
 
+; The source line is |0091D1| BEQ BuildBG1QuadrantForUpload_not_triggered.
 BuildBG1QuadrantForUpload_not_triggered:
 |009252| REP #$31
 
@@ -3551,6 +3632,7 @@ HandleStripes14:
 
 ;===================================================================================================
 
+; The source line is |00822D| JSR UpdateIRQGFX.
 UpdateIRQGFX:
 ; Check for a transfer
 |009347| LDA.w $1F0C
@@ -3934,6 +4016,7 @@ LinkOAM_HeadAddresses:
 
 ;===================================================================================================
 
+; The source line is |00866D| LDA.w LinkOAM_BodyAddresses,X.
 LinkOAM_BodyAddresses:
 |0095F4| dw LinkGraphics+$0840 ; 0x000 - $108840
 |0095F6| dw LinkGraphics+$0800 ; 0x001 - $108800
@@ -4241,6 +4324,8 @@ LinkOAM_BodyAddresses:
 
 ;===================================================================================================
 
+; The source line is |00867D| LDA.w LinkOAM_AuxAddresses,X.
+; The source line is |008686| LDA.w LinkOAM_AuxAddresses,X.
 LinkOAM_AuxAddresses:
 |009852| dw LinkGraphics+$1A40 ; 0x000 - $109A40
 |009854| dw LinkGraphics+$1E00 ; 0x001 - $109E00
@@ -4272,6 +4357,7 @@ LinkOAM_AuxAddresses:
 
 ;===================================================================================================
 
+; The source line is |008CB3| LDA.w TilemapUpload_HighBytes,X.
 TilemapUpload_HighBytes:
 |009888| db $00 ; 0x00 - VRAM $0000
 |009889| db $00 ; 0x01 - VRAM $0000
@@ -4320,6 +4406,48 @@ NULL_0098AB:
 
 ;===================================================================================================
 
+; The source line is |0091CD| AND.l BitMasks+1.
+; The source line is |00E95B| LDA.w BitMasks,X.
+; The source line is |00EA90| LDA.w BitMasks,X.
+; The source line is |00EBA5| LDA.l BitMasks,X.
+; The source line is |00EC5E| LDA.l BitMasks,X.
+; The source line is |00ECCE| LDA.l BitMasks,X.
+; The source line is |00ED5E| LDA.l BitMasks,X.
+; The source line is |01A8AC| LDA.w BitMasks,Y.
+; The source line is |01AC92| AND.w BitMasks,Y.
+; The source line is |01B0F6| AND.w BitMasks,Y.
+; The source line is |01B13B| ORA.w BitMasks,X.
+; The source line is |01B184| ORA.w BitMasks,X.
+; The source line is |01B7D6| AND.w BitMasks,Y.
+; The source line is |01B7DE| ORA.w BitMasks,X.
+; The source line is |01B832| ORA.w BitMasks,X.
+; The source line is |01BE97| AND.w BitMasks,X.
+; The source line is |01BFBB| AND.w BitMasks,X.
+; The source line is |01C097| AND.w BitMasks,X.
+; The source line is |01CF26| AND.w BitMasks,Y.
+; The source line is |01D012| ORA.w BitMasks,Y.
+; The source line is |01D1B3| ORA.w BitMasks,X.
+; The source line is |01D1BC| ORA.w BitMasks,X.
+; The source line is |01D3DD| AND.w BitMasks,Y.
+; The source line is |01D3F8| ORA.w BitMasks,Y.
+; The source line is |01D400| AND.w BitMasks,Y.
+; The source line is |01D49A| ORA.w BitMasks,X.
+; The source line is |01D4A3| ORA.w BitMasks,X.
+; The source line is |01D6F2| ORA.w BitMasks,Y.
+; The source line is |01D6FB| ORA.w BitMasks,Y.
+; The source line is |01EB8E| AND.l BitMasks,X.
+; The source line is |01EC1B| AND.l BitMasks,X.
+; The source line is |01FD86| AND.w BitMasks,Y.
+; The source line is |0AE68A| AND.l BitMasks,X.
+; The source line is |0AE6AD| AND.l BitMasks,X.
+; The source line is |0AE6EE| AND.l BitMasks,X.
+; The source line is |0AE711| AND.l BitMasks,X.
+; The source line is |0AE752| AND.l BitMasks,X.
+; The source line is |0AE775| AND.l BitMasks,X.
+; The source line is |0AE7B6| AND.l BitMasks,X.
+; The source line is |0AE7D9| AND.l BitMasks,X.
+; The source line is |0AEE12| AND.l BitMasks,X.
+; The source line is |1BCD33| LDA.w BitMasks+1,Y.
 BitMasks:
 |0098C0| dw $8000 ; Sewers
 |0098C2| dw $4000 ; Hyrule Castle
@@ -4373,6 +4501,7 @@ RoomFlagMask:
 
 ;===================================================================================================
 
+; The source line is |0794A1| CMP.l RoomsWithPitDamage,X.
 RoomsWithPitDamage:
 |00990C| dw $0072 ; ROOM 0072
 |00990E| dw $0082 ; ROOM 0082
@@ -4434,6 +4563,7 @@ RoomsWithPitDamage:
 
 ;===================================================================================================
 
+; The source line is |01A81C| LDY.w DoorTilemapPositions_NorthWall,X.
 DoorTilemapPositions_NorthWall:
 |00997E| dw $021C
 |009980| dw $023C
@@ -4507,6 +4637,7 @@ DoorTilemapPositions_EastWall:
 
 ;===================================================================================================
 
+; The source line is |01AC70| LDY.w ExplodingWallTilemapPosition,X.
 ExplodingWallTilemapPosition:
 |0099DE| dw $0D8A
 |0099E0| dw $0DAA
@@ -4517,6 +4648,10 @@ ExplodingWallTilemapPosition:
 
 ;===================================================================================================
 
+; The source line is |01C338| ADC.w StaircaseFinder.offset_y,Y.
+; The source line is |01CEAC| ADC.w StaircaseFinder.offset_y,Y.
+; The source line is |01CEBA| ADC.w StaircaseFinder.offset_x,Y.
+; The source line is |01CEDD| ADC.w StaircaseFinder.index_offset,Y.
 StaircaseFinder:
 
 .offset_y
@@ -4539,6 +4674,8 @@ StaircaseFinder:
 
 ;===================================================================================================
 
+; The source line is |01B113| LDA.w DoorwayReplacementDoorGFX,X.
+; The source line is |01FD8B| LDA.w DoorwayReplacementDoorGFX,X.
 DoorwayReplacementDoorGFX:
 |009A02| dw $0000 ; DOORTYPE 00 => DOORTYPE 00
 |009A04| dw $0002 ; DOORTYPE 02 => DOORTYPE 02
@@ -4583,6 +4720,8 @@ DoorwayReplacementDoorGFX:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01BEC4| LDA.w DoorwayTileProperties,X.
+; The source line is |01C0BA| LDA.w DoorwayTileProperties,X.
 DoorwayTileProperties:
 |009A52| dw $8080 ; DOORTYPE 00 => TILETYPE 80
 |009A54| dw $8484 ; DOORTYPE 02 => TILETYPE 84
@@ -4627,6 +4766,12 @@ DoorwayTileProperties:
 
 ;===================================================================================================
 
+; The source line is |01B770| CMP.w PartnerDoorSelfLocation,X.
+; The source line is |01B777| CMP.w PartnerDoorSelfLocation,X.
+; The source line is |01B77E| CMP.w PartnerDoorSelfLocation,X.
+; The source line is |01B785| CMP.w PartnerDoorSelfLocation,X.
+; The source line is |01B78C| CMP.w PartnerDoorSelfLocation,X.
+; The source line is |01B793| CMP.w PartnerDoorSelfLocation,X.
 PartnerDoorSelfLocation:
 |009AA2| dw $0000, $0010, $0020, $0030, $0040, $0050 ; North
 |009AAE| dw $0061, $0071, $0081, $0091, $00A1, $00B1 ; South
@@ -4642,6 +4787,7 @@ PartnerDoorLocation:
 
 ;===================================================================================================
 
+; The source line is |018A21| LDA.w RoomQuadrantDataOffset,Y.
 RoomQuadrantDataOffset:
 |009B02| dw $0000
 |009B04| dw $0040
@@ -4650,6 +4796,8 @@ RoomQuadrantDataOffset:
 
 ;===================================================================================================
 
+; The source line is |01919D| LDA.w MovingWallDirection,Y.
+; The source line is |019231| LDA.w MovingWallDirection,Y.
 MovingWallDirection:
 |009B0A| dw $0005
 |009B0C| dw $0007
@@ -4658,6 +4806,8 @@ MovingWallDirection:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0191AE| LDA.w MovingWallObjectCount,Y.
+; The source line is |01925C| LDA.w MovingWallObjectCount,Y.
 MovingWallObjectCount:
 |009B12| dw $0008
 |009B14| dw $0010
@@ -4666,6 +4816,8 @@ MovingWallObjectCount:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C90B| CMP.w MovingWallEastBoundaries,X.
+; The source line is |01C916| CMP.w MovingWallEastBoundaries,X.
 MovingWallEastBoundaries:
 |009B1A| dw $FFC1
 |009B1C| dw $FF81
@@ -4679,6 +4831,8 @@ MovingWallEastBoundaries:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C9BF| CMP.w MovingWallWestBoundaries,X.
+; The source line is |01C9CA| CMP.w MovingWallWestBoundaries,X.
 MovingWallWestBoundaries:
 |009B2A| dw $0042
 |009B2C| dw $0082
@@ -4692,6 +4846,10 @@ MovingWallWestBoundaries:
 
 ;===================================================================================================
 
+; The source line is |019505| LDA.w WaterOverlayHDMAPositionOffset,X.
+; The source line is |019514| LDA.w WaterOverlayHDMAPositionOffset,X.
+; The source line is |0195F3| LDA.w WaterOverlayHDMAPositionOffset,X.
+; The source line is |019606| LDA.w WaterOverlayHDMAPositionOffset,X.
 WaterOverlayHDMAPositionOffset:
 |009B3A| dw $0002
 |009B3C| dw $0003
@@ -8329,6 +8487,13 @@ RoomDrawObjectData:
 
 ;===================================================================================================
 
+; The source line is |01A8CE| LDA.w DoorGFXDataOffset_North,Y.
+; The source line is |01A95E| LDX.w DoorGFXDataOffset_North,Y.
+; The source line is |01AC48| LDX.w DoorGFXDataOffset_North,Y.
+; The source line is |01ACE1| LDX.w DoorGFXDataOffset_North,Y.
+; The source line is |01AD8F| LDA.w DoorGFXDataOffset_North,Y.
+; The source line is |01FAD8| LDY.w DoorGFXDataOffset_North,X.
+; The source line is |01FD3F| LDY.w DoorGFXDataOffset_North,X.
 DoorGFXDataOffset_North:
 |00CD9E| dw RoomDrawObjectData.obj2716 ; DOORTYPE 00
 |00CDA0| dw RoomDrawObjectData.obj272E ; DOORTYPE 02
@@ -8385,6 +8550,10 @@ DoorGFXDataOffset_North:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01AAB1| LDX.w DoorGFXDataOffset_South,Y.
+; The source line is |01ACC4| LDX.w DoorGFXDataOffset_South,Y.
+; The source line is |01ADFE| LDA.w DoorGFXDataOffset_South,Y.
+; The source line is |01FB8F| LDY.w DoorGFXDataOffset_South,X.
 DoorGFXDataOffset_South:
 |00CE06| dw RoomDrawObjectData.obj29F0 ; DOORTYPE 00
 |00CE08| dw RoomDrawObjectData.obj2A08 ; DOORTYPE 02
@@ -8437,6 +8606,9 @@ DoorGFXDataOffset_South:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01AB6E| LDX.w DoorGFXDataOffset_West,Y.
+; The source line is |01AE87| LDA.w DoorGFXDataOffset_West,Y.
+; The source line is |01FC46| LDY.w DoorGFXDataOffset_West,X.
 DoorGFXDataOffset_West:
 |00CE66| dw RoomDrawObjectData.obj2C6A ; DOORTYPE 00
 |00CE68| dw RoomDrawObjectData.obj2C82 ; DOORTYPE 02
@@ -8489,6 +8661,9 @@ DoorGFXDataOffset_West:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01AC0E| LDX.w DoorGFXDataOffset_East,Y.
+; The source line is |01AF1A| LDA.w DoorGFXDataOffset_East,Y.
+; The source line is |01FD04| LDY.w DoorGFXDataOffset_East,X.
 DoorGFXDataOffset_East:
 |00CEC6| dw RoomDrawObjectData.obj2E6A ; DOORTYPE 00
 |00CEC8| dw RoomDrawObjectData.obj2E82 ; DOORTYPE 02
@@ -9438,6 +9613,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028074| JSL DecompressSwordGraphics.
+; The source line is |09879F| JSL DecompressSwordGraphics.
+; The source line is |098A57| JSL DecompressSwordGraphics.
 DecompressSwordGraphics:
 |00D308| PHB
 |00D309| PHK
@@ -9495,6 +9673,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028078| JSL DecompressShieldGraphics.
+; The source line is |09877E| JSL DecompressShieldGraphics.
+; The source line is |098A43| JSL DecompressShieldGraphics.
 DecompressShieldGraphics:
 |00D348| PHB
 |00D349| PHK
@@ -9536,6 +9717,10 @@ DecompressShieldGraphics:
 
 ;===================================================================================================
 
+; The source line is |028183| JSL DecompressAnimatedUnderworldTiles.
+; The source line is |028628| JSL DecompressAnimatedUnderworldTiles.
+; The source line is |029A8C| JSL DecompressAnimatedUnderworldTiles.
+; The source line is |0CC233| JSL DecompressAnimatedUnderworldTiles.
 DecompressAnimatedUnderworldTiles:
 |00D377| PHB
 |00D378| PHK
@@ -9600,6 +9785,11 @@ DecompressAnimatedUnderworldTiles:
 
 ;===================================================================================================
 
+; The source line is |00D929| JSL DecompressAnimatedOverworldTiles.
+; The source line is |02838C| JSL DecompressAnimatedOverworldTiles.
+; The source line is |028544| JSL DecompressAnimatedOverworldTiles.
+; The source line is |029D61| JSL DecompressAnimatedOverworldTiles.
+; The source line is |0AB929| JSL DecompressAnimatedOverworldTiles.
 DecompressAnimatedOverworldTiles:
 |00D3D4| PHB
 |00D3D5| PHK
@@ -9641,6 +9831,7 @@ DecompressAnimatedOverworldTiles:
 
 ;===================================================================================================
 
+; The source line is |00D2F9| JSR LoadAuxiliaryWRAMGraphics.
 LoadAuxiliaryWRAMGraphics:
 ; switch pegs
 |00D406| LDY.b #$0F
@@ -9830,6 +10021,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |08C6A0| JSL WriteTo4BPPBuffer_at_7F4000.
 WriteTo4BPPBuffer_at_7F4000:
 |00D51B| PHB
 |00D51C| PHK
@@ -9850,6 +10042,21 @@ WriteTo4BPPBuffer_at_7F4000:
 
 ;===================================================================================================
 
+; The source line is |0283CF| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |02ADB6| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |02ADE9| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |05EF5D| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |068D1B| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |069261| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |08CAE9| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |09878C| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |098A4D| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |098AEE| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |098BD2| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |098C85| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |099BBE| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |1DE1A3| JSL WriteTo4BPPBuffer_item_gfx.
+; The source line is |1DE1E6| JSL WriteTo4BPPBuffer_item_gfx.
 WriteTo4BPPBuffer_item_gfx:
 |00D52D| PHB
 |00D52E| PHK
@@ -9881,6 +10088,7 @@ WriteTo4BPPBuffer_item_gfx:
 
 ;===================================================================================================
 
+; The source line is |00D52B| BRA WriteTo4BPPBuffer.
 WriteTo4BPPBuffer:
 |00D54F| PLA
 
@@ -9917,6 +10125,10 @@ WriteTo4BPPBuffer:
 
 ;===================================================================================================
 
+; The source line is |00D283| JSR LoadItemGFX_sheet0.
+; The source line is |00D288| JSR LoadItemGFX_sheet0.
+; The source line is |00D28D| JSR LoadItemGFX_sheet0.
+; The source line is |00D2A3| JSR LoadItemGFX_sheet0.
 LoadItemGFX_sheet0:
 |00D577| STA.b $0A
 
@@ -9936,6 +10148,9 @@ LoadItemGFX_sheet0:
 
 ;===================================================================================================
 
+; The source line is |00D294| JSR LoadItemGFX_arbitrary_sheet.
+; The source line is |00D2AA| JSR LoadItemGFX_arbitrary_sheet.
+; The source line is |00D2B6| JSR LoadItemGFX_arbitrary_sheet.
 LoadItemGFX_arbitrary_sheet:
 |00D58E| PHA
 
@@ -9945,6 +10160,9 @@ LoadItemGFX_arbitrary_sheet:
 
 ;===================================================================================================
 
+; The source line is |00D299| JSR LoadItemGFX_current_sheet.
+; The source line is |00D29E| JSR LoadItemGFX_current_sheet.
+; The source line is |00D2AF| JSR LoadItemGFX_current_sheet.
 LoadItemGFX_current_sheet:
 |00D593| STA.b $0A
 
@@ -9960,6 +10178,7 @@ LoadItemGFX_current_sheet:
 
 ;===================================================================================================
 
+; The source line is |00D58C| BRA LoadItemGFX.
 LoadItemGFX:
 |00D5A1| REP #$31
 
@@ -10313,6 +10532,7 @@ LoadTransAuxGFX:
 
 ;===================================================================================================
 
+; The source line is |028965| JSL LoadTransAuxGFX_sprite.
 #LoadTransAuxGFX_sprite:
 |00D739| PHB
 |00D73A| PHK
@@ -10435,6 +10655,9 @@ LoadTransAuxGFX:
 
 ;===================================================================================================
 
+; The source line is |029C98| JSL ReloadPreviouslyLoadedSheets.
+; The source line is |02B1B9| JSL ReloadPreviouslyLoadedSheets.
+; The source line is |02B439| JSL ReloadPreviouslyLoadedSheets.
 ReloadPreviouslyLoadedSheets:
 |00D7C8| PHB
 |00D7C9| PHK
@@ -10550,6 +10773,7 @@ ReloadPreviouslyLoadedSheets:
 
 ;===================================================================================================
 
+; The source line is |0EEE5D| JSL DecompressAttractPlaques.
 DecompressAttractPlaques:
 |00D84E| PHB
 |00D84F| PHK
@@ -10648,6 +10872,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00EEDB| JSL AnimateMirrorWarp.
 AnimateMirrorWarp:
 |00D8A4| STZ.b $00
 
@@ -10681,6 +10906,8 @@ AnimateMirrorWarp:
 
 ;===================================================================================================
 
+; The source line is |00D877| db AnimateMirrorWarp_LoadPyramidIfAga.
+; The source line is |00D886| db >AnimateMirrorWarp_LoadPyramidIfAga.
 AnimateMirrorWarp_LoadPyramidIfAga:
 |00D8D2| INC.w $06BA
 
@@ -10699,6 +10926,8 @@ AnimateMirrorWarp_LoadPyramidIfAga:
 
 ;===================================================================================================
 
+; The source line is |00D87C| db AnimateMirrorWarp_TriggerOverlayA_2.
+; The source line is |00D88B| db >AnimateMirrorWarp_TriggerOverlayA_2.
 AnimateMirrorWarp_TriggerOverlayA_2:
 |00D8E5| JSL MirrorWarp_HandleCastlePyramidSubscreen
 
@@ -10712,6 +10941,8 @@ AnimateMirrorWarp_TriggerOverlayA_2:
 
 ;===================================================================================================
 
+; The source line is |00D87E| db AnimateMirrorWarp_DrawDestinationScreen.
+; The source line is |00D88D| db >AnimateMirrorWarp_DrawDestinationScreen.
 AnimateMirrorWarp_DrawDestinationScreen:
 |00D8F3| JSL DrawScreenAtCurrentMirrorPosition
 
@@ -10721,6 +10952,8 @@ AnimateMirrorWarp_DrawDestinationScreen:
 
 ;===================================================================================================
 
+; The source line is |00D87F| db AnimateMirrorWarp_DoSpritesPalettes.
+; The source line is |00D88E| db >AnimateMirrorWarp_DoSpritesPalettes.
 AnimateMirrorWarp_DoSpritesPalettes:
 |00D8FB| JSL MirrorWarp_LoadSpritesAndColors
 
@@ -10732,6 +10965,10 @@ AnimateMirrorWarp_DoSpritesPalettes:
 
 ;===================================================================================================
 
+; The source line is |00D87D| db AnimateMirrorWarp_TriggerOverlayB.
+; The source line is |00D880| db AnimateMirrorWarp_TriggerOverlayB.
+; The source line is |00D88C| db >AnimateMirrorWarp_TriggerOverlayB.
+; The source line is |00D88F| db >AnimateMirrorWarp_TriggerOverlayB.
 AnimateMirrorWarp_TriggerOverlayB:
 |00D907| LDA.b #$0D
 |00D909| STA.b $17
@@ -10741,6 +10978,8 @@ AnimateMirrorWarp_TriggerOverlayB:
 
 ;===================================================================================================
 
+; The source line is |00D885| db AnimateMirrorWarp_TriggerBGChar0.
+; The source line is |00D894| db >AnimateMirrorWarp_TriggerBGChar0.
 AnimateMirrorWarp_TriggerBGChar0:
 |00D90F| LDA.b #$0E
 |00D911| STA.w $0200
@@ -10749,6 +10988,8 @@ AnimateMirrorWarp_TriggerBGChar0:
 
 ;===================================================================================================
 
+; The source line is |00D881| db AnimateMirrorWarp_DecompressAnimatedTiles.
+; The source line is |00D890| db >AnimateMirrorWarp_DecompressAnimatedTiles.
 AnimateMirrorWarp_DecompressAnimatedTiles:
 |00D915| LDY.b #$58
 
@@ -10772,6 +11013,13 @@ AnimateMirrorWarp_DecompressAnimatedTiles:
 
 ;===================================================================================================
 
+; The source line is |00D9BD| LDA.l SheetsTable_Mirror+1,X.
+; The source line is |00D9C3| LDA.l SheetsTable_Mirror+0,X.
+; The source line is |00D9FC| LDA.l SheetsTable_Mirror+3,X.
+; The source line is |00DA02| LDA.l SheetsTable_Mirror+2,X.
+; The source line is |00DA6F| LDA.l SheetsTable_Mirror+5,X.
+; The source line is |00DA75| LDA.l SheetsTable_Mirror+4,X.
+; The source line is |00DAD4| LDA.l SheetsTable_Mirror+6,X.
 SheetsTable_Mirror:
 |00D92E| db $3A
 |00D92F| db $3B
@@ -10782,6 +11030,7 @@ SheetsTable_Mirror:
 
 ;===================================================================================================
 
+; The source line is |02AA42| LDA.l SheetsTable_AA4,X.
 SheetsTable_AA4:
 |00D934| db $01
 |00D935| db $5A
@@ -10796,6 +11045,8 @@ SheetsTable_AA4:
 
 ;===================================================================================================
 
+; The source line is |00D878| db AnimateMirrorWarp_DecompressNewTileSets.
+; The source line is |00D887| db >AnimateMirrorWarp_DecompressNewTileSets.
 AnimateMirrorWarp_DecompressNewTileSets:
 |00D93E| PHB
 |00D93F| PHK
@@ -10934,6 +11185,8 @@ AnimateMirrorWarp_DecompressNewTileSets:
 
 ;===================================================================================================
 
+; The source line is |00D879| db AnimateMirrorWarp_DecompressBackgroundsA.
+; The source line is |00D888| db >AnimateMirrorWarp_DecompressBackgroundsA.
 AnimateMirrorWarp_DecompressBackgroundsA:
 |00D9F9| PHB
 |00D9FA| PHK
@@ -10979,6 +11232,8 @@ AnimateMirrorWarp_DecompressBackgroundsA:
 
 ;===================================================================================================
 
+; The source line is |00D87A| db AnimateMirrorWarp_DecompressBackgroundsB.
+; The source line is |00D889| db >AnimateMirrorWarp_DecompressBackgroundsB.
 AnimateMirrorWarp_DecompressBackgroundsB:
 |00DA38| PHB
 |00DA39| PHK
@@ -11018,6 +11273,8 @@ AnimateMirrorWarp_DecompressBackgroundsB:
 
 ;===================================================================================================
 
+; The source line is |00D87B| db AnimateMirrorWarp_DecompressBackgroundsC.
+; The source line is |00D88A| db >AnimateMirrorWarp_DecompressBackgroundsC.
 AnimateMirrorWarp_DecompressBackgroundsC:
 |00DA6C| PHB
 |00DA6D| PHK
@@ -11059,6 +11316,8 @@ AnimateMirrorWarp_DecompressBackgroundsC:
 
 ;===================================================================================================
 
+; The source line is |00D882| db AnimateMirrorWarp_LoadSubscreen.
+; The source line is |00D891| db >AnimateMirrorWarp_LoadSubscreen.
 AnimateMirrorWarp_LoadSubscreen:
 |00DAA3| STZ.b $1D
 
@@ -11130,6 +11389,8 @@ AnimateMirrorWarp_LoadSubscreen:
 
 ;===================================================================================================
 
+; The source line is |00D883| db AnimateMirrorWarp_DecompressSpritesA.
+; The source line is |00D892| db >AnimateMirrorWarp_DecompressSpritesA.
 AnimateMirrorWarp_DecompressSpritesA:
 |00DAFB| PHB
 |00DAFC| PHK
@@ -11200,6 +11461,8 @@ AnimateMirrorWarp_DecompressSpritesA:
 
 ;===================================================================================================
 
+; The source line is |00D884| db AnimateMirrorWarp_DecompressSpritesB.
+; The source line is |00D893| db >AnimateMirrorWarp_DecompressSpritesB.
 AnimateMirrorWarp_DecompressSpritesB:
 |00DB5B| PHB
 |00DB5C| PHK
@@ -11243,6 +11506,18 @@ AnimateMirrorWarp_DecompressSpritesB:
 
 ;===================================================================================================
 
+; The source line is |00D756| LDA.w SheetsTable_AA3+0,X.
+; The source line is |00D774| LDA.w SheetsTable_AA3+1,X.
+; The source line is |00D792| LDA.w SheetsTable_AA3+2,X.
+; The source line is |00D7B0| LDA.w SheetsTable_AA3+3,X.
+; The source line is |00D996| LDA.w SheetsTable_AA3+0,Y.
+; The source line is |00D99F| LDA.w SheetsTable_AA3+1,Y.
+; The source line is |00D9A8| LDA.w SheetsTable_AA3+2,Y.
+; The source line is |00D9B1| LDA.w SheetsTable_AA3+3,Y.
+; The source line is |00E1FB| LDA.w SheetsTable_AA3+0,Y.
+; The source line is |00E20A| LDA.w SheetsTable_AA3+1,Y.
+; The source line is |00E219| LDA.w SheetsTable_AA3+2,Y.
+; The source line is |00E228| LDA.w SheetsTable_AA3+3,Y.
 SheetsTable_AA3:
 |00DB97| db $00, $49, $00, $00 ; 0x00
 |00DB9B| db $46, $49, $0C, $1D ; 0x01
@@ -11391,6 +11666,18 @@ SheetsTable_AA3:
 
 ;===================================================================================================
 
+; The source line is |00D6CB| LDA.w SheetsTable_AA2+0,X.
+; The source line is |00D6E7| LDA.w SheetsTable_AA2+1,X.
+; The source line is |00D703| LDA.w SheetsTable_AA2+2,X.
+; The source line is |00D71F| LDA.w SheetsTable_AA2+3,X.
+; The source line is |00D959| LDA.w SheetsTable_AA2+0,Y.
+; The source line is |00D965| LDA.w SheetsTable_AA2+1,Y.
+; The source line is |00D971| LDA.w SheetsTable_AA2+2,Y.
+; The source line is |00D97D| LDA.w SheetsTable_AA2+3,Y.
+; The source line is |00E285| LDA.w SheetsTable_AA2+0,X.
+; The source line is |00E293| LDA.w SheetsTable_AA2+1,X.
+; The source line is |00E2A1| LDA.w SheetsTable_AA2+2,X.
+; The source line is |00E2AF| LDA.w SheetsTable_AA2+3,X.
 SheetsTable_AA2:
 ; Underworld
 |00DDD7| db $06, $00, $1F, $18 ; 0x00
@@ -11524,6 +11811,15 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02893E| JSL IncrementalVRAMUpload.
+; The source line is |028B26| JSL IncrementalVRAMUpload.
+; The source line is |028D2F| JSL IncrementalVRAMUpload.
+; The source line is |028F5C| JSL IncrementalVRAMUpload.
+; The source line is |029269| JSL IncrementalVRAMUpload.
+; The source line is |02957B| JSL IncrementalVRAMUpload.
+; The source line is |02AADD| JSL IncrementalVRAMUpload.
+; The source line is |02B0BB| JSL IncrementalVRAMUpload.
+; The source line is |02B39B| JSL IncrementalVRAMUpload.
 IncrementalVRAMUpload:
 |00DF3F| LDX.w $0412
 |00DF42| CPX.b #$10
@@ -11581,6 +11877,14 @@ PrepTransAuxGfx:
 
 ;===================================================================================================
 
+; The source line is |00D9EB| JSR Expand3bppToBuffer_RightPalette.
+; The source line is |00DA32| JSR Expand3bppToBuffer_RightPalette.
+; The source line is |00DA66| JSR Expand3bppToBuffer_RightPalette.
+; The source line is |00DAF5| JSR Expand3bppToBuffer_RightPalette.
+; The source line is |00DB45| JSR Expand3bppToBuffer_RightPalette.
+; The source line is |00DF6B| JSR Expand3bppToBuffer_RightPalette.
+; The source line is |00DF81| JSR Expand3bppToBuffer_RightPalette.
+; The source line is |00E0A5| JSR Expand3bppToBuffer_RightPalette.
 Expand3bppToBuffer_RightPalette:
 |00DF8F| STY.b $0C
 
@@ -11661,6 +11965,15 @@ Expand3bppToBuffer_RightPalette:
 
 ;===================================================================================================
 
+; The source line is |00D9F3| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00DA2A| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00DA9D| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00DB4D| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00DB55| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00DB8D| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00DF89| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00E082| JSR Expand3bppToBuffer_LeftPalette.
+; The source line is |00E0AD| JSR Expand3bppToBuffer_LeftPalette.
 Expand3bppToBuffer_LeftPalette:
 |00DFF8| STY.b $0C
 
@@ -11751,6 +12064,12 @@ Expand3bppToBuffer_LeftPalette:
 
 ;===================================================================================================
 
+; The source line is |028999| JSL LoadNewSpriteGFXSet.
+; The source line is |028C12| JSL LoadNewSpriteGFXSet.
+; The source line is |0293E8| JSL LoadNewSpriteGFXSet.
+; The source line is |02AAD4| JSL LoadNewSpriteGFXSet.
+; The source line is |02B097| JSL LoadNewSpriteGFXSet.
+; The source line is |02B422| JSL LoadNewSpriteGFXSet.
 LoadNewSpriteGFXSet:
 |00E071| LDA.b #$7E
 |00E073| STA.b $02
@@ -11798,6 +12117,18 @@ LoadNewSpriteGFXSet:
 
 ;===================================================================================================
 
+; The source line is |00D95E| LDA.w SheetsTable_AA1+3,X.
+; The source line is |00D96A| LDA.w SheetsTable_AA1+4,X.
+; The source line is |00D976| LDA.w SheetsTable_AA1+5,X.
+; The source line is |00D982| LDA.w SheetsTable_AA1+6,X.
+; The source line is |00E276| LDA.w SheetsTable_AA1+0,Y.
+; The source line is |00E27B| LDA.w SheetsTable_AA1+1,Y.
+; The source line is |00E280| LDA.w SheetsTable_AA1+2,Y.
+; The source line is |00E28A| LDA.w SheetsTable_AA1+3,Y.
+; The source line is |00E298| LDA.w SheetsTable_AA1+4,Y.
+; The source line is |00E2A6| LDA.w SheetsTable_AA1+5,Y.
+; The source line is |00E2B4| LDA.w SheetsTable_AA1+6,Y.
+; The source line is |00E2BD| LDA.w SheetsTable_AA1+7,Y.
 SheetsTable_AA1:
 ; Underworld
 |00E0B3| db $00, $01, $10, $06, $0E, $1F, $18, $0F ; 0x00
@@ -11843,6 +12174,20 @@ SheetsTable_AA1:
 
 ;===================================================================================================
 
+; The source line is |028190| JSL InitializeTilesets.
+; The source line is |028390| JSL InitializeTilesets.
+; The source line is |028558| JSL InitializeTilesets.
+; The source line is |0285D1| JSL InitializeTilesets.
+; The source line is |028651| JSL InitializeTilesets.
+; The source line is |029AA2| JSL InitializeTilesets.
+; The source line is |029F6B| JSL InitializeTilesets.
+; The source line is |02C2BF| JSL InitializeTilesets.
+; The source line is |0AB937| JSL InitializeTilesets.
+; The source line is |0ABC79| JSL InitializeTilesets.
+; The source line is |0AE13C| JSL InitializeTilesets.
+; The source line is |0AEF58| JSL InitializeTilesets.
+; The source line is |0CC22D| JSL InitializeTilesets.
+; The source line is |0CCCC4| JSL InitializeTilesets.
 InitializeTilesets:
 |00E1DB| PHB
 |00E1DC| PHK
@@ -12053,6 +12398,9 @@ InitializeTilesets:
 
 ;===================================================================================================
 
+; The source line is |028068| JSL LoadDefaultGraphics.
+; The source line is |0CC229| JSL LoadDefaultGraphics.
+; The source line is |0CCCC0| JSL LoadDefaultGraphics.
 LoadDefaultGraphics:
 |00E310| PHB
 |00E311| PHK
@@ -12141,6 +12489,10 @@ LoadDefaultGraphics:
 
 ;===================================================================================================
 
+; The source line is |00E36C| JSR DecompressAndCopyManually.
+; The source line is |00E371| JSR DecompressAndCopyManually.
+; The source line is |00E376| JSR DecompressAndCopyManually.
+; The source line is |00E3BF| JSR DecompressAndCopyManually.
 DecompressAndCopyManually:
 |00E37B| JSR Decompress_sprite_low
 
@@ -12182,6 +12534,7 @@ DecompressAndCopyManually:
 
 ;===================================================================================================
 
+; The source line is |0CED7E| JSL TransferAttractPlaques.
 TransferAttractPlaques:
 |00E3AD| PHB
 |00E3AE| PHK
@@ -12203,6 +12556,10 @@ TransferAttractPlaques:
 
 ;===================================================================================================
 
+; The source line is |0CC307| JSL LoadCommonSprites_long.
+; The source line is |0CC948| JSL LoadCommonSprites_long.
+; The source line is |0CC975| JSL LoadCommonSprites_long.
+; The source line is |0CEEBE| JSL LoadCommonSprites_long.
 LoadCommonSprites_long:
 |00E3C4| PHB
 |00E3C5| PHK
@@ -12224,6 +12581,7 @@ LoadCommonSprites_long:
 
 ;===================================================================================================
 
+; The source line is |0ABA58| JSL TransferMode7Characters.
 TransferMode7Characters:
 |00E3D9| LDA.b #^WorldMap_Mode7TileGFX
 |00E3DB| STA.b $02
@@ -12267,6 +12625,7 @@ TransferMode7Characters:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00E43D| BEQ EXIT_00E411.
 #EXIT_00E411:
 |00E411| RTL
 
@@ -12322,6 +12681,16 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028017| JSL SwapSpriteSheet1.
+; The source line is |0286BC| JSL SwapSpriteSheet1.
+; The source line is |028DF7| JSL SwapSpriteSheet1.
+; The source line is |028E09| JSL SwapSpriteSheet1.
+; The source line is |02A4C3| JSL SwapSpriteSheet1.
+; The source line is |09F450| JSL SwapSpriteSheet1.
+; The source line is |09F465| JSL SwapSpriteSheet1.
+; The source line is |09F724| JSL SwapSpriteSheet1.
+; The source line is |09F732| JSL SwapSpriteSheet1.
+; The source line is |0ABABE| JSL SwapSpriteSheet1.
 SwapSpriteSheet1:
 |00E43A| LDX.w $0AAA
 |00E43D| BEQ EXIT_00E411
@@ -12507,6 +12876,7 @@ SwapSpriteSheet1:
 
 ;===================================================================================================
 
+; The source line is |0CCCC8| JSL LoadFileSelectGraphics.
 LoadFileSelectGraphics:
 |00E529| LDA.b #$02
 |00E52B| STA.w OBSEL
@@ -12600,6 +12970,8 @@ LoadFileSelectGraphics:
 
 ;===================================================================================================
 
+; The source line is |02857D| JSL TransferFontToVRAM.
+; The source line is |0EE651| JSL TransferFontToVRAM.
 TransferFontToVRAM:
 |00E596| LDA.b #$02
 |00E598| STA.w OBSEL
@@ -12636,6 +13008,12 @@ TransferFontToVRAM:
 
 ;===================================================================================================
 
+; The source line is |00E241| JSR LoadSpriteGraphics.
+; The source line is |00E248| JSR LoadSpriteGraphics.
+; The source line is |00E24F| JSR LoadSpriteGraphics.
+; The source line is |00E256| JSR LoadSpriteGraphics.
+; The source line is |00E790| JSR LoadSpriteGraphics.
+; The source line is |00E799| JMP.w LoadSpriteGraphics.
 LoadSpriteGraphics:
 |00E5C3| STZ.b $00
 |00E5C5| STX.b $01
@@ -12675,6 +13053,19 @@ LoadSpriteGraphics:
 
 ;===================================================================================================
 
+; The source line is |00E547| JSR Expand3bppToVRAM_RightPalette.
+; The source line is |00E553| JSR Expand3bppToVRAM_RightPalette.
+; The source line is |00E5D2| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E5D6| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E5DA| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E5DE| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E5E2| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E5E6| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E5EA| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E665| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E669| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E66D| BEQ Expand3bppToVRAM_RightPalette.
+; The source line is |00E673| JMP.w Expand3bppToVRAM_RightPalette.
 Expand3bppToVRAM_RightPalette:
 .next_tile
 |00E5EF| LDX.b #$0E
@@ -12751,6 +13142,14 @@ Expand3bppToVRAM_RightPalette:
 
 ;===================================================================================================
 
+; The source line is |00E2CA| JSR LoadBackgroundGraphics.
+; The source line is |00E2D1| JSR LoadBackgroundGraphics.
+; The source line is |00E2D8| JSR LoadBackgroundGraphics.
+; The source line is |00E2E3| JSR LoadBackgroundGraphics.arbitrary.
+; The source line is |00E2EE| JSR LoadBackgroundGraphics.arbitrary.
+; The source line is |00E2F9| JSR LoadBackgroundGraphics.arbitrary.
+; The source line is |00E304| JSR LoadBackgroundGraphics.arbitrary.
+; The source line is |00E30B| JSR LoadBackgroundGraphics.
 LoadBackgroundGraphics:
 |00E649| LDA.b #^$7F4000
 |00E64B| LDX.b #>$7F4000
@@ -12793,6 +13192,9 @@ LoadBackgroundGraphics:
 
 ;===================================================================================================
 
+; The source line is |00E5EC| JMP.w Expand3bppToVRAM_LeftPalette.
+; The source line is |00E671| BNE Expand3bppToVRAM_LeftPalette.
+; The source line is |00E781| JMP.w Expand3bppToVRAM_LeftPalette.
 Expand3bppToVRAM_LeftPalette:
 .next_super
 |00E67C| LDA.b [$00]
@@ -12886,6 +13288,8 @@ Expand3bppToVRAM_LeftPalette:
 
 ;===================================================================================================
 
+; The source line is |00E1EB| JSR LoadCommonSprites.
+; The source line is |00E3D4| JSR LoadCommonSprites.
 LoadCommonSprites:
 |00E6F7| LDY.w $0AA4
 
@@ -13023,6 +13427,10 @@ LoadCommonSprites:
 
 ;===================================================================================================
 
+; The source line is |00D30D| JSR Decompress_sprite_high.
+; The source line is |00D34D| JSR Decompress_sprite_high.
+; The source line is |00D482| JSR Decompress_sprite_high.
+; The source line is |00D547| JSR Decompress_sprite_high.
 Decompress_sprite_high:
 |00E79C| STZ.b $00
 
@@ -13034,6 +13442,18 @@ Decompress_sprite_high:
 
 ;===================================================================================================
 
+; The source line is |00D2BB| JSR Decompress_sprite_low.
+; The source line is |00D2DB| JSR Decompress_sprite_low.
+; The source line is |00D312| JSR Decompress_sprite_low.
+; The source line is |00D352| JSR Decompress_sprite_low.
+; The source line is |00D41C| JSR Decompress_sprite_low.
+; The source line is |00D487| JSR Decompress_sprite_low.
+; The source line is |00D54C| JSR Decompress_sprite_low.
+; The source line is |00D58F| JSR Decompress_sprite_low.
+; The source line is |00E37B| JSR Decompress_sprite_low.
+; The source line is |00E540| JSR Decompress_sprite_low.
+; The source line is |00E54C| JSR Decompress_sprite_low.
+; The source line is |00E57E| JSR Decompress_sprite_low.
 #Decompress_sprite_low:
 |00E7A6| STZ.b $00
 
@@ -13050,6 +13470,20 @@ Decompress_sprite_high:
 
 ;===================================================================================================
 
+; The source line is |00D766| JSR Decompress_sprite_arbitrary.
+; The source line is |00D784| JSR Decompress_sprite_arbitrary.
+; The source line is |00D7A2| JSR Decompress_sprite_arbitrary.
+; The source line is |00D7C0| JSR Decompress_sprite_arbitrary.
+; The source line is |00D819| JSR Decompress_sprite_arbitrary.
+; The source line is |00D828| JSR Decompress_sprite_arbitrary.
+; The source line is |00D837| JSR Decompress_sprite_arbitrary.
+; The source line is |00D846| JSR Decompress_sprite_arbitrary.
+; The source line is |00D863| JSR Decompress_sprite_arbitrary.
+; The source line is |00DB09| JSR Decompress_sprite_arbitrary.
+; The source line is |00DB18| JSR Decompress_sprite_arbitrary.
+; The source line is |00DB69| JSR Decompress_sprite_arbitrary.
+; The source line is |00DB78| JSR Decompress_sprite_arbitrary.
+; The source line is |00E5C8| JSR Decompress_sprite_arbitrary.
 Decompress_sprite_arbitrary:
 |00E7B2| LDA.w GFXSheetPointers.sprite_bank,Y
 |00E7B5| STA.b $CA
@@ -13064,6 +13498,12 @@ Decompress_sprite_arbitrary:
 
 ;===================================================================================================
 
+; The source line is |00D37A| JSR Decompress_background_low.
+; The source line is |00D38E| JSR Decompress_background_low.
+; The source line is |00D3D8| JSR Decompress_background_low.
+; The source line is |00D3EC| JSR Decompress_background_low.
+; The source line is |00D408| JSR Decompress_background_low.
+; The source line is |00D430| JSR Decompress_background_low.
 Decompress_background_low:
 |00E7C3| STZ.b $00
 
@@ -13074,12 +13514,29 @@ Decompress_background_low:
 
 ;===================================================================================================
 
+; The source line is |00D9CA| JSR Decompress_background_arbitrary_bank.
+; The source line is |00DA09| JSR Decompress_background_arbitrary_bank.
+; The source line is |00DA42| JSR Decompress_background_arbitrary_bank.
+; The source line is |00DA7C| JSR Decompress_background_arbitrary_bank.
 Decompress_background_arbitrary_bank:
 |00E7CB| STA.b $02
 |00E7CD| STA.b $05
 
 ;===================================================================================================
 
+; The source line is |00D6D7| JSR Decompress_background_arbitrary.
+; The source line is |00D6F3| JSR Decompress_background_arbitrary.
+; The source line is |00D70F| JSR Decompress_background_arbitrary.
+; The source line is |00D72B| JSR Decompress_background_arbitrary.
+; The source line is |00D7DA| JSR Decompress_background_arbitrary.
+; The source line is |00D7E9| JSR Decompress_background_arbitrary.
+; The source line is |00D7F8| JSR Decompress_background_arbitrary.
+; The source line is |00D807| JSR Decompress_background_arbitrary.
+; The source line is |00D9D6| JSR Decompress_background_arbitrary.
+; The source line is |00DA15| JSR Decompress_background_arbitrary.
+; The source line is |00DA51| JSR Decompress_background_arbitrary.
+; The source line is |00DA88| JSR Decompress_background_arbitrary.
+; The source line is |00E653| JSR Decompress_background_arbitrary.
 Decompress_background_arbitrary:
 |00E7CF| LDA.w GFXSheetPointers.background_bank,Y
 |00E7D2| STA.b $CA
@@ -13092,6 +13549,7 @@ Decompress_background_arbitrary:
 
 ;===================================================================================================
 
+; The source line is |00E7C1| BRA Decompress.
 Decompress:
 |00E7DE| REP #$10
 
@@ -13283,6 +13741,15 @@ Decompress:
 
 ;===================================================================================================
 
+; The source line is |00E7E3| JSR GetNextByte.
+; The source line is |00E80C| JSR GetNextByte.
+; The source line is |00E821| JSR GetNextByte.
+; The source line is |00E82F| JSR GetNextByte.
+; The source line is |00E83E| JSR GetNextByte.
+; The source line is |00E84B| JSR GetNextByte.
+; The source line is |00E84F| JSR GetNextByte.
+; The source line is |00E865| JSR GetNextByte.
+; The source line is |00E869| JSR GetNextByte.
 GetNextByte:
 |00E883| LDA.b [$C8]
 
@@ -13310,6 +13777,24 @@ NULL_00E892:
 
 ;===================================================================================================
 
+; The source line is |00E968| LDA.w PaletteFilterColorAdd+0,X.
+; The source line is |00E96D| LDA.w PaletteFilterColorAdd+4,X.
+; The source line is |00E972| LDA.w PaletteFilterColorAdd+8,X.
+; The source line is |00EA9D| LDA.w PaletteFilterColorAdd+0,X.
+; The source line is |00EAA2| LDA.w PaletteFilterColorAdd+4,X.
+; The source line is |00EAA7| LDA.w PaletteFilterColorAdd+8,X.
+; The source line is |00EBB3| LDA.w PaletteFilterColorAdd+0,X.
+; The source line is |00EBB8| LDA.w PaletteFilterColorAdd+4,X.
+; The source line is |00EBBD| LDA.w PaletteFilterColorAdd+8,X.
+; The source line is |00EC6C| LDA.w PaletteFilterColorAdd+0,X.
+; The source line is |00EC71| LDA.w PaletteFilterColorAdd+4,X.
+; The source line is |00EC76| LDA.w PaletteFilterColorAdd+8,X.
+; The source line is |00ECDC| LDA.w PaletteFilterColorAdd+0,X.
+; The source line is |00ECE1| LDA.w PaletteFilterColorAdd+4,X.
+; The source line is |00ECE6| LDA.w PaletteFilterColorAdd+8,X.
+; The source line is |00ED6C| LDA.w PaletteFilterColorAdd+0,X.
+; The source line is |00ED71| LDA.w PaletteFilterColorAdd+4,X.
+; The source line is |00ED76| LDA.w PaletteFilterColorAdd+8,X.
 PaletteFilterColorAdd:
 |00E8B0| dw $FFFF, $0001
 |00E8B4| dw $FFE0, $0020
@@ -13317,6 +13802,12 @@ PaletteFilterColorAdd:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00E946| LDX.w #PaletteFilterColorMasks.
+; The source line is |00EA7B| LDX.w #PaletteFilterColorMasks.
+; The source line is |00EB90| LDX.w #PaletteFilterColorMasks.
+; The source line is |00EC49| LDX.w #PaletteFilterColorMasks.
+; The source line is |00ECB9| LDX.w #PaletteFilterColorMasks.
+; The source line is |00ED49| LDY.w #PaletteFilterColorMasks.
 PaletteFilterColorMasks:
 |00E8BC| dw $FFFF, $FFFF, $FFFE, $FFFF
 |00E8C4| dw $7FFF, $7FFF, $7FDF, $FBFF
@@ -13337,6 +13828,7 @@ PaletteFilterColorMasks:
 
 ;===================================================================================================
 
+; The source line is |02A192| JSL PaletteFilter.
 PaletteFilter:
 |00E93C| SEP #$20
 
@@ -13495,6 +13987,7 @@ ApplyPaletteFilter:
 
 ;===================================================================================================
 
+; The source line is |00E97A| JSR PaletteFilter_FilterColors.
 PaletteFilter_FilterColors:
 .next_color
 |00EA14| LDA.l $7EC500,X
@@ -13671,6 +14164,9 @@ UNREACHABLE_00EA79:
 
 ;===================================================================================================
 
+; The source line is |00EAB2| JSR FilterColorsInRange.
+; The source line is |00EBC8| JSR FilterColorsInRange.
+; The source line is |00ED81| JSR FilterColorsInRange.
 FilterColorsInRange:
 |00EAFE| STA.b $0E
 
@@ -13768,6 +14264,7 @@ ResetHUDPalettes4and5:
 
 ;===================================================================================================
 
+; The source line is |0EF6EE| JSL PaletteFilter_AttractPlaque.
 PaletteFilter_AttractPlaque:
 |00EB8E| REP #$30
 
@@ -13811,6 +14308,8 @@ PaletteFilter_AttractPlaque:
 
 ;===================================================================================================
 
+; The source line is |00EC81| JMP.w PaletteFilter_AttractPlaque_do_filtering.
+; The source line is |00ECF1| JMP.w PaletteFilter_AttractPlaque_do_filtering.
 #PaletteFilter_AttractPlaque_do_filtering:
 |00EBC8| JSR FilterColorsInRange
 
@@ -13843,6 +14342,8 @@ PaletteFilter_AttractPlaque:
 
 ;===================================================================================================
 
+; The source line is |06C663| JSL PaletteFilter_WishPonds.
+; The source line is |06C889| JSL PaletteFilter_WishPonds.
 PaletteFilter_WishPonds:
 |00EBF5| LDA.b #$02
 |00EBF7| STA.b $1D
@@ -13854,12 +14355,15 @@ PaletteFilter_WishPonds:
 
 ;===================================================================================================
 
+; The source line is |029783| JSL PaletteFilter_Crystal.
+; The source line is |1ECCF0| JSL PaletteFilter_Crystal.
 #PaletteFilter_Crystal:
 |00EBFF| LDA.b #$01
 |00EC01| STA.b $1D
 
 ;===================================================================================================
 
+; The source line is |0EEDAF| JSL PaletteFilter_TheEndSprite.
 #PaletteFilter_TheEndSprite:
 .start
 |00EC03| REP #$20
@@ -13889,6 +14393,9 @@ PaletteFilter_WishPonds:
 
 ;===================================================================================================
 
+; The source line is |06B011| JSL PaletteFilter_RestoreSprite5Left.
+; The source line is |06C717| JSL PaletteFilter_RestoreSprite5Left.
+; The source line is |06C9AD| JSL PaletteFilter_RestoreSprite5Left.
 PaletteFilter_RestoreSprite5Left:
 |00EC22| REP #$20
 
@@ -13913,11 +14420,20 @@ PaletteFilter_RestoreSprite5Left:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00EC45| BEQ EXIT_00EC3C.
 #EXIT_00EC3C:
 |00EC3C| RTL
 
 ;===================================================================================================
 
+; The source line is |06B001| JSL PaletteFilter_Sprite5Left.
+; The source line is |06C674| JSL PaletteFilter_Sprite5Left.
+; The source line is |06C6F6| JSL PaletteFilter_Sprite5Left.
+; The source line is |06C89A| JSL PaletteFilter_Sprite5Left.
+; The source line is |06C989| JSL PaletteFilter_Sprite5Left.
+; The source line is |0EEDBA| JSL PaletteFilter_Sprite5Left.
+; The source line is |1ECE98| JSL PaletteFilter_Sprite5Left.
+; The source line is |1ED392| JSL PaletteFilter_Sprite5Left.
 PaletteFilter_Sprite5Left:
 |00EC3D| JSL .filter
 
@@ -13970,6 +14486,7 @@ PaletteFilter_Sprite5Left:
 
 ;===================================================================================================
 
+; The source line is |00ECAB| BEQ PaletteFilter_KholdstareShell_init.
 PaletteFilter_KholdstareShell_init:
 |00EC84| REP #$20
 
@@ -13999,6 +14516,7 @@ PaletteFilter_KholdstareShell_init:
 
 ;===================================================================================================
 
+; The source line is |00ECB5| BEQ PaletteFilter_KholdstareShell_disable_subscreen.
 PaletteFilter_KholdstareShell_disable_subscreen:
 |00ECA6| STZ.b $1D
 
@@ -14006,6 +14524,7 @@ PaletteFilter_KholdstareShell_disable_subscreen:
 
 ;===================================================================================================
 
+; The source line is |1E94C9| JSL PaletteFilter_KholdstareShell.
 PaletteFilter_KholdstareShell:
 |00ECA9| LDA.b $B0
 |00ECAB| BEQ PaletteFilter_KholdstareShell_init
@@ -14072,6 +14591,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1ED57F| JSL AgahnimWarpShadowFilter.
 AgahnimWarpShadowFilter:
 |00ECFA| PHX
 
@@ -14133,6 +14653,8 @@ AgahnimWarpShadowFilter:
 
 ;===================================================================================================
 
+; The source line is |00ED1E| JSR AgahnimWarpShadowFilter_filter_one.
+; The source line is |00ED27| JSR AgahnimWarpShadowFilter_filter_one.
 AgahnimWarpShadowFilter_filter_one:
 |00ED49| LDY.w #PaletteFilterColorMasks
 
@@ -14208,6 +14730,7 @@ AgahnimWarpShadowFilter_filter_one:
 
 ;===================================================================================================
 
+; The source line is |1BCF03| JSL PaletteFilter_RestoreTRock.
 PaletteFilter_RestoreTRock:
 |00EDAC| REP #$30
 
@@ -14227,6 +14750,11 @@ PaletteFilter_RestoreTRock:
 
 ;===================================================================================================
 
+; The source line is |00EDB4| JSR PaletteFilter_RestoreAdditive.
+; The source line is |00EF02| JSR PaletteFilter_RestoreAdditive.
+; The source line is |00EF0B| JSR PaletteFilter_RestoreAdditive.
+; The source line is |00EF8D| JSR PaletteFilter_RestoreAdditive.
+; The source line is |00F16F| JSR PaletteFilter_RestoreAdditive.
 PaletteFilter_RestoreAdditive:
 |00EDC5| STA.b $0E
 
@@ -14290,6 +14818,10 @@ PaletteFilter_RestoreAdditive:
 
 ;===================================================================================================
 
+; The source line is |00EDBD| JSR PaletteFilter_RestoreSubtractive.
+; The source line is |00EF16| JSR PaletteFilter_RestoreSubtractive.
+; The source line is |00EF1F| JSR PaletteFilter_RestoreSubtractive.
+; The source line is |00F144| JSR PaletteFilter_RestoreSubtractive.
 PaletteFilter_RestoreSubtractive:
 |00EE1C| STA.b $0E
 
@@ -14353,6 +14885,8 @@ PaletteFilter_RestoreSubtractive:
 
 ;===================================================================================================
 
+; The source line is |029C2C| JSL PaletteFilter_InitializeWhiteFilter.
+; The source line is |02B17C| JSL PaletteFilter_InitializeWhiteFilter.
 PaletteFilter_InitializeWhiteFilter:
 |00EE73| REP #$20
 
@@ -14408,11 +14942,13 @@ PaletteFilter_InitializeWhiteFilter:
 
 ;===================================================================================================
 
+; The source line is |00EEE5| BNE MirrorWarp_GoToSubmodules.
 MirrorWarp_GoToSubmodules:
 |00EEDB| JSL AnimateMirrorWarp
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00EEF5| BEQ EXIT_00EEDF.
 #EXIT_00EEDF:
 |00EEDF| SEP #$30
 
@@ -14420,6 +14956,8 @@ MirrorWarp_GoToSubmodules:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00FE64| JSL MirrorWarp_RunAnimationSubmodules.
+; The source line is |00FF2F| JSL MirrorWarp_RunAnimationSubmodules.
 MirrorWarp_RunAnimationSubmodules:
 |00EEE2| DEC.w $06BB
 |00EEE5| BNE MirrorWarp_GoToSubmodules
@@ -14429,6 +14967,8 @@ MirrorWarp_RunAnimationSubmodules:
 
 ;===================================================================================================
 
+; The source line is |04E849| JSL PaletteFilter_BlindingWhite.
+; The source line is |07F8EC| JSL PaletteFilter_BlindingWhite.
 PaletteFilter_BlindingWhite:
 |00EEEC| REP #$30
 
@@ -14460,6 +15000,8 @@ PaletteFilter_BlindingWhite:
 
 ;===================================================================================================
 
+; The source line is |00EF0E| BRA PaletteFilter_StartBlindingWhite.
+; The source line is |00EF90| BRA PaletteFilter_StartBlindingWhite.
 PaletteFilter_StartBlindingWhite:
 |00EF22| LDA.l $7EC540
 |00EF26| STA.l $7EC500
@@ -14525,6 +15067,7 @@ PaletteFilter_StartBlindingWhite:
 
 ;===================================================================================================
 
+; The source line is |02A06E| JSL PaletteFilter_BlindingWhiteTriforce.
 PaletteFilter_BlindingWhiteTriforce:
 |00EF85| REP #$30
 
@@ -14536,6 +15079,8 @@ PaletteFilter_BlindingWhiteTriforce:
 
 ;===================================================================================================
 
+; The source line is |00F042| JMP.w PaletteFilter_WhirlpoolBlue.no_mosaic_increment.
+; The source line is |02B391| JSL PaletteFilter_WhirlpoolBlue.
 PaletteFilter_WhirlpoolBlue:
 |00EF92| LDA.b $1A
 |00EF94| LSR A
@@ -14625,6 +15170,7 @@ PaletteFilter_WhirlpoolBlue:
 
 ;===================================================================================================
 
+; The source line is |02B396| JSL PaletteFilter_IsolateWhirlpoolBlue.
 PaletteFilter_IsolateWhirlpoolBlue:
 |00F007| REP #$30
 
@@ -14678,6 +15224,7 @@ PaletteFilter_IsolateWhirlpoolBlue:
 
 ;===================================================================================================
 
+; The source line is |02B39F| JSL PaletteFilter_WhirlpoolRestoreBlue.
 PaletteFilter_WhirlpoolRestoreBlue:
 |00F045| LDA.b $1A
 |00F047| LSR A
@@ -14769,6 +15316,8 @@ PaletteFilter_WhirlpoolRestoreBlue:
 
 ;===================================================================================================
 
+; The source line is |02B3A4| JSL PaletteFilter_WhirlpoolRestoreRedGreen.
+; The source line is |02B3AE| JSL PaletteFilter_WhirlpoolRestoreRedGreen.
 PaletteFilter_WhirlpoolRestoreRedGreen:
 |00F0C2| REP #$30
 
@@ -14849,6 +15398,7 @@ PaletteFilter_WhirlpoolRestoreRedGreen:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F139| BEQ EXIT_00F12D.
 #EXIT_00F12D:
 |00F12D| SEP #$30
 
@@ -14856,6 +15406,10 @@ PaletteFilter_WhirlpoolRestoreRedGreen:
 
 ;===================================================================================================
 
+; The source line is |00F17C| BRA PaletteFilter_RestoreBGSubstractiveStrict.still_going.
+; The source line is |029721| JSL PaletteFilter_RestoreBGSubstractiveStrict.
+; The source line is |09F350| JSL PaletteFilter_RestoreBGSubstractiveStrict.
+; The source line is |09F3E2| JSL PaletteFilter_RestoreBGSubstractiveStrict.
 PaletteFilter_RestoreBGSubstractiveStrict:
 |00F130| REP #$30
 
@@ -14894,6 +15448,7 @@ PaletteFilter_RestoreBGSubstractiveStrict:
 
 ;===================================================================================================
 
+; The source line is |09F73F| JSL PaletteFilter_RestoreBGAdditiveStrict.
 PaletteFilter_RestoreBGAdditiveStrict:
 |00F164| REP #$30
 
@@ -14915,6 +15470,7 @@ PaletteFilter_RestoreBGAdditiveStrict:
 
 ;===================================================================================================
 
+; The source line is |1DB96B| JSL FlashTrinexxShellRed.
 FlashTrinexxShellRed:
 |00F17E| LDA.w $04BE
 |00F181| BNE TrinexxFilterRed_tick_timer
@@ -14947,6 +15503,7 @@ FlashTrinexxShellRed:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F200| BRA TrinexxFilterRed_continue.
 #TrinexxFilterRed_continue:
 |00F1AC| SEP #$20
 
@@ -14963,6 +15520,8 @@ FlashTrinexxShellRed:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F181| BNE TrinexxFilterRed_tick_timer.
+; The source line is |00F1CD| BNE TrinexxFilterRed_tick_timer.
 #TrinexxFilterRed_tick_timer:
 |00F1BF| DEC.w $04BE
 
@@ -14978,6 +15537,7 @@ FlashTrinexxShellRed:
 
 ;===================================================================================================
 
+; The source line is |1DB980| JSL UnflashTrinexxShellRed.
 UnflashTrinexxShellRed:
 |00F1CA| LDA.w $04BE
 |00F1CD| BNE TrinexxFilterRed_tick_timer
@@ -15016,6 +15576,7 @@ UnflashTrinexxShellRed:
 
 ;===================================================================================================
 
+; The source line is |1DB964| JSL FlashTrinexxShellBlue.
 FlashTrinexxShellBlue:
 |00F202| LDA.w $04BF
 |00F205| BNE TrinexxFilterBlue_tick_timer
@@ -15048,6 +15609,7 @@ FlashTrinexxShellBlue:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F284| BRA TrinexxFilterBlue_continue.
 #TrinexxFilterBlue_continue:
 |00F230| SEP #$20
 
@@ -15064,6 +15626,8 @@ FlashTrinexxShellBlue:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F205| BNE TrinexxFilterBlue_tick_timer.
+; The source line is |00F251| BNE TrinexxFilterBlue_tick_timer.
 #TrinexxFilterBlue_tick_timer:
 |00F243| DEC.w $04BF
 
@@ -15079,6 +15643,7 @@ FlashTrinexxShellBlue:
 
 ;===================================================================================================
 
+; The source line is |1DB979| JSL UnflashTrinexxShellBlue.
 UnflashTrinexxShellBlue:
 |00F24E| LDA.w $04BF
 |00F251| BNE TrinexxFilterBlue_tick_timer
@@ -15117,6 +15682,8 @@ UnflashTrinexxShellBlue:
 
 ;===================================================================================================
 
+; The source line is |02990D| JSL IrisSpotlight_close.
+; The source line is |09F343| JSL IrisSpotlight_close.
 IrisSpotlight_close:
 |00F286| REP #$10
 
@@ -15127,6 +15694,8 @@ IrisSpotlight_close:
 
 ;===================================================================================================
 
+; The source line is |02922F| JSL IrisSpotlight_open.
+; The source line is |0299E1| JSL IrisSpotlight_open.
 #IrisSpotlight_open:
 |00F290| REP #$10
 
@@ -15229,6 +15798,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F2E9| JSL IrisSpotlight_ConfigureTable.
+; The source line is |02923A| JSL IrisSpotlight_ConfigureTable.
+; The source line is |029914| JSL IrisSpotlight_ConfigureTable.
+; The source line is |09F367| JSL IrisSpotlight_ConfigureTable.
 IrisSpotlight_ConfigureTable:
 |00F30D| PHB
 |00F30E| PHK
@@ -15441,6 +16014,10 @@ IrisSpotlight_ConfigureTable:
 
 ;===================================================================================================
 
+; The source line is |00F3E2| JSL IrisSpotlight_ResetTable.
+; The source line is |01F3D4| JSL IrisSpotlight_ResetTable.
+; The source line is |07EBA7| JSL IrisSpotlight_ResetTable.
+; The source line is |09F3A1| JSL IrisSpotlight_ResetTable.
 IrisSpotlight_ResetTable:
 |00F428| REP #$30
 
@@ -15493,6 +16070,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F370| JSR IrisSpotlight_CalculateCircleValue.
 IrisSpotlight_CalculateCircleValue:
 |00F4CD| SEP #$30
 
@@ -15607,11 +16185,17 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F56B| BEQ EXIT_00F567.
+; The source line is |00F571| BEQ EXIT_00F567.
 #EXIT_00F567:
 |00F567| RTL
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F844| JSL OrientLampLightCone.
+; The source line is |0286E3| JSL OrientLampLightCone.
+; The source line is |028F16| JSL OrientLampLightCone.
+; The source line is |18BD39| JSL OrientLampLightCone.
 OrientLampLightCone:
 |00F568| LDA.w $0458 ; flag for if we even have a lamp bg
 |00F56B| BEQ EXIT_00F567
@@ -15733,6 +16317,7 @@ OrientVerticalLampCone:
 
 ;===================================================================================================
 
+; The source line is |00F5B6| BCS OrientHorizontalLampCone.
 OrientHorizontalLampCone:
 |00F601| LDA.b $20
 |00F603| SEC
@@ -15782,6 +16367,10 @@ OrientHorizontalLampCone:
 
 ;===================================================================================================
 
+; The source line is |01CAAE| JSL AdjustWaterHDMAWindow.
+; The source line is |01EF82| JSL AdjustWaterHDMAWindow.
+; The source line is |01EF8C| JSL AdjustWaterHDMAWindow.
+; The source line is |01F230| JSL AdjustWaterHDMAWindow.
 AdjustWaterHDMAWindow:
 |00F64A| REP #$30
 
@@ -15800,6 +16389,7 @@ AdjustWaterHDMAWindow:
 
 ;===================================================================================================
 
+; The source line is |01F1DA| JSL AdjustWaterHDMAWindow_Horizontal.
 AdjustWaterHDMAWindow_Horizontal:
 |00F661| STA.w $0676
 
@@ -15972,6 +16562,7 @@ AdjustWaterHDMAWindow_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |01F2FC| JSL PrepDamFloodHDMA.
 PrepDamFloodHDMA:
 |00F735| REP #$30
 
@@ -16261,6 +16852,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00F84A| JSL RunInterface.
 RunInterface:
 |00F89A| LDX.b $11 ; SUBMODE
 
@@ -16422,6 +17014,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C762| JSL PrepareDungeonExitFromBossFight.
+; The source line is |08C52B| JSL PrepareDungeonExitFromBossFight.
+; The source line is |09EE3C| JSL PrepareDungeonExitFromBossFight.
+; The source line is |1ECF38| JSL PrepareDungeonExitFromBossFight.
+; The source line is |1ED379| JSL PrepareDungeonExitFromBossFight.
 PrepareDungeonExitFromBossFight:
 |00F945| JSL SaveDeathCount
 |00F949| JSL SaveDungeonKeys
@@ -16533,6 +17130,9 @@ PrepareDungeonExitFromBossFight:
 
 ;===================================================================================================
 
+; The source line is |00F945| JSL SaveDeathCount.
+; The source line is |05ED4C| JSL SaveDeathCount.
+; The source line is |05EDDB| JSL SaveDeathCount.
 SaveDeathCount:
 |00F9DD| PHX
 
@@ -16698,6 +17298,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02806C| JSL ConfigureSpriteSet.
 ConfigureSpriteSet:
 |00FC41| PHB
 |00FC42| PHK
@@ -16726,6 +17327,8 @@ ConfigureSpriteSet:
 
 ;===================================================================================================
 
+; The source line is |00F988| JSL ConfigureSpriteSet_light_world_only.
+; The source line is |05EDE6| JSL ConfigureSpriteSet_light_world_only.
 #ConfigureSpriteSet_light_world_only:
 |00FC62| PHB
 |00FC63| PHK
@@ -16776,6 +17379,7 @@ ConfigureSpriteSet:
 
 ;===================================================================================================
 
+; The source line is |02AA13| LDA.l GFXAA2ValsOW,X.
 GFXAA2ValsOW:
 |00FC9C| db $21, $21, $21, $22, $22, $22, $22, $22
 |00FCA4| db $21, $21, $21, $22, $22, $22, $22, $27
@@ -16797,6 +17401,15 @@ GFXAA2ValsOW:
 
 ;===================================================================================================
 
+; The source line is |02839F| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |028564| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |0285DD| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |02A9FB| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |02B017| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |02B2DB| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |02B412| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |02E80F| LDA.l OverworldPalettesScreenToSet,X.
+; The source line is |02EA4C| LDA.l OverworldPalettesScreenToSet,X.
 OverworldPalettesScreenToSet:
 |00FD1C| db $06, $06, $08, $07, $07, $07, $07, $07
 |00FD24| db $06, $06, $08, $07, $07, $07, $07, $04
@@ -16819,11 +17432,16 @@ OverworldPalettesScreenToSet:
 
 ;===================================================================================================
 
+; The source line is |028961| JSL ResetStarTileGraphics.
+; The source line is |028BEB| JSL ResetStarTileGraphics.
 ResetStarTileGraphics:
 |00FDA4| STZ.w $04BC
 
 ;===================================================================================================
 
+; The source line is |01CC54| JSL ToggleStarTileGraphics.
+; The source line is |02930D| JSL ToggleStarTileGraphics.
+; The source line is |0AEFD9| JSL ToggleStarTileGraphics.
 ToggleStarTileGraphics:
 |00FDA7| REP #$10
 
@@ -16894,6 +17512,8 @@ ToggleStarTileGraphics:
 
 ;===================================================================================================
 
+; The source line is |029C25| JSL InitializeMirrorHDMA.
+; The source line is |02B158| JSL InitializeMirrorHDMA.
 InitializeMirrorHDMA:
 |00FDEE| STZ.b $9B
 
@@ -16939,6 +17559,7 @@ InitializeMirrorHDMA:
 
 ;===================================================================================================
 
+; The source line is |00EF7E| JSL InitializeHDMATable.
 InitializeHDMATable:
 .next
 |00FE3E| STA.w $1B00,X
@@ -16960,6 +17581,7 @@ InitializeHDMATable:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00FE6B| BCS EXIT_00FE5D.
 #EXIT_00FE5D:
 |00FE5D| RTL
 
@@ -17119,6 +17741,7 @@ MirrorWarp_BuildWavingHDMATable:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |00FF36| BCS EXIT_00FF2E.
 #EXIT_00FF2E:
 |00FF2E| RTL
 

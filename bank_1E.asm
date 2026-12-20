@@ -1922,6 +1922,7 @@ MagicBatLightning:
 ;===================================================================================================
 ; Sprite main routines in this bank instead of bank06
 ;===================================================================================================
+; The source line is |06BFF7| JSL SpriteModule_Active_bank1E.
 SpriteModule_Active_bank1E:
 |1E8B11| PHB
 |1E8B12| PHK
