@@ -5657,6 +5657,7 @@ NULL_0AB72A:
 
 ;===================================================================================================
 
+; The load table entries are |00F898| db ^Module0E_0A_FluteMenu, |00F88C| db >Module0E_0A_FluteMenu, and |00F880| db Module0E_0A_FluteMenu.
 Module0E_0A_FluteMenu:
 |0AB750| LDA.w $0200 ; INTSUB
 |0AB753| JSL JumpTableLocal
@@ -6145,6 +6146,7 @@ FluteMenu_FadeInAndQuack:
 
 ;===================================================================================================
 
+; The load table entries are |00F895| db ^Module0E_07_OverworldMap, |00F889| db >Module0E_07_OverworldMap, and |00F87D| db Module0E_07_OverworldMap.
 Module0E_07_OverworldMap:
 |0AB9AF| LDA.w $0200 ; INTSUB
 |0AB9B2| JSL JumpTableLocal
@@ -9882,6 +9884,7 @@ NULL_0AE0B9:
 
 ;===================================================================================================
 
+; The load table entries are |00F891| db ^Module0E_03_UnderworldMap, |00F885| db >Module0E_03_UnderworldMap, and |00F879| db Module0E_03_UnderworldMap.
 Module0E_03_UnderworldMap:
 |0AE0C0| LDA.w $0200 ; INTSUB
 |0AE0C3| JSL JumpTableLong

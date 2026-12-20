@@ -51,6 +51,7 @@ AnimatedTileSheets:
 
 ;===================================================================================================
 
+; The load table entries are |00809E| db ^Module05_LoadFile, |008082| db >Module05_LoadFile, and |008066| db <Module05_LoadFile.
 Module05_LoadFile:
 |028046| JSL EnableForceBlank
 
@@ -195,6 +196,7 @@ LoadUnderworldRoomRebuildHUD:
 
 ;===================================================================================================
 
+; The load table entries are |00809F| db ^Module06_UnderworldLoad, |008083| db >Module06_UnderworldLoad, and |008067| db <Module06_UnderworldLoad.
 Module06_UnderworldLoad:
 |02812E| REP #$20
 
@@ -474,7 +476,9 @@ OverworldLoadSubmodules:
 ;===================================================================================================
 
 ; MODE $08 and $0A share this entry; both dispatch SUBMODE ($11)
+; The load table entries are |0080A1| db ^Module08_OverworldLoad, |008085| db >Module08_OverworldLoad, and |008069| db <Module08_OverworldLoad.
 Module08_OverworldLoad:
+; The load table entries are |0080A3| db ^Module0A_OverworldSpecialLoad, |008087| db >Module0A_OverworldSpecialLoad, and |00806B| db <Module0A_OverworldSpecialLoad.
 Module0A_OverworldSpecialLoad:
 |0282C9| LDA.b $11 ; SUBMODE
 |0282CB| ASL A
@@ -817,6 +821,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080B4| db ^Module1B_SpawnSelect, |008098| db >Module1B_SpawnSelect, and |00807C| db <Module1B_SpawnSelect.
 Module1B_SpawnSelect:
 |028484| JSL RenderText
 
@@ -1232,6 +1237,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080A0| db ^Module07_Underworld, |008084| db >Module07_Underworld, and |008068| db <Module07_Underworld.
 Module07_Underworld:
 |0286A4| SEP #$30
 
@@ -4794,6 +4800,7 @@ Module07_1A_OpenTriforceDoor:
 ;===================================================================================================
 
 ; Unused MODE $0C: mosaic/filter, then restore MODE from MODECACHE ($010C)
+; The load table entries are |0080A5| db ^Module0C_Unused, |008089| db >Module0C_Unused, and |00806D| db <Module0C_Unused.
 Module0C_Unused:
 |029816| JSR ConditionalMosaicControl
 |029819| JSR Module0C_RunSubmodule
@@ -4802,6 +4809,7 @@ Module0C_Unused:
 
 ;===================================================================================================
 
+; The source line is |029819| JSR Module0C_RunSubmodule.
 Module0C_RunSubmodule:
 |02981D| LDA.b $B0
 |02981F| JSL JumpTableLocal
@@ -4825,6 +4833,7 @@ Module0C_RestoreModule:
 ;---------------------------------------------------------------------------------------------------
 
 ; Unused MODE $0D: steps mosaic from FADETIME ($7EC007), then restores the prior module
+; The load table entries are |0080A6| db ^Module0D_Unused, |00808A| db >Module0D_Unused, and |00806E| db <Module0D_Unused.
 Module0D_Unused:
 |029833| LDA.l $7EC007 ; FADETIME
 |029837| LSR A
@@ -4844,6 +4853,7 @@ Module0D_Unused:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |029848| JSR Module0D_RunSubmodule.
 Module0D_RunSubmodule:
 |02984C| LDA.b $B0
 |02984E| JSL JumpTableLocal
@@ -4895,6 +4905,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080A8| db ^Module0F_SpotlightClose, |00808C| db >Module0F_SpotlightClose, and |008070| db <Module0F_SpotlightClose.
 Module0F_SpotlightClose:
 |02987D| JSL HandleAllSprites
 
@@ -5170,6 +5181,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080A9| db ^Module10_SpotlightOpen, |00808D| db >Module10_SpotlightOpen, and |008071| db <Module10_SpotlightOpen.
 Module10_SpotlightOpen:
 |0299D2| JSL HandleAllSprites
 
@@ -5208,6 +5220,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; Falling underworld entrance. Steps SUBSUB ($B0).
+; The load table entries are |0080AA| db ^Module11_UnderworldFallingEntrance, |00808E| db >Module11_UnderworldFallingEntrance, and |008072| db <Module11_UnderworldFallingEntrance.
 Module11_UnderworldFallingEntrance:
 |0299F4| LDA.b $B0 ; SUBSUB
 |0299F6| ASL A
@@ -5475,6 +5488,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; Pendant boss victory. Steps SUBMODE ($11), then runs sprites and Link.
+; The load table entries are |0080AC| db ^Module13_PendantBossVictory, |008090| db >Module13_PendantBossVictory, and |008074| db <Module13_PendantBossVictory.
 Module13_PendantBossVictory:
 |029B45| LDA.b $11 ; SUBMODE
 |029B47| ASL A
@@ -5634,6 +5648,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080AE| db ^Module15_MirrorWarpFromAga, |008092| db >Module15_MirrorWarpFromAga, and |008076| db <Module15_MirrorWarpFromAga.
 Module15_MirrorWarpFromAga:
 |029BF7| LDA.b $11 ; SUBMODE
 |029BF9| ASL A
@@ -5868,6 +5883,7 @@ Module15_03_RunMirrorWarp_Part2:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BE5| dw Module15_04_RunMirrorWarp_Part3.
 #Module15_04_RunMirrorWarp_Part3:
 |029D10| JSL MirrorWarp_BuildDewavingHDMATable
 
@@ -5971,6 +5987,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; Crystal boss victory. Steps SUBMODE ($11), then runs sprites and Link.
+; The load table entries are |0080AF| db ^Module16_CrystalBossVictory, |008093| db >Module16_CrystalBossVictory, and |008077| db <Module16_CrystalBossVictory.
 Module16_CrystalBossVictory:
 |029D81| LDA.b $11 ; SUBMODE
 |029D83| ASL A
@@ -6040,6 +6057,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080B1| db ^Module18_GanonEmerges, |008095| db >Module18_GanonEmerges, and |008079| db <Module18_GanonEmerges.
 Module18_GanonEmerges:
 |029DD3| REP #$21
 
@@ -6280,6 +6298,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 ; Triforce room. Steps SUBSUB ($B0).
+; The load table entries are |0080B2| db ^Module19_TriforceRoom, |008096| db >Module19_TriforceRoom, and |00807A| db <Module19_TriforceRoom.
 Module19_TriforceRoom:
 |029EE3| LDA.b $B0 ; SUBSUB
 |029EE5| ASL A
@@ -6452,6 +6471,7 @@ Module19_04_LoadAndSongAndAdvance:
 
 ;===================================================================================================
 
+; The source line is |029F5A| BRA RefreshTriforceModule.
 RefreshTriforceModule:
 |029FBD| LDA.b #$19
 |029FBF| STA.b $10
@@ -7198,7 +7218,9 @@ OWOverlayVShift:
 ;===================================================================================================
 
 ; MODE $09 and $0B share this entry
+; The load table entries are |0080A2| db ^Module09_Overworld, |008086| db >Module09_Overworld, and |00806A| db <Module09_Overworld.
 Module09_Overworld:
+; The load table entries are |0080A4| db ^Module0B_OverworldSpecial, |008088| db >Module0B_OverworldSpecial, and |00806C| db <Module0B_OverworldSpecial.
 #Module0B_OverworldSpecial:
 |02A36C| SEP #$30
 
@@ -8035,6 +8057,8 @@ Module09_LoadAuxGFX:
 
 ;===================================================================================================
 
+; The pointer table entries are |02A308| dw Module09_TriggerTilemapUpdate, |02A324| dw Module09_TriggerTilemapUpdate, |02A33A| dw Module09_TriggerTilemapUpdate, and |02A352| dw Module09_TriggerTilemapUpdate.
+; The source line is |02B3E4| JSR Module09_TriggerTilemapUpdate.
 #Module09_TriggerTilemapUpdate:
 |02AABB| LDA.b #$0A
 

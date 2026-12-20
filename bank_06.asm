@@ -1186,6 +1186,14 @@ SpriteModule_Inactive:
 
 ;===================================================================================================
 
+; The source line is |09EEB9| JSL SpriteModule_Active_long.
+; The source line is |0ECDF1| JSL SpriteModule_Active_long.
+; The source line is |0ED0D9| JSL SpriteModule_Active_long.
+; The source line is |0ED0EE| JSL SpriteModule_Active_long.
+; The source line is |0ED1C1| JSL SpriteModule_Active_long.
+; The source line is |0ED42D| JSL SpriteModule_Active_long.
+; The source line is |0ED47D| JSL SpriteModule_Active_long.
+; The source line is |1DFFB3| JSL SpriteModule_Active_long.
 SpriteModule_Active_long:
 |068526| PHB
 |068527| PHK
@@ -19793,6 +19801,7 @@ HandleFreezeAndStunTimer:
 
 ;===================================================================================================
 
+; The source line is |06DF64| JMP.w SpriteModule_Frozen.
 SpriteModule_Frozen:
 |06E2C0| JSR SpriteModule_Active
 

@@ -4635,6 +4635,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080B3| db ^Module1A_Credits, |008097| db >Module1A_Credits, and |00807B| db <Module1A_Credits.
 Module1A_Credits:
 |0EC29E| REP #$20
 
@@ -11468,6 +11469,7 @@ NULL_0EEDFB:
 
 ; Shared entry. Saves the bank, calls .main, restores the bank, and returns with RTL.
 RenderText:
+; The load table entries are |00F890| db ^Module0E_02_RenderText, |00F884| db >Module0E_02_RenderText, and |00F878| db Module0E_02_RenderText.
 #Module0E_02_RenderText:
 |0EEE10| PHB
 |0EEE11| PHK

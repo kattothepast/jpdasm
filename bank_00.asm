@@ -207,6 +207,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |008056| JSL RunModule.
 RunModule:
 |0080B5| LDY.b $10 ; MODE
 
@@ -16110,6 +16111,7 @@ NULL_00F7E1:
 ; Everything accomplished here can reasonably be called an interface
 ; But don't get used to me explaining nomenclature differences
 ;===================================================================================================
+; The load table entries are |0080A7| db ^Module0E_Interface, |00808B| db >Module0E_Interface, and |00806F| db <Module0E_Interface.
 Module0E_Interface:
 |00F800| LDA.b $1B ; INDOORS
 |00F802| BEQ .outdoors
@@ -16201,6 +16203,7 @@ Module0E_Interface:
 
 ;===================================================================================================
 
+; The load table entries are |00F88E| db ^Module0E_00_Nothing, |00F882| db >Module0E_00_Nothing, and |00F876| db Module0E_00_Nothing.
 Module0E_00_Nothing:
 |00F875| RTL
 
@@ -16274,6 +16277,7 @@ RunInterface:
 
 ;===================================================================================================
 
+; The load table entries are |00F893| db ^Module0E_05_DesertPrayer, |00F887| db >Module0E_05_DesertPrayer, and |00F87B| db Module0E_05_DesertPrayer.
 Module0E_05_DesertPrayer:
 |00F8B1| LDA.b $B0 ; SUBSUB
 |00F8B3| JSL JumpTableLong
@@ -16318,6 +16322,7 @@ DesertPrayer_WaitForInput:
 
 ;===================================================================================================
 
+; The load table entries are |00F894| db ^Module0E_06_Unused, |00F888| db >Module0E_06_Unused, and |00F87C| db Module0E_06_Unused.
 Module0E_06_Unused:
 |00F8E9| LDA.b $B0
 |00F8EB| JSL JumpTableLong
@@ -16329,12 +16334,14 @@ Module0E_06_Unused:
 
 ;===================================================================================================
 
+; The load table entries are |00F892| db ^Module0E_04_RedPotion, |00F886| db >Module0E_04_RedPotion, and |00F87A| db Module0E_04_RedPotion.
 Module0E_04_RedPotion:
 |00F8FB| JSL FullyRefillHealth
 |00F8FF| BCC .exit
 
 ;===================================================================================================
 
+; The source line is |00F915| BCS Module0E_Interface_RestoreModeFromPotion.
 #Module0E_Interface_RestoreModeFromPotion:
 |00F901| LDA.b $3A ; clear Y button
 |00F903| AND.b #$BF
@@ -16352,6 +16359,7 @@ Module0E_04_RedPotion:
 
 ;===================================================================================================
 
+; The load table entries are |00F896| db ^Module0E_08_GreenPotion, |00F88A| db >Module0E_08_GreenPotion, and |00F87E| db Module0E_08_GreenPotion.
 Module0E_08_GreenPotion:
 |00F911| JSL FullyRefillMagic
 |00F915| BCS Module0E_Interface_RestoreModeFromPotion
@@ -16360,6 +16368,7 @@ Module0E_08_GreenPotion:
 
 ;===================================================================================================
 
+; The load table entries are |00F897| db ^Module0E_09_BluePotion, |00F88B| db >Module0E_09_BluePotion, and |00F87F| db Module0E_09_BluePotion.
 Module0E_09_BluePotion:
 |00F918| JSL FullyRefillHealth
 |00F91C| BCC .health_full
@@ -16550,6 +16559,7 @@ SaveDeathCount:
 
 ;===================================================================================================
 
+; The load table entries are |00F899| db ^Module0E_0B_SaveMenu, |00F88D| db >Module0E_0B_SaveMenu, and |00F881| db Module0E_0B_SaveMenu.
 Module0E_0B_SaveMenu:
 |00F9FA| LDA.b $1B
 |00F9FC| BNE .indoors

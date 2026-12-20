@@ -20534,6 +20534,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068548| JSL SpriteModule_Explode.
 SpriteModule_Explode:
 |09ED9F| PHB
 |09EDA0| PHK
@@ -21388,6 +21389,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080AB| db ^Module12_GameOver, |00808F| db >Module12_GameOver, and |008073| db <Module12_GameOver.
 Module12_GameOver:
 |09F290| LDA.b $11 ; SUBMODE
 |09F292| ASL A
@@ -22346,6 +22348,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080B0| db ^Module17_SaveAndQuit, |008094| db >Module17_SaveAndQuit, and |008078| db <Module17_SaveAndQuit.
 Module17_SaveAndQuit:
 |09F79C| LDA.b $11 ; SUBMODE
 |09F79E| ASL A

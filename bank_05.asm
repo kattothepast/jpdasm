@@ -9852,6 +9852,7 @@ NOP4:
 
 ;===================================================================================================
 
+; The source line is |06BFF2| JSL SpriteModule_Active_bank05.
 SpriteModule_Active_bank05:
 |05B5C3| PHB
 |05B5C4| PHK

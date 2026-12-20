@@ -11170,6 +11170,7 @@ CheckDamageToAndFromLink_bank1D:
 
 ;===================================================================================================
 
+; The source line is |06BFFC| JSL SpriteModule_Active_bank1D.
 SpriteModule_Active_bank1D:
 |1DC21A| PHB
 |1DC21B| PHK
@@ -22024,6 +22025,7 @@ SpriteDraw_OldMan:
 
 ;===================================================================================================
 
+; The source line is |068543| JSL SpriteModule_Burn.
 SpriteModule_Burn:
 |1DFF5B| PHB
 |1DFF5C| PHK

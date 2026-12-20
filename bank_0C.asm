@@ -7130,6 +7130,7 @@ NULL_0CC0AB:
 
 ;===================================================================================================
 
+; The load table entries are |008099| db ^Module00_Intro, |00807D| db >Module00_Intro, and |008061| db <Module00_Intro.
 Module00_Intro:
 |0CC100| LDA.b $11 ; SUBMODE
 |0CC102| CMP.b #$04
@@ -7528,6 +7529,9 @@ Intro_InitializeTriforcePolyThread:
 
 ;===================================================================================================
 
+; The source line is |0CC30B| JSR TriforceInitializePolyhedralModule.
+; The source line is |0CC94C| JSR TriforceInitializePolyhedralModule.
+; The source line is |0CC979| JSR TriforceInitializePolyhedralModule.
 TriforceInitializePolyhedralModule:
 |0CC335| JSL Polyhedral_InitializeThread
 |0CC339| JSR LoadTriforceSpritePalette
@@ -9278,6 +9282,7 @@ FileSelect_FairyY:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |00809A| db ^Module01_FileSelect, |00807E| db >Module01_FileSelect, and |008062| db <Module01_FileSelect.
 Module01_FileSelect:
 |0CCC6C| STZ.b $E4
 |0CCC6E| STZ.b $E5
@@ -9847,6 +9852,7 @@ CopySaveToWRAM:
 
 ;===================================================================================================
 
+; The load table entries are |00809B| db ^Module02_CopyFile, |00807F| db >Module02_CopyFile, and |008063| db <Module02_CopyFile.
 Module02_CopyFile:
 |0CCF4A| STZ.w $0B9D
 
@@ -10724,6 +10730,7 @@ KILL_OK_FileNameStripesAdjustment:
 
 ;===================================================================================================
 
+; The load table entries are |00809C| db ^Module03_KILLFile, |008080| db >Module03_KILLFile, and |008064| db <Module03_KILLFile.
 Module03_KILLFile:
 |0CD35F| LDA.b $11
 |0CD361| JSL JumpTableLong
@@ -11666,6 +11673,7 @@ FileSelect_DrawDeaths:
 
 ;===================================================================================================
 
+; The load table entries are |00809D| db ^Module04_NameFile, |008081| db >Module04_NameFile, and |008065| db <Module04_NameFile.
 Module04_NameFile:
 |0CD755| LDA.b $11
 |0CD757| JSL JumpTableLong
@@ -13168,6 +13176,7 @@ Intro_DisplayLogo:
 
 ;===================================================================================================
 
+; The load table entries are |0080AD| db ^Module14_Attract, |008091| db >Module14_Attract, and |008075| db <Module14_Attract.
 Module14_Attract:
 |0CED21| LDA.b $13
 |0CED23| BEQ .continue

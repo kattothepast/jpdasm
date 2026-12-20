@@ -13858,6 +13858,7 @@ RefillLogic:
 
 ;===================================================================================================
 
+; The load table entries are |00F88F| db ^Module0E_01_ItemMenu, |00F883| db >Module0E_01_ItemMenu, and |00F877| db Module0E_01_ItemMenu.
 Module0E_01_ItemMenu:
 |0DDD2A| PHB
 |0DDD2B| PHK
