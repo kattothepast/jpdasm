@@ -9127,6 +9127,7 @@ AnimateSceneSprite_CreditsTriangle:
 
 ;===================================================================================================
 
+; No label references these words.
 UNREACHABLE_0CCC5F:
 |0CCC5F| dw $0000
 |0CCC61| dw $0064
@@ -16127,6 +16128,7 @@ FixedColorBlack:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_0CFF88:
 |0CFF88| db $25, $27, $33, $4F
 |0CFF8C| db $54, $4F, $85, $87

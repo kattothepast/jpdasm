@@ -6329,6 +6329,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry.
+; X starts as ANIMSTEP. If AUXDRAW is $19, X is replaced from ClimbingStairsPose.
+; The byte at .base,X is added to $01.
 UNREACHABLE_0DAFA6:
 |0DAFA6| SEP #$30
 

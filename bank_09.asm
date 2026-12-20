@@ -2688,6 +2688,7 @@ AncillaAdd_FallingPrize:
 
 ;===================================================================================================
 
+; No label references this entry. It restores the data bank and returns long.
 UNREACHABLE_098C5D:
 |098C5D| PLB
 
@@ -5907,6 +5908,7 @@ AncillaAdd_GTCutscene:
 
 ;===================================================================================================
 
+; No label references this entry. It restores the data bank and returns long.
 UNREACHABLE_099C22:
 |099C22| PLB
 
@@ -7071,6 +7073,7 @@ RunFollower:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_09A182:
 |09A182| RTS
 
@@ -7576,6 +7579,7 @@ Follower_OldMan:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_09A3FB:
 |09A3FB| RTS
 
@@ -10512,7 +10516,7 @@ Garnish0C_TrinexxIceBreath:
 |09B3B3| JMP.w Garnish_FinalizeBigOAMObject
 
 ;===================================================================================================
-; Looks like Trinexx ice was going to damage Link
+; No label references this entry. It jumps to Garnish_CheckDamageToLink.
 ;===================================================================================================
 UNREACHABLE_09B3B6:
 |09B3B6| JMP.w Garnish_CheckDamageToLink
@@ -12536,6 +12540,7 @@ Overlord07_MovingFloor:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_09BD8C:
 |09BD8C| RTS
 
@@ -17761,6 +17766,7 @@ RoomData_Sprites_Room0040:
 
 ;===================================================================================================
 
+; No label references these two bytes. They are an unlayered flag and an end marker.
 UNREACHABLE_09DE37:
 |09DE37| db $00 ; Unlayered OAM
 |09DE38| db $FF ; END
@@ -23023,6 +23029,7 @@ Polyhedral_PaintBucket:
 
 ;===================================================================================================
 
+; No label references this entry. It restores the data bank and processor status, then returns long.
 UNREACHABLE_09FDCC:
 |09FDCC| PLB
 |09FDCD| PLP

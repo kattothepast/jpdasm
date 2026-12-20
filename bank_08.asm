@@ -1560,6 +1560,7 @@ AncillaDraw_FireRodShot:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_0887CA:
 |0887CA| RTS
 
@@ -3236,6 +3237,7 @@ Ancilla_SetupHitbox:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_088EEC:
 |088EEC| RTS
 
@@ -8982,6 +8984,7 @@ Ancilla18_EtherSpell:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_08AB7F:
 |08AB7F| db $E0, $00, $E8, $E8
 |08AB83| db $00, $20, $18, $18
@@ -12361,6 +12364,7 @@ Hookshot_Extending:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry. It branches to Hookshot_ExtraCollisionLogic.branching_here_unreachable.
 #UNREACHABLE_08BE1E:
 |08BE1E| BRL Hookshot_ExtraCollisionLogic.branching_here_unreachable
 
@@ -23446,7 +23450,8 @@ AddAncilla_bank08:
 |08F670| RTS
 
 ;===================================================================================================
-; Seems like it looks for a matching ancilla
+; No label references this entry.
+; It searches ancilla slots 5 through 0 for an id equal to A, and returns carry set on a match.
 ;===================================================================================================
 UNREACHABLE_08F671:
 |08F671| LDX.b #$05
