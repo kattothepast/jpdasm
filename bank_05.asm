@@ -12411,6 +12411,7 @@ ProbeDirection:
 ColinearDirections:
 |05C381| db $01, $04, $02, $08, $02, $04, $01, $08
 
+; The spark caller indexes by $0DE0 and ANDs the byte with $0E70. A zero result sets $0E10 to $0A. Guard_ShootProbeAndStuff indexes by $0DA0; a zero result sets $0E10 to $58.
 OrthogonalDirections:
 |05C389| db $08, $01, $04, $02, $08, $02, $04, $01
 
@@ -12419,6 +12420,7 @@ OrthogonalDirections:
 ColinearNextDirections:
 |05C391| db $01, $02, $03, $00, $05, $06, $07, $04
 
+; The spark caller indexes by $0DE0 when $0E10 is $06 and stores the byte in $0DE0. Guard_ShootProbeAndStuff indexes by $0DA0 when $0E10 is $2C and stores the byte in $0DA0.
 OrthogonalNextDirections:
 |05C399| db $03, $00, $01, $02, $07, $04, $05, $06
 
@@ -12725,6 +12727,7 @@ GuardAppliedSpeeds_X:
 ; bleeds into next
 |05C53C| db  14, -14
 
+; Three callers store the loaded byte in $0D40. A vertical $0E70 path adds 2 to Y before the load.
 GuardAppliedSpeeds_Y:
 |05C53E| db   0,   0,  14, -14
 
@@ -12768,6 +12771,7 @@ Guard_ChaseLinkOnOneAxis:
 AppliedSpeed16:
 |05C566| db  16,  16,  16,  16
 
+; Two callers index by the sprite slot AND $03 and pass the loaded byte to ApplySpeedTowardsLink_long.
 AppliedSpeed18:
 |05C56A| db  18,  18,  18,  18
 
@@ -12956,6 +12960,7 @@ DrawGuardShadow:
 GuardHeadChar:
 |05C6A2| db $42, $42, $40, $44
 
+; Both callers replace X with $0EB0, OR the byte with $05, and store it in the OAM buffer.
 GuardHeadProp:
 |05C6A6| db $40, $00, $00, $00
 
@@ -16922,6 +16927,7 @@ Priest_Chillin:
 UncleSpeed_X:
 |05DE24| db   0,   0, -12,  12
 
+; Indexed by the direction just stored in $0DE0. The loaded byte is stored in $0D40.
 UncleSpeed_Y:
 |05DE28| db -12,  12,   0,   0
 
@@ -18566,6 +18572,7 @@ Sprite_3D_OldSnitch:
 #SnitchSpeedX:
 |05E6A2| db $00, $00, $F7, $09
 
+; Indexed by $0DE0 EOR $01, which is also stored in $0EB0. The loaded byte is stored in $0D40.
 #SnitchSpeedY:
 |05E6A6| db $F7, $09, $00, $00
 
@@ -18983,6 +18990,7 @@ Sprite_74_RunningMan:
 #RunningManSpeedX:
 |05E8AA| db   0,   0, -54,  54
 
+; Indexed by $0EB0. The loaded byte is stored in $0D40.
 #RunningManSpeedY:
 |05E8AE| db -54,  54,   0,   0
 
@@ -19702,6 +19710,7 @@ Priest_SpawnRescuedPrincess:
 ZeldaSpeed_X:
 |05EC8E| db   0,   0,  -9,   9
 
+; Both callers store the loaded byte in $0D40. One indexes by $0EB0. The other uses the value just stored in $0DE0.
 ZeldaSpeed_Y:
 |05EC92| db  -9,   9,   0,   0
 
