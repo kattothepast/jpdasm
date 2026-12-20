@@ -4028,6 +4028,7 @@ Ganon_LookAround:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_1D955E:
 |1D955E| RTS
 
@@ -4694,6 +4695,7 @@ InitializeSwamolaSegments:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_1D9CAD:
 |1D9CAD| db $00, $10, $F0
 
@@ -9516,6 +9518,7 @@ Sidenexx_Move:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_1DBA67:
 |1DBA67| RTS
 
@@ -11454,6 +11457,7 @@ SpriteDraw_Tektite:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_1DC412:
 |1DC412| db $08, $F8
 
@@ -12035,6 +12039,7 @@ Sprite_BounceFromTileCollision_long:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_1DC77C:
 |1DC77C| RTS
 

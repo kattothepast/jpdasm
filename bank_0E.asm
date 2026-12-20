@@ -11699,6 +11699,7 @@ RenderText_ParseMessage:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_0EEF7C:
 |0EEF7C| RTS
 

@@ -17472,6 +17472,7 @@ LinkMailPalettesOffsets:
 
 ;===================================================================================================
 
+; No label references these eight bytes. They step by $1C from $00 through $C4.
 UnusedPaletteOffsets:
 |1BEC0B| db $00
 |1BEC0C| db $1C
@@ -17714,7 +17715,8 @@ PaletteLoad_Shield:
 |1BED4E| RTL
 
 ;===================================================================================================
-; Unused sprite palette routine
+; No label references this entry.
+; $0AB0 indexes PaletteIDtoOffset, the offset is added to PaletteData.environment_00, and PaletteLoadSingle loads $01C2 with X = $0006.
 ;===================================================================================================
 UNREACHABLE_1BED4F:
 |1BED4F| REP #$21

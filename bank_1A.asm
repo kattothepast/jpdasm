@@ -530,6 +530,7 @@ SFX2_37:
 
 ;===================================================================================================
 
+; No label references this block. It has no end marker before SFX3_1C.
 UnusedSFX_1A5B:
 |1A8E0B:1A5B| db $0C, $64 ; duration, params
 |1A8E0D:1A5D| db $F9, $A5, $00, $0A ; enable slide
@@ -1091,6 +1092,7 @@ SFX2_33:
 
 ;===================================================================================================
 
+; No label references this block. It sets the pling instrument and plays note D6.
 UnusedSFX_1D1C:
 |1A90CC:1D1C| db $E0, $0F ; set sfx instrument - pling
 |1A90CE:1D1E| db $0C, $28 ; duration, params
@@ -1459,6 +1461,7 @@ SFX1_12:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument and ends with $00.
 UnusedSFX_1EE2:
 |1A9292:1EE2| db $E0, $0D ; set sfx instrument - twee
 |1A9294:1EE4| db $0B, $3C ; duration, params
@@ -1490,6 +1493,7 @@ SFX2_30:
 
 ;===================================================================================================
 
+; No label references this block. It sets the uughf instrument and ends with $00.
 UnusedSFX_1F13:
 |1A92C3:1F13| db $E0, $15 ; set sfx instrument - uughf
 |1A92C5:1F15| db $06, $78 ; duration, params
@@ -2670,6 +2674,7 @@ SFX3_19:
 
 ;===================================================================================================
 
+; No label references this block. It sets the clunk instrument, plays C6, and ends with $00.
 UnusedSFX_252D:
 |1A98DD:252D| db $E0, $05 ; set sfx instrument - clunk
 |1A98DF:252F| db $06, $28 ; duration, params
@@ -2678,6 +2683,7 @@ UnusedSFX_252D:
 
 ;===================================================================================================
 
+; No label references this block. It sets the fwoosh instrument and ends with $00.
 UnusedSFX_2533:
 |1A98E3:2533| db $E0, $00 ; set sfx instrument - fwoosh
 |1A98E5:2535| db $08, $32 ; duration, params
@@ -2885,6 +2891,7 @@ SFX1_01:
 
 ;===================================================================================================
 
+; No label references this block. It plays G3 and loops with $FF.
 UnusedSFX_2657:
 |1A9A07:2657| db $F9, $9F, $00, $60 ; enable slide
 |1A9A0B:265B| db $9F ; play note G3
@@ -2915,6 +2922,7 @@ SFX1_03:
 
 ;===================================================================================================
 
+; No label references this block. It plays A2 and loops with $FF.
 UnusedSFX_267C:
 |1A9A2C:267C| db $F9, $95, $00, $60 ; enable slide
 |1A9A30:2680| db $95 ; play note A2
@@ -2946,6 +2954,7 @@ SFX2_0C:
 
 ;===================================================================================================
 
+; No label references this block. It sets the fwomp instrument and ends with $00.
 UnusedSFX_26A2:
 |1A9A52:26A2| db $E0, $07 ; set sfx instrument - fwomp
 |1A9A54:26A4| db $0C, $00 ; duration, params
@@ -3092,6 +3101,7 @@ SFX3_20:
 
 ;===================================================================================================
 
+; No label references this block. It sets the bwow instrument and ends with $00.
 UnusedSFX_277E:
 |1A9B2E:277E| db $E0, $14 ; set sfx instrument - bwow
 |1A9B30:2780| db $18, $14 ; duration, params
@@ -3109,6 +3119,7 @@ UnusedSFX_277E:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument and ends with $00.
 UnusedSFX_279D:
 |1A9B4D:279D| db $E0, $0D ; set sfx instrument - twee
 |1A9B4F:279F| db $30, $00 ; duration, params
@@ -3132,6 +3143,7 @@ UnusedSFX_279D:
 
 ;===================================================================================================
 
+; No label references this block. It sets the weewoo instrument and ends with $00.
 UnusedSFX_27C9:
 |1A9B79:27C9| db $E0, $12 ; set sfx instrument - weewoo
 |1A9B7B:27CB| db $12, $5A ; duration, params
@@ -3160,6 +3172,7 @@ SFX3_21:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument, plays G5 then D6, and ends with $00.
 UnusedSFX_27F6:
 |1A9BA6:27F6| db $E0, $0D ; set sfx instrument - twee
 |1A9BA8:27F8| db $12, $64 ; duration, params
@@ -3172,6 +3185,7 @@ UnusedSFX_27F6:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument, plays D6 then G6, and ends with $00.
 UnusedSFX_2807:
 |1A9BB7:2807| db $E0, $0D ; set sfx instrument - twee
 |1A9BB9:2809| db $12, $64 ; duration, params
@@ -3184,6 +3198,7 @@ UnusedSFX_2807:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument, plays A4 then D4, and ends with $00.
 UnusedSFX_2818:
 |1A9BC8:2818| db $E0, $0D ; set sfx instrument - twee
 |1A9BCA:281A| db $12, $64 ; duration, params
@@ -3196,6 +3211,7 @@ UnusedSFX_2818:
 
 ;===================================================================================================
 
+; No label references this block. It plays C3 three times and ends with $00.
 UnusedSFX_2829:
 |1A9BD9:2829| db $06, $64 ; duration, params
 |1A9BDB:282B| db $98 ; play note C3
@@ -3206,6 +3222,7 @@ UnusedSFX_2829:
 
 ;===================================================================================================
 
+; No label references this block. It sets rrrrr then bomp and ends with $00.
 UnusedSFX_2831:
 |1A9BE1:2831| db $E0, $04 ; set sfx instrument - rrrrr
 |1A9BE3:2833| db $06, $78 ; duration, params
@@ -3227,6 +3244,7 @@ SFX2_26:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument and plays C#2. The next label is the end marker.
 UnusedSFX_284A:
 |1A9BFA:284A| db $E0, $0D ; set sfx instrument - twee
 |1A9BFC:284C| db $18, $32 ; duration, params
@@ -23605,8 +23623,8 @@ Lanmola_SpawnShrapnel:
 |1AF9E5| RTL
 
 ;===================================================================================================
-; Unreachable pickle routine.
-; Nice!
+; No label references this entry.
+; A is sign-extended and added to $0FDA. $0F50 is saved, Cukeman runs, $0F50 is restored, then Get16BitSpriteCoords_long.
 ;===================================================================================================
 UNREACHABLE_1AF9E6:
 |1AF9E6| LDY.b #$00

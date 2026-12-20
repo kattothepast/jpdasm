@@ -2217,7 +2217,7 @@ TuningValues:
 
 ;===================================================================================================
 
-; *Ver S1.20*
+; No label references these bytes. They spell *Ver S1.20*.
 UNREACHABLE_11DB:
 |1A85A9:11DB| db $2A, $56, $65, $72, $20, $53, $31, $2E, $32, $30, $2A
 
@@ -2412,6 +2412,7 @@ SFX3_HandleEcho:
 
 ;===================================================================================================
 
+; No label references this entry. It copies $03C4 and $03C5 to $03C0 and $03C1, writes KOFF, calls ResumeMusic, and returns.
 UNREACHABLE_1A86B5:
 |1A86B5:12E7| mov.w X, $03C4
 |1A86B8:12EA| mov.w $03C0, X
