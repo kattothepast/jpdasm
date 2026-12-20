@@ -18260,7 +18260,7 @@ RoomData_PotItems_Room0076:
 RoomData_PotItems_Room0077:
 RoomData_PotItems_Room0078:
 RoomData_PotItems_Room0079:
-; The pointer table entries are |01DC57| dw RoomData_PotItems_Room0078, |01DC59| dw RoomData_PotItems_Room0079, and |01DC5B| dw RoomData_PotItems_Room007A.
+; The pointer table entries are |01DC55| dw RoomData_PotItems_Room0077, |01DC57| dw RoomData_PotItems_Room0078, |01DC59| dw RoomData_PotItems_Room0079, and |01DC5B| dw RoomData_PotItems_Room007A.
 RoomData_PotItems_Room007A:
 |01E227| dw $FFFF
 
@@ -19284,7 +19284,7 @@ RoomData_PotItems_Room013B:
 RoomData_PotItems_Room013C:
 RoomData_PotItems_Room013D:
 RoomData_PotItems_Room013E:
-; The pointer table entries are |01DDD9| dw RoomData_PotItems_Room0139, |01DDDB| dw RoomData_PotItems_Room013A, |01DDDD| dw RoomData_PotItems_Room013B, |01DDDF| dw RoomData_PotItems_Room013C, |01DDE1| dw RoomData_PotItems_Room013D, |01DDE3| dw RoomData_PotItems_Room013E, and |01DDE5| dw RoomData_PotItems_Room013F.
+; The pointer table entries are |01DDB3| dw RoomData_PotItems_Room0126, |01DDB5| dw RoomData_PotItems_Room0127, |01DDB7| dw RoomData_PotItems_Room0128, |01DDB9| dw RoomData_PotItems_Room0129, |01DDBB| dw RoomData_PotItems_Room012A, |01DDBD| dw RoomData_PotItems_Room012B, |01DDBF| dw RoomData_PotItems_Room012C, |01DDC1| dw RoomData_PotItems_Room012D, |01DDC3| dw RoomData_PotItems_Room012E, |01DDC5| dw RoomData_PotItems_Room012F, |01DDC7| dw RoomData_PotItems_Room0130, |01DDC9| dw RoomData_PotItems_Room0131, |01DDCB| dw RoomData_PotItems_Room0132, |01DDCD| dw RoomData_PotItems_Room0133, |01DDCF| dw RoomData_PotItems_Room0134, |01DDD1| dw RoomData_PotItems_Room0135, |01DDD3| dw RoomData_PotItems_Room0136, |01DDD5| dw RoomData_PotItems_Room0137, |01DDD7| dw RoomData_PotItems_Room0138, |01DDD9| dw RoomData_PotItems_Room0139, |01DDDB| dw RoomData_PotItems_Room013A, |01DDDD| dw RoomData_PotItems_Room013B, |01DDDF| dw RoomData_PotItems_Room013C, |01DDE1| dw RoomData_PotItems_Room013D, |01DDE3| dw RoomData_PotItems_Room013E, and |01DDE5| dw RoomData_PotItems_Room013F.
 RoomData_PotItems_Room013F:
 |01E6AE| dw $FFFF
 
