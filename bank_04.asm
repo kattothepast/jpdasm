@@ -4875,6 +4875,7 @@ OverlayDataPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9A0| dl OverlayData_00.
 OverlayData_00:
 |04E9D9| db $AC, $38, $A4 ; 0x0A4: Pit ⇲ | { 2B, 0E } | Size: 00
 |04E9DC| db $BC, $50, $A4 ; 0x0A4: Pit ⇲ | { 2F, 14 } | Size: 00
@@ -4894,6 +4895,7 @@ OverlayData_00:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9A3| dl OverlayData_01.
 OverlayData_01:
 |04EA05| db $58, $58, $A4 ; 0x0A4: Pit ⇲ | { 16, 16 } | Size: 00
 |04EA08| db $A8, $58, $A4 ; 0x0A4: Pit ⇲ | { 2A, 16 } | Size: 00
@@ -4912,6 +4914,7 @@ OverlayData_01:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9A6| dl OverlayData_02.
 OverlayData_02:
 |04EA2E| db $B8, $80, $A4 ; 0x0A4: Pit ⇲ | { 2E, 20 } | Size: 00
 |04EA31| db $C8, $B0, $A4 ; 0x0A4: Pit ⇲ | { 32, 2C } | Size: 00
@@ -4930,6 +4933,7 @@ OverlayData_02:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9A9| dl OverlayData_03.
 OverlayData_03:
 |04EA57| db $B8, $38, $A4 ; 0x0A4: Pit ⇲ | { 2E, 0E } | Size: 00
 |04EA5A| db $98, $50, $A4 ; 0x0A4: Pit ⇲ | { 26, 14 } | Size: 00
@@ -4948,6 +4952,7 @@ OverlayData_03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9AC| dl OverlayData_04.
 OverlayData_04:
 |04EA80| db $A0, $70, $A4 ; 0x0A4: Pit ⇲ | { 28, 1C } | Size: 00
 |04EA83| db $B8, $70, $A4 ; 0x0A4: Pit ⇲ | { 2E, 1C } | Size: 00
@@ -4966,12 +4971,14 @@ OverlayData_04:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9AF| dl OverlayData_05.
 OverlayData_05:
 |04EAA9| db $78, $78, $A4 ; 0x0A4: Pit ⇲ | { 1E, 1E } | Size: 00
 |04EAAC| db $FF, $FF ; End
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9B2| dl OverlayData_06.
 OverlayData_06:
 |04EAAE| db $28, $9C, $A4 ; 0x0A4: Pit ⇲ | { 0A, 27 } | Size: 00
 |04EAB1| db $38, $9C, $A4 ; 0x0A4: Pit ⇲ | { 0E, 27 } | Size: 00
@@ -4994,6 +5001,7 @@ OverlayData_06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9B5| dl OverlayData_07.
 OverlayData_07:
 |04EAE3| db $28, $AC, $A4 ; 0x0A4: Pit ⇲ | { 0A, 2B } | Size: 00
 |04EAE6| db $28, $BC, $A4 ; 0x0A4: Pit ⇲ | { 0A, 2F } | Size: 00
@@ -5016,6 +5024,7 @@ OverlayData_07:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9B8| dl OverlayData_08.
 OverlayData_08:
 |04EB18| db $30, $68, $A4 ; 0x0A4: Pit ⇲ | { 0C, 1A } | Size: 00
 |04EB1B| db $30, $A0, $A4 ; 0x0A4: Pit ⇲ | { 0C, 28 } | Size: 00
@@ -5026,6 +5035,7 @@ OverlayData_08:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9BB| dl OverlayData_09.
 OverlayData_09:
 |04EB29| db $30, $78, $A4 ; 0x0A4: Pit ⇲ | { 0C, 1E } | Size: 00
 |04EB2C| db $30, $90, $A4 ; 0x0A4: Pit ⇲ | { 0C, 24 } | Size: 00
@@ -5036,6 +5046,7 @@ OverlayData_09:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9BE| dl OverlayData_0A.
 OverlayData_0A:
 |04EB3A| db $78, $58, $A4 ; 0x0A4: Pit ⇲ | { 1E, 16 } | Size: 00
 |04EB3D| db $78, $38, $C7 ; 0x0C7: Floor 4 ⇲ | { 1E, 0E } | Size: 00
@@ -5043,6 +5054,7 @@ OverlayData_0A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9C1| dl OverlayData_0B.
 OverlayData_0B:
 |04EB42| db $78, $38, $A4 ; 0x0A4: Pit ⇲ | { 1E, 0E } | Size: 00
 |04EB45| db $78, $58, $C7 ; 0x0C7: Floor 4 ⇲ | { 1E, 16 } | Size: 00
@@ -5050,6 +5062,7 @@ OverlayData_0B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9C4| dl OverlayData_0C.
 OverlayData_0C:
 |04EB4A| db $28, $B0, $A4 ; 0x0A4: Pit ⇲ | { 0A, 2C } | Size: 00
 |04EB4D| db $38, $C8, $A4 ; 0x0A4: Pit ⇲ | { 0E, 32 } | Size: 00
@@ -5067,6 +5080,7 @@ OverlayData_0C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9C7| dl OverlayData_0D.
 OverlayData_0D:
 |04EB70| db $40, $B0, $A4 ; 0x0A4: Pit ⇲ | { 10, 2C } | Size: 00
 |04EB73| db $50, $D0, $A4 ; 0x0A4: Pit ⇲ | { 14, 34 } | Size: 00
@@ -5084,6 +5098,7 @@ OverlayData_0D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9CA| dl OverlayData_0E.
 OverlayData_0E:
 |04EB96| db $30, $48, $A4 ; 0x0A4: Pit ⇲ | { 0C, 12 } | Size: 00
 |04EB99| db $40, $48, $A4 ; 0x0A4: Pit ⇲ | { 10, 12 } | Size: 00
@@ -5098,6 +5113,7 @@ OverlayData_0E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9CD| dl OverlayData_0F.
 OverlayData_0F:
 |04EBB3| db $68, $38, $A4 ; 0x0A4: Pit ⇲ | { 1A, 0E } | Size: 00
 |04EBB6| db $78, $38, $A4 ; 0x0A4: Pit ⇲ | { 1E, 0E } | Size: 00
@@ -5112,6 +5128,7 @@ OverlayData_0F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9D0| dl OverlayData_10.
 OverlayData_10:
 |04EBD0| db $98, $30, $A4 ; 0x0A4: Pit ⇲ | { 26, 0C } | Size: 00
 |04EBD3| db $98, $48, $A4 ; 0x0A4: Pit ⇲ | { 26, 12 } | Size: 00
@@ -5123,6 +5140,7 @@ OverlayData_10:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9D3| dl OverlayData_11.
 OverlayData_11:
 |04EBE4| db $98, $30, $C7 ; 0x0C7: Floor 4 ⇲ | { 26, 0C } | Size: 00
 |04EBE7| db $98, $48, $C7 ; 0x0C7: Floor 4 ⇲ | { 26, 12 } | Size: 00
@@ -5134,6 +5152,7 @@ OverlayData_11:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04E9D6| dl OverlayData_12.
 OverlayData_12:
 |04EBF8| db $20, $20, $A4 ; 0x0A4: Pit ⇲ | { 08, 08 } | Size: 00
 |04EBFB| db $18, $50, $A4 ; 0x0A4: Pit ⇲ | { 06, 14 } | Size: 00

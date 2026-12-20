@@ -12432,6 +12432,7 @@ RoomTag_FastExit:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C27D| dw RoomTag_Nothing.
 RoomTag_Nothing:
 |01C328| RTS
 
@@ -12666,6 +12667,7 @@ DetectStaircase:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C27F| dw RoomTag_NorthWestTrigger, |01C293| dw RoomTag_NorthWestTrigger, and |01C2CF| dw RoomTag_NorthWestTrigger.
 RoomTag_NorthWestTrigger:
 |01C432| LDA.b $23
 |01C434| LSR A
@@ -12675,6 +12677,7 @@ RoomTag_NorthWestTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C281| dw RoomTag_NorthEastTrigger, |01C295| dw RoomTag_NorthEastTrigger, and |01C2D1| dw RoomTag_NorthEastTrigger.
 RoomTag_NorthEastTrigger:
 |01C438| LDA.b $23
 |01C43A| LSR A
@@ -12684,6 +12687,7 @@ RoomTag_NorthEastTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C283| dw RoomTag_SouthWestTrigger, |01C297| dw RoomTag_SouthWestTrigger, and |01C2D3| dw RoomTag_SouthWestTrigger.
 RoomTag_SouthWestTrigger:
 |01C43E| LDA.b $23
 |01C440| LSR A
@@ -12693,6 +12697,7 @@ RoomTag_SouthWestTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C285| dw RoomTag_SouthEastTrigger, |01C299| dw RoomTag_SouthEastTrigger, and |01C2D5| dw RoomTag_SouthEastTrigger.
 RoomTag_SouthEastTrigger:
 |01C444| LDA.b $23
 |01C446| LSR A
@@ -12702,6 +12707,7 @@ RoomTag_SouthEastTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C287| dw RoomTag_WestTrigger, |01C29B| dw RoomTag_WestTrigger, and |01C2D7| dw RoomTag_WestTrigger.
 RoomTag_WestTrigger:
 |01C44A| LDA.b $23
 |01C44C| LSR A
@@ -12711,6 +12717,7 @@ RoomTag_WestTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C289| dw RoomTag_EastTrigger, |01C29D| dw RoomTag_EastTrigger, and |01C2D9| dw RoomTag_EastTrigger.
 RoomTag_EastTrigger:
 |01C450| LDA.b $23
 |01C452| LSR A
@@ -12720,6 +12727,7 @@ RoomTag_EastTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C28B| dw RoomTag_NorthTrigger, |01C29F| dw RoomTag_NorthTrigger, and |01C2DB| dw RoomTag_NorthTrigger.
 RoomTag_NorthTrigger:
 |01C456| LDA.b $21
 |01C458| LSR A
@@ -12732,6 +12740,7 @@ RoomTag_NorthTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C28D| dw RoomTag_SouthTrigger, |01C2A1| dw RoomTag_SouthTrigger, and |01C2DD| dw RoomTag_SouthTrigger.
 RoomTag_SouthTrigger:
 |01C45C| LDA.b $21
 |01C45E| LSR A
@@ -12739,6 +12748,7 @@ RoomTag_SouthTrigger:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C28F| dw RoomTag_QuadrantTrigger, |01C2A3| dw RoomTag_QuadrantTrigger, and |01C2DF| dw RoomTag_QuadrantTrigger.
 RoomTag_QuadrantTrigger:
 |01C461| LDX.b $0E
 
@@ -12821,6 +12831,7 @@ RoomTag_OperateKillDoor:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C291| dw RoomTag_RoomTrigger and |01C2E1| dw RoomTag_RoomTrigger.
 RoomTag_RoomTrigger:
 |01C4BF| LDX.b $0E
 
@@ -12849,6 +12860,7 @@ RoomTag_FullRoomKillCheck:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2FB| dw RoomTag_RekillableBoss.
 RoomTag_RekillableBoss:
 |01C4DB| JSL CheckIfRoomIsClear
 |01C4DF| BCC EXIT_01C4D0
@@ -12861,6 +12873,7 @@ RoomTag_RekillableBoss:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2A5| dw RoomTag_PullSwitchDoor.
 RoomTag_PullSwitchDoor:
 |01C4E7| LDA.w $0642
 |01C4EA| BEQ .exit
@@ -12888,6 +12901,7 @@ RoomTag_PullSwitchDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2A7| dw RoomTag_PrizeTriggerDoor.
 RoomTag_PrizeTriggerDoor:
 |01C508| LDA.w $040C
 |01C50B| LSR A
@@ -12928,6 +12942,7 @@ RoomTag_PrizeTriggerDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2A9| dw RoomTag_SwitchTrigger_HoldDoor.
 RoomTag_SwitchTrigger_HoldDoor:
 |01C541| REP #$30
 
@@ -12993,6 +13008,7 @@ RoomTag_SwitchTrigger_HoldDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2AB| dw RoomTag_SwitchTrigger_ToggleDoor.
 RoomTag_SwitchTrigger_ToggleDoor:
 |01C599| REP #$30
 
@@ -13107,6 +13123,7 @@ PushPressurePlate:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2E3| dw RoomTag_TorchPuzzleDoor.
 RoomTag_TorchPuzzleDoor:
 |01C629| REP #$30
 
@@ -13177,6 +13194,7 @@ ExplodingWallTilemapOffset:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2BD| dw RoomTag_Switch_ExplodingWall.
 RoomTag_Switch_ExplodingWall:
 |01C67A| REP #$30
 
@@ -13189,6 +13207,7 @@ RoomTag_Switch_ExplodingWall:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2CD| dw RoomTag_PullSwitchExplodingWall.
 RoomTag_PullSwitchExplodingWall:
 |01C685| LDA.w $0642
 |01C688| BEQ EXIT_01C6F9
@@ -13302,6 +13321,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |01C2C7| dw RoomTag_GetHeartForPrize.
 RoomTag_GetHeartForPrize:
 |01C709| LDA.w $0403
 |01C70C| AND.b #$80
@@ -13350,6 +13370,7 @@ RoomTag_GetHeartForPrize:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2ED| dw RoomTag_Agahnim.
 RoomTag_Agahnim:
 |01C74E| LDA.l $7EF2DB
 |01C752| AND.b #$20
@@ -13370,6 +13391,7 @@ RoomTag_Agahnim:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2F7| dw RoomTag_GanonDoor.
 RoomTag_GanonDoor:
 |01C767| LDX.b #$0F
 
@@ -13419,6 +13441,7 @@ RoomTag_GanonDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2C9| dw RoomTag_KillRoomBlock.
 RoomTag_KillRoomBlock:
 |01C7A2| LDA.b $23
 |01C7A4| LSR A
@@ -13457,6 +13480,7 @@ RoomTag_KillRoomBlock:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2F5| dw RoomTag_PushBlockForChest.
 RoomTag_PushBlockForChest:
 |01C7C2| LDA.b $14
 |01C7C4| BNE .exit
@@ -13469,6 +13493,7 @@ RoomTag_PushBlockForChest:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2CB| dw RoomTag_TriggerChest.
 RoomTag_TriggerChest:
 |01C7CC| LDA.w $031F
 |01C7CF| BNE EXIT_01C7C1
@@ -13617,6 +13642,7 @@ RoomTag_OperateChestReveal:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2F9| dw RoomTag_TorchPuzzleChest.
 RoomTag_TorchPuzzleChest:
 |01C8AE| REP #$30
 
@@ -13651,6 +13677,7 @@ RoomTag_TorchPuzzleChest:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2B5| dw RoomTag_MovingWall_East.
 RoomTag_MovingWall_East:
 |01C8D4| REP #$20
 
@@ -13785,6 +13812,7 @@ RoomTag_MovingWallShakeItUp:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2B7| dw RoomTag_MovingWall_West.
 RoomTag_MovingWall_West:
 |01C98B| REP #$20
 
@@ -13884,6 +13912,7 @@ RoomTag_MovingWall_West:
 
 ;===================================================================================================
 
+; The pointer table entries are |01C2B9| dw RoomTag_MovingWallTorchesCheck and |01C2BB| dw RoomTag_MovingWallTorchesCheck.
 RoomTag_MovingWallTorchesCheck:
 |01CA17| REP #$10
 
@@ -13990,6 +14019,7 @@ AdvanceGiganticWallMode:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2AD| dw RoomTag_WaterOff.
 RoomTag_WaterOff:
 |01CA94| LDA.w $0642
 |01CA97| BEQ EXIT_01CA93
@@ -14085,6 +14115,7 @@ RoomTag_WaterOff:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2AF| dw RoomTag_WaterOn.
 RoomTag_WaterOn:
 |01CB1A| LDA.w $0642
 |01CB1D| BEQ EXIT_01CB19
@@ -14120,6 +14151,7 @@ RoomTag_WaterOn:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2B1| dw RoomTag_WaterGate.
 RoomTag_WaterGate:
 |01CB49| LDA.w $0403
 |01CB4C| AND.l DoorFlagMasks+1
@@ -14244,53 +14276,62 @@ RoomTag_WaterGate:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2B3| dw RoomTag_DamGate.
 RoomTag_DamGate:
 |01CBFF| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2BF| dw RoomTag_Holes0.
 RoomTag_Holes0:
 |01CC00| LDA.b #$01
 |01CC02| BRA RoomTag_TriggerHoles
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2C3| dw RoomTag_Holes1.
 RoomTag_Holes1:
 |01CC04| LDA.b #$03
 |01CC06| BRA RoomTag_TriggerHoles
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2E5| dw RoomTag_Holes3.
 RoomTag_Holes3:
 |01CC08| LDA.b #$06
 |01CC0A| BRA RoomTag_TriggerHoles
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2E7| dw RoomTag_Holes4.
 RoomTag_Holes4:
 |01CC0C| LDA.b #$08
 |01CC0E| BRA RoomTag_TriggerHoles
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2E9| dw RoomTag_Holes5.
 RoomTag_Holes5:
 |01CC10| LDA.b #$0A
 |01CC12| BRA RoomTag_TriggerHoles
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2EB| dw RoomTag_Holes6.
 RoomTag_Holes6:
 |01CC14| LDA.b #$0C
 |01CC16| BRA RoomTag_TriggerHoles
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2EF| dw RoomTag_Holes7.
 RoomTag_Holes7:
 |01CC18| LDA.b #$0E
 |01CC1A| BRA RoomTag_TriggerHoles
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2F1| dw RoomTag_Holes8.
 RoomTag_Holes8:
 |01CC1C| LDA.b #$10
 
@@ -14343,6 +14384,7 @@ RoomTag_TriggerHoles:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2C1| dw RoomTag_ChestHoles0.
 RoomTag_ChestHoles0:
 |01CC5B| REP #$10
 
@@ -14351,6 +14393,7 @@ RoomTag_ChestHoles0:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2F3| dw RoomTag_ChestHoles8.
 RoomTag_ChestHoles8:
 |01CC62| REP #$10
 
@@ -14392,6 +14435,7 @@ RoomTag_TriggerChestHoles:
 
 ;===================================================================================================
 
+; The pointer table entry is |01C2C5| dw RoomTag_Holes2.
 RoomTag_Holes2:
 |01CC89| REP #$30
 
