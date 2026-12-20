@@ -11719,7 +11719,7 @@ NameFile_CursorIndexBoundaryY:
 NameFile_CursorStickY:
 |0CD979| db $00, $09
 
-; The select path indexes by $0B15 doubled, adds the word to $0B10, and uses the low 9 bits as the NameFile_CharacterLayout index. The Y-scroll path indexes by $0B15, adds the word to $0B10, and uses that sum as the NameFile_CharacterLayout index.
+; The select path indexes by $0B15 doubled, adds the word to $0B10, and uses the low 9 bits as the NameFile_CharacterLayout index. The Y-scroll path indexes by $0B15, loads one byte, adds the byte at $0B10, and uses that sum as the NameFile_CharacterLayout index.
 NameFile_YtoXIndexOffset:
 |0CD97B| dw $0000, $0020, $0040, $0060
 |0CD983| dw $0080, $00A0, $00C0, $00E0
