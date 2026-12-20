@@ -7888,6 +7888,7 @@ IntroTriangleSpeedX:
 |0CC599| db   0
 |0CC59A| db  -1
 
+; Both callers index by X, add the byte to $1E60,X, and store the sum back in $1E60,X. IntroTriangle_MoveIntoPlace does this only when $1E0A AND $1F is zero.
 IntroTriangleSpeedY:
 |0CC59B| db  -1
 |0CC59C| db   1
@@ -10164,15 +10165,18 @@ CopyFile_TargetFairyX:
 |0CD164| db $8C ; 2
 |0CD165| db $14 ; Exit
 
+; Indexed by $C8. The loaded byte is stored in $01 before FileSelect_DrawFairy.
 CopyFile_TargetFairyY:
 |0CD166| db $47 ; 1
 |0CD167| db $67 ; 2
 |0CD168| db $C7 ; Exit
 
+; Indexed by $04. The loaded word becomes Y, then $04 is increased by 2.
 CopyFile_BufferOffset:
 |0CD169| dw $0028
 |0CD16B| dw $0054
 
+; Indexed by X. The loaded word is stored in $1002,Y, then that word plus $0010 is stored in $1018,Y.
 CopyFile_TargetNumerals:
 |0CD16D| dw $1D41 ; 1
 |0CD16F| dw $1D42 ; 2
@@ -11686,10 +11690,12 @@ NameFile_CursorIndexMovementX:
 |0CD95F| dw $0001 ; Right
 |0CD961| dw $00FF ; Left
 
+; Indexed by $0B16 doubled. The moved $0B10 value is compared with this word. On equality, NameFile_CursorIndexWrapX is loaded.
 NameFile_CursorIndexBoundaryX:
 |0CD963| dw $0020 ; Right
 |0CD965| dw $00FF ; Left
 
+; Indexed by $0B16 doubled. Loaded when the moved $0B10 value equals NameFile_CursorIndexBoundaryX. The loaded value is stored in $0B10.
 NameFile_CursorIndexWrapX:
 |0CD967| dw $0000 ; Right
 |0CD969| dw $001F ; Left
@@ -11705,12 +11711,15 @@ NameFile_CursorPositionY:
 NameFile_CursorIndexMovementY:
 |0CD975| db $01, $FF
 
+; Compared through BoundaryY-1,X after $0B15 is added to the Y movement byte. On equality, NameFile_CursorStickY is loaded.
 NameFile_CursorIndexBoundaryY:
 |0CD977| db $0A, $FF
 
+; Loaded through StickY-1,X when the moved $0B15 value equals the Y boundary. The loaded byte is stored in $0B15.
 NameFile_CursorStickY:
 |0CD979| db $00, $09
 
+; The select path indexes by $0B15 doubled, adds the word to $0B10, and uses the low 9 bits as the NameFile_CharacterLayout index. The Y-scroll path indexes by $0B15, adds the word to $0B10, and uses that sum as the NameFile_CharacterLayout index.
 NameFile_YtoXIndexOffset:
 |0CD97B| dw $0000, $0020, $0040, $0060
 |0CD983| dw $0080, $00A0, $00C0, $00E0
