@@ -11215,7 +11215,7 @@ HandleTossing:
 
 ;===================================================================================================
 
-; No label references this entry. R held skips the clear of $3B, and A held skips the clear of $3A bit 5.
+; No label references this entry. R held skips the clear of $3B, and B held skips the clear of $3A bit 5.
 UNREACHABLE_07B5F2:
 |07B5F2| LDA.b $F2
 |07B5F4| AND.b #$10
