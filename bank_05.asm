@@ -408,6 +408,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05820D| dw ArcheryGameHost.
 ArcheryGameHost:
 |058217| LDA.w $0B99
 |05821A| BNE .game_in_progress
@@ -776,6 +777,7 @@ ArcheryGamePrizes:
 
 ;===================================================================================================
 
+; The pointer table entry is |05820F| dw OctorokTarget.
 OctorokTarget:
 |0583D9| LDA.w $0ED0,X
 |0583DC| CMP.b #$05
@@ -864,6 +866,7 @@ OctorokTarget:
 
 ;===================================================================================================
 
+; The pointer table entry is |058211| dw HandTarget.
 HandTarget:
 |05844E| LDA.w $0E40,X
 |058451| AND.b #$E0
@@ -1202,6 +1205,7 @@ Sprite_63_DebirandoPit:
 
 ;===================================================================================================
 
+; The pointer table entry is |0585D6| dw DebirandoPit_Closed.
 DebirandoPit_Closed:
 |0585DE| LDA.b #$06
 |0585E0| STA.w $0DC0,X
@@ -1228,6 +1232,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0585D8| dw DebirandoPit_Opening.
 DebirandoPit_Opening:
 |0585F5| LDA.w $0DF0,X
 |0585F8| BNE .delay
@@ -1253,6 +1258,7 @@ DebirandoPit_Opening:
 
 ;===================================================================================================
 
+; The pointer table entry is |0585DA| dw DebirandoPit_Open.
 DebirandoPit_Open:
 |05860F| LDA.b $1A
 |058611| AND.b #$0F
@@ -1289,6 +1295,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0585DC| dw DebirandoPit_Closing.
 DebirandoPit_Closing:
 |058634| LDA.w $0DF0,X
 |058637| BNE .delay
@@ -1475,6 +1482,7 @@ Sprite_64_Debirando:
 
 ;===================================================================================================
 
+; The pointer table entry is |05875A| dw Debirando_Underground.
 Debirando_Underground:
 |058762| LDA.w $0DF0,X
 |058765| STA.w $0BA0,X
@@ -1499,6 +1507,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |05875C| dw Debirando_Emerge.
 Debirando_Emerge:
 |058775| JSR CheckDamageToAndFromLink_bank05
 
@@ -1526,6 +1535,7 @@ Debirando_Emerge:
 
 ;===================================================================================================
 
+; The pointer table entry is |05875E| dw Debirando_Shoot.
 Debirando_Shoot:
 |058792| JSR CheckDamageToAndFromLink_bank05
 
@@ -1577,6 +1587,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |058760| dw Debirando_Submerge.
 Debirando_Submerge:
 |0587CA| JSR CheckDamageToAndFromLink_bank05
 
@@ -1758,6 +1769,7 @@ Sprite_62_MasterSword:
 
 ;===================================================================================================
 
+; The pointer table entry is |0588CC| dw MasterSword_Main.
 MasterSword_Main:
 ; Don't delete self during the epilog
 |0588D6| LDA.b $10
@@ -1799,6 +1811,7 @@ MasterSword_Main:
 
 ;===================================================================================================
 
+; The pointer table entry is |0588FC| dw MasterSword_InPedestal.
 MasterSword_InPedestal:
 |058908| JSL CheckIfLinkIsBusy
 |05890C| BCS .exit
@@ -1847,6 +1860,7 @@ MasterSword_InPedestal:
 
 ;===================================================================================================
 
+; The pointer table entry is |0588FE| dw MasterSword_PendantsCircling.
 MasterSword_PendantsCircling:
 |05894D| LDA.w $0DF0,X
 |058950| BNE .delay
@@ -1869,6 +1883,7 @@ MasterSword_PendantsCircling:
 
 ;===================================================================================================
 
+; The pointer table entry is |058900| dw MasterSword_TurnUpLights.
 MasterSword_TurnUpLights:
 |058968| LDA.w $0DF0,X
 |05896B| BNE .delay
@@ -1887,6 +1902,7 @@ MasterSword_TurnUpLights:
 
 ;===================================================================================================
 
+; The pointer table entry is |058902| dw MasterSword_MaxBrightness.
 MasterSword_MaxBrightness:
 |05897E| LDA.w $0DF0,X
 |058981| BNE .delay
@@ -1915,6 +1931,7 @@ MasterSword_AssertCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |058904| dw MasterSword_HandleReceipt.
 MasterSword_HandleReceipt:
 |05899D| LDA.w $0DF0,X
 |0589A0| BNE .delay
@@ -1945,6 +1962,7 @@ MasterSword_HandleReceipt:
 
 ;===================================================================================================
 
+; The pointer table entry is |058906| dw MasterSword_SelfTerminate.
 MasterSword_SelfTerminate:
 |0589C6| STZ.w $0DD0,X
 
@@ -1968,6 +1986,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0588CE| dw MasterSword_LightFountain.
 MasterSword_LightFountain:
 |0589DC| JSR SpriteDraw_LightFountain
 
@@ -2018,6 +2037,7 @@ MasterSword_LightFountain:
 
 ;===================================================================================================
 
+; The pointer table entry is |0588D4| dw MasterSword_LightWell.
 MasterSword_LightWell:
 |058A16| JSR SpriteDraw_LightFountain
 
@@ -2154,6 +2174,7 @@ MasterSword_SpawnLightFountain:
 
 ;===================================================================================================
 
+; The pointer table entry is |0588D0| dw MasterSword_LightBeam.
 MasterSword_LightBeam:
 |058AEA| JSL SpriteDraw_SingleLarge_long
 
@@ -2592,6 +2613,7 @@ MasterSword_SpawnPendantProp:
 
 ;===================================================================================================
 
+; The pointer table entry is |0588D2| dw MasterSword_Prop.
 MasterSword_Prop:
 |058D29| LDA.b #$04
 |058D2B| JSL AllocateOAMInRegionB
@@ -2605,6 +2627,7 @@ MasterSword_Prop:
 
 ;===================================================================================================
 
+; The pointer table entry is |058D3A| dw MasterSword_Prop_Floating.
 MasterSword_Prop_Floating:
 |058D40| JSR MoveSpriteXY_bank05
 
@@ -2624,6 +2647,7 @@ MasterSword_Prop_Floating:
 
 ;===================================================================================================
 
+; The pointer table entry is |058D3C| dw MasterSword_Prop_Flashing.
 MasterSword_Prop_Flashing:
 |058D57| LDA.w $0F50,X
 |058D5A| AND.b #$F1
@@ -2650,6 +2674,7 @@ MasterSword_Prop_Flashing:
 
 ;===================================================================================================
 
+; The pointer table entry is |058D3E| dw MasterSword_Prop_FlyAwayNow.
 MasterSword_Prop_FlyAwayNow:
 |058D7A| JSR MoveSpriteXY_bank05
 
@@ -3918,6 +3943,7 @@ Sprite_59_LostWoodsBird:
 
 ;===================================================================================================
 
+; The pointer table entry is |059436| dw LostWoodsBird_Descend.
 LostWoodsBird_Descend:
 |05943A| STZ.w $0DC0,X
 
@@ -3937,6 +3963,7 @@ LostWoodsBird_Descend:
 
 ;===================================================================================================
 
+; The pointer table entry is |059438| dw LostWoodsBird_Ascend.
 LostWoodsBird_Ascend:
 |05944C| LDA.w $0F80,X
 |05944F| INC A
@@ -4920,6 +4947,7 @@ UNREACHABLE_059972:
 
 ;===================================================================================================
 
+; The pointer table entry is |059968| dw KingZora_Idle.
 KingZora_Idle:
 |05997A| REP #$20
 
@@ -5001,6 +5029,7 @@ ZoraShake:
 
 ;===================================================================================================
 
+; The pointer table entry is |05996A| dw KingZora_TheRumbling.
 KingZora_TheRumbling:
 |0599D9| LDA.w $0DF0,X
 |0599DC| BNE .delay
@@ -5045,6 +5074,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05996C| dw KingZora_Surface.
 KingZora_Surface:
 |059A17| LDA.w $0DF0,X
 |059A1A| BNE .delay
@@ -5094,6 +5124,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05996E| dw KingZora_Talking.
 KingZora_Talking:
 |059A46| LDA.w $0DF0,X
 |059A49| BNE .delay
@@ -5232,6 +5263,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |059970| dw KingZora_Submerge.
 KingZora_Submerge:
 |059AE4| LDA.w $0DF0,X
 |059AE7| BNE .still_diving
@@ -5650,6 +5682,7 @@ Sprite_56_WalkingZora:
 
 ;===================================================================================================
 
+; The pointer table entry is |059D77| dw WalkingZora_Wait.
 WalkingZora_Wait:
 |059D7F| JSL GetScreenCoordinates_long
 |059D83| JSR CheckIfActive_bank05
@@ -5671,6 +5704,7 @@ WalkingZora_Wait:
 
 ;===================================================================================================
 
+; The pointer table entry is |059D79| dw WalkingZora_Surface.
 WalkingZora_Surface:
 |059D9C| JSR SpriteDraw_Zora
 |059D9F| JSR CheckIfActive_bank05
@@ -5711,6 +5745,7 @@ WalkingZora_Surface:
 
 ;===================================================================================================
 
+; The pointer table entry is |059D7B| dw WalkingZora_Walking.
 WalkingZora_Walking:
 |059DD6| LDA.w $0E80,X
 |059DD9| AND.b #$08
@@ -5807,6 +5842,7 @@ WalkingZora_Walking:
 
 ;===================================================================================================
 
+; The pointer table entry is |059D7D| dw WalkingZora_Stunned.
 WalkingZora_Stunned:
 |059E66| JSL CheckDamageFromLink_long
 
@@ -6789,6 +6825,7 @@ Sprite_54_Lanmolas:
 
 ;===================================================================================================
 
+; The pointer table entry is |05A3B3| dw Lanmolas_Hiding.
 Lanmolas_Hiding:
 |05A3BF| LDA.w $0DF0,X
 |05A3C2| ORA.w $0F00,X
@@ -6819,6 +6856,7 @@ Lanmolas_Targets:
 
 ;===================================================================================================
 
+; The pointer table entry is |05A3B5| dw Lanmolas_BurrowingUp.
 Lanmolas_BurrowingUp:
 |05A3E6| LDA.w $0DF0,X
 |05A3E9| BNE EXIT_05A42E
@@ -6880,6 +6918,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05A3B7| dw Lanmolas_LeapFromSand.
 Lanmolas_LeapFromSand:
 |05A431| JSR CheckDamageToAndFromLink_bank05
 |05A434| JSR MoveSpriteZ_bank05
@@ -6992,6 +7031,7 @@ Lanmolas_LeapFromSand:
 
 ;===================================================================================================
 
+; The pointer table entry is |05A3B9| dw Lanmolas_WiggleInAir.
 Lanmolas_WiggleInAir:
 |05A4CB| JSR CheckDamageToAndFromLink_bank05
 |05A4CE| JSR MoveSpriteXY_bank05
@@ -7021,6 +7061,7 @@ Lanmolas_WiggleInAir:
 
 ;===================================================================================================
 
+; The pointer table entry is |05A3BB| dw Lanmolas_BurrowDown.
 Lanmolas_BurrowDown:
 |05A4F2| LDA.w $0DF0,X
 |05A4F5| BNE EXIT_05A514
@@ -7067,6 +7108,7 @@ SpawnFallingDungeonPrize:
 
 ;===================================================================================================
 
+; The pointer table entry is |05A3BD| dw Lanmolas_Exploding.
 Lanmolas_Exploding:
 |05A529| LDY.w $0DF0,X
 |05A52C| BNE .delay
@@ -8366,6 +8408,7 @@ CannonGuard:
 
 ;===================================================================================================
 
+; The pointer table entry is |05AC1A| dw CannonGuard_Idle.
 CannonGuard_Idle:
 |05AC24| STZ.w $0D90,X
 
@@ -8404,6 +8447,7 @@ CannonGuard_Idle:
 
 ;===================================================================================================
 
+; The pointer table entry is |05AC1C| dw CannonGuard_Charge.
 CannonGuard_Charge:
 |05AC52| LDA.b #$00
 
@@ -8523,6 +8567,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05AC1E| dw CannonGuard_Fire.
 CannonGuard_Fire:
 |05ACF2| LDA.w $0DF0,X
 |05ACF5| BNE .delay
@@ -8547,6 +8592,7 @@ CannonGuard_Fire:
 
 ;===================================================================================================
 
+; The pointer table entry is |05AC20| dw CannonGuard_Recoil.
 CannonGuard_Recoil:
 |05AD12| LDA.w $0DF0,X
 |05AD15| BNE .exit
@@ -8573,6 +8619,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05AC22| dw CannonGuard_Recover.
 CannonGuard_Recover:
 |05AD28| LDA.w $0DF0,X
 |05AD2B| BNE .delay
@@ -9015,6 +9062,7 @@ Sprite_6A_BallNChain:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B075| dw BallNChain_Approach.
 BallNChain_Approach:
 |05B07D| TXA
 |05B07E| EOR.b $1A
@@ -9082,6 +9130,7 @@ BluesainAndBNC_anim_step:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B077| dw BallNChain_Steady.
 BallNChain_Steady:
 |05B0E7| JSR ZeroVelocityXY_bank05
 
@@ -9107,6 +9156,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05B079| dw BallNChain_SpinFlail.
 BallNChain_SpinFlail:
 |05B0FC| LDA.w $0DF0,X
 |05B0FF| BNE BallNChain_AnimateAndSFX
@@ -9147,6 +9197,7 @@ BallNChain_AnimateAndSFX:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B07B| dw BallNChain_SlowFlail.
 BallNChain_SlowFlail:
 |05B12E| JSR ZeroVelocityXY_bank05
 
@@ -10426,6 +10477,7 @@ Sprite_4C_Geldman:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B8E0| dw Geldman_Hiding.
 Geldman_Hiding:
 |05B8EA| LDA.w $0DF0,X
 |05B8ED| BNE .exit
@@ -10449,6 +10501,7 @@ Geldman_Hiding:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B8E2| dw Geldman_WaitForLink.
 Geldman_WaitForLink:
 |05B90B| TXA
 |05B90C| EOR.b $1A
@@ -10489,6 +10542,7 @@ Geldman_WaitForLink:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B8E4| dw Geldman_Ambush.
 Geldman_Ambush:
 |05B93F| LDA.w $0DF0,X
 |05B942| BNE .delay
@@ -10538,6 +10592,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |05B8E6| dw Geldman_Chase.
 Geldman_Chase:
 |05B96C| STZ.w $0BA0,X
 
@@ -10567,6 +10622,7 @@ Geldman_Chase:
 
 ;===================================================================================================
 
+; The pointer table entry is |05B8E8| dw Geldman_Retreat.
 Geldman_Retreat:
 |05B98F| LDA.w $0DF0,X
 |05B992| BNE .delay
@@ -10781,6 +10837,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05BAAA| dw Toppo_Hiding.
 Toppo_Hiding:
 |05BAC6| LDA.w $0DF0,X
 |05BAC9| BNE .exit
@@ -10817,6 +10874,7 @@ Toppo_Hiding:
 
 ;===================================================================================================
 
+; The pointer table entry is |05BAAC| dw Toppo_RustleGrass.
 Toppo_RustleGrass:
 |05BB01| LDA.w $0DF0,X
 |05BB04| BNE .delay
@@ -10840,6 +10898,7 @@ Toppo_RustleGrass:
 
 ;===================================================================================================
 
+; The pointer table entry is |05BAAE| dw Toppo_PokingOut.
 Toppo_PokingOut:
 |05BB1A| LDA.w $0DF0,X
 |05BB1D| BNE .delay
@@ -10859,6 +10918,7 @@ Toppo_PokingOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |05BAB0| dw Toppo_Leaping.
 Toppo_Leaping:
 |05BB30| JSR CheckDamageToAndFromLink_bank05
 |05BB33| JSR MoveSpriteZ_bank05
@@ -10885,6 +10945,7 @@ Toppo_Leaping:
 
 ;===================================================================================================
 
+; The pointer table entry is |05BAB2| dw Toppo_Retreat.
 Toppo_Retreat:
 |05BB53| LDA.w $0DF0,X
 |05BB56| BNE .delay
@@ -10909,6 +10970,7 @@ Toppo_Retreat:
 
 ;===================================================================================================
 
+; The pointer table entry is |05BAB4| dw Toppo_Flustered_bounce.
 Toppo_Flustered_bounce:
 |05BB6D| JSL Toppo_Flustered
 
@@ -12336,6 +12398,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05C2C6| dw Guard_Idle.
 Guard_Idle:
 |05C2D4| JSR ZeroVelocityXY_bank05
 
@@ -12519,6 +12582,7 @@ Guard_ShootProbeAndStuff:
 
 ;===================================================================================================
 
+; The pointer table entry is |05C2C8| dw Guard_OnPatrol.
 Guard_OnPatrol:
 |05C403| JSR Guard_SendOutProbe
 
@@ -12612,6 +12676,7 @@ GlanceDirections:
 
 ;===================================================================================================
 
+; The pointer table entry is |05C2CA| dw Guard_Surveying.
 Guard_Surveying:
 |05C490| JSR ZeroVelocityXY_bank05
 |05C493| JSR Guard_SendOutProbe
@@ -12655,6 +12720,7 @@ Guard_Surveying:
 
 ;===================================================================================================
 
+; The pointer table entry is |05C2CC| dw Guard_NoticeKouhai.
 Guard_NoticeKouhai:
 |05C4C1| JSR ZeroVelocityXY_bank05
 |05C4C4| JSR GetDirectionTowardsLink_bank05
@@ -12687,6 +12753,7 @@ Guard_NoticeKouhai:
 
 ;===================================================================================================
 
+; The pointer table entry is |05C2CE| dw Guard_InPursuit.
 Guard_InPursuit:
 |05C4E8| LDA.w $0DF0,X
 |05C4EB| BNE .delay
@@ -14081,6 +14148,7 @@ ArcherAndJavelinGuardMain:
 
 ;===================================================================================================
 
+; The pointer table entry is |05CE68| dw Archer_Hiding.
 Archer_Hiding:
 |05CE74| JSR ZeroVelocityXY_bank05
 
@@ -14117,6 +14185,7 @@ Archer_Hiding:
 
 ;===================================================================================================
 
+; The pointer table entry is |05CE6A| dw Archer_Walking.
 Archer_Walking:
 |05CEAA| LDA.w $0DF0,X
 |05CEAD| BNE .delay
@@ -14196,6 +14265,7 @@ AdvanceGlance:
 
 ;===================================================================================================
 
+; The pointer table entry is |05CE6C| dw Archer_Scanning.
 Archer_Scanning:
 |05CF13| JSR ZeroVelocityXY_bank05
 |05CF16| JSR Guard_SendOutProbe
@@ -14236,6 +14306,7 @@ Archer_Scanning:
 
 ;===================================================================================================
 
+; The pointer table entry is |05CE6E| dw Archer_NoticeKouhai.
 Archer_NoticeKouhai:
 |05CF44| JSR ZeroVelocityXY_bank05
 |05CF47| JSR GetDirectionTowardsLink_bank05
@@ -14287,6 +14358,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05CE70| dw Archer_Agitated.
 Archer_Agitated:
 |05CF85| LDY.w $0DE0,X
 
@@ -14402,6 +14474,7 @@ GlanceTimers:
 
 ;===================================================================================================
 
+; The pointer table entry is |05CE72| dw Archer_Attack.
 Archer_Attack:
 |05D045| LDY.w $0DE0,X
 
@@ -14724,6 +14797,7 @@ BushGuard_Main:
 
 ;===================================================================================================
 
+; The pointer table entry is |05D1ED| dw BushGuard_Hiding.
 BushGuard_Hiding:
 |05D1F5| LDA.w $0DF0,X
 |05D1F8| BNE .exit
@@ -14751,6 +14825,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05D1EF| dw BushGuard_Emerging.
 BushGuard_Emerging:
 |05D223| JSL CheckDamageFromLink_long
 
@@ -14816,6 +14891,7 @@ BushGuard_SpawnFoliage:
 
 ;===================================================================================================
 
+; The pointer table entry is |05D1F1| dw BushGuard_Shoot.
 BushGuard_Shoot:
 |05D277| STZ.w $0BA0,X
 
@@ -14886,6 +14962,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05D1F3| dw BushGuard_Retreating.
 BushGuard_Retreating:
 |05D2CE| JSR CheckDamageToAndFromLink_bank05
 
@@ -16467,6 +16544,7 @@ Sprite_73_UncleAndPriest:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DB99| dw SanctuaryMantle.
 SanctuaryMantle:
 |05DB9B| JSR SpriteDraw_SanctuaryMantle
 |05DB9E| JSR CheckIfActive_bank05
@@ -16531,6 +16609,7 @@ SanctuaryMantle_SlidingOpen:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DBDF| dw SanctuaryMantle_ResetGrabAndSpeed.
 SanctuaryMantle_ResetGrabAndSpeed:
 |05DBF5| STZ.w $0D90,X
 
@@ -16541,11 +16620,13 @@ SanctuaryMantle_ResetGrabAndSpeed:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DBE1| dw SanctuaryMantle_Nothing.
 SanctuaryMantle_Nothing:
 |05DBFF| RTS
 
 ;===================================================================================================
 
+; The pointer table entries are |05DBCD| dw SanctuaryMantle_AttemptCutscene and |05DBEF| dw SanctuaryMantle_AttemptCutscene.
 SanctuaryMantle_AttemptCutscene:
 |05DC00| LDA.w $0D10,X
 |05DC03| PHA
@@ -16591,6 +16672,7 @@ SanctuaryMantle_AttemptCutscene:
 
 ;===================================================================================================
 
+; The pointer table entries are |05DBCF| dw SanctuaryMantle_InitializeSlide and |05DBF1| dw SanctuaryMantle_InitializeSlide.
 SanctuaryMantle_InitializeSlide:
 |05DC39| LDA.b #$18 ; SFX3.18
 |05DC3B| JSL QueueSpriteSFX3WithPan
@@ -16610,6 +16692,7 @@ SanctuaryMantle_InitializeSlide:
 
 ;===================================================================================================
 
+; The pointer table entries are |05DBD1| dw SanctuaryMantle_SlideToTheRight and |05DBF3| dw SanctuaryMantle_SlideToTheRight.
 SanctuaryMantle_SlideToTheRight:
 |05DC52| JSR MoveSpriteXY_bank05
 
@@ -16717,6 +16800,7 @@ UNREACHABLE_05DCDE:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DB97| dw Priest.
 Priest:
 |05DCE6| LDA.w $0D90,X
 |05DCE9| BNE .skip_drawing
@@ -16737,6 +16821,7 @@ Priest:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD04| dw Priest_Dying.
 Priest_Dying:
 |05DD0A| LDA.b #$04
 |05DD0C| STA.w $0EB0,X
@@ -16750,6 +16835,7 @@ Priest_Dying:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD19| dw Priest_LyingOnGround.
 Priest_LyingOnGround:
 |05DD1F| LDA.b #$19 ; MESSAGE 0019
 |05DD21| LDY.b #$00
@@ -16771,6 +16857,7 @@ Priest_LyingOnGround:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD1B| dw Priest_FinalWords.
 Priest_FinalWords:
 |05DD3F| STZ.w $0DC0,X
 
@@ -16796,6 +16883,7 @@ Priest_FinalWords:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD1D| dw Priest_Die.
 Priest_Die:
 |05DD5F| STZ.w $0DD0,X
 
@@ -16803,6 +16891,7 @@ Priest_Die:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD06| dw Priest_RunRescueCutscene.
 Priest_RunRescueCutscene:
 |05DD63| LDA.w $0D80,X
 |05DD66| JSL JumpTableLocal
@@ -16813,6 +16902,7 @@ Priest_RunRescueCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD6A| dw Priest_WelcomeToSanctuary.
 Priest_WelcomeToSanctuary:
 |05DD72| LDA.b #$00
 |05DD74| STA.w $0EB0,X
@@ -16843,6 +16933,7 @@ Priest_WelcomeToSanctuary:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD6C| dw Priest_WaitForZelda.
 Priest_WaitForZelda:
 |05DD9F| LDA.l $7FFE01
 |05DDA3| CMP.b #$02
@@ -16859,6 +16950,7 @@ Priest_WaitForZelda:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD6E| dw Priest_MoreTalking.
 Priest_MoreTalking:
 |05DDB3| LDA.w $1CE8
 |05DDB6| BNE .player_misunderstood
@@ -16879,6 +16971,7 @@ Priest_MoreTalking:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DD70| dw Priest_OfferKisses.
 Priest_OfferKisses:
 |05DDC5| JSR GetDirectionTowardsLink_bank05
 |05DDC8| TYA
@@ -16914,6 +17007,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05DD08| dw Priest_Chillin.
 Priest_Chillin:
 |05DDE5| JSR GetDirectionTowardsLink_bank05
 
@@ -16971,6 +17065,7 @@ UncleSpeed_Y:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DB95| dw Uncle.
 Uncle:
 |05DE2C| JSL SpriteDraw_Uncle
 |05DE30| JSR CheckIfActive_bank05
@@ -16982,6 +17077,7 @@ Uncle:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DE3A| dw Uncle_AtHouse.
 Uncle_AtHouse:
 |05DE3E| JSR MoveSpriteXY_bank05
 
@@ -16995,6 +17091,7 @@ Uncle_AtHouse:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DE48| dw Uncle_TriggerTelepathy.
 Uncle_TriggerTelepathy:
 |05DE52| LDA.b #$40
 |05DE54| STA.w $0FC2
@@ -17018,6 +17115,7 @@ Uncle_TriggerTelepathy:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DE4A| dw Uncle_AwakenLink.
 Uncle_AwakenLink:
 |05DE72| LDA.b $1A
 |05DE74| AND.b #$03
@@ -17054,6 +17152,7 @@ Uncle_AwakenLink:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DE4C| dw Uncle_DeclareCurfew.
 Uncle_DeclareCurfew:
 |05DE9A| LDA.b #$0B ; MESSAGE 000B
 |05DE9C| LDY.b #$00
@@ -17083,6 +17182,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05DE4E| dw Uncle_Embark.
 Uncle_Embark:
 |05DEB4| LDA.w $0DF0,X
 |05DEB7| BNE .delay
@@ -17130,6 +17230,7 @@ Uncle_Embark:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DE50| dw Uncle_GrantNaggingFollower.
 Uncle_GrantNaggingFollower:
 |05DEF8| LDA.b #$05 ; FOLLOWER 05
 |05DEFA| STA.l $7EF3CC
@@ -17151,6 +17252,7 @@ Uncle_GrantNaggingFollower:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DE3C| dw Uncle_InPassage.
 Uncle_InPassage:
 |05DF19| LDA.w $0D80,X
 |05DF1C| JSL JumpTableLocal
@@ -17160,6 +17262,7 @@ Uncle_InPassage:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DF20| dw Uncle_LyingInDefeat.
 Uncle_LyingInDefeat:
 |05DF26| JSL CheckDamageToLink_same_layer_long
 |05DF2A| BCC .still_waiting
@@ -17179,11 +17282,13 @@ Uncle_LyingInDefeat:
 
 ;===================================================================================================
 
+; The pointer table entry is |05DF24| dw Uncle_Dead.
 Uncle_Dead:
 |05DF43| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |05DF22| dw Uncle_GrantEquipment.
 Uncle_GrantEquipment:
 |05DF44| LDY.b #$00 ; ITEMGET 00
 |05DF46| STZ.w $02E9
@@ -17475,6 +17580,7 @@ endpool
 ; SPR0AI 0: when SPR0TIMERA expires, reload it from $40 plus a random low 5 bits
 ; and flip SPR0MISCD. A tile hit advances SPR0AI and sets the timer to $60.
 ; SPR0VX and SPR0VY come from the tables indexed by SPR0MISCD, and SPR0MISCA receives SPR0MISCD.
+; The pointer table entry is |05E05F| dw UNREACHABLE_05E06B.
 UNREACHABLE_05E06B:
 |05E06B| LDA.w $0DF0,X
 |05E06E| BNE .delay
@@ -17528,6 +17634,7 @@ UNREACHABLE_05E06B:
 ; SPR0AI 1: when SPR0TIMERA expires, reload it from $60 plus a random low 5 bits,
 ; clear SPR0AI, and flip SPR0MISCD. Speed is cleared. SPR0MISCA is either
 ; SPR0MISCD or that value flipped from the slot and frame counter.
+; The pointer table entry is |05E061| dw UNREACHABLE_05E0B6.
 UNREACHABLE_05E0B6:
 |05E0B6| LDA.w $0DF0,X
 |05E0B9| BNE .delay
@@ -18160,6 +18267,7 @@ Sprite_36_Witch:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E451| dw Witch_GrantByrna.
 Witch_GrantByrna:
 |05E453| STZ.w $0D80,X
 
@@ -18171,6 +18279,7 @@ Witch_GrantByrna:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E44F| dw Witch_DiscussThings.
 Witch_DiscussThings:
 |05E460| STZ.b $00
 
@@ -18191,6 +18300,7 @@ Witch_DiscussThings:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E472| dw Witch_DiscussMushroom.
 Witch_DiscussMushroom:
 |05E47C| LDA.l $7EF344
 |05E480| CMP.b #$02
@@ -18226,6 +18336,7 @@ Witch_DiscussMushroom:
 
 ;===================================================================================================
 
+; The pointer table entries are |05E474| dw Witch_YouHaveShroom, |05E476| dw Witch_YouHaveShroom, |05E478| dw Witch_YouHaveShroom, and |05E47A| dw Witch_YouHaveShroom.
 Witch_YouHaveShroom:
 |05E4A7| LDA.b $F0
 |05E4A9| AND.b #$40
@@ -18713,6 +18824,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05E6FE| dw Snitch_Meander.
 Snitch_Meander:
 |05E71A| LDA.w $0DF0,X
 |05E71D| BNE .dont_turn_around
@@ -18794,6 +18906,7 @@ Snitch_Meander:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E700| dw Snitch_FreakOut.
 Snitch_FreakOut:
 |05E78D| STZ.w $0EB0,X
 
@@ -18916,6 +19029,7 @@ Snitch_FreakOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E702| dw Snitch_OpenDoor.
 Snitch_OpenDoor:
 |05E831| LDA.w $0DF0,X
 |05E834| BNE .delay
@@ -18980,6 +19094,7 @@ Snitch_OpenDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E704| dw Snitch_SlamDoor.
 Snitch_SlamDoor:
 |05E887| STZ.w $0DD0,X
 |05E88A| STZ.w $02E4
@@ -19083,6 +19198,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05E8ED| dw RunningMan_Idle.
 RunningMan_Idle:
 |05E8F7| JSL TrackBodyToHead
 |05E8FB| JSR GetDirectionTowardsLink_bank05
@@ -19141,6 +19257,7 @@ RunningMan_Running:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E8EF| dw RunningMan_RunLeft.
 RunningMan_RunLeft:
 |05E946| LDA.w $0DF0,X
 |05E949| BNE RunningMan_Running
@@ -19188,6 +19305,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05E8F1| dw RunningMan_RunRight.
 RunningMan_RunRight:
 |05E973| LDA.w $0DF0,X
 |05E976| BNE RunningMan_Running
@@ -19214,6 +19332,7 @@ RunningMan_RunRight:
 
 ;===================================================================================================
 
+; The pointer table entry is |05E8F3| dw RunningMan_Caught.
 RunningMan_Caught:
 |05E998| LDA.b #$A4 ; MESSAGE 00A4
 |05E99A| LDY.b #$00
@@ -19397,6 +19516,7 @@ BottleVendor_OutOfStock:
 
 ;===================================================================================================
 
+; The pointer table entry is |05EAB4| dw BottleVendor_Idle.
 BottleVendor_Idle:
 |05EAC7| LDA.w $0D90,X
 |05EACA| BNE .no_trade
@@ -19430,6 +19550,7 @@ BottleVendor_Idle:
 
 ;===================================================================================================
 
+; The pointer table entry is |05EAB6| dw BottleVendor_OfferSale.
 BottleVendor_OfferSale:
 |05EAED| LDA.w $1CE8
 |05EAF0| BNE .rejected
@@ -19464,6 +19585,7 @@ BottleVendor_OfferSale:
 
 ;===================================================================================================
 
+; The pointer table entry is |05EAB8| dw BottleVendor_GrantBottle.
 BottleVendor_GrantBottle:
 |05EB17| LDY.b #$16 ; ITEMGET 16
 
@@ -19494,6 +19616,7 @@ BottleVendor_GrantBottle:
 
 ;===================================================================================================
 
+; The pointer table entry is |05EABA| dw BottleVendor_BuyingItem.
 BottleVendor_BuyingItem:
 |05EB40| LDA.w $0E90,X
 |05EB43| BMI .buying_fish
@@ -19522,6 +19645,7 @@ BottleVendor_BuyingItem:
 
 ;===================================================================================================
 
+; The pointer table entry is |05EABC| dw BottleVendor_PayOut.
 BottleVendor_PayOut:
 |05EB5D| LDY.w $0E90,X
 |05EB60| BMI .buying_fish
@@ -19786,6 +19910,7 @@ Sprite_76_Zelda:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ECB9| dw Zelda_InCell.
 Zelda_InCell:
 |05ECBF| JSR GetDirectionTowardsLink_bank05
 
@@ -19803,6 +19928,7 @@ Zelda_InCell:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ECCF| dw Zelda_WaitingInCell.
 Zelda_WaitingInCell:
 |05ECD9| JSL CheckDamageToLink_same_layer_long
 |05ECDD| BCC .exit
@@ -19826,6 +19952,7 @@ Zelda_WaitingInCell:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ECD1| dw Zelda_ApproachHero.
 Zelda_ApproachHero:
 |05ECFA| LDA.w $0DF0,X
 |05ECFD| BNE .delay
@@ -19854,6 +19981,7 @@ Zelda_ApproachHero:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ECD3| dw Zelda_DebaseAgahnim.
 Zelda_DebaseAgahnim:
 |05ED20| INC.w $0D80,X
 
@@ -19865,6 +19993,7 @@ Zelda_DebaseAgahnim:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ECD5| dw Zelda_VerifyAttentionSpan.
 Zelda_VerifyAttentionSpan:
 |05ED2C| LDA.w $1CE8
 |05ED2F| BNE .moron
@@ -19885,6 +20014,7 @@ Zelda_VerifyAttentionSpan:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ECD7| dw Zelda_BecomeFollower.
 Zelda_BecomeFollower:
 |05ED43| STZ.w $02E4
 
@@ -19912,6 +20042,7 @@ Zelda_BecomeFollower:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ECBB| dw Zelda_EnteringSanctuary.
 Zelda_EnteringSanctuary:
 |05ED69| LDA.w $0D80,X
 |05ED6C| JSL JumpTableLocal
@@ -19933,6 +20064,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05ED70| dw Zelda_EnterSanctuary.
 Zelda_EnterSanctuary:
 |05ED7E| LDA.w $0DF0,X
 |05ED81| BNE .walking
@@ -19984,6 +20116,7 @@ Zelda_EnterSanctuary:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ED72| dw Zelda_TalkHeadOff.
 Zelda_TalkHeadOff:
 |05EDC4| LDA.b #$1B ; MESSAGE 001B
 |05EDC6| LDY.b #$00
@@ -20012,6 +20145,7 @@ Zelda_TalkHeadOff:
 
 ;===================================================================================================
 
+; The pointer table entry is |05ED74| dw Zelda_WellWishes.
 Zelda_WellWishes:
 |05EDEC| JSR GetDirectionTowardsLink_bank05
 
@@ -20048,6 +20182,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05ECBD| dw Zelda_AtSanctuary.
 Zelda_AtSanctuary:
 |05EE0C| JSR GetDirectionTowardsLink_bank05
 
@@ -20679,6 +20814,7 @@ Sprite_16_Elder:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F0E8| dw Aginah.
 Aginah:
 |05F0EA| LDA.l $7EF3C6
 |05F0EE| AND.b #$20
@@ -20751,6 +20887,7 @@ Aginah:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F0E6| dw Sahasrahla.
 Sahasrahla:
 |05F14D| LDA.w $0D80,X
 |05F150| JSL JumpTableLocal
@@ -20775,6 +20912,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05F154| dw Sasha_Idle.
 Sasha_Idle:
 |05F160| LDA.l $7EF374
 |05F164| AND.b #$04
@@ -20882,6 +21020,7 @@ Elder_Animate:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F156| dw Sasha_GiveQuest.
 Sasha_GiveQuest:
 |05F1E9| LDA.b #$31 ; MESSAGE 0031
 |05F1EB| LDY.b #$00
@@ -20896,6 +21035,7 @@ Sasha_GiveQuest:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F158| dw Sasha_GiveBoots.
 Sasha_GiveBoots:
 |05F1FB| LDY.b #$4B ; ITEMGET 4B
 |05F1FD| STZ.w $02E9
@@ -20910,6 +21050,7 @@ Sasha_GiveBoots:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F15A| dw Sasha_PromoteIceRod.
 Sasha_PromoteIceRod:
 |05F20E| LDA.b #$35 ; MESSAGE 0035
 |05F210| LDY.b #$00
@@ -21047,6 +21188,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05F2A7| dw DustCloud.
 DustCloud:
 |05F2B2| JSL SpriteDraw_MedallionTabletDebris
 |05F2B6| JSR CheckIfActive_bank05
@@ -21118,6 +21260,7 @@ SpawnDustCloud:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F2A5| dw MedallionTablet.
 MedallionTablet:
 |05F30C| JSL SpriteDraw_MedallionTablet
 |05F310| JSR CheckIfActive_bank05
@@ -21177,6 +21320,7 @@ BombosMessage:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F33F| dw MedallionTablet_WaitingToBeRead.
 MedallionTablet_WaitingToBeRead:
 |05F34F| LDA.b $8A
 |05F351| CMP.b #$03 ; OW 03
@@ -21352,6 +21496,7 @@ EtherTablet:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F341| dw MedallionTablet_WasteTime.
 MedallionTablet_WasteTime:
 |05F42E| LDA.w $0DF0,X
 |05F431| BNE .exit
@@ -21366,6 +21511,7 @@ MedallionTablet_WasteTime:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F343| dw MedallionTablet_Crumble.
 MedallionTablet_Crumble:
 |05F43C| LDA.w $0DF0,X
 |05F43F| BNE .delay
@@ -21402,6 +21548,7 @@ MedallionTablet_Crumble:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F345| dw MedallionTablet_AmCrumbled.
 MedallionTablet_AmCrumbled:
 |05F463| LDA.b #$04
 |05F465| STA.w $0DC0,X
@@ -21437,6 +21584,7 @@ Sprite_78_MrsSahasrahla:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F482| dw MrsSahasrahla_Idle.
 MrsSahasrahla_Idle:
 |05F48A| LDA.l $7EF359
 |05F48E| CMP.b #$02
@@ -21473,6 +21621,7 @@ MrsSahasrahla_DiscussMasterSword:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F484| dw MrsSahasrahla_BabbleOn.
 MrsSahasrahla_BabbleOn:
 |05F4B5| LDA.b #$2A ; MESSAGE 002A
 |05F4B7| LDY.b #$00
@@ -21484,6 +21633,7 @@ MrsSahasrahla_BabbleOn:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F486| dw MrsSahasrahla_QuestionSanity.
 MrsSahasrahla_QuestionSanity:
 |05F4C1| LDA.w $1CE8
 |05F4C4| BNE .confirm_insanity
@@ -21507,6 +21657,7 @@ MrsSahasrahla_QuestionSanity:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F488| dw MrsSahasrahla_FindMyHubby.
 MrsSahasrahla_FindMyHubby:
 |05F4DB| LDA.b #$2B ; MESSAGE 002B
 |05F4DD| LDY.b #$00
@@ -21771,6 +21922,7 @@ Sprite_E9_MagicShopAssistant:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F63C| dw BagOfPowder.
 BagOfPowder:
 |05F644| JSR SpriteDraw_BagOfPowder
 |05F647| JSR CheckIfActive_bank05
@@ -21825,6 +21977,7 @@ SpriteDraw_BagOfPowder:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F63E| dw GreenCauldron.
 GreenCauldron:
 |05F68E| JSR SpriteDraw_GreenCauldron
 |05F691| JSR CheckIfActive_bank05
@@ -21930,6 +22083,7 @@ SpriteDraw_GreenCauldron:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F640| dw BlueCauldron.
 BlueCauldron:
 |05F72B| JSR SpriteDraw_BlueCauldron
 |05F72E| JSR CheckIfActive_bank05
@@ -22036,6 +22190,7 @@ SpriteDraw_BlueCauldron:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F642| dw RedCauldron.
 RedCauldron:
 |05F7D0| JSR SpriteDraw_RedCauldron
 |05F7D3| JSR CheckIfActive_bank05
@@ -22166,6 +22321,7 @@ CheckForEmptyPotionBottles:
 
 ;===================================================================================================
 
+; The pointer table entry is |05F63A| dw MagicShopAssistant.
 MagicShopAssistant:
 |05F893| JSL SpriteDraw_Shopkeeper
 |05F897| JSR CheckIfActive_bank05
@@ -22677,6 +22833,7 @@ MagicBat:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FAF5| dw MagicBat_Dormant.
 MagicBat_Dormant:
 |05FAFF| LDA.l $7EF37B
 |05FB03| CMP.b #$01
@@ -22731,6 +22888,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05FAF7| dw MagicBat_Ascend.
 MagicBat_Ascend:
 |05FB3C| LDA.w $0DF0,X
 |05FB3F| BNE .exit
@@ -22792,6 +22950,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05FAF9| dw MagicBat_Attack.
 MagicBat_Attack:
 |05FB8E| LDA.w $0DF0,X
 |05FB91| BNE .delay
@@ -22825,6 +22984,7 @@ MagicBat_Attack:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FAFB| dw MagicBat_EnhanceMagic.
 MagicBat_EnhanceMagic:
 |05FBB9| LDA.w $0E00,X
 |05FBBC| BNE .delay
@@ -22861,6 +23021,7 @@ MagicBat_EnhanceMagic:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FAFD| dw MagicBat_Retreat.
 MagicBat_Retreat:
 |05FBE4| JSL SpawnDummyDeathAnimation
 
@@ -22894,6 +23055,7 @@ Sprite_3B_BonkItem:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FC00| dw BonkKey.
 BonkKey:
 |05FC04| JSL SpriteDraw_ThinAndTall_long
 |05FC08| JSR CheckIfActive_bank05
@@ -22940,6 +23102,7 @@ BonkKey:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FC46| dw BonkKey_Undisturbed.
 BonkKey_Undisturbed:
 |05FC4E| REP #$20
 
@@ -22986,6 +23149,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |05FC4C| dw BonkKey_GrantKey.
 BonkKey_GrantKey:
 |05FC7E| LDA.l $7EF36F
 |05FC82| INC A
@@ -23007,6 +23171,7 @@ BonkKey_GrantKey:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FBFE| dw BookOfMudora.
 BookOfMudora:
 |05FC9E| JSL SpriteDraw_SingleLarge_long
 |05FCA2| JSR CheckIfActive_bank05
@@ -23053,6 +23218,7 @@ BookOfMudora:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FCE0| dw BookOfMudora_WaitForBonk.
 BookOfMudora_WaitForBonk:
 ; Have to be facing up
 |05FCE8| LDA.w $002F
@@ -23093,6 +23259,7 @@ BookOfMudora_WaitForBonk:
 
 ;===================================================================================================
 
+; The pointer table entries are |05FC48| dw BonkItem_KnockedDown and |05FCE2| dw BonkItem_KnockedDown.
 BonkItem_KnockedDown:
 |05FD1B| LDA.b #$20
 |05FD1D| STA.w $0F80,X
@@ -23109,6 +23276,7 @@ BonkItem_KnockedDown:
 
 ;===================================================================================================
 
+; The pointer table entries are |05FC4A| dw BonkItem_Land and |05FCE4| dw BonkItem_Land.
 BonkItem_Land:
 |05FD2E| LDA.w $0F70,X
 |05FD31| BNE .exit
@@ -23121,6 +23289,7 @@ BonkItem_Land:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FCE6| dw BookOfMudora_GrantLiterature.
 BookOfMudora_GrantLiterature:
 |05FD3A| PHX
 
@@ -23138,6 +23307,7 @@ BookOfMudora_GrantLiterature:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FC02| dw LumberjackTree.
 LumberjackTree:
 |05FD4D| LDA.b #$8F
 |05FD4F| STA.w $0E40,X
@@ -23190,6 +23360,7 @@ LumberjackTree:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FD92| dw LumberjackTree_WaitForBonk.
 LumberjackTree_WaitForBonk:
 |05FD98| STZ.w $0E80,X
 
@@ -23233,6 +23404,7 @@ LumberjackTree_WaitForBonk:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FD94| dw LumberjackTree_ExplodeViolently.
 LumberjackTree_ExplodeViolently:
 |05FDD0| LDA.w $0F70,X
 |05FDD3| BNE .exit
@@ -23273,6 +23445,7 @@ LumberjackTree_ExplodeViolently:
 
 ;===================================================================================================
 
+; The pointer table entry is |05FD96| dw LumberjackTree_DispersionOfLeaves.
 LumberjackTree_DispersionOfLeaves:
 |05FE0B| LDA.w $0DF0,X
 |05FE0E| BNE .exit
