@@ -64,6 +64,8 @@ Engine_Start:
 
 ;===================================================================================================
 
+; The source line is |19FC95:08C7| jmp Engine_Main.
+; The source line is |19FCAE:08E0| jmp Engine_Main.
 Engine_Main:
 |19FC12:0844| mov.b Y, #$0A
 
@@ -191,6 +193,12 @@ Engine_Main:
 
 ;===================================================================================================
 
+; The source line is |19FC59:088B| call Synchronize.
+; The source line is |19FC64:0896| call Synchronize.
+; The source line is |19FC6F:08A1| call Synchronize.
+; The source line is |19FC92:08C4| call Synchronize.
+; The source line is |19FCDB:090D| bcs Synchronize.exit.
+; The source line is |19FCE1:0913| bne Synchronize.exit.
 Synchronize:
 |19FCB1:08E3| mov.b A, $04+X
 |19FCB3:08E5| mov.w CPUIO0+X, A
@@ -221,6 +229,9 @@ Synchronize:
 
 ;===================================================================================================
 
+; The source line is |19FFA3:0BD5| call HandleNote.
+; The source line is |1A8A85:16B7| call HandleNote.
+; The source line is |1A8AE6:1718| call HandleNote.
 HandleNote:
 |19FCD0:0902| cmp.b Y, #$CA ; check if percussion hit
 |19FCD2:0904| bcc .not_percussion
@@ -292,6 +303,8 @@ HandleNote:
 
 ;===================================================================================================
 
+; The source line is |1A849A:10CC| jmp HandleNote_external.
+; The source line is |1A8B5B:178D| jmp HandleNote_external.
 #HandleNote_external:
 |19FD3A:096C| mov.b Y, #$00
 |19FD3C:096E| mov.b A, $11
@@ -453,6 +466,7 @@ SongCommand_FF_TransferData:
 
 ;===================================================================================================
 
+; The source line is |19FE37:0A69| beq SongCommand_F1_Fadeout.
 SongCommand_F1_Fadeout:
 |19FDF7:0A29| mov.b X, #$80
 |19FDF9:0A2B| mov.b $5A, X
@@ -470,6 +484,7 @@ SongCommand_F1_Fadeout:
 
 ;===================================================================================================
 
+; The source line is |19FE3B:0A6D| beq SongCommand_F2_HalfVolume.
 SongCommand_F2_HalfVolume:
 |19FE0D:0A3F| mov.w A, $03E1
 |19FE10:0A42| bne SongCommand_F3_MaxVolume.exit
@@ -485,6 +500,8 @@ SongCommand_F2_HalfVolume:
 
 ;===================================================================================================
 
+; The source line is |19FE10:0A42| bne SongCommand_F3_MaxVolume.exit.
+; The source line is |19FE3F:0A71| beq SongCommand_F3_MaxVolume.
 SongCommand_F3_MaxVolume:
 |19FE1E:0A50| mov.w A, $03E1
 |19FE21:0A53| beq .exit
@@ -502,6 +519,7 @@ SongCommand_F3_MaxVolume:
 
 ;===================================================================================================
 
+; The source line is |19FECB:0AFD| jmp Song_Commands.
 Song_Commands:
 |19FE31:0A63| cmp.b A, #$FF ; SONG FF - transfer
 |19FE33:0A65| beq SongCommand_FF_TransferData
@@ -522,6 +540,7 @@ Song_Commands:
 
 ;===================================================================================================
 
+; The source line is |19FED7:0B09| jmp PerformFadeout.
 PerformFadeout:
 |19FE47:0A79| dec.w $03CA
 |19FE4A:0A7C| beq SongCommand_F0_Mute
@@ -530,6 +549,9 @@ PerformFadeout:
 
 ;===================================================================================================
 
+; The source line is |19FE43:0A75| beq SongCommand_F0_Mute.
+; The source line is |19FE4A:0A7C| beq SongCommand_F0_Mute.
+; The source line is |19FEE9:0B1B| jmp SongCommand_F0_Mute.
 SongCommand_F0_Mute:
 |19FE4F:0A81| mov.b A, $1A
 |19FE51:0A83| eor.b A, #$FF
@@ -542,6 +564,8 @@ SongCommand_F0_Mute:
 
 ;===================================================================================================
 
+; The source line is |19FEE1:0B13| call GetNextPart.
+; The source line is |19FF00:0B32| call GetNextPart.
 GetNextPart:
 |19FE5D:0A8F| mov.b Y, #$00
 |19FE5F:0A91| mov.b A, ($40)+Y
@@ -587,6 +611,8 @@ Song_NewJam:
 
 ;===================================================================================================
 
+; The source line is |19FED0:0B02| beq EngineStartDelay.exit.
+; The source line is |19FEDE:0B10| dbnz.b $0C, EngineStartDelay.
 EngineStartDelay:
 |19FE8C:0ABE| mov.b X, #$0E
 |19FE8E:0AC0| mov.b $47, #$80
@@ -628,6 +654,11 @@ EngineStartDelay:
 
 ;===================================================================================================
 
+; The source line is |19FC8D:08BF| call ProcessSongInput.
+; The source line is |19FE0A:0A3C| jmp ProcessSongInput.no_new_song.
+; The source line is |19FE1B:0A4D| jmp ProcessSongInput.no_new_song.
+; The source line is |19FE2D:0A5F| jmp ProcessSongInput.no_new_song.
+; The source line is |19FE4C:0A7E| jmp ProcessSongInput.dont_fade_out.
 ProcessSongInput:
 |19FEC7:0AF9| mov.b A, $00
 |19FEC9:0AFB| beq .no_new_song
@@ -916,6 +947,7 @@ ProcessSongInput:
 
 ;===================================================================================================
 
+; The source line is |19FF8E:0BC0| call ExecuteCommand.
 ExecuteCommand:
 |1A8018:0C4A| asl A
 |1A8019:0C4B| mov Y, A
@@ -934,11 +966,38 @@ ExecuteCommand:
 
 ;===================================================================================================
 
+; The source line is |19FF4C:0B7E| call GetTrackByte.
+; The source line is |19FF6D:0B9F| call GetTrackByte.
+; The source line is |19FF87:0BB9| call GetTrackByte.
+; The source line is |1A809E:0CD0| call GetTrackByte.
+; The source line is |1A80B7:0CE9| call GetTrackByte.
+; The source line is |1A80BD:0CEF| call GetTrackByte.
+; The source line is |1A80EC:0D1E| call GetTrackByte.
+; The source line is |1A8103:0D35| call GetTrackByte.
+; The source line is |1A811D:0D4F| call GetTrackByte.
+; The source line is |1A8123:0D55| call GetTrackByte.
+; The source line is |1A8136:0D68| call GetTrackByte.
+; The source line is |1A813C:0D6E| call GetTrackByte.
+; The source line is |1A8153:0D85| call GetTrackByte.
+; The source line is |1A8170:0DA2| call GetTrackByte.
+; The source line is |1A8176:0DA8| call GetTrackByte.
+; The source line is |1A8195:0DC7| call GetTrackByte.
+; The source line is |1A819C:0DCE| call GetTrackByte.
+; The source line is |1A81A8:0DDA| call GetTrackByte.
+; The source line is |1A81B7:0DE9| call GetTrackByte.
+; The source line is |1A81D1:0E03| call GetTrackByte.
+; The source line is |1A81D6:0E08| call GetTrackByte.
+; The source line is |1A8266:0E98| call GetTrackByte.
+; The source line is |1A826B:0E9D| call GetTrackByte.
+; The source line is |1A8270:0EA2| call GetTrackByte.
 GetTrackByte:
 |1A802A:0C5C| mov.b A, ($30+X)
 
 ;===================================================================================================
 
+; The source line is |1A8239:0E6B| call SkipTrackByte.
+; The source line is |1A825B:0E8D| call SkipTrackByte.
+; The source line is |1A8263:0E95| call SkipTrackByte.
 SkipTrackByte:
 |1A802C:0C5E| inc.b $30+X
 |1A802E:0C60| bne NoParameters
@@ -947,6 +1006,8 @@ SkipTrackByte:
 
 ;===================================================================================================
 
+; The source line is |1A8028:0C5A| beq NoParameters.
+; The source line is |1A802E:0C60| bne NoParameters.
 NoParameters:
 |1A8032:0C64| mov Y, A
 
@@ -954,6 +1015,10 @@ NoParameters:
 
 ;===================================================================================================
 
+; The source line is |19FCD4:0906| call TrackCommand_E0_ChangeInstrument.
+; The source line is |19FF27:0B59| call TrackCommand_E0_ChangeInstrument.
+; The pointer table entry is |1A82B8:0EEA| dw TrackCommand_E0_ChangeInstrument.
+; The source line is |1A897E:15B0| call TrackCommand_E0_ChangeInstrument.
 TrackCommand_E0_ChangeInstrument:
 |1A8034:0C66| mov.w $0211+X, A
 
@@ -1030,6 +1095,8 @@ TrackCommand_E0_ChangeInstrument:
 
 ;===================================================================================================
 
+; The source line is |19FE98:0ACA| call TrackCommand_E1_ChangePan.
+; The pointer table entry is |1A82BA:0EEC| dw TrackCommand_E1_ChangePan.
 TrackCommand_E1_ChangePan:
 |1A808D:0CBF| mov.w $0351+X, A
 
@@ -1043,6 +1110,7 @@ TrackCommand_E1_ChangePan:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82BC:0EEE| dw TrackCommand_E2_PanSlide.
 TrackCommand_E2_PanSlide:
 |1A809B:0CCD| mov.b $91+X, A
 
@@ -1064,6 +1132,7 @@ TrackCommand_E2_PanSlide:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82BE:0EF0| dw TrackCommand_E3_SetVibrato.
 TrackCommand_E3_SetVibrato:
 |1A80B4:0CE6| mov.w $02B0+X, A
 
@@ -1074,6 +1143,7 @@ TrackCommand_E3_SetVibrato:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82C0:0EF2| dw TrackCommand_E4_VibratoOff.
 TrackCommand_E4_VibratoOff:
 |1A80C0:0CF2| mov.b $B1+X, A
 |1A80C2:0CF4| mov.w $02C1+X, A
@@ -1085,6 +1155,7 @@ TrackCommand_E4_VibratoOff:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82D8:0F0A| dw TrackCommand_F0_VibratoChange.
 TrackCommand_F0_VibratoChange:
 |1A80CB:0CFD| mov.w $02B1+X, A
 |1A80CE:0D00| push A
@@ -1102,6 +1173,7 @@ TrackCommand_F0_VibratoChange:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82C2:0EF4| dw TrackCommand_E5_GlobalVolume.
 TrackCommand_E5_GlobalVolume:
 |1A80DB:0D0D| mov.w A, $03CA
 |1A80DE:0D10| bne .exit
@@ -1117,6 +1189,7 @@ TrackCommand_E5_GlobalVolume:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82C4:0EF6| dw TrackCommand_E6_GlobalVolumeSlide.
 TrackCommand_E6_GlobalVolumeSlide:
 |1A80EA:0D1C| mov.b $5A, A
 
@@ -1134,6 +1207,7 @@ TrackCommand_E6_GlobalVolumeSlide:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82C6:0EF8| dw TrackCommand_E7_SetTempo.
 TrackCommand_E7_SetTempo:
 |1A80FC:0D2E| mov.b A, #$00
 |1A80FE:0D30| movw.b $52, YA
@@ -1142,6 +1216,7 @@ TrackCommand_E7_SetTempo:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82C8:0EFA| dw TrackCommand_E8_TempoSlide.
 TrackCommand_E8_TempoSlide:
 |1A8101:0D33| mov.b $54, A
 
@@ -1159,6 +1234,7 @@ TrackCommand_E8_TempoSlide:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82CA:0EFC| dw TrackCommand_E9_GlobalTranspose.
 TrackCommand_E9_GlobalTranspose:
 |1A8113:0D45| mov.b $50, A
 
@@ -1166,6 +1242,7 @@ TrackCommand_E9_GlobalTranspose:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82CC:0EFE| dw TrackCommand_EA_ChannelTranspose.
 TrackCommand_EA_ChannelTranspose:
 |1A8116:0D48| mov.w $02F0+X, A
 
@@ -1173,6 +1250,7 @@ TrackCommand_EA_ChannelTranspose:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82CE:0F00| dw TrackCommand_EB_SetTremelo.
 TrackCommand_EB_SetTremelo:
 |1A811A:0D4C| mov.w $02E0+X, A
 
@@ -1183,6 +1261,7 @@ TrackCommand_EB_SetTremelo:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82D0:0F02| dw TrackCommand_EC_TremeloOff.
 TrackCommand_EC_TremeloOff:
 |1A8126:0D58| mov.b $C1+X, A
 
@@ -1190,6 +1269,7 @@ TrackCommand_EC_TremeloOff:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82DA:0F0C| dw TrackCommand_F1_PitchSlideTo.
 TrackCommand_F1_PitchSlideTo:
 |1A8129:0D5B| mov.b A, #$01
 
@@ -1197,6 +1277,7 @@ TrackCommand_F1_PitchSlideTo:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82DC:0F0E| dw TrackCommand_F2_PitchSlideFrom.
 #TrackCommand_F2_PitchSlideFrom:
 |1A812D:0D5F| mov.b A, #$00
 
@@ -1216,6 +1297,7 @@ TrackCommand_F1_PitchSlideTo:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82DE:0F10| dw TrackCommand_F3_PitchSlideStop.
 TrackCommand_F3_PitchSlideStop:
 |1A8143:0D75| mov.w $0280+X, A
 
@@ -1223,6 +1305,7 @@ TrackCommand_F3_PitchSlideStop:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82D2:0F04| dw TrackCommand_ED_ChannelVolume.
 TrackCommand_ED_ChannelVolume:
 |1A8147:0D79| mov.w $0301+X, A
 
@@ -1233,6 +1316,7 @@ TrackCommand_ED_ChannelVolume:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82D4:0F06| dw TrackCommand_EE_ChannelVolumeSlide.
 TrackCommand_EE_ChannelVolumeSlide:
 |1A8150:0D82| mov.b $90+X, A
 |1A8152:0D84| push A
@@ -1255,6 +1339,7 @@ TrackCommand_EE_ChannelVolumeSlide:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82E0:0F12| dw TrackCommand_F4_FineTuning.
 TrackCommand_F4_FineTuning:
 |1A8169:0D9B| mov.w $0381+X, A
 
@@ -1262,6 +1347,7 @@ TrackCommand_F4_FineTuning:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82D6:0F08| dw TrackCommand_EF_CallPart.
 TrackCommand_EF_CallPart:
 |1A816D:0D9F| mov.w $0240+X, A
 
@@ -1279,6 +1365,7 @@ TrackCommand_EF_CallPart:
 
 ;===================================================================================================
 
+; The source line is |19FF55:0B87| call IteratePartLoop.
 IteratePartLoop:
 |1A8185:0DB7| mov.w A, $0240+X
 |1A8188:0DBA| mov.b $30+X, A
@@ -1290,6 +1377,7 @@ IteratePartLoop:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82E2:0F14| dw TrackCommand_F5_EchoBasicControl.
 TrackCommand_F5_EchoBasicControl:
 |1A8190:0DC2| mov.w $03C3, A
 |1A8193:0DC5| mov.b $4A, A
@@ -1308,6 +1396,7 @@ TrackCommand_F5_EchoBasicControl:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82E8:0F1A| dw TrackCommand_F8_EchoSlide.
 TrackCommand_F8_EchoSlide:
 |1A81A6:0DD8| mov.b $68, A
 
@@ -1335,6 +1424,7 @@ TrackCommand_F8_EchoSlide:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82E4:0F16| dw TrackCommand_F6_EchoSilence.
 TrackCommand_F6_EchoSilence:
 |1A81C7:0DF9| movw.b $60, YA
 |1A81C9:0DFB| movw.b $62, YA
@@ -1345,6 +1435,7 @@ TrackCommand_F6_EchoSilence:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82E6:0F18| dw TrackCommand_F7_EchoFilter.
 TrackCommand_F7_EchoFilter:
 |1A81CE:0E00| call ConfigureEcho
 
@@ -1376,6 +1467,8 @@ TrackCommand_F7_EchoFilter:
 
 ;===================================================================================================
 
+; The source line is |19FBE9:081B| call ConfigureEcho.
+; The source line is |1A81CE:0E00| call ConfigureEcho.
 ConfigureEcho:
 |1A81F0:0E22| mov.b $4D, A
 |1A81F2:0E24| mov.b Y, #EDL
@@ -1428,6 +1521,7 @@ ConfigureEcho:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A82EC:0F1E| dw TrackCommand_FA_PercussionOffset.
 TrackCommand_FA_PercussionOffset:
 |1A8236:0E68| mov.b $5F, A
 
@@ -1466,6 +1560,9 @@ SongContinue:
 
 ;===================================================================================================
 
+; The source line is |19FD34:0966| call PitchSlide.calc_frames.
+; The source line is |19FFBF:0BF1| call PitchSlide.
+; The source line is |1A8B12:1744| call PitchSlide.calc_frames.
 PitchSlide:
 |1A8248:0E7A| mov.b A, $A0+X
 |1A824A:0E7C| bne .exit
@@ -1492,6 +1589,7 @@ PitchSlide:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1A82EA:0F1C| dw TrackCommand_F9_SlideOnce.
 #TrackCommand_F9_SlideOnce:
 |1A8269:0E9B| mov.b $A1+X, A
 
@@ -1525,6 +1623,9 @@ PitchSlide:
 
 ;===================================================================================================
 
+; The source line is |19FD37:0969| call GetTempPitch.
+; The source line is |1A844C:107E| call GetTempPitch.
+; The source line is |1A84D1:1103| call GetTempPitch.
 GetTempPitch:
 |1A8291:0EC3| mov.w A, $0361+X
 |1A8294:0EC6| mov.b $11, A
@@ -1536,6 +1637,14 @@ GetTempPitch:
 
 ;===================================================================================================
 
+; The source line is |19FE05:0A37| call MakeFraction.
+; The source line is |1A80A9:0CDB| call MakeFraction.
+; The source line is |1A80F6:0D28| call MakeFraction.
+; The source line is |1A810D:0D3F| call MakeFraction.
+; The source line is |1A815E:0D90| call MakeFraction.
+; The source line is |1A81B2:0DE4| call MakeFraction.
+; The source line is |1A81C1:0DF3| call MakeFraction.
+; The source line is |1A8286:0EB8| call MakeFraction.
 MakeFraction:
 |1A829C:0ECE| notc
 |1A829D:0ECF| ror.b $12
@@ -1559,6 +1668,8 @@ MakeFraction:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1A8502:1134| call MakeFraction_abs.
+; The source line is |1A8514:1146| call MakeFraction_abs.
 #MakeFraction_abs:
 |1A82AE:0EE0| bbc7.b $12, .keep_positive
 
@@ -1572,6 +1683,8 @@ MakeFraction:
 
 ;===================================================================================================
 
+; The source line is |1A801A:0C4C| mov.w A, TrackCommandVectors+1-$C0+Y.
+; The source line is |1A801E:0C50| mov.w A, TrackCommandVectors+0-$C0+Y.
 TrackCommandVectors:
 |1A82B8:0EEA| dw TrackCommand_E0_ChangeInstrument
 |1A82BA:0EEC| dw TrackCommand_E1_ChangePan
@@ -1609,6 +1722,8 @@ TrackCommandVectors:
 
 ;===================================================================================================
 
+; The source line is |1A8025:0C57| mov.w A, TrackCommandParamCount-$60+Y.
+; The source line is |1A83F9:102B| adc.w A, TrackCommandParamCount-$E0+Y.
 TrackCommandParamCount:
 |1A82EE:0F20| db 1 ; E0
 |1A82EF:0F21| db 1 ; E1
@@ -1646,6 +1761,7 @@ TrackCommandParamCount:
 
 ;===================================================================================================
 
+; The source line is |1A800E:0C40| call WritePitch.
 WritePitch:
 |1A830D:0F3F| mov.b A, $90+X
 |1A830F:0F41| beq .no_volume_slide
@@ -1713,6 +1829,8 @@ WritePitch:
 
 ;===================================================================================================
 
+; The source line is |1A84CC:10FE| call WritePitch_external.
+; The source line is |1A8A5F:1691| call WritePitch_external.
 #WritePitch_external:
 |1A8362:0F94| mov A, X
 |1A8363:0F95| xcn A
@@ -1769,6 +1887,10 @@ WritePitch:
 
 ;===================================================================================================
 
+; The source line is |1A8317:0F49| call IncrementSlide.
+; The source line is |1A8350:0F82| call IncrementSlide.
+; The source line is |1A8449:107B| call IncrementSlide.quiet.
+; The source line is |1A8B4C:177E| call IncrementSlide.quiet.
 IncrementSlide:
 |1A83A0:0FD2| or.b $5E, $47
 
@@ -1807,6 +1929,7 @@ IncrementSlide:
 
 ;===================================================================================================
 
+; The source line is |19FFBC:0BEE| call Tracker.
 Tracker:
 |1A83C4:0FF6| mov.b A, $71+X
 |1A83C6:0FF8| beq .time_left
@@ -1969,6 +2092,7 @@ Tracker:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1A84FB:112D| jmp Tracker_handle_pitch.
 #Tracker_handle_pitch:
 |1A847F:10B1| mov.b $12, A
 |1A8481:10B3| asl A
@@ -2005,6 +2129,9 @@ Tracker:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1A8451:1083| beq Tracker_no_vibrato.
+; The source line is |1A84E8:111A| beq Tracker_no_vibrato.
+; The source line is |1A84ED:111F| cbne.b $B0+X, Tracker_no_vibrato.
 #Tracker_no_vibrato:
 |1A849F:10D1| bbs7.b $13, .change_pitch
 
@@ -2012,6 +2139,7 @@ Tracker:
 
 ;===================================================================================================
 
+; The source line is |19FCA5:08D7| call BackgroundTasks.
 BackgroundTasks:
 |1A84A3:10D5| clr7.b $13
 
@@ -2080,6 +2208,8 @@ BackgroundTasks:
 
 ;===================================================================================================
 
+; The source line is |1A84C6:10F8| call AdjustPitchByFrames.
+; The source line is |1A84E3:1115| call AdjustPitchByFrames.
 AdjustPitchByFrames:
 |1A84FE:1130| set7.b $13
 
@@ -2101,6 +2231,7 @@ AdjustPitchByFrames:
 
 ;===================================================================================================
 
+; The source line is |1A8497:10C9| call AdjustPitch.
 AdjustPitch:
 |1A8514:1146| call MakeFraction_abs
 
@@ -2111,6 +2242,9 @@ AdjustPitch:
 
 ;===================================================================================================
 
+; The source line is |1A833A:0F6C| call VolumeModulation.external.
+; The source line is |1A8343:0F75| call VolumeModulation.final_volume.
+; The source line is |1A84AF:10E1| call VolumeModulation.
 VolumeModulation:
 |1A851C:114E| set7.b $13
 
@@ -2156,6 +2290,9 @@ VolumeModulation:
 
 ;===================================================================================================
 
+; The source line is |1A8369:0F9B| mov.w A, LogisticFunc+1+Y.
+; The source line is |1A836D:0F9F| sbc.w A, LogisticFunc+0+Y.
+; The source line is |1A8377:0FA9| adc.w A, LogisticFunc+0+Y.
 LogisticFunc:
 |1A8546:1178| db $00, $01, $03, $07, $0D, $15, $1E, $29
 |1A854E:1180| db $34, $42, $51, $5E, $67, $6E, $73, $77
@@ -2172,6 +2309,8 @@ EchoFilterParameters:
 
 ;===================================================================================================
 
+; The source line is |19FC22:0854| mov.w A, RegisterList-1+Y.
+; The source line is |1A820C:0E3E| mov.w A, RegisterList-1+Y.
 RegisterList:
 |1A857B:11AD| db EVOLL
 |1A857C:11AE| db EVOLR
@@ -2186,6 +2325,7 @@ RegisterList:
 
 ;===================================================================================================
 
+; The source line is |19FC28:085A| mov.w A, LoadValueFrom-1+Y.
 LoadValueFrom:
 |1A8585:11B7| db $61 ; EVOLL
 |1A8586:11B8| db $63 ; EVOLR
@@ -2200,6 +2340,10 @@ LoadValueFrom:
 
 ;===================================================================================================
 
+; The source line is |19FD5A:098C| mov.w A, TuningValues+1+Y.
+; The source line is |19FD5F:0991| mov.w A, TuningValues+0+Y.
+; The source line is |19FD64:0996| mov.w A, TuningValues+3+Y.
+; The source line is |19FD68:099A| mov.w A, TuningValues+2+Y.
 TuningValues:
 |1A858F:11C1| dw $085F
 |1A8591:11C3| dw $08DE
@@ -2223,6 +2367,7 @@ UNREACHABLE_11DB:
 
 ;===================================================================================================
 
+; The source line is |19FDE1:0A13| call Data_Loader.
 Data_Loader:
 |1A85B4:11E6| mov.b A, #$AA
 |1A85B6:11E8| mov.w CPUIO0, A
@@ -2278,6 +2423,7 @@ Data_Loader:
 
 ;===================================================================================================
 
+; The source line is |1A87D8:140A| call SFX2_HandleEcho.
 SFX2_HandleEcho:
 |1A8600:1232| mov.b A, $02
 |1A8602:1234| and.b A, #$3F
@@ -2313,6 +2459,10 @@ SFX2_HandleEcho:
 
 ;===================================================================================================
 
+; The source line is |1A8623:1255| beq SFX3_HandleEcho.match.
+; The source line is |1A862C:125E| bra SFX3_HandleEcho.no_slot.
+; The source line is |1A8796:13C8| call SFX3_HandleEcho.
+; The source line is |1A89CA:15FC| call SFX3_HandleEcho.disabled.
 SFX3_HandleEcho:
 |1A862E:1260| mov.b A, $03
 |1A8630:1262| and.b A, #$3F
@@ -2430,6 +2580,8 @@ UNREACHABLE_1A86B5:
 
 ;===================================================================================================
 
+; The source line is |1A873F:1371| bne InitSFX1.
+; The source line is |1A875B:138D| call InitSFX1.initialize.
 InitSFX1:
 |1A86CD:12FF| mov.b $05, A
 |1A86CF:1301| cmp.b A, #$05
@@ -2507,6 +2659,7 @@ InitSFX1:
 
 ;===================================================================================================
 
+; The source line is |19FC54:0886| call ProcessSFX1Input.
 ProcessSFX1Input:
 |1A873B:136D| mov.b A, $01
 |1A873D:136F| bmi .SFX1_negative
@@ -2529,6 +2682,7 @@ ProcessSFX1Input:
 
 ;===================================================================================================
 
+; The source line is |1A8818:144A| jmp SFX1_FadeHandler.
 SFX1_FadeHandler:
 |1A874F:1381| dec.w $03E4
 
@@ -2566,6 +2720,7 @@ SFX1_FadeHandler:
 
 ;===================================================================================================
 
+; The source line is |19FC5F:0891| call ProcessSFX2Input.
 ProcessSFX2Input:
 |1A8785:13B7| mov.b A, $02
 |1A8787:13B9| bne HandleValidSFX2
@@ -2574,6 +2729,7 @@ ProcessSFX2Input:
 
 ;===================================================================================================
 
+; The source line is |19FC6A:089C| call ProcessSFX3Input.
 ProcessSFX3Input:
 |1A878A:13BC| mov.b A, $03
 |1A878C:13BE| bne .valid
@@ -2624,6 +2780,8 @@ ProcessSFX3Input:
 
 ;===================================================================================================
 
+; The source line is |1A8787:13B9| bne HandleValidSFX2.
+; The source line is |1A8810:1442| bne HandleValidSFX2.
 HandleValidSFX2:
 |1A87D1:1403| mov.b A, #$FF
 |1A87D3:1405| cbne.b $1A, .not_all_muted
@@ -2670,6 +2828,11 @@ HandleValidSFX2:
 
 ;===================================================================================================
 
+; The source line is |19FC51:0883| call HandleSFX1.
+; The source line is |1A8782:13B4| jmp HandleSFX1.no_fadeout.
+; The source line is |1A89C1:15F3| jmp HandleSFX1.to_next_channel.
+; The source line is |1A8A7E:16B0| jmp HandleSFX1.initialize.
+; The source line is |1A8AD4:1706| jmp HandleSFX1.to_next_channel.
 HandleSFX1:
 |1A8813:1445| mov.w A, $03E4
 |1A8816:1448| beq .no_fadeout
@@ -2750,6 +2913,9 @@ HandleSFX1:
 
 ;===================================================================================================
 
+; The source line is |19FC5C:088E| call HandleSFX2.
+; The source line is |1A89C7:15F9| jmp HandleSFX2.to_next_channel.
+; The source line is |1A8AD7:1709| jmp HandleSFX2.to_next_channel.
 HandleSFX2:
 |1A887B:14AD| mov.w A, $03CB
 |1A887E:14B0| mov.w $03CC, A
@@ -2818,6 +2984,9 @@ HandleSFX2:
 
 ;===================================================================================================
 
+; The source line is |19FC67:0899| call HandleSFX3.
+; The source line is |1A89BB:15ED| jmp HandleSFX3.to_next_channel.
+; The source line is |1A8AD1:1703| jmp HandleSFX3.to_next_channel.
 HandleSFX3:
 |1A88D9:150B| mov.w A, $03CD
 |1A88DC:150E| mov.w $03CE, A
@@ -2887,6 +3056,10 @@ HandleSFX3:
 
 ;===================================================================================================
 
+; The source line is |1A86C9:12FB| call ResumeMusic.
+; The source line is |1A89B8:15EA| call ResumeMusic.
+; The source line is |1A89BE:15F0| call ResumeMusic.
+; The source line is |1A89C4:15F6| call ResumeMusic.
 ResumeMusic:
 |1A8937:1569| mov.b A, #$00
 |1A8939:156B| mov.w X, $03C0
@@ -2958,6 +3131,7 @@ ResumeMusic:
 
 ;===================================================================================================
 
+; The source line is |1A89F3:1625| beq DisableSFX.
 DisableSFX:
 |1A89A8:15DA| mov.w A, $03C1
 |1A89AB:15DD| and.w A, $03CF
@@ -2980,6 +3154,12 @@ DisableSFX:
 
 ;===================================================================================================
 
+; The source line is |1A8847:1479| jmp SFXControl.
+; The source line is |1A8878:14AA| jmp SFXControl.process_byte.
+; The source line is |1A88A7:14D9| jmp SFXControl.
+; The source line is |1A88D6:1508| jmp SFXControl.process_byte.
+; The source line is |1A8905:1537| jmp SFXControl.
+; The source line is |1A8934:1566| jmp SFXControl.process_byte.
 SFXControl:
 |1A89CA:15FC| call SFX3_HandleEcho.disabled
 
@@ -3247,6 +3427,7 @@ SFXControl:
 
 ;===================================================================================================
 
+; The source line is |1A8AA0:16D2| call PitchSlideSFX.
 PitchSlideSFX:
 |1A8B44:1776| set7.b $13
 
@@ -3266,6 +3447,8 @@ PitchSlideSFX:
 
 ;===================================================================================================
 
+; The source line is |1A8A8B:16BD| call KeyOnSoundEffects.
+; The source line is |1A8AEC:171E| call KeyOnSoundEffects.
 KeyOnSoundEffects:
 |1A8B5E:1790| push A
 
