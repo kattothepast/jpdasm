@@ -2,6 +2,7 @@ org $028000
 
 ;===================================================================================================
 
+; The source line is |0CC140| JSL Intro_SetupScreen.
 Intro_SetupScreen:
 ; enable SPR on main screen; nothing on subscreen
 |028000| LDA.b #$10
@@ -37,6 +38,7 @@ Intro_CreateTextPointers:
 
 ;===================================================================================================
 
+; The source line is |0CF042| JSL Intro_LoadAllPalettes_long.
 Intro_LoadAllPalettes_long:
 |02802A| JSR Intro_LoadAllPalettes
 
@@ -44,6 +46,9 @@ Intro_LoadAllPalettes_long:
 
 ;===================================================================================================
 
+; The source line is |02817E| LDA.l AnimatedTileSheets,X.
+; The source line is |028623| LDA.l AnimatedTileSheets,X.
+; The source line is |029A87| LDA.l AnimatedTileSheets,X.
 AnimatedTileSheets:
 |02802E| db $5D, $5D, $5D, $5D, $5D, $5D, $5D, $5F
 |028036| db $5D, $5F, $5F, $5E, $5F, $5E, $5E, $5D
@@ -181,6 +186,12 @@ Module05_LoadFile:
 
 ;===================================================================================================
 
+; The source line is |0280AA| BNE LoadUnderworldRoomRebuildHUD.
+; The source line is |0280D1| BNE LoadUnderworldRoomRebuildHUD.
+; The source line is |0280DB| BEQ LoadUnderworldRoomRebuildHUD.
+; The source line is |0280E3| BCC LoadUnderworldRoomRebuildHUD.
+; The source line is |0280EB| BEQ LoadUnderworldRoomRebuildHUD.
+; The source line is |0284A8| JSL LoadUnderworldRoomRebuildHUD.
 LoadUnderworldRoomRebuildHUD:
 |028118| LDA.b #$00 ; reset mosaic level
 |02811A| STA.l $7EC011
@@ -428,6 +439,7 @@ Module06_UnderworldLoad:
 
 ;===================================================================================================
 
+; The source line is |029ACA| JSL UnderworldAdjustRainSFX.
 UnderworldAdjustRainSFX:
 |028296| LDA.l $7EF3C5 ; is it raining?
 |02829A| CMP.b #$02
@@ -461,6 +473,7 @@ UnderworldAdjustRainSFX:
 
 ;===================================================================================================
 
+; The source line is |1EE9DF| JSL CacheRoomEntryProperties_long.
 CacheRoomEntryProperties_long:
 |0282BF| JSR CacheRoomEntryProperties
 
@@ -468,6 +481,7 @@ CacheRoomEntryProperties_long:
 
 ;===================================================================================================
 
+; The source line is |0282CD| JSR (OverworldLoadSubmodules,X).
 OverworldLoadSubmodules:
 |0282C3| dw Module08_00_LoadProperties
 |0282C5| dw Overworld_LoadSubscreenAndSilenceSFX1
@@ -765,6 +779,10 @@ Module08_00_LoadProperties:
 
 ;===================================================================================================
 
+; The source line is |02801E| JSR LoadOWMusicIfNeeded.
+; The source line is |029B07| JMP.w LoadOWMusicIfNeeded.
+; The source line is |029C19| JSR LoadOWMusicIfNeeded.
+; The source line is |029E79| JSR LoadOWMusicIfNeeded.
 LoadOWMusicIfNeeded:
 |02844A| LDA.w $0136
 |02844D| BEQ .exit
@@ -788,12 +806,15 @@ LoadOWMusicIfNeeded:
 
 ;===================================================================================================
 
+; The source line is |0282D8| JSL AdjustLinkBunnyStatus.
+; The source line is |09F51C| JSL AdjustLinkBunnyStatus.
 AdjustLinkBunnyStatus:
 |028468| LDA.l $7EF357
 |02846C| BEQ .exit
 
 ;===================================================================================================
 
+; The source line is |09F534| JSL ForceNonbunnyStatus.
 #ForceNonbunnyStatus:
 |02846E| LDA.b #$00 ; LINKSTATE 00
 |028470| STA.b $5D
@@ -864,6 +885,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0EC2B9| JSL Epilogue_LoadOverworldScene.
 Epilogue_LoadOverworldScene:
 |0284B8| LDA.b $B0
 |0284BA| ASL A
@@ -1079,6 +1101,7 @@ Epilogue_LoadOverworldScene_LoadMap:
 
 ;===================================================================================================
 
+; The source line is |0EC3CA| JSL Epilogue_OperateScrollingAndTilemap.
 Epilogue_OperateScrollingAndTilemap:
 |0285B5| JSL Epilogue_HandleCameraScrollControl
 
@@ -1092,6 +1115,7 @@ Epilogue_OperateScrollingAndTilemap:
 
 ;===================================================================================================
 
+; The source line is |0EE655| JSL Credits_LoadCoolBackground.
 Credits_LoadCoolBackground:
 |0285C2| LDA.b #$21
 |0285C4| STA.w $0AA1
@@ -1131,6 +1155,7 @@ Credits_LoadCoolBackground:
 
 ;===================================================================================================
 
+; The source line is |0EC2C1| JSL Epilogue_LoadUnderworldScene.
 Epilogue_LoadUnderworldScene:
 |0285FF| JSL EnableForceBlank
 |028603| JSL EraseTilemaps_normal
@@ -1376,6 +1401,7 @@ Module07_Underworld:
 
 ;===================================================================================================
 
+; The source line is |0286E0| JSR Underworld_TryScreenEdgeTransition.
 Underworld_TryScreenEdgeTransition:
 |028760| REP #$20
 
@@ -1461,6 +1487,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0287B2| JSL Underworld_HandleEdgeTransitionMovement.
 Underworld_HandleEdgeTransitionMovement:
 |0287C7| LDA.b $67
 |0287C9| AND.l .masks,X
@@ -1574,11 +1601,19 @@ Module07_00_PlayerControl:
 
 ;===================================================================================================
 
+; The source line is |0289F6| LDA.l Underworld_SubscreenEnable,X.
+; The source line is |028A4C| LDA.l Underworld_SubscreenEnable,X.
+; The source line is |028C29| LDA.l Underworld_SubscreenEnable,X.
+; The source line is |028D8E| LDA.l Underworld_SubscreenEnable,X.
+; The source line is |02902D| LDA.l Underworld_SubscreenEnable,X.
+; The source line is |029342| LDA.l Underworld_SubscreenEnable,X.
+; The source line is |0295D2| LDA.l Underworld_SubscreenEnable,X.
 Underworld_SubscreenEnable:
 |02884E| db $00, $01, $01, $FF, $01, $01, $01, $01
 
 ;===================================================================================================
 
+; The source line is |028AF1| CMP.l PendantBossRooms,X.
 PendantBossRooms:
 |028856| dw $00C8 ; ROOM 00C8 - Armos
 |028858| dw $0033 ; ROOM 0033 - Lanmolas
@@ -1587,6 +1622,7 @@ PendantBossRooms:
 
 ;===================================================================================================
 
+; The source line is |029798| CMP.l CrystalBossRooms,X.
 CrystalBossRooms:
 |02885E| dw $0006 ; ROOM 0006 - Arrghus
 |028860| dw $005A ; ROOM 005A - Helmasaur
@@ -1931,6 +1967,9 @@ Underworld_AdvanceAndReset:
 
 ;===================================================================================================
 
+; The source line is |02822B| JSR ResetLampconeAndLink.
+; The source line is |029AB6| JSR ResetLampconeAndLink.
+; The source line is |02C2B2| JSR ResetLampconeAndLink.
 ResetLampconeAndLink:
 |0289F1| LDY.b #$16
 |0289F3| LDX.w $0414
@@ -1955,6 +1994,15 @@ ResetLampconeAndLink:
 
 ;===================================================================================================
 
+; The source line is |028410| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |028BDB| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |02905D| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |029B71| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |02A936| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |02B342| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |02B6FB| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |02C048| JSR DeleteCertainAncillaeStopDashing.
+; The source line is |02EA3D| JSR DeleteCertainAncillaeStopDashing.
 DeleteCertainAncillaeStopDashing:
 |028A0E| JSL TerminateSelectInteractives
 
@@ -1979,6 +2027,8 @@ DeleteCertainAncillaeStopDashing:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0289DC| BNE EXIT_028A2F.
+; The source line is |028A15| BEQ EXIT_028A2F.
 #EXIT_028A2F:
 |028A2F| RTS
 
@@ -2033,6 +2083,7 @@ Module07_02_07_SetScreensAndRunFiltering:
 
 ;===================================================================================================
 
+; The source line is |028C1A| JMP.w UnderworldTransition_RunFiltering.
 UnderworldTransition_RunFiltering:
 |028A69| LDA.l $7EC005
 |028A6D| ORA.l $7EC006
@@ -2115,6 +2166,9 @@ Module07_02_0F_CacheEntryAndSetMusic:
 
 ;===================================================================================================
 
+; The source line is |028AB6| BNE SetBossOrSancMusicUponEntry.
+; The source line is |028ACA| BEQ SetBossOrSancMusicUponEntry.
+; The source line is |028E06| JSR SetBossOrSancMusicUponEntry.
 SetBossOrSancMusicUponEntry:
 |028AD9| REP #$20
 
@@ -2305,6 +2359,7 @@ ResetTransitionPropsAndAdvance_ResetInterface:
 
 ;===================================================================================================
 
+; The source line is |028955| JSR ResetTransitionPropsAndAdvanceSubmodule.
 ResetTransitionPropsAndAdvanceSubmodule:
 |028BAE| REP #$30
 
@@ -2467,6 +2522,7 @@ ResetThenCacheRoomEntryProperties:
 
 ;===================================================================================================
 
+; The source line is |0282BF| JSR CacheRoomEntryProperties.
 CacheRoomEntryProperties:
 |028C83| REP #$20
 
@@ -2693,6 +2749,11 @@ Module07_07_0F_FallingFadeIn:
 
 ;===================================================================================================
 
+; The source line is |028C5B| JSR BlipAndCacheQuadrants.
+; The source line is |029053| JSR BlipAndCacheQuadrants.
+; The source line is |0293D8| JSR BlipAndCacheQuadrants.
+; The source line is |02952E| JSR BlipAndCacheQuadrants.
+; The source line is |029B26| JSR BlipAndCacheQuadrants.
 #BlipAndCacheQuadrants:
 |028DCB| LDA.b #$01
 |028DCD| STA.w $04A0
@@ -2818,6 +2879,7 @@ Module07_08_00_InitStairs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028E64| BNE EXIT_028E60.
 #EXIT_028E60:
 |028E60| RTS
 
@@ -2921,6 +2983,7 @@ Module07_10_00_InitStairs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028EE6| BNE EXIT_028EE2.
 #EXIT_028EE2:
 |028EE2| RTS
 
@@ -3228,6 +3291,7 @@ AdvanceThenSetBossMusic:
 
 ;===================================================================================================
 
+; The source line is |028DB8| JSR SetBossMusic.
 SetBossMusic:
 |029067| REP #$20
 
@@ -3390,6 +3454,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07F31A| JSL RepositionAfterSpiralStairs.
 RepositionAfterSpiralStairs:
 |02911C| SEP #$20
 
@@ -3507,6 +3572,7 @@ RepositionAfterSpiralStairs:
 
 ;===================================================================================================
 
+; The source line is |029002| JSR MakeNearbyWallsHighPriority_Exiting.
 MakeNearbyWallsHighPriority_Exiting:
 |0291B3| LDA.w $0462
 |0291B6| AND.b #$04
@@ -4009,6 +4075,9 @@ Module07_11_19_SetSongAndFilter:
 
 ;===================================================================================================
 
+; The source line is |0293F4| BNE ApplyGrayscaleFixed_Incremental_bounce.
+; The source line is |0293FA| BNE ApplyGrayscaleFixed_Incremental_bounce.
+; The source line is |02941D| BNE ApplyGrayscaleFixed_Incremental_bounce.
 ApplyGrayscaleFixed_Incremental_bounce:
 |029415| JSL ApplyGrayscaleFixed_Incremental
 
@@ -4374,6 +4443,8 @@ Module07_15_0F_FinalizeAndCacheEntry:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02960F| BNE EXIT_02961A.
+; The source line is |02962B| BNE EXIT_02961A.
 #EXIT_02961A:
 |02961A| RTS
 
@@ -4462,6 +4533,10 @@ Module07_16_UpdatePegs_Step3:
 
 ;===================================================================================================
 
+; The source line is |029646| BRA UpdatePegGFXBuffer.
+; The source line is |02965A| BRA UpdatePegGFXBuffer.
+; The source line is |029668| BEQ UpdatePegGFXBuffer.
+; The source line is |0296BF| JSR UpdatePegGFXBuffer.
 UpdatePegGFXBuffer:
 |02966E| STY.b $0E
 
@@ -4529,6 +4604,7 @@ Module07_16_UpdatePegs_FinishUp:
 
 ;===================================================================================================
 
+; The source line is |0AEFCA| JSL RecoverPegGFXFromMapping.
 RecoverPegGFXFromMapping:
 |0296AD| REP #$10
 
@@ -4588,6 +4664,7 @@ Module07_17_PressurePlate:
 
 ;===================================================================================================
 
+; The source line is |02979E| LDA.l CrystalGraphicsTilemapLocation,X.
 CrystalGraphicsTilemapLocation:
 |0296F5| dw $1618, $1658, $1658, $1618
 |0296FD| dw $0658, $1618, $1658, $0000
@@ -5024,6 +5101,7 @@ PrepExitWithSpotlight:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |029920| BNE EXIT_029913.
 #EXIT_029913:
 |029913| RTS
 
@@ -5052,6 +5130,8 @@ Spotlight_ExitToOverworld:
 
 ;===================================================================================================
 
+; The source line is |029926| BNE ExitToOverworld.
+; The source line is |029DBE| JMP.w ExitToOverworld.
 ExitToOverworld:
 |029932| LDA.b $10
 |029934| CMP.b #$09
@@ -5389,6 +5469,7 @@ Module11_02_LoadEntrance:
 
 ;===================================================================================================
 
+; The source line is |028293| JSR LoadUnderworldSongBankIfNeeded.
 LoadUnderworldSongBankIfNeeded:
 |029AD2| LDA.w $0132
 |029AD5| CMP.b #$FF ; SONG FF - transfer
@@ -5945,6 +6026,7 @@ Module15_0C_ReturnControl:
 
 ;===================================================================================================
 
+; The source line is |00D8E0| JSL SetTargetOverworldWarpToPyramid.
 SetTargetOverworldWarpToPyramid:
 |029D56| LDA.b $10
 |029D58| CMP.b #$15
@@ -5957,6 +6039,7 @@ SetTargetOverworldWarpToPyramid:
 
 ;===================================================================================================
 
+; The source line is |029D21| JSL ResetAncillaAndCutscene.
 #ResetAncillaAndCutscene:
 |029D65| JSL TerminateSelectInteractives
 
@@ -6000,6 +6083,7 @@ Module16_CrystalBossVictory:
 
 ;===================================================================================================
 
+; The source line is |029D93| BNE EXIT_029D90.
 #EXIT_029D90:
 |029D90| RTS
 
@@ -6672,6 +6756,11 @@ Module19_0E_AdvanceToCredits:
 
 ;===================================================================================================
 
+; The source line is |01C517| AND.l RoomTagPrizeChecks,X.
+; The source line is |01C523| AND.l RoomTagPrizeChecks,X.
+; The source line is |01C71F| AND.l RoomTagPrizeChecks,X.
+; The source line is |01C72B| AND.l RoomTagPrizeChecks,X.
+; The source line is |08CC68| ORA.l RoomTagPrizeChecks,X.
 RoomTagPrizeChecks:
 |02A09B| db $00 ; Sewers
 |02A09C| db $00 ; Hyrule Castle
@@ -6689,6 +6778,7 @@ RoomTagPrizeChecks:
 
 ;===================================================================================================
 
+; The source line is |07A95B| JSL MirrorAndSaveRoomFlags.
 MirrorAndSaveRoomFlags:
 |02A0A8| LDA.w $040C
 |02A0AB| CMP.b #$FF ; DUNGEON FF
@@ -6705,6 +6795,11 @@ MirrorAndSaveRoomFlags:
 
 ;===================================================================================================
 
+; The source line is |00F949| JSL SaveDungeonKeys.
+; The source line is |029E2E| JSL SaveDungeonKeys.
+; The source line is |02B6E6| JSL SaveDungeonKeys.
+; The source line is |02B793| JSL SaveDungeonKeys.
+; The source line is |0BFFA8| JSL SaveDungeonKeys.
 #SaveDungeonKeys:
 |02A0BE| LDA.w $040C
 |02A0C1| CMP.b #$FF ; DUNGEON FF
@@ -6735,11 +6830,19 @@ MirrorAndSaveRoomFlags:
 
 ;===================================================================================================
 
+; The source line is |01F473| LDA.l RoomEffectFixedColors,X.
+; The source line is |01F50A| LDA.l RoomEffectFixedColors,X.
+; The source line is |028204| LDA.l RoomEffectFixedColors,X.
+; The source line is |028A7E| LDA.l RoomEffectFixedColors,X.
+; The source line is |02A148| LDA.l RoomEffectFixedColors,X.
 RoomEffectFixedColors:
 |02A0DC| db $1F, $08, $04, $00
 
 ;===================================================================================================
 
+; The source line is |028A90| JSR HandleRoomTranslucencyAndPalettes.
+; The source line is |0293EC| JMP.w HandleRoomTranslucencyAndPalettes.
+; The source line is |02A1A0| JSR HandleRoomTranslucencyAndPalettes.
 HandleRoomTranslucencyAndPalettes:
 |02A0E0| LDA.w $0ABD
 |02A0E3| BEQ .dont_undo_translucency
@@ -6940,6 +7043,11 @@ UNREACHABLE_02A1A8:
 
 ;===================================================================================================
 
+; The source line is |028BE4| JSR AdjustUnderworldCameraArbitrarily.
+; The source line is |02B5BF| JSR AdjustUnderworldCameraArbitrarily.
+; The source line is |02B660| JSR AdjustUnderworldCameraArbitrarily.
+; The source line is |02B709| JSR AdjustUnderworldCameraArbitrarily.
+; The source line is |02B7AA| JSR AdjustUnderworldCameraArbitrarily.
 AdjustUnderworldCameraArbitrarily:
 |02A1E7| LDA.b $A2
 |02A1E9| AND.b #$0F
@@ -7041,6 +7149,8 @@ AdjustUnderworldCameraArbitrarily:
 
 ;===================================================================================================
 
+; The source line is |02B5B1| JSR AdjustForTeleportDoors.
+; The source line is |02B652| JSR AdjustForTeleportDoors.
 AdjustForTeleportDoors:
 |02A273| STY.b $00
 
@@ -7208,6 +7318,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |02A414| ADC.l OWOverlayHShift,X.
 OWOverlayHShift:
 |02A364| db  1,  0,  1,  0
 
@@ -7298,6 +7409,7 @@ Module09_Overworld:
 
 ;===================================================================================================
 
+; The source line is |00F836| JSL OverworldOverlay_HandleRain.
 OverworldOverlay_HandleRain:
 |02A3C4| LDA.b $8A
 |02A3C6| CMP.b #$70 ; OW 70
@@ -7548,6 +7660,7 @@ ActualOverworldScreenID:
 
 ;===================================================================================================
 
+; The source line is |02A93F| AND.l OverworldScreenTilemapChange,X.
 OverworldScreenTilemapChange:
 |02A523| dw $0F80
 |02A525| dw $0F80
@@ -7624,6 +7737,7 @@ OverworldScreenTilemapChangeByScreen:
 
 ;===================================================================================================
 
+; The source line is |02A949| ADC.l OverworldScreenIDChange,X.
 OverworldScreenIDChange:
 |02A72B| dw $0002 ; east
 |02A72D| dw $FFFE ; west
@@ -7640,6 +7754,7 @@ OverworldMixedCoordsChange:
 
 ;===================================================================================================
 
+; The source line is |02AA24| LDA.l OverworldScreenSizeFlag,X.
 OverworldScreenSizeFlag:
 |02A73B| db $20, $20, $00, $20, $20, $20, $20, $00
 |02A743| db $20, $20, $00, $20, $20, $20, $20, $00
@@ -7652,6 +7767,7 @@ OverworldScreenSizeFlag:
 
 ;===================================================================================================
 
+; The source line is |02AA2B| LDA.l OverworldScreenSizeHighByte,X.
 OverworldScreenSizeHighByte:
 |02A77B| db $03, $03, $01, $03, $03, $03, $03, $01
 |02A783| db $03, $03, $01, $03, $03, $03, $03, $01
@@ -7664,6 +7780,10 @@ OverworldScreenSizeHighByte:
 
 ;===================================================================================================
 
+; The source line is |02A8D9| SBC.l OverworldTransitionPositionY,X.
+; The source line is |02AA52| LDA.l OverworldTransitionPositionY,X.
+; The source line is |02BFFB| LDA.w OverworldTransitionPositionY,Y.
+; The source line is |08FA69| SBC.l OverworldTransitionPositionY,X.
 OverworldTransitionPositionY:
 |02A7BB| dw $0000, $0000, $0000, $0000, $0000, $0000, $0000, $0000
 |02A7CB| dw $0000, $0000, $0200, $0000, $0000, $0000, $0000, $0200
@@ -7676,6 +7796,10 @@ OverworldTransitionPositionY:
 
 ;===================================================================================================
 
+; The source line is |02A90C| SBC.l OverworldTransitionPositionX,X.
+; The source line is |02AA59| LDA.l OverworldTransitionPositionX,X.
+; The source line is |02C008| LDA.w OverworldTransitionPositionX,Y.
+; The source line is |08FA7F| SBC.l OverworldTransitionPositionX,X.
 OverworldTransitionPositionX:
 |02A83B| dw $0000, $0000, $0400, $0600, $0600, $0A00, $0A00, $0E00
 |02A84B| dw $0000, $0000, $0400, $0600, $0600, $0A00, $0A00, $0E00
@@ -7688,6 +7812,7 @@ OverworldTransitionPositionX:
 
 ;===================================================================================================
 
+; The source line is |02A4D8| JSR HandleOverworldTransitions.
 HandleOverworldTransitions:
 |02A8BB| LDA.w $0416
 |02A8BE| BEQ .not_scrolling
@@ -7935,6 +8060,11 @@ HandleOverworldTransitions:
 
 ;===================================================================================================
 
+; The source line is |029C30| JSR LoadGraphicsAndScreenSize.
+; The source line is |02A9B7| JSR LoadGraphicsAndScreenSize.
+; The source line is |02B180| JSR LoadGraphicsAndScreenSize.
+; The source line is |02E2F9| JSR LoadGraphicsAndScreenSize.
+; The source line is |02E83D| JSR LoadGraphicsAndScreenSize.
 LoadGraphicsAndScreenSize:
 |02AA07| LDX.b $8A
 
@@ -8014,6 +8144,7 @@ LoadGraphicsAndScreenSize:
 
 ;===================================================================================================
 
+; The source line is |02A4DD| JSR ScrollAndCheckForSOWExit.
 ScrollAndCheckForSOWExit:
 |02AA7A| LDA.w $0416
 |02AA7D| BEQ .no_scroll
@@ -8162,6 +8293,7 @@ StartOverworldScrollTransition:
 
 ;===================================================================================================
 
+; The source line is |02AAE9| JMP.w OverworldTranScrollSet.
 #OverworldTranScrollSet:
 |02AB2F| STX.w $0416
 
@@ -8309,6 +8441,10 @@ Module09_0B_WalkFromExiting_FacingUp:
 
 ;===================================================================================================
 
+; The source line is |02AC97| LDA.w BigMap16UpdateObjects,Y.
+; The source line is |02ACC1| LDA.w BigMap16UpdateObjects+2,Y.
+; The source line is |02ACED| LDA.w BigMap16UpdateObjects+4,Y.
+; The source line is |02AD19| LDA.w BigMap16UpdateObjects+6,Y.
 BigMap16UpdateObjects:
 |02ABD9| dw $0DA2, $0DA3, $0DA4, $0DA5 ; 00 - sanc doors half open
 |02ABE1| dw $0DA6, $0DA7, $0DA8, $0DA9 ; 08 - sanc doors 2/3 open
@@ -8344,6 +8480,11 @@ Module09_09_OpenBigDoorFromExiting:
 
 ;===================================================================================================
 
+; The source line is |04E834| JSL BigMap16Update_long.
+; The source line is |08EE02| JSL BigMap16Update_long.
+; The source line is |099A97| JSL BigMap16Update_long.
+; The source line is |1BC0F1| JSL BigMap16Update_long.
+; The source line is |1BC22B| JSL BigMap16Update_long.
 BigMap16Update_long:
 |02AC5B| JSR BigMap16Update
 
@@ -8380,6 +8521,8 @@ Module09_0C_OpenBigDoor:
 
 ;===================================================================================================
 
+; The source line is |02AC4E| BNE BigMap16Update_conditional.
+; The source line is |02AC70| BNE BigMap16Update_conditional.
 BigMap16Update_conditional:
 |02AC7A| LDA.w $0692
 |02AC7D| AND.b #$07
@@ -8389,6 +8532,8 @@ BigMap16Update_conditional:
 
 ;===================================================================================================
 
+; The source line is |02AC5B| JSR BigMap16Update.
+; The source line is |02AC7F| BEQ BigMap16Update.
 BigMap16Update:
 |02AC84| REP #$30
 
@@ -8519,6 +8664,7 @@ BigMap16Update:
 
 ;===================================================================================================
 
+; The source line is |02AC81| JMP.w NoBigMap16Update.
 NoBigMap16Update:
 |02AD59| INC.w $0692
 
@@ -9297,6 +9443,7 @@ Module09_19_LoadAndAdvance:
 
 ;===================================================================================================
 
+; The source line is |0AB977| JSL LoadAndBuildOverworldScreen_long.
 LoadAndBuildOverworldScreen_long:
 |02B116| JSR LoadAndBuildOverworldScreen
 
@@ -9304,6 +9451,8 @@ LoadAndBuildOverworldScreen_long:
 
 ;===================================================================================================
 
+; The source line is |02B3C3| JSL ReloadSubscreenOverlayAndAdvance_long.
+; The source line is |0AB940| JSL ReloadSubscreenOverlayAndAdvance_long.
 ReloadSubscreenOverlayAndAdvance_long:
 |02B11A| JSR ReloadSubscreenOverlay
 
@@ -9504,6 +9653,7 @@ MirrorWarp_FinalizeAndLoadDestination:
 
 ;===================================================================================================
 
+; The source line is |00D8E5| JSL MirrorWarp_HandleCastlePyramidSubscreen.
 MirrorWarp_HandleCastlePyramidSubscreen:
 |02B21E| JSR Overworld_LoadSubscreenAndSilenceSFX1
 
@@ -9523,6 +9673,7 @@ MirrorWarp_HandleCastlePyramidSubscreen:
 
 ;===================================================================================================
 
+; The source line is |00D8F3| JSL DrawScreenAtCurrentMirrorPosition.
 DrawScreenAtCurrentMirrorPosition:
 |02B230| REP #$20
 
@@ -9589,6 +9740,7 @@ DrawScreenAtCurrentMirrorPosition:
 
 ;===================================================================================================
 
+; The source line is |00D8FB| JSL MirrorWarp_LoadSpritesAndColors.
 MirrorWarp_LoadSpritesAndColors:
 |02B27E| LDA.b #$90
 |02B280| STA.w $031F
@@ -9897,6 +10049,7 @@ Module09_2E_08_TriggerTilemapUpdate:
 
 ;===================================================================================================
 
+; The source line is |02B3E2| BRA DecrementWhirlpoolSubmodule.
 DecrementWhirlpoolSubmodule:
 |02B3EE| DEC.b $11
 
@@ -9929,18 +10082,21 @@ Module09_2E_09_LoadPalettes:
 
 ;===================================================================================================
 
+; The source line is |02B3CD| BRA BlueRemoval.
 BlueRemoval:
 |02B426| LDA.b #$80
 |02B428| STA.b $9E
 
 ;===================================================================================================
 
+; The source line is |02B3DD| BRA EnableWhirlpoolScreen.
 EnableWhirlpoolScreen:
 |02B42A| LDA.b #$0F
 |02B42C| STA.b $13
 
 ;===================================================================================================
 
+; The source line is |02B3D3| BRA AdvanceWhirlpooling.
 AdvanceWhirlpooling:
 |02B42E| INC.w $0710
 |02B431| INC.b $B0
@@ -10102,6 +10258,12 @@ Module09_2A_00_ScrollToLand:
 
 ;===================================================================================================
 
+; The source line is |02B52F| LDA.w RoomQuadrantLayoutValues,X.
+; The source line is |02B54D| LDA.w RoomQuadrantLayoutValues,X.
+; The source line is |02B5F8| LDA.w RoomQuadrantLayoutValues,X.
+; The source line is |02B699| LDA.w RoomQuadrantLayoutValues,X.
+; The source line is |02B747| LDA.w RoomQuadrantLayoutValues,X.
+; The source line is |02B7E8| LDA.w RoomQuadrantLayoutValues,X.
 RoomQuadrantLayoutValues:
 |02B4E4| db $0F ; xxxx - 0 NW
 |02B4E5| db $0F ; xxxx - 0 NE
@@ -10138,12 +10300,20 @@ RoomQuadrantLayoutValues:
 
 ;===================================================================================================
 
+; The source line is |02B813| LDA.l QuadrantLayoutFlagBitfield,X.
+; The source line is |02B871| LDA.l QuadrantLayoutFlagBitfield,X.
 QuadrantLayoutFlagBitfield:
 |02B504| db $08, $04, $02, $01, $0C, $0C, $03, $03
 |02B50C| db $0A, $05, $0A, $05, $0F, $0F, $0F, $0F
 
 ;===================================================================================================
 
+; The source line is |028995| JSL AdjustForRoomLayout.
+; The source line is |028C20| JSL AdjustForRoomLayout.
+; The source line is |028D85| JSL AdjustForRoomLayout.
+; The source line is |029024| JSL AdjustForRoomLayout.
+; The source line is |029319| JSL AdjustForRoomLayout.
+; The source line is |0295C9| JSL AdjustForRoomLayout.
 AdjustForRoomLayout:
 |02B514| PHB
 |02B515| PHK
@@ -10221,6 +10391,7 @@ AdjustForRoomLayout:
 
 ;===================================================================================================
 
+; The source line is |07E97E| JSL HandleEdgeTransitionMovementEast_Right8.
 HandleEdgeTransitionMovementEast_Right8:
 |02B566| REP #$20
 
@@ -10357,6 +10528,7 @@ HandleEdgeTransitionMovementEast:
 
 ;===================================================================================================
 
+; The source line is |07E98F| JSL HandleEdgeTransitionMovementWest_Left8.
 HandleEdgeTransitionMovementWest_Left8:
 |02B605| REP #$20
 
@@ -10492,6 +10664,7 @@ HandleEdgeTransitionMovementWest:
 
 ;===================================================================================================
 
+; The source line is |07E9B7| JSL HandleEdgeTransitionMovementSouth_Down16.
 HandleEdgeTransitionMovementSouth_Down16:
 |02B6A6| REP #$20
 
@@ -10544,6 +10717,7 @@ HandleEdgeTransitionMovementSouth:
 
 ;===================================================================================================
 
+; The source line is |02B78A| JMP.w PrepForOverworldExit.
 #PrepForOverworldExit:
 |02B6E6| JSL SaveDungeonKeys
 |02B6EA| JSL SaveVisitedQuadrantFlags
@@ -10761,6 +10935,7 @@ HandleEdgeTransitionMovementNorth:
 
 ;===================================================================================================
 
+; The source line is |07E9D3| JSL AdjustQuadrantAndCamera_right.
 AdjustQuadrantAndCamera_right:
 |02B7F5| LDA.b $A9
 |02B7F7| EOR.b #$01
@@ -10773,6 +10948,16 @@ AdjustQuadrantAndCamera_right:
 
 ;===================================================================================================
 
+; The source line is |01FF24| JML SetAndSaveVisitedQuadrantFlags.
+; The source line is |0281D8| JSL SetAndSaveVisitedQuadrantFlags.
+; The source line is |028DD5| JSL SetAndSaveVisitedQuadrantFlags.
+; The source line is |028E85| JSL SetAndSaveVisitedQuadrantFlags.
+; The source line is |028F0C| JSL SetAndSaveVisitedQuadrantFlags.
+; The source line is |029611| JSL SetAndSaveVisitedQuadrantFlags.
+; The source line is |02B83F| BRA SetAndSaveVisitedQuadrantFlags.
+; The source line is |02B84F| BRA SetAndSaveVisitedQuadrantFlags.
+; The source line is |02B85F| BRA SetAndSaveVisitedQuadrantFlags.
+; The source line is |02BD8C| JSL SetAndSaveVisitedQuadrantFlags.
 SetAndSaveVisitedQuadrantFlags:
 |02B803| LDA.b $A7
 |02B805| ASL A
@@ -10792,6 +10977,7 @@ SetAndSaveVisitedQuadrantFlags:
 
 ;===================================================================================================
 
+; The source line is |02B6EA| JSL SaveVisitedQuadrantFlags.
 SaveVisitedQuadrantFlags:
 |02B81D| REP #$30
 
@@ -10809,6 +10995,7 @@ SaveVisitedQuadrantFlags:
 
 ;===================================================================================================
 
+; The source line is |07E9D9| JSL AdjustQuadrantAndCamera_left.
 AdjustQuadrantAndCamera_left:
 |02B831| LDA.b $A9
 |02B833| EOR.b #$01
@@ -10823,6 +11010,7 @@ AdjustQuadrantAndCamera_left:
 
 ;===================================================================================================
 
+; The source line is |07E9E9| JSL AdjustQuadrantAndCamera_down.
 AdjustQuadrantAndCamera_down:
 |02B841| LDA.b $AA
 |02B843| EOR.b #$02
@@ -10837,6 +11025,7 @@ AdjustQuadrantAndCamera_down:
 
 ;===================================================================================================
 
+; The source line is |07E9E3| JSL AdjustQuadrantAndCamera_up.
 AdjustQuadrantAndCamera_up:
 |02B851| LDA.b $AA
 |02B853| EOR.b #$02
@@ -10851,6 +11040,18 @@ AdjustQuadrantAndCamera_up:
 
 ;===================================================================================================
 
+; The source line is |00F955| JSL FullyUpdateRoomFlags.
+; The source line is |01C3A7| JSL FullyUpdateRoomFlags.
+; The source line is |01D735| JSL FullyUpdateRoomFlags.
+; The source line is |01ECE6| JSL FullyUpdateRoomFlags.
+; The source line is |01ED75| JSL FullyUpdateRoomFlags.
+; The source line is |02A0BA| JSL FullyUpdateRoomFlags.
+; The source line is |05ED57| JSL FullyUpdateRoomFlags.
+; The source line is |079493| JSL FullyUpdateRoomFlags.
+; The source line is |07ACB4| JSL FullyUpdateRoomFlags.
+; The source line is |07D11C| JSL FullyUpdateRoomFlags.
+; The source line is |09F518| JSL FullyUpdateRoomFlags.
+; The source line is |0BFFAC| JSL FullyUpdateRoomFlags.
 FullyUpdateRoomFlags:
 |02B861| LDA.b $A7
 |02B863| ASL A
@@ -10874,6 +11075,11 @@ FullyUpdateRoomFlags:
 
 ;===================================================================================================
 
+; The source line is |02B583| JSR SaveRoomFlags.
+; The source line is |02B622| JSR SaveRoomFlags.
+; The source line is |02B6C3| JSR SaveRoomFlags.
+; The source line is |02B765| JSR SaveRoomFlags.
+; The source line is |02B87B| JSR SaveRoomFlags.
 SaveRoomFlags:
 |02B87F| REP #$30
 
@@ -10902,6 +11108,10 @@ SaveRoomFlags:
 
 ;===================================================================================================
 
+; The source line is |02B580| JSR AdjustCameraBoundariesDownOrRightQuadrant.
+; The source line is |02B6C0| JSR AdjustCameraBoundariesDownOrRightQuadrant.
+; The source line is |02B800| JSR AdjustCameraBoundariesDownOrRightQuadrant.
+; The source line is |02B84C| JSR AdjustCameraBoundariesDownOrRightQuadrant.
 AdjustCameraBoundariesDownOrRightQuadrant:
 |02B8A0| REP #$20
 
@@ -10921,6 +11131,8 @@ AdjustCameraBoundariesDownOrRightQuadrant:
 
 ;===================================================================================================
 
+; The source line is |02B598| JSR AdjustCameraBoundariesDownOrRightWholeRoom.
+; The source line is |02B6D8| JSR AdjustCameraBoundariesDownOrRightWholeRoom.
 AdjustCameraBoundariesDownOrRightWholeRoom:
 |02B8B9| REP #$20
 
@@ -10940,6 +11152,10 @@ AdjustCameraBoundariesDownOrRightWholeRoom:
 
 ;===================================================================================================
 
+; The source line is |02B61F| JSR AdjustCameraBoundariesUpOrLeftQuadrant.
+; The source line is |02B762| JSR AdjustCameraBoundariesUpOrLeftQuadrant.
+; The source line is |02B83C| JSR AdjustCameraBoundariesUpOrLeftQuadrant.
+; The source line is |02B85C| JSR AdjustCameraBoundariesUpOrLeftQuadrant.
 AdjustCameraBoundariesUpOrLeftQuadrant:
 |02B8D2| REP #$20
 
@@ -10959,6 +11175,8 @@ AdjustCameraBoundariesUpOrLeftQuadrant:
 
 ;===================================================================================================
 
+; The source line is |02B639| JSR AdjustCameraBoundariesUpOrLeftWholeRoom.
+; The source line is |02B77C| JSR AdjustCameraBoundariesUpOrLeftWholeRoom.
 AdjustCameraBoundariesUpOrLeftWholeRoom:
 |02B8EB| REP #$20
 
@@ -10996,6 +11214,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02B58D| JSR AdjustCameraBoundariesAfterTransition.
+; The source line is |02B62E| JSR AdjustCameraBoundariesAfterTransition.
+; The source line is |02B6CD| JSR AdjustCameraBoundariesAfterTransition.
+; The source line is |02B771| JSR AdjustCameraBoundariesAfterTransition.
 AdjustCameraBoundariesAfterTransition:
 |02B914| STY.w $0418
 
@@ -11066,6 +11288,15 @@ AdjustCameraBoundariesAfterTransition:
 
 ;===================================================================================================
 
+; The source line is |02B519| JSR AdjustQuadrant.
+; The source line is |02B57B| JSR AdjustQuadrant.
+; The source line is |02B61A| JSR AdjustQuadrant.
+; The source line is |02B6BB| JSR AdjustQuadrant.
+; The source line is |02B75D| JSR AdjustQuadrant.
+; The source line is |02B7FB| JSR AdjustQuadrant.
+; The source line is |02B837| JSR AdjustQuadrant.
+; The source line is |02B847| JSR AdjustQuadrant.
+; The source line is |02B857| JSR AdjustQuadrant.
 AdjustQuadrant:
 |02B95F| LDA.w $040E
 |02B962| ORA.b $AA
@@ -11322,6 +11553,17 @@ HandleUnderworldCamera:
 
 ;===================================================================================================
 
+; The source line is |028982| JSR UnderworldSyncBG1and2Scroll.
+; The source line is |02899D| JSR UnderworldSyncBG1and2Scroll.
+; The source line is |028C1D| JSR UnderworldSyncBG1and2Scroll.
+; The source line is |028D82| JSR UnderworldSyncBG1and2Scroll.
+; The source line is |02901F| JSR UnderworldSyncBG1and2Scroll.
+; The source line is |02947F| JSR UnderworldSyncBG1and2Scroll.
+; The source line is |0295C6| JSR UnderworldSyncBG1and2Scroll.
+; The source line is |02BAA1| BEQ UnderworldSyncBG1and2Scroll.
+; The source line is |02BAA5| BCS UnderworldSyncBG1and2Scroll.
+; The source line is |02BAA9| BEQ UnderworldSyncBG1and2Scroll.
+; The source line is |02BAAD| BEQ UnderworldSyncBG1and2Scroll.
 #UnderworldSyncBG1and2Scroll:
 |02BAB3| REP #$20
 
@@ -11338,6 +11580,7 @@ HandleUnderworldCamera:
 
 ;===================================================================================================
 
+; The source line is |02BCE4| LDA.w OverworldTransitionDirections,Y.
 OverworldTransitionDirections:
 |02BAC0| dw $0008 ; up
 |02BAC2| dw $0004 ; down
@@ -11346,6 +11589,11 @@ OverworldTransitionDirections:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02A4C7| JSR Overworld_OperateCameraScroll.
+; The source line is |02ABB5| JSR Overworld_OperateCameraScroll.
+; The source line is |02B4D8| JSR Overworld_OperateCameraScroll.
+; The source line is |02C1CF| JSR Overworld_OperateCameraScroll.
+; The source line is |02C217| JSR Overworld_OperateCameraScroll.
 Overworld_OperateCameraScroll:
 |02BAC8| PHB
 |02BAC9| PHK
@@ -11623,6 +11871,10 @@ Overworld_OperateCameraScroll:
 
 ;===================================================================================================
 
+; The source line is |02BBAC| JMP.w OverworldHandleBGOverlayScroll.
+; The source line is |02BBF4| BEQ OverworldHandleBGOverlayScroll.
+; The source line is |02BBF8| BEQ OverworldHandleBGOverlayScroll.
+; The source line is |02BBFC| BEQ OverworldHandleBGOverlayScroll.
 OverworldHandleBGOverlayScroll:
 |02BC33| LDX.b $8A
 |02BC35| CPX.b #$47 ; OW 47
@@ -11695,6 +11947,8 @@ OverworldHandleBGOverlayScroll:
 
 ;===================================================================================================
 
+; The source line is |02BB2D| JSR OverworldCameraBoundaryCheck.
+; The source line is |02BBE4| JSR OverworldCameraBoundaryCheck.
 OverworldCameraBoundaryCheck:
 |02BC9A| LDA.b $E2,X
 |02BC9C| CMP.w $0600,Y
@@ -11774,6 +12028,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02B588| JSR AdjustUnderworldCamera_Horizontal.
+; The source line is |02B629| JSR AdjustUnderworldCamera_Horizontal.
 AdjustUnderworldCamera_Horizontal:
 |02BD00| ASL A
 |02BD01| ASL A
@@ -11807,6 +12063,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02B6C8| JSR AdjustUnderworldCamera_Vertical.
+; The source line is |02B76C| JSR AdjustUnderworldCamera_Vertical.
 AdjustUnderworldCamera_Vertical:
 |02BD1A| ASL A
 |02BD1B| TAY
@@ -12082,6 +12340,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02BF94| BNE OverworldScrollTransition_dirty_exit.
 OverworldScrollTransition_dirty_exit:
 |02BF32| SEP #$20
 
@@ -12093,6 +12352,7 @@ OverworldScrollTransition_dirty_exit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02AAE1| JSR OverworldScrollTransition.
 OverworldScrollTransition:
 |02BF39| PHB
 |02BF3A| PHK
@@ -12261,6 +12521,8 @@ OverworldScrollTransition:
 
 ;===================================================================================================
 
+; The source line is |02BFD4| JSR SetOverworldCameraBoundaries.
+; The source line is |02E315| JSR SetOverworldCameraBoundaries.
 SetOverworldCameraBoundaries:
 |02BFFB| LDA.w OverworldTransitionPositionY,Y
 |02BFFE| STA.w $0600
@@ -12294,6 +12556,8 @@ SetOverworldCameraBoundaries:
 
 ;===================================================================================================
 
+; The source line is |02C07D| ADC.l LinkLandingIndexOffset,X.
+; The source line is |02C0CF| ADC.l LinkLandingIndexOffset,X.
 LinkLandingIndexOffset:
 |02C030| db $00
 |02C031| db $05
@@ -12302,6 +12566,9 @@ LinkLandingIndexOffset:
 
 ;===================================================================================================
 
+; The source line is |02C084| LDA.l UnderworldTransitionLandingCoordinate,X.
+; The source line is |02C0F8| CMP.l UnderworldTransitionLandingCoordinate,X.
+; The source line is |02C115| CMP.l UnderworldTransitionLandingCoordinate,X.
 UnderworldTransitionLandingCoordinate:
 |02C034| db $0C, $20, $30, $38, $48
 |02C039| db $D4, $D8, $C0, $C0, $A8
@@ -12333,6 +12600,8 @@ IntraroomTransition_FindTransitionLanding:
 
 ;===================================================================================================
 
+; The source line is |0289DE| JSR IntraroomTransitionCalculateLanding.
+; The source line is |02C04B| JSR IntraroomTransitionCalculateLanding.
 IntraroomTransitionCalculateLanding:
 |02C064| LDA.w $0418
 |02C067| AND.b #$02
@@ -12422,6 +12691,7 @@ TransitionLinkOutOfDoor:
 
 ;===================================================================================================
 
+; The source line is |02C0AC| JSR WalkOutOfDoor.
 WalkOutOfDoor:
 |02C0C9| LDX.w $0418
 
@@ -12501,6 +12771,7 @@ WalkOutOfDoor:
 
 ;===================================================================================================
 
+; The source line is |02C06A| JSR CalculateTransitionLanding.
 CalculateTransitionLanding:
 |02C11D| REP #$20
 
@@ -12745,6 +13016,12 @@ Module09_1F_WalkOutAndResume:
 
 ;===================================================================================================
 
+; The source line is |0295A7| JSR ConditionalMosaicControl.
+; The source line is |029816| JSR ConditionalMosaicControl.
+; The source line is |029F26| JSR ConditionalMosaicControl.
+; The source line is |02AD5D| JSR ConditionalMosaicControl.
+; The source line is |02ADF0| JSR ConditionalMosaicControl.
+; The source line is |02AE0C| JSR ConditionalMosaicControl.
 ConditionalMosaicControl:
 |02C21B| LDA.l $7EC007
 |02C21F| LSR A
@@ -12752,6 +13029,7 @@ ConditionalMosaicControl:
 
 ;===================================================================================================
 
+; The source line is |0297F2| JSR MosaicControlIncrease.
 MosaicControlIncrease:
 |02C222| LDA.l $7EC011
 |02C226| CLC
@@ -12760,6 +13038,11 @@ MosaicControlIncrease:
 
 ;===================================================================================================
 
+; The source line is |029845| JSR CopyMosaicControl.
+; The source line is |029FEF| JSR CopyMosaicControl.
+; The source line is |02B000| JSR CopyMosaicControl.
+; The source line is |02B088| JSR CopyMosaicControl.
+; The source line is |02C220| BCC CopyMosaicControl.
 CopyMosaicControl:
 |02C22D| LDA.b #$09
 |02C22F| STA.b $94
@@ -12785,6 +13068,7 @@ NULL_02C23A:
 
 ;===================================================================================================
 
+; The source line is |028006| JSR Intro_InitializeBackgroundSettings.
 Intro_InitializeBackgroundSettings:
 |02C270| STZ.w SETINI
 
@@ -12823,6 +13107,9 @@ Intro_InitializeBackgroundSettings:
 
 ;===================================================================================================
 
+; The source line is |0CEECE| JSL LoadRoomForAttract.
+; The source line is |0CEF50| JSL LoadRoomForAttract.
+; The source line is |0CEFBE| JSL LoadRoomForAttract.
 LoadRoomForAttract:
 |02C2A3| STA.w $010E
 
@@ -12838,6 +13125,9 @@ LoadRoomForAttract:
 
 ;===================================================================================================
 
+; The source line is |0CEEF4| JSL SaveAndLoadAttractPalettes.
+; The source line is |0CEF76| JSL SaveAndLoadAttractPalettes.
+; The source line is |0CEFEB| JSL SaveAndLoadAttractPalettes.
 SaveAndLoadAttractPalettes:
 |02C2B6| STX.w $0AA3
 
@@ -12855,6 +13145,7 @@ SaveAndLoadAttractPalettes:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0CEFE3| JSL LoadAttractAltarPalettes.
 LoadAttractAltarPalettes:
 |02C2CE| JSL PaletteLoad_SpritePal0Left
 |02C2D2| JSL PaletteLoad_SpriteMain
@@ -12868,6 +13159,10 @@ LoadAttractAltarPalettes:
 
 ;===================================================================================================
 
+; The source line is |028174| JSR LoadAndDrawRoom.
+; The source line is |02861D| JSR LoadAndDrawRoom.
+; The source line is |029A7D| JSR LoadAndDrawRoom.
+; The source line is |02C2AF| JSR LoadAndDrawRoom.
 LoadAndDrawRoom:
 |02C2EB| LDA.b $9B
 |02C2ED| PHA
@@ -12907,6 +13202,7 @@ LoadAndDrawRoom:
 
 ;===================================================================================================
 
+; The source line is |02802A| JSR Intro_LoadAllPalettes.
 Intro_LoadAllPalettes:
 |02C322| REP #$20
 
@@ -12979,6 +13275,10 @@ Intro_LoadAllPalettes:
 
 ;===================================================================================================
 
+; The source line is |028106| JSR LoadUnderworldPalettes.
+; The source line is |028199| JSR LoadUnderworldPalettes.
+; The source line is |02865A| JSR LoadUnderworldPalettes.
+; The source line is |029AAB| JSR LoadUnderworldPalettes.
 LoadUnderworldPalettes:
 |02C394| STZ.w $0AA9
 
@@ -13034,6 +13334,11 @@ OverworldLoadScreensPaletteSet_long:
 
 ;===================================================================================================
 
+; The source line is |028394| JSR OverworldLoadScreensPaletteSet.
+; The source line is |02855C| JSR OverworldLoadScreensPaletteSet.
+; The source line is |02B2D0| JSR OverworldLoadScreensPaletteSet.
+; The source line is |02C3F2| JSR OverworldLoadScreensPaletteSet.
+; The source line is |02EA41| JSR OverworldLoadScreensPaletteSet.
 OverworldLoadScreensPaletteSet:
 |02C3F6| LDX.b #$02
 
@@ -13059,6 +13364,8 @@ OverworldLoadScreensPaletteSet:
 
 ;===================================================================================================
 
+; The source line is |029F71| JSR OverworldLoadScreensPaletteSet_Preloaded.
+; The source line is |02C40E| BEQ OverworldLoadScreensPaletteSet_Preloaded.
 OverworldLoadScreensPaletteSet_Preloaded:
 |02C411| STX.w $0AB3
 |02C414| STZ.w $0AA9
@@ -13092,6 +13399,8 @@ OverworldLoadScreensPaletteSet_Preloaded:
 
 ;===================================================================================================
 
+; The source line is |0283B6| JSR SpecialOverworld_CopyPalettesToCache.
+; The source line is |029F7A| JSR SpecialOverworld_CopyPalettesToCache.
 SpecialOverworld_CopyPalettesToCache:
 |02C44F| REP #$20
 
@@ -13162,6 +13471,10 @@ SpecialOverworld_CopyPalettesToCache:
 
 ;===================================================================================================
 
+; The source line is |0285EE| JSR Overworld_CopyPalettesToCache.
+; The source line is |028BDE| JSR Overworld_CopyPalettesToCache.
+; The source line is |02AA03| JSR Overworld_CopyPalettesToCache.
+; The source line is |02C3EF| JMP.w Overworld_CopyPalettesToCache.
 Overworld_CopyPalettesToCache:
 |02C4CD| REP #$20
 
@@ -13207,6 +13520,7 @@ Overworld_CopyPalettesToCache:
 
 ;===================================================================================================
 
+; The source line is |07E9EF| JSL CleanUpAndPrepDesertPrayerHDMA.
 CleanUpAndPrepDesertPrayerHDMA:
 |02C51C| PHB
 |02C51D| PHK
@@ -15646,6 +15960,10 @@ EntranceData:
 
 ;===================================================================================================
 
+; The source line is |028154| JSR LoadUnderworldEntrance.
+; The source line is |028614| JSR LoadUnderworldEntrance.
+; The source line is |029A1F| JSR LoadUnderworldEntrance.
+; The source line is |02C2A6| JSR LoadUnderworldEntrance.
 LoadUnderworldEntrance:
 |02D617| PHB
 |02D618| PHK
@@ -15971,6 +16289,8 @@ LoadUnderworldEntrance:
 
 ;===================================================================================================
 
+; The source line is |02D83B| BCC PullBlocksTorchesFromROM.
+; The source line is |02DAEB| JMP.w PullBlocksTorchesFromROM.
 PullBlocksTorchesFromROM:
 |02D83F| LDA.b #$80
 |02D841| STA.b $45
@@ -16069,6 +16389,33 @@ ResetPotTracking:
 
 ;===================================================================================================
 
+; The source line is |02D9C5| LDA.w SpawnPointData.entrance_id,X.
+; The source line is |02D9CB| LDA.w SpawnPointData.room_id,X.
+; The source line is |02D9D3| LDA.w SpawnPointData.vertical_scroll,X.
+; The source line is |02D9E0| LDA.w SpawnPointData.horizontal_scroll,X.
+; The source line is |02D9F3| LDA.w SpawnPointData.y_coordinate,X.
+; The source line is |02D9F8| LDA.w SpawnPointData.x_coordinate,X.
+; The source line is |02D9FD| LDA.w SpawnPointData.camera_trigger_y,X.
+; The source line is |02DA08| LDA.w SpawnPointData.camera_trigger_x,X.
+; The source line is |02DA18| LDA.w SpawnPointData.overworld_door_tilemap,X.
+; The source line is |02DA40| LDA.w SpawnPointData.camera_scroll_boundaries+0,Y.
+; The source line is |02DA46| LDA.w SpawnPointData.camera_scroll_boundaries+1,Y.
+; The source line is |02DA4C| LDA.w SpawnPointData.camera_scroll_boundaries+2,Y.
+; The source line is |02DA52| LDA.w SpawnPointData.camera_scroll_boundaries+3,Y.
+; The source line is |02DA58| LDA.w SpawnPointData.camera_scroll_boundaries+4,Y.
+; The source line is |02DA5E| LDA.w SpawnPointData.camera_scroll_boundaries+5,Y.
+; The source line is |02DA64| LDA.w SpawnPointData.camera_scroll_boundaries+6,Y.
+; The source line is |02DA6A| LDA.w SpawnPointData.camera_scroll_boundaries+7,Y.
+; The source line is |02DA8E| LDA.w SpawnPointData.main_GFX,X.
+; The source line is |02DA94| LDA.w SpawnPointData.floor,X.
+; The source line is |02DA99| LDA.w SpawnPointData.dungeon_id,X.
+; The source line is |02DAA1| LDA.w SpawnPointData.layer,X.
+; The source line is |02DAAA| LDA.w SpawnPointData.layer,X.
+; The source line is |02DAB2| LDA.w SpawnPointData.camera_scroll_controller,X.
+; The source line is |02DABB| LDA.w SpawnPointData.camera_scroll_controller,X.
+; The source line is |02DAC2| LDA.w SpawnPointData.quadrant,X.
+; The source line is |02DACB| LDA.w SpawnPointData.quadrant,X.
+; The source line is |02DAD2| LDA.w SpawnPointData.song,X.
 SpawnPointData:
 
 ; writes to $A0, $048E
@@ -16278,6 +16625,7 @@ SpawnPointData:
 
 ;===================================================================================================
 
+; The source line is |02D6F9| JMP.w LoadSpawnEntrance.
 LoadSpawnEntrance:
 |02D9B9| LDA.l $7EF3C8
 |02D9BD| AND.w #$00FF
@@ -17548,6 +17896,10 @@ UnderworldExitData:
 
 ;===================================================================================================
 
+; The source line is |0282E2| JSR LoadOverworldFromUnderworld.
+; The source line is |028522| JSR LoadOverworldFromUnderworld.
+; The source line is |029D5C| JSR LoadOverworldFromUnderworld.
+; The source line is |02E66D| JSR LoadOverworldFromUnderworld.
 LoadOverworldFromUnderworld:
 |02E207| PHB
 |02E208| PHK
@@ -17705,11 +18057,13 @@ LoadOverworldFromUnderworld:
 
 ;===================================================================================================
 
+; The source line is |02E235| JMP.w LoadOverworldScreenProperties_pre.
 LoadOverworldScreenProperties_pre:
 |02E2EE| PLB
 
 ;===================================================================================================
 
+; The source line is |02EA30| JSR LoadOverworldScreenProperties.
 LoadOverworldScreenProperties:
 |02E2EF| LDA.w #$FFF8
 |02E2F2| STA.b $EC
@@ -17772,6 +18126,7 @@ LoadOverworldScreenProperties:
 
 ;===================================================================================================
 
+; The source line is |02E232| JSR LoadCachedEntranceProperties.
 LoadCachedEntranceProperties:
 |02E338| REP #$20
 
@@ -18009,6 +18364,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |028527| JSR LoadSpecialOverworld.
+; The source line is |029F52| JSR LoadSpecialOverworld.
+; The source line is |02B0F7| JSR LoadSpecialOverworld.
 LoadSpecialOverworld:
 |02E5B5| REP #$20
 
@@ -18223,6 +18581,9 @@ LoadSpecialOverworld:
 
 ;===================================================================================================
 
+; The source line is |0282E7| JSR LoadOverworldFromSpecialOverworld.
+; The source line is |02ADDE| JSR LoadOverworldFromSpecialOverworld.
+; The source line is |02AE1F| JSR LoadOverworldFromSpecialOverworld.
 LoadOverworldFromSpecialOverworld:
 |02E720| REP #$20
 
@@ -18580,6 +18941,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0AB90D| JSL LoadFluteSpot.
 LoadFluteSpot:
 |02E99D| PHB
 |02E99E| PHK
@@ -18594,6 +18956,7 @@ LoadFluteSpot:
 
 ;===================================================================================================
 
+; The source line is |02EA86| JMP.w LoadTransport.
 LoadTransport:
 |02E9AB| LDA.w .vertical_scroll,X
 |02E9AE| STA.b $E6
@@ -18684,6 +19047,7 @@ LoadTransport:
 
 ;===================================================================================================
 
+; The source line is |0AB911| JSL LoadLandingScreenPalettes.
 LoadLandingScreenPalettes:
 |02EA41| JSR OverworldLoadScreensPaletteSet
 
@@ -18718,6 +19082,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02B3BD| JSL FindPartnerWhirlpoolExit.
 FindPartnerWhirlpoolExit:
 |02EA6C| PHB
 |02EA6D| PHK
@@ -18833,6 +19198,8 @@ LoadAndBuildOverworldScreen:
 
 ;===================================================================================================
 
+; The source line is |02EA9D| BEQ OverworldBuildMapAndTrigger.
+; The source line is |02EABB| BRA OverworldBuildMapAndTrigger.
 OverworldBuildMapAndTrigger:
 |02EAF4| REP #$20
 
@@ -18910,6 +19277,8 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |02B264| JSR DrawOverworldQuadrantsAndOverlays.
+; The source line is |02EAF1| JSR DrawOverworldQuadrantsAndOverlays.
 DrawOverworldQuadrantsAndOverlays:
 |02EC29| REP #$30
 
@@ -18976,6 +19345,9 @@ DrawOverworldQuadrantsAndOverlays:
 
 ;===================================================================================================
 
+; The source line is |02EC4F| BEQ Overworld_HandleOverlaysAndBombDoors.
+; The source line is |02EC54| BEQ Overworld_HandleOverlaysAndBombDoors.
+; The source line is |02ED6B| JSR Overworld_HandleOverlaysAndBombDoors.
 Overworld_HandleOverlaysAndBombDoors:
 ; Place some hardcoded rocks for swamp and pod portals
 |02EC8D| LDA.w #$020F
@@ -19037,6 +19409,10 @@ Overworld_HandleOverlaysAndBombDoors:
 
 ;===================================================================================================
 
+; The source line is |02EDE5| JSR TriggerAndFinishMapLoadStripe_Vertical.
+; The source line is |02EE0B| JSR TriggerAndFinishMapLoadStripe_Vertical.
+; The source line is |02EE9F| JSR TriggerAndFinishMapLoadStripe_Vertical.
+; The source line is |02EED0| JSR TriggerAndFinishMapLoadStripe_Vertical.
 TriggerAndFinishMapLoadStripe_Vertical:
 |02ECDE| SEP #$30
 
@@ -19085,6 +19461,10 @@ TriggerAndFinishMapLoadStripe_Vertical:
 
 ;===================================================================================================
 
+; The source line is |02EE3A| JSR TriggerAndFinishMapLoadStripe_Horizontal.
+; The source line is |02EE5A| JSR TriggerAndFinishMapLoadStripe_Horizontal.
+; The source line is |02EF15| JSR TriggerAndFinishMapLoadStripe_Horizontal.
+; The source line is |02EF47| JSR TriggerAndFinishMapLoadStripe_Horizontal.
 TriggerAndFinishMapLoadStripe_Horizontal:
 |02ED17| SEP #$30
 
@@ -19186,6 +19566,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02AAD1| JSR CreateInitialNewScreenMapToScroll.
 CreateInitialNewScreenMapToScroll:
 |02ED95| SEP #$30
 
@@ -19552,6 +19933,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02AB32| JSR OverworldTransitionScrollAndLoadMap.
+; The source line is |02AB47| JSR OverworldTransitionScrollAndLoadMap.
 OverworldTransitionScrollAndLoadMap:
 |02EF72| SEP #$30
 
@@ -19573,6 +19956,9 @@ BuildFullStripeDuringTransition_North:
 
 ;===================================================================================================
 
+; The source line is |02EFA3| BRA OverworldTransitionScrollAndLoadMap_BuildStripe.
+; The source line is |02EFAC| BRA OverworldTransitionScrollAndLoadMap_BuildStripe.
+; The source line is |02EFB5| BRA OverworldTransitionScrollAndLoadMap_BuildStripe.
 OverworldTransitionScrollAndLoadMap_BuildStripe:
 |02EF83| LDY.b $0E
 
@@ -19655,6 +20041,12 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0285BE| JSR OverworldHandleMapScroll.
+; The source line is |02A8C0| JSR OverworldHandleMapScroll.
+; The source line is |02AA7F| JSR OverworldHandleMapScroll.
+; The source line is |02ABBD| JSR OverworldHandleMapScroll.
+; The source line is |02B4E0| JSR OverworldHandleMapScroll.
+; The source line is |02C1D7| JSR OverworldHandleMapScroll.
 OverworldHandleMapScroll:
 |02EFD7| REP #$30
 
@@ -19770,6 +20162,8 @@ MapScroll_NorthAndClear:
 
 ;===================================================================================================
 
+; The source line is |02F02C| JSR CheckForNewlyLoadedMapAreas_North.
+; The source line is |02F033| JSR CheckForNewlyLoadedMapAreas_North.
 CheckForNewlyLoadedMapAreas_North:
 |02F041| REP #$30
 
@@ -19785,6 +20179,7 @@ CheckForNewlyLoadedMapAreas_North:
 
 ;===================================================================================================
 
+; The source line is |02EF80| JSR CheckForNewlyLoadedMapAreas_North_NewStripe.
 #CheckForNewlyLoadedMapAreas_North_NewStripe:
 |02F055| LDY.b $0E
 
@@ -19815,6 +20210,8 @@ CheckForNewlyLoadedMapAreas_North:
 
 ;===================================================================================================
 
+; The source line is |02F017| JSR CheckForNewlyLoadedMapAreas_South.
+; The source line is |02F01E| JSR CheckForNewlyLoadedMapAreas_South.
 CheckForNewlyLoadedMapAreas_South:
 |02F075| REP #$30
 
@@ -19830,6 +20227,7 @@ CheckForNewlyLoadedMapAreas_South:
 
 ;===================================================================================================
 
+; The source line is |02EFA0| JSR CheckForNewlyLoadedMapAreas_South_NewStripe.
 #CheckForNewlyLoadedMapAreas_South_NewStripe:
 |02F089| LDY.b $0E
 
@@ -19860,6 +20258,7 @@ CheckForNewlyLoadedMapAreas_South:
 
 ;===================================================================================================
 
+; The source line is |02F010| JSR CheckForNewlyLoadedMapAreas_West.
 CheckForNewlyLoadedMapAreas_West:
 |02F0A9| REP #$30
 
@@ -19884,6 +20283,7 @@ CheckForNewlyLoadedMapAreas_West:
 
 ;===================================================================================================
 
+; The source line is |02EFA9| JSR CheckForNewlyLoadedMapAreas_West_NewStripe.
 #CheckForNewlyLoadedMapAreas_West_NewStripe:
 |02F0C7| LDY.b $0E
 
@@ -19912,6 +20312,7 @@ CheckForNewlyLoadedMapAreas_West:
 
 ;===================================================================================================
 
+; The source line is |02F009| JSR CheckForNewlyLoadedMapAreas_East.
 CheckForNewlyLoadedMapAreas_East:
 |02F0E3| REP #$30
 
@@ -19936,6 +20337,7 @@ CheckForNewlyLoadedMapAreas_East:
 
 ;===================================================================================================
 
+; The source line is |02EFB2| JSR CheckForNewlyLoadedMapAreas_East_NewStripe.
 #CheckForNewlyLoadedMapAreas_East_NewStripe:
 |02F101| LDY.b $0E
 
@@ -19964,6 +20366,9 @@ CheckForNewlyLoadedMapAreas_East:
 
 ;===================================================================================================
 
+; The source line is |02ED30| JSR BufferAndBuildMap16Stripes_Horizontal.
+; The source line is |02F0D3| JSR BufferAndBuildMap16Stripes_Horizontal.
+; The source line is |02F10D| JSR BufferAndBuildMap16Stripes_Horizontal.
 BufferAndBuildMap16Stripes_Horizontal:
 |02F11D| LDA.w $0416
 |02F120| AND.w #$0002
@@ -20060,6 +20465,7 @@ BufferAndBuildMap16Stripes_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |02F18E| JSR CreateMap16Stripes_Horizontal.
 CreateMap16Stripes_Horizontal:
 |02F199| STA.b $02
 
@@ -20125,6 +20531,9 @@ CreateMap16Stripes_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |02ECF7| JSR BufferAndBuildMap16Stripes_Vertical.
+; The source line is |02F061| JSR BufferAndBuildMap16Stripes_Vertical.
+; The source line is |02F095| JSR BufferAndBuildMap16Stripes_Vertical.
 BufferAndBuildMap16Stripes_Vertical:
 |02F1E6| LDA.w $0416
 |02F1E9| AND.w #$0004
@@ -20237,6 +20646,7 @@ BufferAndBuildMap16Stripes_Vertical:
 
 ;===================================================================================================
 
+; The source line is |02F25E| JSR CreateMap16Stripes_Vertical.
 CreateMap16Stripes_Vertical:
 |02F26E| STA.b $02
 
@@ -20291,6 +20701,8 @@ CreateMap16Stripes_Vertical:
 
 ;===================================================================================================
 
+; The source line is |02EC2B| JSR Overworld_DecompressAndDrawAllQuadrants.
+; The source line is |02ED4E| JSR Overworld_DecompressAndDrawAllQuadrants.
 Overworld_DecompressAndDrawAllQuadrants:
 |02F2AE| LDA.b $8A
 |02F2B0| ASL A
@@ -20350,6 +20762,9 @@ Overworld_DecompressAndDrawAllQuadrants:
 
 ;===================================================================================================
 
+; The source line is |02F2BE| JSR Overworld_DecompressAndDrawOneQuadrant.
+; The source line is |02F2D1| JSR Overworld_DecompressAndDrawOneQuadrant.
+; The source line is |02F2E3| JSR Overworld_DecompressAndDrawOneQuadrant.
 Overworld_DecompressAndDrawOneQuadrant:
 |02F2F9| STA.b $00
 
@@ -20486,6 +20901,8 @@ Overworld_DecompressAndDrawOneQuadrant:
 
 ;===================================================================================================
 
+; The source line is |02F328| JSR BlockMoveMap32Chunks_High.
+; The source line is |02F56E| JSR BlockMoveMap32Chunks_High.
 BlockMoveMap32Chunks_High:
 |02F39C| SEP #$20
 
@@ -20552,6 +20969,8 @@ BlockMoveMap32Chunks_High:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02F34A| JSR BlockMoveMap32Chunks_Low.
+; The source line is |02F590| JSR BlockMoveMap32Chunks_Low.
 #BlockMoveMap32Chunks_Low:
 |02F3DD| SEP #$20
 
@@ -20577,6 +20996,8 @@ BlockMoveMap32Chunks_High:
 
 ;===================================================================================================
 
+; The source line is |02F380| JSR ParseMap32Definition.
+; The source line is |02F5C7| JSR ParseMap32Definition.
 ParseMap32Definition:
 |02F3F5| PHA
 
@@ -20791,6 +21212,7 @@ ParseMap32Definition:
 
 ;===================================================================================================
 
+; The source line is |02FA73| JSR LoadSubOverlayMap32.
 LoadSubOverlayMap32:
 |02F52F| LDA.b $8A
 |02F531| ASL A
@@ -20946,6 +21368,7 @@ UNREACHABLE_02F5E3:
 
 ;===================================================================================================
 
+; The source line is |02F127| SBC.l Map16ReadOffset_Horizontal,X.
 Map16ReadOffset_Horizontal:
 |02F5E7| dw $03D0
 
@@ -20963,6 +21386,17 @@ Map16BufferOffsetHigh:
 
 ;===================================================================================================
 
+; The source line is |02AB3B| LDA.l OverworldScreenSize,X.
+; The source line is |02AB6B| LDA.l OverworldScreenSize,X.
+; The source line is |02B23D| LDA.l OverworldScreenSize,X.
+; The source line is |02B299| LDA.l OverworldScreenSize,X.
+; The source line is |02EA96| LDA.l OverworldScreenSize,X.
+; The source line is |02EACA| LDA.l OverworldScreenSize,X.
+; The source line is |02ED99| LDA.l OverworldScreenSize,X.
+; The source line is |02F04C| LDA.l OverworldScreenSize,X.
+; The source line is |02F080| LDA.l OverworldScreenSize,X.
+; The source line is |02F0BE| LDA.l OverworldScreenSize,X.
+; The source line is |02F0F8| LDA.l OverworldScreenSize,X.
 OverworldScreenSize:
 |02F5F1| db $00, $00, $01, $00, $00, $00, $00, $01
 |02F5F9| db $00, $00, $01, $00, $00, $00, $00, $01
@@ -20993,6 +21427,10 @@ OverworldScreenSize:
 
 ;===================================================================================================
 
+; The source line is |02F301| LDA.l OverworldLoad_Map32HPointers+0,X.
+; The source line is |02F307| LDA.l OverworldLoad_Map32HPointers+1,X.
+; The source line is |02F547| LDA.l OverworldLoad_Map32HPointers+0,X.
+; The source line is |02F54D| LDA.l OverworldLoad_Map32HPointers+1,X.
 OverworldLoad_Map32HPointers:
 |02F6B1| dl OverworldMap32_Screen00_High
 |02F6B4| dl OverworldMap32_Screen01_High
@@ -21200,6 +21638,10 @@ OverworldLoad_Map32HPointers:
 
 ;===================================================================================================
 
+; The source line is |02F32C| LDA.l OverworldLoad_Map32LPointers+0,X.
+; The source line is |02F332| LDA.l OverworldLoad_Map32LPointers+1,X.
+; The source line is |02F572| LDA.l OverworldLoad_Map32LPointers+0,X.
+; The source line is |02F578| LDA.l OverworldLoad_Map32LPointers+1,X.
 OverworldLoad_Map32LPointers:
 |02F891| dl OverworldMap32_Screen00_Low
 |02F894| dl OverworldMap32_Screen01_Low
@@ -21407,6 +21849,7 @@ OverworldLoad_Map32LPointers:
 
 ;===================================================================================================
 
+; The source line is |02AFAD| JSR LoadOverworldOverlay.
 LoadOverworldOverlay:
 |02FA71| REP #$30
 
@@ -21429,6 +21872,7 @@ LoadOverworldOverlay:
 
 ;===================================================================================================
 
+; The source line is |02FA7D| JSR BuildBGOverlayFromMap16.
 BuildBGOverlayFromMap16:
 |02FA8A| PHB
 
@@ -21447,6 +21891,8 @@ BuildBGOverlayFromMap16:
 
 ;===================================================================================================
 
+; The source line is |02B2C0| JSR BuildOverworldFromMap16.
+; The source line is |02EB01| JSR BuildOverworldFromMap16.
 #BuildOverworldFromMap16:
 |02FA9B| PHB
 
@@ -21517,6 +21963,8 @@ BuildBGOverlayFromMap16:
 
 ;===================================================================================================
 
+; The source line is |02FABD| JSR CopyMap16ToBuffer.
+; The source line is |02FAD0| JSR CopyMap16ToBuffer.
 CopyMap16ToBuffer:
 |02FAEB| LDA.b $84
 |02FAED| SEC
@@ -21611,6 +22059,7 @@ CopyMap16ToBuffer:
 
 ;===================================================================================================
 
+; The source line is |02FB4C| JSR CopyOneMap16Segment.
 CopyOneMap16Segment:
 |02FB5B| STA.b $02
 
@@ -21677,6 +22126,7 @@ CopyOneMap16Segment:
 
 ;===================================================================================================
 
+; The source line is |02B26D| JSR RecoverTilesFromMirrorBonk.
 RecoverTilesFromMirrorBonk:
 |02FBAB| REP #$30
 
@@ -21715,6 +22165,7 @@ RecoverTilesFromMirrorBonk:
 
 ;===================================================================================================
 
+; The source line is |0CCD57| JML DecompressEnemyDamageSubclasses.
 DecompressEnemyDamageSubclasses:
 |02FBD5| LDA.b #$7F4000
 |02FBD7| STA.b $00
@@ -21784,6 +22235,11 @@ DecompressEnemyDamageSubclasses:
 
 ;===================================================================================================
 
+; The source line is |02F323| JSR Decompress_bank02.
+; The source line is |02F345| JSR Decompress_bank02.
+; The source line is |02F569| JSR Decompress_bank02.
+; The source line is |02F58B| JSR Decompress_bank02.
+; The source line is |02FBED| JSR Decompress_bank02.
 Decompress_bank02:
 |02FC1F| REP #$10
 
@@ -22010,6 +22466,14 @@ UNREACHABLE_02FD00:
 
 ;===================================================================================================
 
+; The source line is |01F494| JSL AssertTranslucencySwap.
+; The source line is |02A116| JSL AssertTranslucencySwap.
+; The source line is |06AFE6| JSL AssertTranslucencySwap.
+; The source line is |06C65F| JSL AssertTranslucencySwap.
+; The source line is |06C6DE| JSL AssertTranslucencySwap.
+; The source line is |06C885| JSL AssertTranslucencySwap.
+; The source line is |06C971| JSL AssertTranslucencySwap.
+; The source line is |1ECCEC| JSL AssertTranslucencySwap.
 AssertTranslucencySwap:
 |02FD04| LDA.b #$01
 |02FD06| STA.w $0ABD
@@ -22074,6 +22538,16 @@ AssertTranslucencySwap:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |01C75C| JSL RevertTranslucencySwap.
+; The source line is |02980C| JSL RevertTranslucencySwap.
+; The source line is |029DA4| JSL RevertTranslucencySwap.
+; The source line is |029F4E| JSL RevertTranslucencySwap.
+; The source line is |02A0E5| JSL RevertTranslucencySwap.
+; The source line is |06B015| JSL RevertTranslucencySwap.
+; The source line is |06C68B| JSL RevertTranslucencySwap.
+; The source line is |06C71B| JSL RevertTranslucencySwap.
+; The source line is |06C8B1| JSL RevertTranslucencySwap.
+; The source line is |06C9B1| JSL RevertTranslucencySwap.
 #RevertTranslucencySwap:
 |02FD68| STZ.w $0ABD
 
@@ -22081,6 +22555,14 @@ AssertTranslucencySwap:
 
 ;===================================================================================================
 
+; The source line is |078389| JSL RefreshEquipmentPalettes_sword_and_mail.
+; The source line is |0783ED| JSL RefreshEquipmentPalettes_sword_and_mail.
+; The source line is |07997C| JSL RefreshEquipmentPalettes_sword_and_mail.
+; The source line is |08AAF5| JSL RefreshEquipmentPalettes_sword_and_mail.
+; The source line is |08AD05| JSL RefreshEquipmentPalettes_sword_and_mail.
+; The source line is |08D41C| JSL RefreshEquipmentPalettes_sword_and_mail.
+; The source line is |0ABA86| JSL RefreshEquipmentPalettes_sword_and_mail.
+; The source line is |0AE156| JSL RefreshEquipmentPalettes_sword_and_mail.
 RefreshEquipmentPalettes_sword_and_mail:
 |02FD6D| REP #$20
 
@@ -22093,6 +22575,8 @@ RefreshEquipmentPalettes_sword_and_mail:
 
 ;===================================================================================================
 
+; The source line is |079976| JSL RefreshEquipmentPalettes_zap.
+; The source line is |08AAE9| JSL RefreshEquipmentPalettes_zap.
 RefreshEquipmentPalettes_zap:
 |02FD7E| REP #$20
 
@@ -22104,6 +22588,11 @@ RefreshEquipmentPalettes_zap:
 
 ;===================================================================================================
 
+; The source line is |0281A3| JSL RefreshEquipmentPalettes_bunny.
+; The source line is |02842A| JSL RefreshEquipmentPalettes_bunny.
+; The source line is |029ABE| JSL RefreshEquipmentPalettes_bunny.
+; The source line is |078347| JSL RefreshEquipmentPalettes_bunny.
+; The source line is |08D416| JSL RefreshEquipmentPalettes_bunny.
 RefreshEquipmentPalettes_bunny:
 |02FD8A| REP #$20
 
@@ -22114,6 +22603,8 @@ RefreshEquipmentPalettes_bunny:
 
 ;===================================================================================================
 
+; The source line is |02FD7C| BRA RefreshEquipmentPalettes.
+; The source line is |02FD88| BRA RefreshEquipmentPalettes.
 RefreshEquipmentPalettes:
 |02FD95| STA.b $0E
 
@@ -22199,6 +22690,8 @@ RefreshEquipmentPalettes:
 
 ;===================================================================================================
 
+; The source line is |08AAED| JSL PaletteFilter_Oversaturation.
+; The source line is |1DE9CD| JSL PaletteFilter_Oversaturation.
 PaletteFilter_Oversaturation:
 |02FE04| REP #$20
 
@@ -22285,6 +22778,18 @@ PaletteFilter_Oversaturation:
 
 ;===================================================================================================
 
+; The source line is |02FE0C| JSR OversaturateColor.
+; The source line is |02FE17| JSR OversaturateColor.
+; The source line is |02FE22| JSR OversaturateColor.
+; The source line is |02FE2D| JSR OversaturateColor.
+; The source line is |02FE38| JSR OversaturateColor.
+; The source line is |02FE43| JSR OversaturateColor.
+; The source line is |02FE4E| JSR OversaturateColor.
+; The source line is |02FE59| JSR OversaturateColor.
+; The source line is |02FE64| JSR OversaturateColor.
+; The source line is |02FE6F| JSR OversaturateColor.
+; The source line is |02FE7A| JSR OversaturateColor.
+; The source line is |02FE85| JSR OversaturateColor.
 OversaturateColor:
 |02FEAB| STA.b $00
 
@@ -22331,6 +22836,8 @@ OversaturateColor:
 
 ;===================================================================================================
 
+; The source line is |08AAF9| JSL RestorePalettesAfterFlash.
+; The source line is |1DE9D3| JSL RestorePalettesAfterFlash.
 RestorePalettesAfterFlash:
 |02FEE7| REP #$20
 
@@ -22387,6 +22894,7 @@ RestorePalettesAfterFlash:
 
 ;===================================================================================================
 
+; The source line is |02FFC4| JMP.w RestoreFixedColor.
 RestoreFixedColor:
 |02FF5B| LDA.b $1B
 |02FF5D| BNE .exit
@@ -22446,6 +22954,9 @@ RestoreFixedColor:
 
 ;===================================================================================================
 
+; The source line is |05FBC7| JSL RestoreBackgroundPalettes.
+; The source line is |08AD09| JSL RestoreBackgroundPalettes.
+; The source line is |1DE9C4| JSL RestoreBackgroundPalettes.
 RestoreBackgroundPalettes:
 |02FFA8| REP #$20
 
