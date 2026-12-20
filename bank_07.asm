@@ -20973,7 +20973,7 @@ DominantDiagonalDirection:
 
 ;===================================================================================================
 ; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny and stored in $00 as the animation timer.
-; Index is $2F>>1, plus 4 when $5E is $06 or when on ice, or $0C for straight stair doors and grabbing.
+; Index is $2F>>1, plus 4 when $5E is $06 or when ICEFLOOR is nonzero and JOY1AALL low nibble is nonzero, or $0C for straight stair doors and grabbing. If ICEFLOOR is nonzero and JOY1AALL low nibble is zero, the add is skipped.
 ; TODO: whether the unlabeled $02 entries are reachable
 ;===================================================================================================
 WalkAnimationTimer_other:
