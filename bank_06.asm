@@ -15025,6 +15025,7 @@ Sprite_71_Leever:
 
 ;===================================================================================================
 
+; The pointer table entry is |06CBD8| dw rtn(Leever_Underground).
 Leever_Underground:
 |06CBE0| LDA.w $0DF0,X
 |06CBE3| STA.w $0BA0,X
@@ -15076,6 +15077,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06CBDA| dw rtn(Leever_Emerge).
 Leever_Emerge:
 |06CC1B| LDA.w $0DF0,X
 |06CC1E| STA.w $0BA0,X
@@ -15117,6 +15119,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06CBDC| dw rtn(Leever_Attack).
 Leever_Attack:
 |06CC44| JSR CheckDamageToAndFromLink_bank06
 
@@ -15177,6 +15180,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06CBDE| dw rtn(Leever_Dig).
 Leever_Dig:
 |06CC92| LDA.w $0DF0,X
 |06CC95| STA.w $0BA0,X
