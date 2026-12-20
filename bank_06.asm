@@ -97,6 +97,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05EB7C| JSL PurchaseFloppingFish.
 PurchaseFloppingFish:
 |068054| PHB
 |068055| PHK
@@ -248,6 +249,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079206| JSL LetsGetReadyToRumble.
+; The source line is |08B6BD| JSL LetsGetReadyToRumble.
 LetsGetReadyToRumble:
 |0680FA| PHB
 |0680FB| PHK
@@ -288,6 +291,10 @@ LetsGetReadyToRumble:
 
 ;===================================================================================================
 
+; The source line is |01DB37| JSL SpawnImmediatelySmashedTerrain.
+; The source line is |07C1C8| JSL SpawnImmediatelySmashedTerrain.
+; The source line is |1BBF10| JSL SpawnImmediatelySmashedTerrain.
+; The source line is |1BC1C8| JSL SpawnImmediatelySmashedTerrain.
 SpawnImmediatelySmashedTerrain:
 |06812D| LDY.w $0314
 |068130| PHY
@@ -317,6 +324,9 @@ SpawnImmediatelySmashedTerrain:
 
 ;===================================================================================================
 
+; The source line is |068138| JSL SpawnThrowableTerrain.silently.
+; The source line is |07B151| JSL SpawnThrowableTerrain.
+; The source line is |07B245| JSL SpawnThrowableTerrain.
 SpawnThrowableTerrain:
 |06814B| PHA
 
@@ -587,6 +597,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06826E| BNE SpawnSecretFail.
+; The source line is |068273| BEQ SpawnSecretFail.
+; The source line is |068288| BEQ SpawnSecretFail.
+; The source line is |06828E| BMI SpawnSecretFail.
 SpawnSecretFail:
 |068262| CLC
 
@@ -594,6 +608,8 @@ SpawnSecretFail:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0681EF| JSR SpawnSecret.
+; The source line is |06E247| JSR SpawnSecret.
 SpawnSecret:
 |068264| LDA.b $1B ; indoors means pots, so it's always successful
 |068266| BNE .indoors
@@ -747,6 +763,18 @@ SpawnSecret:
 
 ;===================================================================================================
 
+; The source line is |00F82A| JSL HandleAllSprites.
+; The source line is |028740| JSL HandleAllSprites.
+; The source line is |029236| JSL HandleAllSprites.
+; The source line is |02987D| JSL HandleAllSprites.
+; The source line is |0299D2| JSL HandleAllSprites.
+; The source line is |029B4C| JSL HandleAllSprites.
+; The source line is |029C08| JSL HandleAllSprites.
+; The source line is |029D88| JSL HandleAllSprites.
+; The source line is |029E06| JSL HandleAllSprites.
+; The source line is |02A3A8| JSL HandleAllSprites.
+; The source line is |09F7A3| JSL HandleAllSprites.
+; The source line is |0AB9AA| JSL HandleAllSprites.
 HandleAllSprites:
 |068328| LDA.b $1B
 |06832A| BNE .indoors
@@ -882,6 +910,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06835E| JSR ResetOAMRegionBases.
 ResetOAMRegionBases:
 |0683D3| LDY.b #$00
 
@@ -902,6 +931,18 @@ ResetOAMRegionBases:
 
 ;===================================================================================================
 
+; The source line is |03EA16| JSL CheckIfHitboxesOverlap_long.
+; The source line is |059711| JSL CheckIfHitboxesOverlap_long.
+; The source line is |05BE74| JSL CheckIfHitboxesOverlap_long.
+; The source line is |0882DB| JSL CheckIfHitboxesOverlap_long.
+; The source line is |088DBA| JSL CheckIfHitboxesOverlap_long.
+; The source line is |08989B| JSL CheckIfHitboxesOverlap_long.
+; The source line is |08BB9F| JSL CheckIfHitboxesOverlap_long.
+; The source line is |08E25B| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1E83AF| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1E8710| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1EB3C1| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1EDAB4| JSL CheckIfHitboxesOverlap_long.
 CheckIfHitboxesOverlap_long:
 |0683E6| JSR CheckIfHitboxesOverlap
 
@@ -909,6 +950,16 @@ CheckIfHitboxesOverlap_long:
 
 ;===================================================================================================
 
+; The source line is |03EA12| JSL SetupSpriteHitbox_long.
+; The source line is |0596DA| JSL SetupSpriteHitbox_long.
+; The source line is |05BE6F| JSL SetupSpriteHitbox_long.
+; The source line is |0882D6| JSL SetupSpriteHitbox_long.
+; The source line is |088DB4| JSL SetupSpriteHitbox_long.
+; The source line is |08BB99| JSL SetupSpriteHitbox_long.
+; The source line is |08E255| JSL SetupSpriteHitbox_long.
+; The source line is |1E83A7| JSL SetupSpriteHitbox_long.
+; The source line is |1E86E5| JSL SetupSpriteHitbox_long.
+; The source line is |1EDAAF| JSL SetupSpriteHitbox_long.
 SetupSpriteHitbox_long:
 |0683EA| PHB
 |0683EB| PHK
@@ -1089,6 +1140,11 @@ Get16BitSpriteCoords_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0683F2| JSR Get16BitSpriteCoords.
+; The source line is |0684BD| JSR Get16BitSpriteCoords.
+; The source line is |06BCE3| JSR Get16BitSpriteCoords.
+; The source line is |06C127| JSR Get16BitSpriteCoords.
+; The source line is |06DF30| JSR Get16BitSpriteCoords.
 Get16BitSpriteCoords:
 |0684C1| LDA.w $0D10,X
 |0684C4| STA.w $0FD8
@@ -1120,6 +1176,8 @@ HandleSingleSprite_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0683A4| JSR HandleSingleSprite.
+; The source line is |0684DD| JSR HandleSingleSprite.
 HandleSingleSprite:
 |0684E2| LDA.w $0DD0,X
 |0684E5| BEQ SpriteModule_Inactive
@@ -1364,6 +1422,7 @@ SpriteModule_Drown:
 
 ;===================================================================================================
 
+; The source line is |06E069| JSR DisableShadowFlag.
 DisableShadowFlag:
 |068612| LDA.w $0E60,X
 |068615| AND.b #$EF
@@ -1371,11 +1430,14 @@ DisableShadowFlag:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0685EE| BNE EXIT_06861A.
+; The source line is |068608| BPL EXIT_06861A.
 #EXIT_06861A:
 |06861A| RTS
 
 ;===================================================================================================
 
+; The source line is |06859F| BEQ DrawDrowningSprite.
 DrawDrowningSprite:
 |06861B| JSR CheckIfActivePermissive_bank06
 
@@ -2074,6 +2136,8 @@ SpritePrep_Poe:
 
 ;===================================================================================================
 
+; The source line is |06898F| BRA SpritePrep_SetAuxToFE.
+; The source line is |0689D7| BRA SpritePrep_SetAuxToFE.
 SpritePrep_SetAuxToFE:
 |068996| LDA.b #$FE
 |068998| STA.w $0E30,X
@@ -2245,6 +2309,11 @@ SpritePrep_PurpleChest:
 
 ;===================================================================================================
 
+; The source line is |068A59| BEQ NoFriendForYou.
+; The source line is |068A61| BNE NoFriendForYou.
+; The source line is |068A69| BEQ NoFriendForYou.
+; The source line is |068A84| BNE NoFriendForYou.
+; The source line is |068A8C| BNE NoFriendForYou.
 NoFriendForYou:
 |068A6F| STZ.w $0DD0,X
 
@@ -2379,6 +2448,7 @@ SpritePrep_Popo:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686F9| dw SpritePrep_PopoFast.
 #SpritePrep_PopoFast:
 |068B06| LDA.b #$0F
 
@@ -2739,6 +2809,8 @@ SpritePrep_KakChestGame:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068C65| BRA SpritePrep_Shopkeeper_SetType.
+; The source line is |068C6C| BRA SpritePrep_Shopkeeper_SetType.
 SpritePrep_Shopkeeper_SetType:
 |068C70| STA.w $0E80,X
 
@@ -2773,6 +2845,8 @@ SpritePrep_NiceThief_WithGift:
 
 ;===================================================================================================
 
+; The source line is |068C9A| BRA SpritePrep_NiceThief_SetType.
+; The source line is |068C9E| BRA SpritePrep_NiceThief_SetType.
 SpritePrep_NiceThief_SetType:
 |068C94| STA.w $0E80,X
 
@@ -2953,6 +3027,8 @@ SpritePrep_BonkBook:
 
 ;===================================================================================================
 
+; The source line is |068D06| BNE SpritePrep_BonkKey.
+; The source line is |068D0C| BNE SpritePrep_BonkKey.
 SpritePrep_BonkKey:
 |068D21| LDA.w $0B9B
 |068D24| STA.w $0CBA,X
@@ -2981,6 +3057,7 @@ SpritePrep_BonkKey:
 
 ;===================================================================================================
 
+; The source line is |068CFB| BEQ SpritePrep_LumberjackTree.
 SpritePrep_LumberjackTree:
 |068D47| LDA.b #$02
 |068D49| STA.w $0DC0,X
@@ -3269,6 +3346,7 @@ SpritePrep_Roller_HorizontalRightFirst:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06871B| dw SpritePrep_Roller_HorizontalLeftFirst.
 #SpritePrep_Roller_HorizontalLeftFirst:
 |068E4D| LDY.b #$01
 
@@ -3287,6 +3365,7 @@ SpritePrep_Roller_VerticalDownFirst:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068717| dw SpritePrep_Roller_VerticalUpFirst.
 #SpritePrep_Roller_VerticalUpFirst:
 |068E5A| LDY.b #$03
 
@@ -3658,6 +3737,7 @@ SpritePrep_WalkingZora:
 
 ;===================================================================================================
 
+; The source line is |068FF2| BNE SpritePrep_StandardGuard_Indoors.
 SpritePrep_StandardGuard_Indoors:
 |068FD6| ASL.w $0BE0,X
 |068FD9| LSR.w $0BE0,X
@@ -3865,6 +3945,8 @@ SpritePrep_FluteKid:
 
 ;===================================================================================================
 
+; The source line is |0690C3| BCC SpritePrep_MoveRight7px.
+; The source line is |0690E4| BEQ SpritePrep_MoveRight7px.
 SpritePrep_MoveRight7px:
 |0690C9| LDA.w $0D10,X
 |0690CC| CLC
@@ -3950,6 +4032,16 @@ SpritePrep_Bumper:
 
 ;===================================================================================================
 
+; The source line is |06892C| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068950| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068DD2| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068DE7| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068F51| JMP.w SpritePrep_MoveDown8pxRight8px.
+; The source line is |068F5D| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068FA4| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |0690FF| BRA SpritePrep_MoveDown8pxRight8px.
+; The source line is |06910C| BRA SpritePrep_MoveDown8pxRight8px.
+; The source line is |0691A9| JSR SpritePrep_MoveDown8pxRight8px.
 SpritePrep_MoveDown8pxRight8px:
 |069111| PHX
 
@@ -4155,6 +4247,7 @@ SpritePrep_HelmasaurKing:
 
 ;===================================================================================================
 
+; The source line is |0691C8| JSR RemoveCachedSprites.
 RemoveCachedSprites:
 |0691D3| LDY.b #$0F
 |0691D5| LDA.b #$00
@@ -4301,6 +4394,7 @@ SpritePrep_BigKey:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F9DE| JSR LoadBigKeyGraphics.
 LoadBigKeyGraphics:
 |06925D| PHX
 |06925E| PHY
@@ -4322,6 +4416,8 @@ SpritePrep_SmallKey:
 
 ;===================================================================================================
 
+; The source line is |069267| BRA SetKeyIndex.
+; The source line is |06F9E7| JSR SetKeyIndex.
 SetKeyIndex:
 |06926E| LDA.w $0B9B
 |069271| STA.w $0CBA,X
@@ -4720,6 +4816,7 @@ Sprite_27_Deadrock:
 
 ;===================================================================================================
 
+; The source line is |069553| LDA.w DeadRockSpeed_X,Y.
 DeadRockSpeed_X:
 ; bleeds into next
 |069507| db  32, -32
@@ -4772,6 +4869,8 @@ Deadrock_Halted:
 
 ;===================================================================================================
 
+; The source line is |069547| BRA DeadRock_SetSpeed.
+; The source line is |06957E| BRA DeadRock_SetSpeed.
 DeadRock_SetSpeed:
 |06954F| STA.w $0DE0,X
 
@@ -4785,6 +4884,7 @@ DeadRock_SetSpeed:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069510| BNE EXIT_06955F.
 #EXIT_06955F:
 |06955F| RTS
 
@@ -4928,6 +5028,8 @@ Sprite_20_Sluggula:
 
 ;===================================================================================================
 
+; The source line is |06963B| LDA.w SluggulaMoblinSpeed_X,Y.
+; The source line is |06992A| LDA.w SluggulaMoblinSpeed_X,Y.
 SluggulaMoblinSpeed_X:
 ; bleeds into next
 |06961C| db  16, -16
@@ -4955,6 +5057,7 @@ Sluggula_Normal:
 
 ;===================================================================================================
 
+; The source line is |069676| JMP.w Sluggula_SetSpeed.
 #Sluggula_SetSpeed:
 |06963A| TAY
 
@@ -5005,11 +5108,15 @@ Sluggula_BreakFromBombing:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06964A| BNE EXIT_069679.
+; The source line is |069651| BCS EXIT_069679.
+; The source line is |06966C| BEQ EXIT_069679.
 #EXIT_069679:
 |069679| RTS
 
 ;===================================================================================================
 
+; The source line is |069653| JMP.w Sluggula_DropBomb.
 Sluggula_DropBomb:
 |06967A| LDA.b #$4A ; SPRITE 4A
 |06967C| LDY.b #$0B
@@ -5098,6 +5205,7 @@ Sprite_19_Poe:
 
 ;===================================================================================================
 
+; The source line is |0696D5| BEQ Poe_Main.
 Poe_Main:
 |0696E5| JSR CheckDamageToAndFromLink_bank06
 
@@ -5136,18 +5244,22 @@ Poe_Main:
 
 ;===================================================================================================
 
+; The source line is |0696FD| ADC.w Poe_SpeedXZ,Y.
+; The source line is |06975F| ADC.w Poe_SpeedXZ,Y.
 Poe_SpeedXZ:
 |06971C| db   1,  -1
 |06971E| db   2,  -2
 
 ;===================================================================================================
 
+; The source line is |069765| CMP.w Poe_MaxSpeedX,Y.
 Poe_MaxSpeedX:
 |069720| db  16, -16
 |069722| db  28, -28
 
 ;===================================================================================================
 
+; The source line is |069703| CMP.w Poe_MaxZ,Y.
 Poe_MaxZ:
 |069724| db   8,  -8
 
@@ -5181,6 +5293,7 @@ Poe_Pondering:
 
 ;===================================================================================================
 
+; The source line is |06977E| LDA.w Poe_SpeedY,Y.
 Poe_SpeedY:
 |069746| db   8,  -8
 
@@ -5239,6 +5352,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0696B2| JSR SpriteDraw_Poe.
 SpriteDraw_Poe:
 |06978D| JSR GetScreenCoordinates
 
@@ -5492,6 +5606,7 @@ MiniMoldorm_TargetLink:
 
 ;===================================================================================================
 
+; The source line is |069948| ADC.w Moblin_Directions,Y.
 Moblin_Directions:
 |0698E7| db $06, $04, $00, $02
 
@@ -5726,6 +5841,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0699CC| JSR Moblin_MaterializeSpear.
 Moblin_MaterializeSpear:
 |0699F2| LDA.b #$1B ; SPRITE 1B
 |0699F4| JSL SpawnSpriteDynamically
@@ -5864,6 +5980,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0698EB| JSR SpriteDraw_Moblin.
 SpriteDraw_Moblin:
 |069BCB| LDA.b #$00
 |069BCD| XBA
@@ -5986,12 +6103,14 @@ Sprite_0E_Snapdragon:
 
 ;===================================================================================================
 
+; The source line is |069CD2| LDA.w SnapdragonSpeedX,Y.
 SnapdragonSpeedX:
 |069C52| db   8,  -8,   8,  -8
 |069C56| db  16, -16,  16, -16
 
 ;===================================================================================================
 
+; The source line is |069CD8| LDA.w SnapdragonSpeedY,Y.
 SnapdragonSpeedY:
 |069C5A| db   8,   8,  -8,  -8
 |069C5E| db  16,  16, -16, -16
@@ -6190,6 +6309,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069C38| JSR SpriteDraw_Snapdragon.
 SpriteDraw_Snapdragon:
 |069E09| LDA.b #$00
 |069E0B| XBA
@@ -6316,6 +6436,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069E26| JSR SpriteDraw_Ropa.
 SpriteDraw_Ropa:
 |069EEC| LDA.b #$00
 |069EEE| XBA
@@ -6382,6 +6503,8 @@ pool Hinox_ThrowBomb
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A81A| LDA.w CuccoSwarmSpeed,X.
+; The source line is |06A83E| LDA.w CuccoSwarmSpeed,X.
 #CuccoSwarmSpeed:
 .offset_x_high
 |069F43| db   0,  -1,  -1,   0
@@ -6482,6 +6605,7 @@ Hinox_ThrowBomb:
 
 ;===================================================================================================
 
+; The source line is |06A01F| LDA.w HinoxSpeedX,Y.
 HinoxSpeedX:
 ; bleeds into next
 |069FBD| db   8,  -8
@@ -6520,6 +6644,7 @@ Hinox_Halted:
 
 ;===================================================================================================
 
+; The source line is |069F17| JSR Hinox_FaceLink.
 Hinox_FaceLink:
 |069FE8| JSR GetDirectionTowardsLink
 
@@ -6543,6 +6668,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069FE3| BNE Hinox_PickRandomDirection.
 Hinox_PickRandomDirection:
 |069FFE| JSL GetRandomNumber
 |06A002| LSR A
@@ -6555,6 +6681,7 @@ Hinox_PickRandomDirection:
 
 ;===================================================================================================
 
+; The source line is |069FEC| JSR Hinox_SetDirection.
 Hinox_SetDirection:
 |06A00B| STA.w $0DE0,X
 
@@ -6575,6 +6702,7 @@ Hinox_SetDirection:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069FC6| BNE EXIT_06A02B.
 #EXIT_06A02B:
 |06A02B| RTS
 
@@ -6746,6 +6874,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069F0C| JSR SpriteDraw_Hinox.
 SpriteDraw_Hinox:
 |06A200| LDA.w $0DC0,X
 |06A203| PHA
@@ -6770,11 +6899,16 @@ SpriteDraw_Hinox:
 
 ;===================================================================================================
 
+; The source line is |06A2CE| ADC.w PositiveAndNegativeOne,Y.
+; The source line is |06AE83| ADC.w PositiveAndNegativeOne,Y.
+; The source line is |06CF4E| ADC.w PositiveAndNegativeOne,Y.
 PositiveAndNegativeOne:
 |06A21A| db  1, -1
 
 ;===================================================================================================
 
+; The source line is |06A2E5| LDA.w BariSpeed.x,Y.
+; The source line is |06A2EB| LDA.w BariSpeed.y,Y.
 BariSpeed:
 
 .x
@@ -6791,6 +6925,8 @@ BariSpeed:
 
 ;===================================================================================================
 
+; The source line is |06A37F| ADC.w BariSplit.offset_x,X.
+; The source line is |06A38C| LDA.w BariSplit.speed_x,X.
 BariSplit:
 .offset_x
 |06A23C| db   0,   8
@@ -6800,11 +6936,14 @@ BariSplit:
 
 ;===================================================================================================
 
+; The source line is |06A2A5| LDA.w BariWiggle,Y.
 BariWiggle:
 |06A240| db   8,  -8
 
 ;===================================================================================================
 
+; The source line is |06A311| ADC.w BariAnimStep,Y.
+; The source line is |06A32C| ADC.w BariAnimStep,Y.
 BariAnimStep:
 |06A242| db $00, $03
 
@@ -6854,6 +6993,7 @@ Bari_UnderRock:
 
 ;===================================================================================================
 
+; The source line is |06A249| BPL RedBiri.
 RedBiri:
 |06A276| JSR SpriteDraw_SingleSmall
 
@@ -6861,6 +7001,7 @@ RedBiri:
 
 ;===================================================================================================
 
+; The source line is |06A247| BEQ Bari_Main.
 Bari_Main:
 |06A27B| LDA.w $0DC0,X
 |06A27E| CMP.b #$02
@@ -6875,6 +7016,8 @@ Bari_Main:
 
 ;===================================================================================================
 
+; The source line is |06A279| BRA BariAndBiri_Main.
+; The source line is |06A285| BRA BariAndBiri_Main.
 BariAndBiri_Main:
 |06A28A| JSR CheckIfActive_bank06
 |06A28D| JSR HandleSpriteRecoil_bank06
@@ -6910,6 +7053,7 @@ BariAndBiri_Main:
 
 ;===================================================================================================
 
+; The source line is |06A29A| BNE Bari_NotSplitting.
 Bari_NotSplitting:
 |06A2BA| JSR CheckDamageToAndFromLink_bank06
 
@@ -6953,6 +7097,7 @@ Bari_NotSplitting:
 
 ;===================================================================================================
 
+; The source line is |06A293| BNE Biri_Recoiling.
 Biri_Recoiling:
 |06A2FB| LDA.w $0E70,X
 |06A2FE| BNE .no_tile_collision
@@ -6964,6 +7109,7 @@ Biri_Recoiling:
 
 ;===================================================================================================
 
+; The source line is |06A2F9| BNE Bari_Animate.
 Bari_Animate:
 |06A306| LDY.w $0DB0,X
 
@@ -7016,6 +7162,10 @@ Bari_Animate:
 
 ;===================================================================================================
 
+; The source line is |068B25| JMP.w Bari_SetElectrifyDelay.
+; The source line is |06A26B| JMP.w Bari_SetElectrifyDelay.
+; The source line is |06A324| BRA Bari_SetElectrifyDelay.
+; The source line is |06A33E| BNE Bari_SetElectrifyDelay.
 Bari_SetElectrifyDelay:
 |06A349| JSL GetRandomNumber
 |06A34D| AND.b #$3F ; Between 128 and 192 frames
@@ -7024,11 +7174,13 @@ Bari_SetElectrifyDelay:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A336| BNE EXIT_06A354.
 #EXIT_06A354:
 |06A354| RTS
 
 ;===================================================================================================
 
+; The source line is |06A2B3| JSR RedBari_Split.
 RedBari_Split:
 |06A355| LDA.b #$01
 |06A357| STA.w $0FB5
@@ -7101,6 +7253,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A287| JSR SpriteDraw_Bari.
 SpriteDraw_Bari:
 |06A3E3| LDA.b #$00
 |06A3E5| XBA
@@ -7227,6 +7380,7 @@ Sprite_26_HardhatBeetle:
 
 ;===================================================================================================
 
+; The source line is |06A465| BRA MiniHelmaAndBeetleMain.
 MiniHelmaAndBeetleMain:
 |06A474| JSR CheckIfActive_bank06
 
@@ -7320,6 +7474,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A471| JSR SpriteDraw_HardhatBeetle.
 SpriteDraw_HardhatBeetle:
 |06A4F9| LDA.w $0DC0,X
 |06A4FC| ASL A ; x16
@@ -7499,6 +7654,7 @@ Cucco_Swarming:
 
 ;===================================================================================================
 
+; The source line is |06A625| BEQ Cucco_Main.
 Cucco_Main:
 |06A647| LDA.b #$FF
 |06A649| STA.w $0E50,X
@@ -7546,6 +7702,7 @@ Cucco_Main:
 
 ;===================================================================================================
 
+; The source line is |06A676| BEQ Cucco_Calm.
 Cucco_Calm:
 |06A686| LDA.w $0DF0,X
 |06A689| BNE .delay
@@ -7578,6 +7735,8 @@ Cucco_Calm:
 
 ;===================================================================================================
 
+; The source line is |06A702| BRA Cucco_CheckIfLifted.
+; The source line is |06A704| JSR Cucco_CheckIfLifted.
 Cucco_CheckIfLifted:
 |06A6B4| JSR Sprite_CheckIfLifted
 
@@ -7585,6 +7744,7 @@ Cucco_CheckIfLifted:
 
 ;===================================================================================================
 
+; The source line is |06A67A| BEQ Cucco_Bouncing.
 Cucco_Bouncing:
 |06A6B8| TXA
 |06A6B9| EOR.b $1A
@@ -7623,11 +7783,16 @@ Cucco_Bouncing:
 
 ;===================================================================================================
 
+; The source line is |06A644| JMP.w Cucco_AnimateFast.
+; The source line is |06A6D2| BPL Cucco_AnimateFast.
+; The source line is |06A72C| JSR Cucco_AnimateFast.
+; The source line is |06A7BD| JMP.w Cucco_AnimateFast.
 Cucco_AnimateFast:
 |06A6EA| INC.w $0E80,X
 
 ;===================================================================================================
 
+; The source line is |06A610| JSR Cucco_AnimateSlow.
 Cucco_AnimateSlow:
 |06A6ED| INC.w $0E80,X
 |06A6F0| INC.w $0E80,X
@@ -7644,6 +7809,7 @@ Cucco_AnimateSlow:
 
 ;===================================================================================================
 
+; The source line is |06A680| JMP.w Cucco_Flee.
 Cucco_Flee:
 |06A704| JSR Cucco_CheckIfLifted
 |06A707| JSR Cucco_DoMovement_XY
@@ -7657,6 +7823,7 @@ Cucco_Flee:
 
 ;===================================================================================================
 
+; The source line is |06A7BA| JMP.w Cucco_UpdateFleeSpeed.
 #Cucco_UpdateFleeSpeed:
 |06A714| LDA.b #$10
 |06A716| JSR ProjectSpriteSpeedTowardsLink
@@ -7678,6 +7845,7 @@ Cucco_Flee:
 
 ;===================================================================================================
 
+; The source line is |06A613| JSR Cucco_DrawPANIC.
 Cucco_DrawPANIC:
 |06A72F| JSR GetScreenCoordinates
 |06A732| JSL DrawSpriteDistress
@@ -7686,6 +7854,10 @@ Cucco_DrawPANIC:
 
 ;===================================================================================================
 
+; The source line is |058528| JSL DrawSpriteDistress.
+; The source line is |06A732| JSL DrawSpriteDistress.
+; The source line is |06FC3C| JSL DrawSpriteDistress.custom.
+; The source line is |1EEC71| JSL DrawSpriteDistress.
 DrawSpriteDistress:
 |06A737| LDA.b $1A
 |06A739| STA.b $06
@@ -7777,6 +7949,7 @@ DrawSpriteDistress:
 
 ;===================================================================================================
 
+; The source line is |06A683| JMP.w Cucco_Carried.
 Cucco_Carried:
 |06A796| JSR Cucco_DoMovement_XYZ
 |06A799| BEQ .dont_stop
@@ -7807,11 +7980,14 @@ Cucco_Carried:
 
 ;===================================================================================================
 
+; The source line is |06A796| JSR Cucco_DoMovement_XYZ.
 Cucco_DoMovement_XYZ:
 |06A7C0| JSR MoveSpriteZ_bank06
 
 ;===================================================================================================
 
+; The source line is |06A6BE| JSR Cucco_DoMovement_XY.
+; The source line is |06A707| JSR Cucco_DoMovement_XY.
 Cucco_DoMovement_XY:
 |06A7C3| JSR MoveSpriteXY_bank06
 |06A7C6| JSL CheckSpriteTileCollision_long
@@ -7820,6 +7996,8 @@ Cucco_DoMovement_XY:
 
 ;===================================================================================================
 
+; The source line is |06A756| ADC.l CuccoDistress.offset_x,X.
+; The source line is |06A764| ADC.l CuccoDistress.offset_y,X.
 CuccoDistress:
 .offset_x
 |06A7CB| db  -3,  -1,   2,   0
@@ -7831,6 +8009,7 @@ CuccoDistress:
 
 ;===================================================================================================
 
+; The source line is |06A653| JSR SummonAvengerChicken.
 SummonAvengerChicken:
 |06A7DB| TXA
 |06A7DC| EOR.b $1A
@@ -7930,6 +8109,8 @@ BawkBawk:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A7E2| BNE EXIT_06A85A.
+; The source line is |06A7EC| BMI EXIT_06A85A.
 #EXIT_06A85A:
 |06A85A| RTS
 
@@ -7981,6 +8162,7 @@ Sprite_3E_Hoarder:
 
 ;===================================================================================================
 
+; The source line is |06A877| BEQ Hoarder_Covered.
 Hoarder_Covered:
 |06A87C| JSR SpriteDraw_Hoarder
 |06A87F| JSR CheckIfActive_bank06
@@ -8096,6 +8278,9 @@ Hoarder_Covered:
 
 ;===================================================================================================
 
+; The source line is |06A879| JMP.w Hoarder_Frantic.
+; The source line is |06A965| LDA.w Hoarder_Frantic.speed_x,Y.
+; The source line is |06A96B| LDA.w Hoarder_Frantic.speed_y,Y.
 Hoarder_Frantic:
 |06A925| JSR SpriteDraw_SingleLarge
 |06A928| JSR CheckIfActive_bank06
@@ -8267,6 +8452,8 @@ Hoarder_Frantic:
 
 ;===================================================================================================
 
+; The source line is |06A8DD| JSL Sprite_CheckIfLifted_permissive_long.
+; The source line is |1D8336| JSL Sprite_CheckIfLifted_permissive_long.
 Sprite_CheckIfLifted_permissive_long:
 |06AA14| PHB
 |06AA15| PHK
@@ -8308,6 +8495,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A87C| JSR SpriteDraw_Hoarder.
 SpriteDraw_Hoarder:
 |06AA50| JSR GetScreenCoordinates
 
@@ -8555,6 +8743,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06AB19| JSR SpriteDraw_GiganticThrownItem.
 SpriteDraw_GiganticThrownItem:
 |06AB7E| LDY.w $0DB0,X
 
@@ -8740,6 +8929,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F8AF| JSR ThrowableScenery_ScatterIntoDebris.
 ThrowableScenery_ScatterIntoDebris:
 |06AC49| LDA.w $0DB0,X
 |06AC4C| BMI ThrowableScenery_ScatterIntoSmallerDebris
@@ -8809,6 +8999,8 @@ ThrowableScenery_ScatterIntoDebris:
 
 ;===================================================================================================
 
+; The source line is |06AC4C| BMI ThrowableScenery_ScatterIntoSmallerDebris.
+; The source line is |06AC50| BCC ThrowableScenery_ScatterIntoSmallerDebris.
 ThrowableScenery_ScatterIntoSmallerDebris:
 |06ACA9| STZ.w $0DD0,X
 
@@ -8874,6 +9066,7 @@ ThrowableScenery_ScatterIntoSmallerDebris:
 
 ;===================================================================================================
 
+; The source line is |068128| JSR ApplyRumbleToSprites.
 ApplyRumbleToSprites:
 |06AD0B| LDY.b #$0F
 
@@ -8932,6 +9125,12 @@ ApplyRumbleToSprites:
 
 ;===================================================================================================
 
+; The source line is |069688| JSL TransmuteSpriteToBomb.
+; The source line is |069F6B| JSL TransmuteSpriteToBomb.
+; The source line is |06AD50| JSL TransmuteSpriteToBomb.
+; The source line is |09BECF| JSL TransmuteSpriteToBomb.
+; The source line is |1DE150| JSL TransmuteSpriteToBomb.
+; The source line is |1DFA56| JSL TransmuteSpriteToBomb.
 TransmuteSpriteToBomb:
 |06AD58| LDA.b #$4A ; SPRITE 4A
 |06AD5A| STA.w $0E20,Y
@@ -9035,6 +9234,9 @@ HintBird_TellStory:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06AE04| BRA Storyteller_TellStory.
+; The source line is |06AE2D| JMP.w Storyteller_TellStory.
+; The source line is |06AEA4| JMP.w Storyteller_TellStory.
 #Storyteller_TellStory:
 |06ADD5| JSL ShowMessageUnconditional
 
@@ -9212,6 +9414,10 @@ Watto_TellStory:
 
 ;===================================================================================================
 
+; The source line is |06ADCC| JSR Storyteller_HandlePayment.
+; The source line is |06ADFB| JSR Storyteller_HandlePayment.
+; The source line is |06AE24| JSR Storyteller_HandlePayment.
+; The source line is |06AE9B| JSR Storyteller_HandlePayment.
 Storyteller_HandlePayment:
 |06AEB3| REP #$20
 
@@ -9267,6 +9473,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06AD77| JSR SpriteDraw_Storyteller.
 SpriteDraw_Storyteller:
 |06AF22| LDA.w $0E80,X
 |06AF25| ASL A
@@ -9465,6 +9672,8 @@ FluteKid_HeDisappeared:
 
 ;===================================================================================================
 
+; The source line is |06B10B| LDA.w Stumpify.anim_step,Y.
+; The source line is |06B113| LDA.w Stumpify.timer,Y.
 Stumpify:
 
 .anim_step
@@ -9689,6 +9898,7 @@ Stumpy_AmTree:
 
 ;===================================================================================================
 
+; The source line is |06AFA3| JSR FluteKid_CheckIfInRange.
 FluteKid_CheckIfInRange:
 |06B136| LDA.w $0D10,X
 |06B139| STA.b $00
@@ -9789,6 +9999,7 @@ Quaver:
 
 ;===================================================================================================
 
+; The source line is |06AFC5| JSR SpawnQuaver.
 SpawnQuaver:
 |06B1AD| LDA.b #$2E ; SPRITE 2E
 |06B1AF| JSL SpawnSpriteDynamically
@@ -9827,6 +10038,7 @@ SpawnQuaver:
 
 ;===================================================================================================
 
+; The source line is |06B3AA| LDA.w Smithy_anim_step,Y.
 Smithy_anim_step:
 |06B1E6| db $00, $01, $02, $03
 |06B1EA| db $03, $02, $01, $00
@@ -10050,6 +10262,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B205| JSR SpriteDraw_SmithyHomecoming.
 SpriteDraw_SmithyHomecoming:
 |06B310| LDA.b #$01
 |06B312| STA.b $06
@@ -10089,6 +10302,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B27C| JSR SpriteDraw_Froggy.
 SpriteDraw_Froggy:
 |06B341| LDA.b #$01
 |06B343| STA.b $06
@@ -10279,6 +10493,8 @@ Smithy_Smithing:
 
 ;===================================================================================================
 
+; The source line is |06B3F6| JSR Smithy_ListenForHammer.
+; The source line is |06B519| JSR Smithy_ListenForHammer.
 Smithy_ListenForHammer:
 |06B445| LDA.w $0E00,X
 |06B448| BNE .no_hammer
@@ -10645,6 +10861,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B356| JSR SpriteDraw_Smithy.
 SpriteDraw_Smithy:
 |06B67B| LDA.b #$02
 |06B67D| STA.b $06
@@ -10729,6 +10946,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B3C3| JSR SpawnAnvilSpawk.
 SpawnAnvilSpawk:
 |06B6D5| LDA.b #$1A ; SPRITE 1A
 
@@ -10785,6 +11003,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B6AB| JSR SpriteDraw_AnvilSpawk.
 SpriteDraw_AnvilSpawk:
 |06B734| LDA.b #$08
 |06B736| JSL AllocateOAMInRegionB
@@ -10869,6 +11088,7 @@ Sprite_1B_Arrow:
 
 ;===================================================================================================
 
+; The source line is |06B76C| BEQ SpriteArrow_InFlight.
 SpriteArrow_InFlight:
 |06B796| JSR CheckDamageToLink_same_layer
 
@@ -10926,6 +11146,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B767| BNE SpriteArrow_KnockedAway.
 SpriteArrow_KnockedAway:
 |06B7CF| LDA.w $0D80,X
 |06B7D2| BNE .prepped
@@ -11045,6 +11266,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B75C| JSR SpriteDraw_Arrow.
 SpriteDraw_Arrow:
 |06B86F| JSR GetScreenCoordinates
 
@@ -11138,6 +11360,8 @@ SpriteDraw_Arrow:
 
 ;===================================================================================================
 
+; The source line is |069072| LDA.w CrystalSwitch_Palette,Y.
+; The source line is |06B8E7| LDA.w CrystalSwitch_Palette,Y.
 CrystalSwitch_Palette:
 |06B8D6| db $02, $04
 
@@ -11349,6 +11573,7 @@ SickKid_OutOfShaqMemes:
 
 ;===================================================================================================
 
+; The source line is |06BA57| LDA.w WaterSwitch_Timer,Y.
 WaterSwitch_Timer:
 |06B9EE| db  40,   6,   3,   3
 |06B9F2| db   3,   5,   1,   1
@@ -11356,6 +11581,7 @@ WaterSwitch_Timer:
 
 ;===================================================================================================
 
+; The source line is |06BA5D| LDA.w WaterSwitch_Position,Y.
 WaterSwitch_Position:
 |06B9F8| db $00, $01, $02, $03
 |06B9FC| db $04, $05, $05, $06
@@ -11511,6 +11737,8 @@ WaterSwitch_OAMData:
 
 ;===================================================================================================
 
+; The source line is |06BC65| LDA.w WaterSwitch_Hitbox+0,Y.
+; The source line is |06BC6A| LDA.w WaterSwitch_Hitbox+1,Y.
 WaterSwitch_Hitbox:
 |06BB0A| db $08, $06
 |06BB0C| db $10, $10
@@ -11523,6 +11751,8 @@ WaterSwitch_Hitbox:
 
 ;===================================================================================================
 
+; The source line is |06BB58| LDX.w WaterSwitch_OAMDataPointer,Y.
+; The source line is |06BB68| MVN ^WaterSwitch_OAMDataPointer, $00.
 WaterSwitch_OAMDataPointer:
 |06BB1A| dw WaterSwitch_OAMData.step_0
 |06BB1C| dw WaterSwitch_OAMData.step_1
@@ -11535,6 +11765,7 @@ WaterSwitch_OAMDataPointer:
 
 ;===================================================================================================
 
+; The source line is |06BA02| JSR WaterSwitch_Main.
 WaterSwitch_Main:
 |06BB2A| JSR AllocateOAMDeferToPlayer
 |06BB2D| JSR GetScreenCoordinates
@@ -12028,6 +12259,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06BCB4| JSR SpriteDraw_Locksmith.
 SpriteDraw_Locksmith:
 |06BDB4| LDA.b #$02
 |06BDB6| STA.b $06
@@ -12290,6 +12522,8 @@ SnotBubble:
 
 ;===================================================================================================
 
+; The source line is |06BE2A| JSR ExpelSnotBubble.
+; The source line is |06BEA1| JSR ExpelSnotBubble.
 ExpelSnotBubble:
 |06BEF5| LDA.b #$2B ; SPRITE 2B
 |06BEF7| JSL SpawnSpriteDynamically
@@ -12312,12 +12546,16 @@ ExpelSnotBubble:
 
 ;===================================================================================================
 
+; The source line is |06BF77| JSR ZeroOutOAMAllocation.
+; The source line is |06BFE4| JSR ZeroOutOAMAllocation.
+; The source line is |06C384| JSR ZeroOutOAMAllocation.
 ZeroOutOAMAllocation:
 |06BF17| LDA.b #$00
 |06BF19| STA.w $0E40,Y
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06BEFB| BMI EXIT_06BF1C.
 #EXIT_06BF1C:
 |06BF1C| RTS
 
@@ -12368,6 +12606,7 @@ Campfire:
 
 ;===================================================================================================
 
+; The source line is |068E1F| JSR SpawnCampfire.
 SpawnCampfire:
 |06BF53| LDA.b #$2B ; SPRITE 2B
 |06BF55| JSL SpawnSpriteDynamically
@@ -12447,6 +12686,7 @@ AirPollution:
 
 ;===================================================================================================
 
+; The source line is |06BF4A| JSR PolluteTheAirWithSmoke.
 PolluteTheAirWithSmoke:
 |06BFB7| LDA.b #$2B ; SPRITE 2B
 |06BFB9| JSL SpawnSpriteDynamically
@@ -12880,16 +13120,22 @@ Sprite_25_TalkingTree_bounce:
 
 ;===================================================================================================
 
+; The source line is |06C1AB| CMP.w StatueDirection,Y.
 StatueDirection:
 |06C0E2| db $04, $06, $00, $02
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C1C8| AND.w StatuePressMask,Y.
 StatuePressMask:
 |06C0E6| db $01, $02, $04, $08
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C146| LDA.w StatueSpeed.x,Y.
+; The source line is |06C14C| LDA.w StatueSpeed.y,Y.
+; The source line is |06C1D7| LDA.w StatueSpeed.x,Y.
+; The source line is |06C1DD| LDA.w StatueSpeed.y,Y.
 StatueSpeed:
 .x ; bleeds into next
 |06C0EA| db -16,  16
@@ -12963,6 +13209,7 @@ Sprite_1C_Statue:
 
 ;===================================================================================================
 
+; The source line is |06C1E3| JMP.w Statue_HandleGrab.
 Statue_HandleGrab:
 |06C152| LDA.w $0376
 |06C155| AND.b #$02
@@ -12989,6 +13236,7 @@ Statue_HandleGrab:
 
 ;===================================================================================================
 
+; The source line is |06C141| BNE Statue_AbortMovement.
 Statue_AbortMovement:
 |06C175| JSL AbortMovement
 
@@ -12996,6 +13244,7 @@ Statue_AbortMovement:
 
 ;===================================================================================================
 
+; The source line is |06C133| BCC Statue_NotInContact.
 Statue_NotInContact:
 |06C17A| LDA.w $0DF0,X
 |06C17D| BNE .delay_timer
@@ -13111,6 +13360,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C11A| JSR Statue_CheckForSwitch.
 Statue_CheckForSwitch:
 |06C20B| LDY.b #$03
 
@@ -13185,6 +13435,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C10E| JSR SpriteDraw_Statue.
 SpriteDraw_Statue:
 |06C26C| REP #$20
 
@@ -13202,6 +13453,7 @@ SpriteDraw_Statue:
 
 ;===================================================================================================
 
+; The source line is |06C114| JSR Statue_BlockSprites.
 Statue_BlockSprites:
 |06C27F| LDY.b #$0F
 
@@ -13325,6 +13577,8 @@ Sprite_1D_FluteQuest:
 
 ;===================================================================================================
 
+; The source line is |06C358| ADC.w FairyPond_offset_x,X.
+; The source line is |0ECE0A| LDA.l FairyPond_offset_x,X.
 FairyPond_offset_x:
 |06C311| db   0,   4,   8,  12
 |06C315| db  16,  20,  24,   0
@@ -13419,6 +13673,7 @@ Sprite_72_FairyPond:
 
 ;===================================================================================================
 
+; The source line is |06C324| BNE FairyPond_Dust.
 FairyPond_Dust:
 |06C398| DEC.w $0DB0,X
 |06C39B| BNE .delay
@@ -13441,6 +13696,8 @@ FairyPond_Dust:
 
 ;===================================================================================================
 
+; The source line is |06C802| LDA.w FairyPond_TossGFXID.pointer+0,Y.
+; The source line is |06C807| LDA.w FairyPond_TossGFXID.pointer+1,Y.
 FairyPond_TossGFXID:
 .bow
 |06C3B3| db $3A ; empty normal bow
@@ -13584,6 +13841,7 @@ FairyPond_TossGFXID:
 
 ;===================================================================================================
 
+; The source line is |06C32E| JMP.w FairyPond_Main.
 FairyPond_Main:
 |06C425| JSR SpriteDraw_FairyPondItem
 |06C428| JSR CheckIfActive_bank06
@@ -13615,6 +13873,7 @@ FairyPond_Waterfall:
 
 ;===================================================================================================
 
+; The source line is |06C42F| BEQ FairyPond_LakeHylia.
 FairyPond_LakeHylia:
 |06C454| LDA.w $0D80,X
 |06C457| JSL JumpTableLocal
@@ -13664,6 +13923,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C425| JSR SpriteDraw_FairyPondItem.
 SpriteDraw_FairyPondItem:
 |06C4BD| LDA.b $A0
 |06C4BF| CMP.b #$15 ; ROOM 0115
@@ -13749,6 +14009,7 @@ FairyPond_WaitForLink:
 
 ;===================================================================================================
 
+; The source line is |06C588| LDA.w FairyPond_Prices,Y.
 FairyPond_Prices:
 |06C52B| db   5,  20,  25,  50
 
@@ -13793,6 +14054,7 @@ LakeHyliaFairy_WaitForLink:
 
 ;===================================================================================================
 
+; The source line is |06C596| BCC FairyPond_ResetAI.
 #FairyPond_ResetAI:
 |06C565| SEP #$30
 
@@ -14198,6 +14460,7 @@ LakeHyliaFairy_UpgradeArrows:
 
 ;===================================================================================================
 
+; The source line is |06C6D7| JMP.w LakeHyliaFairy_RefundRupees.
 LakeHyliaFairy_RefundRupees:
 |06C75A| REP #$20
 
@@ -14404,6 +14667,8 @@ UpgradeFairy_HandleItemToss:
 
 ;===================================================================================================
 
+; The source line is |06C634| SBC.w FairyPondFairy_offset_x.
+; The source line is |06C85A| SBC.w FairyPondFairy_offset_x.
 FairyPondFairy_offset_x:
 |06C842| db $00
 
@@ -14902,6 +15167,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06C331| JSR SpriteDraw_FairyQueen.
 SpriteDraw_FairyQueen:
 |06CB2E| LDA.l $7EF3CA ; check light/dark world
 |06CB32| BNE SpriteDraw_FatFairy
@@ -14986,6 +15252,7 @@ SpriteDraw_ThinFairy:
 
 ;===================================================================================================
 
+; The source line is |06CB32| BNE SpriteDraw_FatFairy.
 SpriteDraw_FatFairy:
 |06CB89| LDA.b #$0A
 |06CB8B| STA.b $06
@@ -15366,6 +15633,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06CBAF| JSR SpriteDraw_Leever.
 SpriteDraw_Leever:
 |06CE4D| JSR GetScreenCoordinates
 
@@ -15612,6 +15880,13 @@ ZeroVelocityXYZ_bank06:
 
 ;===================================================================================================
 
+; The source line is |069E6F| JSR ZeroVelocityXY_bank06.
+; The source line is |06C12D| JSR ZeroVelocityXY_bank06.
+; The source line is |06CC31| JMP.w ZeroVelocityXY_bank06.
+; The source line is |06D40E| JSR ZeroVelocityXY_bank06.
+; The source line is |06DDFF| JSR ZeroVelocityXY_bank06.
+; The source line is |06E010| JSR ZeroVelocityXY_bank06.
+; The source line is |06EF3B| JSR ZeroVelocityXY_bank06.
 ZeroVelocityXY_bank06:
 |06CF65| STZ.w $0D50,X
 |06CF68| STZ.w $0D40,X
@@ -15769,6 +16044,7 @@ Fairy_HandleCapture:
 
 ;===================================================================================================
 
+; The source line is |06CFB2| JSR Fairy_CheckIfTouchable.
 Fairy_CheckIfTouchable:
 |06D019| LDA.b $11
 |06D01B| CMP.b #$02
@@ -15797,6 +16073,8 @@ Fairy_CheckIfTouchable:
 
 ;===================================================================================================
 
+; The source line is |06D040| AND.w KeyRoomFlagMasks,Y.
+; The source line is |06D1A2| ORA.w KeyRoomFlagMasks,Y.
 KeyRoomFlagMasks:
 |06D038| db $40, $20
 
@@ -15842,6 +16120,7 @@ Sprite_E6_StolenShield:
 
 ;===================================================================================================
 
+; The source line is |06D050| BRA Absorbable.
 Absorbable:
 |06D059| JSR CheckIfActive_bank06
 |06D05C| JSR MoveSpriteZ_bank06
@@ -15944,6 +16223,7 @@ Absorbable:
 
 ;===================================================================================================
 
+; The source line is |06D237| JSR Absorbable_HandleBlink.
 Absorbable_HandleBlink:
 |06D0F5| LDA.w $0B58,X
 |06D0F8| BEQ .exit
@@ -15981,6 +16261,8 @@ Absorbable_HandleBlink:
 
 ;===================================================================================================
 
+; The source line is |06CECE| JSR TestAbsorption.
+; The source line is |06D0F1| JSR TestAbsorption.
 TestAbsorption:
 |06D11E| LDA.w $0F10,X
 |06D121| BNE .exit
@@ -16009,6 +16291,8 @@ GetAbsorbedAsItem_long:
 
 ;===================================================================================================
 
+; The source line is |06D14E| LDA.w Absorbable_SFX3,Y.
+; The source line is |1DCAE1| LDA.l Absorbable_SFX3,X.
 Absorbable_SFX3:
 |06D135| db $0B ; SFX3.0B - heart
 |06D136| db $0A ; SFX3.0A - green rupee
@@ -16028,6 +16312,7 @@ Absorbable_SFX3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D130| JSR GetAbsorbedAsItem.
 GetAbsorbedAsItem:
 |06D144| STZ.w $0DD0,X
 
@@ -16093,6 +16378,7 @@ Absorb_SmallKey:
 
 ;===================================================================================================
 
+; The source line is |06D18B| BRA Absorb_FlagKey.
 Absorb_FlagKey:
 |06D196| LDA.w $0E30,X
 |06D199| STA.w $0BC0,X
@@ -16125,6 +16411,7 @@ Absorb_Heart:
 
 ;===================================================================================================
 
+; The source line is |06D1B5| BRA Absorb_AddHealth.
 Absorb_AddHealth:
 |06D1B9| CLC
 |06D1BA| ADC.l $7EF372
@@ -16205,6 +16492,7 @@ Absorb_FullMagic:
 
 ;===================================================================================================
 
+; The source line is |06D1F7| BRA Absorb_AddMagic.
 Absorb_AddMagic:
 |06D1FB| STA.l $7EF373
 
@@ -16230,6 +16518,8 @@ Absorb_Arrows_10:
 
 ;===================================================================================================
 
+; The source line is |06D203| BNE Absorb_AddArrows.
+; The source line is |06D207| BRA Absorb_AddArrows.
 Absorb_AddArrows:
 |06D20B| CLC
 |06D20C| ADC.l $7EF376
@@ -16285,11 +16575,15 @@ UNREACHABLE_06D233:
 
 ;===================================================================================================
 
+; The source line is |06CEC8| JSR SpriteDraw_AbsorbableTransient.
+; The source line is |06CFAF| JSR SpriteDraw_AbsorbableTransient.
+; The source line is |06D056| JSR SpriteDraw_AbsorbableTransient.
 SpriteDraw_AbsorbableTransient:
 |06D237| JSR Absorbable_HandleBlink
 
 ;===================================================================================================
 
+; The source line is |06D04D| JSR SpriteDraw_Absorbable.
 SpriteDraw_Absorbable:
 |06D23A| LDA.w $0FB3
 |06D23D| BNE .continue
@@ -16390,6 +16684,7 @@ SpriteDraw_Absorbable:
 
 ;===================================================================================================
 
+; The source line is |06D3A0| ORA.w Octorok_hflip,Y.
 #Octorok_hflip:
 |06D2B6| db $40, $00, $00, $00
 
@@ -16712,6 +17007,7 @@ Sprite_08_Octorok:
 
 ;===================================================================================================
 
+; The source line is |06D414| BNE Octorock_ShootEmUp.
 Octorock_ShootEmUp:
 |06D43E| LDA.w $0E20,X ; get the octorok type
 |06D441| SEC
@@ -16861,6 +17157,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D47F| JSR Octorok_FireLoogie.
+; The source line is |06D4AD| JSR Octorok_FireLoogie.
 Octorok_FireLoogie:
 |06D4D5| LDA.b #$07 ; SFX2.07
 |06D4D7| JSL QueueSpriteSFX2WithPan
@@ -16926,6 +17224,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D3A8| JSR SpriteDraw_Octorok.
 SpriteDraw_Octorok:
 |06D552| JSR GetScreenCoordinates
 
@@ -17040,6 +17339,7 @@ OctorokStone_Crumbling:
 
 ;===================================================================================================
 
+; The source line is |06D5C6| BNE OctorokStone_Active.
 OctorokStone_Active:
 |06D5DC| JSR SpriteDraw_SingleLarge
 |06D5DF| JSR CheckIfActive_bank06
@@ -17081,6 +17381,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D5C8| JSR SpriteDraw_OctorokStoneCrumbling.
 SpriteDraw_OctorokStoneCrumbling:
 |06D64B| JSR GetScreenCoordinates
 
@@ -17283,6 +17584,7 @@ Sprite_0F_Octoballoon:
 
 ;===================================================================================================
 
+; The source line is |06D726| JSR Octoballoon_RecoilLink.
 Octoballoon_RecoilLink:
 |06D733| LDA.b $46
 |06D735| BNE .exit
@@ -17326,6 +17628,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D6C1| JSR Octoballoon_DrawAndBabies.
 Octoballoon_DrawAndBabies:
 |06D78C| STZ.b $0A
 
@@ -17448,6 +17751,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D7A0| JSR FormBabby.
 FormBabby:
 |06D816| LDA.b #$0C ; SFX2.0C
 |06D818| JSL QueueSpriteSFX2WithPan
@@ -17538,6 +17842,19 @@ Sprite_10_OctoballoonBaby:
 
 ;===================================================================================================
 
+; The source line is |06960B| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |0696E5| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069821| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |0698F4| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069C41| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069E2F| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069F27| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06A2BA| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06A47D| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06CC44| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06D3B8| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06D8F3| JMP.w CheckDamageToAndFromLink_bank06.
+; The source line is |06DDF7| JSR CheckDamageToAndFromLink_bank06.
 CheckDamageToAndFromLink_bank06:
 |06D893| JSR CheckDamageFromLink
 |06D896| JSR CheckDamageToLink
@@ -17636,6 +17953,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D8E2| JSR Buzzblob_SelectNewDirection.
 Buzzblob_SelectNewDirection:
 |06D90E| JSL GetRandomNumber
 |06D912| AND.b #$07
@@ -17685,6 +18003,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D8BA| JSR SpriteDraw_Buzzblob.
 SpriteDraw_Buzzblob:
 |06D95B| JSR GetScreenCoordinates
 
@@ -17784,6 +18103,10 @@ SpriteDraw_Buzzblob:
 
 ;===================================================================================================
 
+; The source line is |06D06A| JSR BounceOffWall.
+; The source line is |06D72F| JSR BounceOffWall.
+; The source line is |06D890| JSR BounceOffWall.
+; The source line is |06D8F0| JSR BounceOffWall.
 BounceOffWall:
 |06D9C8| LDA.w $0E70,X
 |06D9CB| AND.b #$03
@@ -17809,6 +18132,7 @@ InvertSpeedXY:
 
 ;===================================================================================================
 
+; The source line is |06D9CF| JSR InvertSpeedX.
 InvertSpeedX:
 |06D9E0| LDA.w $0D50,X
 |06D9E3| EOR.b #$FF
@@ -17819,6 +18143,8 @@ InvertSpeedX:
 
 ;===================================================================================================
 
+; The source line is |06D9D9| JSR InvertSpeedY.
+; The source line is |06D9DD| JSR InvertSpeedY.
 InvertSpeedY:
 |06D9EA| LDA.w $0D40,X
 |06D9ED| EOR.b #$FF
@@ -17829,6 +18155,50 @@ InvertSpeedY:
 
 ;===================================================================================================
 
+; The source line is |0694BC| JSR CheckIfActive_bank06.
+; The source line is |069605| JSR CheckIfActive_bank06.
+; The source line is |0696CC| JSR CheckIfActive_bank06.
+; The source line is |069813| JSR CheckIfActive_bank06.
+; The source line is |0698EE| JSR CheckIfActive_bank06.
+; The source line is |069C3B| JSR CheckIfActive_bank06.
+; The source line is |069E29| JSR CheckIfActive_bank06.
+; The source line is |069F0F| JSR CheckIfActive_bank06.
+; The source line is |06A28A| JSR CheckIfActive_bank06.
+; The source line is |06A474| JSR CheckIfActive_bank06.
+; The source line is |06A517| JSR CheckIfActive_bank06.
+; The source line is |06A61F| JSR CheckIfActive_bank06.
+; The source line is |06A87F| JSR CheckIfActive_bank06.
+; The source line is |06A928| JSR CheckIfActive_bank06.
+; The source line is |06AB5B| JSR CheckIfActive_bank06.
+; The source line is |06AD7A| JSR CheckIfActive_bank06.
+; The source line is |06AF6B| JSR CheckIfActive_bank06.
+; The source line is |06B04C| JSR CheckIfActive_bank06.
+; The source line is |06B17E| JSR CheckIfActive_bank06.
+; The source line is |06B208| JSR CheckIfActive_bank06.
+; The source line is |06B27F| JSR CheckIfActive_bank06.
+; The source line is |06B36D| JSR CheckIfActive_bank06.
+; The source line is |06B6AE| JSR CheckIfActive_bank06.
+; The source line is |06B8F6| JSR CheckIfActive_bank06.
+; The source line is |06B958| JSR CheckIfActive_bank06.
+; The source line is |06BA05| JSR CheckIfActive_bank06.
+; The source line is |06BCB7| JSR CheckIfActive_bank06.
+; The source line is |06BDDC| JSR CheckIfActive_bank06.
+; The source line is |06BEC5| JSR CheckIfActive_bank06.
+; The source line is |06BF20| JSR CheckIfActive_bank06.
+; The source line is |06BF91| JSR CheckIfActive_bank06.
+; The source line is |06C111| JSR CheckIfActive_bank06.
+; The source line is |06C2F0| JSR CheckIfActive_bank06.
+; The source line is |06C428| JSR CheckIfActive_bank06.
+; The source line is |06CBC1| JSR CheckIfActive_bank06.
+; The source line is |06CECB| JSR CheckIfActive_bank06.
+; The source line is |06CFB5| JSR CheckIfActive_bank06.
+; The source line is |06D059| JSR CheckIfActive_bank06.
+; The source line is |06D3AF| JSR CheckIfActive_bank06.
+; The source line is |06D5DF| JSR CheckIfActive_bank06.
+; The source line is |06D6C4| JSR CheckIfActive_bank06.
+; The source line is |06D86E| JSR CheckIfActive_bank06.
+; The source line is |06D8D4| JSR CheckIfActive_bank06.
+; The source line is |06DDF1| JSR CheckIfActive_bank06.
 CheckIfActive_bank06:
 |06D9F4| LDA.w $0DD0,X
 |06D9F7| CMP.b #$09 ; SPRITE STATE 09
@@ -17836,6 +18206,11 @@ CheckIfActive_bank06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0685F0| JSR CheckIfActivePermissive_bank06.
+; The source line is |06861B| JSR CheckIfActivePermissive_bank06.
+; The source line is |06B75F| JSR CheckIfActivePermissive_bank06.
+; The source line is |06D5CB| JSR CheckIfActivePermissive_bank06.
+; The source line is |06E003| JSR CheckIfActivePermissive_bank06.
 #CheckIfActivePermissive_bank06:
 |06D9FB| LDA.w $0FC1
 |06D9FE| BNE .inactive
@@ -18154,6 +18529,9 @@ SpriteDraw_ClassToChar:
 
 ;===================================================================================================
 
+; The source line is |06DC40| LDA.w SpriteDraw_IDtoClass,Y.
+; The source line is |06DD1F| LDA.w SpriteDraw_IDtoClass,Y.
+; The source line is |06DD94| LDA.w SpriteDraw_IDtoClass,Y.
 SpriteDraw_IDtoClass:
 |06DB0C| db $C8 ; 0x00 - RAVEN
 |06DB0D| db $00 ; 0x01 - VULTURE
@@ -18413,6 +18791,18 @@ SpriteDraw_SingleLarge_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |059691| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1DCFD6| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1DFB0A| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1E8AA3| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1E8DE7| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1E9BE3| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EA462| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EA975| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EDB5B| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EDD42| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EDED4| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EE21A| JSL SpriteDraw_SingleSmall_long.
 SpriteDraw_SingleSmall_long:
 |06DC00| PHB
 |06DC01| PHK
@@ -18439,6 +18829,7 @@ SpriteDraw_SingleLarge:
 
 ;===================================================================================================
 
+; The source line is |06D5BA| JSR SpriteDraw_SingleLarge_skipcoords.
 SpriteDraw_SingleLarge_skipcoords:
 |06DC1B| LDA.b $00 ; save X coordinate
 |06DC1D| STA.b ($90),Y
@@ -18489,6 +18880,9 @@ SpriteDraw_SingleLarge_skipcoords:
 
 ;===================================================================================================
 
+; The source line is |06A510| JMP.w DrawSpriteShadow_conditional.
+; The source line is |06DC36| BCS DrawSpriteShadow_conditional.
+; The source line is |06DDB4| JMP.w DrawSpriteShadow_conditional.
 DrawSpriteShadow_conditional:
 |06DC54| LDA.w $0E60,X
 |06DC57| AND.b #$10
@@ -18498,6 +18892,49 @@ DrawSpriteShadow_conditional:
 
 ;===================================================================================================
 
+; The source line is |059568| JSL DrawSpriteShadow_long.
+; The source line is |059FA7| JSL DrawSpriteShadow_long.
+; The source line is |05B805| JSL DrawSpriteShadow_long.
+; The source line is |05BE05| JSL DrawSpriteShadow_long.
+; The source line is |05E19E| JSL DrawSpriteShadow_long.
+; The source line is |05E39E| JSL DrawSpriteShadow_long.
+; The source line is |05E3EE| JSL DrawSpriteShadow_long.
+; The source line is |05EA6C| JSL DrawSpriteShadow_long.
+; The source line is |05EBC2| JSL DrawSpriteShadow_long.
+; The source line is |05F255| JSL DrawSpriteShadow_long.
+; The source line is |05F939| JSL DrawSpriteShadow_long.
+; The source line is |05FFFA| JSL DrawSpriteShadow_long.
+; The source line is |0DC0ED| JSL DrawSpriteShadow_long.
+; The source line is |0DC264| JSL DrawSpriteShadow_long.
+; The source line is |0DC3FC| JSL DrawSpriteShadow_long.
+; The source line is |0DC4A0| JSL DrawSpriteShadow_long.
+; The source line is |0DC506| JSL DrawSpriteShadow_long.
+; The source line is |0DC755| JSL DrawSpriteShadow_long.
+; The source line is |0DCDB9| JSL DrawSpriteShadow_long.
+; The source line is |0DCF43| JSL DrawSpriteShadow_long.
+; The source line is |0DD3D5| JSL DrawSpriteShadow_long.
+; The source line is |0DD578| JSL DrawSpriteShadow_long.
+; The source line is |0DD71C| JSL DrawSpriteShadow_long.
+; The source line is |0DDB01| JSL DrawSpriteShadow_long.
+; The source line is |0ED038| JSL DrawSpriteShadow_long.
+; The source line is |1AF94E| JSL DrawSpriteShadow_long.
+; The source line is |1D8230| JSL DrawSpriteShadow_long.
+; The source line is |1D889C| JSL DrawSpriteShadow_long.
+; The source line is |1DC40D| JSL DrawSpriteShadow_long.
+; The source line is |1DC5E9| JSL DrawSpriteShadow_long.
+; The source line is |1DC7E6| JSL DrawSpriteShadow_long.
+; The source line is |1DCCD5| JSL DrawSpriteShadow_long.
+; The source line is |1DDD76| JSL DrawSpriteShadow_long.
+; The source line is |1DF5CB| JSL DrawSpriteShadow_long.
+; The source line is |1DFE69| JSL DrawSpriteShadow_long.
+; The source line is |1EA45D| JSL DrawSpriteShadow_long.
+; The source line is |1EBB37| JSL DrawSpriteShadow_long.
+; The source line is |1EBCDD| JSL DrawSpriteShadow_long.
+; The source line is |1EC687| JSL DrawSpriteShadow_long.
+; The source line is |1EE2DE| JSL DrawSpriteShadow_long.
+; The source line is |1EE887| JSL DrawSpriteShadow_long.
+; The source line is |1EE8AB| JSL DrawSpriteShadow_long.
+; The source line is |1EEDB7| JSL DrawSpriteShadow_long.
 DrawSpriteShadow_long:
 |06DC5C| PHB
 |06DC5D| PHK
@@ -18511,6 +18948,14 @@ DrawSpriteShadow_long:
 
 ;===================================================================================================
 
+; The source line is |05C064| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |05C699| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |05D6B7| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1DD488| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1E9A66| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1EAE41| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1ECAE9| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1ED9C7| JSL DrawSpriteShadow_custom_height_long.
 DrawSpriteShadow_custom_height_long:
 |06DC64| PHB
 |06DC65| PHK
@@ -18524,11 +18969,28 @@ DrawSpriteShadow_custom_height_long:
 
 ;===================================================================================================
 
+; The source line is |069C23| JMP.w DrawSpriteShadow.
+; The source line is |069E23| JMP.w DrawSpriteShadow.
+; The source line is |069F09| JMP.w DrawSpriteShadow.
+; The source line is |06A217| JMP.w DrawSpriteShadow.
+; The source line is |06A3FD| JMP.w DrawSpriteShadow.
+; The source line is |06AF40| JMP.w DrawSpriteShadow.
+; The source line is |06B336| JMP.w DrawSpriteShadow.
+; The source line is |06B353| JMP.w DrawSpriteShadow.
+; The source line is |06B69A| JSR DrawSpriteShadow.
+; The source line is |06BDC6| JMP.w DrawSpriteShadow.
+; The source line is |06D368| JMP.w DrawSpriteShadow.
+; The source line is |06D807| JMP.w DrawSpriteShadow.
+; The source line is |06D9C5| JMP.w DrawSpriteShadow.
+; The source line is |06DC59| BNE DrawSpriteShadow.
+; The source line is |06DC5F| JSR DrawSpriteShadow.
 DrawSpriteShadow:
 |06DC6C| LDA.b #$0A
 
 ;===================================================================================================
 
+; The source line is |06DC67| JSR DrawSpriteShadow_custom_height.
+; The source line is |06DD3C| JMP.w DrawSpriteShadow_custom_height.
 DrawSpriteShadow_custom_height:
 |06DC6E| CLC
 |06DC6F| ADC.w $0D00,X
@@ -18642,6 +19104,15 @@ DrawSpriteShadow_custom_height:
 
 ;===================================================================================================
 
+; The source line is |06A276| JSR SpriteDraw_SingleSmall.
+; The source line is |06B17B| JSR SpriteDraw_SingleSmall.
+; The source line is |06BEC2| JSR SpriteDraw_SingleSmall.
+; The source line is |06BF1D| JSR SpriteDraw_SingleSmall.
+; The source line is |06BF8E| JSR SpriteDraw_SingleSmall.
+; The source line is |06C3AF| JSR SpriteDraw_SingleSmall.
+; The source line is |06D26F| JMP.w SpriteDraw_SingleSmall.
+; The source line is |06D86B| JSR SpriteDraw_SingleSmall.
+; The source line is |06DC03| JSR SpriteDraw_SingleSmall.
 SpriteDraw_SingleSmall:
 |06DCF7| JSR GetScreenCoordinates
 
@@ -18691,6 +19162,7 @@ SpriteDraw_SingleSmall:
 
 ;===================================================================================================
 
+; The source line is |06DD15| BCS SpriteDraw_SingleSmall_DoShadow.
 SpriteDraw_SingleSmall_DoShadow:
 |06DD33| LDA.w $0E60,X
 |06DD36| AND.b #$10
@@ -18704,6 +19176,7 @@ SpriteDraw_SingleSmall_DoShadow:
 
 ;===================================================================================================
 
+; The source line is |05FC04| JSL SpriteDraw_ThinAndTall_long.
 SpriteDraw_ThinAndTall_long:
 |06DD40| PHB
 |06DD41| PHK
@@ -18717,6 +19190,8 @@ SpriteDraw_ThinAndTall_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D28C| JMP.w SpriteDraw_ThinAndTall.
+; The source line is |06DD43| JSR SpriteDraw_ThinAndTall.
 SpriteDraw_ThinAndTall:
 |06DD48| JSR GetScreenCoordinates
 
@@ -19105,6 +19580,8 @@ SpriteModule_Carried:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06DF42| BNE EXIT_06DF63.
+; The source line is |06DF78| BEQ EXIT_06DF63.
 #EXIT_06DF63:
 |06DF63| RTS
 
@@ -19130,6 +19607,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06DF2D| JSR CarriedSprite_CheckForThrow.
 CarriedSprite_CheckForThrow:
 |06DF73| LDA.w $0010
 |06DF76| CMP.b #$0E
@@ -19222,6 +19700,10 @@ CarriedSprite_CheckForThrow:
 
 ;===================================================================================================
 
+; The source line is |059ED7| JSL ThrownSprite_TileAndSpriteInteraction_long.
+; The source line is |05BF4C| JSL ThrownSprite_TileAndSpriteInteraction_long.
+; The source line is |05EED1| JSL ThrownSprite_TileAndSpriteInteraction_long.
+; The source line is |1D8279| JSL ThrownSprite_TileAndSpriteInteraction_long.
 ThrownSprite_TileAndSpriteInteraction_long:
 |06DFF8| PHB
 |06DFF9| PHK
@@ -19270,6 +19752,8 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06DFFB| JSR ThrownSprite_TileAndSpriteInteraction.
+; The source line is |06E175| JMP.w ThrownSprite_TileAndSpriteInteraction.
 #ThrownSprite_TileAndSpriteInteraction:
 |06E030| LDA.w $0E70,X
 |06E033| AND.b #$0F
@@ -19342,6 +19826,8 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06E118| JMP.w SetOAMAllotmentTo4.
+; The source line is |06EFEA| JSR SetOAMAllotmentTo4.
 #SetOAMAllotmentTo4:
 |06E09B| LDA.b #$03
 |06E09D| STA.w $0E40,X
@@ -19364,6 +19850,7 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06E567| JMP.w Sprite_SetToFalling.
 #Sprite_SetToFalling:
 |06E0B1| LDA.b #$01 ; SPRITE STATE 01
 |06E0B3| STA.w $0DD0,X
@@ -19508,6 +19995,7 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06AB5E| JSR ThrowableScenery_InteractWithSpritesAndTiles.
 ThrowableScenery_InteractWithSpritesAndTiles:
 |06E16A| JSR MoveSpriteXY_bank06
 
@@ -19521,6 +20009,7 @@ ThrowableScenery_InteractWithSpritesAndTiles:
 
 ;===================================================================================================
 
+; The source line is |06E166| JSR ThrownSprite_CheckDamageToSprites.
 ThrownSprite_CheckDamageToSprites:
 |06E178| LDA.w $0F10,X
 |06E17B| BNE EXIT_06E1B7
@@ -19564,11 +20053,15 @@ ThrownSprite_CheckDamageToSprites:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06E17B| BNE EXIT_06E1B7.
+; The source line is |06E183| BEQ EXIT_06E1B7.
+; The source line is |06E1EA| BCC EXIT_06E1B7.
 #EXIT_06E1B7:
 |06E1B7| RTS
 
 ;===================================================================================================
 
+; The source line is |06E1B0| JSR ThrownSprite_CheckDamageToSingleSprite.
 ThrownSprite_CheckDamageToSingleSprite:
 |06E1B8| LDA.w $0D10,X
 |06E1BB| STA.b $00
@@ -19669,12 +20162,16 @@ ThrownSprite_CheckDamageToSingleSprite:
 
 ;===================================================================================================
 
+; The source line is |06B7D4| JSR ApplyRicochet.
+; The source line is |06E037| JSR ApplyRicochet.
+; The source line is |06E1F7| BRA ApplyRicochet.
 ApplyRicochet:
 |06E22F| JSR InvertSpeedXY
 |06E232| JSR HalveSpeedXY
 
 ;===================================================================================================
 
+; The source line is |06E0A1| JSR ThrowableScenery_TransmuteIfValid.
 ThrowableScenery_TransmuteIfValid:
 |06E235| LDA.w $0E20,X
 |06E238| CMP.b #$EC ; SPRITE EC
@@ -19684,6 +20181,8 @@ ThrowableScenery_TransmuteIfValid:
 
 ;===================================================================================================
 
+; The source line is |06813E| JSR TransmuteThrowableToDebris.
+; The source line is |06EFC5| JMP.w TransmuteThrowableToDebris.
 TransmuteThrowableToDebris:
 |06E23F| LDA.w $0DC0,X
 |06E242| BEQ .no_secret
@@ -19710,6 +20209,10 @@ TransmuteThrowableToDebris:
 
 ;===================================================================================================
 
+; The source line is |06A9AC| JSR ScheduleForBreakage.parameterized.
+; The source line is |06AC8F| JSR ScheduleForBreakage.
+; The source line is |06EE6C| JSR ScheduleForBreakage.
+; The source line is |06F1F9| JMP.w ScheduleForBreakage.
 ScheduleForBreakage:
 |06E260| LDA.b #$1F
 
@@ -19726,11 +20229,15 @@ ScheduleForBreakage:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06E23A| BNE EXIT_06E273.
 #EXIT_06E273:
 |06E273| RTS
 
 ;===================================================================================================
 
+; The source line is |06A7A1| JSR HalveSpeedXY.
+; The source line is |06A7A4| JSR HalveSpeedXY.
+; The source line is |06E232| JSR HalveSpeedXY.
 HalveSpeedXY:
 |06E274| LDA.w $0D50,X
 |06E277| ASL A
@@ -19744,6 +20251,7 @@ HalveSpeedXY:
 
 ;===================================================================================================
 
+; The source line is |06E259| LDA.w ThrownItemSFX,Y.
 ThrownItemSFX:
 |06E283| db $1F ; SFX2.1F
 |06E284| db $1F ; SFX2.1F
@@ -19757,6 +20265,7 @@ ThrownItemSFX:
 
 ;===================================================================================================
 
+; The source line is |06E0F9| JSR SpawnLeapingFish.
 SpawnLeapingFish:
 |06E28C| LDA.b #$D2 ; SPRITE D2
 |06E28E| JSL SpawnSpriteDynamically
@@ -19796,6 +20305,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06E000| JSR HandleFreezeAndStunTimer.
 HandleFreezeAndStunTimer:
 |06E2BC| JSL DrawRippleIfInWater
 
@@ -20058,6 +20568,38 @@ SpriteModule_Shatter:
 
 ;===================================================================================================
 
+; The source line is |05972A| JSL GetScreenCoordinates_long.
+; The source line is |059D7F| JSL GetScreenCoordinates_long.
+; The source line is |05A3A2| JSL GetScreenCoordinates_long.
+; The source line is |05B8BA| JSL GetScreenCoordinates_long.
+; The source line is |05E255| JSL GetScreenCoordinates_long.
+; The source line is |05E294| JSL GetScreenCoordinates_long.
+; The source line is |05E638| JSL GetScreenCoordinates_long.
+; The source line is |05FA50| JSL GetScreenCoordinates_long.
+; The source line is |0DBD40| JSL GetScreenCoordinates_long.
+; The source line is |0DC217| JSL GetScreenCoordinates_long.
+; The source line is |0DD982| JSL GetScreenCoordinates_long.
+; The source line is |0DDABB| JSL GetScreenCoordinates_long.
+; The source line is |1AFCB9| JSL GetScreenCoordinates_long.
+; The source line is |1D847E| JSL GetScreenCoordinates_long.
+; The source line is |1D85E5| JSL GetScreenCoordinates_long.
+; The source line is |1DA279| JSL GetScreenCoordinates_long.
+; The source line is |1DBD28| JSL GetScreenCoordinates_long.
+; The source line is |1DBDC6| JSL GetScreenCoordinates_long.
+; The source line is |1DC41C| JSL GetScreenCoordinates_long.
+; The source line is |1DC7EB| JSL GetScreenCoordinates_long.
+; The source line is |1DC869| JSL GetScreenCoordinates_long.
+; The source line is |1DE9AD| JSL GetScreenCoordinates_long.
+; The source line is |1DF822| JSL GetScreenCoordinates_long.
+; The source line is |1E90AC| JSL GetScreenCoordinates_long.
+; The source line is |1E9D56| JSL GetScreenCoordinates_long.
+; The source line is |1E9E80| JSL GetScreenCoordinates_long.
+; The source line is |1EAAAC| JSL GetScreenCoordinates_long.
+; The source line is |1EB209| JSL GetScreenCoordinates_long.
+; The source line is |1EE03E| JSL GetScreenCoordinates_long.
+; The source line is |1EE481| JSL GetScreenCoordinates_long.
+; The source line is |1EEE5A| JSL GetScreenCoordinates_long.
+; The source line is |1EFF78| JSL GetScreenCoordinates_long.
 GetScreenCoordinates_long:
 |06E41C| JSR GetScreenCoordinates_wrapper
 
@@ -20065,6 +20607,11 @@ GetScreenCoordinates_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C2ED| JSR GetScreenCoordinates_wrapper.
+; The source line is |06C32B| JSR GetScreenCoordinates_wrapper.
+; The source line is |06CBB4| JSR GetScreenCoordinates_wrapper.
+; The source line is |06D118| JSR GetScreenCoordinates_wrapper.
+; The source line is |06E41C| JSR GetScreenCoordinates_wrapper.
 GetScreenCoordinates_wrapper:
 |06E420| JSR GetScreenCoordinates
 
@@ -20072,6 +20619,29 @@ GetScreenCoordinates_wrapper:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06853B| JSR GetScreenCoordinates.
+; The source line is |06978D| JSR GetScreenCoordinates.
+; The source line is |06A72F| JSR GetScreenCoordinates.
+; The source line is |06AA50| JSR GetScreenCoordinates.
+; The source line is |06AB87| JSR GetScreenCoordinates.
+; The source line is |06ACAC| JSR GetScreenCoordinates.
+; The source line is |06B86F| JSR GetScreenCoordinates.
+; The source line is |06BB2D| JSR GetScreenCoordinates.
+; The source line is |06CB34| JSR GetScreenCoordinates.
+; The source line is |06CE4D| JSR GetScreenCoordinates.
+; The source line is |06D305| JSR GetScreenCoordinates.
+; The source line is |06D552| JSR GetScreenCoordinates.
+; The source line is |06D64B| JSR GetScreenCoordinates.
+; The source line is |06D7AE| JSR GetScreenCoordinates.
+; The source line is |06D95B| JSR GetScreenCoordinates.
+; The source line is |06DC18| JSR GetScreenCoordinates.
+; The source line is |06DCF7| JSR GetScreenCoordinates.
+; The source line is |06DD48| JSR GetScreenCoordinates.
+; The source line is |06E3D1| JSR GetScreenCoordinates.
+; The source line is |06E420| JSR GetScreenCoordinates.
+; The source line is |06FB3C| JSR GetScreenCoordinates.
+; The source line is |06FC24| JSR GetScreenCoordinates.
+; The source line is |06FE61| JSR GetScreenCoordinates.
 GetScreenCoordinates:
 |06E424| STZ.w $0F00,X
 
@@ -20174,6 +20744,12 @@ GetScreenCoordinates:
 
 ;===================================================================================================
 
+; The source line is |05B88D| JSL CheckSpriteTileCollision_long.
+; The source line is |06A7C6| JSL CheckSpriteTileCollision_long.
+; The source line is |06BCEE| JSL CheckSpriteTileCollision_long.
+; The source line is |06FFCD| JSL CheckSpriteTileCollision_long.
+; The source line is |1D8094| JSL CheckSpriteTileCollision_long.
+; The source line is |1E8B2E| JSL CheckSpriteTileCollision_long.
 CheckSpriteTileCollision_long:
 |06E49C| PHB
 |06E49D| PHK
@@ -20189,6 +20765,7 @@ CheckSpriteTileCollision_long:
 
 ;===================================================================================================
 
+; The source line is |06E4D1| BEQ CheckSpriteTileCollision_set_layer.
 CheckSpriteTileCollision_set_layer:
 |06E4A7| LDA.w $0FB6
 |06E4AA| STA.w $0F20,X
@@ -20197,11 +20774,38 @@ CheckSpriteTileCollision_set_layer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06E4B7| BMI CheckSpriteTileCollision_check_just_one.
+; The source line is |06E4BC| BEQ CheckSpriteTileCollision_check_just_one.
 CheckSpriteTileCollision_check_just_one:
 |06E4AE| JMP.w CheckSpriteTileCollisionSingleLayer
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069571| JSR CheckSpriteTileCollision.
+; The source line is |069666| JSR CheckSpriteTileCollision.
+; The source line is |069839| JSR CheckSpriteTileCollision.
+; The source line is |0698FA| JSR CheckSpriteTileCollision.
+; The source line is |069CB6| JSR CheckSpriteTileCollision.
+; The source line is |069E67| JSR CheckSpriteTileCollision.
+; The source line is |06A04E| JSR CheckSpriteTileCollision.
+; The source line is |06A25A| JSR CheckSpriteTileCollision.
+; The source line is |06A303| JSR CheckSpriteTileCollision.
+; The source line is |06A496| JSR CheckSpriteTileCollision.
+; The source line is |06A8B8| JSR CheckSpriteTileCollision.
+; The source line is |06A976| JSR CheckSpriteTileCollision.
+; The source line is |06B79E| JSR CheckSpriteTileCollision.
+; The source line is |06C12A| JSR CheckSpriteTileCollision.
+; The source line is |06CBF9| JSR CheckSpriteTileCollision.
+; The source line is |06CC68| JSR CheckSpriteTileCollision.
+; The source line is |06D067| JSR CheckSpriteTileCollision.
+; The source line is |06D3FB| JSR CheckSpriteTileCollision.
+; The source line is |06D5EF| JSR CheckSpriteTileCollision.
+; The source line is |06D72C| JSR CheckSpriteTileCollision.
+; The source line is |06D88D| JSR CheckSpriteTileCollision.
+; The source line is |06D8ED| JSR CheckSpriteTileCollision.
+; The source line is |06E028| JSR CheckSpriteTileCollision.
+; The source line is |06E172| JSR CheckSpriteTileCollision.
+; The source line is |06E49F| JSR CheckSpriteTileCollision.
 CheckSpriteTileCollision:
 |06E4B1| STZ.w $0E70,X
 
@@ -20234,6 +20838,9 @@ CheckSpriteTileCollision:
 
 ;===================================================================================================
 
+; The source line is |06E4AE| JMP.w CheckSpriteTileCollisionSingleLayer.
+; The source line is |06E4C9| JSR CheckSpriteTileCollisionSingleLayer.
+; The source line is |06E4D6| JSR CheckSpriteTileCollisionSingleLayer.
 CheckSpriteTileCollisionSingleLayer:
 |06E4E1| LDA.w $0E40,X
 |06E4E4| AND.b #$20
@@ -20432,6 +21039,8 @@ CheckSpriteTileCollisionSingleLayer:
 
 ;===================================================================================================
 
+; The source line is |06E514| JSR CheckTileInDirection_horizontal.
+; The source line is |06E523| JSR CheckTileInDirection_horizontal.
 CheckTileInDirection_horizontal:
 |06E5BE| JSR CheckTileInDirection
 |06E5C1| BCC .exit
@@ -20468,6 +21077,8 @@ CheckTileInDirection_horizontal:
 
 ;===================================================================================================
 
+; The source line is |06E507| JSR CheckTileInDirection_vertical.
+; The source line is |06E51B| JSR CheckTileInDirection_vertical.
 CheckTileInDirection_vertical:
 |06E5F4| JSR CheckTileInDirection
 |06E5F7| BCC .exit
@@ -20504,6 +21115,7 @@ CheckTileInDirection_vertical:
 
 ;===================================================================================================
 
+; The source line is |06E594| JSR SpriteFall_AdjustPosition.
 SpriteFall_AdjustPosition:
 |06E62A| LDA.w $0310
 |06E62D| CLC
@@ -20593,6 +21205,14 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06E5BE| JSR CheckTileInDirection.
+; The source line is |06E5C3| LDA.w CheckTileInDirection.direction_flag,Y.
+; The source line is |06E5E4| ADC.w CheckTileInDirection.pushback_low,Y.
+; The source line is |06E5ED| ADC.w CheckTileInDirection.pushback_high,Y.
+; The source line is |06E5F4| JSR CheckTileInDirection.
+; The source line is |06E5F9| LDA.w CheckTileInDirection.direction_flag,Y.
+; The source line is |06E61A| ADC.w CheckTileInDirection.pushback_low,Y.
+; The source line is |06E623| ADC.w CheckTileInDirection.pushback_high,Y.
 CheckTileInDirection:
 |06E735| STY.b $08
 
@@ -20606,6 +21226,10 @@ CheckTileInDirection:
 
 ;===================================================================================================
 
+; The source line is |06E049| JSR CheckSpriteTileProperty.
+; The source line is |06E4EA| JSR CheckSpriteTileProperty.
+; The source line is |06E538| JSR CheckSpriteTileProperty.
+; The source line is |06FC8B| JSR CheckSpriteTileProperty.
 CheckSpriteTileProperty:
 |06E742| LDA.b $1B
 |06E744| BEQ .overworld
@@ -20885,6 +21509,12 @@ CheckSpriteTileProperty:
 
 ;===================================================================================================
 
+; The source line is |05BB88| JSL GetTileType_long.
+; The source line is |06C231| JSL GetTileType_long.
+; The source line is |088A59| JSL GetTileType_long.
+; The source line is |088C9B| JSL GetTileType_long.
+; The source line is |09B8F5| JSL GetTileType_long.
+; The source line is |1EF7CC| JSL GetTileType_long.
 GetTileType_long:
 |06E881| PHB
 |06E882| PHK
@@ -20898,11 +21528,13 @@ GetTileType_long:
 
 ;===================================================================================================
 
+; The source line is |06E7A4| JSR GetTileTypeForSprite.
 GetTileTypeForSprite:
 |06E889| LDA.w $0F20,X
 
 ;===================================================================================================
 
+; The source line is |06E884| JSR GetTileType.
 GetTileType:
 |06E88C| CMP.b #$01
 
@@ -20998,6 +21630,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088A87| JSL CheckSlopedTileCollision_long.
+; The source line is |088CB5| JSL CheckSlopedTileCollision_long.
 CheckSlopedTileCollision_long:
 |06E8FC| PHB
 |06E8FD| PHK
@@ -21011,6 +21645,9 @@ CheckSlopedTileCollision_long:
 
 ;===================================================================================================
 
+; The source line is |06E7CB| JSR CheckSlopedTileCollision.
+; The source line is |06E830| JSR CheckSlopedTileCollision.
+; The source line is |06E8FF| JSR CheckSlopedTileCollision.
 CheckSlopedTileCollision:
 |06E904| LDA.b $00
 |06E906| AND.b #$07
@@ -21052,6 +21689,44 @@ CheckSlopedTileCollision:
 
 ;===================================================================================================
 
+; The source line is |0685F6| JSR MoveSpriteXY_bank06.
+; The source line is |06956E| JSR MoveSpriteXY_bank06.
+; The source line is |069663| JSR MoveSpriteXY_bank06.
+; The source line is |0696EB| JSR MoveSpriteXY_bank06.
+; The source line is |069836| JSR MoveSpriteXY_bank06.
+; The source line is |0698F7| JSR MoveSpriteXY_bank06.
+; The source line is |069CB3| JSR MoveSpriteXY_bank06.
+; The source line is |069E64| JSR MoveSpriteXY_bank06.
+; The source line is |06A04B| JSR MoveSpriteXY_bank06.
+; The source line is |06A300| JSR MoveSpriteXY_bank06.
+; The source line is |06A493| JSR MoveSpriteXY_bank06.
+; The source line is |06A53F| JSR MoveSpriteXY_bank06.
+; The source line is |06A62F| JSR MoveSpriteXY_bank06.
+; The source line is |06A79E| JSR MoveSpriteXY_bank06.
+; The source line is |06A7C3| JSR MoveSpriteXY_bank06.
+; The source line is |06A8B5| JSR MoveSpriteXY_bank06.
+; The source line is |06A973| JSR MoveSpriteXY_bank06.
+; The source line is |06B181| JSR MoveSpriteXY_bank06.
+; The source line is |06B223| JSR MoveSpriteXY_bank06.
+; The source line is |06B792| JSR MoveSpriteXY_bank06.
+; The source line is |06B7C8| JMP.w MoveSpriteXY_bank06.
+; The source line is |06B7F9| JSR MoveSpriteXY_bank06.
+; The source line is |06BF94| JSR MoveSpriteXY_bank06.
+; The source line is |06C124| JSR MoveSpriteXY_bank06.
+; The source line is |06CBF6| JSR MoveSpriteXY_bank06.
+; The source line is |06CC65| JSR MoveSpriteXY_bank06.
+; The source line is |06CED4| JSR MoveSpriteXY_bank06.
+; The source line is |06D05F| JSR MoveSpriteXY_bank06.
+; The source line is |06D3B5| JSR MoveSpriteXY_bank06.
+; The source line is |06D5E5| JSR MoveSpriteXY_bank06.
+; The source line is |06D71E| JSR MoveSpriteXY_bank06.
+; The source line is |06D88A| JSR MoveSpriteXY_bank06.
+; The source line is |06D8EA| JSR MoveSpriteXY_bank06.
+; The source line is |06DE02| JSR MoveSpriteXY_bank06.
+; The source line is |06E020| JSR MoveSpriteXY_bank06.
+; The source line is |06E16A| JSR MoveSpriteXY_bank06.
+; The source line is |06FCB9| JSR MoveSpriteXY_bank06.
+; The source line is |06FFEC| JSR MoveSpriteXY_bank06.
 MoveSpriteXY_bank06:
 |06E932| JSR MoveSpriteX_bank06
 
@@ -21059,6 +21734,9 @@ MoveSpriteXY_bank06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A2AB| JSR MoveSpriteX_bank06.
+; The source line is |06E337| JSR MoveSpriteX_bank06.
+; The source line is |06E932| JSR MoveSpriteX_bank06.
 MoveSpriteX_bank06:
 |06E938| TXA
 |06E939| CLC
@@ -21073,6 +21751,9 @@ MoveSpriteX_bank06:
 
 ;===================================================================================================
 
+; The source line is |0691E8| JSR MoveSpriteY_bank06.
+; The source line is |06E935| JMP.w MoveSpriteY_bank06.
+; The source line is |06E93D| JSR MoveSpriteY_bank06.
 MoveSpriteY_bank06:
 |06E944| LDA.w $0D40,X
 |06E947| BEQ .exit
@@ -21115,6 +21796,23 @@ MoveSpriteY_bank06:
 
 ;===================================================================================================
 
+; The source line is |0685F9| JSR MoveSpriteZ_bank06.
+; The source line is |06970B| JSR MoveSpriteZ_bank06.
+; The source line is |069CDE| JSR MoveSpriteZ_bank06.
+; The source line is |069E72| JSR MoveSpriteZ_bank06.
+; The source line is |06A6C6| JSR MoveSpriteZ_bank06.
+; The source line is |06A7C0| JSR MoveSpriteZ_bank06.
+; The source line is |06AE6B| JSR MoveSpriteZ_bank06.
+; The source line is |06B184| JSR MoveSpriteZ_bank06.
+; The source line is |06B28C| JSR MoveSpriteZ_bank06.
+; The source line is |06B35F| JSR MoveSpriteZ_bank06.
+; The source line is |06B7F6| JSR MoveSpriteZ_bank06.
+; The source line is |06BEDD| JSR MoveSpriteZ_bank06.
+; The source line is |06BF97| JSR MoveSpriteZ_bank06.
+; The source line is |06CED7| JSR MoveSpriteZ_bank06.
+; The source line is |06D05C| JSR MoveSpriteZ_bank06.
+; The source line is |06D87A| JSR MoveSpriteZ_bank06.
+; The source line is |06E06C| JSR MoveSpriteZ_bank06.
 MoveSpriteZ_bank06:
 |06E972| LDA.w $0F80,X
 
@@ -21148,6 +21846,7 @@ MoveSpriteZ_bank06:
 
 ;===================================================================================================
 
+; The source line is |06E99B| BEQ ProjectSpriteSpeedTowardsLink_InstantExit.
 ProjectSpriteSpeedTowardsLink_InstantExit:
 |06E994| STZ.b $00
 
@@ -21155,6 +21854,17 @@ ProjectSpriteSpeedTowardsLink_InstantExit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A4A3| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06A716| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06A987| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06D6F9| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06DE13| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06DE42| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EA0A| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EA23| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EBD4| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EC4A| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06F68F| JSR ProjectSpriteSpeedTowardsLink.
 ProjectSpriteSpeedTowardsLink:
 |06E997| STA.b $01
 
@@ -21272,6 +21982,14 @@ ProjectSpriteSpeedTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |068DBC| JSR ApplySpeedTowardsLink.
+; The source line is |0698C2| JSR ApplySpeedTowardsLink.
+; The source line is |069E52| JSR ApplySpeedTowardsLink.
+; The source line is |06A850| JSR ApplySpeedTowardsLink.
+; The source line is |06A9F3| JSR ApplySpeedTowardsLink.
+; The source line is |06CBF3| JSR ApplySpeedTowardsLink.
+; The source line is |06CC62| JSR ApplySpeedTowardsLink.
+; The source line is |06EA1B| JSR ApplySpeedTowardsLink.
 ApplySpeedTowardsLink:
 |06EA0A| JSR ProjectSpriteSpeedTowardsLink
 
@@ -21285,6 +22003,45 @@ ApplySpeedTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |05858D| JSL ApplySpeedTowardsLink_long.
+; The source line is |059003| JSL ApplySpeedTowardsLink_long.
+; The source line is |0595AE| JSL ApplySpeedTowardsLink_long.
+; The source line is |059E2C| JSL ApplySpeedTowardsLink_long.
+; The source line is |05B0A7| JSL ApplySpeedTowardsLink_long.
+; The source line is |05B7DA| JSL ApplySpeedTowardsLink_long.
+; The source line is |05B94E| JSL ApplySpeedTowardsLink_long.
+; The source line is |05BFF3| JSL ApplySpeedTowardsLink_long.
+; The source line is |05C523| JSL ApplySpeedTowardsLink_long.
+; The source line is |05CC12| JSL ApplySpeedTowardsLink_long.
+; The source line is |05CC97| JSL ApplySpeedTowardsLink_long.
+; The source line is |0DDA4E| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D81BB| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D82F7| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D8650| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D8C81| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D91AF| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D939E| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DB379| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DBF64| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DC44A| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DC987| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DD85B| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DDDF8| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DE5BF| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DEFB9| JSL ApplySpeedTowardsLink_long.
+; The source line is |1E938E| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EAC08| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EB0B8| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EB148| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EBC58| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EBF6F| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EC58F| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED2DA| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED2FB| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED5A4| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED5C3| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EDA48| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EDB02| JSL ApplySpeedTowardsLink_long.
 ApplySpeedTowardsLink_long:
 |06EA18| PHB
 |06EA19| PHK
@@ -21298,6 +22055,29 @@ ApplySpeedTowardsLink_long:
 
 ;===================================================================================================
 
+; The source line is |03EB08| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |03EB20| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1D8AE0| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DA183| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DAEB2| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DAEFD| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DB431| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DC30B| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DCAFA| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DD7A1| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DDCDB| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DDE23| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DDE6E| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DF981| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DFB35| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E83BF| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E8C56| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E8EA7| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E9119| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E9552| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E9616| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1EA9A0| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1EB606| JSL ProjectSpriteSpeedTowardsLink_long.
 ProjectSpriteSpeedTowardsLink_long:
 |06EA20| PHB
 |06EA21| PHK
@@ -21311,6 +22091,39 @@ ProjectSpriteSpeedTowardsLink_long:
 
 ;===================================================================================================
 
+; The source line is |05A1A5| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05A4B9| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05BEC3| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05CFDA| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05E811| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |08E2B8| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8713| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8986| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8B42| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8B5D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8B6D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D9561| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D9E2D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DB2D7| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DBFCE| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DCA69| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DCE4C| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DE7F9| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DE84A| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EAA2B| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EB965| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1ED442| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1ED75D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EDDC3| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EDF64| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EE35B| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EE442| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EE5D4| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EEA80| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EEBDA| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EECD7| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EF55F| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EFD94| JSL ProjectSpriteSpeedTowardsLocation_long.
 ProjectSpriteSpeedTowardsLocation_long:
 |06EA28| PHB
 |06EA29| PHK
@@ -21324,6 +22137,7 @@ ProjectSpriteSpeedTowardsLocation_long:
 
 ;===================================================================================================
 
+; The source line is |06EA37| BEQ ProjectSpriteSpeedTowardsLocation_InstantExit.
 ProjectSpriteSpeedTowardsLocation_InstantExit:
 |06EA30| STZ.b $00
 
@@ -21331,6 +22145,8 @@ ProjectSpriteSpeedTowardsLocation_InstantExit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C2D9| JSR ProjectSpriteSpeedTowardsLocation.
+; The source line is |06EA2B| JSR ProjectSpriteSpeedTowardsLocation.
 ProjectSpriteSpeedTowardsLocation:
 |06EA33| STA.b $01
 
@@ -21463,6 +22279,17 @@ GetDirectionTowardsLink_long:
 
 ;===================================================================================================
 
+; The source line is |068FFE| JSR GetDirectionTowardsLink.
+; The source line is |069543| JSR GetDirectionTowardsLink.
+; The source line is |06995A| JSR GetDirectionTowardsLink.
+; The source line is |069997| JSR GetDirectionTowardsLink.
+; The source line is |069FE8| JSR GetDirectionTowardsLink.
+; The source line is |06A885| JSR GetDirectionTowardsLink.
+; The source line is |06BC8A| JSR GetDirectionTowardsLink.
+; The source line is |06C143| JSR GetDirectionTowardsLink.
+; The source line is |06C1A6| JSR GetDirectionTowardsLink.
+; The source line is |06EAA6| JSR GetDirectionTowardsLink.
+; The source line is |06F2A5| JSR GetDirectionTowardsLink.
 GetDirectionTowardsLink:
 |06EAAA| JSR GetXDisplacementFromLink
 |06EAAD| STY.b $00
@@ -21506,6 +22333,9 @@ GetDirectionTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |05F944| JSL GetXDisplacementFromLink_long.
+; The source line is |1DE898| JSL GetXDisplacementFromLink_long.
+; The source line is |1EFE62| JSL GetXDisplacementFromLink_long.
 GetXDisplacementFromLink_long:
 |06EAD3| JSR GetXDisplacementFromLink
 
@@ -21513,6 +22343,13 @@ GetXDisplacementFromLink_long:
 
 ;===================================================================================================
 
+; The source line is |068BA5| JSR GetXDisplacementFromLink.
+; The source line is |068ED9| JSR GetXDisplacementFromLink.
+; The source line is |069C96| JSR GetXDisplacementFromLink.
+; The source line is |06E9AD| JSR GetXDisplacementFromLink.
+; The source line is |06EAAA| JSR GetXDisplacementFromLink.
+; The source line is |06EAD3| JSR GetXDisplacementFromLink.
+; The source line is |06F879| JSR GetXDisplacementFromLink.
 GetXDisplacementFromLink:
 |06EAD7| LDY.b #$00
 
@@ -21532,6 +22369,9 @@ GetXDisplacementFromLink:
 
 ;===================================================================================================
 
+; The source line is |05F949| JSL GetYDisplacementFromLink_long.
+; The source line is |1DE89D| JSL GetYDisplacementFromLink_long.
+; The source line is |1EFE67| JSL GetYDisplacementFromLink_long.
 GetYDisplacementFromLink_long:
 |06EAEA| JSR GetYDisplacementFromLink
 
@@ -21539,6 +22379,12 @@ GetYDisplacementFromLink_long:
 
 ;===================================================================================================
 
+; The source line is |069736| JSR GetYDisplacementFromLink.
+; The source line is |069C8F| JSR GetYDisplacementFromLink.
+; The source line is |06E99F| JSR GetYDisplacementFromLink.
+; The source line is |06EAAF| JSR GetYDisplacementFromLink.
+; The source line is |06EAEA| JSR GetYDisplacementFromLink.
+; The source line is |06F885| JSR GetYDisplacementFromLink.
 GetYDisplacementFromLink: 
 |06EAEE| LDY.b #$00
 
@@ -21573,6 +22419,8 @@ GetYDisplacementFromLink:
 
 ;===================================================================================================
 
+; The source line is |06EA49| JSR GetXDisplacement.
+; The source line is |06EB39| JSR GetXDisplacement.
 GetXDisplacement:
 |06EB10| LDY.b #$00
 
@@ -21592,6 +22440,8 @@ GetXDisplacement:
 
 ;===================================================================================================
 
+; The source line is |06EA3B| JSR GetYDisplacement.
+; The source line is |06EB3E| JSR GetYDisplacement.
 GetYDisplacement:
 |06EB23| LDY.b #$00
 
@@ -21611,6 +22461,7 @@ GetYDisplacement:
 
 ;===================================================================================================
 
+; The source line is |1DCA1B| JSL GetDirectionTowardsPoint.
 GetDirectionTowardsPoint:
 |06EB36| PHB
 |06EB37| PHK
@@ -21792,6 +22643,9 @@ ParrySwordAttacks:
 
 ;===================================================================================================
 
+; The source line is |06EC02| BCS TestSwordDamage.
+; The source line is |06F343| JSR TestSwordDamage.
+; The source line is |06F3AF| JSR TestSwordDamage.
 TestSwordDamage:
 |06EC08| LDA.w $0E20,X
 
@@ -21870,6 +22724,9 @@ TestSwordDamage:
 
 ;===================================================================================================
 
+; The source line is |08AC09| JSL CheckMedallionDamageToSprite.
+; The source line is |08B2A2| JSL CheckMedallionDamageToSprite.
+; The source line is |08B6B9| JSL CheckMedallionDamageToSprite.
 CheckMedallionDamageToSprite:
 |06EC62| LDA.w $0C4A,X
 |06EC65| STA.w $0FB5
@@ -21896,6 +22753,7 @@ CheckMedallionDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06ECC5| LDA.l AncillaDamageClasses,X.
 AncillaDamageClasses:
 |06EC84| db $06 ; NOTHING
 |06EC85| db $01 ; SOMARIA BULLET
@@ -21957,6 +22815,9 @@ AncillaDamageClasses:
 
 ;===================================================================================================
 
+; The source line is |088309| JSL CheckAncillaDamageToSprite.
+; The source line is |088E60| JSL CheckAncillaDamageToSprite.
+; The source line is |08E2D1| JSL CheckAncillaDamageToSprite.
 CheckAncillaDamageToSprite:
 |06ECBD| LDY.w $0EF0,X
 |06ECC0| BPL CheckAncillaDamageToSprite_aggressive
@@ -21965,6 +22826,8 @@ CheckAncillaDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06EC7C| JSL CheckAncillaDamageToSprite_aggressive.
+; The source line is |06ECC0| BPL CheckAncillaDamageToSprite_aggressive.
 CheckAncillaDamageToSprite_aggressive:
 |06ECC3| PHX
 
@@ -21996,6 +22859,13 @@ CheckAncillaDamageToSprite_aggressive:
 
 ;===================================================================================================
 
+; The source line is |05BE86| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |06E216| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |06E845| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |06ECCC| BNE CheckAncillaDamageToSprite_preset.
+; The source line is |06ECD6| BCC CheckAncillaDamageToSprite_preset.
+; The source line is |08BBD6| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |0DD677| JSL CheckAncillaDamageToSprite_preset.
 #CheckAncillaDamageToSprite_preset:
 |06ECE6| CMP.b #$0F
 |06ECE8| BNE .not_quake_against_airborne
@@ -22079,6 +22949,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06EC5D| JSL CheckSwordDamageToSprite.
 CheckSwordDamageToSprite:
 |06ED45| LDA.w $0E60,X
 |06ED48| AND.b #$40
@@ -22144,6 +23015,7 @@ CheckSwordDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06ED37| BRA ApplyDamageToSprite.
 ApplyDamageToSprite:
 |06ED8F| STA.b $00
 
@@ -22202,6 +23074,7 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |1EDAC3| JSL DamageAgahnimWithBalls.
 #DamageAgahnimWithBalls:
 |06EDCB| CMP.b #$F9
 |06EDCD| BNE .dont_fairyize
@@ -22317,6 +23190,7 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06B7AB| JSL SpriteArrow_StickToWall.
 #SpriteArrow_StickToWall:
 |06EE66| LDA.b #$05 ; SFX2.05
 |06EE68| JSL QueueSpriteSFX2WithPan
@@ -22407,6 +23281,7 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06847E| JSR HandleSpriteDamageApplication.
 HandleSpriteDamageApplication:
 |06EECE| LDA.w $0DD0,X
 |06EED1| CMP.b #$09 ; SPRITE STATE 09, SPRITE STATE 0A, SPRITE STATE 0B
@@ -22614,6 +23489,8 @@ HandleSpriteDamageApplication:
 
 ;===================================================================================================
 
+; The source line is |06D5F7| JSR PrepareSpriteToDie.
+; The source line is |06F1F2| JSR PrepareSpriteToDie.
 #PrepareSpriteToDie:
 |06EFE0| LDA.b #$06 ; SPRITE STATE 06
 |06EFE2| STA.w $0DD0,X
@@ -22630,6 +23507,9 @@ HandleSpriteDamageApplication:
 
 ;===================================================================================================
 
+; The source line is |06EFDE| BNE AttemptKillingOfKin.
+; The source line is |06F029| BNE AttemptKillingOfKin.not_octoballoon.
+; The source line is |06F09D| BNE AttemptKillingOfKin.not_octoballoon.
 AttemptKillingOfKin:
 |06EFEE| CMP.b #$92 ; SPRITE 92
 |06EFF0| BNE .not_helmasaur_king
@@ -22687,6 +23567,7 @@ AttemptKillingOfKin:
 
 ;===================================================================================================
 
+; The source line is |06D6E7| JMP.w OctoballoonEXPLOSIONTIME.
 #OctoballoonEXPLOSIONTIME:
 |06F02B| STZ.w $0EF0,X
 
@@ -22723,6 +23604,7 @@ AttemptKillingOfKin:
 
 ;===================================================================================================
 
+; The source line is |06F01A| BEQ MoldormScreamAndDie.
 #MoldormScreamAndDie:
 |06F04C| LDA.b #$03
 |06F04E| STA.w $0D80,X
@@ -22762,6 +23644,7 @@ AttemptKillingOfKin:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F016| BEQ LanmolasScreamAndDie.
 #LanmolasScreamAndDie:
 |06F07A| LDA.b #$05
 |06F07C| STA.w $0D80,X
@@ -22771,6 +23654,7 @@ AttemptKillingOfKin:
 
 ;===================================================================================================
 
+; The source line is |06F012| BEQ ArmosKnightScreamAndDie.
 ArmosKnightScreamAndDie:
 |06F083| LDA.b #$23
 |06F085| STA.w $0DF0,X
@@ -22781,6 +23665,13 @@ ArmosKnightScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06EFFB| JMP.w RoarAndDisableMenu.
+; The source line is |06F05B| BRA RoarAndDisableMenu.
+; The source line is |06F078| BRA RoarAndDisableMenu.
+; The source line is |06F0C1| BRA RoarAndDisableMenu.
+; The source line is |06F0D2| BRA RoarAndDisableMenu.
+; The source line is |06F0F4| JMP.w RoarAndDisableMenu.
+; The source line is |06F10E| JMP.w RoarAndDisableMenu.
 #RoarAndDisableMenu:
 |06F08D| INC.w $0FFC
 
@@ -22794,6 +23685,7 @@ ArmosKnightScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F025| BEQ RedBariDeathSplit.
 RedBariDeathSplit:
 |06F09A| LDA.w $0DB0,X
 |06F09D| BNE AttemptKillingOfKin.not_octoballoon
@@ -22813,6 +23705,7 @@ RedBariDeathSplit:
 
 ;===================================================================================================
 
+; The source line is |06F00D| JMP.w SidenexxScreamAndDie.
 SidenexxScreamAndDie:
 |06F0B2| LDA.b #$80
 |06F0B4| STA.w $0D80,X
@@ -22827,6 +23720,7 @@ SidenexxScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F002| JMP.w TrinexxRockScreamAndDie.
 TrinexxRockScreamAndDie:
 |06F0C3| LDA.b #$80
 |06F0C5| STA.w $0D80,X
@@ -22841,6 +23735,7 @@ TrinexxRockScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F020| JMP.w AgahnimScreamAndDie.
 AgahnimScreamAndDie:
 |06F0D4| JSL KillFellowSprites
 
@@ -22882,6 +23777,7 @@ AgahnimScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F048| JMP.w StandardTimeToDie.
 StandardTimeToDie:
 |06F111| LDA.w $0E40,X
 |06F114| CLC
@@ -22914,6 +23810,60 @@ CheckDamageToLink_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05822B| JSL CheckDamageToLink_same_layer_long.
+; The source line is |058288| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05836E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |058576| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05890E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |059218| JSL CheckDamageToLink_same_layer_long.
+; The source line is |059573| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05A124| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05AFAE| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05B79D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05D743| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05D999| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05DBA6| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05DF26| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E1AD| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E1F6| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E262| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E2A1| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E40A| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E4AD| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E6E8| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E8D1| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E904| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05ECD9| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05EE82| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05EFBF| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F083| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F31E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F64E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F6B0| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F74D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F7F2| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FA71| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FB07| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FC0B| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FCA5| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FD5D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |0DC38C| JSL CheckDamageToLink_same_layer_long.
+; The source line is |0DC770| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1AF5BB| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1AFC3F| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1D8154| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DA28D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DCAF2| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DDF61| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DF971| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EA46F| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EA98F| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EE063| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EE09D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EE4A9| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EEECD| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EF389| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EF4EE| JSL CheckDamageToLink_same_layer_long.
 CheckDamageToLink_same_layer_long:
 |06F12F| PHB
 |06F130| PHK
@@ -22927,6 +23877,8 @@ CheckDamageToLink_same_layer_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1EF71A| JSL CheckDamageToLink_ignore_layer_long.
+; The source line is |1EFBB9| JSL CheckDamageToLink_ignore_layer_long.
 CheckDamageToLink_ignore_layer_long:
 |06F137| PHB
 |06F138| PHK
@@ -22940,6 +23892,10 @@ CheckDamageToLink_ignore_layer_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F1A2| LDA.w SpriteToLinkDirections.standing,Y.
+; The source line is |06F1A8| CMP.w SpriteToLinkDirections.opposing2,Y.
+; The source line is |06F2A8| LDA.w SpriteToLinkDirections.opposing,Y.
+; The source line is |06F332| CMP.w SpriteToLinkDirections.opposing2,Y.
 SpriteToLinkDirections:
 .opposing
 |06F13F| db $04, $06, $00, $02
@@ -22952,12 +23908,21 @@ SpriteToLinkDirections:
 
 ;===================================================================================================
 
+; The source line is |06A51A| JSR CheckDamageToLink.
+; The source line is |06A641| JSR CheckDamageToLink.
+; The source line is |06A936| JSR CheckDamageToLink.
+; The source line is |06CFC8| JSR CheckDamageToLink.
+; The source line is |06D5E2| JSR CheckDamageToLink.
+; The source line is |06D721| JSR CheckDamageToLink.
+; The source line is |06D896| JSR CheckDamageToLink.
+; The source line is |06F12A| JSR CheckDamageToLink.
 CheckDamageToLink:
 |06F14B| LDA.w $037B ; invulnerability flag
 |06F14E| BNE .no_damage
 
 ;===================================================================================================
 
+; The source line is |06D123| JSR CheckDamageToLink_staggered.
 #CheckDamageToLink_staggered:
 |06F150| TXA ; get the sprite's frame rule to limit damage
 |06F151| EOR.b $1A ; to every 4 frames
@@ -22968,6 +23933,16 @@ CheckDamageToLink:
 
 ;===================================================================================================
 
+; The source line is |0694D4| JSR CheckDamageToLink_same_layer.
+; The source line is |06B45F| JSR CheckDamageToLink_same_layer.
+; The source line is |06B796| JSR CheckDamageToLink_same_layer.
+; The source line is |06B8F9| JSR CheckDamageToLink_same_layer.
+; The source line is |06B970| JSR CheckDamageToLink_same_layer.
+; The source line is |06BCA4| JSR CheckDamageToLink_same_layer.
+; The source line is |06BDE4| JSR CheckDamageToLink_same_layer.
+; The source line is |06BE07| JSR CheckDamageToLink_same_layer.
+; The source line is |06C130| JSR CheckDamageToLink_same_layer.
+; The source line is |06F132| JSR CheckDamageToLink_same_layer.
 #CheckDamageToLink_same_layer:
 |06F15A| LDA.w $00EE ; are Link and enemy on the same layer?
 |06F15D| CMP.w $0F20,X
@@ -23158,6 +24133,8 @@ SetupSpriteHitbox00:
 
 ;===================================================================================================
 
+; The source line is |06A6B4| JSR Sprite_CheckIfLifted.
+; The source line is |06E15C| JSR Sprite_CheckIfLifted.
 Sprite_CheckIfLifted:
 |06F22E| LDA.b $11
 |06F230| ORA.b $3C
@@ -23195,6 +24172,9 @@ Sprite_CheckIfLifted:
 
 ;===================================================================================================
 
+; The source line is |06AA1C| JSR Sprite_CheckIfLifted_permissive.
+; The source line is |06F24F| BEQ Sprite_CheckIfLifted_permissive.
+; The source line is |06F253| BEQ Sprite_CheckIfLifted_permissive.
 #Sprite_CheckIfLifted_permissive:
 |06F25D| LDA.w $0372
 |06F260| BNE EXIT_06F2AF
@@ -23250,11 +24230,47 @@ Sprite_CheckIfLifted:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F235| BNE EXIT_06F2AF.
+; The source line is |06F23C| BNE EXIT_06F2AF.
+; The source line is |06F245| BEQ EXIT_06F2AF.
+; The source line is |06F25B| BNE EXIT_06F2AF.
+; The source line is |06F260| BNE EXIT_06F2AF.
+; The source line is |06F274| BCC EXIT_06F2AF.
+; The source line is |06F2E1| BNE EXIT_06F2AF.
 #EXIT_06F2AF:
 |06F2AF| RTS
 
 ;===================================================================================================
 
+; The source line is |059E66| JSL CheckDamageFromLink_long.
+; The source line is |05A120| JSL CheckDamageFromLink_long.
+; The source line is |05AB93| JSL CheckDamageFromLink_long.
+; The source line is |05BF3E| JSL CheckDamageFromLink_long.
+; The source line is |05D223| JSL CheckDamageFromLink_long.
+; The source line is |05D575| JSL CheckDamageFromLink_long.
+; The source line is |1DB0A9| JSL CheckDamageFromLink_long.
+; The source line is |1DC211| JSL CheckDamageFromLink_long.
+; The source line is |1DC8E2| JSL CheckDamageFromLink_long.
+; The source line is |1DD75E| JSL CheckDamageFromLink_long.
+; The source line is |1DDAF5| JSL CheckDamageFromLink_long.
+; The source line is |1DE7A4| JSL CheckDamageFromLink_long.
+; The source line is |1DF080| JSL CheckDamageFromLink_long.
+; The source line is |1E8145| JSL CheckDamageFromLink_long.
+; The source line is |1E9480| JSL CheckDamageFromLink_long.
+; The source line is |1E98D5| JSL CheckDamageFromLink_long.
+; The source line is |1EAF10| JSL CheckDamageFromLink_long.
+; The source line is |1EB039| JSL CheckDamageFromLink_long.
+; The source line is |1EB0FF| JSL CheckDamageFromLink_long.
+; The source line is |1EB27B| JSL CheckDamageFromLink_long.
+; The source line is |1EB537| JSL CheckDamageFromLink_long.
+; The source line is |1EB944| JSL CheckDamageFromLink_long.
+; The source line is |1EC261| JSL CheckDamageFromLink_long.
+; The source line is |1EC2CE| JSL CheckDamageFromLink_long.
+; The source line is |1EC55C| JSL CheckDamageFromLink_long.
+; The source line is |1EDADC| JSL CheckDamageFromLink_long.
+; The source line is |1EDD6F| JSL CheckDamageFromLink_long.
+; The source line is |1EDF0C| JSL CheckDamageFromLink_long.
+; The source line is |1EF267| JSL CheckDamageFromLink_long.
 CheckDamageFromLink_long:
 |06F2B0| PHB
 |06F2B1| PHK
@@ -23272,6 +24288,16 @@ CheckDamageFromLink_long:
 
 ;===================================================================================================
 
+; The source line is |0694C4| JSR CheckDamageFromLink.
+; The source line is |06A670| JSR CheckDamageFromLink.
+; The source line is |06A8BB| JSR CheckDamageFromLink.
+; The source line is |06A92E| JSR CheckDamageFromLink.
+; The source line is |06B934| JSR CheckDamageFromLink.
+; The source line is |06CFD3| JSR CheckDamageFromLink.
+; The source line is |06D729| JSR CheckDamageFromLink.
+; The source line is |06D893| JSR CheckDamageFromLink.
+; The source line is |06E01A| JSR CheckDamageFromLink.
+; The source line is |06F2B3| JSR CheckDamageFromLink.
 CheckDamageFromLink:
 |06F2BA| LDA.w $0EF0,X
 |06F2BD| AND.b #$80
@@ -23369,6 +24395,9 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; The source line is |06F335| BNE CheckDamageFromLink_with_recoil.
+; The source line is |06F337| JSR CheckDamageFromLink_with_recoil.
+; The source line is |06F375| BEQ CheckDamageFromLink_with_recoil.
 #CheckDamageFromLink_with_recoil:
 |06F343| JSR TestSwordDamage
 
@@ -23452,6 +24481,13 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; The source line is |06F381| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F385| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F389| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F38D| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F391| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F395| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F470| JMP.w CheckDamageFromLink_apply_normal_recoil.
 #CheckDamageFromLink_apply_normal_recoil:
 |06F39B| LDA.b #$20
 |06F39D| JSR ApplyRecoilToLink
@@ -23484,6 +24520,8 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; The source line is |06F3AD| BNE CheckDamageFromLink_attempt_small_recoil.
+; The source line is |06F46D| JMP.w CheckDamageFromLink_attempt_small_recoil.
 #CheckDamageFromLink_attempt_small_recoil:
 |06F3B8| LDA.b $47
 |06F3BA| BNE .place_tink
@@ -23504,6 +24542,11 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; The source line is |06F340| JMP.w SpriteDamage_ExitWith00.
+; The source line is |06F351| JMP.w SpriteDamage_ExitWith00.
+; The source line is |06F3B3| BRA SpriteDamage_ExitWith00.
+; The source line is |06F3B6| BRA SpriteDamage_ExitWith00.
+; The source line is |06F463| JMP.w SpriteDamage_ExitWith00.
 SpriteDamage_ExitWith00:
 |06F3CD| LDA.b #$00
 
@@ -23511,6 +24554,7 @@ SpriteDamage_ExitWith00:
 
 ;===================================================================================================
 
+; The source line is |06EC04| JML AttemptDamageToLinkWithCollisionCheck.
 AttemptDamageToLinkWithCollisionCheck:
 |06F3D0| TXA
 |06F3D1| EOR.b $1A
@@ -23526,6 +24570,9 @@ AttemptDamageToLinkWithCollisionCheck:
 
 ;===================================================================================================
 
+; The source line is |06EC3C| JSR AttemptDamageToLinkPlusRecoil.
+; The source line is |06F1E8| JSR AttemptDamageToLinkPlusRecoil.
+; The source line is |06F428| JSR AttemptDamageToLinkPlusRecoil.
 #AttemptDamageToLinkPlusRecoil:
 |06F3E1| LDA.w $031F ; make sure Link has no iframes
 |06F3E4| ORA.w $037B ; and isn't invulnerable
@@ -23573,6 +24620,12 @@ AttemptDamageToLinkWithCollisionCheck:
 
 ;===================================================================================================
 
+; The source line is |1DD014| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1DEE59| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1DF091| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1E8413| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1E8A75| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1ED1B6| JSL AttemptDamageToLinkPlusRecoil_long.
 AttemptDamageToLinkPlusRecoil_long:
 |06F425| PHB
 |06F426| PHK
@@ -23586,6 +24639,7 @@ AttemptDamageToLinkPlusRecoil_long:
 
 ;===================================================================================================
 
+; The source line is |06F406| LDA.w BumpDamageGroups,Y.
 BumpDamageGroups:
 ;   mail:     G    B    R
 |06F42D| db $02, $01, $01 ; 0x00
@@ -23601,6 +24655,7 @@ BumpDamageGroups:
 
 ;===================================================================================================
 
+; The source line is |06F35D| JSR RecoilLinkAndTHUMP.
 RecoilLinkAndTHUMP:
 |06F44B| LDA.b #$30
 |06F44D| JSR ApplyRecoilToLink
@@ -23621,6 +24676,7 @@ RecoilLinkAndTHUMP:
 
 ;===================================================================================================
 
+; The source line is |06F370| JMP.w HelmasaurKing_ApplyRecoilIfEarlyPhase.
 HelmasaurKing_ApplyRecoilIfEarlyPhase:
 |06F466| LDA.w $0DB0,X
 |06F469| CMP.b #$03
@@ -23949,6 +25005,9 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |03EA0E| JSL SetupActionHitbox_long.
+; The source line is |1E8399| JSL SetupActionHitbox_long.
+; The source line is |1EB3BA| JSL SetupActionHitbox_long.
 SetupActionHitbox_long:
 |06F584| PHB
 |06F585| PHK
@@ -23980,6 +25039,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06F5FE| BMI SetupActionHitbox_spinning.
 SetupActionHitbox_spinning:
 |06F59A| LDA.b $22
 |06F59C| SEC
@@ -24011,6 +25071,7 @@ SetupActionHitbox_spinning:
 
 ;===================================================================================================
 
+; The source line is |06F5E9| BNE SetupActionHitbox_dashing.
 SetupActionHitbox_dashing:
 |06F5BD| LDA.b $2F
 |06F5BF| LSR A
@@ -24043,6 +25104,9 @@ SetupActionHitbox_dashing:
 
 ;===================================================================================================
 
+; The source line is |06EB9E| JSR SetupActionHitbox.
+; The source line is |06F2CE| JSR SetupActionHitbox.
+; The source line is |06F587| JSR SetupActionHitbox.
 SetupActionHitbox:
 |06F5E6| LDA.w $0372
 |06F5E9| BNE SetupActionHitbox_dashing
@@ -24204,6 +25268,13 @@ DoSpriteHitboxesFast:
 
 ;===================================================================================================
 
+; The source line is |06D73D| JSR ApplyRecoilToLink.
+; The source line is |06EBF1| JSR ApplyRecoilToLink.
+; The source line is |06F348| JSR ApplyRecoilToLink.
+; The source line is |06F39D| JSR ApplyRecoilToLink.
+; The source line is |06F3BE| JSR ApplyRecoilToLink.
+; The source line is |06F3EF| JSR ApplyRecoilToLink.
+; The source line is |06F44D| JSR ApplyRecoilToLink.
 ApplyRecoilToLink:
 |06F68E| PHA
 
@@ -24227,6 +25298,9 @@ ApplyRecoilToLink:
 
 ;===================================================================================================
 
+; The source line is |06EBF4| JSR PlaceWeaponTinkAtLink.
+; The source line is |06F33D| JSR PlaceWeaponTinkAtLink.
+; The source line is |06F3C9| JSR PlaceWeaponTinkAtLink.
 PlaceWeaponTinkAtLink:
 |06F6A5| LDA.w $0FAC
 |06F6A8| BNE .exit
@@ -24268,6 +25342,10 @@ PlaceWeaponTinkAtSprite:
 
 ;===================================================================================================
 
+; The source line is |059717| JSL PlaceWeaponTinkAtSprite_forced.
+; The source line is |05AB89| JSL PlaceWeaponTinkAtSprite_forced.
+; The source line is |06F1B3| JSL PlaceWeaponTinkAtSprite_forced.
+; The source line is |1E91C0| JSL PlaceWeaponTinkAtSprite_forced.
 #PlaceWeaponTinkAtSprite_forced:
 |06F6DB| LDA.w $0D10,X
 |06F6DE| CMP.b $E2
@@ -24577,6 +25655,14 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068034| JSR SetupSpriteHitbox.
+; The source line is |0683ED| JSR SetupSpriteHitbox.
+; The source line is |06AD22| JSR SetupSpriteHitbox.
+; The source line is |06E1E3| JSR SetupSpriteHitbox.
+; The source line is |06EBFC| JSR SetupSpriteHitbox.
+; The source line is |06F16A| JSR SetupSpriteHitbox.
+; The source line is |06F26E| JSR SetupSpriteHitbox.
+; The source line is |06F2D1| JSR SetupSpriteHitbox.
 SetupSpriteHitbox:
 |06F7F5| LDA.w $0F70,X
 |06F7F8| BMI .too_high
@@ -24632,6 +25718,17 @@ SetupSpriteHitbox:
 
 ;===================================================================================================
 
+; The source line is |068038| JSR CheckIfHitboxesOverlap.
+; The source line is |0683E6| JSR CheckIfHitboxesOverlap.
+; The source line is |06AD26| JSR CheckIfHitboxesOverlap.
+; The source line is |06BC72| JSR CheckIfHitboxesOverlap.
+; The source line is |06E1E7| JSR CheckIfHitboxesOverlap.
+; The source line is |06EBA5| JSR CheckIfHitboxesOverlap.
+; The source line is |06EBFF| JSR CheckIfHitboxesOverlap.
+; The source line is |06F16D| JSR CheckIfHitboxesOverlap.
+; The source line is |06F271| JSR CheckIfHitboxesOverlap.
+; The source line is |06F2D4| JSR CheckIfHitboxesOverlap.
+; The source line is |06F3DC| JSR CheckIfHitboxesOverlap.
 CheckIfHitboxesOverlap:
 |06F83C| PHX
 
@@ -24682,6 +25779,18 @@ CheckIfHitboxesOverlap:
 
 ;===================================================================================================
 
+; The source line is |05A282| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05D7FC| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05D85B| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05D956| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05DFE5| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05E560| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |0DC326| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |0DDAB7| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EEB3A| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EEF0B| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EEF84| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EF023| JSL AllocateOAMDeferToPlayer_long.
 AllocateOAMDeferToPlayer_long:
 |06F86A| PHB
 |06F86B| PHK
@@ -24695,6 +25804,9 @@ AllocateOAMDeferToPlayer_long:
 
 ;===================================================================================================
 
+; The source line is |06B8F0| JSR AllocateOAMDeferToPlayer.
+; The source line is |06BB2A| JSR AllocateOAMDeferToPlayer.
+; The source line is |06F86D| JSR AllocateOAMDeferToPlayer.
 AllocateOAMDeferToPlayer:
 |06F872| LDA.w $0F20,X
 |06F875| CMP.b $EE
@@ -24865,6 +25977,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06E3CE| JMP.w MeetYourDemise.
+; The source line is |06F8CD| BEQ MeetYourDemise.
+; The source line is |06F920| JSR MeetYourDemise.
 MeetYourDemise:
 |06F929| LDA.w $0E20,X
 |06F92C| CMP.b #$BE ; SPRITE BE
@@ -24990,6 +26105,8 @@ MeetYourDemise:
 
 ;===================================================================================================
 
+; The source line is |06E3CB| JMP.w ForcePrizeDrop.
+; The source line is |06FA5D| JSR ForcePrizeDrop.
 #ForcePrizeDrop:
 |06F9C2| TYA
 
@@ -25012,6 +26129,11 @@ MeetYourDemise:
 
 ;===================================================================================================
 
+; The source line is |06E3B2| JSR PrepareEnemyDrop.
+; The source line is |06F943| JSR PrepareEnemyDrop.
+; The source line is |06F98A| BEQ PrepareEnemyDrop.
+; The source line is |06F990| BNE PrepareEnemyDrop.
+; The source line is |06F994| BRA PrepareEnemyDrop.
 #PrepareEnemyDrop:
 |06F9D7| STA.w $0E20,X
 
@@ -25108,6 +26230,7 @@ MeetYourDemise:
 
 ;===================================================================================================
 
+; The source line is |1DF434| JSL ForcePrizeDrop_long.
 ForcePrizeDrop_long:
 |06FA5A| PHB
 |06FA5B| PHK
@@ -25155,6 +26278,7 @@ ItemDropBounceProps:
 
 ;===================================================================================================
 
+; The source line is |06F9D4| LDA.w PrizePackPrizes,Y.
 PrizePackPrizes:
 
 .pack_1
@@ -25287,6 +26411,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F8E2| JSR SpriteDraw_DeathPoof.
 SpriteDraw_DeathPoof:
 |06FB30| LDA.w $046C
 |06FB33| CMP.b #$04
@@ -25626,6 +26751,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06FC60| JSR SpriteDraw_FallingHelmaBeetle.
 SpriteDraw_FallingHelmaBeetle:
 |06FD1D| LDA.w $0E20,X
 |06FD20| CMP.b #$13 ; SPRITE 13
@@ -25848,6 +26974,29 @@ SpriteDraw_FallingHumanoid:
 
 ;===================================================================================================
 
+; The source line is |058DD3| JSL CorrectOAMEntries_long.
+; The source line is |0591AC| JSL CorrectOAMEntries_long.
+; The source line is |059CF8| JSL CorrectOAMEntries_long.
+; The source line is |05B5B5| JSL CorrectOAMEntries_long.
+; The source line is |05C150| JSL CorrectOAMEntries_long.
+; The source line is |05D851| JSL CorrectOAMEntries_long.
+; The source line is |05D994| JSL CorrectOAMEntries_long.
+; The source line is |05E626| JSL CorrectOAMEntries_long.
+; The source line is |05FEF2| JSL CorrectOAMEntries_long.
+; The source line is |05FF34| JSL CorrectOAMEntries_long.
+; The source line is |0DD7FA| JSL CorrectOAMEntries_long.
+; The source line is |0DD89A| JSL CorrectOAMEntries_long.
+; The source line is |1AFCE8| JSL CorrectOAMEntries_long.
+; The source line is |1D9BA1| JSL CorrectOAMEntries_long.
+; The source line is |1DB76E| JSL CorrectOAMEntries_long.
+; The source line is |1DBC87| JSL CorrectOAMEntries_long.
+; The source line is |1DFFF2| JSL CorrectOAMEntries_long.
+; The source line is |1E85C1| JSL CorrectOAMEntries_long.
+; The source line is |1E8894| JSL CorrectOAMEntries_long.
+; The source line is |1E8A7D| JSL CorrectOAMEntries_long.
+; The source line is |1E9BC3| JSL CorrectOAMEntries_long.
+; The source line is |1ED173| JSL CorrectOAMEntries_long.
+; The source line is |1ED9D3| JSL CorrectOAMEntries_long.
 CorrectOAMEntries_long:
 |06FEBA| PHB
 |06FEBB| PHK
@@ -25967,6 +27116,7 @@ CorrectOAMEntries:
 
 ;===================================================================================================
 
+; The source line is |06FEC2| JSR GetSpriteCoordinatesRelativeScreen.
 GetSpriteCoordinatesRelativeScreen:
 |06FF2C| STY.b $0B
 
@@ -25996,6 +27146,7 @@ GetSpriteCoordinatesRelativeScreen:
 
 ;===================================================================================================
 
+; The source line is |06FEF3| JSR CheckIfXOnScreen.
 CheckIfXOnScreen:
 |06FF4F| REP #$20
 
@@ -26010,6 +27161,7 @@ CheckIfXOnScreen:
 
 ;===================================================================================================
 
+; The source line is |06FF14| JSR CheckIfYOnScreen.
 CheckIfYOnScreen:
 |06FF5C| REP #$20
 
@@ -26050,6 +27202,24 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0694F7| JSR HandleSpriteRecoil_bank06.
+; The source line is |069608| JSR HandleSpriteRecoil_bank06.
+; The source line is |0696CF| JSR HandleSpriteRecoil_bank06.
+; The source line is |06981E| JSR HandleSpriteRecoil_bank06.
+; The source line is |0698F1| JSR HandleSpriteRecoil_bank06.
+; The source line is |069C3E| JSR HandleSpriteRecoil_bank06.
+; The source line is |069E2C| JSR HandleSpriteRecoil_bank06.
+; The source line is |069F24| JSR HandleSpriteRecoil_bank06.
+; The source line is |06A28D| JSR HandleSpriteRecoil_bank06.
+; The source line is |06A47A| JSR HandleSpriteRecoil_bank06.
+; The source line is |06A92B| JSR HandleSpriteRecoil_bank06.
+; The source line is |06CBC4| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D3B2| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D6EA| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D874| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D8D7| JSR HandleSpriteRecoil_bank06.
+; The source line is |06DDF4| JSR HandleSpriteRecoil_bank06.
+; The source line is |06E01D| JSR HandleSpriteRecoil_bank06.
 HandleSpriteRecoil_bank06:
 |06FF7E| LDA.w $0EA0,X
 |06FF81| BEQ .exit
