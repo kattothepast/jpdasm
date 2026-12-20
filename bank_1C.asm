@@ -14220,10 +14220,12 @@ Message_018A:
 
 ;===================================================================================================
 
+; The source line is |1CF3CC| CMP.w #MessageDataEnd.
 MessageDataEnd:
 
 ;===================================================================================================
 
+; The source line is |1CF39C| LDA.w TextCommandLengths-$F5,Y.
 TextCommandLengths:
 |1CF356| db 1, 1, 1, 1
 |1CF35A| db 1, 1, 1, 2
@@ -14242,6 +14244,7 @@ ExtendedTextCommandLengths:
 
 ;===================================================================================================
 
+; The source line is |028026| JSL CreateMessagePointers.
 CreateMessagePointers:
 |1CF37A| PHB
 |1CF37B| PHK
@@ -14515,6 +14518,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F47E| JSL SpinAndDie.
 SpinAndDie:
 |1CF5A3| PHB
 |1CF5A4| PHK
@@ -14592,6 +14596,10 @@ SpinAndDie:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1CF5B1| BEQ EXIT_1CF60D.
+; The source line is |1CF5CD| BNE EXIT_1CF60D.
+; The source line is |1CF5D3| BEQ EXIT_1CF60D.
+; The source line is |1CF644| BCS EXIT_1CF60D.
 #EXIT_1CF60D:
 |1CF60D| PLB
 
@@ -14632,6 +14640,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079C8C| JSL AncillaAdd_SwordBeam.
+; The source line is |08D801| JSL AncillaAdd_SwordBeam.
 AncillaAdd_SwordBeam:
 |1CF63B| PHB
 |1CF63C| PHK
@@ -14779,6 +14789,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08DDE9| JSL Ancilla0C_SwordBeam.
 Ancilla0C_SwordBeam:
 |1CF724| PHB
 |1CF725| PHK
@@ -15073,6 +15084,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08DDF7| JSL Ancilla0D_SpinAttackFullChargeSpark_long.
 Ancilla0D_SpinAttackFullChargeSpark_long:
 |1CF8BF| PHB
 |1CF8C0| PHK
@@ -15170,6 +15182,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079E32| JSL AncillaSpawn_SwordChargeSparkle.
 AncillaSpawn_SwordChargeSparkle:
 |1CF939| PHB
 |1CF93A| PHK
@@ -15332,6 +15345,7 @@ AncillaSpawn_SwordChargeSparkle:
 
 ;===================================================================================================
 
+; The source line is |1CF752| JSR SwordBeam_Move_X.
 SwordBeam_Move_X:
 |1CF9F7| TXA
 |1CF9F8| CLC
@@ -15346,6 +15360,8 @@ SwordBeam_Move_X:
 
 ;===================================================================================================
 
+; The source line is |1CF74F| JSR SwordBeam_Move_Y.
+; The source line is |1CF9FC| JSR SwordBeam_Move_Y.
 SwordBeam_Move_Y:
 |1CFA03| LDA.w $0C22,X
 |1CFA06| ASL A
@@ -15385,6 +15401,7 @@ SwordBeam_Move_Y:
 
 ;===================================================================================================
 
+; The source line is |09F3D9| JSL PrepareToDie.
 PrepareToDie:
 |1CFA2F| PHB
 |1CFA30| PHK
@@ -15484,6 +15501,7 @@ RushToTerminateReceiveItem:
 
 ;===================================================================================================
 
+; The source line is |08BBF9| JSL DashTremor_Twiddle.
 DashTremor_Twiddle:
 |1CFABE| LDY.w $0C72,X
 
@@ -15579,6 +15597,8 @@ DashTremor_Twiddle:
 
 ;===================================================================================================
 
+; The source line is |08B4A0| LDA.l BombosBlastRandomPosition+0,X.
+; The source line is |08B4A8| LDA.l BombosBlastRandomPosition+3,X.
 BombosBlastRandomPosition:
 |1CFB3A| db $B6, $5D, $A1, $30, $69, $B5, $A3, $24
 |1CFB42| db $96, $AC, $73, $5F, $92, $48, $52, $81
@@ -15638,6 +15658,10 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |08EBB6| ADC.l SomariaBlockFission.offset_y,X.
+; The source line is |08EBBF| ADC.l SomariaBlockFission.offset_x,X.
+; The source line is |08EBCB| LDA.l SomariaBlockFission.char,X.
+; The source line is |08EBD2| LDA.l SomariaBlockFission.prop,X.
 SomariaBlockFission:
 .offset_y
 |1CFC82| dw -10, -10,   2,   2,  -8,   0,  -8,   0
@@ -15657,6 +15681,7 @@ SomariaBlockFission:
 
 ;===================================================================================================
 
+; The source line is |02822E| JSL CheckIfBunny.
 CheckIfBunny:
 ; Why is recoil even checked for?
 |1CFCE2| LDA.b $5D
@@ -15712,6 +15737,7 @@ DeleteWaterfallSplashes:
 
 ;===================================================================================================
 
+; The source line is |088220| JSL Ancilla_TerminateOffScreen.
 Ancilla_TerminateOffScreen:
 |1CFD11| LDA.w $0BFA,Y
 |1CFD14| STA.b $0C
@@ -15752,6 +15778,8 @@ Ancilla_TerminateOffScreen:
 
 ;===================================================================================================
 
+; The source line is |0582E0| JSL PrepAndSetForcedYItem.
+; The source line is |1DFCC8| JSL PrepAndSetForcedYItem.
 PrepAndSetForcedYItem:
 |1CFD45| PHX
 
@@ -15791,6 +15819,24 @@ PrepAndSetForcedYItem:
 
 ;===================================================================================================
 
+; The source line is |01CF3B| JSL PrepAndDisplayMessage.
+; The source line is |01EB9C| JSL PrepAndDisplayMessage.
+; The source line is |01EC31| JSL PrepAndDisplayMessage.
+; The source line is |01ED9A| JSL PrepAndDisplayMessage.
+; The source line is |028102| JSL PrepAndDisplayMessage.
+; The source line is |02883C| JSL PrepAndDisplayMessage.
+; The source line is |029C94| JSL PrepAndDisplayMessage.
+; The source line is |029CDF| JSL PrepAndDisplayMessage.
+; The source line is |02A005| JSL PrepAndDisplayMessage.
+; The source line is |02A481| JSL PrepAndDisplayMessage.
+; The source line is |07A925| JSL PrepAndDisplayMessage.
+; The source line is |07B0CC| JSL PrepAndDisplayMessage.
+; The source line is |07B50A| JSL PrepAndDisplayMessage.
+; The source line is |08C5FE| JSL PrepAndDisplayMessage.
+; The source line is |08CD3A| JSL PrepAndDisplayMessage.
+; The source line is |09A00B| JSL PrepAndDisplayMessage.
+; The source line is |09A683| JSL PrepAndDisplayMessage.
+; The source line is |1BBD00| JML PrepAndDisplayMessage.
 PrepAndDisplayMessage:
 |1CFD69| LDA.b $10
 |1CFD6B| CMP.b #$0E
@@ -15813,6 +15859,7 @@ PrepAndDisplayMessage:
 
 ;===================================================================================================
 
+; The source line is |1ECE87| JSL AncillaAdd_SwordChargeSparkle_preserveX.
 AncillaAdd_SwordChargeSparkle_preserveX:
 |1CFD83| PHB ; [DUMB] Why even push the bank...?
 |1CFD84| PHK

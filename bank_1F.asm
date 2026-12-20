@@ -2,6 +2,10 @@ org $1F8000
 
 ;===================================================================================================
 
+; The source line is |018745| LDA.l RoomData_ObjectDataPointers+1,X.
+; The source line is |01874B| LDA.l RoomData_ObjectDataPointers+0,X.
+; The source line is |01883E| LDA.l RoomData_ObjectDataPointers+1,X.
+; The source line is |018844| LDA.l RoomData_ObjectDataPointers+0,X.
 RoomData_ObjectDataPointers:
 |1F8000| dl RoomDataTiles_0000
 |1F8003| dl RoomDataTiles_0001
@@ -326,6 +330,10 @@ RoomData_ObjectDataPointers:
 
 ;===================================================================================================
 
+; The source line is |01B6C5| LDA.l RoomData_DoorDataPointers+1,X.
+; The source line is |01B6CB| LDA.l RoomData_DoorDataPointers+0,X.
+; The source line is |01B7F7| LDA.l RoomData_DoorDataPointers+1,X.
+; The source line is |01B7FD| LDA.l RoomData_DoorDataPointers+0,X.
 RoomData_DoorDataPointers:
 |1F83C0| dl RoomDataDoors_0000
 |1F83C3| dl RoomDataDoors_0001

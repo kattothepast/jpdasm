@@ -14,6 +14,9 @@ CREDITS_AUX_POINTER = $2900
 
 ;===================================================================================================
 
+; The source line is |008901| LDA.b #SamplePointers.
+; The source line is |008905| LDA.b #>SamplePointers.
+; The source line is |008909| LDA.b #^SamplePointers.
 SamplePointers:
 |198000| dw $0070, SAMPLE_POINTERS ; Transfer size, transfer address
 
