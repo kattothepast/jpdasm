@@ -594,14 +594,14 @@ Module08_00_LoadProperties:
 |028355| CMP.b #$F2 ; SONG F2 - half volume
 |028357| BEQ .continue_with_music
 
-; Use overture theme for aga defeated
+; Light World song once Zelda is rescued (GAMESTATE >= 2)
 |028359| LDX.b #$02 ; SONG 02
 
-|02835B| LDA.l $7EF3C5
+|02835B| LDA.l $7EF3C5 ; GAMESTATE
 |02835F| CMP.b #$02
 |028361| BCS .death_mountain
 
-; otherwise, use legends theme, maybe
+; Before Zelda is rescued, use the rain song
 |028363| LDX.b #$03 ; SONG 03
 
 .death_mountain
@@ -4744,8 +4744,8 @@ Module0D_RestoreModule:
 |029856| STZ.b $11
 |029858| STZ.b $B0
 
-|02985A| LDA.w $010C
-|02985D| STA.b $10
+|02985A| LDA.w $010C ; MODECACHE
+|02985D| STA.b $10 ; MODE
 
 |02985F| CMP.b #$09
 |029861| BNE .exit
@@ -4862,7 +4862,7 @@ PrepExitWithSpotlight:
 |0298E4| CMP.b #$03 ; SONG 03
 |0298E6| BNE .check_if_half_vol
 
-|0298E8| LDA.l $7EF3C5
+|0298E8| LDA.l $7EF3C5 ; GAMESTATE; song 03 is rain before Zelda is rescued
 |0298EC| CMP.b #$02
 |0298EE| BCC .rain_state
 
@@ -5079,7 +5079,7 @@ Module10_00_OpenIris:
 pool Module11_UnderworldFallingEntrance
 
 .vectors
-|0299E8| dw Module_11_00_SetSongAndInit        ; 0x00
+|0299E8| dw Module11_00_SetSongAndInit         ; 0x00
 |0299EA| dw PaletteFilter_bounce               ; 0x01
 |0299EC| dw Module11_02_LoadEntrance           ; 0x02
 |0299EE| dw UnderworldTransition_LoadSpriteGFX ; 0x03
@@ -5090,8 +5090,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Falling underworld entrance. Steps SUBSUB ($B0).
 Module11_UnderworldFallingEntrance:
-|0299F4| LDA.b $B0
+|0299F4| LDA.b $B0 ; SUBSUB
 |0299F6| ASL A
 |0299F7| TAX
 
@@ -5101,20 +5102,21 @@ Module11_UnderworldFallingEntrance:
 
 ;===================================================================================================
 
-Module_11_00_SetSongAndInit:
-|0299FC| LDX.w $010E
+Module11_00_SetSongAndInit:
+|0299FC| LDX.w $010E ; ENTRANCE
 
 |0299FF| LDA.l EntranceData.song,X
 |029A03| CMP.b #$03 ; SONG 03
 |029A05| BNE .fade
 
-|029A07| LDA.l $7EF3C5
+; Song 03 is the overworld rain song. Keep it while GAMESTATE is below Zelda rescued.
+|029A07| LDA.l $7EF3C5 ; GAMESTATE
 |029A0B| CMP.b #$02
 |029A0D| BCC .rain_state
 
 .fade
 |029A0F| LDA.b #$F1 ; SONG F1 - fade
-|029A11| STA.w $012C
+|029A11| STA.w $012C ; SONG
 
 .rain_state
 |029A14| JMP.w ResetTransitionPropsAndAdvance_ResetInterface
@@ -5351,8 +5353,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Pendant boss victory. Steps SUBMODE ($11), then runs sprites and Link.
 Module13_PendantBossVictory:
-|029B45| LDA.b $11
+|029B45| LDA.b $11 ; SUBMODE
 |029B47| ASL A
 |029B48| TAX
 
@@ -5500,7 +5503,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 
 Module15_MirrorWarpFromAga:
-|029BF7| LDA.b $11
+|029BF7| LDA.b $11 ; SUBMODE
 |029BF9| ASL A
 |029BFA| TAX
 
@@ -5826,8 +5829,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Crystal boss victory. Steps SUBMODE ($11), then runs sprites and Link.
 Module16_CrystalBossVictory:
-|029D81| LDA.b $11
+|029D81| LDA.b $11 ; SUBMODE
 |029D83| ASL A
 |029D84| TAX
 
@@ -5886,7 +5890,7 @@ pool Module18_GanonEmerges
 |029DC7| dw Module18_03_InitializePyramid  ; 0x03
 |029DC9| dw Module18_04_LoadOverworld      ; 0x04
 |029DCB| dw Module18_05_InitializeBat      ; 0x05
-|029DCD| dw EXIT_029EB7                    ; 0x06
+|029DCD| dw Module18_06_HoldForBat         ; 0x06
 |029DCF| dw Module18_07_WaitForBat         ; 0x07
 |029DD1| dw Module18_08_Landing            ; 0x08
 
@@ -5954,7 +5958,7 @@ Module18_GanonEmerges:
 
 |029E18| SEP #$20
 
-|029E1A| LDA.w $0200
+|029E1A| LDA.w $0200 ; INTSUB
 |029E1D| ASL A
 |029E1E| TAX
 
@@ -6077,6 +6081,8 @@ Module18_05_InitializeBat:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No-op hold. BatCrash_StallTheInevitable advances INTSUB when the bat delay ends.
+Module18_06_HoldForBat:
 #EXIT_029EB7:
 |029EB7| RTS
 
@@ -6122,8 +6128,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Triforce room. Steps SUBSUB ($B0).
 Module19_TriforceRoom:
-|029EE3| LDA.b $B0
+|029EE3| LDA.b $B0 ; SUBSUB
 |029EE5| ASL A
 |029EE6| TAX
 
@@ -15627,11 +15634,11 @@ LoadUnderworldEntrance:
 |02D7DE| LDA.w EntranceData.song,X
 |02D7E1| STA.w $0132
 
-; was the song requested the legends theme?
+; Song 03 is rain. After Zelda is rescued, replace it with the caves song.
 |02D7E4| CMP.b #$03 ; SONG 03
 |02D7E6| BNE .no_song_override
 
-|02D7E8| LDA.l $7EF3C5 ; have we rescued zelda?
+|02D7E8| LDA.l $7EF3C5 ; GAMESTATE; Zelda rescued at 2
 |02D7EC| CMP.b #$02
 |02D7EE| BCC .no_song_override
 
