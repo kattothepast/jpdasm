@@ -19608,6 +19608,7 @@ DifferenceFor6BLowNibble:
 |07E04B| db $07, $06, $05, $04, $03, $02, $01, $00 ; ◢
 |07E053| db $00, $01, $02, $03, $04, $05, $06, $07 ; ◣
 
+; FlagMovingIntoSlopes_Vertical indexes Y as 2, or 3 when $0C AND $04 is zero, then ORs the byte with $10 and TSBs $6B. FlagMovingIntoSlopes_Horizontal indexes Y as 0, or 1 when $6E AND $02 is zero, then ORs the byte with $20 and TSBs $6B.
 FlagFor6BLowNibble:
 |07E05B| db $08 ; ◥
 |07E05C| db $04 ; ◤
@@ -20443,12 +20444,14 @@ SwimmingAccelAndThrustChange:
 |07E3F7| dw   4,  -6, -12,  -6
 |07E3FF| dw  10, -16, -12,  -6
 
+; Indexed by X when the thrust value is zero or not positive. The loaded byte is ANDed with $67, and the result is stored in $67 and $26.
 SwimmingThrustDirectionMask:
 |07E407| db $F3
 |07E408| db $FF
 |07E409| db $FC
 |07E40A| db $FF
 
+; Indexed by X plus $0338,X, doubled, on the positive-thrust path. The loaded word is ORed with $67 and stored in $67.
 SwimmingThrustDirectionBit:
 |07E40B| dw $0008
 |07E40D| dw $0004
@@ -24338,18 +24341,22 @@ Palettes_BlueThunder1:
 ; #RRGGBB :  202010, 383018, 504028, 685028, B0F8F8, 2050B0, 88B0F0
 |07F97B| dw  $0884,  $0CC7,  $150A,  $154D,  $7FF6,  $5944,  $7AD1
 
+; The caller copies words by Y into $7EC570,X, with Y stepping by 2 and X from 2 to $10.
 Palettes_BlueThunder2:
 ; #RRGGBB :  202010, 383018, 504028, 685028, F8F8B0, 88B0F0, 786840
 |07F989| dw  $0884,  $0CC7,  $150A,  $154D,  $5BFF,  $7AD1,  $21AF
 
+; The caller copies words by Y into $7EC590,X, with Y stepping by 2 and X from 2 to $10.
 Palettes_BlueThunder3:
 ; #RRGGBB :  202020, 003090, 3060C0, 6898F8, 00F8F8, 2050B0, 0088F8
 |07F997| dw  $1084,  $48C0,  $6186,  $7E6D,  $7FE0,  $5944,  $7E20
 
+; The caller copies words by Y into $7EC5E0,X, with Y stepping by 2 and X from 2 to $10.
 Palettes_BlueThunder4:
 ; #RRGGBB :  202020, 700000, C81020, F84050, 00F8F8, 2050B0, 0088F8
 |07F9A5| dw  $1084,  $000E,  $1059,  $291F,  $7FE0,  $5944,  $7E20
 
+; The caller copies words by Y into $7EC5F0,X, with Y stepping by 2 and X from 2 to $10.
 Palettes_BlueThunder5:
 ; #RRGGBB :  202020, 404028, 605830, 786840, B0F8F8, 605038, 88B0F0
 |07F9B3| dw  $1084,  $1508,  $196C,  $21AF,  $7FF6,  $1D4C,  $7AD1

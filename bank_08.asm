@@ -93,6 +93,7 @@ pool AncillaAdd_FireRodShot
 |088054| db   0,   0, -48,  48
 |088058| db   0,   0, -64,  64
 
+; The Ancilla $01 path indexes by X plus ($7EF359 minus 2) shifted left twice, and stores the byte in $0C22,Y. The later spawn indexes by $0FB5 and stores the byte in $0C22,Y.
 #SomariaBulletSpeedY:
 |08805C| db -40,  40,   0,   0
 |088060| db -48,  48,   0,   0
@@ -4518,6 +4519,7 @@ BombTimers:
 |089547| db   4,   4,   4,   6
 |08954B| db   6,   6,   6
 
+; Two callers index by $0C5E,X. AncillaDraw_BlastWallBlast indexes by $7F0000,X. Each caller uses the loaded byte as the index for BombDraw.data_offset.
 BombAnimationSteps:
 |08954E| db $00, $01, $02, $03
 |089552| db $02, $03, $04, $05
