@@ -4296,6 +4296,7 @@ BitMasks:
 |0098C4| dw $2000 ; Eastern Palace
 |0098C6| dw $1000 ; Desert Palace
 
+; Continues the BitMasks words from Agahnim's Tower. The moving-wall path ANDs $0403 with DoorFlagMasks-1,Y.
 DoorFlagMasks:
 |0098C8| dw $0800 ; Agahnim's Tower
 |0098CA| dw $0400 ; Swamp Palace
@@ -4310,6 +4311,7 @@ DoorFlagMasks:
 |0098DC| dw $0002
 |0098DE| dw $0001
 
+; Bitwise complements of the BitMasks and DoorFlagMasks words. One caller ANDs BitMasksInverted,Y with $068C.
 BitMasksInverted:
 |0098E0| dw $7FFF ; Sewers
 |0098E2| dw $BFFF ; Hyrule Castle
@@ -4410,6 +4412,7 @@ DoorTilemapPositions_NorthWall:
 |009986| dw $03BC
 |009988| dw $03DC
 
+; RoomDraw loads DoorTilemapPositions_NorthMiddle,X into Y.
 DoorTilemapPositions_NorthMiddle:
 |00998A| dw $121C
 |00998C| dw $123C
@@ -4418,6 +4421,7 @@ DoorTilemapPositions_NorthMiddle:
 |009992| dw $13BC
 |009994| dw $13DC
 
+; RoomDraw_Door_South loads DoorTilemapPositions_SouthMiddle,X into Y and stores it in $08.
 DoorTilemapPositions_SouthMiddle:
 |009996| dw $0D1C
 |009998| dw $0D3C
@@ -4429,11 +4433,13 @@ DoorTilemapPositions_SouthMiddle:
 |0099A4| dw $1D3C
 |0099A6| dw $1D5C
 
+; Compared with the door tilemap address masked by $1FFF. An address at or above this word takes the one-sided door path.
 DoorTilemapPositions_LowerLayerEntrance:
 |0099A8| dw $1B9C
 |0099AA| dw $1BBC
 |0099AC| dw $1BDC
 
+; RoomDraw_Door_West loads DoorTilemapPositions_WestWall,X into Y and stores it in $08.
 DoorTilemapPositions_WestWall:
 |0099AE| dw $0784
 |0099B0| dw $0F84
@@ -4442,6 +4448,7 @@ DoorTilemapPositions_WestWall:
 |0099B6| dw $0F8A
 |0099B8| dw $178A
 
+; One caller loads DoorTilemapPositions_WestMiddle,X into Y after setting $0460 bit $0010.
 DoorTilemapPositions_WestMiddle:
 |0099BA| dw $07C4
 |0099BC| dw $0FC4
@@ -4450,6 +4457,7 @@ DoorTilemapPositions_WestMiddle:
 |0099C2| dw $0FCA
 |0099C4| dw $17CA
 
+; RoomDraw_Door_East loads DoorTilemapPositions_EastMiddle,X into Y and stores it in $08.
 DoorTilemapPositions_EastMiddle:
 |0099C6| dw $07B4
 |0099C8| dw $0FB4
@@ -4458,6 +4466,7 @@ DoorTilemapPositions_EastMiddle:
 |0099CE| dw $0FAE
 |0099D0| dw $17AE
 
+; Compared with the door tilemap address masked by $07FF. An address at or above this word takes the one-sided door path.
 DoorTilemapPositions_EastWall:
 |0099D2| dw $07F4
 |0099D4| dw $0FF4
@@ -4594,6 +4603,7 @@ PartnerDoorSelfLocation:
 |009ABA| dw $0002, $0012, $0022, $0032, $0042, $0052 ; East
 |009AC6| dw $0063, $0073, $0083, $0093, $00A3, $00B3 ; West
 
+; On a PartnerDoorSelfLocation match, the word at the same index is stored in $00.
 PartnerDoorLocation:
 |009AD2| dw $0061, $0071, $0081, $0091, $00A1, $00B1 ; North
 |009ADE| dw $0000, $0010, $0020, $0030, $0040, $0050 ; South
@@ -4658,10 +4668,12 @@ WaterOverlayHDMAPositionOffset:
 |009B3E| dw $0004
 |009B40| dw $0005
 
+; Indexed by $B2 or $B4 doubled. The loaded word is stored in $0686 or $0684.
 WaterOverlayHDMASize:
 |009B42| dw $0020
 |009B44| dw $0030
 
+; Indexed by $B4 doubled. The loaded word is stored in $04.
 WaterOverlayObjectCount:
 |009B46| dw $0040
 |009B48| dw $0050
@@ -8503,18 +8515,21 @@ DoorAnimGFXDataOffset_North:
 |00CF28| dw RoomDrawObjectData.obj3082 ; Shutters
 |00CF2A| dw RoomDrawObjectData.obj309A ; Lower layer key door
 
+; Door type $44 advances the index by 2 before the word is loaded into Y.
 DoorAnimGFXDataOffset_South:
 |00CF2C| dw RoomDrawObjectData.obj30B2 ; Lower layer shutter
 |00CF2E| dw RoomDrawObjectData.obj30CA ; Key doors
 |00CF30| dw RoomDrawObjectData.obj30E2 ; Shutters
 |00CF32| dw RoomDrawObjectData.obj30FA ; Lower layer key door
 
+; Door type $44 advances the index by 2 before the word is loaded into Y.
 DoorAnimGFXDataOffset_West:
 |00CF34| dw RoomDrawObjectData.obj3112 ; Lower layer shutter
 |00CF36| dw RoomDrawObjectData.obj312A ; Key doors
 |00CF38| dw RoomDrawObjectData.obj3142 ; Shutters
 |00CF3A| dw RoomDrawObjectData.obj315A ; Lower layer key door
 
+; Door type $44 advances the index by 2 before the word is loaded into Y.
 DoorAnimGFXDataOffset_East:
 |00CF3C| dw RoomDrawObjectData.obj3172 ; Lower layer shutter
 |00CF3E| dw RoomDrawObjectData.obj318A ; Key doors
