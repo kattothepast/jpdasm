@@ -123,6 +123,7 @@ site INSTRUMENT_DATA
 ;---------------------------------------------------------------------------------------------------
 
 ; stacc and attack table (dumb that it's here)
+; The source line is |19FF77:0BA9| mov.w A, NoteStacc+Y.
 NoteStacc:
 |19FBB2:3D96| db $32, $65, $7F, $98, $B2, $CB, $E5, $FC
 

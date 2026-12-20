@@ -3039,6 +3039,12 @@ TextGFX:
 ;   0 = advance without copying
 ;   1 = copy byte
 ;===================================================================================================
+; The source line is |0EF52C| LDA.l TextCharMasks+0,X.
+; The source line is |0EF533| LDA.l TextCharMasks+2,X.
+; The source line is |0EF53A| LDA.l TextCharMasks+4,X.
+; The source line is |0EFCC0| LDA.l TextCharMasks+0,X.
+; The source line is |0EFCC7| LDA.l TextCharMasks+2,X.
+; The source line is |0EFCCE| LDA.l TextCharMasks+4,X.
 TextCharMasks:
 
 .char00 ; あ
@@ -6935,6 +6941,7 @@ Epilogue_SpriteDraw_AnimateRunningKidAndLocksmith:
 
 ;===================================================================================================
 ; Advances SPR0MISCA ($0D90,X) through the timer/pose tables, looping steps $08->$06, $16->$15, and $1C->$1B. Pose $FF uses FRAME
+; The source line is |0ED6CD| JSR Epilogue_SpriteDraw_AnimateLostWoodsThief.
 Epilogue_SpriteDraw_AnimateLostWoodsThief:
 |0ED075| JSR Epilogue_SpriteDraw_DrawShadow.parameterized_priority
 
@@ -7107,6 +7114,30 @@ endpool
 ;   A = object count
 ;   Y = index of pointer
 ;---------------------------------------------------------------------------------------------------
+; The source line is |0EC8DB| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0EC8F5| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0EC909| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0EC98F| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0EC9E1| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ECB3F| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ECB6C| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ECB89| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ECCEF| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ECD20| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ECDBA| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ECFEF| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED246| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED27C| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED310| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED3B5| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED3C0| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED3E4| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED517| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED558| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED6C8| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED748| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED7DF| JSR Epilogue_SpriteDraw_Single.
+; The source line is |0ED852| JSR Epilogue_SpriteDraw_Single.
 Epilogue_SpriteDraw_Single:
 |0ED133| PHA
 |0ED134| PHY
@@ -10703,6 +10734,8 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 ; $C8 = credits vram
 ;---------------------------------------------------------------------------------------------------
+; The source line is |0EE6E9| JSR Credits_AddNextAttribution.
+; The source line is |0EE7C0| JSR Credits_AddNextAttribution.
 Credits_AddNextAttribution:
 |0EE7FC| PHB
 |0EE7FD| PHK
@@ -11546,6 +11579,15 @@ NULL_0EEDFB:
 ;===================================================================================================
 
 ; Shared entry. Saves the bank, calls .main, restores the bank, and returns with RTL.
+; The source line is |00FA02| JSL RenderText.
+; The source line is |028484| JSL RenderText.
+; The source line is |029CBD| JSL RenderText.
+; The source line is |029CF0| JSL RenderText.
+; The source line is |02A009| JSL RenderText.
+; The source line is |02A01C| JSL RenderText.
+; The source line is |09F497| JSL RenderText.
+; The source line is |0CF0A2| JSL RenderText.
+; The source line is |0CF6C3| JSL RenderText.
 RenderText:
 ; The load table entries are |00F890| db ^Module0E_02_RenderText, |00F884| db >Module0E_02_RenderText, and |00F878| db Module0E_02_RenderText.
 #Module0E_02_RenderText:
@@ -14542,6 +14584,12 @@ RenderText_SetDrawParameters:
 ;===================================================================================================
 ; Creates stripes for NMI
 ;===================================================================================================
+; The source line is |0EF10C| JSR RenderText_DrawBorderRow.
+; The source line is |0EF119| JSR RenderText_DrawBorderRow.
+; The source line is |0EF123| JSR RenderText_DrawBorderRow.
+; The source line is |0EF15A| JSR RenderText_DrawBorderRow.
+; The source line is |0EF171| JSR RenderText_DrawBorderRow.
+; The source line is |0EF188| JSR RenderText_DrawBorderRow.
 RenderText_DrawBorderRow:
 |0EFBF7| REP #$30
 
@@ -14715,6 +14763,7 @@ RenderText_DrawACharacter:
 ; This stores the running count of those bits in CHRDATAOFF ($7F5B00), so
 ; RenderText_DecompressAndDrawSingle can add the word to TextGFX and find that glyph.
 ;===================================================================================================
+; The source line is |028022| JSL BuildTextCharOffsets.
 BuildTextCharOffsets:
 |0EFCB2| PHB
 
@@ -14892,6 +14941,7 @@ Command7BTiles:
 ;===================================================================================================
 
 ; the actual value is -1, since it's decremented immediately
+; The source line is |0EFA92| LDA.w RenderText_WaitTimers,X.
 RenderText_WaitTimers:
 |0EFD5C| dw $001F ;  30
 |0EFD5E| dw $003F ;  62
@@ -14913,6 +14963,9 @@ RenderText_WaitTimers:
 ;===================================================================================================
 
 ; Indexed by the low 2 bits of the caller; added to MSGPXL ($1CE6)
+; The source line is |0EF356| LDA.w RenderText_PixelAdvance,X.
+; The source line is |0EF3BA| LDA.w RenderText_PixelAdvance,X.
+; The source line is |0EF495| LDA.w RenderText_PixelAdvance,Y.
 RenderText_PixelAdvance:
 |0EFD7C| db $08
 |0EFD7D| db $03

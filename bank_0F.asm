@@ -6,6 +6,38 @@ org $0F8000
 ; Each word is a tile definition that goes directly into VRAM
 ; Tiles are ordered top-left, top-right, bottom-left, bottom-right
 ;===================================================================================================
+; The source line is |008864| LDA.l Map16Definitions,X.
+; The source line is |02F1BA| LDA.l Map16Definitions+0,X.
+; The source line is |02F1C1| LDA.l Map16Definitions+2,X.
+; The source line is |02F1CA| LDA.l Map16Definitions+4,X.
+; The source line is |02F1D1| LDA.l Map16Definitions+6,X.
+; The source line is |02F282| LDA.l Map16Definitions+0,X.
+; The source line is |02F289| LDA.l Map16Definitions+4,X.
+; The source line is |02F292| LDA.l Map16Definitions+2,X.
+; The source line is |02F299| LDA.l Map16Definitions+6,X.
+; The source line is |02FA8B| LDA.b #^Map16Definitions.
+; The source line is |02FA9C| LDA.b #^Map16Definitions.
+; The source line is |02FB7F| LDA.w Map16Definitions+0,Y.
+; The source line is |02FB86| LDA.w Map16Definitions+4,Y.
+; The source line is |02FB8F| LDA.w Map16Definitions+2,Y.
+; The source line is |02FB96| LDA.w Map16Definitions+6,Y.
+; The source line is |04E88E| LDA.l Map16Definitions,X.
+; The source line is |04E928| LDA.l Map16Definitions,X.
+; The source line is |1BBC2C| LDA.l Map16Definitions+2,X.
+; The source line is |1BBC4B| LDA.l Map16Definitions+0,X.
+; The source line is |1BBCC1| LDA.l Map16Definitions+4,X.
+; The source line is |1BBCCA| LDA.l Map16Definitions+6,X.
+; The source line is |1BBEF5| LDA.l Map16Definitions+0,X.
+; The source line is |1BBF22| LDA.l Map16Definitions+0,X.
+; The source line is |1BC040| LDA.l Map16Definitions+0,X.
+; The source line is |1BC9B2| LDA.l Map16Definitions+0,X.
+; The source line is |1BC9B9| LDA.l Map16Definitions+2,X.
+; The source line is |1BC9C0| LDA.l Map16Definitions+4,X.
+; The source line is |1BC9C7| LDA.l Map16Definitions+6,X.
+; The source line is |1BCA3F| LDA.l Map16Definitions+0,X.
+; The source line is |1BCA46| LDA.l Map16Definitions+2,X.
+; The source line is |1BCA4D| LDA.l Map16Definitions+4,X.
+; The source line is |1BCA54| LDA.l Map16Definitions+6,X.
 Map16Definitions:
 ;                                         Object ID       tile names
 |0F8000| dw $7031, $7030, $7004, $7003 ; MAP16 0000 : 031, 030, 004, 003
@@ -4059,6 +4091,7 @@ CustomUnderworldTileTypes:
 ; The $7EFF40/$7EFF80 window is filled separately by LoadUnderworldTileTypes
 ;===================================================================================================
 
+; The source line is |028070| JSL LoadDefaultTileTypes.
 LoadDefaultTileTypes:
 |0FFD2A| REP #$20
 
@@ -4094,6 +4127,10 @@ LoadDefaultTileTypes:
 ;===================================================================================================
 
 ; CODE: copies the BGSET2 ($0AA2) custom tile-type set into $7EFF40 and $7EFF80
+; The source line is |028177| JSL LoadUnderworldTileTypes.
+; The source line is |028BF3| JSL LoadUnderworldTileTypes.
+; The source line is |029315| JSL LoadUnderworldTileTypes.
+; The source line is |029A80| JSL LoadUnderworldTileTypes.
 LoadUnderworldTileTypes:
 |0FFD65| PHB
 |0FFD66| PHK

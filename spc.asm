@@ -417,6 +417,9 @@ HandleNote:
 ; Writes value A to DSP register Y
 ; if the channel is enabled
 ;===================================================================================================
+; The source line is |19FDB7:09E9| call WriteToDSP_Checked.
+; The source line is |1A838F:0FC1| call WriteToDSP_Checked.
+; The source line is |1A842A:105C| call WriteToDSP_Checked.
 WriteToDSP_Checked:
 |19FDBD:09EF| push A
 
@@ -429,6 +432,34 @@ WriteToDSP_Checked:
 ;===================================================================================================
 ; Writes value A to DSP register Y
 ;===================================================================================================
+; The source line is |19FBF2:0824| call WriteToDSP.
+; The source line is |19FBF7:0829| call WriteToDSP.
+; The source line is |19FBFE:0830| call WriteToDSP.
+; The source line is |19FDD0:0A02| call WriteToDSP.
+; The source line is |19FDD7:0A09| call WriteToDSP.
+; The source line is |19FDDE:0A10| call WriteToDSP.
+; The source line is |1A81E2:0E14| call WriteToDSP.
+; The source line is |1A821F:0E51| call WriteToDSP.
+; The source line is |1A8226:0E58| call WriteToDSP.
+; The source line is |1A8233:0E65| jmp WriteToDSP.
+; The source line is |1A86B1:12E3| call WriteToDSP.
+; The source line is |1A86C6:12F8| call WriteToDSP.
+; The source line is |1A86F6:1328| call WriteToDSP.
+; The source line is |1A871C:134E| call WriteToDSP.
+; The source line is |1A8769:139B| call WriteToDSP.
+; The source line is |1A8770:13A2| call WriteToDSP.
+; The source line is |1A8778:13AA| call WriteToDSP.
+; The source line is |1A877F:13B1| call WriteToDSP.
+; The source line is |1A87C2:13F4| call WriteToDSP.
+; The source line is |1A8804:1436| call WriteToDSP.
+; The source line is |1A8997:15C9| call WriteToDSP.
+; The source line is |1A8A1B:164D| call WriteToDSP.
+; The source line is |1A8A2D:165F| call WriteToDSP.
+; The source line is |1A8A37:1669| call WriteToDSP.
+; The source line is |1A8AB1:16E3| call WriteToDSP.
+; The source line is |1A8B2B:175D| call WriteToDSP.
+; The source line is |1A8B63:1795| call WriteToDSP.
+; The source line is |1A8B69:179B| jmp WriteToDSP.
 #WriteToDSP:
 |19FDC5:09F7| mov.w DSPADDR, Y
 |19FDC8:09FA| mov.w DSPDATA, A
@@ -439,6 +470,7 @@ WriteToDSP_Checked:
 ;===================================================================================================
 ; Mutes everything then prepares for transfer
 ;===================================================================================================
+; The source line is |19FE33:0A65| beq SongCommand_FF_TransferData.
 SongCommand_FF_TransferData:
 |19FDCC:09FE| mov.b A, #$00
 |19FDCE:0A00| mov.b Y, #EVOLL
@@ -583,6 +615,8 @@ GetNextPart:
 ;===================================================================================================
 ; Drops a new track
 ;===================================================================================================
+; The source line is |19FE45:0A77| bra Song_NewJam.
+; The source line is |1A8245:0E77| jmp Song_NewJam.key_off.
 Song_NewJam:
 |19FE6B:0A9D| clrc
 
@@ -2301,6 +2335,7 @@ LogisticFunc:
 ;===================================================================================================
 ; Contains values for each of the 8 bytes of filter
 ;===================================================================================================
+; The source line is |1A81DF:0E11| mov.w A, EchoFilterParameters+X.
 EchoFilterParameters:
 |1A855B:118D| db $7F, $00, $00, $00, $00, $00, $00, $00
 |1A8563:1195| db $58, $BF, $DB, $F0, $FE, $07, $0C, $0C

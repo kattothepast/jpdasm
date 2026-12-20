@@ -5,6 +5,10 @@ org $1C8000
 ; An open box (␣) (U+2423) is used to represent a space ( ) in some comments.
 ; Brackets ([])  are used to denote dynamically written text from commands.
 ;===================================================================================================
+; The source line is |0EEE93| LDA.w #^Message_Data.
+; The source line is |1CF37F| LDA.w #Message_Data.
+; The source line is |1CF38C| LDA.l ^&Message_Data,X.
+; The source line is |1CF3AC| LDA.l ^&Message_Data+1,X.
 Message_Data:
 
 ;===================================================================================================
@@ -14233,6 +14237,7 @@ TextCommandLengths:
 
 ; $00 = no parameter
 ; $FF = has parameter
+; The source line is |1CF3B4| LDA.w ExtendedTextCommandLengths-$68,Y.
 ExtendedTextCommandLengths:
 |1CF361| db $00, $00, $00, $00
 |1CF365| db $FF, $FF, $FF, $FF
@@ -14359,6 +14364,29 @@ NULL_1CF3D5:
 ;===================================================================================================
 ; Cancels the hookshot and puts Link back to the start of the frame.
 ;===================================================================================================
+; The source line is |058231| JSL AbortMovement.
+; The source line is |05957A| JSL AbortMovement.
+; The source line is |05A12A| JSL AbortMovement.
+; The source line is |05B7A3| JSL AbortMovement.
+; The source line is |05DBAC| JSL AbortMovement.
+; The source line is |05E233| JSL AbortMovement.
+; The source line is |05E411| JSL AbortMovement.
+; The source line is |05F324| JSL AbortMovement.
+; The source line is |05FA80| JSL AbortMovement.
+; The source line is |05FD64| JSL AbortMovement.
+; The source line is |0694D9| JSL AbortMovement.
+; The source line is |06B8FE| JSL AbortMovement.
+; The source line is |06BCA9| JSL AbortMovement.
+; The source line is |06BDE9| JSL AbortMovement.
+; The source line is |06C159| JSL AbortMovement.
+; The source line is |06C175| JSL AbortMovement.
+; The source line is |08E8FF| JSL AbortMovement.
+; The source line is |0DC529| JSL AbortMovement.
+; The source line is |0DC777| JSL AbortMovement.
+; The source line is |1AFC45| JSL AbortMovement.
+; The source line is |1D815A| JSL AbortMovement.
+; The source line is |1E9478| JSL AbortMovement.
+; The source line is |1EF4FD| JSL AbortMovement.
 AbortMovement:
 |1CF500| PHB
 |1CF501| PHK
@@ -14416,6 +14444,10 @@ AbortMovement:
 ;===================================================================================================
 ; Comes in with Y, a quota for maximum number of this ancilla
 ;===================================================================================================
+; The source line is |0880B7| JSL FindAncillaSlot.
+; The source line is |0881D9| JSL FindAncillaSlot.
+; The source line is |08F644| JSL FindAncillaSlot.
+; The source line is |099CCF| JSL FindAncillaSlot.
 FindAncillaSlot:
 |1CF537| STY.b $0F
 
@@ -15478,6 +15510,7 @@ PrepareToDie:
 ;===================================================================================================
 ; Sets receive items to finish as soon as possible
 ;===================================================================================================
+; The source line is |1EF379| JSL RushToTerminateReceiveItem.
 RushToTerminateReceiveItem:
 |1CFAAA| PHX
 
@@ -15714,6 +15747,7 @@ CheckIfBunny:
 ;===================================================================================================
 ; Only deletes them on the Waterfall of Wishing overworld screen
 ;===================================================================================================
+; The source line is |0298CF| JSL DeleteWaterfallSplashes.
 DeleteWaterfallSplashes:
 |1CFCFB| LDA.b $8A
 |1CFCFD| CMP.b #$0F ; OW 0F

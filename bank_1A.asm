@@ -24134,6 +24134,7 @@ endpool
 ; This handles the animation for waterfalls, such as in Swamp Palace or the waterfall fairy.
 ; Also handles the Ganon Tower and Pyramid opening cutscenes.
 ;===================================================================================================
+; The source line is |06C042| JSL Sprite_37_Waterfall.
 Sprite_37_Waterfall:
 |1AF5A5| PHB
 |1AF5A6| PHK
@@ -24428,6 +24429,7 @@ BatCrash_StallTheInevitable:
 ;===================================================================================================
 ; This is what actually spawns the bat.
 ;===================================================================================================
+; The source line is |029E9C| JSL SpawnBatCrashCutscene.
 SpawnBatCrashCutscene:
 |1AF6F5| LDA.b #$37 ; SPRITE 37
 |1AF6F7| JSL SpawnSpriteDynamically
@@ -24785,6 +24787,10 @@ SpriteDraw_RaceGameLady:
 ;===================================================================================================
 ; Standard activeness check for sprites
 ;===================================================================================================
+; The source line is |1AF5B8| JSR CheckIfActive_bank1A.
+; The source line is |1AF5DC| JSR CheckIfActive_bank1A.
+; The source line is |1AFC3C| JSR CheckIfActive_bank1A.
+; The source line is |1AFEDC| JSR CheckIfActive_bank1A.
 CheckIfActive_bank1A:
 |1AF954| LDA.w $0DD0,X
 |1AF957| CMP.b #$09 ; SPRITE STATE 09
@@ -24927,6 +24933,8 @@ UNREACHABLE_1AF9E6:
 ; Called every frame before spritedraw for.
 ; Checks for player interaction with a custom hitbox.
 ;===================================================================================================
+; The source line is |06D8B6| JSL Cukeman.
+; The source line is |1AF9FF| JSL Cukeman.
 Cukeman:
 |1AFA0C| LDA.w $0EB0,X
 |1AFA0F| BEQ .exit
@@ -25078,6 +25086,7 @@ SpriteDraw_Cukeman:
 ; Increments SPR0DROP and spawns the dust garnish when the low nibble is 0.
 ; This reuses the stun/key drop flag.
 ;===================================================================================================
+; The source line is |05E9AC| JSL RunningMan_SpawnDustGarnish.
 RunningMan_SpawnDustGarnish:
 |1AFB2C| INC.w $0CBA,X
 
@@ -25272,6 +25281,7 @@ SubstituteAlternateSecret:
 ;===================================================================================================
 ; This was the hardest sprite to name.
 ;===================================================================================================
+; The source line is |06A85B| JSL Sprite_EE_CastleMantle.
 Sprite_EE_CastleMantle:
 |1AFC31| PHB
 |1AFC32| PHK
@@ -25680,6 +25690,7 @@ PurchaseGoldenBee:
 ;===================================================================================================
 ; Secret powder lady
 ;===================================================================================================
+; The source line is |05E6AF| JSL ChickenLady.
 ChickenLady:
 |1AFECF| JSR .main
 
@@ -25722,6 +25733,7 @@ ChickenLady:
 ; If you're above this guy when he spawns, he won't let you play.
 ; He'll also move left 9 pixels, so you can exit.
 ;===================================================================================================
+; The source line is |068BB9| JSL SpritePrep_DiggingGameGuy.
 SpritePrep_DiggingGameGuy:
 |1AFF00| LDA.w $0D00,X
 |1AFF03| STA.b $00
