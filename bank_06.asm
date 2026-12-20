@@ -3696,6 +3696,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; decide stats by light/dark world
 ; The pointer table entries are |06866B| dw SpritePrep_Octorok and |06866F| dw SpritePrep_Octorok.
 SpritePrep_Octorok:
 |068F78| LDY.w $0FFF ; decide stats by light/dark world

@@ -8721,6 +8721,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for pendants as map marker
 ; The source line is |0AC02D| JSR OverworldMap_CheckForPendant.
 ; The source line is |0AC0AE| JSR OverworldMap_CheckForPendant.
 ; The source line is |0AC12D| JSR OverworldMap_CheckForPendant.
@@ -8766,6 +8767,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for crystals as map marker
 ; The source line is |0AC032| JSR OverworldMap_CheckForCrystal.
 ; The source line is |0AC0B3| JSR OverworldMap_CheckForCrystal.
 ; The source line is |0AC132| JSR OverworldMap_CheckForCrystal.

@@ -22982,6 +22982,7 @@ Module17_00_AdvanceToFade:
 
 ;===================================================================================================
 
+; INIDISPQ; darken the screen every frame
 ; The pointer table entry is |09F79A| dw Module17_01_FadeOut.
 Module17_01_FadeOut:
 |09F7AE| DEC.b $13 ; INIDISPQ; darken the screen every frame

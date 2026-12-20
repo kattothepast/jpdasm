@@ -17044,6 +17044,7 @@ Sprite_B2_PlayerBee:
 
 ;===================================================================================================
 
+; Checks every bottle for a bee
 ; The pointer table entry is |1EDE64| dw GoodBee_Dormant.
 GoodBee_Dormant:
 |1EDE6A| LDA.w $0E90,X
