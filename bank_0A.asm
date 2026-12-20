@@ -6841,6 +6841,7 @@ WorldMapIcon_posx_spr0:
 |0ABE04| dw $0F40 ; 0x07
 |0ABE06| dw $08DC ; 0x08
 
+; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
 WorldMapIcon_posy_spr0:
 |0ABE08| dw $0730 ; 0x00
 |0ABE0A| dw $06A0 ; 0x01
@@ -6865,6 +6866,7 @@ WorldMapIcon_posx_spr1:
 |0ABE28| dw $0082 ; 0x07
 |0ABE2A| dw $FF00 ; 0x08
 
+; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
 WorldMapIcon_posy_spr1:
 |0ABE2C| dw $FF00 ; 0x00
 |0ABE2E| dw $FF00 ; 0x01
@@ -6889,6 +6891,7 @@ WorldMapIcon_posx_spr2:
 |0ABE4C| dw $0F11 ; 0x07
 |0ABE4E| dw $FF00 ; 0x08
 
+; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
 WorldMapIcon_posy_spr2:
 |0ABE50| dw $FF00 ; 0x00
 |0ABE52| dw $FF00 ; 0x01
@@ -6913,6 +6916,7 @@ WorldMapIcon_posx_spr3:
 |0ABE70| dw $01D0 ; 0x07
 |0ABE72| dw $FF00 ; 0x08
 
+; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
 WorldMapIcon_posy_spr3:
 |0ABE74| dw $FF00 ; 0x00
 |0ABE76| dw $FF00 ; 0x01
@@ -6937,6 +6941,7 @@ WorldMapIcon_posx_spr4:
 |0ABE94| dw $0100 ; 0x07
 |0ABE96| dw $FF00 ; 0x08
 
+; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
 WorldMapIcon_posy_spr4:
 |0ABE98| dw $FF00 ; 0x00
 |0ABE9A| dw $FF00 ; 0x01
@@ -6961,6 +6966,7 @@ WorldMapIcon_posx_spr5:
 |0ABEB8| dw $0CA0 ; 0x07
 |0ABEBA| dw $FF00 ; 0x08
 
+; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
 WorldMapIcon_posy_spr5:
 |0ABEBC| dw $FF00 ; 0x00
 |0ABEBE| dw $FF00 ; 0x01
@@ -6985,6 +6991,7 @@ WorldMapIcon_posx_spr6:
 |0ABEDC| dw $0759 ; 0x07
 |0ABEDE| dw $FF00 ; 0x08
 
+; Indexed by $7EF3C7 doubled after the matching posx high byte is not negative. The high byte is stored in $7EC109 and the low byte in $7EC108.
 WorldMapIcon_posy_spr6:
 |0ABEE0| dw $FF00 ; 0x00
 |0ABEE2| dw $FF00 ; 0x01
@@ -11829,6 +11836,7 @@ DungeonMap_DrawSprites:
 LinkPointingPositionX:
 |0AEAFE| db $19
 
+; The caller stores this byte in $0800,X after doubling X twice.
 BossIconPositionY:
 |0AEAFF| db $4C
 
@@ -12606,6 +12614,7 @@ DungeonMap_DrawBossIcon:
 #DungeonMap_BossSkull_char:
 |0AEE6B| db $31
 
+; One caller stores this byte in $0803,Y. The other stores it in $0803,X.
 #DungeonMap_BossSkull_prop:
 |0AEE6C| db $33
 
