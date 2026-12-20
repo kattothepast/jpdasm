@@ -7162,6 +7162,7 @@ Module00_Intro:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC119| dl Intro_InitialInitialization.
 Intro_InitialInitialization:
 |0CC137| LDA.b #$80
 |0CC139| STA.w $0710
@@ -7213,6 +7214,7 @@ Intro_InitialInitialization:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC11C| dl Intro_InitializeMemory.
 Intro_InitializeMemory:
 |0CC17C| JSR Intro_DisplayLogo
 
@@ -7242,6 +7244,7 @@ Intro_InitializeMemory:
 ; Every frame it empties 15 1-kilobyte blocks of WRAM
 ; They could have just done it all at once...
 ;===================================================================================================
+; The pointer table entries are |0CC18B| dl Intro_Clear1kbBlocksOfWRAM, |0CC18E| dl Intro_Clear1kbBlocksOfWRAM, |0CC191| dl Intro_Clear1kbBlocksOfWRAM, |0CC194| dl Intro_Clear1kbBlocksOfWRAM, |0CC197| dl Intro_Clear1kbBlocksOfWRAM, |0CC19A| dl Intro_Clear1kbBlocksOfWRAM, |0CC19D| dl Intro_Clear1kbBlocksOfWRAM, and |0CC1A0| dl Intro_Clear1kbBlocksOfWRAM.
 Intro_Clear1kbBlocksOfWRAM:
 |0CC1AF| REP #$30
 
@@ -7357,6 +7360,7 @@ Intro_InitializeMemory_darken:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC128| dl Intro_FadeLogoIn.
 Intro_FadeLogoIn:
 |0CC26B| JSL Intro_HandleAllTriforceAnimations
 
@@ -7392,6 +7396,7 @@ Intro_FadeLogoIn:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC12B| dl Intro_PopSubtitleCard.
 Intro_PopSubtitleCard:
 |0CC290| JSL Intro_HandleAllTriforceAnimations
 
@@ -7411,6 +7416,7 @@ Intro_PopSubtitleCard:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC12E| dl Intro_TrianglesBeforeAttract.
 Intro_TrianglesBeforeAttract:
 |0CC2A5| JSL Intro_HandleAllTriforceAnimations
 
@@ -7487,6 +7493,7 @@ FadeMusicAndResetSRAMMirror:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CC11F| dl Intro_InitializeTriforcePolyThread and |0CC131| dl Intro_InitializeTriforcePolyThread.
 Intro_InitializeTriforcePolyThread:
 |0CC302| LDA.b #$08
 |0CC304| STA.w $0AA4
@@ -7611,6 +7618,7 @@ LoadTriforceSpritePalette:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CC122| dl Intro_HandleAllTriforceAnimations, |0CC125| dl Intro_HandleAllTriforceAnimations, and |0CC134| dl Intro_HandleAllTriforceAnimations.
 Intro_HandleAllTriforceAnimations:
 |0CC3D2| PHB
 |0CC3D3| PHK
@@ -7681,6 +7689,7 @@ Intro_AnimateTriforceDanceMoves:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC41D| dw Intro_TriforceTinyDancers.
 Intro_TriforceTinyDancers:
 |0CC429| INC.w $1E01
 
@@ -7706,6 +7715,7 @@ Intro_TriforceTinyDancers:
 ;===================================================================================================
 ; Spinwards, if you will.
 ;===================================================================================================
+; The pointer table entry is |0CC41F| dw Intro_TriforceSpinInwards.
 Intro_TriforceSpinInwards:
 |0CC449| LDA.w $1F02
 |0CC44C| CMP.b #$02
@@ -7755,6 +7765,7 @@ Intro_TriforceSpinInwards:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC421| dw Intro_TriforceNearingMerge.
 Intro_TriforceNearingMerge:
 |0CC488| DEC.w $1E01
 |0CC48B| BNE .delay
@@ -7780,6 +7791,7 @@ Intro_TriforceNearingMerge:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC423| dw Intro_MergeTriforceSpin.
 Intro_MergeTriforceSpin:
 |0CC4A4| LDA.w $1F05
 |0CC4A7| CMP.b #$FA
@@ -7813,6 +7825,7 @@ Intro_MergeTriforceSpin:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC425| dw Intro_TriforceTerminateSpin.
 Intro_TriforceTerminateSpin:
 |0CC4CE| STZ.w $1F05
 |0CC4D1| STZ.w $1F04
@@ -7854,6 +7867,7 @@ Intro_TriforceTerminateSpin:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC427| dw Intro_TriforceDoNothing.
 Intro_TriforceDoNothing:
 |0CC501| RTS
 
@@ -7875,6 +7889,7 @@ Scene_AnimateSingleSprite:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC50D| dw InitializeSceneSprite.
 InitializeSceneSprite:
 |0CC512| LDA.w $1E18,X
 |0CC515| JSL JumpTableLocal
@@ -7889,6 +7904,7 @@ InitializeSceneSprite:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC50F| dw AnimateSceneSprite.
 AnimateSceneSprite:
 |0CC529| LDA.w $1E18,X
 |0CC52C| JSL JumpTableLocal
@@ -7919,6 +7935,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CC519| dw InitializeSceneSprite_Triangle.
 InitializeSceneSprite_Triangle:
 |0CC54C| TXA
 |0CC54D| ASL A
@@ -7952,6 +7969,7 @@ InitializeSceneSprite_Triangle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC530| dw AnimateSceneSprite_Triangle.
 AnimateSceneSprite_Triangle:
 |0CC57F| JSR AnimateSceneSprite_DrawTriangle
 |0CC582| JSR AnimateSceneSprite_MoveTriangle
@@ -7996,6 +8014,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0CC58C| dw IntroTriangle_MoveIntoPlace, |0CC58E| dw IntroTriangle_MoveIntoPlace, |0CC590| dw IntroTriangle_MoveIntoPlace, |0CC592| dw IntroTriangle_MoveIntoPlace, and |0CC594| dw IntroTriangle_MoveIntoPlace.
 IntroTriangle_MoveIntoPlace:
 |0CC5A4| LDA.w $1E0A
 |0CC5A7| AND.b #$1F
@@ -8030,6 +8049,7 @@ IntroTriangle_MoveIntoPlace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC596| dw IntroTriangle_StopMoving.
 IntroTriangle_StopMoving:
 |0CC5D6| STZ.w $1E58,X
 |0CC5D9| STZ.w $1E60,X
@@ -8114,6 +8134,7 @@ AnimateSceneSprite_DrawTriangle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC51B| dw InitializeSceneSprite_TitleCard.
 InitializeSceneSprite_TitleCard:
 |0CC6FD| LDA.b #$80
 |0CC6FF| STA.w $1E30,X
@@ -8131,6 +8152,7 @@ InitializeSceneSprite_TitleCard:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC532| dw AnimateSceneSprite_TitleCard.
 AnimateSceneSprite_TitleCard:
 |0CC711| JSR AnimateSceneSprite_DrawTitleCard
 
@@ -8169,6 +8191,7 @@ AnimateSceneSprite_DrawTitleCard:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC51D| dw InitializeSceneSprite_Copyright.
 InitializeSceneSprite_Copyright:
 |0CC757| LDA.b #$58
 |0CC759| STA.w $1E30,X
@@ -8186,6 +8209,7 @@ InitializeSceneSprite_Copyright:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC534| dw AnimateSceneSprite_Copyright.
 AnimateSceneSprite_Copyright:
 |0CC76B| JSR AnimateSceneSprite_DrawCopyright
 
@@ -8228,6 +8252,7 @@ AnimateSceneSprite_DrawCopyright:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC51F| dw InitializeSceneSprite_Sparkle.
 InitializeSceneSprite_Sparkle:
 |0CC7D1| LDA.w $1E0A
 
@@ -8267,6 +8292,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CC536| dw AnimateSceneSprite_Sparkle.
 AnimateSceneSprite_Sparkle:
 |0CC7FC| JSR AnimateSceneSprite_DrawSparkle
 
@@ -8647,6 +8673,7 @@ AdvancePolyhedral:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC9CE| dw IntroPolyhedral_StartUp.
 IntroPolyhedral_StartUp:
 |0CC9D8| LDA.w $1F02
 |0CC9DB| SEC
@@ -8663,6 +8690,7 @@ IntroPolyhedral_StartUp:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC9D0| dw IntroPolyhedral_MoveGrowRotate.
 IntroPolyhedral_MoveGrowRotate:
 |0CC9ED| LDA.b $B0
 |0CC9EF| CMP.b #$0A
@@ -8688,6 +8716,7 @@ IntroPolyhedral_MoveGrowRotate:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC9D2| dw IntroPolyhedral_MoveRotate.
 IntroPolyhedral_MoveRotate:
 |0CCA0E| LDA.b #$C0
 |0CCA10| STA.w $1E0C
@@ -8763,6 +8792,7 @@ IntroPolyhedral_MoveRotate:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC9D4| dw IntroPolyhedral_LockIntoPlace.
 IntroPolyhedral_LockIntoPlace:
 |0CCA73| DEC.w $1E01
 
@@ -8859,6 +8889,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0CC521| dw InitializeSceneSprite_TriforceRoomTriangle, |0CC523| dw InitializeSceneSprite_TriforceRoomTriangle, and |0CC525| dw InitializeSceneSprite_TriforceRoomTriangle.
 InitializeSceneSprite_TriforceRoomTriangle:
 |0CCAD7| TXA
 |0CCAD8| ASL A
@@ -8888,6 +8919,7 @@ InitializeSceneSprite_TriforceRoomTriangle:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CC538| dw AnimateSceneSprite_TriforceRoomTriangle, |0CC53A| dw AnimateSceneSprite_TriforceRoomTriangle, and |0CC53C| dw AnimateSceneSprite_TriforceRoomTriangle.
 AnimateSceneSprite_TriforceRoomTriangle:
 |0CCB02| JSR AnimateSceneSprite_DrawTriangle
 |0CCB05| JSR AnimateSceneSprite_TerminateTriangle
@@ -8919,6 +8951,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CCB12| dw AnimateTriforceRoomTriangle_Expand.
 AnimateTriforceRoomTriangle_Expand:
 |0CCB22| LDA.w $1E0A
 |0CCB25| AND.b #$07
@@ -8944,6 +8977,7 @@ AnimateTriforceRoomTriangle_Expand:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCB14| dw AnimateTriforceRoomTriangle_RotateInPlace.
 AnimateTriforceRoomTriangle_RotateInPlace:
 |0CCB45| STZ.w $1E58,X
 |0CCB48| STZ.w $1E60,X
@@ -8984,6 +9018,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CCB16| dw AnimateTriforceRoomTriangle_Contract.
 AnimateTriforceRoomTriangle_Contract:
 |0CCB5A| LDA.w $1E0A
 |0CCB5D| AND.b #$03
@@ -9021,6 +9056,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |0CCB18| dw AnimateTriforceRoomTriangle_Stopped and |0CCB1A| dw AnimateTriforceRoomTriangle_Stopped.
 AnimateTriforceRoomTriangle_Stopped:
 |0CCB7E| LDA.w $1E0C
 |0CCB81| ORA.w $1E0D
@@ -9137,6 +9173,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CC527| dw InitializeSceneSprite_CreditsTriangle.
 InitializeSceneSprite_CreditsTriangle:
 |0CCC08| TXA
 |0CCC09| ASL A
@@ -9176,6 +9213,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CC53E| dw AnimateSceneSprite_CreditsTriangle.
 AnimateSceneSprite_CreditsTriangle:
 |0CCC2D| JSR LoadTriforceSpritePalette
 |0CCC30| JSR AnimateSceneSprite_DrawTriangle
@@ -9247,6 +9285,7 @@ Module01_FileSelect:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCC7A| dl FileSelect_InitializeGFX.
 FileSelect_InitializeGFX:
 |0CCC89| JSL EnableForceBlank
 
@@ -9426,6 +9465,7 @@ FileSelect_InitializeGFX:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCC7D| dl FileSelect_ReInitSaveFlagsAndGraphics.
 FileSelect_ReInitSaveFlagsAndGraphics:
 |0CCD91| LDX.b #$05
 
@@ -9437,6 +9477,7 @@ FileSelect_ReInitSaveFlagsAndGraphics:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CCF53| dl ReinitializeFileSelectGraphics and |0CD365| dl ReinitializeFileSelectGraphics.
 ReinitializeFileSelectGraphics:
 |0CCD98| LDA.b #$80
 |0CCD9A| STA.w $0710
@@ -9452,6 +9493,7 @@ ReinitializeFileSelectGraphics:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCC80| dl FileSelect_TriggerStripesAndAdvance.
 FileSelect_TriggerStripesAndAdvance:
 |0CCDAE| LDA.w $0B9D
 |0CCDB1| STA.b $C8
@@ -9478,6 +9520,7 @@ FileSelect_TriggerStripesAndAdvance:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCC86| dl FileSelect_Main.
 FileSelect_Main:
 |0CCDC6| PHB
 |0CCDC7| PHK
@@ -9807,6 +9850,7 @@ Module02_CopyFile:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCF56| dl CopyFile_FindFileIndices.
 CopyFile_FindFileIndices:
 |0CCF62| LDA.b #$07
 
@@ -9841,6 +9885,7 @@ KILLFile_FindFileIndices:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCF59| dl CopyFile_ChooseSelection.
 CopyFile_ChooseSelection:
 |0CCF7C| PHB
 |0CCF7D| PHK
@@ -9870,6 +9915,7 @@ FileSelect_TriggerTheStripes:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCF5C| dl CopyFile_ChooseTarget.
 CopyFile_ChooseTarget:
 |0CCF97| PHB
 |0CCF98| PHK
@@ -9892,6 +9938,7 @@ CopyFile_ChooseTarget:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CCF5F| dl CopyFile_ConfirmSelection.
 CopyFile_ConfirmSelection:
 |0CCFAE| PHB
 |0CCFAF| PHK
@@ -10676,6 +10723,7 @@ Module03_KILLFile:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CD368| dl KILLFile_SetUp.
 KILLFile_SetUp:
 |0CD371| LDA.b #$08
 
@@ -10683,6 +10731,7 @@ KILLFile_SetUp:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CD36B| dl KILLFile_HandleSelection.
 KILLFile_HandleSelection:
 |0CD376| PHB
 |0CD377| PHK
@@ -10701,6 +10750,7 @@ KILLFile_HandleSelection:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CD36E| dl KILLFile_HandleConfirmation.
 KILLFile_HandleConfirmation:
 |0CD388| PHB
 |0CD389| PHK
@@ -11613,6 +11663,7 @@ Module04_NameFile:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CD75B| dl NameFile_EraseSave.
 NameFile_EraseSave:
 |0CD764| JSL ReinitializeFileSelectGraphics
 
@@ -11681,6 +11732,7 @@ NameFile_EraseSave:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CD75E| dl NameFile_MakeScreenVisible.
 NameFile_MakeScreenVisible:
 |0CD7D1| LDA.b #$05
 |0CD7D3| STA.b $14
@@ -11833,6 +11885,7 @@ NameFile_CursorMovement:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CD761| dl NameFile_DoTheNaming.
 NameFile_DoTheNaming:
 .check_x_scroll
 |0CD9C7| LDY.w $0B13
@@ -13149,6 +13202,7 @@ Module14_Attract:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CED46| dw Attract_FadeOut.
 Attract_FadeOut:
 |0CED5A| LDA.b $13
 |0CED5C| BEQ .fully_faded
@@ -13174,6 +13228,7 @@ Attract_FadeOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CED48| dw Attract_Initialize.
 Attract_Initialize:
 |0CED73| LDX.b #$50
 
@@ -13298,6 +13353,7 @@ Attract_FadeInStep:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CED4E| dw Attract_FadeInSequence.
 Attract_FadeInSequence:
 |0CEE18| LDA.b $13
 |0CEE1A| CMP.b #$0F
@@ -13316,6 +13372,7 @@ Attract_FadeInSequence:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CED4A| dw Attract_FadeOutSequence and |0CED52| dw Attract_FadeOutSequence.
 Attract_FadeOutSequence:
 |0CEE29| LDA.b $13
 |0CEE2B| BEQ .advance
@@ -13344,6 +13401,7 @@ Attract_FadedSequenceAdvance:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CED4C| dw Attract_LoadNewScene and |0CED54| dw Attract_LoadNewScene.
 Attract_LoadNewScene:
 |0CEE43| LDA.b $23
 |0CEE45| ASL A
@@ -13363,6 +13421,7 @@ Attract_LoadNewScene:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CEE4A| dw AttractScene_PolkaDots.
 AttractScene_PolkaDots:
 |0CEE56| STZ.b $26
 
@@ -13374,6 +13433,7 @@ AttractScene_PolkaDots:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CEE4C| dw AttractScene_WorldMap.
 AttractScene_WorldMap:
 |0CEE5D| LDA.b #$13
 |0CEE5F| STA.w BG1SC
@@ -13430,6 +13490,7 @@ AttractScene_WorldMap:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CEE4E| dw AttractScene_ThroneRoom.
 AttractScene_ThroneRoom:
 |0CEEAC| STZ.w HDMAEN
 |0CEEAF| STZ.b $9B
@@ -13539,6 +13600,7 @@ AttractScene_AdvanceFromDungeon:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CEE50| dw AttractScene_Prison.
 AttractScene_Prison:
 |0CEF40| STZ.b $99
 |0CEF42| STZ.b $9A
@@ -13622,6 +13684,7 @@ AttractScene_Prison:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CEE52| dw AttractScene_AgahnimAltar.
 AttractScene_AgahnimAltar:
 |0CEFB2| REP #$20
 
@@ -13711,6 +13774,7 @@ AttractScene_AgahnimAltar:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CEE54| dw AttractScene_EndOfStory.
 AttractScene_EndOfStory:
 |0CF035| REP #$20
 
@@ -13751,6 +13815,7 @@ InitializeTriforceIntro:
 
 ;===================================================================================================
 
+; The pointer table entries are |0CED50| dw Attract_EnactStory and |0CED56| dw Attract_EnactStory.
 Attract_EnactStory:
 |0CF06C| LDA.b $23
 |0CF06E| ASL A
@@ -13769,6 +13834,7 @@ Attract_EnactStory:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF073| dw AttractDramatize_PolkaDots.
 AttractDramatize_PolkaDots:
 |0CF07D| LDA.b $1A
 |0CF07F| AND.b #$03
@@ -13833,6 +13899,7 @@ AttractDramatize_PolkaDots:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF075| dw AttractDramatize_WorldMap.
 AttractDramatize_WorldMap:
 |0CF0CD| LDA.w $0637
 |0CF0D0| CMP.b #$00
@@ -13923,6 +13990,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF077| dw AttractDramatize_ThroneRoom.
 AttractDramatize_ThroneRoom:
 |0CF11F| STZ.b $2A
 
@@ -14071,6 +14139,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CF079| dw AttractDramatize_Prison.
 AttractDramatize_Prison:
 |0CF1CD| STZ.b $2A
 
@@ -14222,6 +14291,7 @@ Dramaghanim_AdvanceStory:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF273| dw Dramaghanim_WaitForCue.
 Dramaghanim_WaitForCue:
 |0CF27E| LDA.b $34
 |0CF280| BNE .delay
@@ -14288,6 +14358,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CF275| dw Dramaghanim_MoveAndSpin.
 Dramaghanim_MoveAndSpin:
 |0CF2CC| LDA.b $25
 |0CF2CE| CMP.b #$80
@@ -14427,6 +14498,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CF07B| dw AttractDramatize_AgahnimAltar.
 AttractDramatize_AgahnimAltar:
 |0CF372| LDA.b $5D
 |0CF374| BEQ .delay
@@ -14698,6 +14770,7 @@ AttractDramatize_AgahnimAltar:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF368| dw Dramagahnim_RaiseTheRoof.
 Dramagahnim_RaiseTheRoof:
 |0CF4CA| LDA.b $61
 |0CF4CC| BEQ .exit
@@ -14737,6 +14810,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CF36A| dw Dramagahnim_ReadySpell.
 Dramagahnim_ReadySpell:
 |0CF4E1| LDA.b $1A
 |0CF4E3| LSR A
@@ -14861,6 +14935,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CF36C| dw Dramagahnim_CastSpell.
 Dramagahnim_CastSpell:
 |0CF562| PHB
 |0CF563| PHK
@@ -14977,6 +15052,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CF36E| dw Dramagahnim_RealizeWhatJustHappened.
 Dramagahnim_RealizeWhatJustHappened:
 |0CF5D8| LDA.b $51
 |0CF5DA| CMP.b #$06
@@ -15048,6 +15124,7 @@ Dramagahnim_RealizeWhatJustHappened:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CF370| dw Dramagahnim_IdleGuiltily.
 Dramagahnim_IdleGuiltily:
 |0CF631| JSR Attract_DoTextInDungeonScene
 
@@ -15074,6 +15151,7 @@ Dramagahnim_IdleGuiltily:
 
 ;===================================================================================================
 
+; The pointer table entry is |0CED58| dw Attract_SkipToFileSelect.
 Attract_SkipToFileSelect:
 |0CF64B| DEC.b $13
 |0CF64D| BNE .exit
