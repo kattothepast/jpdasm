@@ -8126,7 +8126,7 @@ TinySineTable:
 |05AAEC| db   0,  -8, -11, -14
 |05AAF0| db -16, -14, -11,  -8
 
-; Indexed by $0D90 low nibble. The loaded byte is stored in $0D40.
+; One caller indexes by the $0D90 low nibble and stores the byte in $0D40. Popo indexes by a random low nibble, shifts the byte left twice, and stores $0D40. The Cucco caller in bank_06.asm indexes by a random low nibble and stores $0D40.
 TinyCosineTable:
 |05AAF4| db -16, -14, -11,  -8
 |05AAF8| db   0,   8,  11,  14
@@ -12389,15 +12389,15 @@ GuardBodySteps:
 ProbeAndSparkCheckDirXSpeed:
 |05C359| db   1,   1,  -1,  -1,  -1,  -1,   1,   1
 
-; Indexed by $0DE0. The loaded byte is stored in $0D40.
+; The spark caller indexes by $0DE0 and stores $0D40. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D40.
 ProbeAndSparkCheckDirYSpeed:
 |05C361| db  -1,   1,   1,  -1,  -1,   1,   1,  -1
 
-; Indexed by $0DE0. The loaded byte is shifted left once and stored in $0D50.
+; The spark caller indexes by $0DE0, shifts the byte left once, and stores $0D50. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D50 without that shift.
 ProbeAndSparkXSpeed:
 |05C369| db   8,   0,  -8,   0,  -8,   0,   8,   0
 
-; Indexed by $0DE0. The loaded byte is shifted left once and stored in $0D40.
+; The spark caller indexes by $0DE0, shifts the byte left once, and stores $0D40. Guard_ShootProbeAndStuff indexes by $0DA0 and stores $0D40 without that shift.
 ProbeAndSparkYSpeed:
 |05C371| db   0,   8,   0,  -8,   0,   8,   0,  -8
 

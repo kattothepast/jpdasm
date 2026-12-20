@@ -20677,7 +20677,7 @@ Map16ReadOffset_Vertical:
 Map16BufferOffsetLow:
 |02F5ED| dw $0000
 
-; One caller loads this word and CreateMap16Stripes_Horizontal stores it in $02.
+; Loaded at $02F195, $02F26A, and $02FB57. CreateMap16Stripes_Horizontal, CreateMap16Stripes_Vertical, and CopyOneMap16Segment each store the word in $02.
 Map16BufferOffsetHigh:
 |02F5EF| dw $0020
 
