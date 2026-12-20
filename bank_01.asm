@@ -34,6 +34,12 @@ org $018000
 ;   Dir - ddd
 ;===================================================================================================
 
+; The source line is |018973| LDA.l DrawObjects.type1_routine,X.
+; The source line is |018979| LDA.l DrawObjects.type1_data_offset,X.
+; The source line is |0189A8| LDA.l DrawObjects.type2_routine,X.
+; The source line is |0189AE| LDA.l DrawObjects.type2_data_offset,X.
+; The source line is |0189CC| LDA.l DrawObjects.type3_routine,X.
+; The source line is |0189D2| LDA.l DrawObjects.type3_data_offset,X.
 DrawObjects:
 
 .type1_data_offset
@@ -9676,6 +9682,10 @@ FlagDoorsAndGetFinalType:
 ; Returns with carry clear.
 ; FlagDoorsAndGetFinalType branches here for door types $32 and $08, and when the shutter type check matches.
 ; RoomDraw_SmallRailCorner branches here when the tile equals the ignored tile.
+; The source line is |01B14B| BEQ FAIL_01B18F.
+; The source line is |01B150| BEQ FAIL_01B18F.
+; The source line is |01B17F| BEQ FAIL_01B18F.
+; The source line is |01B19A| BEQ FAIL_01B18F.
 #FAIL_01B18F:
 |01B18F| CLC
 
@@ -9685,6 +9695,9 @@ FlagDoorsAndGetFinalType:
 ; Enters with
 ;   A - tile to ignore
 ;===================================================================================================
+; The source line is |018ECC| JSR RoomDraw_SmallRailCorner.
+; The source line is |018EF9| JSR RoomDraw_SmallRailCorner.
+; The source line is |018F68| JSR RoomDraw_SmallRailCorner.
 RoomDraw_SmallRailCorner:
 |01B191| STA.b $0E
 
@@ -12496,6 +12509,7 @@ LoadBlastWallAttribute:
 ;===================================================================================================
 ; Door types >= $40. Types $40 and $46 always take the full long doorway props path.
 ; Other types in this range use OPENED ($068C) to choose full props or a short write.
+; The source line is |01BE7C| JMP.w AddDoorwayPropsForDoorType40Plus.
 AddDoorwayPropsForDoorType40Plus:
 |01C085| CMP.w #$0040 ; DOORTYPE 40 - Normal door (lower layer)
 |01C088| BEQ AddFullLongDoorwayProps
@@ -12674,6 +12688,7 @@ AddFullLongDoorwayProps:
 ; Rewrites the UTMAP tile block when UTMAP is nonzero.
 ; RMFLGCUR bit $1000 selects TILETYPE $01/$00 or TILETYPE $23.
 ;===================================================================================================
+; The source line is |01BE2E| JSR ChangeDoorToSwitch.
 ChangeDoorToSwitch:
 |01C1BA| REP #$30
 
@@ -12939,6 +12954,13 @@ HandleRoomTags:
 ;===================================================================================================
 ; Based on $063C
 ;===================================================================================================
+; The source line is |028FFC| LDA.l LayerOfDestination.for_EE,X.
+; The source line is |0290E2| LDA.l LayerOfDestination.for_0476,X.
+; The source line is |0290E9| LDA.l LayerOfDestination.for_EE,X.
+; The source line is |02938F| LDA.l LayerOfDestination.for_0476,X.
+; The source line is |029396| LDA.l LayerOfDestination.for_EE,X.
+; The source line is |0794EB| LDA.l LayerOfDestination.for_0476,X.
+; The source line is |0794F2| LDA.l LayerOfDestination.for_EE,X.
 LayerOfDestination:
 
 .for_0476
@@ -13727,6 +13749,7 @@ ExplodingWallExplosionMovement:
 |01C66E| dw $0002
 
 ; Added to the tilemap word at $19A0,Y. The sum replaces Y.
+; The source line is |01C6C3| ADC.l ExplodingWallTilemapOffset,X.
 ExplodingWallTilemapOffset:
 |01C670| dw $0000
 |01C672| dw $000A
@@ -14330,6 +14353,9 @@ RoomTag_MovingWall_East:
 ;===================================================================================================
 ; Shake your booty
 ;===================================================================================================
+; The source line is |01C970| LDA.l CutsceneShake_Y,X.
+; The source line is |1BCCE3| LDA.l CutsceneShake_Y,X.
+; The source line is |1BCE31| LDA.l CutsceneShake_Y,X.
 CutsceneShake_Y:
 |01C961| dw   1,  -1
 
@@ -17703,6 +17729,10 @@ HandleUnderworldLiftables:
 ; Returns with A = 0.
 ; HandleUnderworldLiftables branches here when the tile word is not $2020.
 ; HandleItemTileAction_Underworld branches here when USEY1 bit 1 is clear, when the COLMAPA high nibble is not $7, or when $0500 category is neither $4040 nor $1010.
+; The source line is |01DA60| BNE FAIL_01DAB4.
+; The source line is |01DAC1| BEQ FAIL_01DAB4.
+; The source line is |01DAE9| BNE FAIL_01DAB4.
+; The source line is |01DB17| BNE FAIL_01DAB4.
 FAIL_01DAB4:
 |01DAB4| SEP #$30
 
@@ -17802,6 +17832,8 @@ HandleItemTileAction_Underworld:
 ;===================================================================================================
 ; since tilemap offsets only have 9 bits of resolution
 ;===================================================================================================
+; The source line is |01DAAC| JSR GetFullCoordinatesForObject.
+; The source line is |01DB28| JSR GetFullCoordinatesForObject.
 GetFullCoordinatesForObject:
 |01DB3F| LDY.w $042C
 
@@ -17835,6 +17867,8 @@ GetFullCoordinatesForObject:
 ;===================================================================================================
 ; dw tilemap : db id
 ;===================================================================================================
+; The source line is |01E6BF| LDA.l RoomData_PotItems_Pointers,X.
+; The source line is |01E6C5| LDA.w #^RoomData_PotItems_Pointers.
 RoomData_PotItems_Pointers:
 |01DB67| dw RoomData_PotItems_Room0000
 |01DB69| dw RoomData_PotItems_Room0001
@@ -20384,6 +20418,13 @@ endpool
 ; Enters with:
 ;   Y - index to use
 ;---------------------------------------------------------------------------------------------------
+; The source line is |01C622| JSL UpdateTilemapWithCommonObject.
+; The source line is |0296EB| JSL UpdateTilemapWithCommonObject.
+; The source line is |09B37E| JSL UpdateTilemapWithCommonObject.
+; The source line is |09B657| JSL UpdateTilemapWithCommonObject.
+; The source line is |1E9897| JSL UpdateTilemapWithCommonObject.
+; The source line is |1EBBEE| JSL UpdateTilemapWithCommonObject.
+; The source line is |1EBE0E| JSL UpdateTilemapWithCommonObject.
 UpdateTilemapWithCommonObject:
 |01E7A7| PHX
 
@@ -20715,6 +20756,9 @@ DeleteRupeeTile:
 ; dw ROOM_ID : db ITEM_ID
 ; bit 15 of ROOM_ID set means it's a big chest
 ;===================================================================================================
+; The source line is |01EBF8| LDA.l RoomData_ChestItems,X.
+; The source line is |01EC07| LDA.l RoomData_ChestItems+2,X.
+; The source line is |01EC0D| LDA.l RoomData_ChestItems+0,X.
 RoomData_ChestItems:
 |01E96C| dw $0032 : db $24 ; ROOM 0032 - ITEMGET 24
 |01E96F| dw $0055 : db $12 ; ROOM 0055 - ITEMGET 12
@@ -22533,6 +22577,8 @@ FloodDam_Fill:
 
 ; Clears FIRETILE and returns.
 ; LightTorch and UNREACHABLE_01F3DD branch here when the FIRETILE high nibble is not $C.
+; The source line is |01F3E4| BNE FAIL_01F3D9.
+; The source line is |01F3F1| BNE FAIL_01F3D9.
 FAIL_01F3D9:
 |01F3D9| STZ.w $0333
 
@@ -24597,6 +24643,10 @@ ApplyGrayscaleFixed_Incremental:
 ;===================================================================================================
 
 ; Enters with A
+; The source line is |02820C| JSL ApplyGrayscaleFixed_Parameterized.
+; The source line is |028A86| JSL ApplyGrayscaleFixed_Parameterized.
+; The source line is |09F72C| JSL ApplyGrayscaleFixed_Parameterized.
+; The source line is |1BCE56| JSL ApplyGrayscaleFixed_Parameterized.
 ApplyGrayscaleFixed_Parameterized:
 |01FEC1| ORA.b #$20
 |01FEC3| STA.b $9C
@@ -24801,6 +24851,7 @@ CheckAbilityToSwim:
 ;===================================================================================================
 ; In practice, this is only ever called from the overworld.
 ;===================================================================================================
+; The source line is |0794D6| JSL TakeDamageFromPit.
 TakeDamageFromPit:
 |01FFD9| LDA.b #$0C
 |01FFDB| STA.b $4B

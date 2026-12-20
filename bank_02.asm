@@ -6942,6 +6942,7 @@ HandleRoomTranslucencyAndPalettes:
 
 ; Module0E_06 reaches this through the long wrapper.
 ; ApplyPaletteFilter runs, and when $7EC007 is 0 it clears $7EC005, restores MODE from $010C, and clears SUBMODE and SUBSUB.
+; The source line is |02A1A4| JSR UnusedInterfacePaletteRecovery.
 UnusedInterfacePaletteRecovery:
 |02A178| JSL ApplyPaletteFilter
 
@@ -7323,6 +7324,7 @@ OWOverlayHShift:
 |02A364| db  1,  0,  1,  0
 
 ; Added to $E7. The caller indexes this table with the same X used for OWOverlayHShift.
+; The source line is |02A41D| ADC.l OWOverlayVShift,X.
 OWOverlayVShift:
 |02A368| db  0, 17,  0, 17
 
@@ -7648,6 +7650,7 @@ Module09_00_PlayerControl:
 ;===================================================================================================
 ; The actual screen ID of a screen, to account for large screens.
 ;===================================================================================================
+; The source line is |02A999| LDA.l ActualOverworldScreenID,X.
 ActualOverworldScreenID:
 |02A4E3| db $00, $00, $02, $03, $03, $05, $05, $07
 |02A4EB| db $00, $00, $0A, $03, $03, $05, $05, $0F
@@ -7669,6 +7672,7 @@ OverworldScreenTilemapChange:
 
 ;===================================================================================================
 ; Added to BG tilemap address $84 during overworld screen transitions
+; The source line is |02A95D| ADC.l OverworldScreenTilemapChangeByScreen,X.
 OverworldScreenTilemapChangeByScreen:
 |02A52B| dw $0060, $0060, $0060, $0060
 |02A533| dw $0060, $0060, $0060, $0060
@@ -7746,6 +7750,7 @@ OverworldScreenIDChange:
 
 ;===================================================================================================
 ; Added to camera coordinate $0700 before SetOverworldCameraBoundaries
+; The source line is |02BFD0| ADC.w OverworldMixedCoordsChange,Y.
 OverworldMixedCoordsChange:
 |02A733| dw $FFF0
 |02A735| dw $0010
@@ -8540,6 +8545,7 @@ BigMap16Update:
 ;---------------------------------------------------------------------------------------------------
 
 ; call point from unreachable code
+; The source line is |02AC64| JSR BigMap16Update_16bit_already.
 #BigMap16Update_16bit_already:
 |02AC86| PHB
 |02AC87| PHK
@@ -11308,6 +11314,10 @@ AdjustQuadrant:
 ;===================================================================================================
 ; Vertical pass: steps $E8 by the Link Y speed step while Link is past $0618/$061A and $E8 has not reached $0600,X. ROOM $FFFF skips that scroll step
 ;===================================================================================================
+; The source line is |0286C0| JSR HandleUnderworldCamera.
+; The source line is |028B4B| JSR HandleUnderworldCamera.
+; The source line is |028E26| JSR HandleUnderworldCamera.
+; The source line is |028EA2| JSR HandleUnderworldCamera.
 HandleUnderworldCamera:
 |02B969| REP #$20
 
@@ -13301,6 +13311,9 @@ LoadUnderworldPalettes:
 ;===================================================================================================
 ; Copies PALBG / PALAB8 / PALAB7 into CACHE_AB6 / CACHE_AB8 / CACHE_AB7
 ;===================================================================================================
+; The source line is |0283B1| JSR Overworld_CopyPalettesToCache_WithPrep.
+; The source line is |028581| JSR Overworld_CopyPalettesToCache_WithPrep.
+; The source line is |02EA58| JSR Overworld_CopyPalettesToCache_WithPrep.
 Overworld_CopyPalettesToCache_WithPrep:
 |02C3C3| LDA.w $0AB6 ; PALBG
 |02C3C6| STA.l $7EC20A ; CACHE_AB6
@@ -13609,6 +13622,35 @@ CleanUpAndPrepDesertPrayerHDMA:
 ; TODO Name entrances
 ; Parallel tables loaded by entrance index: room ID, scrolls, Link coordinates, camera triggers
 ;===================================================================================================
+; The source line is |0298E0| LDA.l EntranceData.song,X.
+; The source line is |0299FF| LDA.l EntranceData.song,X.
+; The source line is |02D707| LDA.w EntranceData.room_id,X.
+; The source line is |02D70F| LDA.w EntranceData.vertical_scroll,X.
+; The source line is |02D71C| LDA.w EntranceData.horizontal_scroll,X.
+; The source line is |02D72F| LDA.w EntranceData.y_coordinate,X.
+; The source line is |02D734| LDA.w EntranceData.x_coordinate,X.
+; The source line is |02D739| LDA.w EntranceData.camera_trigger_y,X.
+; The source line is |02D744| LDA.w EntranceData.camera_trigger_x,X.
+; The source line is |02D754| LDA.w EntranceData.overworld_door_tilemap,X.
+; The source line is |02D77E| LDA.w EntranceData.camera_scroll_boundaries+0,Y.
+; The source line is |02D784| LDA.w EntranceData.camera_scroll_boundaries+1,Y.
+; The source line is |02D78A| LDA.w EntranceData.camera_scroll_boundaries+2,Y.
+; The source line is |02D790| LDA.w EntranceData.camera_scroll_boundaries+3,Y.
+; The source line is |02D796| LDA.w EntranceData.camera_scroll_boundaries+4,Y.
+; The source line is |02D79C| LDA.w EntranceData.camera_scroll_boundaries+5,Y.
+; The source line is |02D7A2| LDA.w EntranceData.camera_scroll_boundaries+6,Y.
+; The source line is |02D7A8| LDA.w EntranceData.camera_scroll_boundaries+7,Y.
+; The source line is |02D7D8| LDA.w EntranceData.main_GFX,X.
+; The source line is |02D7DE| LDA.w EntranceData.song,X.
+; The source line is |02D7F5| LDA.w EntranceData.floor,X.
+; The source line is |02D7FA| LDA.w EntranceData.dungeon_id,X.
+; The source line is |02D800| LDA.w EntranceData.in_door,X.
+; The source line is |02D805| LDA.w EntranceData.layer,X.
+; The source line is |02D80E| LDA.w EntranceData.layer,X.
+; The source line is |02D816| LDA.w EntranceData.camera_scroll_controller,X.
+; The source line is |02D81F| LDA.w EntranceData.camera_scroll_controller,X.
+; The source line is |02D826| LDA.w EntranceData.quadrant,X.
+; The source line is |02D82F| LDA.w EntranceData.quadrant,X.
 EntranceData:
 
 ; writes to $A0, $048E
@@ -16815,6 +16857,19 @@ LoadSpawnEntrance:
 ; TODO NAME
 ; Parallel tables matched by room ID when leaving the underworld
 ;===================================================================================================
+; The source line is |02E23C| CMP.w UnderworldExitData.room_id,X.
+; The source line is |02E241| LDA.w UnderworldExitData.vertical_scroll,X.
+; The source line is |02E24E| LDA.w UnderworldExitData.horizontal_scroll,X.
+; The source line is |02E25B| LDA.w UnderworldExitData.y_coordinate,X.
+; The source line is |02E260| LDA.w UnderworldExitData.x_coordinate,X.
+; The source line is |02E265| LDA.w UnderworldExitData.exit_vram_addr,X.
+; The source line is |02E281| LDA.w UnderworldExitData.camera_trigger_y,X.
+; The source line is |02E28C| LDA.w UnderworldExitData.camera_trigger_x,X.
+; The source line is |02E29C| LDA.w UnderworldExitData.door_graphic,X.
+; The source line is |02E2A2| LDA.w UnderworldExitData.door_graphic_location,X.
+; The source line is |02E2AD| LDA.w UnderworldExitData.overworld_id,X.
+; The source line is |02E2BA| LDA.w UnderworldExitData.scroll_mod_y,X.
+; The source line is |02E2C9| LDA.w UnderworldExitData.scroll_mod_x,X.
 UnderworldExitData:
 
 .room_id
@@ -19512,6 +19567,7 @@ TriggerAndFinishMapLoadStripe_Horizontal:
 ;===================================================================================================
 ; Same quadrant draw and $0DBE tilemap fill as DrawOverworldQuadrantsAndOverlays,
 ; then overlays/bomb doors, then advances SUBMODE ($11)
+; The source line is |02AACB| JSR Overworld_DrawQuadrantsOverlaysAndAdvance.
 Overworld_DrawQuadrantsOverlaysAndAdvance:
 |02ED4C| REP #$30
 
@@ -21373,14 +21429,21 @@ Map16ReadOffset_Horizontal:
 |02F5E7| dw $03D0
 
 ; Subtracted from $84. The index is $0416 bit $0004 shifted right once, and the difference is stored in Y.
+; The source line is |02F1F1| SBC.l Map16ReadOffset_Vertical,X.
 Map16ReadOffset_Vertical:
 |02F5E9| dw $0410, $F410
 
 ; Low/high Map16 stripe buffer offsets, $0000 and $0020
+; The source line is |02F18A| LDA.l Map16BufferOffsetLow.
+; The source line is |02F25A| LDA.l Map16BufferOffsetLow.
+; The source line is |02FB48| LDA.l Map16BufferOffsetLow.
 Map16BufferOffsetLow:
 |02F5ED| dw $0000
 
 ; Loaded at $02F195, $02F26A, and $02FB57. CreateMap16Stripes_Horizontal, CreateMap16Stripes_Vertical, and CopyOneMap16Segment each store the word in $02.
+; The source line is |02F195| LDA.l Map16BufferOffsetHigh.
+; The source line is |02F26A| LDA.l Map16BufferOffsetHigh.
+; The source line is |02FB57| LDA.l Map16BufferOffsetHigh.
 Map16BufferOffsetHigh:
 |02F5EF| dw $0020
 
