@@ -9951,6 +9951,7 @@ Sprite_29_Adult:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC2E4| dw BlindsHutGuy.
 BlindsHutGuy:
 |0DC2E6| JSR SpriteDraw_BlindsHutGuy
 
@@ -9973,6 +9974,7 @@ BlindsHutGuy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC2E2| dw ThiefHideoutGuy.
 ThiefHideoutGuy:
 |0DC308| LDA.b $1A
 |0DC30A| AND.b #$03
@@ -10012,6 +10014,7 @@ ThiefHideoutGuy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC2E0| dw FluteDad.
 FluteDad:
 |0DC343| JSR SpriteDraw_FluteDad
 |0DC346| JSR CheckIfActive_bank0D
@@ -10609,6 +10612,7 @@ Sprite_31_FortuneTeller:
 ;===================================================================================================
 ; [DUMB] This is so dumb.
 ;===================================================================================================
+; The pointer table entry is |0DC76B| dw SmithyBlockade.
 SmithyBlockade:
 |0DC76D| JSR CheckIfActive_bank0D
 
@@ -10630,6 +10634,7 @@ SmithyBlockade:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC769| dw FortuneTeller.
 FortuneTeller:
 |0DC783| JSR SpriteDraw_FortuneTeller
 |0DC786| JSR CheckIfActive_bank0D
@@ -10646,6 +10651,7 @@ FortuneTeller:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC796| dw FortuneTeller_LightWorld.
 FortuneTeller_LightWorld:
 |0DC79A| LDA.w $0D80,X
 |0DC79D| JSL JumpTableLocal
@@ -10665,6 +10671,7 @@ FortunePrices:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC7A1| dw FortuneTeller_LightWorld_PrecognizantResponse.
 FortuneTeller_LightWorld_PrecognizantResponse:
 |0DC7B9| STZ.w $0DC0,X
 
@@ -10695,6 +10702,7 @@ FortuneTeller_LightWorld_PrecognizantResponse:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC7A3| dw FortuneTeller_LightWorld_Reject.
 FortuneTeller_LightWorld_Reject:
 |0DC7DE| LDA.b #$F0 ; MESSAGE 00F0
 |0DC7E0| LDY.b #$00
@@ -10704,6 +10712,7 @@ FortuneTeller_LightWorld_Reject:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC7A5| dw FortuneTeller_LightWorld_OfferReading.
 FortuneTeller_LightWorld_OfferReading:
 |0DC7E7| LDA.b #$F1 ; MESSAGE 00F1
 |0DC7E9| LDY.b #$00
@@ -10723,6 +10732,7 @@ FortuneTeller_LightWorld_OfferReading:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC7A7| dw FortuneTeller_LightWorld_HandleResponse.
 FortuneTeller_LightWorld_HandleResponse:
 |0DC7FF| LDA.w $1CE8
 |0DC802| BNE .rejected
@@ -10796,6 +10806,7 @@ FortuneTellerMessage:
 
 ;===================================================================================================
 
+; The pointer table entries are |0DC7A9| dw FortuneTeller_PerformPseudoScience and |0DC99D| dw FortuneTeller_PerformPseudoScience.
 FortuneTeller_PerformPseudoScience:
 |0DC841| STZ.w $0DC0,X
 
@@ -11015,6 +11026,7 @@ FortuneTeller_PrepareNextMessage:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC7AB| dw FortuneTeller_LightWorld_DemandPayment.
 FortuneTeller_LightWorld_DemandPayment:
 |0DC958| STZ.w $0DC0,X
 
@@ -11032,6 +11044,7 @@ FortuneTeller_LightWorld_DemandPayment:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC7AD| dw FortuneTeller_LightWorld_TakeMoney.
 FortuneTeller_LightWorld_TakeMoney:
 |0DC96E| LDY.w $0D90,X
 
@@ -11053,11 +11066,13 @@ FortuneTeller_LightWorld_TakeMoney:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC7AF| dw FortuneTeller_LightWorld_DoNothing.
 FortuneTeller_LightWorld_DoNothing:
 |0DC98D| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC798| dw FortuneTeller_DarkWorld.
 FortuneTeller_DarkWorld:
 |0DC98E| LDA.w $0D80,X
 |0DC991| JSL JumpTableLocal
@@ -11072,6 +11087,7 @@ FortuneTeller_DarkWorld:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC995| dw FortuneTeller_DarkWorld_PrecognizantResponse.
 FortuneTeller_DarkWorld_PrecognizantResponse:
 |0DC9A5| STZ.w $0DC0,X
 
@@ -11102,6 +11118,7 @@ FortuneTeller_DarkWorld_PrecognizantResponse:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC997| dw FortuneTeller_DarkWorld_Reject.
 FortuneTeller_DarkWorld_Reject:
 |0DC9CA| LDA.b #$F0 ; MESSAGE 00F0
 |0DC9CC| LDY.b #$00
@@ -11111,6 +11128,7 @@ FortuneTeller_DarkWorld_Reject:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC999| dw FortuneTeller_DarkWorld_OfferReading.
 FortuneTeller_DarkWorld_OfferReading:
 |0DC9D3| LDA.b #$F1 ; MESSAGE 00F1
 |0DC9D5| LDY.b #$00
@@ -11130,6 +11148,7 @@ FortuneTeller_DarkWorld_OfferReading:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC99B| dw FortuneTeller_DarkWorld_HandleResponse.
 FortuneTeller_DarkWorld_HandleResponse:
 |0DC9EB| LDA.w $1CE8
 |0DC9EE| BNE .rejected
@@ -11160,6 +11179,7 @@ FortuneTeller_DarkWorld_HandleResponse:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC99F| dw FortuneTeller_DarkWorld_DemandPayment.
 FortuneTeller_DarkWorld_DemandPayment:
 |0DCA0D| REP #$20
 
@@ -11254,6 +11274,7 @@ FortuneTeller_DemandPayment:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC9A1| dw FortuneTeller_DarkWorld_TakeMoney.
 FortuneTeller_DarkWorld_TakeMoney:
 |0DCA71| LDY.w $0D90,X
 
@@ -11275,6 +11296,7 @@ FortuneTeller_DarkWorld_TakeMoney:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DC9A3| dw FortuneTeller_DarkWorld_DoNothing.
 FortuneTeller_DarkWorld_DoNothing:
 |0DCA90| RTS
 
@@ -11402,6 +11424,7 @@ Sprite_2F_RaceGameLady:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCB68| dw RaceGameLady_Idle.
 RaceGameLady_Idle:
 |0DCB6E| LDA.w $0D10,X
 |0DCB71| CMP.b $22
@@ -11439,6 +11462,7 @@ RaceGameLady_Idle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCB6C| dw RaceGameLady_TimeRun.
 RaceGameLady_TimeRun:
 |0DCBAA| INC.w $0D90,X
 
@@ -11468,6 +11492,7 @@ RaceGameLady_TimeRun:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCB6A| dw RaceGameLady_FireStarterPistol.
 RaceGameLady_FireStarterPistol:
 |0DCBD0| LDA.b #$07 ; SFX3.07
 |0DCBD2| JSL QueueSpriteSFX3WithPan
@@ -11529,6 +11554,7 @@ Sprite_30_RaceGameGuy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCC0A| dw RaceGameGuy_VerifyRun.
 RaceGameGuy_VerifyRun:
 |0DCC1D| REP #$20
 
@@ -11630,6 +11656,7 @@ RaceGameGuy_VerifyRun:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCC0C| dw RaceGameGuy_MakeModDecision.
 RaceGameGuy_MakeModDecision:
 |0DCC97| INC.w $0D80,X
 
@@ -11691,6 +11718,7 @@ RaceGameGuy_MakeModDecision:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCC0E| dw RaceGameGuy_RejectRun.
 RaceGameGuy_RejectRun:
 |0DCCE4| LDA.b #$CC ; MESSAGE 00CC
 |0DCCE6| LDY.b #$00
@@ -11705,6 +11733,7 @@ RaceGameGuy_RejectRun:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCC10| dw RaceGameGuy_AcceptRun.
 RaceGameGuy_AcceptRun:
 |0DCCF5| LDA.b #$CB ; MESSAGE 00CB
 |0DCCF7| LDY.b #$00
@@ -11719,6 +11748,7 @@ RaceGameGuy_AcceptRun:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DCC12| dw RaceGameGuy_IdleInDiscord.
 RaceGameGuy_IdleInDiscord:
 |0DCD06| LDA.b #$CD ; MESSAGE 00CD
 |0DCD08| LDY.b #$00
@@ -13862,6 +13892,7 @@ HandleItemMenu:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DDD40| dw ItemMenu_ClearTilemap.
 ItemMenu_ClearTilemap:
 |0DDD5A| REP #$20
 
@@ -13914,6 +13945,7 @@ ItemMenu_ClearTilemap:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DDD42| dw ItemMenu_Initialize.
 ItemMenu_Initialize:
 |0DDDAB| JSR SearchForEquippedItem
 
@@ -14040,6 +14072,7 @@ ItemMenu_Initialize:
 ; Scrolls the background by 8 pixels every frame until it's in position
 ; scrolls to -232 over the course of 29 frames
 ;===================================================================================================
+; The pointer table entry is |0DDD44| dw ItemMenu_Open.
 ItemMenu_Open:
 |0DDE59| REP #$20
 
@@ -14061,6 +14094,7 @@ ItemMenu_Open:
 ;===================================================================================================
 ; Decide which submode to go to next, based on what's equipped
 ;===================================================================================================
+; The pointer table entry is |0DDD46| dw ItemMenu_NextMode.
 ItemMenu_NextMode:
 ; look for some nonzero value in item menu
 |0DDE6E| LDX.b #$12
@@ -14226,6 +14260,7 @@ LookForMenuItem_Down:
 ;===================================================================================================
 ; The normal item selection menu controller
 ;===================================================================================================
+; The pointer table entry is |0DDD48| dw ItemMenu_YItemSelection.
 ItemMenu_YItemSelection:
 |0DDF15| INC.w $0207
 
@@ -14345,6 +14380,7 @@ ItemMenu_YItemSelection:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DDD4A| dw UpdateHUD.
 UpdateHUD:
 |0DDFA9| INC.w $0200
 
@@ -14364,6 +14400,7 @@ UpdateEquippedItem:
 ; Scrolls the background by 8 pixels every frame until it's in position
 ; scrolls to 0 over the course of 29 frames
 ;===================================================================================================
+; The pointer table entry is |0DDD4C| dw ItemMenu_Close.
 ItemMenu_Close:
 |0DDFBA| REP #$20
 
@@ -14417,6 +14454,7 @@ ItemMenu_Close:
 ;===================================================================================================
 ; I don't see why this needs to be its own submode
 ;===================================================================================================
+; The pointer table entry is |0DDD4E| dw BottleMenu_Go.
 BottleMenu_Go:
 |0DDFFB| STZ.w $0205
 
@@ -14426,6 +14464,7 @@ BottleMenu_Go:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DDD50| dw BottleMenu_Initialize.
 BottleMenu_Initialize:
 |0DE002| REP #$30
 
@@ -14500,6 +14539,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0DDD52| dw BottleMenu_Open.
 BottleMenu_Open:
 |0DE08C| REP #$30
 
@@ -14582,6 +14622,7 @@ BottleMenu_Open:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DDD54| dw BottleMenu.
 BottleMenu:
 |0DE0DF| INC.w $0207
 
@@ -14957,6 +14998,7 @@ UpdateBottleMenu:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DDD56| dw BottleMenu_Close.
 BottleMenu_Close:
 |0DE2FD| REP #$30
 
@@ -15007,6 +15049,7 @@ BottleMenu_Close:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DDD58| dw BottleMenu_RestoreMenu.
 BottleMenu_RestoreMenu:
 |0DE346| JSR DrawProgressWindow
 |0DE349| JSR DrawMoonPearl
@@ -16929,6 +16972,7 @@ CheckForDungeonPrize:
 
 ;===================================================================================================
 
+; The pointer table entries are |0DEEC0| dw NoPrizeHad, |0DEEC2| dw NoPrizeHad, and |0DEEC8| dw NoPrizeHad.
 NoPrizeHad:
 |0DEEDC| STZ.b $02
 |0DEEDE| STZ.b $03
@@ -16937,6 +16981,7 @@ NoPrizeHad:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEEC4| dw CheckForBow.
 CheckForBow:
 |0DEEE1| LDA.l $7EF340
 
@@ -16956,48 +17001,56 @@ HaveThePrize:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEEC6| dw CheckForGloves.
 CheckForGloves:
 |0DEEEE| LDA.l $7EF354
 |0DEEF2| BRA CheckThePrize
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEECA| dw CheckForHookshot.
 CheckForHookshot:
 |0DEEF4| LDA.l $7EF342
 |0DEEF8| BRA CheckThePrize
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEECC| dw CheckForHammer.
 CheckForHammer:
 |0DEEFA| LDA.l $7EF34B
 |0DEEFE| BRA CheckThePrize
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEECE| dw CheckForSomaria.
 CheckForSomaria:
 |0DEF00| LDA.l $7EF350
 |0DEF04| BRA CheckThePrize
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEED0| dw CheckForFireRod.
 CheckForFireRod:
 |0DEF06| LDA.l $7EF345
 |0DEF0A| BRA CheckThePrize
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEED2| dw CheckForBlueMail.
 CheckForBlueMail:
 |0DEF0C| LDA.l $7EF35B
 |0DEF10| BRA CheckThePrize
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEED4| dw CheckForMoonPearl.
 CheckForMoonPearl:
 |0DEF12| LDA.l $7EF357
 |0DEF16| BRA CheckThePrize
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEED6| dw CheckForTitansMitt.
 CheckForTitansMitt:
 |0DEF18| LDA.l $7EF354
 |0DEF1C| DEC A
@@ -17005,6 +17058,7 @@ CheckForTitansMitt:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEED8| dw CheckForMirrorShield.
 CheckForMirrorShield:
 |0DEF1F| LDA.l $7EF35A
 |0DEF23| CMP.b #$03
@@ -17017,6 +17071,7 @@ CheckForMirrorShield:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DEEDA| dw CheckForRedMail.
 CheckForRedMail:
 |0DEF2C| LDA.l $7EF35B
 |0DEF30| CMP.b #$02
