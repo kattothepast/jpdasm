@@ -3194,12 +3194,14 @@ LinkAnimationAuxDirectionToTableOffset:
 
 ;===================================================================================================
 
+; The pointer table entry is |0DA108| dw Aux1OAMBufferOffsets_SetA.
 Aux1OAMBufferOffsets_SetA:
 |0DA078| db $00, $08, $00, $08
 |0DA07C| db $08, $0C, $14, $08
 |0DA080| db $08, $00, $00, $00
 
 ; Aux2OAMBufferOffsetPointers holds this label. The draw path selects that pointer with $72, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
+; The pointer table entry is |0DA10C| dw Aux2OAMBufferOffsets_SetA.
 Aux2OAMBufferOffsets_SetA:
 |0DA084| db $04, $0C, $04, $0C
 |0DA088| db $0C, $10, $18, $0C
@@ -3207,12 +3209,14 @@ Aux2OAMBufferOffsets_SetA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0DA110| dw WeaponOAMBufferOffsets_SetA.
 WeaponOAMBufferOffsets_SetA:
 |0DA090| db $08, $10, $10, $18
 |0DA094| db $10, $00, $00, $10
 |0DA098| db $18, $10, $18, $10
 
 ; ElfOAMBufferOffsetPointers holds this label. DrawLinksBody selects that pointer with $72 after REP #$30, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
+; The pointer table entry is |0DA114| dw ElfOAMBufferOffsets_SetA.
 ElfOAMBufferOffsets_SetA:
 |0DA09C| db $14, $1C, $08, $10
 |0DA0A0| db $00, $14, $18, $00
@@ -3220,12 +3224,14 @@ ElfOAMBufferOffsets_SetA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0DA118| dw ShieldOAMBufferOffsets_SetA.
 ShieldOAMBufferOffsets_SetA:
 |0DA0A8| db $1C, $00, $1C, $00
 |0DA0AC| db $18, $1C, $0C, $1C
 |0DA0B0| db $24, $1C, $08, $08
 
 ; ShadowOAMBufferOffsetPointers holds this label. Four paths select that pointer with $72. Three index the table by $04 or $03, mask the loaded byte with $00FF, and add $0352. The fourth loads the pointer bytes separately, indexes by $04, and uses the loaded byte as X.
+; The pointer table entry is |0DA11C| dw ShadowOAMBufferOffsets_SetA.
 ShadowOAMBufferOffsets_SetA:
 |0DA0B4| db $28, $28, $28, $28
 |0DA0B8| db $28, $28, $28, $28
@@ -3233,12 +3239,14 @@ ShadowOAMBufferOffsets_SetA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0DA10A| dw Aux1OAMBufferOffsets_SetB.
 Aux1OAMBufferOffsets_SetB:
 |0DA0C0| db $14, $1C, $08, $10
 |0DA0C4| db $10, $14, $1C, $10
 |0DA0C8| db $08, $08, $08, $14
 
 ; Aux2OAMBufferOffsetPointers holds this label. The draw path selects that pointer with $72, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
+; The pointer table entry is |0DA10E| dw Aux2OAMBufferOffsets_SetB.
 Aux2OAMBufferOffsets_SetB:
 |0DA0CC| db $18, $20, $0C, $14
 |0DA0D0| db $14, $18, $20, $14
@@ -3246,12 +3254,14 @@ Aux2OAMBufferOffsets_SetB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0DA112| dw WeaponOAMBufferOffsets_SetB.
 WeaponOAMBufferOffsets_SetB:
 |0DA0D8| db $00, $00, $18, $20
 |0DA0DC| db $18, $00, $00, $18
 |0DA0E0| db $18, $18, $20, $00
 
 ; ElfOAMBufferOffsetPointers holds this label. DrawLinksBody selects that pointer with $72 after REP #$30, indexes the table by $04, masks the loaded byte with $00FF, and adds $0352.
+; The pointer table entry is |0DA116| dw ElfOAMBufferOffsets_SetB.
 ElfOAMBufferOffsets_SetB:
 |0DA0E4| db $1C, $24, $10, $18
 |0DA0E8| db $08, $1C, $24, $08
@@ -3259,12 +3269,14 @@ ElfOAMBufferOffsets_SetB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0DA11A| dw ShieldOAMBufferOffsets_SetB.
 ShieldOAMBufferOffsets_SetB:
 |0DA0F0| db $24, $14, $24, $08
 |0DA0F4| db $20, $24, $14, $24
 |0DA0F8| db $24, $24, $10, $1C
 
 ; ShadowOAMBufferOffsetPointers holds this label. Four paths select that pointer with $72. Three index the table by $04 or $03, mask the loaded byte with $00FF, and add $0352. The fourth loads the pointer bytes separately, indexes by $04, and uses the loaded byte as X.
+; The pointer table entry is |0DA11E| dw ShadowOAMBufferOffsets_SetB.
 ShadowOAMBufferOffsets_SetB:
 |0DA0FC| db $0C, $0C, $00, $00
 |0DA100| db $00, $0C, $0C, $00

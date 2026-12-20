@@ -5177,6 +5177,7 @@ RoomLayoutPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC0F| dl RoomLayout_00.
 RoomLayout_00:
 |04EC27| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04EC2A| db $18, $90, $01 ; 0x001: Wall (top, north) ↔ | { 06, 24 } | Size: 00
@@ -5216,6 +5217,7 @@ RoomLayout_00:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC12| dl RoomLayout_01.
 RoomLayout_01:
 |04EC8F| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04EC92| db $18, $E8, $02 ; 0x002: Wall (top, south) ↔ | { 06, 3A } | Size: 00
@@ -5242,6 +5244,7 @@ RoomLayout_01:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC15| dl RoomLayout_02.
 RoomLayout_02:
 |04ECD0| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04ECD3| db $1A, $92, $01 ; 0x001: Wall (top, north) ↔ | { 06, 24 } | Size: 0A
@@ -5277,6 +5280,7 @@ RoomLayout_02:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC18| dl RoomLayout_03.
 RoomLayout_03:
 |04ED2C| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04ED2F| db $9A, $92, $01 ; 0x001: Wall (top, north) ↔ | { 26, 24 } | Size: 0A
@@ -5312,6 +5316,7 @@ RoomLayout_03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC1B| dl RoomLayout_04.
 RoomLayout_04:
 |04ED88| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04ED8B| db $18, $90, $01 ; 0x001: Wall (top, north) ↔ | { 06, 24 } | Size: 00
@@ -5339,6 +5344,7 @@ RoomLayout_04:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC1E| dl RoomLayout_05.
 RoomLayout_05:
 |04EDCC| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04EDCF| db $18, $90, $01 ; 0x001: Wall (top, north) ↔ | { 06, 24 } | Size: 00
@@ -5374,6 +5380,7 @@ RoomLayout_05:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC21| dl RoomLayout_06.
 RoomLayout_06:
 |04EE28| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04EE2B| db $18, $90, $01 ; 0x001: Wall (top, north) ↔ | { 06, 24 } | Size: 00
@@ -5409,6 +5416,7 @@ RoomLayout_06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |04EC24| dl RoomLayout_07.
 RoomLayout_07:
 |04EE84| db $18, $10, $01 ; 0x001: Wall (top, north) ↔ | { 06, 04 } | Size: 00
 |04EE87| db $18, $E8, $02 ; 0x002: Wall (top, south) ↔ | { 06, 3A } | Size: 00

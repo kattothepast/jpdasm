@@ -5771,6 +5771,7 @@ Epilogue_LoadSprites_GenericUW:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED111| dw EpilogueOAMGroup_King.
 EpilogueOAMGroup_King:
 |0EC820| dw  -3,  17 : db $2B, $00, $00, $00
 |0EC828| dw  -3,  25 : db $3B, $00, $00, $00
@@ -5781,6 +5782,7 @@ EpilogueOAMGroup_King:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED113| dw EpilogueOAMGroup_Zelda.
 EpilogueOAMGroup_Zelda:
 |0EC850| dw   8,   5 : db $04, $0A, $00, $02
 |0EC858| dw   0,  16 : db $06, $08, $00, $02
@@ -5788,12 +5790,14 @@ EpilogueOAMGroup_Zelda:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED115| dw EpilogueOAMGroup_Maiden.
 EpilogueOAMGroup_Maiden:
 |0EC868| dw   0,   0 : db $00, $00, $00, $02
 |0EC870| dw   0,  11 : db $02, $00, $00, $02
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED109| dw EpilogueOAMGroup_Guard.
 EpilogueOAMGroup_Guard:
 |0EC878| dw   1,   4 : db $2A, $00, $00, $00
 |0EC880| dw   1,  12 : db $3A, $00, $00, $00
@@ -5910,6 +5914,7 @@ Epilogue_SpriteDraw_Castle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED123| dw EpilogueOAMGroup_Bully.
 EpilogueOAMGroup_Bully:
 |0EC911| dw   0, -10 : db $4C, $08, $00, $02
 |0EC919| dw   0,   0 : db $6C, $0A, $00, $02
@@ -5918,6 +5923,7 @@ EpilogueOAMGroup_Bully:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED125| dw EpilogueOAMGroup_Victim.
 EpilogueOAMGroup_Victim:
 |0EC931| dw   0,  -7 : db $4A, $08, $00, $02
 |0EC939| dw   0,   0 : db $6A, $0C, $00, $02
@@ -5926,6 +5932,7 @@ EpilogueOAMGroup_Victim:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED12F| dw EpilogueOAMGroup_HeraPortal.
 EpilogueOAMGroup_HeraPortal:
 |0EC951| dw   0,   0 : db $86, $00, $00, $02
 
@@ -6059,6 +6066,7 @@ Epilogue_SpriteDraw_Hera:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED11B| dw EpilogueOAMGroup_Sahasrahla.
 EpilogueOAMGroup_Sahasrahla:
 |0EC9F0| dw  -4,   1 : db $68, $0C, $00, $00
 |0EC9F8| dw   0,  -8 : db $40, $0C, $00, $02
@@ -6069,6 +6077,7 @@ EpilogueOAMGroup_Sahasrahla:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED11D| dw EpilogueOAMGroup_MrsSahasrahla.
 EpilogueOAMGroup_MrsSahasrahla:
 |0ECA20| dw   8,   5 : db $79, $06, $00, $00
 |0ECA28| dw   0, -10 : db $8E, $08, $00, $02
@@ -6079,6 +6088,7 @@ EpilogueOAMGroup_MrsSahasrahla:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED119| dw EpilogueOAMGroup_LittleKakBoy.
 EpilogueOAMGroup_LittleKakBoy:
 |0ECA50| dw   0,   0 : db $82, $08, $00, $02
 |0ECA58| dw   0,   7 : db $4E, $0A, $00, $02
@@ -6091,6 +6101,7 @@ EpilogueOAMGroup_LittleKakBoy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED11F| dw EpilogueOAMGroup_FightingBros.
 EpilogueOAMGroup_FightingBros:
 |0ECA90| dw  11,  -3 : db $69, $08, $00, $00
 |0ECA98| dw   0, -12 : db $04, $08, $00, $02
@@ -6101,6 +6112,7 @@ EpilogueOAMGroup_FightingBros:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED121| dw EpilogueOAMGroup_YoungSnitch.
 EpilogueOAMGroup_YoungSnitch:
 |0ECAC0| dw  -2,   1 : db $68, $08, $00, $00
 |0ECAC8| dw   0,  -8 : db $C0, $08, $00, $02
@@ -6111,6 +6123,7 @@ EpilogueOAMGroup_YoungSnitch:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED117| dw EpilogueOAMGroup_SwagDuck.
 EpilogueOAMGroup_SwagDuck:
 |0ECAF0| dw   0,   0 : db $0E, $00, $00, $02
 |0ECAF8| dw   0,  64 : db $6C, $00, $00, $02
@@ -6249,6 +6262,7 @@ Epilogue_SpriteDraw_Kakariko1:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED0FB| dw EpilogueOAMGroup_Uncle.
 EpilogueOAMGroup_Uncle:
 |0ECB94| dw  10,   8 : db $32, $8A, $00, $00
 |0ECB9C| dw  10,  16 : db $22, $8A, $00, $00
@@ -6259,12 +6273,14 @@ EpilogueOAMGroup_Uncle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED101| dw EpilogueOAMGroup_LinkBrandishing.
 EpilogueOAMGroup_LinkBrandishing:
 |0ECBC4| dw   0, -10 : db $2A, $08, $00, $02
 |0ECBCC| dw   0,   0 : db $28, $08, $00, $02
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED0FD| dw EpilogueOAMGroup_LinkAtHouse.
 EpilogueOAMGroup_LinkAtHouse:
 |0ECBD4| dw  10,  16 : db $05, $8A, $00, $00
 |0ECBDC| dw  10,   8 : db $15, $8A, $00, $00
@@ -6279,6 +6295,7 @@ EpilogueOAMGroup_LinkAtHouse:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED10D| dw EpilogueOAMGroup_PedestalLink.
 EpilogueOAMGroup_PedestalLink:
 |0ECC24| dw   0,  -7 : db $00, $0E, $00, $02
 |0ECC2C| dw   0,   1 : db $02, $4E, $00, $02
@@ -6420,6 +6437,7 @@ Epilogue_SpriteDraw_House:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED127| dw EpilogueOAMGroup_OldMan.
 EpilogueOAMGroup_OldMan:
 |0ECD28| dw -18, -24 : db $A4, $39, $00, $02
 |0ECD30| dw -16, -16 : db $A8, $39, $00, $02
@@ -6605,6 +6623,7 @@ Epilogue_SpriteDraw_Venus:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED0F3| dw EpilogueOAMGroup_RunningKid.
 EpilogueOAMGroup_RunningKid:
 |0ECE5D| dw   0,  -8 : db $2A, $07, $00, $02
 |0ECE65| dw   0,  -8 : db $2A, $07, $00, $02
@@ -6621,6 +6640,7 @@ EpilogueOAMGroup_RunningKid:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED0F5| dw EpilogueOAMGroup_SickKid.
 EpilogueOAMGroup_SickKid:
 |0ECEBD| dw  14,  -7 : db $48, $0D, $00, $02
 |0ECEC5| dw   0,  -6 : db $44, $09, $00, $02
@@ -6631,6 +6651,7 @@ EpilogueOAMGroup_SickKid:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED0F7| dw EpilogueOAMGroup_SickParents.
 EpilogueOAMGroup_SickParents:
 |0ECEED| dw  -2, -16 : db $78, $3D, $00, $00
 |0ECEF5| dw   0, -24 : db $24, $3D, $00, $02
@@ -7171,6 +7192,7 @@ Epilogue_SpriteDraw_Zora:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED0F9| dw EpilogueOAMGroup_SmithyBowing.
 EpilogueOAMGroup_SmithyBowing:
 |0ED1CA| dw   0,   0 : db $22, $00, $00, $02
 |0ED1D2| dw  48,   0 : db $64, $00, $00, $02
@@ -7187,6 +7209,7 @@ EpilogueOAMGroup_SmithyBowing:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED131| dw EpilogueOAMGroup_SmithHammer.
 EpilogueOAMGroup_SmithHammer:
 |0ED22A| dw   0,   0 : db $60, $80, $00, $02
 
@@ -7308,6 +7331,7 @@ Epilogue_SpriteDraw_Smithy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED129| dw EpilogueOAMGroup_SmithSpark.
 EpilogueOAMGroup_SmithSpark:
 |0ED2B8| dw   0,  -4 : db $AA, $30, $00, $02
 |0ED2C0| dw   0,  -4 : db $AA, $30, $00, $02
@@ -7358,6 +7382,7 @@ Epilogue_SpriteDraw_DrawSmithSpark:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED12B| dw EpilogueOAMGroup_DesertThief.
 EpilogueOAMGroup_DesertThief:
 |0ED315| dw   0,   0 : db $22, $07, $00, $02
 |0ED31D| dw   0,  -8 : db $C2, $09, $00, $02
@@ -7370,6 +7395,7 @@ EpilogueOAMGroup_DesertThief:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED12D| dw EpilogueOAMGroup_DesertChests.
 EpilogueOAMGroup_DesertChests:
 |0ED355| dw -16, -12 : db $08, $3F, $00, $02
 |0ED35D| dw   0, -12 : db $20, $3F, $00, $02
@@ -7463,6 +7489,7 @@ Epilogue_SpriteDraw_Desert:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED0FF| dw EpilogueOAMGroup_Priest.
 EpilogueOAMGroup_Priest:
 |0ED3C5| dw  -6,  -2 : db $06, $07, $00, $02 ; book
 |0ED3CD| dw   0,  -9 : db $0E, $09, $00, $02 ; head
@@ -7604,6 +7631,7 @@ Epilogue_SpriteDraw_Witch:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED105| dw EpilogueOAMGroup_FluteDad.
 EpilogueOAMGroup_FluteDad:
 |0ED483| dw -16, -24 : db $04, $37, $00, $02
 |0ED48B| dw -16, -16 : db $64, $37, $00, $02
@@ -7612,6 +7640,7 @@ EpilogueOAMGroup_FluteDad:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED103| dw EpilogueOAMGroup_Quaver.
 EpilogueOAMGroup_Quaver:
 |0ED4A3| dw   0, -19 : db $AF, $39, $00, $00
 
@@ -7799,6 +7828,7 @@ Epilogue_SpriteDraw_Grove:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED10B| dw EpilogueOAMGroup_WoodsThief.
 EpilogueOAMGroup_WoodsThief:
 |0ED575| dw   0,  -7 : db $00, $0D, $00, $02
 |0ED57D| dw   0,  -7 : db $00, $0D, $00, $02
@@ -7992,6 +8022,7 @@ Epilogue_SpriteDraw_SetShadowProp:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED107| dw EpilogueOAMGroup_PedestalSquirrel.
 EpilogueOAMGroup_PedestalSquirrel:
 |0ED6DB| dw   0,   0 : db $0C, $0C, $00, $02
 |0ED6E3| dw   0,   0 : db $0A, $0C, $00, $02
@@ -8211,6 +8242,7 @@ Epilogue_SpriteDraw_Pedestal:
 
 ;===================================================================================================
 
+; The pointer table entry is |0ED10F| dw EpilogueOAMGroup_SwordSparkle-8.
 EpilogueOAMGroup_SwordSparkle:
 |0ED7EF| dw   0,   0 : db $C7, $34, $00, $00
 |0ED7F7| dw   0,   0 : db $80, $34, $00, $00

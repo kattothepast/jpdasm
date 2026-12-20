@@ -13351,6 +13351,7 @@ DungeonMapRoomPointers:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF615| dw DungeonMapRoomData_Sewers.
 DungeonMapRoomData_Sewers:
 ; Basement 1
 |0AF631| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13375,6 +13376,7 @@ DungeonMapRoomData_Sewers:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF617| dw DungeonMapRoomData_HyruleCastle.
 DungeonMapRoomData_HyruleCastle:
 ; Basement 3
 |0AF67C| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13413,6 +13415,7 @@ DungeonMapRoomData_HyruleCastle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF619| dw DungeonMapRoomData_EasternPalace.
 DungeonMapRoomData_EasternPalace:
 ; Floor 1
 |0AF6F9| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13430,6 +13433,7 @@ DungeonMapRoomData_EasternPalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF61B| dw DungeonMapRoomData_DesertPalace.
 DungeonMapRoomData_DesertPalace:
 ; Basement 1
 |0AF72B| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13454,6 +13458,7 @@ DungeonMapRoomData_DesertPalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF61D| dw DungeonMapRoomData_AgahnimsTower.
 DungeonMapRoomData_AgahnimsTower:
 ; Floor 1
 |0AF776| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13506,6 +13511,7 @@ DungeonMapRoomData_AgahnimsTower:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF61F| dw DungeonMapRoomData_SwampPalace.
 DungeonMapRoomData_SwampPalace:
 ; Basement 2
 |0AF825| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13530,6 +13536,7 @@ DungeonMapRoomData_SwampPalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF621| dw DungeonMapRoomData_PalaceofDarkness.
 DungeonMapRoomData_PalaceofDarkness:
 ; Basement 1
 |0AF870| db $0F, $0F, $5A, $0F, $0F ; row 0
@@ -13547,6 +13554,7 @@ DungeonMapRoomData_PalaceofDarkness:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF623| dw DungeonMapRoomData_MiseryMire.
 DungeonMapRoomData_MiseryMire:
 ; Basement 2
 |0AF8A2| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13571,6 +13579,7 @@ DungeonMapRoomData_MiseryMire:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF625| dw DungeonMapRoomData_SkullWoods.
 DungeonMapRoomData_SkullWoods:
 ; Basement 2
 |0AF8ED| db $29, $0F, $0F, $0F, $0F ; row 0
@@ -13588,6 +13597,7 @@ DungeonMapRoomData_SkullWoods:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF627| dw DungeonMapRoomData_IcePalace.
 DungeonMapRoomData_IcePalace:
 ; Basement 7
 |0AF91F| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13647,6 +13657,7 @@ DungeonMapRoomData_IcePalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF629| dw DungeonMapRoomData_TowerofHera.
 DungeonMapRoomData_TowerofHera:
 ; Floor 1
 |0AF9E7| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13692,6 +13703,7 @@ DungeonMapRoomData_TowerofHera:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF62B| dw DungeonMapRoomData_ThievesTown.
 DungeonMapRoomData_ThievesTown:
 ; Basement 2
 |0AFA7D| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13716,6 +13728,7 @@ DungeonMapRoomData_ThievesTown:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF62D| dw DungeonMapRoomData_TurtleRock.
 DungeonMapRoomData_TurtleRock:
 ; Basement 3
 |0AFAC8| db $0F, $A4, $0F, $0F, $0F ; row 0
@@ -13747,6 +13760,7 @@ DungeonMapRoomData_TurtleRock:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AF62F| dw DungeonMapRoomData_GanonsTower.
 DungeonMapRoomData_GanonsTower:
 ; Basement 1
 |0AFB2C| db $0F, $0F, $0F, $0F, $0F ; row 0
@@ -13824,6 +13838,7 @@ DungeonMapRoomOrderPointers:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFBF4| dw DungeonMapRoomOrder_Sewers.
 DungeonMapRoomOrder_Sewers:
 |0AFC10| db $00 ; Room 0011
 |0AFC11| db $01 ; Room 0021
@@ -13836,6 +13851,7 @@ DungeonMapRoomOrder_Sewers:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFBF6| dw DungeonMapRoomOrder_HyruleCastle.
 DungeonMapRoomOrder_HyruleCastle:
 |0AFC18| db $08 ; Room 0080
 |0AFC19| db $09 ; Room 0070
@@ -13853,6 +13869,7 @@ DungeonMapRoomOrder_HyruleCastle:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFBF8| dw DungeonMapRoomOrder_EasternPalace.
 DungeonMapRoomOrder_EasternPalace:
 |0AFC25| db $15 ; Room 0099
 |0AFC26| db $16 ; Room 00A8
@@ -13869,6 +13886,7 @@ DungeonMapRoomOrder_EasternPalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFBFA| dw DungeonMapRoomOrder_DesertPalace.
 DungeonMapRoomOrder_DesertPalace:
 |0AFC31| db $22 ; Room 0073
 |0AFC32| db $23 ; Room 0074
@@ -13883,6 +13901,7 @@ DungeonMapRoomOrder_DesertPalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFBFC| dw DungeonMapRoomOrder_AgahnimsTower.
 DungeonMapRoomOrder_AgahnimsTower:
 |0AFC3B| db $2B ; Room 00E0
 |0AFC3C| db $2C ; Room 00D0
@@ -13894,6 +13913,7 @@ DungeonMapRoomOrder_AgahnimsTower:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFBFE| dw DungeonMapRoomOrder_SwampPalace.
 DungeonMapRoomOrder_SwampPalace:
 |0AFC42| db $31 ; Room 0066
 |0AFC43| db $32 ; Room 0076
@@ -13911,6 +13931,7 @@ DungeonMapRoomOrder_SwampPalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC00| dw DungeonMapRoomOrder_PalaceOfDarkness.
 DungeonMapRoomOrder_PalaceOfDarkness:
 |0AFC4F| db $3E ; Room 005A
 |0AFC50| db $3F ; Room 006A
@@ -13929,6 +13950,7 @@ DungeonMapRoomOrder_PalaceOfDarkness:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC02| dw DungeonMapRoomOrder_MiseryMire.
 DungeonMapRoomOrder_MiseryMire:
 |0AFC5D| db $4E ; Room 0091
 |0AFC5E| db $4F ; Room 0092
@@ -13951,6 +13973,7 @@ DungeonMapRoomOrder_MiseryMire:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC04| dw DungeonMapRoomOrder_SkullWoods.
 DungeonMapRoomOrder_SkullWoods:
 |0AFC6F| db $61 ; Room 0029
 |0AFC70| db $62 ; Room 0039
@@ -13964,6 +13987,7 @@ DungeonMapRoomOrder_SkullWoods:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC06| dw DungeonMapRoomOrder_IcePalace.
 DungeonMapRoomOrder_IcePalace:
 |0AFC78| db $6A ; Room 00DE
 |0AFC79| db $6B ; Room 00BE
@@ -13989,6 +14013,7 @@ DungeonMapRoomOrder_IcePalace:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC08| dw DungeonMapRoomOrder_TowerOfHera.
 DungeonMapRoomOrder_TowerOfHera:
 |0AFC8D| db $7F ; Room 0087
 |0AFC8E| db $80 ; Room 0077
@@ -13999,6 +14024,7 @@ DungeonMapRoomOrder_TowerOfHera:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC0A| dw DungeonMapRoomOrder_ThievesTown.
 DungeonMapRoomOrder_ThievesTown:
 |0AFC93| db $85 ; Room 0044
 |0AFC94| db $86 ; Room 0045
@@ -14015,6 +14041,7 @@ DungeonMapRoomOrder_ThievesTown:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC0C| dw DungeonMapRoomOrder_TurtleRock.
 DungeonMapRoomOrder_TurtleRock:
 |0AFC9F| db $91 ; Room 00A4
 |0AFCA0| db $92 ; Room 00B4
@@ -14036,6 +14063,7 @@ DungeonMapRoomOrder_TurtleRock:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AFC0E| dw DungeonMapRoomOrder_GanonsTower.
 DungeonMapRoomOrder_GanonsTower:
 |0AFCB0| db $A0 ; Room 001C
 |0AFCB1| db $A1 ; Room 007B
