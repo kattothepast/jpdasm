@@ -485,6 +485,7 @@ Module0A_OverworldSpecialLoad:
 
 ;===================================================================================================
 
+; The pointer table entry is |0282C3| dw Module08_00_LoadProperties.
 Module08_00_LoadProperties:
 |0282D1| LDA.b #$82
 |0282D3| STA.b $99
@@ -1464,6 +1465,7 @@ Underworld_HandleEdgeTransitionMovement:
 
 ;===================================================================================================
 
+; The pointer table entry is |02866E| dw Module07_00_PlayerControl.
 Module07_00_PlayerControl:
 |0287E0| LDA.w $0112 ; various freeze flags
 |0287E3| ORA.w $02E4
@@ -1602,6 +1604,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |028670| dw Module07_01_IntraroomTransition.
 Module07_01_IntraroomTransition:
 |02887E| REP #$20
 
@@ -1737,6 +1740,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |028672| dw Module07_02_InterroomTransition.
 Module07_02_InterroomTransition:
 |028928| REP #$20
 
@@ -1770,6 +1774,7 @@ Module07_02_InterroomTransition:
 
 ;===================================================================================================
 
+; The pointer table entry is |028908| dw Module07_02_00_InitializeTransition.
 Module07_02_00_InitializeTransition:
 |028951| LDA.w $0458
 |028954| PHA
@@ -1783,6 +1788,7 @@ Module07_02_00_InitializeTransition:
 
 ;===================================================================================================
 
+; The pointer table entry is |02890A| dw Module07_02_01_LoadNextRoom.
 Module07_02_01_LoadNextRoom:
 |02895D| JSL LoadAndBuildRoom
 |028961| JSL ResetStarTileGraphics
@@ -1815,6 +1821,7 @@ Module07_02_01_LoadNextRoom:
 
 ;===================================================================================================
 
+; The pointer table entry is |02890E| dw Module07_02_03_LoadSpriteGFXAndBuildBG1.
 Module07_02_03_LoadSpriteGFXAndBuildBG1:
 |028989| LDA.l $7EC005 ; RMFADE
 |02898D| ORA.l $7EC006 ; RMFADE2
@@ -1835,6 +1842,7 @@ Module07_02_03_LoadSpriteGFXAndBuildBG1:
 
 ;===================================================================================================
 
+; The pointer table entry is |02891C| dw Module07_02_0A_FilterOrBuildBG1.
 Module07_02_0A_FilterOrBuildBG1:
 |0289A7| LDA.l $7EC005
 |0289AB| ORA.l $7EC006
@@ -1856,6 +1864,7 @@ Underworld_BuildBG1AndAdvance:
 
 ;===================================================================================================
 
+; The pointer table entries are |02891A| dw Module07_02_09_FilterOrBuildBG2 and |02891E| dw Module07_02_09_FilterOrBuildBG2.
 Module07_02_09_FilterOrBuildBG2:
 |0289BC| LDA.l $7EC005
 |0289C0| ORA.l $7EC006
@@ -1877,6 +1886,7 @@ Underworld_BuildBG2AndAdvance:
 
 ;===================================================================================================
 
+; The pointer table entry is |028920| dw Module07_02_0C_LandingCheckAndAdvance.
 Module07_02_0C_LandingCheckAndAdvance:
 |0289D1| LDA.b $11 ; SUBMODE
 |0289D3| CMP.b #$02
@@ -1955,6 +1965,7 @@ DeleteCertainAncillaeStopDashing:
 ;===================================================================================================
 
 ; Copies BG2 scroll into BG1, then may rewrite TMQ ($1C) from UWBGSUB ($0414)
+; The pointer table entry is |028916| dw Module07_02_07_SetScreensAndRunFiltering.
 Module07_02_07_SetScreensAndRunFiltering:
 |028A30| REP #$10
 
@@ -2030,6 +2041,7 @@ UnderworldTransition_RunFiltering:
 
 ;===================================================================================================
 
+; The pointer table entries are |02890C| dw Module07_02_FadedFilter and |028924| dw Module07_02_FadedFilter.
 Module07_02_FadedFilter:
 |028A94| LDA.l $7EC005
 |028A98| ORA.l $7EC006
@@ -2053,6 +2065,7 @@ Module07_02_FadedFilter:
 ;===================================================================================================
 
 ; Caches the destination room, then either arms shutters or sets sanctuary/boss music
+; The pointer table entry is |028926| dw Module07_02_0F_CacheEntryAndSetMusic.
 Module07_02_0F_CacheEntryAndSetMusic:
 |028AB0| JSR ResetThenCacheRoomEntryProperties
 
@@ -2130,6 +2143,7 @@ SetBossOrSancMusicUponEntry:
 
 ;===================================================================================================
 
+; The pointer table entry is |028674| dw Module07_03_OverlayChange.
 Module07_03_OverlayChange:
 |028B07| JSL ApplyRoomHolesOverlay
 
@@ -2137,6 +2151,7 @@ Module07_03_OverlayChange:
 
 ;===================================================================================================
 
+; The pointer table entry is |028676| dw Module07_04_UnlockDoor.
 Module07_04_UnlockDoor:
 |028B0C| JSL UnlockKeyDoor
 
@@ -2144,6 +2159,7 @@ Module07_04_UnlockDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |028678| dw Module07_05_ControlShutters.
 Module07_05_ControlShutters:
 |028B11| JSL OperateShutterDoors
 
@@ -2151,6 +2167,7 @@ Module07_05_ControlShutters:
 
 ;===================================================================================================
 
+; The pointer table entry is |02867A| dw Module07_06_FatInterRoomStairs.
 Module07_06_FatInterRoomStairs:
 |028B16| LDA.b $B0
 |028B18| CMP.b #$03
@@ -2219,6 +2236,7 @@ Module07_06_FatInterRoomStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |028F70| dw Module07_0E_01_HandleMusicAndResetProps.
 Module07_0E_01_HandleMusicAndResetProps:
 |028B7A| REP #$20
 
@@ -2517,6 +2535,7 @@ TriggerBGC56UpdateAndAdvance:
 
 ;===================================================================================================
 
+; The pointer table entry is |02867C| dw Module07_07_FallingTransition.
 Module07_07_FallingTransition:
 |028D29| LDA.b $B0
 |028D2B| CMP.b #$06
@@ -2550,6 +2569,7 @@ Module07_07_FallingTransition:
 
 ;===================================================================================================
 
+; The pointer table entry is |028D41| dw Module07_07_00_HandleMusicAndResetRoom.
 Module07_07_00_HandleMusicAndResetRoom:
 |028D65| REP #$20
 
@@ -2578,6 +2598,7 @@ Module07_07_00_HandleMusicAndResetRoom:
 
 ;===================================================================================================
 
+; The pointer table entry is |028D4D| dw Module07_07_06_SyncBG1and2.
 Module07_07_06_SyncBG1and2:
 |028D82| JSR UnderworldSyncBG1and2Scroll
 |028D85| JSL AdjustForRoomLayout
@@ -2603,6 +2624,7 @@ Module07_07_06_SyncBG1and2:
 
 ;===================================================================================================
 
+; The pointer table entry is |028D5F| dw Module07_07_0F_FallingFadeIn.
 Module07_07_0F_FallingFadeIn:
 |028DA3| JSL ApplyPaletteFilter
 
@@ -2664,6 +2686,7 @@ Module07_07_0F_FallingFadeIn:
 
 ;===================================================================================================
 
+; The pointer table entry is |028D61| dw Module07_07_10_LandLinkFromFalling.
 Module07_07_10_LandLinkFromFalling:
 |028DE2| JSL HandleUnderworldLandingFromPit
 
@@ -2686,6 +2709,7 @@ Module07_07_10_LandLinkFromFalling:
 
 ;===================================================================================================
 
+; The pointer table entry is |028D63| dw Module07_07_11_CacheRoomAndSetMusic.
 Module07_07_11_CacheRoomAndSetMusic:
 |028DFC| LDA.w $0200
 |028DFF| CMP.b #$05
@@ -2700,6 +2724,7 @@ Module07_07_11_CacheRoomAndSetMusic:
 
 ;===================================================================================================
 
+; The pointer table entry is |02867E| dw Module07_08_NorthIntraRoomStairs.
 Module07_08_NorthIntraRoomStairs:
 |028E0E| LDA.w $0464
 |028E11| BEQ .run_subsubsub
@@ -2728,6 +2753,7 @@ Module07_08_NorthIntraRoomStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |028E33| dw Module07_08_00_InitStairs.
 Module07_08_00_InitStairs:
 |028E37| STZ.w $0351
 
@@ -2765,6 +2791,7 @@ Module07_08_00_InitStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |028E35| dw Module07_08_01_ClimbStairs.
 Module07_08_01_ClimbStairs:
 |028E61| LDA.w $0464
 |028E64| BNE EXIT_028E60
@@ -2796,6 +2823,7 @@ Module07_08_01_ClimbStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |02868E| dw Module07_10_SouthIntraRoomStairs.
 Module07_10_SouthIntraRoomStairs:
 |028E8A| LDA.w $0464
 |028E8D| BEQ .run_subsubsub
@@ -2822,6 +2850,7 @@ Module07_10_SouthIntraRoomStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |028EAF| dw Module07_10_00_InitStairs.
 Module07_10_00_InitStairs:
 |028EB3| LDY.b #$19 ; SFX2.19
 
@@ -2864,6 +2893,7 @@ Module07_10_00_InitStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |028EB1| dw Module07_10_01_ClimbStairs.
 Module07_10_01_ClimbStairs:
 |028EE3| LDA.w $0464
 |028EE6| BNE EXIT_028EE2
@@ -2897,6 +2927,7 @@ Module07_10_01_ClimbStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |028680| dw Module07_09_OpenCrackedDoor.
 Module07_09_OpenCrackedDoor:
 |028F11| JSL OpenCrackedDoor
 
@@ -2904,6 +2935,7 @@ Module07_09_OpenCrackedDoor:
 
 ;===================================================================================================
 
+; The pointer table entry is |028682| dw Module07_0A_ChangeBrightness.
 Module07_0A_ChangeBrightness:
 |028F16| JSL OrientLampLightCone
 |028F1A| JSL ApplyGrayscaleFixed_Incremental
@@ -2921,6 +2953,7 @@ Module07_0A_ChangeBrightness:
 
 ;===================================================================================================
 
+; The pointer table entry is |028684| dw Module07_0B_DrainSwampPool.
 Module07_0B_DrainSwampPool:
 |028F2F| JSL .do_it
 
@@ -2940,6 +2973,7 @@ Module07_0B_DrainSwampPool:
 
 ;===================================================================================================
 
+; The pointer table entry is |028686| dw Module07_0C_FloodSwampWater.
 Module07_0C_FloodSwampWater:
 |028F4C| JSL FloodSwampWater
 
@@ -2947,6 +2981,7 @@ Module07_0C_FloodSwampWater:
 
 ;===================================================================================================
 
+; The pointer table entry is |028688| dw Module07_0D_FloodDam.
 Module07_0D_FloodDam:
 |028F51| JSL FloodDam
 
@@ -2954,6 +2989,7 @@ Module07_0D_FloodDam:
 
 ;===================================================================================================
 
+; The pointer table entry is |02868A| dw Module07_0E_SpiralStairs.
 Module07_0E_SpiralStairs:
 |028F56| LDA.b $B0
 |028F58| CMP.b #$07
@@ -3000,6 +3036,7 @@ DoubleApplyAndIncrementGrayscale:
 
 ;===================================================================================================
 
+; The pointer table entry is |028F72| dw Module07_0E_02_ApplyFilterIf.
 Module07_0E_02_ApplyFilterIf:
 |028FA3| LDA.w $0464
 |028FA6| CMP.b #$09
@@ -3201,6 +3238,7 @@ SetBossMusic:
 ;===================================================================================================
 
 ; Finds the landing spot, then reloads STAIRSTEP ($0464) from STAIRATTR ($0462) direction
+; The pointer table entry is |028F90| dw Module07_0E_11_CountdownStairStep.
 Module07_0E_11_CountdownStairStep:
 |02909D| JSL FindSpiralStairsLandingSpot
 
@@ -3225,6 +3263,7 @@ Module07_0E_11_CountdownStairStep:
 
 ;===================================================================================================
 
+; The pointer table entry is |028F92| dw Module07_0E_12_FinishStairStep.
 Module07_0E_12_FinishStairStep:
 |0290B7| JSL FindSpiralStairsLandingSpot
 
@@ -3240,6 +3279,7 @@ Module07_0E_12_FinishStairStep:
 
 ;===================================================================================================
 
+; The pointer table entry is |028F6E| dw Module07_0E_00_InitPriorityAndScreens.
 Module07_0E_00_InitPriorityAndScreens:
 |0290C6| JSL MakeNearbyWallsHighPriority_Entering
 
@@ -3263,6 +3303,7 @@ Module07_0E_00_InitPriorityAndScreens:
 
 ;===================================================================================================
 
+; The pointer table entry is |028F94| dw Module07_0E_13_SetRoomAndLayerAndCache.
 Module07_0E_13_SetRoomAndLayerAndCache:
 |0290DF| LDX.w $048A
 
@@ -3509,6 +3550,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02868C| dw Module07_0F_LandingWipe.
 Module07_0F_LandingWipe:
 |02921F| LDA.b $B0
 |029221| ASL A
@@ -3523,6 +3565,7 @@ Module07_0F_LandingWipe:
 
 ;===================================================================================================
 
+; The pointer table entry is |02921B| dw Module07_0F_00_InitSpotlight.
 Module07_0F_00_InitSpotlight:
 |02922F| JSL IrisSpotlight_open
 
@@ -3532,6 +3575,7 @@ Module07_0F_00_InitSpotlight:
 
 ;===================================================================================================
 
+; The pointer table entry is |02921D| dw Module07_0F_01_OperateSpotlight.
 Module07_0F_01_OperateSpotlight:
 |029236| JSL HandleAllSprites
 |02923A| JSL IrisSpotlight_ConfigureTable
@@ -3560,6 +3604,7 @@ Module07_0F_01_OperateSpotlight:
 ;===================================================================================================
 ; Stair
 ;===================================================================================================
+; The pointer table entries are |028690| dw Module07_11_StraightInterroomStairs, |028692| dw Module07_11_StraightInterroomStairs, and |028694| dw Module07_11_StraightInterroomStairs.
 Module07_11_StraightInterroomStairs:
 |029259| LDA.b $B0
 |02925B| CMP.b #$03
@@ -3629,6 +3674,7 @@ Module07_11_StraightInterroomStairs:
 
 ;===================================================================================================
 
+; The pointer table entry is |029297| dw Module07_11_00_PrepAndReset.
 Module07_11_00_PrepAndReset:
 |0292BD| LDA.w $0372
 |0292C0| BEQ .not_dashing
@@ -3675,6 +3721,7 @@ Module07_11_00_PrepAndReset:
 
 ;===================================================================================================
 
+; The pointer table entry is |029299| dw Module07_11_01_FadeOut.
 Module07_11_01_FadeOut:
 |0292EF| LDA.w $0464
 |0292F2| CMP.b #$09
@@ -3693,6 +3740,7 @@ Module07_11_01_FadeOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |02929B| dw Module07_11_02_LoadAndPrepRoom.
 Module07_11_02_LoadAndPrepRoom:
 |029305| JSL ApplyPaletteFilter
 
@@ -3711,6 +3759,7 @@ Module07_11_02_LoadAndPrepRoom:
 
 ;===================================================================================================
 
+; The pointer table entry is |02929D| dw Module07_11_03_FilterAndLoadBGChars.
 Module07_11_03_FilterAndLoadBGChars:
 |029324| JSL ApplyPaletteFilter
 
@@ -3720,6 +3769,7 @@ Module07_11_03_FilterAndLoadBGChars:
 
 ;===================================================================================================
 
+; The pointer table entry is |02929F| dw Module07_11_04_FilterDoBGAndResetSprites.
 Module07_11_04_FilterDoBGAndResetSprites:
 |02932C| JSL ApplyPaletteFilter
 |029330| JSR TriggerBGC56UpdateAndAdvance
@@ -3733,6 +3783,7 @@ Module07_11_04_FilterDoBGAndResetSprites:
 
 ;===================================================================================================
 
+; The pointer table entry is |0292AD| dw Module07_11_0B_PrepDestination.
 Module07_11_0B_PrepDestination:
 |02933D| LDY.b #$16
 |02933F| LDX.w $0414
@@ -3872,6 +3923,7 @@ Module07_11_0B_PrepDestination:
 
 ;===================================================================================================
 
+; The pointer table entry is |0292A9| dw Module07_11_09_LoadSpriteGraphics.
 Module07_11_09_LoadSpriteGraphics:
 |0293E2| JSL ApplyPaletteFilter
 
@@ -3883,6 +3935,7 @@ Module07_11_09_LoadSpriteGraphics:
 
 ;===================================================================================================
 
+; The pointer table entry is |0292B7| dw Module07_11_19_SetSongAndFilter.
 Module07_11_19_SetSongAndFilter:
 |0293EF| LDA.w $0200
 |0293F2| CMP.b #$05
@@ -3924,6 +3977,7 @@ ApplyGrayscaleFixed_Incremental_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0292B9| dw Module07_11_11_KeepSliding.
 Module07_11_11_KeepSliding:
 |02941A| LDA.w $0464
 |02941D| BNE ApplyGrayscaleFixed_Incremental_bounce
@@ -3934,6 +3988,7 @@ Module07_11_11_KeepSliding:
 
 ;===================================================================================================
 
+; The pointer table entry is |028696| dw Module07_14_RecoverFromFall.
 Module07_14_RecoverFromFall:
 |029422| LDA.b $B0
 |029424| JSL JumpTableLocal
@@ -3942,6 +3997,7 @@ Module07_14_RecoverFromFall:
 
 ;===================================================================================================
 
+; The pointer table entry is |029428| dw Module07_14_00_ScrollCamera.
 Module07_14_00_ScrollCamera:
 |02942C| REP #$20
 
@@ -4157,6 +4213,7 @@ RecoverPositionAfterDrowning:
 
 ;===================================================================================================
 
+; The pointer table entry is |028698| dw Module07_15_WarpPad.
 Module07_15_WarpPad:
 |029575| LDA.b $B0
 |029577| CMP.b #$03
@@ -4186,6 +4243,7 @@ Module07_15_WarpPad:
 
 ;===================================================================================================
 
+; The pointer table entry is |02958B| dw Module07_15_01_ApplyMosaicAndFilter.
 Module07_15_01_ApplyMosaicAndFilter:
 |0295A7| JSR ConditionalMosaicControl
 
@@ -4197,6 +4255,7 @@ Module07_15_01_ApplyMosaicAndFilter:
 
 ;===================================================================================================
 
+; The pointer table entry is |029591| dw Module07_15_04_SyncRoomPropsAndBuildOverlay.
 Module07_15_04_SyncRoomPropsAndBuildOverlay:
 |0295B5| JSL ApplyGrayscaleFixed_Incremental
 
@@ -4234,6 +4293,7 @@ Module07_15_04_SyncRoomPropsAndBuildOverlay:
 
 ;===================================================================================================
 
+; The pointer table entry is |0295A3| dw Module07_15_0E_FadeInFromWarp.
 Module07_15_0E_FadeInFromWarp:
 |0295E7| LDA.l $7EC007
 |0295EB| LSR A
@@ -4258,6 +4318,7 @@ Module07_15_0E_FadeInFromWarp:
 
 ;===================================================================================================
 
+; The pointer table entry is |0295A5| dw Module07_15_0F_FinalizeAndCacheEntry.
 Module07_15_0F_FinalizeAndCacheEntry:
 |02960A| LDA.w $0200
 |02960D| CMP.b #$05
@@ -4289,6 +4350,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |02869A| dw Module07_16_UpdatePegs.
 Module07_16_UpdatePegs:
 |029625| INC.b $B0
 
@@ -4304,6 +4366,7 @@ Module07_16_UpdatePegs:
 
 ;===================================================================================================
 
+; The pointer table entries are |02961B| dw Module07_16_UpdatePegs_Step1 and |02961D| dw Module07_16_UpdatePegs_Step1.
 Module07_16_UpdatePegs_Step1:
 |029634| REP #$10
 
@@ -4322,6 +4385,7 @@ Module07_16_UpdatePegs_Step1:
 
 ;===================================================================================================
 
+; The pointer table entry is |02961F| dw Module07_16_UpdatePegs_Step2.
 Module07_16_UpdatePegs_Step2:
 |029648| REP #$10
 
@@ -4340,6 +4404,7 @@ Module07_16_UpdatePegs_Step2:
 
 ;===================================================================================================
 
+; The pointer table entry is |029621| dw Module07_16_UpdatePegs_Step3.
 Module07_16_UpdatePegs_Step3:
 |02965C| REP #$10
 
@@ -4411,6 +4476,7 @@ UpdatePegGFXBuffer:
 
 ;===================================================================================================
 
+; The pointer table entry is |029623| dw Module07_16_UpdatePegs_FinishUp.
 Module07_16_UpdatePegs_FinishUp:
 |0296A4| JSL FlipCrystalPegAttributes
 
@@ -4441,6 +4507,7 @@ RecoverPegGFXFromMapping:
 
 ;===================================================================================================
 
+; The pointer table entry is |02869C| dw Module07_17_PressurePlate.
 Module07_17_PressurePlate:
 |0296C3| DEC.b $B0
 |0296C5| BNE .exit
@@ -4485,6 +4552,7 @@ CrystalGraphicsTilemapLocation:
 
 ;===================================================================================================
 
+; The pointer table entry is |02869E| dw Module07_18_RescuedMaiden.
 Module07_18_RescuedMaiden:
 |029705| LDA.b $B0
 |029707| JSL JumpTableLocal
@@ -4651,6 +4719,7 @@ StartCrystalCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |0286A0| dw Module07_19_MirrorFade.
 Module07_19_MirrorFade:
 |0297F2| JSR MosaicControlIncrease
 
@@ -4676,6 +4745,7 @@ Module07_19_MirrorFade:
 
 ;===================================================================================================
 
+; The pointer table entry is |0286A2| dw Module07_1A_OpenTriforceDoor.
 Module07_1A_OpenTriforceDoor:
 |029811| JSL OpenTriforceDoor
 
@@ -4701,6 +4771,7 @@ Module0C_RunSubmodule:
 
 ;===================================================================================================
 
+; The pointer table entry is |029827| dw Module0C_RestoreModule.
 Module0C_RestoreModule:
 |029829| LDA.w $010C ; MODECACHE
 |02982C| STA.b $10 ; MODE
@@ -4740,6 +4811,7 @@ Module0D_RunSubmodule:
 
 ;===================================================================================================
 
+; The pointer table entry is |029854| dw Module0D_RestoreModule.
 Module0D_RestoreModule:
 |029856| STZ.b $11
 |029858| STZ.b $B0
@@ -5067,6 +5139,7 @@ Module10_SpotlightOpen:
 
 ;===================================================================================================
 
+; The pointer table entry is |0299CE| dw Module10_00_OpenIris.
 Module10_00_OpenIris:
 |0299E1| JSL IrisSpotlight_open
 
@@ -5102,6 +5175,7 @@ Module11_UnderworldFallingEntrance:
 
 ;===================================================================================================
 
+; The pointer table entry is |0299E8| dw Module11_00_SetSongAndInit.
 Module11_00_SetSongAndInit:
 |0299FC| LDX.w $010E ; ENTRANCE
 
@@ -5123,6 +5197,7 @@ Module11_00_SetSongAndInit:
 
 ;===================================================================================================
 
+; The pointer table entry is |0299EC| dw Module11_02_LoadEntrance.
 Module11_02_LoadEntrance:
 |029A17| JSL EnableForceBlank
 
@@ -5301,6 +5376,7 @@ LoadUnderworldSongBankIfNeeded:
 
 ;===================================================================================================
 
+; The pointer table entry is |0299F0| dw Module11_04_FadeAndLoadQuadrants.
 Module11_04_FadeAndLoadQuadrants:
 |029B0A| LDA.b $13
 |029B0C| INC A
@@ -5314,6 +5390,7 @@ Module11_04_FadeAndLoadQuadrants:
 
 ;===================================================================================================
 
+; The pointer table entry is |0299F2| dw Module11_05_LoadQuadrants.
 Module11_05_LoadQuadrants:
 |029B17| JSL HandleUnderworldLandingFromPit
 
@@ -5532,6 +5609,7 @@ Module15_MirrorWarpFromAga:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BDD| dw Module15_00_Initialize.
 Module15_00_Initialize:
 |029C11| STZ.w $0710
 
@@ -5544,6 +5622,7 @@ Module15_00_Initialize:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BDF| dw Module15_01_SetTheScene.
 Module15_01_SetTheScene:
 |029C1D| LDA.b #$08 ; SONG 08
 |029C1F| STA.w $012C
@@ -5582,6 +5661,7 @@ Module15_01_SetTheScene:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BE7| dw Module15_05_PrepTelepathy.
 Module15_05_PrepTelepathy:
 |029C58| REP #$30
 
@@ -5642,6 +5722,7 @@ Module15_05_PrepTelepathy:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BE9| dw Module15_06_ShortDelay.
 Module15_06_ShortDelay:
 |029CB1| DEC.b $B0
 |029CB3| BNE .exit
@@ -5656,6 +5737,7 @@ Module15_06_ShortDelay:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BEB| dw Module15_07_HandleTelepathy.
 Module15_07_HandleTelepathy:
 |029CBD| JSL RenderText
 
@@ -5701,6 +5783,7 @@ Module15_07_HandleTelepathy:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BED| dw Module15_08_MoonPearlHint.
 Module15_08_MoonPearlHint:
 |029CF0| JSL RenderText
 
@@ -5718,6 +5801,7 @@ Module15_08_MoonPearlHint:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BE1| dw Module15_02_RunMirrorWarp_Part1.
 Module15_02_RunMirrorWarp_Part1:
 |029D01| JSL MirrorWarp_BuildAndEnableHDMATable
 
@@ -5728,6 +5812,7 @@ Module15_02_RunMirrorWarp_Part1:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BE3| dw Module15_03_RunMirrorWarp_Part2.
 Module15_03_RunMirrorWarp_Part2:
 |029D0A| JSL MirrorWarp_BuildWavingHDMATable
 
@@ -5753,6 +5838,7 @@ Module15_03_RunMirrorWarp_Part2:
 
 ;===================================================================================================
 
+; The pointer table entry is |029BF5| dw Module15_0C_ReturnControl.
 Module15_0C_ReturnControl:
 |029D1D| DEC.b $B0
 |029D1F| BNE .exit
@@ -5854,6 +5940,7 @@ Module16_CrystalBossVictory:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |029D7F| dw Module16_04_FadeAndEnd.
 Module16_04_FadeAndEnd:
 |029D91| DEC.b $13
 |029D93| BNE EXIT_029D90
@@ -5974,6 +6061,7 @@ Module18_GanonEmerges:
 
 ;===================================================================================================
 
+; The pointer table entry is |029DC1| dw Module18_00_CallDuck.
 Module18_00_CallDuck:
 |029E26| JSL HandleRoomLayerEffect
 |029E2A| JSL CallForDuckIndoors
@@ -5986,6 +6074,7 @@ Module18_00_CallDuck:
 
 ;===================================================================================================
 
+; The pointer table entry is |029DC3| dw Module18_01_InterceptExit.
 Module18_01_InterceptExit:
 |029E39| JSL HandleRoomLayerEffect
 
@@ -6010,6 +6099,7 @@ Module18_01_InterceptExit:
 
 ;===================================================================================================
 
+; The pointer table entry is |029DC5| dw Module18_02_FadeOut.
 Module18_02_FadeOut:
 |029E55| JSL HandleRoomLayerEffect
 
@@ -6030,6 +6120,7 @@ Module18_02_FadeOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |029DC7| dw Module18_03_InitializePyramid.
 Module18_03_InitializePyramid:
 |029E6D| LDA.b #$08
 |029E6F| STA.w $1AF0
@@ -6046,6 +6137,7 @@ Module18_03_InitializePyramid:
 
 ;===================================================================================================
 
+; The pointer table entry is |029DC9| dw Module18_04_LoadOverworld.
 Module18_04_LoadOverworld:
 |029E82| JSL Overworld_LoadOverlayAndMap
 
@@ -6056,6 +6148,7 @@ Module18_04_LoadOverworld:
 
 ;===================================================================================================
 
+; The pointer table entry is |029DCB| dw Module18_05_InitializeBat.
 Module18_05_InitializeBat:
 |029E8B| INC.b $13
 
@@ -6089,12 +6182,14 @@ Module18_05_InitializeBat:
 ;---------------------------------------------------------------------------------------------------
 
 ; No-op hold. BatCrash_StallTheInevitable advances INTSUB when the bat delay ends.
+; The pointer table entry is |029DCD| dw Module18_06_HoldForBat.
 Module18_06_HoldForBat:
 #EXIT_029EB7:
 |029EB7| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |029DCF| dw Module18_07_WaitForBat.
 Module18_07_WaitForBat:
 |029EB8| DEC.b $B0
 |029EBA| BNE EXIT_029EB7
@@ -6105,6 +6200,7 @@ Module18_07_WaitForBat:
 
 ;===================================================================================================
 
+; The pointer table entry is |029DD1| dw Module18_08_Landing.
 Module18_08_Landing:
 |029EC0| JSL SpawnLandingDuck
 
@@ -6179,6 +6275,7 @@ Module19_TriforceRoom:
 
 ;===================================================================================================
 
+; The pointer table entry is |029EC5| dw Module19_00_ResetAndInit.
 Module19_00_ResetAndInit:
 |029F18| JSL ResetLinkProperties_A
 
@@ -6191,6 +6288,7 @@ Module19_00_ResetAndInit:
 
 ;===================================================================================================
 
+; The pointer table entry is |029EC7| dw Module19_01_MosaicAndPalette.
 Module19_01_MosaicAndPalette:
 |029F26| JSR ConditionalMosaicControl
 
@@ -6198,6 +6296,7 @@ Module19_01_MosaicAndPalette:
 
 ;===================================================================================================
 
+; The pointer table entry is |029EC9| dw Module19_02_LoadMusicAndScreen.
 Module19_02_LoadMusicAndScreen:
 |029F2C| JSL EnableForceBlank
 
@@ -6231,6 +6330,7 @@ Module19_02_LoadMusicAndScreen:
 
 ;===================================================================================================
 
+; The pointer table entry is |029ECB| dw Module19_03_PrepTileSetsPalette.
 Module19_03_PrepTileSetsPalette:
 |029F5C| LDA.b #$24
 |029F5E| STA.w $0AA1
@@ -6256,6 +6356,7 @@ Module19_03_PrepTileSetsPalette:
 
 ;===================================================================================================
 
+; The pointer table entry is |029ECD| dw Module19_04_LoadAndSongAndAdvance.
 Module19_04_LoadAndSongAndAdvance:
 |029F80| LDA.b $B0
 |029F82| PHA
@@ -6313,6 +6414,7 @@ RefreshTriforceModule:
 
 ;===================================================================================================
 
+; The pointer table entry is |029ECF| dw Module19_05_WalkLinkIn.
 Module19_05_WalkLinkIn:
 |029FC4| LDA.b #$08
 |029FC6| STA.b $67
@@ -6335,6 +6437,7 @@ Module19_05_WalkLinkIn:
 
 ;===================================================================================================
 
+; The pointer table entry is |029ED1| dw Module19_06_MosaicFadeIn.
 Module19_06_MosaicFadeIn:
 |029FDB| LDA.l $7EC007
 |029FDF| LSR A
@@ -6355,6 +6458,7 @@ Module19_06_MosaicFadeIn:
 
 ;===================================================================================================
 
+; The pointer table entry is |029ED3| dw Module19_07_PrepMessage.
 Module19_07_PrepMessage:
 |029FF7| JSL TriforceRoom_PrepGFXSlotForPoly
 
@@ -6381,6 +6485,7 @@ Module19_07_PrepMessage:
 
 ;===================================================================================================
 
+; The pointer table entry is |029ED7| dw Module19_09_TriforceSpeak.
 Module19_09_TriforceSpeak:
 |02A018| JSL AdvancePolyhedral
 
@@ -6401,6 +6506,7 @@ Module19_09_TriforceSpeak:
 
 ;===================================================================================================
 
+; The pointer table entries are |029ED5| dw Module19_TriforceExpansionControl and |029ED9| dw Module19_TriforceExpansionControl.
 Module19_TriforceExpansionControl:
 |02A02E| JSL AdvancePolyhedral
 
@@ -6424,6 +6530,7 @@ Module19_TriforceExpansionControl:
 
 ;===================================================================================================
 
+; The pointer table entry is |029EDB| dw Module19_0B_ApproachTriforce.
 Module19_0B_ApproachTriforce:
 |02A048| JSL AdvancePolyhedral
 |02A04C| JSL ApproachTheTriforce
@@ -6440,6 +6547,7 @@ Module19_0B_ApproachTriforce:
 
 ;===================================================================================================
 
+; The pointer table entry is |029EDD| dw Module19_0C_HoldTriforce.
 Module19_0C_HoldTriforce:
 |02A05B| JSL AdvancePolyhedral
 
@@ -6455,6 +6563,7 @@ Module19_0C_HoldTriforce:
 
 ;===================================================================================================
 
+; The pointer table entry is |029EDF| dw Module19_0D_FadeToWhite.
 Module19_0D_FadeToWhite:
 |02A06A| JSL AdvancePolyhedral
 |02A06E| JSL PaletteFilter_BlindingWhiteTriforce
@@ -6470,6 +6579,7 @@ Module19_0D_FadeToWhite:
 
 ;===================================================================================================
 
+; The pointer table entry is |029EE1| dw Module19_0E_AdvanceToCredits.
 Module19_0E_AdvanceToCredits:
 |02A07D| DEC.b $13
 |02A07F| BNE .exit
@@ -7201,6 +7311,7 @@ UNREACHABLE_02A424:
 
 ;===================================================================================================
 
+; The pointer table entry is |02A304| dw Module09_00_PlayerControl.
 Module09_00_PlayerControl:
 |02A433| LDA.w $0112
 |02A436| ORA.w $02E4
@@ -7841,6 +7952,7 @@ ScrollAndCheckForSOWExit:
 
 ;===================================================================================================
 ; Clears one-shot overlay flags, then loads transition auxiliary graphics
+; The pointer table entries are |02A306| dw Module09_LoadAuxGFX, |02A322| dw Module09_LoadAuxGFX, |02A338| dw Module09_LoadAuxGFX, and |02A350| dw Module09_LoadAuxGFX.
 Module09_LoadAuxGFX:
 ; disable dam drain
 |02AA87| LDA.l $7EF2BB ; OWFLG3B
@@ -7885,6 +7997,7 @@ Module09_LoadAuxGFX:
 
 ;===================================================================================================
 
+; The pointer table entries are |02A30A| dw Module09_LoadNewMapAndGFX and |02A326| dw Module09_LoadNewMapAndGFX.
 Module09_LoadNewMapAndGFX:
 |02AAC5| STZ.w $04C8
 |02AAC8| STZ.w $04C9
@@ -7915,6 +8028,7 @@ RunScrollOverworldTransition:
 
 ;===================================================================================================
 
+; The pointer table entries are |02A30C| dw Module09_LoadNewSprites and |02A328| dw Module09_LoadNewSprites.
 Module09_LoadNewSprites:
 |02AAEC| LDA.w $0418
 |02AAEF| CMP.b #$01
@@ -8046,6 +8160,7 @@ Overworld_EaseOffScrollTransition:
 
 ;===================================================================================================
 
+; The pointer table entry is |02A318| dw Module09_0A_WalkFromExiting_FacingDown.
 Module09_0A_WalkFromExiting_FacingDown:
 |02AB8E| JSL HandleLinkAnimation_SetFacingDown
 
@@ -8091,6 +8206,7 @@ Module09_0A_WalkFromExiting_FacingDown:
 
 ;===================================================================================================
 
+; The pointer table entry is |02A31A| dw Module09_0B_WalkFromExiting_FacingUp.
 Module09_0B_WalkFromExiting_FacingUp:
 |02ABC1| JSL HandleLinkAnimation_FullLongEntry
 
@@ -8131,6 +8247,7 @@ BigMap16UpdateObjects:
 
 ;===================================================================================================
 
+; The pointer table entry is |02A316| dw Module09_09_OpenBigDoorFromExiting.
 Module09_09_OpenBigDoorFromExiting:
 |02AC49| LDA.w $0690
 |02AC4C| CMP.b #$03
@@ -8169,6 +8286,7 @@ UNREACHABLE_02AC62:
 
 ;===================================================================================================
 
+; The pointer table entry is |02A31C| dw Module09_0C_OpenBigDoor.
 Module09_0C_OpenBigDoor:
 |02AC6B| LDA.w $0690
 |02AC6E| CMP.b #$03
@@ -8453,6 +8571,7 @@ OverworldMosaicTransition_HandleScreensAndLoadShroom:
 ;===================================================================================================
 
 ; Mosaic/filter, then force-blank and enter MODE $0A (special overworld load)
+; The pointer table entry is |02A33E| dw Module09_1D_MosaicEnterModule0A.
 Module09_1D_MosaicEnterModule0A:
 |02ADF0| JSR ConditionalMosaicControl
 
@@ -8464,6 +8583,7 @@ Module09_1D_MosaicEnterModule0A:
 
 ;===================================================================================================
 
+; The pointer table entry is |02ADFD| dw Module09_1D_02_FBlankAndEnterModule0A.
 Module09_1D_02_FBlankAndEnterModule0A:
 |02ADFF| LDA.b #$80
 |02AE01| STA.b $13
@@ -8479,6 +8599,7 @@ Module09_1D_02_FBlankAndEnterModule0A:
 ;===================================================================================================
 
 ; Mosaic/filter, then load the special-overworld destination and return to MODE $09
+; The pointer table entry is |02A340| dw Module09_1E_MosaicLoadSpecialOverworld.
 Module09_1E_MosaicLoadSpecialOverworld:
 |02AE0C| JSR ConditionalMosaicControl
 
@@ -8490,6 +8611,7 @@ Module09_1E_MosaicLoadSpecialOverworld:
 
 ;===================================================================================================
 
+; The pointer table entry is |02AE19| dw Module09_1E_02_FBlankAndLoadSPOW.
 Module09_1E_02_FBlankAndLoadSPOW:
 |02AE1B| LDA.b #$80
 |02AE1D| STA.b $13
@@ -8509,6 +8631,7 @@ Module09_1E_02_FBlankAndLoadSPOW:
 ;===================================================================================================
 
 ; Reloads overworld sprites, then falls into the shared subscreen/SFX1 loader
+; The pointer table entry is |02A34E| dw Module09_25_ReloadSprites.
 Module09_25_ReloadSprites:
 |02AE2D| JSL InitializeSpriteSlots
 |02AE31| JSL ResetAndReloadOverworldSprites
@@ -8826,6 +8949,7 @@ ReloadSubscreenOverlay:
 
 ;===================================================================================================
 
+; The pointer table entries are |02A330| dw Module09_FadeBackInFromMosaic and |02A356| dw Module09_FadeBackInFromMosaic.
 Module09_FadeBackInFromMosaic:
 |02AFEE| LDA.l $7EC007
 |02AFF2| LSR A
@@ -8932,6 +9056,7 @@ OverworldMosaicTransition_RecoverSongAndSetMoving:
 ;===================================================================================================
 
 ; Decrements mosaic from FADETIME ($7EC007), then reloads sprite graphics and music
+; The pointer table entry is |02A33C| dw Module09_1C_MosaicReloadGraphics.
 Module09_1C_MosaicReloadGraphics:
 |02B076| LDA.l $7EC007 ; FADETIME
 |02B07A| LSR A
@@ -8986,6 +9111,7 @@ OverworldMosaicTransition_FilterAndLoadGraphics:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B095| dw Module09_1C_02_HandleMusic.
 Module09_1C_02_HandleMusic:
 ; Are we in MS grove?
 |02B0C4| LDA.b $8A
@@ -9014,6 +9140,7 @@ Module09_1C_02_HandleMusic:
 ;===================================================================================================
 
 ; Brightens INIDISPQ ($13) to $0F, then returns to SUBMODE $00
+; The pointer table entry is |02A348| dw Module09_22_BrightenThenResume.
 Module09_22_BrightenThenResume:
 |02B0E1| INC.b $13 ; INIDISPQ
 
@@ -9030,6 +9157,7 @@ Module09_22_BrightenThenResume:
 ;===================================================================================================
 
 ; Loads the special overworld map, reloads sprites, then advances SUBMODE
+; The pointer table entry is |02A334| dw Module09_18_LoadSpecialOverworld.
 Module09_18_LoadSpecialOverworld:
 |02B0EE| STZ.w $032A ; STROKETIMECNT
 
@@ -9054,6 +9182,7 @@ Module09_18_LoadSpecialOverworld:
 ;===================================================================================================
 
 ; Runs Module08_02_LoadAndAdvance while preserving MODE ($10)
+; The pointer table entry is |02A336| dw Module09_19_LoadAndAdvance.
 Module09_19_LoadAndAdvance:
 |02B105| LDA.b $10 ; MODE
 |02B107| PHA
@@ -9090,6 +9219,7 @@ ReloadSubscreenOverlayAndAdvance_long:
 
 ;===================================================================================================
 
+; The pointer table entries are |02A34A| dw Module09_MirrorWarp and |02A35C| dw Module09_MirrorWarp.
 Module09_MirrorWarp:
 |02B120| JSL .main
 
@@ -9516,16 +9646,19 @@ MirrorWarp_LoadSpritesAndColors:
 ;===================================================================================================
 
 ; Converts palettes toward black and white, then waits in the bird submodule
+; The pointer table entry is |02A35A| dw Module09_2B_PaletteThenWaitForBird.
 Module09_2B_PaletteThenWaitForBird:
 |02B354| JSL SavePalettesAndFillWhite_Conditional
 
 ;===================================================================================================
 
+; The pointer table entry is |02A35E| dw Module09_2D_WaitForBird.
 Module09_2D_WaitForBird:
 |02B358| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |02A360| dw Module09_2E_Whirlpool.
 Module09_2E_Whirlpool:
 |02B359| INC.w $0710
 
@@ -9547,6 +9680,7 @@ Module09_2E_Whirlpool:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B362| dw Module09_2E_00_InitWhirlpool.
 Module09_2E_00_InitWhirlpool:
 |02B37C| LDA.b #$34 ; SFX2.34
 |02B37E| STA.w $012E
@@ -9563,6 +9697,7 @@ Module09_2E_00_InitWhirlpool:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B364| dw Module09_2E_01_FilterBlue.
 Module09_2E_01_FilterBlue:
 |02B391| JSL PaletteFilter_WhirlpoolBlue
 
@@ -9570,6 +9705,7 @@ Module09_2E_01_FilterBlue:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B366| dw Module09_2E_01_MoreBlue.
 Module09_2E_01_MoreBlue:
 |02B396| JSL PaletteFilter_IsolateWhirlpoolBlue
 
@@ -9577,6 +9713,7 @@ Module09_2E_01_MoreBlue:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B378| dw Module09_2E_0B_UploadAndRestoreBlue.
 Module09_2E_0B_UploadAndRestoreBlue:
 |02B39B| JSL IncrementalVRAMUpload
 |02B39F| JSL PaletteFilter_WhirlpoolRestoreBlue
@@ -9585,6 +9722,7 @@ Module09_2E_0B_UploadAndRestoreBlue:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B376| dw Module09_2E_0A_RestoreRedGreen.
 Module09_2E_0A_RestoreRedGreen:
 |02B3A4| JSL PaletteFilter_WhirlpoolRestoreRedGreen
 
@@ -9598,6 +9736,7 @@ Module09_2E_0A_RestoreRedGreen:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B368| dw Module09_2E_03_FindDestination.
 Module09_2E_03_FindDestination:
 |02B3B3| LDA.b #$9F ; max blue
 |02B3B5| STA.b $9E
@@ -9621,6 +9760,7 @@ Module09_2E_03_FindDestination:
 ;===================================================================================================
 
 ; Queues DOTMAP ($17) = $0D, then advances the whirlpool submodule
+; The pointer table entries are |02B36A| dw Module09_2E_04_SetScreenAndAdvance and |02B36E| dw Module09_2E_04_SetScreenAndAdvance.
 Module09_2E_04_SetScreenAndAdvance:
 |02B3CF| LDA.b #$0D
 |02B3D1| STA.b $17 ; DOTMAP
@@ -9629,6 +9769,7 @@ Module09_2E_04_SetScreenAndAdvance:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B36C| dw Module09_2E_05_LoadDestinationMap.
 Module09_2E_05_LoadDestinationMap:
 |02B3D5| JSL Overworld_LoadOverlayAndMap
 
@@ -9639,6 +9780,7 @@ Module09_2E_05_LoadDestinationMap:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B370| dw Module09_2E_07_LoadAuxGraphics.
 Module09_2E_07_LoadAuxGraphics:
 |02B3DF| JSR Module09_LoadAuxGFX
 
@@ -9646,6 +9788,7 @@ Module09_2E_07_LoadAuxGraphics:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B372| dw Module09_2E_08_TriggerTilemapUpdate.
 Module09_2E_08_TriggerTilemapUpdate:
 |02B3E4| JSR Module09_TriggerTilemapUpdate
 
@@ -9665,6 +9808,7 @@ DecrementWhirlpoolSubmodule:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B374| dw Module09_2E_09_LoadPalettes.
 Module09_2E_09_LoadPalettes:
 |02B3F3| STZ.w $0AA9
 
@@ -9707,6 +9851,7 @@ AdvanceWhirlpooling:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B37A| dw Module09_2E_0C_FinalizeWarp.
 Module09_2E_0C_FinalizeWarp:
 |02B434| LDA.b #$90
 |02B436| STA.w $031F
@@ -9736,6 +9881,7 @@ Module09_2E_0C_FinalizeWarp:
 
 ;===================================================================================================
 
+; The pointer table entry is |02A362| dw Module09_2F_CreateTurtleRockPortal.
 Module09_2F_CreateTurtleRockPortal:
 |02B459| JSL CreateTurtleRockPortal
 
@@ -9745,6 +9891,7 @@ Module09_2F_CreateTurtleRockPortal:
 
 ;===================================================================================================
 
+; The pointer table entry is |02A358| dw Module09_2A_RecoverFromDrowning.
 Module09_2A_RecoverFromDrowning:
 |02B460| LDA.b $B0
 |02B462| JSL JumpTableLocal
@@ -9753,6 +9900,7 @@ Module09_2A_RecoverFromDrowning:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B466| dw Module09_2A_00_ScrollToLand.
 Module09_2A_00_ScrollToLand:
 |02B46A| REP #$20
 
@@ -11692,6 +11840,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0292AB| dw Module07_11_0A_ScrollCamera.
 Module07_11_0A_ScrollCamera:
 |02BDAD| PHB
 |02BDAE| PHK
@@ -12127,6 +12276,7 @@ IntraroomTransitionCalculateLanding:
 
 ;===================================================================================================
 
+; The pointer table entry is |028922| dw Module07_02_0D_FilterAndWalkOutOfDoor.
 Module07_02_0D_FilterAndWalkOutOfDoor:
 |02C09A| LDA.l $7EC005
 |02C09E| ORA.l $7EC006
@@ -12427,6 +12577,7 @@ Overworld_FinalizeEntryOntoScreen:
 ;===================================================================================================
 
 ; Walks Link one pixel per frame from OWTRANDIR ($069C) until WALKOUT ($069A) expires
+; The pointer table entry is |02A342| dw Module09_1F_WalkOutAndResume.
 Module09_1F_WalkOutAndResume:
 |02C1DB| JSL HandleLinkAnimation_FullLongEntry
 
@@ -18492,6 +18643,7 @@ FindPartnerWhirlpoolExit:
 ;===================================================================================================
 
 ; When OverworldScreenSize is nonzero, recenters the Map16 build origin before OverworldBuildMapAndTrigger
+; The pointer table entry is |02A346| dw Module09_21_RebuildMapForScreenSize.
 Module09_21_RebuildMapForScreenSize:
 |02EA89| REP #$20
 
@@ -18611,6 +18763,7 @@ OverworldBuildMapAndTrigger:
 
 ;===================================================================================================
 
+; The pointer table entry is |0282C7| dw Module08_02_LoadAndAdvance.
 Module08_02_LoadAndAdvance:
 |02EB1D| JSR LoadAndBuildOverworldScreen
 
