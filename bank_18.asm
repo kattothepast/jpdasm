@@ -6870,6 +6870,7 @@ NULL_18BAE1:
 ; Just increment the INIDISP mirror until it's at max brightness
 ; then move on to the next step
 ;===================================================================================================
+; The pointer table entry is |0AE0CD| dl Module0E_03_02_BrightenMap.
 Module0E_03_02_BrightenMap:
 |18BC00| INC.b $13
 
@@ -6887,6 +6888,7 @@ Module0E_03_02_BrightenMap:
 ;===================================================================================================
 ; Start by darkening the map
 ;===================================================================================================
+; The pointer table entry is |0AE0C7| dl Module0E_03_00_DarkenAndPrep.
 Module0E_03_00_DarkenAndPrep:
 |18BC0C| DEC.b $13 ; get to a fully darkened screen
 |18BC0E| BNE EXIT_18BC0B
@@ -7017,6 +7019,7 @@ Module0E_03_00_DarkenAndPrep:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AE0D6| dl UnderworldMap_RecoverRegisters.
 UnderworldMap_RecoverRegisters:
 |18BCF7| DEC.b $13
 |18BCF9| BNE .exit
@@ -7060,6 +7063,7 @@ UnderworldMap_RecoverRegisters:
 
 ;===================================================================================================
 
+; The pointer table entry is |0AE0DF| dl UnderworldMap_RecoverLightCone.
 UnderworldMap_RecoverLightCone:
 |18BD39| JSL OrientLampLightCone
 
