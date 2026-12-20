@@ -3,6 +3,7 @@ org $008000
 ;===================================================================================================
 ; This is probably how the game starts!
 ;===================================================================================================
+; The pointer table entries are |00FFEC| dw Reset and |00FFFC| dw Reset.
 Reset:
 |008000| SEI
 
@@ -223,6 +224,7 @@ RunModule:
 ;===================================================================================================
 ; NMI routine triggered every frame
 ;===================================================================================================
+; The pointer table entry is |00FFEA| dw NMI.
 NMI:
 |0080C9| SEI
 |0080CA| REP #$30
@@ -472,6 +474,7 @@ NoIRQThread:
 
 ;===================================================================================================
 
+; The pointer table entries are |00FFE4| dw Interrupt_Unused, |00FFE8| dw Interrupt_Unused, |00FFF4| dw Interrupt_Unused, |00FFF6| dw Interrupt_Unused, |00FFF8| dw Interrupt_Unused, and |00FFFA| dw Interrupt_Unused.
 Interrupt_Unused:
 |00822C| RTI
 
@@ -591,6 +594,7 @@ SwitchThread:
 ;===================================================================================================
 ; the IRQ routine mostly handles polyhedral drawing
 ;===================================================================================================
+; The pointer table entries are |00FFEE| dw IRQ and |00FFFE| dw IRQ.
 IRQ:
 |0082D8| SEI
 |0082D9| REP #$30
@@ -2272,6 +2276,7 @@ DoNMIUpdates:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C80| dw NMI_UploadTilemap.
 NMI_UploadTilemap:
 |008CB0| LDX.w $0116
 
@@ -2305,11 +2310,13 @@ NMI_UploadTilemap:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C7E| dw NMI_NoTileUpdates.
 NMI_NoTileUpdates:
 |008CE3| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |008C82| dw NMI_UploadBG3Text.
 NMI_UploadBG3Text:
 |008CE4| REP #$10
 
@@ -2342,6 +2349,7 @@ NMI_UploadBG3Text:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C84| dw NMI_UpdateOWScroll.
 NMI_UpdateOWScroll:
 |008D13| REP #$10
 
@@ -2401,6 +2409,7 @@ NMI_UpdateOWScroll:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C86| dw NMI_UpdateSubscreenOverlay.
 NMI_UpdateSubscreenOverlay:
 |008D62| LDA.b #$7F
 |008D64| STA.w DMA0ADDRB
@@ -2419,6 +2428,7 @@ NMI_UpdateSubscreenOverlay:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C98| dw NMI_UploadSubscreenOverlayFormer.
 NMI_UploadSubscreenOverlayFormer:
 |008D7C| LDA.b #$7F
 |008D7E| STA.w DMA0ADDRB
@@ -2438,6 +2448,7 @@ NMI_UploadSubscreenOverlayFormer:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C96| dw NMI_UploadSubscreenOverlayLatter.
 NMI_UploadSubscreenOverlayLatter:
 |008D96| LDA.b #$7F
 |008D98| STA.w DMA0ADDRB
@@ -2522,6 +2533,7 @@ NMI_HandleArbitraryTilemap:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C88| dw NMI_UpdateBG1Wall.
 NMI_UpdateBG1Wall:
 |008E09| REP #$20
 
@@ -2564,6 +2576,7 @@ NMI_UpdateBG1Wall:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C8A| dw NMI_TilemapNothing.
 NMI_TilemapNothing:
 |008E4B| RTS
 
@@ -2579,6 +2592,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |008C8C| dw NMI_UpdateLoadLightWorldMap.
 NMI_UpdateLoadLightWorldMap:
 |008E54| STZ.w VMAIN
 
@@ -2644,6 +2658,7 @@ NMI_UpdateLoadLightWorldMap:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C8E| dw NMI_UpdateBG2Left.
 NMI_UpdateBG2Left:
 |008EA9| LDA.b #$80
 |008EAB| STA.w VMAIN
@@ -2684,6 +2699,7 @@ NMI_UpdateBG2Left:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C90| dw NMI_UpdateBGChar3and4.
 NMI_UpdateBGChar3and4:
 |008EE7| REP #$20
 
@@ -2716,6 +2732,7 @@ NMI_UpdateBGChar3and4:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C92| dw NMI_UpdateBGChar5and6.
 NMI_UpdateBGChar5and6:
 |008F16| REP #$20
 
@@ -2748,6 +2765,7 @@ NMI_UpdateBGChar5and6:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C94| dw NMI_UpdateBGCharHalf.
 NMI_UpdateBGCharHalf:
 |008F45| LDA.w $0116
 |008F48| STA.w VMADDH
@@ -2778,6 +2796,7 @@ NMI_UpdateBGCharHalf:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C9A| dw NMI_UpdateBGChar0.
 NMI_UpdateBGChar0:
 |008F72| REP #$20
 
@@ -2786,6 +2805,7 @@ NMI_UpdateBGChar0:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C9C| dw NMI_UpdateBGChar1.
 NMI_UpdateBGChar1:
 |008F79| REP #$20
 
@@ -2794,6 +2814,7 @@ NMI_UpdateBGChar1:
 
 ;===================================================================================================
 
+; The pointer table entry is |008C9E| dw NMI_UpdateBGChar2.
 NMI_UpdateBGChar2:
 |008F80| REP #$20
 
@@ -2802,6 +2823,7 @@ NMI_UpdateBGChar2:
 
 ;===================================================================================================
 
+; The pointer table entry is |008CA0| dw NMI_UpdateBGChar3.
 NMI_UpdateBGChar3:
 |008F87| REP #$20
 
@@ -2810,6 +2832,7 @@ NMI_UpdateBGChar3:
 
 ;===================================================================================================
 
+; The pointer table entry is |008CA2| dw NMI_UpdateObjChar0.
 NMI_UpdateObjChar0:
 |008F8E| REP #$20
 
@@ -2842,6 +2865,7 @@ NMI_UpdateObjChar0:
 
 ;===================================================================================================
 
+; The pointer table entry is |008CA4| dw NMI_UpdateObjChar2.
 NMI_UpdateObjChar2:
 |008FBD| REP #$20
 
@@ -2851,6 +2875,7 @@ NMI_UpdateObjChar2:
 
 ;===================================================================================================
 
+; The pointer table entry is |008CA6| dw NMI_UpdateObjChar3.
 NMI_UpdateObjChar3:
 |008FC4| REP #$20
 
@@ -2890,6 +2915,7 @@ NMI_RunTilemapUpdateDMA:
 ; Light world routine takes care of the clouds and such.
 ; DMA0ADDRB is 0. Each row reads $20 bytes from bank $00 at $1000 plus the running offset.
 ;===================================================================================================
+; The pointer table entry is |008CA8| dw NMI_UploadDarkWorldMap.
 NMI_UploadDarkWorldMap:
 |008FF3| STZ.w VMAIN
 
@@ -2943,6 +2969,7 @@ NMI_UploadDarkWorldMap:
 
 ;===================================================================================================
 
+; The pointer table entry is |008CAA| dw NMI_UploadGameOverText.
 NMI_UploadGameOverText:
 |009038| REP #$20
 
@@ -2994,6 +3021,7 @@ NMI_UploadGameOverText:
 
 ;===================================================================================================
 
+; The pointer table entry is |008CAC| dw NMI_UpdatePegTiles.
 NMI_UpdatePegTiles:
 |00908B| REP #$10
 
@@ -3024,6 +3052,7 @@ NMI_UpdatePegTiles:
 
 ;===================================================================================================
 
+; The pointer table entry is |008CAE| dw NMI_UpdateStarTiles.
 NMI_UpdateStarTiles:
 |0090B7| REP #$10
 
@@ -9276,6 +9305,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0CC1A9| dl LoadItemGFXIntoWRAM4BPPBuffer.
 LoadItemGFXIntoWRAM4BPPBuffer:
 |00D271| PHB
 |00D272| PHK
@@ -9680,6 +9710,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0CC1AC| dl LoadFollowerGraphics.
 LoadFollowerGraphics:
 |00D463| PHB
 |00D464| PHK
@@ -13315,6 +13346,7 @@ PaletteFilter:
 
 ;===================================================================================================
 
+; The pointer table entries are |00F8BA| dl ApplyPaletteFilter and |00F8F2| dl ApplyPaletteFilter.
 ApplyPaletteFilter:
 |00E944| REP #$30
 
@@ -16252,6 +16284,7 @@ Module0E_05_DesertPrayer:
 
 ;===================================================================================================
 
+; The pointer table entry is |00F8BD| dl DesertPrayer_InitializeCutscene.
 DesertPrayer_InitializeCutscene:
 |00F8C6| JSL InitializePrayerIris
 
@@ -16269,11 +16302,13 @@ DesertPrayer_InitializeCutscene:
 
 ;===================================================================================================
 
+; The pointer table entry is |00F8C0| dl DesertPrayer_FadeScene.
 DesertPrayer_FadeScene:
 |00F8E0| JSL ApplyPaletteFilter
 
 ;===================================================================================================
 
+; The pointer table entry is |00F8C3| dl DesertPrayer_WaitForInput.
 DesertPrayer_WaitForInput:
 |00F8E4| JSL BuildPrayerHDMATable
 
@@ -16917,6 +16952,7 @@ InitializeHDMATable:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B131| dl MirrorWarp_BuildAndEnableHDMATable.
 MirrorWarp_BuildAndEnableHDMATable:
 |00FE5E| INC.b $B0
 
@@ -16925,6 +16961,7 @@ MirrorWarp_BuildAndEnableHDMATable:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B134| dl MirrorWarp_BuildWavingHDMATable.
 MirrorWarp_BuildWavingHDMATable:
 |00FE64| JSL MirrorWarp_RunAnimationSubmodules
 
@@ -17074,6 +17111,7 @@ MirrorWarp_BuildWavingHDMATable:
 
 ;===================================================================================================
 
+; The pointer table entry is |02B137| dl MirrorWarp_BuildDewavingHDMATable.
 MirrorWarp_BuildDewavingHDMATable:
 |00FF2F| JSL MirrorWarp_RunAnimationSubmodules
 
