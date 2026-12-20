@@ -17114,7 +17114,8 @@ MirrorWarp_BuildDewavingHDMATable:
 |00FF7A| BNE .next
 
 ;---------------------------------------------------------------------------------------------------
-; TODO quickwarps?
+; After the dewaving copy, ORs the IRIS words at $1C80, $1C90, $1CA0, and $1CB0.
+; If that value equals BG2H, clears HDMAENQ and advances SUBSUB.
 |00FF7C| LDA.w $1C80
 |00FF7F| ORA.w $1C90
 |00FF82| ORA.w $1CA0
