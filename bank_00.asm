@@ -8515,21 +8515,21 @@ DoorAnimGFXDataOffset_North:
 |00CF28| dw RoomDrawObjectData.obj3082 ; Shutters
 |00CF2A| dw RoomDrawObjectData.obj309A ; Lower layer key door
 
-; Door type $44 advances the index by 2 before the word is loaded into Y.
+; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
 DoorAnimGFXDataOffset_South:
 |00CF2C| dw RoomDrawObjectData.obj30B2 ; Lower layer shutter
 |00CF2E| dw RoomDrawObjectData.obj30CA ; Key doors
 |00CF30| dw RoomDrawObjectData.obj30E2 ; Shutters
 |00CF32| dw RoomDrawObjectData.obj30FA ; Lower layer key door
 
-; Door type $44 advances the index by 2 before the word is loaded into Y.
+; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
 DoorAnimGFXDataOffset_West:
 |00CF34| dw RoomDrawObjectData.obj3112 ; Lower layer shutter
 |00CF36| dw RoomDrawObjectData.obj312A ; Key doors
 |00CF38| dw RoomDrawObjectData.obj3142 ; Shutters
 |00CF3A| dw RoomDrawObjectData.obj315A ; Lower layer key door
 
-; Door type $44 advances the index by 2 before the word is loaded into Y.
+; Door types $18 and $44 advance the index by 2 before the word is loaded into Y.
 DoorAnimGFXDataOffset_East:
 |00CF3C| dw RoomDrawObjectData.obj3172 ; Lower layer shutter
 |00CF3E| dw RoomDrawObjectData.obj318A ; Key doors
