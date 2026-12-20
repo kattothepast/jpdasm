@@ -3190,7 +3190,7 @@ AncillaAdd_CaneOfByrnaInitSpark:
 
 |098EE5| STZ.w $0C5E,X
 
-; ANC0MISCH ($03B1,X) is set to 9 after the ancilla is added. TODO: what value 9 selects
+; AncillaAdd_CaneOfByrnaInitSpark writes 9 to ANC0MISCH ($03B1,X). Ancilla31_ByrnaSpark decrements $03B1, and when it reaches 0 it reloads 1 and applies ByrnaMagicCost.
 |098EE8| LDA.b #$09
 |098EEA| STA.w $03B1,X ; ANC0MISCH
 

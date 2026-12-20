@@ -24637,7 +24637,7 @@ MeetYourDemise:
 |06FA1C| LDA.b #$15
 |06FA1E| STA.w $0F10,X
 
-|06FA21| LDA.b #$FF ; SPR0STUN. TODO: why this path writes $FF
+|06FA21| LDA.b #$FF ; SPR0STUN, the auto-decrementing stun timer. TODO: why this path writes $FF
 |06FA23| STA.w $0B58,X
 
 |06FA26| BRA .post_death_stuff
