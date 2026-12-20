@@ -14470,10 +14470,11 @@ RenderText_DrawACharacter:
 |0EFCB1| RTS
 
 ;===================================================================================================
-; I don't know the theory behind this, but it counts bits kinda.
-; Takes a cumsum of every bit in this table, and I'm not sure why.
+; Each TextCharMasks glyph is 5 bytes. A set bit means one packed font byte.
+; This stores the running count of those bits in CHRDATAOFF ($7F5B00), so
+; RenderText_DecompressAndDrawSingle can add the word to TextGFX and find that glyph.
 ;===================================================================================================
-BuildSomeTextMasks:
+BuildTextCharOffsets:
 |0EFCB2| PHB
 
 |0EFCB3| LDA.b #$7F
@@ -14482,7 +14483,7 @@ BuildSomeTextMasks:
 
 |0EFCB7| REP #$30
 
-|0EFCB9| STZ.w $7F5B00
+|0EFCB9| STZ.w $7F5B00 ; CHRDATAOFF
 
 |0EFCBC| LDX.w #$0000
 |0EFCBF| TXY

@@ -31,7 +31,7 @@ Intro_SetupScreen:
 ;===================================================================================================
 
 Intro_CreateTextPointers:
-|028022| JSL BuildSomeTextMasks
+|028022| JSL BuildTextCharOffsets
 |028026| JSL CreateMessagePointers
 
 ;===================================================================================================
@@ -5342,10 +5342,10 @@ Module11_05_LoadQuadrants:
 pool Module13_PendantBossVictory
 
 .submodules
-|029B39| dw VictoriousHeal                     ; 0x00
-|029B3B| dw StartVictorySpin                   ; 0x01
-|029B3D| dw RunVictorySpin                     ; 0x02
-|029B3F| dw FinishVictorySpin                  ; 0x03
+|029B39| dw VictoriousHeal                     ; 0x00 shared with Module15 and Module16
+|029B3B| dw StartVictorySpin                   ; 0x01 shared with Module15 and Module16
+|029B3D| dw RunVictorySpin                     ; 0x02 shared with Module15 and Module16
+|029B3F| dw FinishVictorySpin                  ; 0x03 shared with Module16
 |029B41| dw PrepExitWithSpotlight              ; 0x04
 |029B43| dw Spotlight_ExitToOverworld          ; 0x05
 
@@ -5366,6 +5366,10 @@ Module13_PendantBossVictory:
 
 ;===================================================================================================
 
+; Shared by Module13, Module15, and Module16. FullyRefillMagic returns carry set
+; once magic is $80. FullyRefillHealth returns carry set once HP is full.
+; While either refill is still running, $0200 is incremented and then cleared,
+; and HandleItemRefills runs. SUBMODE advances only when both return carry set.
 VictoriousHeal:
 |029B54| JSL FullyRefillMagic
 |029B58| BCS .still_restoring_magic
@@ -5415,8 +5419,9 @@ VictoriousHeal:
 
 ;===================================================================================================
 
+; Counts down SUBSUB ($B0), then starts the spin via AnimateVictorySpin.
 StartVictorySpin:
-|029B8E| DEC.b $B0
+|029B8E| DEC.b $B0 ; SUBSUB
 |029B90| BNE .exit
 
 |029B92| STZ.w $02E4
@@ -5435,14 +5440,15 @@ StartVictorySpin:
 
 ;===================================================================================================
 
+; Runs Link until LINKDO returns to 0, then holds SUBSUB for $20 frames.
 RunVictorySpin:
 |029BA8| JSL Link
 
-|029BAC| LDA.b $5D
+|029BAC| LDA.b $5D ; LINKDO
 |029BAE| CMP.b #$00 ; LINKSTATE 00
 |029BB0| BNE .exit
 
-|029BB2| LDA.l $7EF359
+|029BB2| LDA.l $7EF359 ; SWORD
 |029BB6| INC A
 |029BB7| AND.b #$FE
 |029BB9| BEQ .skip_sfx
@@ -5452,10 +5458,10 @@ RunVictorySpin:
 
 .skip_sfx
 |029BC0| LDA.b #$01
-|029BC2| STA.w $03EF
+|029BC2| STA.w $03EF ; SWORDUP
 
 |029BC5| LDA.b #$20
-|029BC7| STA.b $B0
+|029BC7| STA.b $B0 ; SUBSUB
 
 |029BC9| INC.b $11
 
@@ -5464,8 +5470,9 @@ RunVictorySpin:
 
 ;===================================================================================================
 
+; Module13 and Module16 only. Counts down SUBSUB, then clears Link speed and DARKNESS.
 FinishVictorySpin:
-|029BCC| DEC.b $B0
+|029BCC| DEC.b $B0 ; SUBSUB
 |029BCE| BNE .exit
 
 |029BD0| INC.b $11
@@ -5474,7 +5481,7 @@ FinishVictorySpin:
 |029BD4| STZ.b $31
 
 |029BD6| LDA.b #$00
-|029BD8| STA.l $7EC017
+|029BD8| STA.l $7EC017 ; DARKNESS
 
 .exit
 |029BDC| RTS
@@ -5493,9 +5500,9 @@ pool Module15_MirrorWarpFromAga
 |029BE9| dw Module15_06_ShortDelay          ; 0x06
 |029BEB| dw Module15_07_HandleTelepathy     ; 0x07
 |029BED| dw Module15_08_MoonPearlHint       ; 0x08
-|029BEF| dw VictoriousHeal                  ; 0x09
-|029BF1| dw StartVictorySpin                ; 0x0A
-|029BF3| dw RunVictorySpin                  ; 0x0B
+|029BEF| dw VictoriousHeal                  ; 0x09 shared with Module13 and Module16
+|029BF1| dw StartVictorySpin                ; 0x0A shared with Module13 and Module16
+|029BF3| dw RunVictorySpin                  ; 0x0B shared with Module13 and Module16
 |029BF5| dw Module15_0C_ReturnControl       ; 0x0C
 
 endpool
@@ -5819,10 +5826,10 @@ SetTargetOverworldWarpToPyramid:
 pool Module16_CrystalBossVictory
 
 .submodules
-|029D77| dw VictoriousHeal              ; 0x00
-|029D79| dw StartVictorySpin            ; 0x01
-|029D7B| dw RunVictorySpin              ; 0x02
-|029D7D| dw FinishVictorySpin           ; 0x03
+|029D77| dw VictoriousHeal              ; 0x00 shared with Module13 and Module15
+|029D79| dw StartVictorySpin            ; 0x01 shared with Module13 and Module15
+|029D7B| dw RunVictorySpin              ; 0x02 shared with Module13 and Module15
+|029D7D| dw FinishVictorySpin           ; 0x03 shared with Module13
 |029D7F| dw Module16_04_FadeAndEnd      ; 0x04
 
 endpool

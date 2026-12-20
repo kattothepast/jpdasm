@@ -1385,19 +1385,19 @@ HandleSomariaAndGraves:
 ; State 0x02 and 0x06
 ;===================================================================================================
 LinkState_Recoil:
-; cache coordinates
-; not sure why this is interleaved?
-|0786AF| LDA.b $20
-|0786B1| STA.b $3E
+; Cache POSY/POSX. The stores look interleaved because CALC keeps the low bytes
+; in $3E/$3F and the high bytes in $40/$41.
+|0786AF| LDA.b $20 ; POSY
+|0786B1| STA.b $3E ; CALCYL
 
 |0786B3| LDA.b $21
-|0786B5| STA.b $40
+|0786B5| STA.b $40 ; CALCYH
 
-|0786B7| LDA.b $22
-|0786B9| STA.b $3F
+|0786B7| LDA.b $22 ; POSX
+|0786B9| STA.b $3F ; CALCXL
 
 |0786BB| LDA.b $23
-|0786BD| STA.b $41
+|0786BD| STA.b $41 ; CALCXH
 
 |0786BF| JSR HandleChangeInZVelocity
 

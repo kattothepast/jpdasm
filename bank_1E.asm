@@ -2048,8 +2048,9 @@ Sprite_AA_Pikit:
 |1E8BD6| dw Pikit_Steal
 
 ;===================================================================================================
-; Wow, a lot of things share this table.
-; Varied uses, not sure what to call this...
+; Shared +/-16 table. Direction 0..3 pairs with Sixteen_Y as right, left, down, up.
+; Pengator_Accelerate uses the same pair as speed caps. HelmasaurKing_SwingTail
+; compares the tail angle against Sixteen_X for direction 0 or 1.
 ;===================================================================================================
 Sixteen_X:
 |1E8BD8| db  16, -16
@@ -11528,7 +11529,8 @@ pool Kodongo_SpawnFire
 .speed_y
 |1EC213| db   0,   0,  24, -24
 
-; wtf is this?
+; Six bytes stepping down by 8. Kodongo_SpawnFire indexes the four-entry offset
+; and speed tables above by direction and does not read these bytes.
 |1EC217| db  64,  56,  48,  40, 32,  24
 
 endpool
