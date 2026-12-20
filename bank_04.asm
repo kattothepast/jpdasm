@@ -6183,6 +6183,7 @@ RoomHeader_Room0004:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0005:
+; The pointer table entries are |04F1EC| dw RoomHeader_Room0005 ; shared { 0005, 0006} and |04F1EE| dw RoomHeader_Room0006 ; shared { 0005, 0006}.
 RoomHeader_Room0006:
 |04F490| db $00, $08, $08, $14, $00, $25, $00
 
@@ -6355,6 +6356,7 @@ RoomHeader_Room000E:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room000F:
+; The pointer table entries are |04F200| dw RoomHeader_Room000F ; shared { 000F, 0010 } and |04F202| dw RoomHeader_Room0010 ; shared { 000F, 0010 }.
 RoomHeader_Room0010:
 |04F4EA| db $00, $21, $13, $22, $00, $00, $00
 
@@ -6413,6 +6415,7 @@ RoomHeader_Room0012:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0013:
+; The pointer table entries are |04F208| dw RoomHeader_Room0013 ; shared { 0013, 0023 } and |04F228| dw RoomHeader_Room0023 ; shared { 0013, 0023 }.
 RoomHeader_Room0023:
 |04F503| db $00, $18, $0D, $26, $00, $00, $00
 
@@ -6433,6 +6436,7 @@ RoomHeader_Room0023:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room00B7:
+; The pointer table entries are |04F350| dw RoomHeader_Room00B7 ; shared { 00B7, 00C6, 00D6 }, |04F36E| dw RoomHeader_Room00C6 ; shared { 00B7, 00C6, 00D6 }, and |04F38E| dw RoomHeader_Room00D6 ; shared { 00B7, 00C6, 00D6 }.
 RoomHeader_Room00C6:
 RoomHeader_Room00D6:
 |04F50A| db $00, $18, $0D, $1E, $00, $00, $00
@@ -6682,6 +6686,7 @@ RoomHeader_Room0020:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0021:
+; The pointer table entries are |04F224| dw RoomHeader_Room0021 ; shared { 0021, 0022 } and |04F226| dw RoomHeader_Room0022 ; shared { 0021, 0022 }.
 RoomHeader_Room0022:
 |04F58B| db $01, $01, $01, $01, $00, $00, $00
 
@@ -6721,6 +6726,7 @@ RoomHeader_Room0024:
 ; STAIRS3   0x20 => ROOM 0020 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0025:
+; The pointer table entries are |04F22C| dw RoomHeader_Room0025 ; shared { 0025, 0026 } and |04F22E| dw RoomHeader_Room0026 ; shared { 0025, 0026 }.
 RoomHeader_Room0026:
 |04F599| db $00, $0A, $08, $11, $00, $16, $00, $00, $00, $00, $76, $76, $76
 
@@ -6836,6 +6842,7 @@ RoomHeader_Room002B:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room002D:
+; The pointer table entries are |04F23C| dw RoomHeader_Room002D ; shared { 002D, 002E } and |04F23E| dw RoomHeader_Room002E ; shared { 002D, 002E }.
 RoomHeader_Room002E:
 |04F5D6| db $00, $13, $0B, $1C, $00, $2A, $00
 
@@ -6856,6 +6863,7 @@ RoomHeader_Room002E:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0003:
+; The pointer table entries are |04F1E8| dw RoomHeader_Room0003 ; shared { 0003, 002F } and |04F240| dw RoomHeader_Room002F ; shared { 0003, 002F }.
 RoomHeader_Room002F:
 |04F5DD| db $C0, $07, $06, $19, $00, $00, $00
 
@@ -6971,6 +6979,7 @@ RoomHeader_Room0034:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0035:
+; The pointer table entries are |04F24C| dw RoomHeader_Room0035 ; shared { 0035, 0037 } and |04F250| dw RoomHeader_Room0037 ; shared { 0035, 0037 }.
 RoomHeader_Room0037:
 |04F618| db $80, $0A, $08, $11, $00, $00, $19
 
@@ -7295,6 +7304,7 @@ RoomHeader_Room0046:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0047:
+; The pointer table entries are |04F270| dw RoomHeader_Room0047 ; shared { 0047, 0048, 0049 }, |04F272| dw RoomHeader_Room0048 ; shared { 0047, 0048, 0049 }, and |04F274| dw RoomHeader_Room0049 ; shared { 0047, 0048, 0049 }.
 RoomHeader_Room0048:
 RoomHeader_Room0049:
 |04F6BD| db $00, $0D, $09, $13, $00, $33, $34
@@ -7734,6 +7744,7 @@ RoomHeader_Room005F:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0060:
+; The pointer table entries are |04F2A2| dw RoomHeader_Room0060 ; shared { 0060, 0062 } and |04F2A6| dw RoomHeader_Room0062 ; shared { 0060, 0062 }.
 RoomHeader_Room0062:
 |04F7A0| db $C0, $00, $00, $04, $00, $00, $00
 
@@ -7887,6 +7898,7 @@ RoomHeader_Room0068:
 ; STAIRS3   0x1B => ROOM 001B - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0069:
+; The pointer table entries are |04F2B4| dw RoomHeader_Room0069 ; shared { 0069, 006A } and |04F2B6| dw RoomHeader_Room006A ; shared { 0069, 006A }.
 RoomHeader_Room006A:
 |04F7EB| db $01, $0F, $07, $19, $00, $00, $00, $00, $00, $00, $1A, $1A
 
@@ -7983,6 +7995,7 @@ RoomHeader_Room006E:
 ; STAIRS3   0x01 => ROOM 0001 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room006F:
+; The pointer table entries are |04F2C0| dw RoomHeader_Room006F ; shared { 006F, 0070 } and |04F2C2| dw RoomHeader_Room0070 ; shared { 006F, 0070 }.
 RoomHeader_Room0070:
 |04F81F| db $00, $01, $01, $04, $00, $00, $00, $08, $00, $00, $71, $80
 
@@ -8136,6 +8149,7 @@ RoomHeader_Room0077:
 ; STAIRS3   0x13 => ROOM 0013 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0078:
+; The pointer table entries are |04F2D2| dw RoomHeader_Room0078 ; shared { 0078, 0079, 007A, 007B }, |04F2D4| dw RoomHeader_Room0079 ; shared { 0078, 0079, 007A, 007B }, |04F2D6| dw RoomHeader_Room007A ; shared { 0078, 0079, 007A, 007B }, and |04F2D8| dw RoomHeader_Room007B ; shared { 0078, 0079, 007A, 007B }.
 RoomHeader_Room0079:
 RoomHeader_Room007A:
 RoomHeader_Room007B:
@@ -8253,6 +8267,7 @@ RoomHeader_Room0080:
 ; STAIRS3   0x00 => ROOM 0000 - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0081:
+; The pointer table entries are |04F2E4| dw RoomHeader_Room0081 ; shared { 0081, 0082 } and |04F2E6| dw RoomHeader_Room0082 ; shared { 0081, 0082 }.
 RoomHeader_Room0082:
 |04F8AC| db $C0, $01, $01, $04, $00, $00, $00
 
@@ -8330,6 +8345,7 @@ RoomHeader_Room0085:
 ; STAIRS3   0x0B => ROOM 000B - leaked value
 ;---------------------------------------------------------------------------------------------------
 RoomHeader_Room0086:
+; The pointer table entries are |04F2EE| dw RoomHeader_Room0086 ; shared { 0086, 0087 } and |04F2F0| dw RoomHeader_Room0087 ; shared { 0086, 0087 }.
 RoomHeader_Room0087:
 |04F8C8| db $00, $06, $05, $19, $00, $3E, $01, $28, $00, $00, $77, $77
 
