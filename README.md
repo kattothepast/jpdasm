@@ -52,4 +52,4 @@ This disassembly was created with a number of specific guidelines:
 * A list of standardized names for various entity classes is found in `values.asm`.
 * Some comments have `[WORD]` annotations to categorize them.
 * The `.ly` files in the `resources/music/` directory can be compiled with [LilyPond](https://lilypond.org/).
-* For AI agents working on this disassembly, start with the on-demand knowledgebase router in [`.cursor/skills/alttp-jp-asm/SKILL.md`](.cursor/skills/alttp-jp-asm/SKILL.md).
+* For AI agents working on this disassembly, start with the on-demand knowledgebase router in [`.claude/skills/alttp-jp-asm/SKILL.md`](.claude/skills/alttp-jp-asm/SKILL.md).
