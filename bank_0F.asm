@@ -6,6 +6,38 @@ org $0F8000
 ; Each word is a tile definition that goes directly into VRAM
 ; Tiles are ordered top-left, top-right, bottom-left, bottom-right
 ;===================================================================================================
+; The source line is |008864| LDA.l Map16Definitions,X.
+; The source line is |02F1BA| LDA.l Map16Definitions+0,X.
+; The source line is |02F1C1| LDA.l Map16Definitions+2,X.
+; The source line is |02F1CA| LDA.l Map16Definitions+4,X.
+; The source line is |02F1D1| LDA.l Map16Definitions+6,X.
+; The source line is |02F282| LDA.l Map16Definitions+0,X.
+; The source line is |02F289| LDA.l Map16Definitions+4,X.
+; The source line is |02F292| LDA.l Map16Definitions+2,X.
+; The source line is |02F299| LDA.l Map16Definitions+6,X.
+; The source line is |02FA8B| LDA.b #^Map16Definitions.
+; The source line is |02FA9C| LDA.b #^Map16Definitions.
+; The source line is |02FB7F| LDA.w Map16Definitions+0,Y.
+; The source line is |02FB86| LDA.w Map16Definitions+4,Y.
+; The source line is |02FB8F| LDA.w Map16Definitions+2,Y.
+; The source line is |02FB96| LDA.w Map16Definitions+6,Y.
+; The source line is |04E88E| LDA.l Map16Definitions,X.
+; The source line is |04E928| LDA.l Map16Definitions,X.
+; The source line is |1BBC2C| LDA.l Map16Definitions+2,X.
+; The source line is |1BBC4B| LDA.l Map16Definitions+0,X.
+; The source line is |1BBCC1| LDA.l Map16Definitions+4,X.
+; The source line is |1BBCCA| LDA.l Map16Definitions+6,X.
+; The source line is |1BBEF5| LDA.l Map16Definitions+0,X.
+; The source line is |1BBF22| LDA.l Map16Definitions+0,X.
+; The source line is |1BC040| LDA.l Map16Definitions+0,X.
+; The source line is |1BC9B2| LDA.l Map16Definitions+0,X.
+; The source line is |1BC9B9| LDA.l Map16Definitions+2,X.
+; The source line is |1BC9C0| LDA.l Map16Definitions+4,X.
+; The source line is |1BC9C7| LDA.l Map16Definitions+6,X.
+; The source line is |1BCA3F| LDA.l Map16Definitions+0,X.
+; The source line is |1BCA46| LDA.l Map16Definitions+2,X.
+; The source line is |1BCA4D| LDA.l Map16Definitions+4,X.
+; The source line is |1BCA54| LDA.l Map16Definitions+6,X.
 Map16Definitions:
 ;                                         Object ID       tile names
 |0F8000| dw $7031, $7030, $7004, $7003 ; MAP16 0000 : 031, 030, 004, 003
@@ -3754,6 +3786,7 @@ Map16Definitions:
 ;===================================================================================================
 ; FREE ROM: 0x290
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_0FF4F0:
 |0FF4F0| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |0FF4F8| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -3840,6 +3873,8 @@ NULL_0FF4F0:
 
 ;===================================================================================================
 
+; Data. Twenty-one 16-bit words. LoadUnderworldTileTypes indexes this table with X equal to twice the low byte of $0AA2 and uses the loaded word as Y when it copies custom tile-type bytes.
+; The source line is |0FFD72| LDA.w CustomTileTypesOffset,X.
 CustomTileTypesOffset:
 |0FF780| dw $0000, $0000, $0000, $0080, $0080, $0100, $0100, $0100
 |0FF790| dw $0180, $0000, $0100, $0200, $0280, $0300, $0380, $0100
@@ -3847,6 +3882,13 @@ CustomTileTypesOffset:
 
 ;===================================================================================================
 
+; Data. $180 tile-type bytes from $0FF7AA through the byte before CustomUnderworldTileTypes. LoadDefaultTileTypes copies six $40-byte windows from offsets +$000, +$040, +$080, +$0C0, +$100, and +$140 into $7EFE00, $7EFE40, $7EFE80, $7EFEC0, $7EFF00, and $7EFFC0.
+; The source line is |0FFD2E| LDA.l UnderworldTileTypes+$000,X.
+; The source line is |0FFD36| LDA.l UnderworldTileTypes+$040,X.
+; The source line is |0FFD3E| LDA.l UnderworldTileTypes+$080,X.
+; The source line is |0FFD46| LDA.l UnderworldTileTypes+$0C0,X.
+; The source line is |0FFD4E| LDA.l UnderworldTileTypes+$100,X.
+; The source line is |0FFD56| LDA.l UnderworldTileTypes+$140,X.
 UnderworldTileTypes:
 |0FF7AA| db $01, $01, $01, $00, $02, $01, $02, $00
 |0FF7B2| db $01, $01, $02, $02, $02, $02, $02, $02
@@ -3899,6 +3941,8 @@ UnderworldTileTypes:
 
 ;===================================================================================================
 
+; The source line is |0FFD79| LDA.w CustomUnderworldTileTypes+$00,Y.
+; The source line is |0FFD80| LDA.w CustomUnderworldTileTypes+$40,Y.
 CustomUnderworldTileTypes:
 ; set 00
 |0FF92A| db $02, $02, $02, $02, $02, $02, $6E, $6F
@@ -4045,7 +4089,11 @@ CustomUnderworldTileTypes:
 |0FFD22| db $08, $08, $0E, $0E, $0E, $0E, $68, $69
 
 ;===================================================================================================
+; CODE: copies UnderworldTileTypes into TILEATTR ($7EFE00–$7EFF00 and $7EFFC0)
+; The $7EFF40/$7EFF80 window is filled separately by LoadUnderworldTileTypes
+;===================================================================================================
 
+; The source line is |028070| JSL LoadDefaultTileTypes.
 LoadDefaultTileTypes:
 |0FFD2A| REP #$20
 
@@ -4080,6 +4128,11 @@ LoadDefaultTileTypes:
 
 ;===================================================================================================
 
+; CODE: copies the BGSET2 ($0AA2) custom tile-type set into $7EFF40 and $7EFF80
+; The source line is |028177| JSL LoadUnderworldTileTypes.
+; The source line is |028BF3| JSL LoadUnderworldTileTypes.
+; The source line is |029315| JSL LoadUnderworldTileTypes.
+; The source line is |029A80| JSL LoadUnderworldTileTypes.
 LoadUnderworldTileTypes:
 |0FFD65| PHB
 |0FFD66| PHK
@@ -4087,7 +4140,7 @@ LoadUnderworldTileTypes:
 
 |0FFD68| REP #$30
 
-|0FFD6A| LDA.w $0AA2
+|0FFD6A| LDA.w $0AA2 ; BGSET2
 |0FFD6D| AND.w #$00FF
 |0FFD70| ASL A
 |0FFD71| TAX
@@ -4121,6 +4174,11 @@ LoadUnderworldTileTypes:
 
 ;===================================================================================================
 
+; Data. Tile-type bytes indexed by X. The cited loads read OverworldTileTypes,X. One consumer then compares the byte with #$10 and #$1C. Another compares it with #$50, #$52, #$54, and #$58 before a possible store to $012E. A third returns the loaded byte with RTL.
+; The source line is |00886E| LDA.l OverworldTileTypes,X.
+; The source line is |1BBEFD| LDA.l OverworldTileTypes,X.
+; The source line is |1BBF2A| LDA.l OverworldTileTypes,X.
+; The source line is |1BC04E| LDA.l OverworldTileTypes,X.
 OverworldTileTypes:
 |0FFD94| db $27, $27, $27, $27, $27, $27, $02, $02
 |0FFD9C| db $01, $01, $01, $00, $00, $00, $00, $00
@@ -4190,6 +4248,7 @@ OverworldTileTypes:
 ;===================================================================================================
 ; FREE ROM: 0x6C
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_0FFF94:
 |0FFF94| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |0FFF9C| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF

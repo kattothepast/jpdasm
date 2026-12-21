@@ -4,6 +4,7 @@ org $068000
 ; Checks every sprite to see if it's a fish
 ; then checks any fish to see if it's within range
 ;===================================================================================================
+; The source line is |05EA86| JSL SearchForFishToBuy.
 SearchForFishToBuy:
 |068000| PHB
 |068001| PHK
@@ -97,6 +98,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05EB7C| JSL PurchaseFloppingFish.
 PurchaseFloppingFish:
 |068054| PHB
 |068055| PHK
@@ -152,6 +154,7 @@ PurchaseFloppingFish:
 ;===================================================================================================
 ; Strange routine that makes the boomerang move a lot faster when offscreen
 ;===================================================================================================
+; The source line is |08919D| JSL CheatWhenNoOnesLooking.
 CheatWhenNoOnesLooking:
 ; cache coordinates
 |06809F| LDA.w $0C04,X
@@ -248,6 +251,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079206| JSL LetsGetReadyToRumble.
+; The source line is |08B6BD| JSL LetsGetReadyToRumble.
 LetsGetReadyToRumble:
 |0680FA| PHB
 |0680FB| PHK
@@ -288,6 +293,10 @@ LetsGetReadyToRumble:
 
 ;===================================================================================================
 
+; The source line is |01DB37| JSL SpawnImmediatelySmashedTerrain.
+; The source line is |07C1C8| JSL SpawnImmediatelySmashedTerrain.
+; The source line is |1BBF10| JSL SpawnImmediatelySmashedTerrain.
+; The source line is |1BC1C8| JSL SpawnImmediatelySmashedTerrain.
 SpawnImmediatelySmashedTerrain:
 |06812D| LDY.w $0314
 |068130| PHY
@@ -317,6 +326,9 @@ SpawnImmediatelySmashedTerrain:
 
 ;===================================================================================================
 
+; The source line is |068138| JSL SpawnThrowableTerrain.silently.
+; The source line is |07B151| JSL SpawnThrowableTerrain.
+; The source line is |07B245| JSL SpawnThrowableTerrain.
 SpawnThrowableTerrain:
 |06814B| PHA
 
@@ -587,6 +599,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06826E| BNE SpawnSecretFail.
+; The source line is |068273| BEQ SpawnSecretFail.
+; The source line is |068288| BEQ SpawnSecretFail.
+; The source line is |06828E| BMI SpawnSecretFail.
 SpawnSecretFail:
 |068262| CLC
 
@@ -594,6 +610,8 @@ SpawnSecretFail:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0681EF| JSR SpawnSecret.
+; The source line is |06E247| JSR SpawnSecret.
 SpawnSecret:
 |068264| LDA.b $1B ; indoors means pots, so it's always successful
 |068266| BNE .indoors
@@ -747,6 +765,18 @@ SpawnSecret:
 
 ;===================================================================================================
 
+; The source line is |00F82A| JSL HandleAllSprites.
+; The source line is |028740| JSL HandleAllSprites.
+; The source line is |029236| JSL HandleAllSprites.
+; The source line is |02987D| JSL HandleAllSprites.
+; The source line is |0299D2| JSL HandleAllSprites.
+; The source line is |029B4C| JSL HandleAllSprites.
+; The source line is |029C08| JSL HandleAllSprites.
+; The source line is |029D88| JSL HandleAllSprites.
+; The source line is |029E06| JSL HandleAllSprites.
+; The source line is |02A3A8| JSL HandleAllSprites.
+; The source line is |09F7A3| JSL HandleAllSprites.
+; The source line is |0AB9AA| JSL HandleAllSprites.
 HandleAllSprites:
 |068328| LDA.b $1B
 |06832A| BNE .indoors
@@ -882,6 +912,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06835E| JSR ResetOAMRegionBases.
 ResetOAMRegionBases:
 |0683D3| LDY.b #$00
 
@@ -902,6 +933,18 @@ ResetOAMRegionBases:
 
 ;===================================================================================================
 
+; The source line is |03EA16| JSL CheckIfHitboxesOverlap_long.
+; The source line is |059711| JSL CheckIfHitboxesOverlap_long.
+; The source line is |05BE74| JSL CheckIfHitboxesOverlap_long.
+; The source line is |0882DB| JSL CheckIfHitboxesOverlap_long.
+; The source line is |088DBA| JSL CheckIfHitboxesOverlap_long.
+; The source line is |08989B| JSL CheckIfHitboxesOverlap_long.
+; The source line is |08BB9F| JSL CheckIfHitboxesOverlap_long.
+; The source line is |08E25B| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1E83AF| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1E8710| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1EB3C1| JSL CheckIfHitboxesOverlap_long.
+; The source line is |1EDAB4| JSL CheckIfHitboxesOverlap_long.
 CheckIfHitboxesOverlap_long:
 |0683E6| JSR CheckIfHitboxesOverlap
 
@@ -909,6 +952,16 @@ CheckIfHitboxesOverlap_long:
 
 ;===================================================================================================
 
+; The source line is |03EA12| JSL SetupSpriteHitbox_long.
+; The source line is |0596DA| JSL SetupSpriteHitbox_long.
+; The source line is |05BE6F| JSL SetupSpriteHitbox_long.
+; The source line is |0882D6| JSL SetupSpriteHitbox_long.
+; The source line is |088DB4| JSL SetupSpriteHitbox_long.
+; The source line is |08BB99| JSL SetupSpriteHitbox_long.
+; The source line is |08E255| JSL SetupSpriteHitbox_long.
+; The source line is |1E83A7| JSL SetupSpriteHitbox_long.
+; The source line is |1E86E5| JSL SetupSpriteHitbox_long.
+; The source line is |1EDAAF| JSL SetupSpriteHitbox_long.
 SetupSpriteHitbox_long:
 |0683EA| PHB
 |0683EB| PHK
@@ -924,6 +977,7 @@ SetupSpriteHitbox_long:
 ; Allocates OAM for the sprite to one of regions A, D, or F
 ; If sprites aren't paused, decrement timers and handle taking damage
 ;===================================================================================================
+; The source line is |0684E8| JSR DoSpriteOAMandTimers.
 DoSpriteOAMandTimers:
 |0683F2| JSR Get16BitSpriteCoords
 
@@ -1082,6 +1136,34 @@ DoSpriteOAMandTimers:
 ;===================================================================================================
 ; Caches a sprite's segregated coordinate bytes as 16-bit values
 ;===================================================================================================
+; The source line is |059796| JSL Get16BitSpriteCoords_long.
+; The source line is |05A145| JSL Get16BitSpriteCoords_long.
+; The source line is |05EF62| JSL Get16BitSpriteCoords_long.
+; The source line is |0ECDD6| JSL Get16BitSpriteCoords_long.
+; The source line is |0ECDFA| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED0CB| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED0EA| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED13C| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED1BD| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED41B| JSL Get16BitSpriteCoords_long.
+; The source line is |0ED45D| JSL Get16BitSpriteCoords_long.
+; The source line is |1AFA07| JSL Get16BitSpriteCoords_long.
+; The source line is |1D84EC| JSL Get16BitSpriteCoords_long.
+; The source line is |1D9C17| JSL Get16BitSpriteCoords_long.
+; The source line is |1D9C75| JSL Get16BitSpriteCoords_long.
+; The source line is |1D9CBD| JSL Get16BitSpriteCoords_long.
+; The source line is |1DAE81| JSL Get16BitSpriteCoords_long.
+; The source line is |1DBB88| JSL Get16BitSpriteCoords_long.
+; The source line is |1DBEBB| JSL Get16BitSpriteCoords_long.
+; The source line is |1DC451| JSL Get16BitSpriteCoords_long.
+; The source line is |1DD1F7| JSL Get16BitSpriteCoords_long.
+; The source line is |1DD8ED| JSL Get16BitSpriteCoords_long.
+; The source line is |1DEB9B| JSL Get16BitSpriteCoords_long.
+; The source line is |1DEFEE| JSL Get16BitSpriteCoords_long.
+; The source line is |1DF272| JSL Get16BitSpriteCoords_long.
+; The source line is |1EBDB0| JSL Get16BitSpriteCoords_long.
+; The source line is |1EC0D6| JSL Get16BitSpriteCoords_long.
+; The source line is |1EFFC1| JSL Get16BitSpriteCoords_long.
 Get16BitSpriteCoords_long:
 |0684BD| JSR Get16BitSpriteCoords
 
@@ -1089,6 +1171,11 @@ Get16BitSpriteCoords_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0683F2| JSR Get16BitSpriteCoords.
+; The source line is |0684BD| JSR Get16BitSpriteCoords.
+; The source line is |06BCE3| JSR Get16BitSpriteCoords.
+; The source line is |06C127| JSR Get16BitSpriteCoords.
+; The source line is |06DF30| JSR Get16BitSpriteCoords.
 Get16BitSpriteCoords:
 |0684C1| LDA.w $0D10,X
 |0684C4| STA.w $0FD8
@@ -1107,6 +1194,7 @@ Get16BitSpriteCoords:
 ;===================================================================================================
 ; Does main AI module behavior of a single sprite
 ;===================================================================================================
+; The source line is |1DEAFA| JSL HandleSingleSprite_long.
 HandleSingleSprite_long:
 |0684DA| PHB
 |0684DB| PHK
@@ -1120,6 +1208,8 @@ HandleSingleSprite_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0683A4| JSR HandleSingleSprite.
+; The source line is |0684DD| JSR HandleSingleSprite.
 HandleSingleSprite:
 |0684E2| LDA.w $0DD0,X
 |0684E5| BEQ SpriteModule_Inactive
@@ -1133,6 +1223,7 @@ HandleSingleSprite:
 |0684EE| BEQ .active
 
 |0684F0| JSL JumpTableLocal
+; The jump table for |0684F0| JSL JumpTableLocal follows.
 |0684F4| dw SpriteModule_Inactive       ; 0x00
 |0684F6| dw SpriteModule_Fall1          ; 0x01
 |0684F8| dw SpriteModule_Shatter        ; 0x02
@@ -1154,12 +1245,14 @@ HandleSingleSprite:
 ;===================================================================================================
 ; Why is this here?
 ;===================================================================================================
+; The pointer table entry is |068833| dw SpritePrep_DoNothingI.
 SpritePrep_DoNothingI:
 |06850F| RTS
 
 ;===================================================================================================
 ; Sprite is dead and doesn't exist
 ;===================================================================================================
+; The pointer table entry is |0684F4| dw SpriteModule_Inactive.
 SpriteModule_Inactive:
 |068510| LDA.b $1B
 |068512| BNE .indoors
@@ -1183,6 +1276,14 @@ SpriteModule_Inactive:
 
 ;===================================================================================================
 
+; The source line is |09EEB9| JSL SpriteModule_Active_long.
+; The source line is |0ECDF1| JSL SpriteModule_Active_long.
+; The source line is |0ED0D9| JSL SpriteModule_Active_long.
+; The source line is |0ED0EE| JSL SpriteModule_Active_long.
+; The source line is |0ED1C1| JSL SpriteModule_Active_long.
+; The source line is |0ED42D| JSL SpriteModule_Active_long.
+; The source line is |0ED47D| JSL SpriteModule_Active_long.
+; The source line is |1DFFB3| JSL SpriteModule_Active_long.
 SpriteModule_Active_long:
 |068526| PHB
 |068527| PHK
@@ -1196,6 +1297,7 @@ SpriteModule_Active_long:
 
 ;===================================================================================================
 
+; The pointer table entry is |0684F6| dw SpriteModule_Fall1.
 SpriteModule_Fall1:
 |06852E| LDA.w $0DF0,X
 |068531| BNE .fall_longer
@@ -1214,6 +1316,7 @@ SpriteModule_Fall1:
 
 ;===================================================================================================
 
+; The pointer table entry is |068502| dw SpriteModule_Burn_bounce.
 SpriteModule_Burn_bounce:
 |068543| JSL SpriteModule_Burn
 
@@ -1221,6 +1324,7 @@ SpriteModule_Burn_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0684FC| dw SpriteModule_Explode_bounce.
 SpriteModule_Explode_bounce:
 |068548| JSL SpriteModule_Explode
 
@@ -1264,6 +1368,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0684FA| dw SpriteModule_Drown.
 SpriteModule_Drown:
 |06859C| LDA.w $0D80,X
 |06859F| BEQ DrawDrowningSprite
@@ -1349,6 +1454,7 @@ SpriteModule_Drown:
 
 ;===================================================================================================
 
+; The source line is |06E069| JSR DisableShadowFlag.
 DisableShadowFlag:
 |068612| LDA.w $0E60,X
 |068615| AND.b #$EF
@@ -1356,11 +1462,14 @@ DisableShadowFlag:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0685EE| BNE EXIT_06861A.
+; The source line is |068608| BPL EXIT_06861A.
 #EXIT_06861A:
 |06861A| RTS
 
 ;===================================================================================================
 
+; The source line is |06859F| BEQ DrawDrowningSprite.
 DrawDrowningSprite:
 |06861B| JSR CheckIfActivePermissive_bank06
 
@@ -1400,6 +1509,7 @@ DrawDrowningSprite:
 
 ;===================================================================================================
 
+; The pointer table entry is |068504| dw SpriteModule_Initialize.
 SpriteModule_Initialize:
 |06864D| JSL LoadSpriteProperties
 
@@ -1407,6 +1517,7 @@ SpriteModule_Initialize:
 
 |068654| LDA.w $0E20,X
 |068657| JSL JumpTableLocal
+; The jump table for |068657| JSL JumpTableLocal follows.
 |06865B| dw SpritePrep_Raven                         ; 0x00 - RAVEN
 |06865D| dw SpritePrep_Vulture                       ; 0x01 - VULTURE
 |06865F| dw SpritePrep_DoNothingA                    ; 0x02 - STALFOS HEAD
@@ -1654,6 +1765,7 @@ SpriteModule_Initialize:
 ;===================================================================================================
 ; Moves 3 pixels down and 8 pixels right
 ;===================================================================================================
+; The pointer table entry is |068837| dw SpritePrep_Mantle.
 SpritePrep_Mantle:
 |068841| LDA.w $0D00,X
 |068844| CLC
@@ -1663,6 +1775,9 @@ SpritePrep_Mantle:
 ;===================================================================================================
 ; It does what it says
 ;===================================================================================================
+; The source line is |068DE1| JSR SpritePrep_MoveRight8px.
+; The source line is |0690B0| JSR SpritePrep_MoveRight8px.
+; The source line is |069255| JSR SpritePrep_MoveRight8px.
 SpritePrep_MoveRight8px:
 |06884A| LDA.w $0D10,X
 |06884D| CLC
@@ -1673,6 +1788,7 @@ SpritePrep_MoveRight8px:
 
 ;===================================================================================================
 
+; The pointer table entry is |06883F| dw SpritePrep_MedallionTablet_bounce.
 SpritePrep_MedallionTablet_bounce:
 |068854| JSL SpritePrep_MedallionTablet
 
@@ -1681,6 +1797,7 @@ SpritePrep_MedallionTablet_bounce:
 ;===================================================================================================
 ; Checks room ID for rooms that need to be tongue switches
 ;===================================================================================================
+; The pointer table entries are |068663| dw SpritePrep_Switch and |068667| dw SpritePrep_Switch.
 SpritePrep_Switch:
 |068859| LDA.w $048E
 
@@ -1703,12 +1820,14 @@ SpritePrep_Switch:
 ;===================================================================================================
 ; Appears to do nothing
 ;===================================================================================================
+; The pointer table entry is |068669| dw SpritePrep_DoNothingB.
 SpritePrep_DoNothingB:
 |06886D| RTS
 
 ;===================================================================================================
-; Why are there so many of these? wtf
+; Each bounce entry JSLs SpritePrep_Snitch and returns.
 ;===================================================================================================
+; The pointer table entry is |0686D5| dw SpritePrep_Snitch_bounce_1.
 SpritePrep_Snitch_bounce_1:
 |06886E| JSL SpritePrep_Snitch
 
@@ -1717,6 +1836,7 @@ SpritePrep_Snitch_bounce_1:
 ;===================================================================================================
 ; I'll need to investigate this in full later.
 ;===================================================================================================
+; The pointer table entries are |06865F| dw SpritePrep_DoNothingA, |068665| dw SpritePrep_DoNothingA, |068671| dw SpritePrep_DoNothingA, |068673| dw SpritePrep_DoNothingA, |068675| dw SpritePrep_DoNothingA, |068677| dw SpritePrep_DoNothingA, |06867B| dw SpritePrep_DoNothingA, |06867D| dw SpritePrep_DoNothingA, |06867F| dw SpritePrep_DoNothingA, |068689| dw SpritePrep_DoNothingA, |068691| dw SpritePrep_DoNothingA, |06869B| dw SpritePrep_DoNothingA, |06869F| dw SpritePrep_DoNothingA, |0686A9| dw SpritePrep_DoNothingA, |0686CB| dw SpritePrep_DoNothingA, |0686D7| dw SpritePrep_DoNothingA, |0686D9| dw SpritePrep_DoNothingA, |0686FB| dw SpritePrep_DoNothingA, |06870B| dw SpritePrep_DoNothingA, |06871D| dw SpritePrep_DoNothingA, |06872F| dw SpritePrep_DoNothingA, |068731| dw SpritePrep_DoNothingA, |068733| dw SpritePrep_DoNothingA, |068783| dw SpritePrep_DoNothingA, |06878D| dw SpritePrep_DoNothingA, |068791| dw SpritePrep_DoNothingA, |0687B7| dw SpritePrep_DoNothingA, |0687B9| dw SpritePrep_DoNothingA, |0687BB| dw SpritePrep_DoNothingA, |0687BD| dw SpritePrep_DoNothingA, |0687CB| dw SpritePrep_DoNothingA, |0687D9| dw SpritePrep_DoNothingA, |0687DF| dw SpritePrep_DoNothingA, |0687E3| dw SpritePrep_DoNothingA, |0687FB| dw SpritePrep_DoNothingA, |0687FD| dw SpritePrep_DoNothingA, |068835| dw SpritePrep_DoNothingA, |068839| dw SpritePrep_DoNothingA, |06883B| dw SpritePrep_DoNothingA, and |06883D| dw SpritePrep_DoNothingA.
 SpritePrep_DoNothingA:
 |068873| RTS
 
@@ -1735,6 +1855,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068735| dw SpritePrep_Rat.
 SpritePrep_Rat:
 |068878| LDY.w $0FFF
 
@@ -1764,6 +1885,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068739| dw SpritePrep_Keese.
 SpritePrep_Keese:
 |06888E| LDY.w $0FFF
 
@@ -1796,6 +1918,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068737| dw SpritePrep_Rope.
 SpritePrep_Rope:
 |0688AA| LDY.w $0FFF
 
@@ -1812,6 +1935,7 @@ SpritePrep_Rope:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687F9| dw SpritePrep_Swamola.
 SpritePrep_Swamola:
 |0688C0| JSL InitializeSwamolaSegments
 
@@ -1819,6 +1943,7 @@ SpritePrep_Swamola:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687F7| dw SpritePrep_Blind.
 SpritePrep_Blind:
 |0688C7| JSR SpritePrep_Boss
 |0688CA| JSL SpritePrep_Blind_PrepareBattle
@@ -1827,6 +1952,7 @@ SpritePrep_Blind:
 
 ;===================================================================================================
 
+; The pointer table entries are |068807| dw SpritePrep_Ganon and |068809| dw SpritePrep_Ganon.
 SpritePrep_Ganon:
 |0688CF| JSR SpritePrep_Boss
 |0688D2| JSL SpritePrep_Ganon_PrepareBattle
@@ -1847,6 +1973,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0687E9| dw SpritePrep_Pokey.
 SpritePrep_Pokey:
 |0688DF| LDA.b #$03
 |0688E1| STA.w $0D90,X
@@ -1870,6 +1997,7 @@ SpritePrep_Pokey:
 ; Coulda saved 4 bytes here
 ; for shame
 ;===================================================================================================
+; The pointer table entry is |0687D7| dw SpritePrep_MiniVitreous.
 SpritePrep_MiniVitreous:
 |0688FD| JSR SpritePrep_Boss
 
@@ -1878,6 +2006,7 @@ SpritePrep_MiniVitreous:
 ;===================================================================================================
 ; Make it float and initialize its thing
 ;===================================================================================================
+; The pointer table entry is |0687E1| dw SpritePrep_Gibo.
 SpritePrep_Gibo:
 |068901| LDA.b #$10
 |068903| STA.w $0F70,X
@@ -1900,6 +2029,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068679| dw SpritePrep_Octoballoon.
 SpritePrep_Octoballoon:
 |068910| TXA ; why...?
 |068911| AND.b #$03
@@ -1915,6 +2045,7 @@ SpritePrep_Octoballoon:
 ; moves it up 4 pixels and right 8 pixels
 ; Ignores projectiles
 ;===================================================================================================
+; The pointer table entry is |0686DB| dw SpritePrep_LightningGate.
 SpritePrep_LightningGate:
 |06891B| PHX
 
@@ -1933,6 +2064,7 @@ SpritePrep_LightningGate:
 ;===================================================================================================
 ; Moves catfish up by 4 pixels and right 8 pixels
 ;===================================================================================================
+; The pointer table entry is |0687DB| dw SpritePrep_Catfish.
 SpritePrep_Catfish:
 |06892C| JSR SpritePrep_MoveDown8pxRight8px
 
@@ -1947,6 +2079,7 @@ SpritePrep_Catfish:
 ; Kills Aga if cutscene has been viewed
 ; Prepares cutscene if it hasn't
 ;===================================================================================================
+; The pointer table entry is |0687DD| dw SpritePrep_CutsceneAgahnim.
 SpritePrep_CutsceneAgahnim:
 |06893B| LDA.w $0403
 |06893E| AND.b #$40
@@ -1964,6 +2097,7 @@ SpritePrep_CutsceneAgahnim:
 ;===================================================================================================
 ; Movies up a net of 8 pixels. Just use the MoveRight_8px next time.
 ;===================================================================================================
+; The pointer table entry is |0687D5| dw SpritePrep_Vitreous.
 SpritePrep_Vitreous:
 |06894D| JSR SpritePrep_Boss
 |068950| JSR SpritePrep_MoveDown8pxRight8px
@@ -1996,6 +2130,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06865B| dw SpritePrep_Raven.
 SpritePrep_Raven:
 |068969| LDY.w $0FFF
 
@@ -2010,6 +2145,9 @@ SpritePrep_Raven:
 
 ;===================================================================================================
 
+; For Dark World ravens, this picks whether they ever flee
+; For vultures, this value is never read
+; The pointer table entry is |06865D| dw SpritePrep_Vulture.
 SpritePrep_Vulture:
 |06897E| LDA.b #$00
 |068980| STA.w $0F70,X
@@ -2028,12 +2166,15 @@ SpritePrep_Vulture:
 
 ;===================================================================================================
 
+; The pointer table entry is |06868D| dw SpritePrep_Poe.
 SpritePrep_Poe:
 |068991| LDA.b #$0C
 |068993| STA.w $0F70,X
 
 ;===================================================================================================
 
+; The source line is |06898F| BRA SpritePrep_SetAuxToFE.
+; The source line is |0689D7| BRA SpritePrep_SetAuxToFE.
 SpritePrep_SetAuxToFE:
 |068996| LDA.b #$FE
 |068998| STA.w $0E30,X
@@ -2042,11 +2183,13 @@ SpritePrep_SetAuxToFE:
 ; This routine differs greatly from the JP1.0 version of Super Mario World
 ; on account of that being a completely different game.
 ;===================================================================================================
+; The pointer table entry is |0687AF| dw SpritePrep_DoNothingC.
 SpritePrep_DoNothingC:
 |06899B| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |0687C9| dw SpritePrep_BlindMaiden.
 SpritePrep_BlindMaiden:
 |06899C| LDA.l $7EF159 ; Check boss room flag
 |0689A0| AND.b #$08
@@ -2082,6 +2225,7 @@ SpritePrep_BlindMaiden:
 
 ;===================================================================================================
 
+; The pointer table entry is |06868B| dw SpritePrep_MiniMoldorm_bounce.
 SpritePrep_MiniMoldorm_bounce:
 |0689CD| JSL SpritePrep_MiniMoldorm
 
@@ -2090,6 +2234,7 @@ SpritePrep_MiniMoldorm_bounce:
 ;===================================================================================================
 ; Makes them float
 ;===================================================================================================
+; The pointer table entries are |0687AB| dw SpritePrep_Zirro and |0687AD| dw SpritePrep_Zirro.
 SpritePrep_Zirro:
 |0689D2| LDA.b #$10
 |0689D4| STA.w $0F70,X
@@ -2098,6 +2243,7 @@ SpritePrep_Zirro:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687C5| dw SpritePrep_BombShop.
 SpritePrep_BombShop:
 |0689D9| INC.w $0BA0,X
 
@@ -2170,6 +2316,7 @@ SpritePrep_BombShop:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687CD| dw SpritePrep_BullyAndVictim.
 SpritePrep_BullyAndVictim:
 |068A4B| JSL SpawnBully
 
@@ -2179,6 +2326,7 @@ SpritePrep_BullyAndVictim:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687C3| dw SpritePrep_PurpleChest.
 SpritePrep_PurpleChest:
 |068A53| LDA.l $7EF3CC
 |068A57| CMP.b #$0C ; FOLLOWER 0C
@@ -2198,6 +2346,11 @@ SpritePrep_PurpleChest:
 
 ;===================================================================================================
 
+; The source line is |068A59| BEQ NoFriendForYou.
+; The source line is |068A61| BNE NoFriendForYou.
+; The source line is |068A69| BEQ NoFriendForYou.
+; The source line is |068A84| BNE NoFriendForYou.
+; The source line is |068A8C| BNE NoFriendForYou.
 NoFriendForYou:
 |068A6F| STZ.w $0DD0,X
 
@@ -2205,6 +2358,7 @@ NoFriendForYou:
 
 ;===================================================================================================
 
+; The pointer table entry is |06868F| dw SpritePrep_Smithy.
 SpritePrep_Smithy:
 |068A73| INC.w $0BA0,X
 
@@ -2289,12 +2443,14 @@ SpritePrep_Smithy:
 
 ;===================================================================================================
 
+; The pointer table entry is |068795| dw SpritePrep_Babasu.
 SpritePrep_Babasu:
 |068AEA| JSR SpritePrep_MoveDown8px
 
 ;===================================================================================================
 ; Sprite ID determines subtype.
 ;===================================================================================================
+; The pointer table entry is |068793| dw SpritePrep_Zoro.
 SpritePrep_Zoro:
 |068AED| LDA.w $0E20,X
 |068AF0| SEC
@@ -2308,11 +2464,13 @@ SpritePrep_Zoro:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_068AFB:
 |068AFB| db $F8, $08
 
 ;===================================================================================================
 
+; The pointer table entries are |068785| dw SpritePrep_LaserEye_bounce, |068787| dw SpritePrep_LaserEye_bounce, |068789| dw SpritePrep_LaserEye_bounce, and |06878B| dw SpritePrep_LaserEye_bounce.
 SpritePrep_LaserEye_bounce:
 |068AFD| JSL SpritePrep_LaserEye
 
@@ -2320,12 +2478,14 @@ SpritePrep_LaserEye_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686F7| dw SpritePrep_Popo.
 SpritePrep_Popo:
 |068B02| LDA.b #$07
 |068B04| BRA .set_movement_mask
 
 ;===================================================================================================
 
+; The pointer table entry is |0686F9| dw SpritePrep_PopoFast.
 #SpritePrep_PopoFast:
 |068B06| LDA.b #$0F
 
@@ -2339,6 +2499,7 @@ SpritePrep_Popo:
 ;===================================================================================================
 ; Move down 7 pixels
 ;===================================================================================================
+; The pointer table entry is |068693| dw SpritePrep_Statue.
 SpritePrep_Statue:
 |068B0C| LDA.w $0D00,X
 |068B0F| CLC
@@ -2351,6 +2512,7 @@ SpritePrep_Statue:
 ; Float 6 pixels high
 ; Make the ones before Kholdstare live under a rock
 ;===================================================================================================
+; The pointer table entries are |0686A1| dw SpritePrep_Bari and |0686A3| dw SpritePrep_Bari.
 SpritePrep_Bari:
 |068B16| LDA.b #$06
 |068B18| STA.w $0F70,X
@@ -2368,6 +2530,7 @@ SpritePrep_Bari:
 ;===================================================================================================
 ; Make it float 9 pixels
 ;===================================================================================================
+; The pointer table entry is |068753| dw SpritePrep_GreenStalfos.
 SpritePrep_GreenStalfos:
 |068B28| LDA.b #$09
 |068B2A| STA.w $0F70,X
@@ -2377,6 +2540,7 @@ SpritePrep_GreenStalfos:
 ;===================================================================================================
 ; Move down 5 pixels
 ;===================================================================================================
+; The pointer table entry is |06869D| dw SpritePrep_WaterSwitch.
 SpritePrep_WaterSwitch:
 |068B2E| LDA.w $0D00,X
 |068B31| CLC
@@ -2390,6 +2554,7 @@ SpritePrep_WaterSwitch:
 ; Sprite 64 becomes a red debirando
 ; Both are changed to 63 then spawn sprite 64
 ;===================================================================================================
+; The pointer table entry is |068723| dw SpritePrep_Debirando.
 SpritePrep_Debirando:
 |068B38| LDA.b #$63 ; SPRITE 63
 |068B3A| STA.w $0E20,X
@@ -2399,6 +2564,8 @@ SpritePrep_Debirando:
 
 ;===================================================================================================
 
+; get parent slot
+; The pointer table entry is |068721| dw SpritePrep_DebirandoPit.
 SpritePrep_DebirandoPit:
 |068B44| INC.w $0ED0,X
 
@@ -2446,6 +2613,7 @@ SpritePrep_DebirandoPit:
 ;===================================================================================================
 ; Puny dagger man
 ;===================================================================================================
+; The pointer table entry is |0686F1| dw SpritePrep_WeakGuard.
 SpritePrep_WeakGuard:
 |068B7B| JSL GetRandomNumber
 |068B7F| AND.b #$03
@@ -2460,6 +2628,7 @@ SpritePrep_WeakGuard:
 ;===================================================================================================
 ; Use sprite ID to determine direction and character.
 ;===================================================================================================
+; The pointer table entries are |068727| dw SpritePrep_WallCannon, |068729| dw SpritePrep_WallCannon, |06872B| dw SpritePrep_WallCannon, and |06872D| dw SpritePrep_WallCannon.
 SpritePrep_WallCannon:
 |068B8D| LDA.w $0E20,X
 |068B90| SEC
@@ -2473,6 +2642,7 @@ SpritePrep_WallCannon:
 
 ;===================================================================================================
 
+; The pointer table entry is |068725| dw SpritePrep_ArcheryGame_bounce.
 SpritePrep_ArcheryGame_bounce:
 |068B9C| JSL SpritePrep_ArcheryGame
 
@@ -2481,6 +2651,7 @@ SpritePrep_ArcheryGame_bounce:
 ;===================================================================================================
 ; Ignore arrows and stuff
 ;===================================================================================================
+; The pointer table entries are |068695| dw SpritePrep_IgnoreProjectiles, |0686AF| dw SpritePrep_IgnoreProjectiles, |0686B5| dw SpritePrep_IgnoreProjectiles, |0686B9| dw SpritePrep_IgnoreProjectiles, |0686BB| dw SpritePrep_IgnoreProjectiles, |0686BF| dw SpritePrep_IgnoreProjectiles, |0686C7| dw SpritePrep_IgnoreProjectiles, |0686C9| dw SpritePrep_IgnoreProjectiles, |0686D3| dw SpritePrep_IgnoreProjectiles, |06873F| dw SpritePrep_IgnoreProjectiles, |068745| dw SpritePrep_IgnoreProjectiles, |0687D3| dw SpritePrep_IgnoreProjectiles, |0687E5| dw SpritePrep_IgnoreProjectiles, |0687E7| dw SpritePrep_IgnoreProjectiles, |0687FF| dw SpritePrep_IgnoreProjectiles, and |068803| dw SpritePrep_IgnoreProjectiles.
 SpritePrep_IgnoreProjectiles:
 |068BA1| INC.w $0BA0,X
 
@@ -2489,6 +2660,7 @@ SpritePrep_IgnoreProjectiles:
 ;===================================================================================================
 ; If you have the flute, then the animals die.
 ;===================================================================================================
+; The pointer table entries are |068799| dw SpritePrep_HauntedGroveAnimal and |06879B| dw SpritePrep_HauntedGroveAnimal.
 SpritePrep_HauntedGroveAnimal:
 |068BA5| JSR GetXDisplacementFromLink
 
@@ -2497,6 +2669,7 @@ SpritePrep_HauntedGroveAnimal:
 
 ;===================================================================================================
 
+; The pointer table entry is |068797| dw SpritePrep_HauntedGroveOstrich.
 SpritePrep_HauntedGroveOstrich:
 |068BAC| LDA.l $7EF34C
 |068BB0| CMP.b #$02
@@ -2509,6 +2682,7 @@ SpritePrep_HauntedGroveOstrich:
 
 ;===================================================================================================
 
+; The pointer table entry is |068805| dw SpritePrep_DiggingGameGuy_bounce.
 SpritePrep_DiggingGameGuy_bounce:
 |068BB9| JSL SpritePrep_DiggingGameGuy
 
@@ -2516,6 +2690,7 @@ SpritePrep_DiggingGameGuy_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068683| dw SpritePrep_ThievesTownGrate.
 SpritePrep_ThievesTownGrate:
 ; Check VoO screen for this being pulled already
 |068BBE| LDA.l $7EF2D8
@@ -2526,6 +2701,7 @@ SpritePrep_ThievesTownGrate:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686C1| dw SpritePrep_RupeePull.
 SpritePrep_RupeePull:
 |068BC9| INC.w $0BA0,X
 
@@ -2563,6 +2739,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0687D1| dw SpritePrep_Shopkeeper.
 SpritePrep_Shopkeeper:
 |068BEB| INC.w $0BA0,X
 
@@ -2594,6 +2771,7 @@ SpritePrep_Shopkeeper:
 .found_room
 |068C12| TYA
 |068C13| JSL JumpTableLocal
+; The jump table for |068C13| JSL JumpTableLocal follows.
 |068C17| dw SpritePrep_Shopkeeper_DarkWorldStock
 |068C19| dw SpritePrep_Shopkeeper_EastOfOutcasts
 |068C1B| dw SpritePrep_LostWoodsChestGame
@@ -2610,6 +2788,7 @@ SpritePrep_Shopkeeper:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C17| dw SpritePrep_Shopkeeper_DarkWorldStock.
 SpritePrep_Shopkeeper_DarkWorldStock:
 |068C31| LDA.b #$00
 |068C33| LDY.b #$07 ; Red potion
@@ -2627,6 +2806,7 @@ SpritePrep_Shopkeeper_DarkWorldStock:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C19| dw SpritePrep_Shopkeeper_EastOfOutcasts.
 SpritePrep_Shopkeeper_EastOfOutcasts:
 |068C4A| LDA.b #$00
 |068C4C| LDY.b #$09 ; Fire shield
@@ -2644,6 +2824,7 @@ SpritePrep_Shopkeeper_EastOfOutcasts:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C1B| dw SpritePrep_LostWoodsChestGame.
 SpritePrep_LostWoodsChestGame:
 |068C63| LDA.b #$04
 
@@ -2651,6 +2832,7 @@ SpritePrep_LostWoodsChestGame:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C1D| dw SpritePrep_ChestGameGuy.
 SpritePrep_ChestGameGuy:
 |068C67| LDA.b #$01
 |068C69| STA.w $0DC0,X
@@ -2659,11 +2841,14 @@ SpritePrep_ChestGameGuy:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C1F| dw SpritePrep_KakChestGame.
 SpritePrep_KakChestGame:
 |068C6E| LDA.b #$03
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068C65| BRA SpritePrep_Shopkeeper_SetType.
+; The source line is |068C6C| BRA SpritePrep_Shopkeeper_SetType.
 SpritePrep_Shopkeeper_SetType:
 |068C70| STA.w $0E80,X
 
@@ -2674,6 +2859,7 @@ SpritePrep_Shopkeeper_SetType:
 
 ;===================================================================================================
 
+; The pointer table entries are |068C21| dw SpritePrep_Shopkeeper_StandardStock, |068C25| dw SpritePrep_Shopkeeper_StandardStock, and |068C27| dw SpritePrep_Shopkeeper_StandardStock.
 SpritePrep_Shopkeeper_StandardStock:
 |068C79| LDA.b #$00
 |068C7B| LDY.b #$07 ; Red potion
@@ -2691,11 +2877,14 @@ SpritePrep_Shopkeeper_StandardStock:
 
 ;===================================================================================================
 
+; The pointer table entries are |068C23| dw SpritePrep_NiceThief_WithGift, |068C29| dw SpritePrep_NiceThief_WithGift, and |068C2F| dw SpritePrep_NiceThief_WithGift.
 SpritePrep_NiceThief_WithGift:
 |068C92| LDA.b #$02
 
 ;===================================================================================================
 
+; The source line is |068C9A| BRA SpritePrep_NiceThief_SetType.
+; The source line is |068C9E| BRA SpritePrep_NiceThief_SetType.
 SpritePrep_NiceThief_SetType:
 |068C94| STA.w $0E80,X
 
@@ -2703,6 +2892,7 @@ SpritePrep_NiceThief_SetType:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C2B| dw SpritePrep_NiceThief_Desert.
 SpritePrep_NiceThief_Desert:
 |068C98| LDA.b #$05
 
@@ -2710,6 +2900,7 @@ SpritePrep_NiceThief_Desert:
 
 ;===================================================================================================
 
+; The pointer table entry is |068C2D| dw SpritePrep_NiceThief_Ice.
 SpritePrep_NiceThief_Ice:
 |068C9C| LDA.b #$06
 
@@ -2730,6 +2921,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0686AB| dw SpritePrep_Storyteller.
 SpritePrep_Storyteller:
 |068CA5| INC.w $0BA0,X
 
@@ -2773,6 +2965,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0686AD| dw SpritePrep_Adult.
 SpritePrep_Adult:
 |068CC8| INC.w $0BA0,X
 
@@ -2795,6 +2988,7 @@ SpritePrep_Adult:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687CF| dw SpritePrep_Whirlpool.
 SpritePrep_Whirlpool:
 |068CDC| INC.w $0BA0,X
 
@@ -2805,6 +2999,7 @@ SpritePrep_Whirlpool:
 
 ;===================================================================================================
 
+; The pointer table entry is |068687| dw SpritePrep_Elder.
 SpritePrep_Elder:
 |068CE5| INC.w $0BA0,X
 
@@ -2831,6 +3026,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check if library
+; The pointer table entry is |0686D1| dw SpritePrep_BonkItem.
 SpritePrep_BonkItem:
 |068CF9| LDA.b $1B
 |068CFB| BEQ SpritePrep_LumberjackTree
@@ -2869,6 +3066,8 @@ SpritePrep_BonkBook:
 
 ;===================================================================================================
 
+; The source line is |068D06| BNE SpritePrep_BonkKey.
+; The source line is |068D0C| BNE SpritePrep_BonkKey.
 SpritePrep_BonkKey:
 |068D21| LDA.w $0B9B
 |068D24| STA.w $0CBA,X
@@ -2897,6 +3096,7 @@ SpritePrep_BonkKey:
 
 ;===================================================================================================
 
+; The source line is |068CFB| BEQ SpritePrep_LumberjackTree.
 SpritePrep_LumberjackTree:
 |068D47| LDA.b #$02
 |068D49| STA.w $0DC0,X
@@ -2906,6 +3106,7 @@ SpritePrep_LumberjackTree:
 ;===================================================================================================
 ; Check screen flags to see if POD is already open
 ;===================================================================================================
+; The pointer table entry is |0687C7| dw SpritePrep_Kiki.
 SpritePrep_Kiki:
 |068D4D| INC.w $0BA0,X
 
@@ -2926,6 +3127,7 @@ SpritePrep_Kiki:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686CD| dw SpritePrep_Locksmith.
 SpritePrep_Locksmith:
 |068D60| INC.w $0BA0,X
 
@@ -2960,6 +3162,7 @@ SpritePrep_Locksmith:
 ;===================================================================================================
 ; Set up AI based on net ownership
 ;===================================================================================================
+; The pointer table entry is |068699| dw SpritePrep_SickKid.
 SpritePrep_SickKid:
 |068D86| LDA.l $7EF34D
 |068D8A| BEQ .no_net
@@ -2989,6 +3192,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0687ED| dw SpritePrep_Tektite.
 SpritePrep_Tektite:
 |068D9B| LDA.w $0D10,X
 
@@ -3023,6 +3227,7 @@ SpritePrep_Tektite:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687EF| dw SpritePrep_Chainchomp_bounce.
 SpritePrep_Chainchomp_bounce:
 |068DC8| JSL SpritePrep_Chainchomp
 
@@ -3031,6 +3236,7 @@ SpritePrep_Chainchomp_bounce:
 ;===================================================================================================
 ; Make her floaty and move her and make her bulletproof
 ;===================================================================================================
+; The pointer table entry is |0687EB| dw SpritePrep_BigFairy.
 SpritePrep_BigFairy:
 |068DCD| LDA.b #$18
 |068DCF| STA.w $0F70,X
@@ -3042,6 +3248,7 @@ SpritePrep_BigFairy:
 ;===================================================================================================
 ; Move her down and right 8 pixels even though there's already a routine for that
 ;===================================================================================================
+; The pointer table entry is |06874B| dw SpritePrep_MrsSahasrahla.
 SpritePrep_MrsSahasrahla:
 |068DD8| LDA.w $0D00,X
 |068DDB| CLC
@@ -3050,8 +3257,11 @@ SpritePrep_MrsSahasrahla:
 
 ;===================================================================================================
 ; Move them okay
+; Shared with SpritePrep_MagicBat. Moves the sprite right 8 pixels, then jumps to SpritePrep_IgnoreProjectiles.
 ;===================================================================================================
+; The pointer table entry is |0686CF| dw SpritePrep_MagicBat.
 SpritePrep_MagicBat:
+; The pointer table entries are |0686B3| dw SpritePrep_Lumberjacks and |0686CF| dw SpritePrep_MagicBat.
 SpritePrep_Lumberjacks:
 |068DE1| JSR SpritePrep_MoveRight8px
 
@@ -3060,6 +3270,7 @@ SpritePrep_Lumberjacks:
 ;===================================================================================================
 ; JUST MOVE IT
 ;===================================================================================================
+; The pointer table entry is |0686BD| dw SpritePrep_FortuneTeller.
 SpritePrep_FortuneTeller:
 |068DE7| JSR SpritePrep_MoveDown8pxRight8px
 
@@ -3078,6 +3289,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06873D| dw SpritePrep_Leever.
 SpritePrep_Leever:
 |068DF0| LDA.w $0D10,X
 
@@ -3097,11 +3309,9 @@ SpritePrep_Leever:
 |068E03| RTS
 
 ;===================================================================================================
-; WTF is this?
-; hobo spawns a bunch of fires
-; then makes sure they're all dead
-; I think this was to force the hobo himself into slot 0...?
+; Calls SpawnBonusHobo 15 times, then clears $0DD0 in slots whose id is $2B.
 ;===================================================================================================
+; The pointer table entry is |0686B1| dw SpritePrep_Hobo.
 SpritePrep_Hobo:
 |068E04| LDY.b #$0F
 
@@ -3154,6 +3364,7 @@ SpritePrep_Hobo:
 ;===================================================================================================
 ; Move down and right 6 pixels
 ;===================================================================================================
+; The pointer table entry is |06871F| dw SpritePrep_MasterSword.
 SpritePrep_MasterSword:
 |068E37| LDA.w $0D10,X
 |068E3A| CLC
@@ -3168,12 +3379,14 @@ SpritePrep_MasterSword:
 
 ;===================================================================================================
 
+; The pointer table entry is |068719| dw SpritePrep_Roller_HorizontalRightFirst.
 SpritePrep_Roller_HorizontalRightFirst:
 |068E49| LDY.b #$00
 |068E4B| BRA .get_x_position
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06871B| dw SpritePrep_Roller_HorizontalLeftFirst.
 #SpritePrep_Roller_HorizontalLeftFirst:
 |068E4D| LDY.b #$01
 
@@ -3185,12 +3398,14 @@ SpritePrep_Roller_HorizontalRightFirst:
 
 ;===================================================================================================
 
+; The pointer table entry is |068715| dw SpritePrep_Roller_VerticalDownFirst.
 SpritePrep_Roller_VerticalDownFirst:
 |068E56| LDY.b #$02
 |068E58| BRA .get_y_position
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068717| dw SpritePrep_Roller_VerticalUpFirst.
 #SpritePrep_Roller_VerticalUpFirst:
 |068E5A| LDY.b #$03
 
@@ -3202,6 +3417,7 @@ SpritePrep_Roller_VerticalDownFirst:
 ; On their first frame, they'll swap directions because $0DF0,X is 0
 ; Example: Right first picks left, then immediately pivots when it goes active.
 ;===================================================================================================
+; The source line is |068E54| BRA SpritePrep_Roller.
 SpritePrep_Roller:
 |068E5F| AND.b #$10
 
@@ -3226,6 +3442,7 @@ SpritePrep_Roller:
 ; Move right 4 pixels
 ; Move up 5 pixels
 ;===================================================================================================
+; The pointer table entry is |068767| dw SpritePrep_Kodongo.
 SpritePrep_Kodongo:
 |068E72| LDA.w $0D10,X
 |068E75| CLC
@@ -3243,6 +3460,7 @@ SpritePrep_Kodongo:
 
 ;===================================================================================================
 
+; The pointer table entries are |068711| dw SpritePrep_Spark and |068713| dw SpritePrep_Spark.
 SpritePrep_Spark:
 |068E8C| DEC.w $0E30,X
 
@@ -3250,6 +3468,7 @@ SpritePrep_Spark:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_068E90:
 |068E90| db $00, $E0, $F8, $18, $E8, $18, $D0, $30
 |068E98| db $E8, $18, $E0, $F8, $18, $00, $00, $FF
@@ -3261,6 +3480,7 @@ UNREACHABLE_068E90:
 
 ;===================================================================================================
 
+; The pointer table entry is |06870D| dw SpritePrep_LostWoodsBird.
 SpritePrep_LostWoodsBird:
 |068EC8| JSL GetRandomNumber
 |068ECC| AND.b #$1F
@@ -3273,6 +3493,7 @@ SpritePrep_LostWoodsBird:
 
 ;===================================================================================================
 
+; The pointer table entry is |06870F| dw SpritePrep_LostWoodsSquirrel.
 SpritePrep_LostWoodsSquirrel:
 |068ED9| JSR GetXDisplacementFromLink
 
@@ -3310,6 +3531,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |068685| dw SpritePrep_Antifairy and |068749| dw SpritePrep_Antifairy.
 SpritePrep_Antifairy:
 |068EF9| LDA.w $0D10,X
 |068EFC| LSR A
@@ -3329,6 +3551,7 @@ SpritePrep_Antifairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687A3| dw SpritePrep_FallingIce.
 SpritePrep_FallingIce:
 |068F0F| JSR SpritePrep_Boss
 
@@ -3339,6 +3562,7 @@ SpritePrep_FallingIce:
 ;===================================================================================================
 ; King Zora might file for bankruptcy
 ;===================================================================================================
+; The pointer table entry is |0686FF| dw SpritePrep_KingZora.
 SpritePrep_KingZora:
 |068F16| LDA.l $7EF356
 |068F1A| BEQ .finger_webs_for_sale
@@ -3354,6 +3578,22 @@ SpritePrep_KingZora:
 ; Make sure bosses don't spawn if the heart container is obtained.
 ; If it isn't obtained, kill all the inferior sprites.
 ;===================================================================================================
+; The source line is |0688C7| JSR SpritePrep_Boss.
+; The source line is |0688CF| JSR SpritePrep_Boss.
+; The source line is |0688FD| JSR SpritePrep_Boss.
+; The source line is |06894D| JSR SpritePrep_Boss.
+; The source line is |068F0F| JSR SpritePrep_Boss.
+; The source line is |068F46| JSR SpritePrep_Boss.
+; The source line is |068F91| JSR SpritePrep_Boss.
+; The source line is |068F9C| JSR SpritePrep_Boss.
+; The source line is |0690F7| JSR SpritePrep_Boss.
+; The source line is |069101| JSR SpritePrep_Boss.
+; The source line is |06919C| JSR SpritePrep_Boss.
+; The source line is |0691C1| JSR SpritePrep_Boss.
+; The source line is |0691CC| JSR SpritePrep_Boss.
+; The source line is |0691F8| JSR SpritePrep_Boss.
+; The source line is |069201| JSR SpritePrep_Boss.
+; The source line is |069236| JSR SpritePrep_Boss.
 SpritePrep_Boss:
 |068F23| LDA.w $0403
 |068F26| BPL .boss_alive
@@ -3394,6 +3634,7 @@ SpritePrep_Boss:
 ;===================================================================================================
 ; Big timer and tally number of knights
 ;===================================================================================================
+; The pointer table entry is |068701| dw SpritePrep_ArmosKnight.
 SpritePrep_ArmosKnight:
 |068F46| JSR SpritePrep_Boss
 
@@ -3406,6 +3647,7 @@ SpritePrep_ArmosKnight:
 
 ;===================================================================================================
 
+; The pointer table entry is |068709| dw SpritePrep_DesertStatue.
 SpritePrep_DesertStatue:
 |068F54| LDA.w $0B6A
 |068F57| STA.w $0D90,X
@@ -3435,6 +3677,7 @@ SpritePrep_DesertStatue:
 ;===================================================================================================
 ; It's technically possible for this to end up executing open bus.
 ;===================================================================================================
+; The pointer table entry is |0686FD| dw SpritePrep_DoNothingD.
 SpritePrep_DoNothingD:
 |068F73| RTS
 
@@ -3453,6 +3696,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; decide stats by light/dark world
+; The pointer table entries are |06866B| dw SpritePrep_Octorok and |06866F| dw SpritePrep_Octorok.
 SpritePrep_Octorok:
 |068F78| LDY.w $0FFF ; decide stats by light/dark world
 
@@ -3471,6 +3716,7 @@ SpritePrep_Octorok:
 ;===================================================================================================
 ; No, not that one.
 ;===================================================================================================
+; The pointer table entry is |06866D| dw SpritePrep_Moldorm_bounce.
 SpritePrep_Moldorm_bounce:
 |068F91| JSR SpritePrep_Boss
 
@@ -3482,6 +3728,7 @@ SpritePrep_Moldorm_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068703| dw SpritePrep_Lanmolas_bounce.
 SpritePrep_Lanmolas_bounce:
 |068F9C| JSR SpritePrep_Boss
 |068F9F| JSL SpritePrep_Lanmolas
@@ -3491,6 +3738,7 @@ SpritePrep_Lanmolas_bounce:
 ;===================================================================================================
 ; The big yellow ones
 ;===================================================================================================
+; The pointer table entry is |068755| dw SpritePrep_BigSpike.
 SpritePrep_BigSpike:
 |068FA4| JSR SpritePrep_MoveDown8pxRight8px
 
@@ -3499,6 +3747,7 @@ SpritePrep_BigSpike:
 ;===================================================================================================
 ; 64 frame timer
 ;===================================================================================================
+; The pointer table entry is |068705| dw SpritePrep_SwimmingZora.
 SpritePrep_SwimmingZora:
 |068FA9| LDA.b #$40
 |068FAB| STA.w $0DF0,X
@@ -3508,6 +3757,7 @@ SpritePrep_SwimmingZora:
 ; This whole trio could have jumped to the move down routine
 ; and spikes alone could have called the move right routine
 ;===================================================================================================
+; The pointer table entry is |0686F3| dw SpritePrep_Geldman.
 SpritePrep_Geldman:
 |068FAE| LDA.b #$08
 |068FB0| CLC
@@ -3517,6 +3767,7 @@ SpritePrep_Geldman:
 ;===================================================================================================
 ; Saves the sprite's coordinates that it spawned with for use later
 ;===================================================================================================
+; The pointer table entries are |0686F5| dw SpritePrep_CacheOriginalCoordinates and |06878F| dw SpritePrep_CacheOriginalCoordinates.
 SpritePrep_CacheOriginalCoordinates:
 |068FB7| LDA.w $0D10,X
 |068FBA| STA.w $0D90,X
@@ -3535,6 +3786,7 @@ SpritePrep_CacheOriginalCoordinates:
 ;===================================================================================================
 ; 96 frame timer
 ;===================================================================================================
+; The pointer table entry is |068707| dw SpritePrep_WalkingZora.
 SpritePrep_WalkingZora:
 |068FD0| LDA.b #$60
 |068FD2| STA.w $0DF0,X
@@ -3543,6 +3795,7 @@ SpritePrep_WalkingZora:
 
 ;===================================================================================================
 
+; The source line is |068FF2| BNE SpritePrep_StandardGuard_Indoors.
 SpritePrep_StandardGuard_Indoors:
 |068FD6| ASL.w $0BE0,X
 |068FD9| LSR.w $0BE0,X
@@ -3551,11 +3804,13 @@ SpritePrep_StandardGuard_Indoors:
 
 ;===================================================================================================
 
+; Low 3 bits >= 5 take the special turn path
+; The pointer table entries are |0686DD| dw SpritePrep_StandardGuard, |0686DF| dw SpritePrep_StandardGuard, and |0686E1| dw SpritePrep_StandardGuard.
 SpritePrep_StandardGuard:
-|068FDD| LDA.w $0E30,X
+|068FDD| LDA.w $0E30,X ; SPR0MISCE
 |068FE0| BEQ .dont_turn
 
-; TODO ???
+; Low 3 bits >= 5 take the special turn path
 |068FE2| LDY.b #$00
 
 |068FE4| AND.b #$07
@@ -3585,6 +3840,7 @@ SpritePrep_StandardGuard:
 ;===================================================================================================
 ; Dumb bounce
 ;===================================================================================================
+; The pointer table entries are |0686E3| dw SpritePrep_CoolerGuard, |0686E5| dw SpritePrep_CoolerGuard, |0686E7| dw SpritePrep_CoolerGuard, |0686E9| dw SpritePrep_CoolerGuard, |0686EB| dw SpritePrep_CoolerGuard, |0686ED| dw SpritePrep_CoolerGuard, and |0686EF| dw SpritePrep_CoolerGuard.
 #SpritePrep_CoolerGuard:
 |069008| BRA SpritePrep_CoolestGuardEver
 
@@ -3616,9 +3872,10 @@ SpritePrep_StandardGuard:
 |069029| STA.w $0B6B,X
 
 ;===================================================================================================
-; WTF is this doing?
-; it's running the sprite's AI twice, but why?
+; Saves SUBMODE, clears it, sets the high bit of SPR0DEFL,
+; runs SpriteModule_Active twice, shifts SPR0DEFL back, and restores SUBMODE.
 ;===================================================================================================
+; The source line is |069008| BRA SpritePrep_CoolestGuardEver.
 #SpritePrep_CoolestGuardEver:
 |06902C| LDA.b $11
 |06902E| PHA
@@ -3640,12 +3897,14 @@ SpritePrep_StandardGuard:
 
 ;---------------------------------------------------------------------------------------------------
 
-.data ; TODO wtf is this though
+; Direction written to $0DA0,X from the guard prep index built above
+.data
 |069042| db $00, $02, $01, $03, $06, $04, $05, $07
 
 ;===================================================================================================
 ; tree warp
 ;===================================================================================================
+; The pointer table entry is |0686A5| dw SpritePrep_TalkingTree.
 SpritePrep_TalkingTree:
 |06904A| INC.w $0BA0,X
 
@@ -3669,6 +3928,7 @@ SpritePrep_TalkingTree:
 ;===================================================================================================
 ; Change color based on peg situation
 ;===================================================================================================
+; The pointer table entry is |068697| dw SpritePrep_CrystalSwitch.
 SpritePrep_CrystalSwitch:
 |06906B| LDA.l $7EC172
 |06906F| AND.b #$01
@@ -3682,6 +3942,7 @@ SpritePrep_CrystalSwitch:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686B7| dw SpritePrep_FluteKid.
 SpritePrep_FluteKid:
 |06907C| INC.w $0BA0,X
 
@@ -3745,6 +4006,8 @@ SpritePrep_FluteKid:
 
 ;===================================================================================================
 
+; The source line is |0690C3| BCC SpritePrep_MoveRight7px.
+; The source line is |0690E4| BEQ SpritePrep_MoveRight7px.
 SpritePrep_MoveRight7px:
 |0690C9| LDA.w $0D10,X
 |0690CC| CLC
@@ -3755,6 +4018,7 @@ SpritePrep_MoveRight7px:
 
 ;===================================================================================================
 
+; The pointer table entry is |06879D| dw SpritePrep_MoveDown8px.
 SpritePrep_MoveDown8px:
 |0690D3| LDA.w $0D00,X
 |0690D6| CLC
@@ -3764,12 +4028,14 @@ SpritePrep_MoveDown8px:
 ;===================================================================================================
 ; E
 ;===================================================================================================
+; The pointer table entries are |0687A5| dw SpritePrep_DoNothingE and |0687A7| dw SpritePrep_DoNothingE.
 SpritePrep_DoNothingE:
 |0690DC| RTS
 
 ;===================================================================================================
 ; Move right, but only in desert
 ;===================================================================================================
+; The pointer table entry is |0687C1| dw SpritePrep_PedestalPlaque.
 SpritePrep_PedestalPlaque:
 |0690DD| INC.w $0BA0,X
 
@@ -3781,6 +4047,7 @@ SpritePrep_PedestalPlaque:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687A9| dw SpritePrep_Stalfos.
 SpritePrep_Stalfos:
 |0690E7| LDA.w $0D10,X
 |0690EA| AND.b #$10
@@ -3796,6 +4063,7 @@ SpritePrep_Stalfos:
 ;===================================================================================================
 ; 192 frame timer
 ;===================================================================================================
+; The pointer table entry is |0687A1| dw SpritePrep_KholdstareShell.
 SpritePrep_KholdstareShell:
 |0690F7| JSR SpritePrep_Boss
 
@@ -3806,6 +4074,7 @@ SpritePrep_KholdstareShell:
 
 ;===================================================================================================
 
+; The pointer table entry is |06879F| dw SpritePrep_Kholdstare.
 SpritePrep_Kholdstare:
 |069101| JSR SpritePrep_Boss
 
@@ -3818,11 +4087,22 @@ SpritePrep_Kholdstare:
 
 ;===================================================================================================
 
+; The pointer table entry is |068781| dw SpritePrep_Bumper.
 SpritePrep_Bumper:
 |06910E| JSR SpritePrep_IgnoreProjectiles
 
 ;===================================================================================================
 
+; The source line is |06892C| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068950| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068DD2| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068DE7| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068F51| JMP.w SpritePrep_MoveDown8pxRight8px.
+; The source line is |068F5D| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |068FA4| JSR SpritePrep_MoveDown8pxRight8px.
+; The source line is |0690FF| BRA SpritePrep_MoveDown8pxRight8px.
+; The source line is |06910C| BRA SpritePrep_MoveDown8pxRight8px.
+; The source line is |0691A9| JSR SpritePrep_MoveDown8pxRight8px.
 SpritePrep_MoveDown8pxRight8px:
 |069111| PHX
 
@@ -3863,6 +4143,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0686A7| dw SpritePrep_HardhatBeetle.
 SpritePrep_HardhatBeetle:
 |069129| LDY.b #$00
 
@@ -3895,6 +4176,7 @@ SpritePrep_HardhatBeetle:
 
 ;===================================================================================================
 
+; The pointer table entry is |068681| dw SpritePrep_MiniHelmasaur.
 SpritePrep_MiniHelmasaur:
 |069158| LDA.b #$10
 |06915A| STA.w $0D90,X
@@ -3906,6 +4188,7 @@ SpritePrep_MiniHelmasaur:
 
 ;===================================================================================================
 
+; The pointer table entry is |068821| dw SpritePrep_Fairy.
 SpritePrep_Fairy:
 |069163| JSL GetRandomNumber
 |069167| AND.b #$01
@@ -3916,12 +4199,14 @@ SpritePrep_Fairy:
 
 ;===================================================================================================
 
+; The pointer table entries are |06880B| dw SpritePrep_Absorbable, |06880D| dw SpritePrep_Absorbable, |06880F| dw SpritePrep_Absorbable, |068811| dw SpritePrep_Absorbable, |068813| dw SpritePrep_Absorbable, |068815| dw SpritePrep_Absorbable, |068817| dw SpritePrep_Absorbable, |068819| dw SpritePrep_Absorbable, |06881B| dw SpritePrep_Absorbable, |06881D| dw SpritePrep_Absorbable, and |06881F| dw SpritePrep_Absorbable.
 SpritePrep_Absorbable:
 |069171| LDA.b $1B
 |069173| BNE SpritePrep_DoNothingF
 
 ;===================================================================================================
 
+; The pointer table entries are |06874D| dw SpritePrep_OverworldBonkItem and |0687B3| dw SpritePrep_OverworldBonkItem.
 SpritePrep_OverworldBonkItem:
 |069175| INC.w $0E90,X
 |069178| INC.w $0BA0,X
@@ -3929,12 +4214,14 @@ SpritePrep_OverworldBonkItem:
 ;===================================================================================================
 ; If you know literally no ASM, this doesn't make any sense.
 ;===================================================================================================
+; The pointer table entry is |068827| dw SpritePrep_DoNothingF.
 SpritePrep_DoNothingF:
 |06917B| RTS
 
 ;===================================================================================================
 ; Don't spawn if you have a good bee
 ;===================================================================================================
+; The pointer table entry is |0687BF| dw SpritePrep_GoodBee.
 SpritePrep_GoodBee:
 |06917C| LDA.l $7EF35C
 |069180| ORA.l $7EF35D
@@ -3962,6 +4249,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06874F| dw SpritePrep_Agahnim.
 SpritePrep_Agahnim:
 |06919C| JSR SpritePrep_Boss
 
@@ -3981,11 +4269,13 @@ SpritePrep_Agahnim:
 ;===================================================================================================
 ; Not to be confused with SpritePrep_DoNothingC
 ;===================================================================================================
+; The pointer table entries are |06873B| dw SpritePrep_DoNothingG, |068751| dw SpritePrep_DoNothingG, |06875B| dw SpritePrep_DoNothingG, |06875D| dw SpritePrep_DoNothingG, |068765| dw SpritePrep_DoNothingG, |068769| dw SpritePrep_DoNothingG, |06876D| dw SpritePrep_DoNothingG, |068771| dw SpritePrep_DoNothingG, |068777| dw SpritePrep_DoNothingG, |06877B| dw SpritePrep_DoNothingG, and |06877D| dw SpritePrep_DoNothingG.
 SpritePrep_DoNothingG:
 |0691B5| RTS
 
 ;===================================================================================================
 
+; The pointer table entries are |068761| dw SpritePrep_Eyegore_bounce and |068763| dw SpritePrep_Eyegore_bounce.
 SpritePrep_Eyegore_bounce:
 |0691B6| JSL SpritePrep_Eyegore
 
@@ -3993,6 +4283,7 @@ SpritePrep_Eyegore_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |068757| dw SpritePrep_FireBar and |068759| dw SpritePrep_FireBar.
 SpritePrep_FireBar:
 |0691BB| INC.w $0DA0,X
 
@@ -4000,6 +4291,7 @@ SpritePrep_FireBar:
 
 ;===================================================================================================
 
+; The pointer table entries are |0687F1| dw SpritePrep_Trinexx, |0687F3| dw SpritePrep_Trinexx, and |0687F5| dw SpritePrep_Trinexx.
 SpritePrep_Trinexx:
 |0691C1| JSR SpritePrep_Boss
 |0691C4| JSL Trinexx_Initialize
@@ -4009,12 +4301,14 @@ SpritePrep_Trinexx:
 
 ;===================================================================================================
 
+; The pointer table entry is |06877F| dw SpritePrep_HelmasaurKing.
 SpritePrep_HelmasaurKing:
 |0691CC| JSR SpritePrep_Boss
 |0691CF| JSL HelmasaurKing_Initialize
 
 ;===================================================================================================
 
+; The source line is |0691C8| JSR RemoveCachedSprites.
 RemoveCachedSprites:
 |0691D3| LDY.b #$0F
 |0691D5| LDA.b #$00
@@ -4031,6 +4325,7 @@ RemoveCachedSprites:
 ; Moves up 1
 ; Initialize X speed to 32
 ;===================================================================================================
+; The pointer table entry is |06876F| dw SpritePrep_Spike.
 SpritePrep_Spike:
 |0691DE| LDA.b #$20
 |0691E0| STA.w $0D50,X
@@ -4038,6 +4333,7 @@ SpritePrep_Spike:
 ;===================================================================================================
 ; Moves up 1
 ;===================================================================================================
+; The pointer table entry is |068801| dw SpritePrep_RockStal.
 SpritePrep_RockStal:
 |0691E3| LDA.b #$F0
 |0691E5| STA.w $0D40,X
@@ -4051,6 +4347,7 @@ SpritePrep_RockStal:
 ;===================================================================================================
 ; Underground
 ;===================================================================================================
+; The pointer table entry is |068779| dw SpritePrep_Blob.
 SpritePrep_Blob:
 |0691EF| LDA.b #$04
 |0691F1| STA.w $0DC0,X
@@ -4062,6 +4359,7 @@ SpritePrep_Blob:
 ;===================================================================================================
 ; Best octopus
 ;===================================================================================================
+; The pointer table entry is |068773| dw SpritePrep_Arrghus.
 SpritePrep_Arrghus:
 |0691F8| JSR SpritePrep_Boss
 
@@ -4073,6 +4371,7 @@ SpritePrep_Arrghus:
 ;===================================================================================================
 ; Looks like it quickly handles every puff when it's done?
 ;===================================================================================================
+; The pointer table entry is |068775| dw SpritePrep_Arrghi.
 SpritePrep_Arrghi:
 |069201| JSR SpritePrep_Boss
 
@@ -4111,6 +4410,7 @@ SpritePrep_Arrghi:
 ;===================================================================================================
 ; Watch the tutorial
 ;===================================================================================================
+; The pointer table entry is |06876B| dw SpritePrep_Mothula.
 SpritePrep_Mothula:
 |069236| JSR SpritePrep_Boss
 
@@ -4131,6 +4431,7 @@ SpritePrep_Mothula:
 
 ;===================================================================================================
 
+; The pointer table entry is |06875F| dw SpritePrep_AntifairyCircle_bounce.
 SpritePrep_AntifairyCircle_bounce:
 |06924F| JSL SpritePrep_AntifairyCircle
 
@@ -4139,11 +4440,13 @@ SpritePrep_AntifairyCircle_bounce:
 ;===================================================================================================
 ; This routine is found at SNES $06:9254.
 ;===================================================================================================
+; The pointer table entry is |0687B1| dw SpritePrep_DoNothingH.
 SpritePrep_DoNothingH:
 |069254| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |068825| dw SpritePrep_BigKey.
 SpritePrep_BigKey:
 |069255| JSR SpritePrep_MoveRight8px
 
@@ -4152,6 +4455,7 @@ SpritePrep_BigKey:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F9DE| JSR LoadBigKeyGraphics.
 LoadBigKeyGraphics:
 |06925D| PHX
 |06925E| PHY
@@ -4166,12 +4470,15 @@ LoadBigKeyGraphics:
 
 ;===================================================================================================
 
+; The pointer table entry is |068823| dw SpritePrep_SmallKey.
 SpritePrep_SmallKey:
 |069269| LDA.b #$FF
 |06926B| STA.w $0E30,X
 
 ;===================================================================================================
 
+; The source line is |069267| BRA SetKeyIndex.
+; The source line is |06F9E7| JSR SetKeyIndex.
 SetKeyIndex:
 |06926E| LDA.w $0B9B
 |069271| STA.w $0CBA,X
@@ -4182,6 +4489,7 @@ SetKeyIndex:
 
 ;===================================================================================================
 
+; The pointer table entry is |068506| dw SpriteModule_Active.
 SpriteModule_Active:
 |069278| LDA.w $0E20,X
 
@@ -4448,6 +4756,7 @@ SpriteModule_Active:
 
 ;===================================================================================================
 
+; The pointer table entry is |06929C| dw Sprite_09_Moldorm_bounce.
 Sprite_09_Moldorm_bounce:
 |069470| JSL Sprite_09_Moldorm
 
@@ -4455,6 +4764,7 @@ Sprite_09_Moldorm_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06928A| dw Sprite_00_Raven_bounce.
 Sprite_00_Raven_bounce:
 |069475| JSL Sprite_00_Raven
 
@@ -4462,6 +4772,7 @@ Sprite_00_Raven_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06928C| dw Sprite_01_Vulture_bounce.
 Sprite_01_Vulture_bounce:
 |06947A| JSL Sprite_01_Vulture
 
@@ -4485,6 +4796,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692D8| dw Sprite_27_Deadrock.
 Sprite_27_Deadrock:
 |069491| LDA.w $0E10,X
 |069494| BEQ .not_stunned
@@ -4558,21 +4870,26 @@ Sprite_27_Deadrock:
 
 |0694FA| LDA.w $0D80,X
 |0694FD| JSL JumpTableLocal
+; The jump table for |0694FD| JSL JumpTableLocal follows.
 |069501| dw Deadrock_Halted
 |069503| dw Deadrock_Walk
 |069505| dw Deadrock_Stunned
 
 ;===================================================================================================
 
+; The source line is |069553| LDA.w DeadRockSpeed_X,Y.
 DeadRockSpeed_X:
 ; bleeds into next
 |069507| db  32, -32
 
+; Indexed by the direction stored in $0DE0. The loaded byte is stored in $0D40.
+; The source line is |069559| LDA.w DeadRockSpeed_Y,Y.
 DeadRockSpeed_Y:
 |069509| db   0,   0,  32, -32
 
 ;===================================================================================================
 
+; The pointer table entry is |069501| dw Deadrock_Halted.
 Deadrock_Halted:
 |06950D| LDA.w $0DF0,X
 |069510| BNE EXIT_06955F
@@ -4614,6 +4931,8 @@ Deadrock_Halted:
 
 ;===================================================================================================
 
+; The source line is |069547| BRA DeadRock_SetSpeed.
+; The source line is |06957E| BRA DeadRock_SetSpeed.
 DeadRock_SetSpeed:
 |06954F| STA.w $0DE0,X
 
@@ -4627,11 +4946,13 @@ DeadRock_SetSpeed:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069510| BNE EXIT_06955F.
 #EXIT_06955F:
 |06955F| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |069503| dw Deadrock_Walk.
 Deadrock_Walk:
 |069560| LDA.w $0DF0,X
 |069563| BNE .delay
@@ -4673,6 +4994,7 @@ Deadrock_Walk:
 
 ;===================================================================================================
 
+; The pointer table entry is |069505| dw Deadrock_Stunned.
 Deadrock_Stunned:
 |069596| LDA.w $0E40,X
 |069599| ORA.b #$80
@@ -4731,6 +5053,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692CA| dw Sprite_20_Sluggula.
 Sprite_20_Sluggula:
 |0695E0| LDA.w $0E80,X
 |0695E3| AND.b #$08
@@ -4761,20 +5084,27 @@ Sprite_20_Sluggula:
 
 |069611| LDA.w $0D80,X
 |069614| JSL JumpTableLocal
+; The jump table for |069614| JSL JumpTableLocal follows.
 |069618| dw Sluggula_Normal
 |06961A| dw Sluggula_BreakFromBombing
 
 ;===================================================================================================
 
+; The source line is |06963B| LDA.w SluggulaMoblinSpeed_X,Y.
+; The source line is |06992A| LDA.w SluggulaMoblinSpeed_X,Y.
 SluggulaMoblinSpeed_X:
 ; bleeds into next
 |06961C| db  16, -16
 
+; Sluggula_SetSpeed indexes by the direction in A and stores the byte in $0D40. The Moblin caller indexes by $0EB0 and stores $0D40.
+; The source line is |069641| LDA.w SluggulaMoblinSpeed_Y,Y.
+; The source line is |069930| LDA.w SluggulaMoblinSpeed_Y,Y.
 SluggulaMoblinSpeed_Y:
 |06961E| db   0,   0,  16, -16
 
 ;===================================================================================================
 
+; The pointer table entry is |069618| dw Sluggula_Normal.
 Sluggula_Normal:
 |069622| LDA.w $0DF0,X
 |069625| BNE .delay
@@ -4791,6 +5121,8 @@ Sluggula_Normal:
 
 ;===================================================================================================
 
+; Sluggula_SetSpeed indexes by the direction in A and stores the byte in $0D40. The Moblin caller indexes by $0EB0 and stores $0D40.
+; The source line is |069676| JMP.w Sluggula_SetSpeed.
 #Sluggula_SetSpeed:
 |06963A| TAY
 
@@ -4816,6 +5148,7 @@ Sluggula_Normal:
 
 ;===================================================================================================
 
+; The pointer table entry is |06961A| dw Sluggula_BreakFromBombing.
 Sluggula_BreakFromBombing:
 |069656| LDA.w $0DF0,X
 |069659| BNE .delay
@@ -4840,11 +5173,15 @@ Sluggula_BreakFromBombing:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06964A| BNE EXIT_069679.
+; The source line is |069651| BCS EXIT_069679.
+; The source line is |06966C| BEQ EXIT_069679.
 #EXIT_069679:
 |069679| RTS
 
 ;===================================================================================================
 
+; The source line is |069653| JMP.w Sluggula_DropBomb.
 Sluggula_DropBomb:
 |06967A| LDA.b #$4A ; SPRITE 4A
 |06967C| LDY.b #$0B
@@ -4868,6 +5205,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692BC| dw Sprite_19_Poe.
 Sprite_19_Poe:
 |06968F| LDA.w $0D50,X
 |069692| ASL A
@@ -4896,7 +5234,7 @@ Sprite_19_Poe:
 
 |0696B5| REP #$20 ; is this drawing the lantern?
 
-|0696B7| LDA.b $90 ; c'mon wtf
+|0696B7| LDA.b $90 ; OAMLP advances by one sprite before the next draw
 |0696B9| CLC
 |0696BA| ADC.w #$0004
 |0696BD| STA.b $90
@@ -4907,7 +5245,7 @@ Sprite_19_Poe:
 
 |0696C3| DEC.w $0E40,X ; [DUMB] hack to get correct shadow OAM slot
 
-|0696C6| JSR SpriteDraw_SingleLarge ; [WTF] who did this
+|0696C6| JSR SpriteDraw_SingleLarge ; draws after $0E40 was decremented, then $0E40 is restored
 
 |0696C9| INC.w $0E40,X
 
@@ -4932,6 +5270,7 @@ Sprite_19_Poe:
 
 ;===================================================================================================
 
+; The source line is |0696D5| BEQ Poe_Main.
 Poe_Main:
 |0696E5| JSR CheckDamageToAndFromLink_bank06
 
@@ -4964,28 +5303,34 @@ Poe_Main:
 
 |069711| LDA.w $0D80,X
 |069714| JSL JumpTableLocal
+; The jump table for |069714| JSL JumpTableLocal follows.
 |069718| dw Poe_Pondering
 |06971A| dw Poe_SpookAround
 
 ;===================================================================================================
 
+; The source line is |0696FD| ADC.w Poe_SpeedXZ,Y.
+; The source line is |06975F| ADC.w Poe_SpeedXZ,Y.
 Poe_SpeedXZ:
 |06971C| db   1,  -1
 |06971E| db   2,  -2
 
 ;===================================================================================================
 
+; The source line is |069765| CMP.w Poe_MaxSpeedX,Y.
 Poe_MaxSpeedX:
 |069720| db  16, -16
 |069722| db  28, -28
 
 ;===================================================================================================
 
+; The source line is |069703| CMP.w Poe_MaxZ,Y.
 Poe_MaxZ:
 |069724| db   8,  -8
 
 ;===================================================================================================
 
+; The pointer table entry is |069718| dw Poe_Pondering.
 Poe_Pondering:
 |069726| LDA.w $0DF0,X
 |069729| BNE .exit
@@ -5013,11 +5358,13 @@ Poe_Pondering:
 
 ;===================================================================================================
 
+; The source line is |06977E| LDA.w Poe_SpeedY,Y.
 Poe_SpeedY:
 |069746| db   8,  -8
 
 ;===================================================================================================
 
+; The pointer table entry is |06971A| dw Poe_SpookAround.
 Poe_SpookAround:
 |069748| LDA.w $001A
 |06974B| LSR A
@@ -5070,6 +5417,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0696B2| JSR SpriteDraw_Poe.
 SpriteDraw_Poe:
 |06978D| JSR GetScreenCoordinates
 
@@ -5158,6 +5506,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692BA| dw Sprite_18_MiniMoldorm.
 Sprite_18_MiniMoldorm:
 |06980F| JSL SpriteDraw_MiniMoldorm
 |069813| JSR CheckIfActive_bank06
@@ -5205,12 +5554,14 @@ Sprite_18_MiniMoldorm:
 .no_tile_collision
 |06985A| LDA.w $0D80,X
 |06985D| JSL JumpTableLocal
+; The jump table for |06985D| JSL JumpTableLocal follows.
 |069861| dw MiniMoldorm_Readjust
 |069863| dw MiniMoldorm_Meander
 |069865| dw MiniMoldorm_TargetLink
 
 ;===================================================================================================
 
+; The pointer table entry is |069861| dw MiniMoldorm_Readjust.
 MiniMoldorm_Readjust:
 |069867| LDA.w $0DF0,X
 |06986A| BNE .exit
@@ -5245,6 +5596,7 @@ MiniMoldorm_Readjust:
 
 ;===================================================================================================
 
+; The pointer table entry is |069863| dw MiniMoldorm_Meander.
 MiniMoldorm_Meander:
 |069894| LDA.w $0DF0,X
 |069897| BNE .delay
@@ -5275,6 +5627,7 @@ MiniMoldorm_Meander:
 
 ;===================================================================================================
 
+; The pointer table entry is |069865| dw MiniMoldorm_TargetLink.
 MiniMoldorm_TargetLink:
 |0698B9| TXA
 |0698BA| EOR.b $1A
@@ -5318,11 +5671,13 @@ MiniMoldorm_TargetLink:
 
 ;===================================================================================================
 
+; The source line is |069948| ADC.w Moblin_Directions,Y.
 Moblin_Directions:
 |0698E7| db $06, $04, $00, $02
 
 ;===================================================================================================
 
+; The pointer table entry is |0692AE| dw Sprite_12_Moblin.
 Sprite_12_Moblin:
 |0698EB| JSR SpriteDraw_Moblin
 
@@ -5335,6 +5690,7 @@ Sprite_12_Moblin:
 
 |0698FD| LDA.w $0D80,X
 |069900| JSL JumpTableLocal
+; The jump table for |069900| JSL JumpTableLocal follows.
 |069904| dw Moblin_Halted
 |069906| dw Moblin_Walk
 |069908| dw Moblin_ThrowSpear
@@ -5350,6 +5706,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |069904| dw Moblin_Halted.
 Moblin_Halted:
 |06990E| LDA.w $0DF0,X
 |069911| BNE .exit
@@ -5391,6 +5748,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |069906| dw Moblin_Walk.
 Moblin_Walk:
 |06993F| LDA.w $0E80,X
 |069942| AND.b #$01
@@ -5490,6 +5848,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |069908| dw Moblin_ThrowSpear.
 Moblin_ThrowSpear:
 |0699B8| LDY.w $0DE0,X
 
@@ -5547,6 +5906,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0699CC| JSR Moblin_MaterializeSpear.
 Moblin_MaterializeSpear:
 |0699F2| LDA.b #$1B ; SPRITE 1B
 |0699F4| JSL SpawnSpriteDynamically
@@ -5568,7 +5928,7 @@ Moblin_MaterializeSpear:
 |069A0D| STA.w $0D10,Y
 
 |069A10| LDA.b $01
-|069A12| ADC.w Hinox_ThrowBomb.offset_x_high,X ; [WTF] excuse me?
+|069A12| ADC.w Hinox_ThrowBomb.offset_x_high,X ; this routine has no local high X offset table
 |069A15| STA.w $0D30,Y
 
 |069A18| LDA.b $02
@@ -5685,6 +6045,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Dumb code to delete the spear
+; dumb code to turn the head
+; The source line is |0698EB| JSR SpriteDraw_Moblin.
 SpriteDraw_Moblin:
 |069BCB| LDA.b #$00
 |069BCD| XBA
@@ -5783,6 +6146,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692A6| dw Sprite_0E_Snapdragon.
 Sprite_0E_Snapdragon:
 |069C2B| LDY.w $0DE0,X
 
@@ -5800,17 +6164,20 @@ Sprite_0E_Snapdragon:
 
 |069C47| LDA.w $0D80,X
 |069C4A| JSL JumpTableLocal
+; The jump table for |069C4A| JSL JumpTableLocal follows.
 |069C4E| dw Snapdragon_Halted
 |069C50| dw Snapdragon_MoveAround
 
 ;===================================================================================================
 
+; The source line is |069CD2| LDA.w SnapdragonSpeedX,Y.
 SnapdragonSpeedX:
 |069C52| db   8,  -8,   8,  -8
 |069C56| db  16, -16,  16, -16
 
 ;===================================================================================================
 
+; The source line is |069CD8| LDA.w SnapdragonSpeedY,Y.
 SnapdragonSpeedY:
 |069C5A| db   8,   8,  -8,  -8
 |069C5E| db  16,  16, -16, -16
@@ -5826,6 +6193,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |069C4E| dw Snapdragon_Halted.
 Snapdragon_Halted:
 |069C66| LDA.w $0DF0,X
 |069C69| BNE .delay
@@ -5887,6 +6255,8 @@ Snapdragon_Halted:
 
 ;===================================================================================================
 
+; turn around
+; The pointer table entry is |069C50| dw Snapdragon_MoveAround.
 Snapdragon_MoveAround:
 |069CB0| INC.w $0DA0,X
 
@@ -6007,6 +6377,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069C38| JSR SpriteDraw_Snapdragon.
 SpriteDraw_Snapdragon:
 |069E09| LDA.b #$00
 |069E0B| XBA
@@ -6031,6 +6402,7 @@ SpriteDraw_Snapdragon:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692CE| dw Sprite_22_Ropa.
 Sprite_22_Ropa:
 |069E26| JSR SpriteDraw_Ropa
 |069E29| JSR CheckIfActive_bank06
@@ -6048,11 +6420,13 @@ Sprite_22_Ropa:
 
 |069E40| LDA.w $0D80,X
 |069E43| JSL JumpTableLocal
+; The jump table for |069E43| JSL JumpTableLocal follows.
 |069E47| dw Ropa_Halted
 |069E49| dw Ropa_Pounce
 
 ;===================================================================================================
 
+; The pointer table entry is |069E47| dw Ropa_Halted.
 Ropa_Halted:
 |069E4B| LDA.w $0DF0,X
 |069E4E| BNE .exit
@@ -6072,6 +6446,7 @@ Ropa_Halted:
 
 ;===================================================================================================
 
+; The pointer table entry is |069E49| dw Ropa_Pounce.
 Ropa_Pounce:
 |069E64| JSR MoveSpriteXY_bank06
 |069E67| JSR CheckSpriteTileCollision
@@ -6129,6 +6504,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069E26| JSR SpriteDraw_Ropa.
 SpriteDraw_Ropa:
 |069EEC| LDA.b #$00
 |069EEE| XBA
@@ -6155,6 +6531,7 @@ SpriteDraw_Ropa:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692AC| dw Sprite_11_Hinox.
 Sprite_11_Hinox:
 |069F0C| JSR SpriteDraw_Hinox
 |069F0F| JSR CheckIfActive_bank06
@@ -6176,6 +6553,7 @@ Sprite_11_Hinox:
 
 |069F2A| LDA.w $0D80,X
 |069F2D| JSL JumpTableLocal
+; The jump table for |069F2D| JSL JumpTableLocal follows.
 |069F31| dw Hinox_Halted
 |069F33| dw Hinox_Walk
 |069F35| dw Hinox_ThrowBomb
@@ -6193,6 +6571,8 @@ pool Hinox_ThrowBomb
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A81A| LDA.w CuccoSwarmSpeed,X.
+; The source line is |06A83E| LDA.w CuccoSwarmSpeed,X.
 #CuccoSwarmSpeed:
 .offset_x_high
 |069F43| db   0,  -1,  -1,   0
@@ -6210,6 +6590,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |069F35| dw Hinox_ThrowBomb.
 Hinox_ThrowBomb:
 |069F51| LDA.w $0DF0,X
 |069F54| BNE .delay
@@ -6292,15 +6673,19 @@ Hinox_ThrowBomb:
 
 ;===================================================================================================
 
+; The source line is |06A01F| LDA.w HinoxSpeedX,Y.
 HinoxSpeedX:
 ; bleeds into next
 |069FBD| db   8,  -8
 
+; Indexed by $0DE0. The loaded byte is stored in $0D40.
+; The source line is |06A025| LDA.w HinoxSpeedY,Y.
 HinoxSpeedY:
 |069FBF| db   0,   0,   8,  -8
 
 ;===================================================================================================
 
+; The pointer table entry is |069F31| dw Hinox_Halted.
 Hinox_Halted:
 |069FC3| LDA.w $0DF0,X
 |069FC6| BNE EXIT_06A02B
@@ -6328,6 +6713,7 @@ Hinox_Halted:
 
 ;===================================================================================================
 
+; The source line is |069F17| JSR Hinox_FaceLink.
 Hinox_FaceLink:
 |069FE8| JSR GetDirectionTowardsLink
 
@@ -6351,6 +6737,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069FE3| BNE Hinox_PickRandomDirection.
 Hinox_PickRandomDirection:
 |069FFE| JSL GetRandomNumber
 |06A002| LSR A
@@ -6363,6 +6750,7 @@ Hinox_PickRandomDirection:
 
 ;===================================================================================================
 
+; The source line is |069FEC| JSR Hinox_SetDirection.
 Hinox_SetDirection:
 |06A00B| STA.w $0DE0,X
 
@@ -6383,6 +6771,7 @@ Hinox_SetDirection:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069FC6| BNE EXIT_06A02B.
 #EXIT_06A02B:
 |06A02B| RTS
 
@@ -6397,6 +6786,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |069F33| dw Hinox_Walk.
 Hinox_Walk:
 |06A030| LDA.w $0DF0,X
 |06A033| BNE .delay
@@ -6441,7 +6831,7 @@ Hinox_Walk:
 |06A06B| RTS
 
 ;===================================================================================================
-; TODO is all of this used?
+; OAM groups selected by SpriteDraw_Hinox through .oam_group_pointers
 ;===================================================================================================
 pool SpriteDraw_Hinox
 
@@ -6553,6 +6943,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; OAM groups selected by SpriteDraw_Hinox through .oam_group_pointers
+; The source line is |069F0C| JSR SpriteDraw_Hinox.
 SpriteDraw_Hinox:
 |06A200| LDA.w $0DC0,X
 |06A203| PHA
@@ -6577,11 +6969,16 @@ SpriteDraw_Hinox:
 
 ;===================================================================================================
 
+; The source line is |06A2CE| ADC.w PositiveAndNegativeOne,Y.
+; The source line is |06AE83| ADC.w PositiveAndNegativeOne,Y.
+; The source line is |06CF4E| ADC.w PositiveAndNegativeOne,Y.
 PositiveAndNegativeOne:
 |06A21A| db  1, -1
 
 ;===================================================================================================
 
+; The source line is |06A2E5| LDA.w BariSpeed.x,Y.
+; The source line is |06A2EB| LDA.w BariSpeed.y,Y.
 BariSpeed:
 
 .x
@@ -6598,6 +6995,8 @@ BariSpeed:
 
 ;===================================================================================================
 
+; The source line is |06A37F| ADC.w BariSplit.offset_x,X.
+; The source line is |06A38C| LDA.w BariSplit.speed_x,X.
 BariSplit:
 .offset_x
 |06A23C| db   0,   8
@@ -6607,17 +7006,23 @@ BariSplit:
 
 ;===================================================================================================
 
+; The source line is |06A2A5| LDA.w BariWiggle,Y.
 BariWiggle:
 |06A240| db   8,  -8
 
 ;===================================================================================================
 
+; The source line is |06A311| ADC.w BariAnimStep,Y.
+; The source line is |06A32C| ADC.w BariAnimStep,Y.
 BariAnimStep:
 |06A242| db $00, $03
 
 ;===================================================================================================
 
+; Shared entry for Bari $23 and $24. $0DB0 zero jumps to Bari_Main; $0DB0 with bit 7 clear jumps to RedBiri; otherwise execution continues at Bari_UnderRock.
+; The pointer table entry is |0692D0| dw Sprite_23_RedBari.
 Sprite_23_RedBari:
+; The pointer table entries are |0692D0| dw Sprite_23_RedBari and |0692D2| dw Sprite_24_BlueBari.
 Sprite_24_BlueBari:
 |06A244| LDA.w $0DB0,X
 |06A247| BEQ Bari_Main
@@ -6659,6 +7064,7 @@ Bari_UnderRock:
 
 ;===================================================================================================
 
+; The source line is |06A249| BPL RedBiri.
 RedBiri:
 |06A276| JSR SpriteDraw_SingleSmall
 
@@ -6666,6 +7072,7 @@ RedBiri:
 
 ;===================================================================================================
 
+; The source line is |06A247| BEQ Bari_Main.
 Bari_Main:
 |06A27B| LDA.w $0DC0,X
 |06A27E| CMP.b #$02
@@ -6680,6 +7087,8 @@ Bari_Main:
 
 ;===================================================================================================
 
+; The source line is |06A279| BRA BariAndBiri_Main.
+; The source line is |06A285| BRA BariAndBiri_Main.
 BariAndBiri_Main:
 |06A28A| JSR CheckIfActive_bank06
 |06A28D| JSR HandleSpriteRecoil_bank06
@@ -6715,6 +7124,7 @@ BariAndBiri_Main:
 
 ;===================================================================================================
 
+; The source line is |06A29A| BNE Bari_NotSplitting.
 Bari_NotSplitting:
 |06A2BA| JSR CheckDamageToAndFromLink_bank06
 
@@ -6758,6 +7168,7 @@ Bari_NotSplitting:
 
 ;===================================================================================================
 
+; The source line is |06A293| BNE Biri_Recoiling.
 Biri_Recoiling:
 |06A2FB| LDA.w $0E70,X
 |06A2FE| BNE .no_tile_collision
@@ -6769,6 +7180,7 @@ Biri_Recoiling:
 
 ;===================================================================================================
 
+; The source line is |06A2F9| BNE Bari_Animate.
 Bari_Animate:
 |06A306| LDY.w $0DB0,X
 
@@ -6821,6 +7233,10 @@ Bari_Animate:
 
 ;===================================================================================================
 
+; The source line is |068B25| JMP.w Bari_SetElectrifyDelay.
+; The source line is |06A26B| JMP.w Bari_SetElectrifyDelay.
+; The source line is |06A324| BRA Bari_SetElectrifyDelay.
+; The source line is |06A33E| BNE Bari_SetElectrifyDelay.
 Bari_SetElectrifyDelay:
 |06A349| JSL GetRandomNumber
 |06A34D| AND.b #$3F ; Between 128 and 192 frames
@@ -6829,11 +7245,13 @@ Bari_SetElectrifyDelay:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A336| BNE EXIT_06A354.
 #EXIT_06A354:
 |06A354| RTS
 
 ;===================================================================================================
 
+; The source line is |06A2B3| JSR RedBari_Split.
 RedBari_Split:
 |06A355| LDA.b #$01
 |06A357| STA.w $0FB5
@@ -6906,6 +7324,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A287| JSR SpriteDraw_Bari.
 SpriteDraw_Bari:
 |06A3E3| LDA.b #$00
 |06A3E5| XBA
@@ -6945,6 +7364,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692B0| dw Sprite_13_MiniHelmasaur.
 Sprite_13_MiniHelmasaur:
 |06A410| LDA.w $0DE0,X
 |06A413| ASL A
@@ -7019,6 +7439,7 @@ Sprite_13_MiniHelmasaur:
 ;===================================================================================================
 ; Pretty much all of their movement code is shared with mini helmas
 ;===================================================================================================
+; The pointer table entry is |0692D6| dw Sprite_26_HardhatBeetle.
 Sprite_26_HardhatBeetle:
 |06A467| LDA.w $0E80,X
 |06A46A| LSR A
@@ -7030,6 +7451,7 @@ Sprite_26_HardhatBeetle:
 
 ;===================================================================================================
 
+; The source line is |06A465| BRA MiniHelmaAndBeetleMain.
 MiniHelmaAndBeetleMain:
 |06A474| JSR CheckIfActive_bank06
 
@@ -7123,6 +7545,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A471| JSR SpriteDraw_HardhatBeetle.
 SpriteDraw_HardhatBeetle:
 |06A4F9| LDA.w $0DC0,X
 |06A4FC| ASL A ; x16
@@ -7143,7 +7566,10 @@ SpriteDraw_HardhatBeetle:
 
 ;===================================================================================================
 
+; Shared entry for antifairies $15 and $77. Draws, returns unless active, checks damage to Link, and skips the drain when $0DF0 is nonzero.
+; The pointer table entry is |0692B4| dw Sprite_15_Antifairy.
 Sprite_15_Antifairy:
+; The pointer table entries are |0692B4| dw Sprite_15_Antifairy and |069378| dw Sprite_77_Antifairy.
 Sprite_77_Antifairy:
 |06A513| JSL SpriteDraw_Antifairy
 |06A517| JSR CheckIfActive_bank06
@@ -7180,6 +7606,7 @@ Sprite_77_Antifairy:
 
 ;===================================================================================================
 
+; No label references these words.
 UNREACHABLE_06A547:
 |06A547| dw $FFE8, $FFF8, $0008, $0018
 |06A54F| dw $FFE8, $FFF8, $0008, $0018
@@ -7209,6 +7636,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692A0| dw Sprite_0B_Cucco.
 Sprite_0B_Cucco:
 |06A5C9| LDA.w $0D50,X
 |06A5CC| BEQ .x_speed_0
@@ -7298,6 +7726,7 @@ Cucco_Swarming:
 
 ;===================================================================================================
 
+; The source line is |06A625| BEQ Cucco_Main.
 Cucco_Main:
 |06A647| LDA.b #$FF
 |06A649| STA.w $0E50,X
@@ -7345,6 +7774,7 @@ Cucco_Main:
 
 ;===================================================================================================
 
+; The source line is |06A676| BEQ Cucco_Calm.
 Cucco_Calm:
 |06A686| LDA.w $0DF0,X
 |06A689| BNE .delay
@@ -7377,6 +7807,8 @@ Cucco_Calm:
 
 ;===================================================================================================
 
+; The source line is |06A702| BRA Cucco_CheckIfLifted.
+; The source line is |06A704| JSR Cucco_CheckIfLifted.
 Cucco_CheckIfLifted:
 |06A6B4| JSR Sprite_CheckIfLifted
 
@@ -7384,6 +7816,7 @@ Cucco_CheckIfLifted:
 
 ;===================================================================================================
 
+; The source line is |06A67A| BEQ Cucco_Bouncing.
 Cucco_Bouncing:
 |06A6B8| TXA
 |06A6B9| EOR.b $1A
@@ -7422,11 +7855,16 @@ Cucco_Bouncing:
 
 ;===================================================================================================
 
+; The source line is |06A644| JMP.w Cucco_AnimateFast.
+; The source line is |06A6D2| BPL Cucco_AnimateFast.
+; The source line is |06A72C| JSR Cucco_AnimateFast.
+; The source line is |06A7BD| JMP.w Cucco_AnimateFast.
 Cucco_AnimateFast:
 |06A6EA| INC.w $0E80,X
 
 ;===================================================================================================
 
+; The source line is |06A610| JSR Cucco_AnimateSlow.
 Cucco_AnimateSlow:
 |06A6ED| INC.w $0E80,X
 |06A6F0| INC.w $0E80,X
@@ -7443,6 +7881,7 @@ Cucco_AnimateSlow:
 
 ;===================================================================================================
 
+; The source line is |06A680| JMP.w Cucco_Flee.
 Cucco_Flee:
 |06A704| JSR Cucco_CheckIfLifted
 |06A707| JSR Cucco_DoMovement_XY
@@ -7456,6 +7895,7 @@ Cucco_Flee:
 
 ;===================================================================================================
 
+; The source line is |06A7BA| JMP.w Cucco_UpdateFleeSpeed.
 #Cucco_UpdateFleeSpeed:
 |06A714| LDA.b #$10
 |06A716| JSR ProjectSpriteSpeedTowardsLink
@@ -7477,6 +7917,7 @@ Cucco_Flee:
 
 ;===================================================================================================
 
+; The source line is |06A613| JSR Cucco_DrawPANIC.
 Cucco_DrawPANIC:
 |06A72F| JSR GetScreenCoordinates
 |06A732| JSL DrawSpriteDistress
@@ -7485,6 +7926,10 @@ Cucco_DrawPANIC:
 
 ;===================================================================================================
 
+; The source line is |058528| JSL DrawSpriteDistress.
+; The source line is |06A732| JSL DrawSpriteDistress.
+; The source line is |06FC3C| JSL DrawSpriteDistress.custom.
+; The source line is |1EEC71| JSL DrawSpriteDistress.
 DrawSpriteDistress:
 |06A737| LDA.b $1A
 |06A739| STA.b $06
@@ -7576,6 +8021,7 @@ DrawSpriteDistress:
 
 ;===================================================================================================
 
+; The source line is |06A683| JMP.w Cucco_Carried.
 Cucco_Carried:
 |06A796| JSR Cucco_DoMovement_XYZ
 |06A799| BEQ .dont_stop
@@ -7606,11 +8052,14 @@ Cucco_Carried:
 
 ;===================================================================================================
 
+; The source line is |06A796| JSR Cucco_DoMovement_XYZ.
 Cucco_DoMovement_XYZ:
 |06A7C0| JSR MoveSpriteZ_bank06
 
 ;===================================================================================================
 
+; The source line is |06A6BE| JSR Cucco_DoMovement_XY.
+; The source line is |06A707| JSR Cucco_DoMovement_XY.
 Cucco_DoMovement_XY:
 |06A7C3| JSR MoveSpriteXY_bank06
 |06A7C6| JSL CheckSpriteTileCollision_long
@@ -7619,6 +8068,8 @@ Cucco_DoMovement_XY:
 
 ;===================================================================================================
 
+; The source line is |06A756| ADC.l CuccoDistress.offset_x,X.
+; The source line is |06A764| ADC.l CuccoDistress.offset_y,X.
 CuccoDistress:
 .offset_x
 |06A7CB| db  -3,  -1,   2,   0
@@ -7630,6 +8081,7 @@ CuccoDistress:
 
 ;===================================================================================================
 
+; The source line is |06A653| JSR SummonAvengerChicken.
 SummonAvengerChicken:
 |06A7DB| TXA
 |06A7DC| EOR.b $1A
@@ -7723,17 +8175,23 @@ SummonAvengerChicken:
 ;===================================================================================================
 ; BAWK!
 ;===================================================================================================
+; The source line is |06A61C| JSR BawkBawk.
+; The source line is |06A668| JSR BawkBawk.
+; The source line is |06A7A7| JSR BawkBawk.
 BawkBawk:
 |06A854| LDA.b #$30 ; SFX2.30
 |06A856| JSL QueueSpriteSFX2WithPan
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A7E2| BNE EXIT_06A85A.
+; The source line is |06A7EC| BMI EXIT_06A85A.
 #EXIT_06A85A:
 |06A85A| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |069466| dw Sprite_EE_CastleMantle_bounce.
 Sprite_EE_CastleMantle_bounce:
 |06A85B| JSL Sprite_EE_CastleMantle
 
@@ -7768,7 +8226,10 @@ endpool
 
 ;===================================================================================================
 
+; Shared entry for hoarders $17 and $3E. $0D80 zero falls through to Hoarder_Covered; otherwise jumps to Hoarder_Frantic.
+; The pointer table entry is |0692B8| dw Sprite_17_Hoarder.
 Sprite_17_Hoarder:
+; The pointer table entries are |0692B8| dw Sprite_17_Hoarder and |069306| dw Sprite_3E_Hoarder.
 Sprite_3E_Hoarder:
 |06A874| LDA.w $0D80,X
 |06A877| BEQ Hoarder_Covered
@@ -7777,6 +8238,7 @@ Sprite_3E_Hoarder:
 
 ;===================================================================================================
 
+; The source line is |06A877| BEQ Hoarder_Covered.
 Hoarder_Covered:
 |06A87C| JSR SpriteDraw_Hoarder
 |06A87F| JSR CheckIfActive_bank06
@@ -7892,6 +8354,9 @@ Hoarder_Covered:
 
 ;===================================================================================================
 
+; The source line is |06A879| JMP.w Hoarder_Frantic.
+; The source line is |06A965| LDA.w Hoarder_Frantic.speed_x,Y.
+; The source line is |06A96B| LDA.w Hoarder_Frantic.speed_y,Y.
 Hoarder_Frantic:
 |06A925| JSR SpriteDraw_SingleLarge
 |06A928| JSR CheckIfActive_bank06
@@ -8063,6 +8528,8 @@ Hoarder_Frantic:
 
 ;===================================================================================================
 
+; The source line is |06A8DD| JSL Sprite_CheckIfLifted_permissive_long.
+; The source line is |1D8336| JSL Sprite_CheckIfLifted_permissive_long.
 Sprite_CheckIfLifted_permissive_long:
 |06AA14| PHB
 |06AA15| PHK
@@ -8104,6 +8571,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A87C| JSR SpriteDraw_Hoarder.
 SpriteDraw_Hoarder:
 |06AA50| JSR GetScreenCoordinates
 
@@ -8236,6 +8704,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |069462| dw Sprite_EC_ThrownItem.
 Sprite_EC_ThrownItem:
 |06AAE8| LDA.w $0FC6
 |06AAEB| CMP.b #$03
@@ -8350,6 +8819,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06AB19| JSR SpriteDraw_GiganticThrownItem.
 SpriteDraw_GiganticThrownItem:
 |06AB7E| LDY.w $0DB0,X
 
@@ -8535,6 +9005,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F8AF| JSR ThrowableScenery_ScatterIntoDebris.
 ThrowableScenery_ScatterIntoDebris:
 |06AC49| LDA.w $0DB0,X
 |06AC4C| BMI ThrowableScenery_ScatterIntoSmallerDebris
@@ -8604,6 +9075,8 @@ ThrowableScenery_ScatterIntoDebris:
 
 ;===================================================================================================
 
+; The source line is |06AC4C| BMI ThrowableScenery_ScatterIntoSmallerDebris.
+; The source line is |06AC50| BCC ThrowableScenery_ScatterIntoSmallerDebris.
 ThrowableScenery_ScatterIntoSmallerDebris:
 |06ACA9| STZ.w $0DD0,X
 
@@ -8669,6 +9142,7 @@ ThrowableScenery_ScatterIntoSmallerDebris:
 
 ;===================================================================================================
 
+; The source line is |068128| JSR ApplyRumbleToSprites.
 ApplyRumbleToSprites:
 |06AD0B| LDY.b #$0F
 
@@ -8727,6 +9201,12 @@ ApplyRumbleToSprites:
 
 ;===================================================================================================
 
+; The source line is |069688| JSL TransmuteSpriteToBomb.
+; The source line is |069F6B| JSL TransmuteSpriteToBomb.
+; The source line is |06AD50| JSL TransmuteSpriteToBomb.
+; The source line is |09BECF| JSL TransmuteSpriteToBomb.
+; The source line is |1DE150| JSL TransmuteSpriteToBomb.
+; The source line is |1DFA56| JSL TransmuteSpriteToBomb.
 TransmuteSpriteToBomb:
 |06AD58| LDA.b #$4A ; SPRITE 4A
 |06AD5A| STA.w $0E20,Y
@@ -8750,6 +9230,7 @@ TransmuteSpriteToBomb:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692DA| dw Sprite_28_Storyteller.
 Sprite_28_Storyteller:
 |06AD77| JSR SpriteDraw_Storyteller
 |06AD7A| JSR CheckIfActive_bank06
@@ -8771,6 +9252,7 @@ Sprite_28_Storyteller:
 .delay
 |06AD91| LDA.w $0E80,X
 |06AD94| JSL JumpTableLocal
+; The jump table for |06AD94| JSL JumpTableLocal follows.
 |06AD98| dw Storyteller_Bird
 |06AD9A| dw HamburgerHelper
 |06AD9C| dw Octopus
@@ -8779,15 +9261,18 @@ Sprite_28_Storyteller:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AD98| dw Storyteller_Bird.
 Storyteller_Bird:
 |06ADA2| LDA.w $0D80,X
 |06ADA5| JSL JumpTableLocal
+; The jump table for |06ADA5| JSL JumpTableLocal follows.
 |06ADA9| dw Storyteller_Idle
 |06ADAB| dw HintBird_TellStory
 |06ADAD| dw Storyteller_RestoreHealth
 
 ;===================================================================================================
 
+; The pointer table entries are |06ADA9| dw Storyteller_Idle, |06ADF0| dw Storyteller_Idle, |06AE19| dw Storyteller_Idle, and |06AE90| dw Storyteller_Idle.
 Storyteller_Idle:
 |06ADAF| LDA.b #$FC ; MESSAGE 00FC
 |06ADB1| LDY.b #$00
@@ -8801,6 +9286,7 @@ Storyteller_Idle:
 
 ;===================================================================================================
 
+; The pointer table entries are |06ADAD| dw Storyteller_RestoreHealth, |06ADF4| dw Storyteller_RestoreHealth, |06AE1D| dw Storyteller_RestoreHealth, and |06AE94| dw Storyteller_RestoreHealth.
 Storyteller_RestoreHealth:
 |06ADBD| LDA.b #$A0
 |06ADBF| STA.l $7EF372
@@ -8811,6 +9297,7 @@ Storyteller_RestoreHealth:
 
 ;===================================================================================================
 
+; The pointer table entry is |06ADAB| dw HintBird_TellStory.
 HintBird_TellStory:
 |06ADC7| LDA.w $1CE8
 |06ADCA| BNE .rejected
@@ -8823,6 +9310,9 @@ HintBird_TellStory:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06AE04| BRA Storyteller_TellStory.
+; The source line is |06AE2D| JMP.w Storyteller_TellStory.
+; The source line is |06AEA4| JMP.w Storyteller_TellStory.
 #Storyteller_TellStory:
 |06ADD5| JSL ShowMessageUnconditional
 
@@ -8843,15 +9333,18 @@ HintBird_TellStory:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AD9A| dw HamburgerHelper.
 HamburgerHelper:
 |06ADE9| LDA.w $0D80,X
 |06ADEC| JSL JumpTableLocal
+; The jump table for |06ADEC| JSL JumpTableLocal follows.
 |06ADF0| dw Storyteller_Idle
 |06ADF2| dw HamburgerHelper_TellStory
 |06ADF4| dw Storyteller_RestoreHealth
 
 ;===================================================================================================
 
+; The pointer table entry is |06ADF2| dw HamburgerHelper_TellStory.
 HamburgerHelper_TellStory:
 |06ADF6| LDA.w $1CE8
 |06ADF9| BNE .rejected
@@ -8874,15 +9367,18 @@ HamburgerHelper_TellStory:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AD9C| dw Octopus.
 Octopus:
 |06AE12| LDA.w $0D80,X
 |06AE15| JSL JumpTableLocal
+; The jump table for |06AE15| JSL JumpTableLocal follows.
 |06AE19| dw Storyteller_Idle
 |06AE1B| dw Octopus_TellStory
 |06AE1D| dw Storyteller_RestoreHealth
 
 ;===================================================================================================
 
+; The pointer table entry is |06AE1B| dw Octopus_TellStory.
 Octopus_TellStory:
 |06AE1F| LDA.w $1CE8
 |06AE22| BNE .rejected
@@ -8907,6 +9403,7 @@ Octopus_TellStory:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AD9E| dw Broccoli.
 Broccoli:
 |06AE3C| LDA.w $0DF0,X
 |06AE3F| BNE .continue
@@ -8935,6 +9432,7 @@ Broccoli:
 
 ;===================================================================================================
 
+; The pointer table entry is |06ADA0| dw Watto.
 Watto:
 |06AE63| LDA.b $1A
 |06AE65| LSR A
@@ -8962,12 +9460,14 @@ Watto:
 
 |06AE89| LDA.w $0D80,X
 |06AE8C| JSL JumpTableLocal
+; The jump table for |06AE8C| JSL JumpTableLocal follows.
 |06AE90| dw Storyteller_Idle
 |06AE92| dw Watto_TellStory
 |06AE94| dw Storyteller_RestoreHealth
 
 ;===================================================================================================
 
+; The pointer table entry is |06AE92| dw Watto_TellStory.
 Watto_TellStory:
 |06AE96| LDA.w $1CE8
 |06AE99| BNE .rejected
@@ -8990,6 +9490,10 @@ Watto_TellStory:
 
 ;===================================================================================================
 
+; The source line is |06ADCC| JSR Storyteller_HandlePayment.
+; The source line is |06ADFB| JSR Storyteller_HandlePayment.
+; The source line is |06AE24| JSR Storyteller_HandlePayment.
+; The source line is |06AE9B| JSR Storyteller_HandlePayment.
 Storyteller_HandlePayment:
 |06AEB3| REP #$20
 
@@ -9045,6 +9549,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06AD77| JSR SpriteDraw_Storyteller.
 SpriteDraw_Storyteller:
 |06AF22| LDA.w $0E80,X
 |06AF25| ASL A
@@ -9072,22 +9577,27 @@ SpriteDraw_Storyteller:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692E6| dw Sprite_2E_FluteKid.
 Sprite_2E_FluteKid:
 |06AF43| LDA.w $0EB0,X
 |06AF46| JSL JumpTableLocal
+; The jump table for |06AF46| JSL JumpTableLocal follows.
 |06AF4A| dw FluteKid
 |06AF4C| dw Quaver
 
 ;===================================================================================================
 
+; The pointer table entry is |06AF4A| dw FluteKid.
 FluteKid:
 |06AF4E| LDA.w $0E80,X
 |06AF51| JSL JumpTableLocal
+; The jump table for |06AF51| JSL JumpTableLocal follows.
 |06AF55| dw FluteKid_Human
 |06AF57| dw Stumpy
 
 ;===================================================================================================
 
+; The pointer table entry is |06AF55| dw FluteKid_Human.
 FluteKid_Human:
 |06AF59| LDA.w $0D80,X
 |06AF5C| CMP.b #$03
@@ -9124,6 +9634,7 @@ FluteKid_Human:
 
 |06AF8C| LDA.w $0D80,X
 |06AF8F| JSL JumpTableLocal
+; The jump table for |06AF8F| JSL JumpTableLocal follows.
 |06AF93| dw FluteKid_Chillin
 |06AF95| dw FluteKid_AboutToDisappear
 |06AF97| dw FluteKid_PhaseOut
@@ -9131,6 +9642,7 @@ FluteKid_Human:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AF93| dw FluteKid_Chillin.
 FluteKid_Chillin:
 |06AF9B| LDA.l $7EF34C
 |06AF9F| CMP.b #$02
@@ -9165,6 +9677,7 @@ FluteKid_Chillin:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AF95| dw FluteKid_AboutToDisappear.
 FluteKid_AboutToDisappear:
 |06AFC9| LDA.b #$01
 |06AFCB| STA.w $02E4
@@ -9199,6 +9712,7 @@ FluteKid_AboutToDisappear:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AF97| dw FluteKid_PhaseOut.
 FluteKid_PhaseOut:
 |06AFFA| LDA.b $1A
 |06AFFC| AND.b #$0F
@@ -9218,6 +9732,7 @@ FluteKid_PhaseOut:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AF99| dw FluteKid_HeDisappeared.
 FluteKid_HeDisappeared:
 |06B010| PHX
 
@@ -9233,6 +9748,8 @@ FluteKid_HeDisappeared:
 
 ;===================================================================================================
 
+; The source line is |06B10B| LDA.w Stumpify.anim_step,Y.
+; The source line is |06B113| LDA.w Stumpify.timer,Y.
 Stumpify:
 
 .anim_step
@@ -9253,12 +9770,14 @@ Stumpify:
 
 ;===================================================================================================
 
+; The pointer table entry is |06AF57| dw Stumpy.
 Stumpy:
 |06B048| JSL SpriteDraw_Stumpy
 |06B04C| JSR CheckIfActive_bank06
 
 |06B04F| LDA.w $0D80,X
 |06B052| JSL JumpTableLocal
+; The jump table for |06B052| JSL JumpTableLocal follows.
 |06B056| dw Stumpy_Initialize
 |06B058| dw Stumpy_WaitForConvo
 |06B05A| dw Stumpy_GiveShovel
@@ -9268,10 +9787,12 @@ Stumpy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B056| dw Stumpy_Initialize.
 Stumpy_Initialize:
 |06B062| LDA.l $7EF34C
 |06B066| AND.b #$03
 |06B068| JSL JumpTableLocal
+; The jump table for |06B068| JSL JumpTableLocal follows.
 |06B06C| dw Stumpy_Supplicate
 |06B06E| dw Stumpy_GetMeMyDamnFlute
 |06B070| dw Stumpy_ThanksButYouKeepIt
@@ -9279,6 +9800,7 @@ Stumpy_Initialize:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B06C| dw Stumpy_Supplicate.
 Stumpy_Supplicate:
 |06B074| LDA.b #$E3 ; MESSAGE 00E3
 |06B076| LDY.b #$00
@@ -9292,6 +9814,7 @@ Stumpy_Supplicate:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B06E| dw Stumpy_GetMeMyDamnFlute.
 Stumpy_GetMeMyDamnFlute:
 |06B082| LDA.b #$E6 ; MESSAGE 00E6
 |06B084| LDY.b #$00
@@ -9301,6 +9824,7 @@ Stumpy_GetMeMyDamnFlute:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B070| dw Stumpy_ThanksButYouKeepIt.
 Stumpy_ThanksButYouKeepIt:
 |06B08B| LDA.b #$01
 |06B08D| STA.w $0DC0,X
@@ -9318,6 +9842,7 @@ Stumpy_ThanksButYouKeepIt:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B072| dw Stumpy_SorryButAmTree.
 Stumpy_SorryButAmTree:
 |06B0A0| LDA.b #$03
 |06B0A2| STA.w $0DC0,X
@@ -9326,6 +9851,7 @@ Stumpy_SorryButAmTree:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B058| dw Stumpy_WaitForConvo.
 Stumpy_WaitForConvo:
 |06B0A6| LDA.w $1CE8
 |06B0A9| BNE .rejected
@@ -9349,6 +9875,7 @@ Stumpy_WaitForConvo:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B05A| dw Stumpy_GiveShovel.
 Stumpy_GiveShovel:
 |06B0C3| STZ.w $02E9
 
@@ -9366,6 +9893,7 @@ Stumpy_GiveShovel:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B05C| dw Stumpy_WaitForMusic.
 Stumpy_WaitForMusic:
 |06B0D2| LDA.w $0202
 |06B0D5| CMP.b #$0D
@@ -9391,6 +9919,7 @@ Stumpy_WaitForMusic:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B05E| dw Stumpy_BecomeTree.
 Stumpy_BecomeTree:
 |06B0F1| LDA.w $0DF0,X
 |06B0F4| BNE .exit
@@ -9432,6 +9961,7 @@ Stumpy_BecomeTree:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B060| dw Stumpy_AmTree.
 Stumpy_AmTree:
 |06B126| LDA.b #$03
 |06B128| STA.w $0DC0,X
@@ -9444,6 +9974,7 @@ Stumpy_AmTree:
 
 ;===================================================================================================
 
+; The source line is |06AFA3| JSR FluteKid_CheckIfInRange.
 FluteKid_CheckIfInRange:
 |06B136| LDA.w $0D10,X
 |06B139| STA.b $00
@@ -9505,6 +10036,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06AF4C| dw Quaver.
 Quaver:
 |06B17B| JSR SpriteDraw_SingleSmall
 |06B17E| JSR CheckIfActive_bank06
@@ -9543,6 +10075,7 @@ Quaver:
 
 ;===================================================================================================
 
+; The source line is |06AFC5| JSR SpawnQuaver.
 SpawnQuaver:
 |06B1AD| LDA.b #$2E ; SPRITE 2E
 |06B1AF| JSL SpawnSpriteDynamically
@@ -9581,19 +10114,24 @@ SpawnQuaver:
 
 ;===================================================================================================
 
+; The source line is |06B3AA| LDA.w Smithy_anim_step,Y.
 Smithy_anim_step:
 |06B1E6| db $00, $01, $02, $03
 |06B1EA| db $03, $02, $01, $00
 
+; Indexed by $0D90. The loaded byte is stored in $0DA0.
+; The source line is |06B3B0| LDA.w SmithyAnimTimer,Y.
 SmithyAnimTimer:
 |06B1EE| db  24,   4,   1,  16
 |06B1F2| db  16,   5,  10,  16
 
 ;===================================================================================================
 
+; The pointer table entry is |0692BE| dw Sprite_1A_Smithy.
 Sprite_1A_Smithy:
 |06B1F6| LDA.w $0E80,X
 |06B1F9| JSL JumpTableLocal
+; The jump table for |06B1F9| JSL JumpTableLocal follows.
 |06B1FD| dw Smithy
 |06B1FF| dw AnvilSpawk
 |06B201| dw Froggy
@@ -9601,12 +10139,14 @@ Sprite_1A_Smithy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B203| dw Smithy_Homecoming.
 Smithy_Homecoming:
 |06B205| JSR SpriteDraw_SmithyHomecoming
 |06B208| JSR CheckIfActive_bank06
 
 |06B20B| LDA.w $0D80,X
 |06B20E| JSL JumpTableLocal
+; The jump table for |06B20E| JSL JumpTableLocal follows.
 |06B212| dw Smithy_Walk
 |06B214| dw Smithy_TYVM
 
@@ -9630,6 +10170,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06B212| dw Smithy_Walk.
 Smithy_Walk:
 |06B223| JSR MoveSpriteXY_bank06
 
@@ -9679,6 +10220,7 @@ Smithy_Walk:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B214| dw Smithy_TYVM.
 Smithy_TYVM:
 |06B25D| JSL BehaveAsBarrier
 
@@ -9699,6 +10241,7 @@ Smithy_TYVM:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B201| dw Froggy.
 Froggy:
 |06B27C| JSR SpriteDraw_Froggy
 |06B27F| JSR CheckIfActive_bank06
@@ -9796,6 +10339,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B205| JSR SpriteDraw_SmithyHomecoming.
 SpriteDraw_SmithyHomecoming:
 |06B310| LDA.b #$01
 |06B312| STA.b $06
@@ -9835,6 +10379,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B27C| JSR SpriteDraw_Froggy.
 SpriteDraw_Froggy:
 |06B341| LDA.b #$01
 |06B343| STA.b $06
@@ -9852,6 +10397,7 @@ SpriteDraw_Froggy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B1FD| dw Smithy.
 Smithy:
 |06B356| JSR SpriteDraw_Smithy
 
@@ -9937,6 +10483,7 @@ Smithy:
 .perform_ai
 |06B3CC| LDA.w $0D80,X
 |06B3CF| JSL JumpTableLocal
+; The jump table for |06B3CF| JSL JumpTableLocal follows.
 |06B3D3| dw Smithy_Smithing
 |06B3D5| dw Smithy_WannaTemper
 |06B3D7| dw Smithy_ForRealsies
@@ -9952,6 +10499,7 @@ Smithy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B3D3| dw Smithy_Smithing.
 Smithy_Smithing:
 |06B3EB| STZ.w $0DB0,X
 
@@ -10022,6 +10570,8 @@ Smithy_Smithing:
 
 ;===================================================================================================
 
+; The source line is |06B3F6| JSR Smithy_ListenForHammer.
+; The source line is |06B519| JSR Smithy_ListenForHammer.
 Smithy_ListenForHammer:
 |06B445| LDA.w $0E00,X
 |06B448| BNE .no_hammer
@@ -10051,6 +10601,7 @@ Smithy_ListenForHammer:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B3D5| dw Smithy_WannaTemper.
 Smithy_WannaTemper:
 |06B467| LDA.w $1CE8
 |06B46A| BNE .didnt_make_the_sale
@@ -10074,6 +10625,7 @@ Smithy_WannaTemper:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B3D7| dw Smithy_ForRealsies.
 Smithy_ForRealsies:
 |06B484| LDA.w $1CE8
 |06B487| BNE .didnt_make_the_sale
@@ -10114,6 +10666,10 @@ Smithy_ForRealsies:
 
 ;===================================================================================================
 
+; 10 rupees
+; Credit not accepted
+; take 10 rupees
+; The pointer table entry is |06B3D9| dw Smithy_ItAintFreeKid.
 Smithy_ItAintFreeKid:
 |06B4B5| LDA.w $1CE8
 |06B4B8| BEQ .made_the_sale
@@ -10183,6 +10739,7 @@ Smithy_ItAintFreeKid:
 
 ;===================================================================================================
 
+; The pointer table entries are |06B3DB| dw Smithy_TemperInProgress and |06B3DD| dw Smithy_TemperInProgress.
 Smithy_TemperInProgress:
 |06B516| STZ.w $0DB0,X
 
@@ -10230,6 +10787,7 @@ Smithy_TemperInProgress:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B3DF| dw Smithy_GiveTemperedSword.
 Smithy_GiveTemperedSword:
 |06B550| LDY.w $0E90,X
 
@@ -10253,11 +10811,13 @@ Smithy_GiveTemperedSword:
 
 ;===================================================================================================
 
+; The pointer table entries are |06B3E1| dw Smithy_Nothing, |06B3E3| dw Smithy_Nothing, and |06B3E5| dw Smithy_Nothing.
 Smithy_Nothing:
 |06B571| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |06B3E7| dw Smithy_SpawnFriend.
 Smithy_SpawnFriend:
 |06B572| LDA.b #$1A ; SPRITE 1A
 |06B574| JSL SpawnSpriteDynamically
@@ -10292,6 +10852,7 @@ Smithy_SpawnFriend:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B3E9| dw Smithy_Thanks.
 Smithy_Thanks:
 |06B5A5| LDA.b #$E1 ; MESSAGE 00E1
 |06B5A7| LDY.b #$00
@@ -10302,6 +10863,7 @@ Smithy_Thanks:
 ;===================================================================================================
 ; Used during sprite prep
 ;===================================================================================================
+; The source line is |068AC5| JSR Smithy_SpawnDwarfPal.
 Smithy_SpawnDwarfPal:
 |06B5AE| LDA.b #$1A ; SPRITE 1A
 |06B5B0| JSL SpawnSpriteDynamically
@@ -10380,6 +10942,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B356| JSR SpriteDraw_Smithy.
 SpriteDraw_Smithy:
 |06B67B| LDA.b #$02
 |06B67D| STA.b $06
@@ -10420,6 +10983,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06B1FF| dw AnvilSpawk.
 AnvilSpawk:
 |06B6AB| JSR SpriteDraw_AnvilSpawk
 |06B6AE| JSR CheckIfActive_bank06
@@ -10463,6 +11027,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B3C3| JSR SpawnAnvilSpawk.
 SpawnAnvilSpawk:
 |06B6D5| LDA.b #$1A ; SPRITE 1A
 
@@ -10519,6 +11084,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B6AB| JSR SpriteDraw_AnvilSpawk.
 SpriteDraw_AnvilSpawk:
 |06B734| LDA.b #$08
 |06B736| JSL AllocateOAMInRegionB
@@ -10556,6 +11122,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692C0| dw Sprite_1B_Arrow.
 Sprite_1B_Arrow:
 |06B75C| JSR SpriteDraw_Arrow
 |06B75F| JSR CheckIfActivePermissive_bank06
@@ -10602,6 +11169,7 @@ Sprite_1B_Arrow:
 
 ;===================================================================================================
 
+; The source line is |06B76C| BEQ SpriteArrow_InFlight.
 SpriteArrow_InFlight:
 |06B796| JSR CheckDamageToLink_same_layer
 
@@ -10634,6 +11202,7 @@ SpriteArrow_InFlight:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry. It clears SPR0STATE, places a weapon tink, and jumps to MoveSpriteXY_bank06.
 #UNREACHABLE_06B7C1:
 |06B7C1| STZ.w $0DD0,X
 
@@ -10658,6 +11227,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B767| BNE SpriteArrow_KnockedAway.
 SpriteArrow_KnockedAway:
 |06B7CF| LDA.w $0D80,X
 |06B7D2| BNE .prepped
@@ -10705,6 +11275,7 @@ SpriteArrow_KnockedAway:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_06B80E:
 |06B80E| RTS
 
@@ -10776,6 +11347,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06B75C| JSR SpriteDraw_Arrow.
 SpriteDraw_Arrow:
 |06B86F| JSR GetScreenCoordinates
 
@@ -10869,11 +11441,14 @@ SpriteDraw_Arrow:
 
 ;===================================================================================================
 
+; The source line is |069072| LDA.w CrystalSwitch_Palette,Y.
+; The source line is |06B8E7| LDA.w CrystalSwitch_Palette,Y.
 CrystalSwitch_Palette:
 |06B8D6| db $02, $04
 
 ;===================================================================================================
 
+; The pointer table entry is |0692C6| dw Sprite_1E_CrystalSwitch.
 Sprite_1E_CrystalSwitch:
 |06B8D8| LDA.w $0F50,X
 |06B8DB| AND.b #$F1
@@ -10955,12 +11530,14 @@ Sprite_1E_CrystalSwitch:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692C8| dw Sprite_1F_SickKid.
 Sprite_1F_SickKid:
 |06B954| JSL SpriteDraw_SickKid
 |06B958| JSR CheckIfActive_bank06
 
 |06B95B| LDA.w $0D80,X
 |06B95E| JSL JumpTableLocal
+; The jump table for |06B95E| JSL JumpTableLocal follows.
 |06B962| dw SickKid_ISleep
 |06B964| dw SickKid_RealShit
 |06B966| dw SickKid_NothingButNet
@@ -10968,6 +11545,7 @@ Sprite_1F_SickKid:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B962| dw SickKid_ISleep.
 SickKid_ISleep:
 |06B96A| JSL CheckIfLinkIsBusy
 |06B96E| BCS .zzzzzzzz
@@ -11011,6 +11589,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06B964| dw SickKid_RealShit.
 SickKid_RealShit:
 |06B9A8| LDA.w $0DF0,X
 |06B9AB| BNE .exit
@@ -11043,6 +11622,7 @@ SickKid_RealShit:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B966| dw SickKid_NothingButNet.
 SickKid_NothingButNet:
 |06B9CE| LDY.b #$21 ; ITEMGET 21
 |06B9D0| STZ.w $02E9
@@ -11061,6 +11641,7 @@ SickKid_NothingButNet:
 
 ;===================================================================================================
 
+; The pointer table entry is |06B968| dw SickKid_OutOfShaqMemes.
 SickKid_OutOfShaqMemes:
 |06B9E0| LDA.b #$01
 |06B9E2| STA.w $0DC0,X
@@ -11073,6 +11654,7 @@ SickKid_OutOfShaqMemes:
 
 ;===================================================================================================
 
+; The source line is |06BA57| LDA.w WaterSwitch_Timer,Y.
 WaterSwitch_Timer:
 |06B9EE| db  40,   6,   3,   3
 |06B9F2| db   3,   5,   1,   1
@@ -11080,6 +11662,7 @@ WaterSwitch_Timer:
 
 ;===================================================================================================
 
+; The source line is |06BA5D| LDA.w WaterSwitch_Position,Y.
 WaterSwitch_Position:
 |06B9F8| db $00, $01, $02, $03
 |06B9FC| db $04, $05, $05, $06
@@ -11087,6 +11670,7 @@ WaterSwitch_Position:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692CC| dw Sprite_21_WaterSwitch.
 Sprite_21_WaterSwitch:
 |06BA02| JSR WaterSwitch_Main
 |06BA05| JSR CheckIfActive_bank06
@@ -11096,6 +11680,7 @@ Sprite_21_WaterSwitch:
 |06BA0D| BEQ .exit
 
 |06BA0F| JSL JumpTableLocal
+; The jump table for |06BA0F| JSL JumpTableLocal follows.
 |06BA13| dw WaterSwitch_Untoggled
 |06BA15| dw WaterSwitch_ReleaseGate
 
@@ -11106,6 +11691,7 @@ Sprite_21_WaterSwitch:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BA13| dw WaterSwitch_Untoggled.
 WaterSwitch_Untoggled:
 |06BA18| LDA.w $0DB0,X
 |06BA1B| BEQ .reset_timer
@@ -11138,6 +11724,7 @@ WaterSwitch_Untoggled:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BA15| dw WaterSwitch_ReleaseGate.
 WaterSwitch_ReleaseGate:
 |06BA3B| LDA.w $0DF0,X
 |06BA3E| BNE .exit
@@ -11171,6 +11758,7 @@ WaterSwitch_ReleaseGate:
 
 ;===================================================================================================
 
+; The pointer table entries are |06BB1A| dw WaterSwitch_OAMData.step_0, |06BB1C| dw WaterSwitch_OAMData.step_1, |06BB1E| dw WaterSwitch_OAMData.step_2, |06BB20| dw WaterSwitch_OAMData.step_3, |06BB22| dw WaterSwitch_OAMData.step_4, |06BB24| dw WaterSwitch_OAMData.step_5, |06BB26| dw WaterSwitch_OAMData.step_6, and |06BB28| dw WaterSwitch_OAMData.step_7.
 WaterSwitch_OAMData:
 .step_0
 |06BA6A| db $04, $14, $DC, $20
@@ -11230,6 +11818,8 @@ WaterSwitch_OAMData:
 
 ;===================================================================================================
 
+; The source line is |06BC65| LDA.w WaterSwitch_Hitbox+0,Y.
+; The source line is |06BC6A| LDA.w WaterSwitch_Hitbox+1,Y.
 WaterSwitch_Hitbox:
 |06BB0A| db $08, $06
 |06BB0C| db $10, $10
@@ -11242,6 +11832,8 @@ WaterSwitch_Hitbox:
 
 ;===================================================================================================
 
+; The source line is |06BB58| LDX.w WaterSwitch_OAMDataPointer,Y.
+; The source line is |06BB68| MVN ^WaterSwitch_OAMDataPointer, $00.
 WaterSwitch_OAMDataPointer:
 |06BB1A| dw WaterSwitch_OAMData.step_0
 |06BB1C| dw WaterSwitch_OAMData.step_1
@@ -11254,6 +11846,7 @@ WaterSwitch_OAMDataPointer:
 
 ;===================================================================================================
 
+; The source line is |06BA02| JSR WaterSwitch_Main.
 WaterSwitch_Main:
 |06BB2A| JSR AllocateOAMDeferToPlayer
 |06BB2D| JSR GetScreenCoordinates
@@ -11555,6 +12148,7 @@ WaterSwitch_Main:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692FC| dw Sprite_39_Locksmith.
 Sprite_39_Locksmith:
 |06BCB4| JSR SpriteDraw_Locksmith
 |06BCB7| JSR CheckIfActive_bank06
@@ -11562,6 +12156,7 @@ Sprite_39_Locksmith:
 
 |06BCBE| LDA.w $0D80,X
 |06BCC1| JSL JumpTableLocal
+; The jump table for |06BCC1| JSL JumpTableLocal follows.
 |06BCC5| dw Locksmith_Chillin
 |06BCC7| dw Locksmith_FollowLink
 |06BCC9| dw Locksmith_OfferService
@@ -11571,6 +12166,7 @@ Sprite_39_Locksmith:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BCC5| dw Locksmith_Chillin.
 Locksmith_Chillin:
 |06BCD1| LDA.b #$05 ; MESSAGE 0105
 |06BCD3| LDY.b #$01
@@ -11609,6 +12205,7 @@ Locksmith_Chillin:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BCC7| dw Locksmith_FollowLink.
 Locksmith_FollowLink:
 |06BD09| LDA.b #$09 ; FOLLOWER 09
 |06BD0B| STA.l $7EF3CC
@@ -11633,6 +12230,7 @@ Locksmith_FollowLink:
 ;===================================================================================================
 ; Why does he even have different messages?
 ;===================================================================================================
+; The pointer table entry is |06BCC9| dw Locksmith_OfferService.
 Locksmith_OfferService:
 |06BD28| JSL CheckIfLinkIsBusy
 |06BD2C| BCS .exit
@@ -11663,6 +12261,7 @@ Locksmith_OfferService:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BCCB| dw Locksmith_RespondToAnswer.
 Locksmith_RespondToAnswer:
 |06BD4E| LDA.w $1CE8
 |06BD51| BNE .rejected
@@ -11711,6 +12310,7 @@ Locksmith_RespondToAnswer:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BCCD| dw Locksmith_JustPromiseOkay.
 Locksmith_JustPromiseOkay:
 |06BD92| LDA.b #$09 ; MESSAGE 0109
 |06BD94| LDY.b #$01
@@ -11720,6 +12320,7 @@ Locksmith_JustPromiseOkay:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BCCF| dw Locksmith_SilentDismay.
 Locksmith_SilentDismay:
 |06BD9B| LDA.b #$05 ; MESSAGE 0105
 |06BD9D| LDY.b #$01
@@ -11739,6 +12340,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06BCB4| JSR SpriteDraw_Locksmith.
 SpriteDraw_Locksmith:
 |06BDB4| LDA.b #$02
 |06BDB6| STA.b $06
@@ -11757,9 +12359,11 @@ SpriteDraw_Locksmith:
 ;===================================================================================================
 ; Use garnish next time, geez...
 ;===================================================================================================
+; The pointer table entry is |0692E0| dw Sprite_2B_Hobo.
 Sprite_2B_Hobo:
 |06BDC9| LDA.w $0E80,X
 |06BDCC| JSL JumpTableLocal
+; The jump table for |06BDCC| JSL JumpTableLocal follows.
 |06BDD0| dw Hobo
 |06BDD2| dw SnotBubble
 |06BDD4| dw Campfire
@@ -11767,6 +12371,7 @@ Sprite_2B_Hobo:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BDD0| dw Hobo.
 Hobo:
 |06BDD8| JSL SpriteDraw_Hobo
 |06BDDC| JSR CheckIfActive_bank06
@@ -11786,6 +12391,7 @@ Hobo:
 .no_contact
 |06BDF3| LDA.w $0D80,X
 |06BDF6| JSL JumpTableLocal
+; The jump table for |06BDF6| JSL JumpTableLocal follows.
 |06BDFA| dw Hobo_Sleep
 |06BDFC| dw Hobo_Awoken
 |06BDFE| dw Hobo_GiveBottle
@@ -11793,6 +12399,7 @@ Hobo:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BDFA| dw Hobo_Sleep.
 Hobo_Sleep:
 |06BE02| LDA.b #$07
 |06BE04| STA.w $0F60,X
@@ -11844,6 +12451,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; wake up when animation is done at $FF
+; The pointer table entry is |06BDFC| dw Hobo_Awoken.
 Hobo_Awoken:
 |06BE41| LDA.w $0DF0,X
 |06BE44| BNE .exit
@@ -11877,6 +12486,7 @@ Hobo_Awoken:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BDFE| dw Hobo_GiveBottle.
 Hobo_GiveBottle:
 |06BE67| INC.w $0D80,X
 
@@ -11905,6 +12515,7 @@ Hobo_GiveBottle:
 
 ;===================================================================================================
 
+; The pointer table entry is |06BE00| dw Hobo_BackToSleep.
 Hobo_BackToSleep:
 |06BE91| STZ.w $02E4
 
@@ -11924,6 +12535,7 @@ Hobo_BackToSleep:
 ;===================================================================================================
 ; Why is this even separate...?
 ;===================================================================================================
+; The source line is |068E07| JSR SpawnBonusHobo.
 SpawnBonusHobo:
 |06BEA5| LDA.b #$2B ; SPRITE 2B
 |06BEA7| JSL SpawnSpriteDynamically
@@ -11940,11 +12552,13 @@ SpawnBonusHobo:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_06BEBA:
 |06BEBA| db $01, $FF
 
 ;===================================================================================================
 
+; The pointer table entry is |06BDD2| dw SnotBubble.
 SnotBubble:
 |06BEBC| LDA.b #$04
 |06BEBE| JSL AllocateOAMInRegionC
@@ -11991,6 +12605,8 @@ SnotBubble:
 
 ;===================================================================================================
 
+; The source line is |06BE2A| JSR ExpelSnotBubble.
+; The source line is |06BEA1| JSR ExpelSnotBubble.
 ExpelSnotBubble:
 |06BEF5| LDA.b #$2B ; SPRITE 2B
 |06BEF7| JSL SpawnSpriteDynamically
@@ -12013,17 +12629,22 @@ ExpelSnotBubble:
 
 ;===================================================================================================
 
+; The source line is |06BF77| JSR ZeroOutOAMAllocation.
+; The source line is |06BFE4| JSR ZeroOutOAMAllocation.
+; The source line is |06C384| JSR ZeroOutOAMAllocation.
 ZeroOutOAMAllocation:
 |06BF17| LDA.b #$00
 |06BF19| STA.w $0E40,Y
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06BEFB| BMI EXIT_06BF1C.
 #EXIT_06BF1C:
 |06BF1C| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |06BDD4| dw Campfire.
 Campfire:
 |06BF1D| JSR SpriteDraw_SingleSmall
 |06BF20| JSR CheckIfActive_bank06
@@ -12068,6 +12689,7 @@ Campfire:
 
 ;===================================================================================================
 
+; The source line is |068E1F| JSR SpawnCampfire.
 SpawnCampfire:
 |06BF53| LDA.b #$2B ; SPRITE 2B
 |06BF55| JSL SpawnSpriteDynamically
@@ -12111,6 +12733,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06BDD6| dw AirPollution.
 AirPollution:
 |06BF89| LDA.b #$06
 |06BF8B| STA.w $0DC0,X
@@ -12146,6 +12769,7 @@ AirPollution:
 
 ;===================================================================================================
 
+; The source line is |06BF4A| JSR PolluteTheAirWithSmoke.
 PolluteTheAirWithSmoke:
 |06BFB7| LDA.b #$2B ; SPRITE 2B
 |06BFB9| JSL SpawnSpriteDynamically
@@ -12179,6 +12803,7 @@ PolluteTheAirWithSmoke:
 
 ;===================================================================================================
 
+; The pointer table entry is |069370| dw Sprite_73_UncleAndPriest_bounce.
 Sprite_73_UncleAndPriest_bounce:
 |06BFE8| JSL Sprite_73_UncleAndPriest
 
@@ -12186,6 +12811,7 @@ Sprite_73_UncleAndPriest_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068741| dw SpritePrep_UncleAndPriest_bounce.
 SpritePrep_UncleAndPriest_bounce:
 |06BFED| JSL SpritePrep_UncleAndPriest
 
@@ -12193,6 +12819,7 @@ SpritePrep_UncleAndPriest_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |06930C| dw SpriteModule_Active_bank05_bounce, |06930E| dw SpriteModule_Active_bank05_bounce, |069310| dw SpriteModule_Active_bank05_bounce, |069312| dw SpriteModule_Active_bank05_bounce, |069314| dw SpriteModule_Active_bank05_bounce, |069316| dw SpriteModule_Active_bank05_bounce, |069318| dw SpriteModule_Active_bank05_bounce, |06931A| dw SpriteModule_Active_bank05_bounce, |06931C| dw SpriteModule_Active_bank05_bounce, |06931E| dw SpriteModule_Active_bank05_bounce, |069320| dw SpriteModule_Active_bank05_bounce, |069322| dw SpriteModule_Active_bank05_bounce, |069324| dw SpriteModule_Active_bank05_bounce, |069326| dw SpriteModule_Active_bank05_bounce, |069328| dw SpriteModule_Active_bank05_bounce, |06932A| dw SpriteModule_Active_bank05_bounce, |06932C| dw SpriteModule_Active_bank05_bounce, |06932E| dw SpriteModule_Active_bank05_bounce, |069330| dw SpriteModule_Active_bank05_bounce, |069332| dw SpriteModule_Active_bank05_bounce, |069334| dw SpriteModule_Active_bank05_bounce, |069336| dw SpriteModule_Active_bank05_bounce, |069338| dw SpriteModule_Active_bank05_bounce, |06933A| dw SpriteModule_Active_bank05_bounce, |06933C| dw SpriteModule_Active_bank05_bounce, |06933E| dw SpriteModule_Active_bank05_bounce, |069340| dw SpriteModule_Active_bank05_bounce, |069342| dw SpriteModule_Active_bank05_bounce, |069344| dw SpriteModule_Active_bank05_bounce, |069346| dw SpriteModule_Active_bank05_bounce, |069348| dw SpriteModule_Active_bank05_bounce, |06934A| dw SpriteModule_Active_bank05_bounce, |06934C| dw SpriteModule_Active_bank05_bounce, |06934E| dw SpriteModule_Active_bank05_bounce, |069350| dw SpriteModule_Active_bank05_bounce, |069352| dw SpriteModule_Active_bank05_bounce, |069354| dw SpriteModule_Active_bank05_bounce, |069356| dw SpriteModule_Active_bank05_bounce, |069358| dw SpriteModule_Active_bank05_bounce, |06935A| dw SpriteModule_Active_bank05_bounce, |06935C| dw SpriteModule_Active_bank05_bounce, |06935E| dw SpriteModule_Active_bank05_bounce, |069360| dw SpriteModule_Active_bank05_bounce, |069362| dw SpriteModule_Active_bank05_bounce, |069364| dw SpriteModule_Active_bank05_bounce, |069366| dw SpriteModule_Active_bank05_bounce, |069368| dw SpriteModule_Active_bank05_bounce, and |06936A| dw SpriteModule_Active_bank05_bounce.
 SpriteModule_Active_bank05_bounce:
 |06BFF2| JSL SpriteModule_Active_bank05
 
@@ -12200,6 +12827,7 @@ SpriteModule_Active_bank05_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |06937C| dw SpriteModule_Active_bank1E_bounce, |06937E| dw SpriteModule_Active_bank1E_bounce, |069380| dw SpriteModule_Active_bank1E_bounce, |069382| dw SpriteModule_Active_bank1E_bounce, |069384| dw SpriteModule_Active_bank1E_bounce, |069386| dw SpriteModule_Active_bank1E_bounce, |069388| dw SpriteModule_Active_bank1E_bounce, |06938A| dw SpriteModule_Active_bank1E_bounce, |06938C| dw SpriteModule_Active_bank1E_bounce, |06938E| dw SpriteModule_Active_bank1E_bounce, |069390| dw SpriteModule_Active_bank1E_bounce, |069392| dw SpriteModule_Active_bank1E_bounce, |069394| dw SpriteModule_Active_bank1E_bounce, |069396| dw SpriteModule_Active_bank1E_bounce, |069398| dw SpriteModule_Active_bank1E_bounce, |06939A| dw SpriteModule_Active_bank1E_bounce, |06939C| dw SpriteModule_Active_bank1E_bounce, |06939E| dw SpriteModule_Active_bank1E_bounce, |0693A0| dw SpriteModule_Active_bank1E_bounce, |0693A2| dw SpriteModule_Active_bank1E_bounce, |0693A4| dw SpriteModule_Active_bank1E_bounce, |0693A6| dw SpriteModule_Active_bank1E_bounce, |0693A8| dw SpriteModule_Active_bank1E_bounce, |0693AA| dw SpriteModule_Active_bank1E_bounce, |0693AC| dw SpriteModule_Active_bank1E_bounce, |0693AE| dw SpriteModule_Active_bank1E_bounce, |0693B0| dw SpriteModule_Active_bank1E_bounce, |0693B2| dw SpriteModule_Active_bank1E_bounce, |0693B4| dw SpriteModule_Active_bank1E_bounce, |0693B6| dw SpriteModule_Active_bank1E_bounce, |0693B8| dw SpriteModule_Active_bank1E_bounce, |0693BA| dw SpriteModule_Active_bank1E_bounce, |0693BC| dw SpriteModule_Active_bank1E_bounce, |0693BE| dw SpriteModule_Active_bank1E_bounce, |0693C0| dw SpriteModule_Active_bank1E_bounce, |0693C2| dw SpriteModule_Active_bank1E_bounce, |0693C4| dw SpriteModule_Active_bank1E_bounce, |0693C6| dw SpriteModule_Active_bank1E_bounce, |0693C8| dw SpriteModule_Active_bank1E_bounce, |0693CA| dw SpriteModule_Active_bank1E_bounce, |0693CC| dw SpriteModule_Active_bank1E_bounce, |0693CE| dw SpriteModule_Active_bank1E_bounce, |0693D0| dw SpriteModule_Active_bank1E_bounce, |0693D2| dw SpriteModule_Active_bank1E_bounce, |0693D4| dw SpriteModule_Active_bank1E_bounce, |0693D6| dw SpriteModule_Active_bank1E_bounce, |0693D8| dw SpriteModule_Active_bank1E_bounce, |0693DA| dw SpriteModule_Active_bank1E_bounce, |0693DC| dw SpriteModule_Active_bank1E_bounce, |0693DE| dw SpriteModule_Active_bank1E_bounce, |0693E0| dw SpriteModule_Active_bank1E_bounce, |0693E2| dw SpriteModule_Active_bank1E_bounce, |0693E4| dw SpriteModule_Active_bank1E_bounce, |0693E6| dw SpriteModule_Active_bank1E_bounce, |0693E8| dw SpriteModule_Active_bank1E_bounce, |0693EA| dw SpriteModule_Active_bank1E_bounce, |0693EC| dw SpriteModule_Active_bank1E_bounce, |0693EE| dw SpriteModule_Active_bank1E_bounce, |0693F0| dw SpriteModule_Active_bank1E_bounce, |0693F2| dw SpriteModule_Active_bank1E_bounce, |0693F4| dw SpriteModule_Active_bank1E_bounce, |0693F6| dw SpriteModule_Active_bank1E_bounce, |0693F8| dw SpriteModule_Active_bank1E_bounce, |0693FA| dw SpriteModule_Active_bank1E_bounce, |0693FC| dw SpriteModule_Active_bank1E_bounce, |0693FE| dw SpriteModule_Active_bank1E_bounce, |069400| dw SpriteModule_Active_bank1E_bounce, and |069402| dw SpriteModule_Active_bank1E_bounce.
 SpriteModule_Active_bank1E_bounce:
 |06BFF7| JSL SpriteModule_Active_bank1E
 
@@ -12207,6 +12835,7 @@ SpriteModule_Active_bank1E_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |069404| dw SpriteModule_Active_bank1D_bounce, |069406| dw SpriteModule_Active_bank1D_bounce, |069408| dw SpriteModule_Active_bank1D_bounce, |06940A| dw SpriteModule_Active_bank1D_bounce, |06940C| dw SpriteModule_Active_bank1D_bounce, |06940E| dw SpriteModule_Active_bank1D_bounce, |069410| dw SpriteModule_Active_bank1D_bounce, |069412| dw SpriteModule_Active_bank1D_bounce, |069414| dw SpriteModule_Active_bank1D_bounce, |069416| dw SpriteModule_Active_bank1D_bounce, |069418| dw SpriteModule_Active_bank1D_bounce, |06941A| dw SpriteModule_Active_bank1D_bounce, |06941C| dw SpriteModule_Active_bank1D_bounce, |06941E| dw SpriteModule_Active_bank1D_bounce, |069420| dw SpriteModule_Active_bank1D_bounce, |069422| dw SpriteModule_Active_bank1D_bounce, |069424| dw SpriteModule_Active_bank1D_bounce, |069426| dw SpriteModule_Active_bank1D_bounce, |069428| dw SpriteModule_Active_bank1D_bounce, |06942A| dw SpriteModule_Active_bank1D_bounce, |06942C| dw SpriteModule_Active_bank1D_bounce, |06942E| dw SpriteModule_Active_bank1D_bounce, |069430| dw SpriteModule_Active_bank1D_bounce, |069432| dw SpriteModule_Active_bank1D_bounce, |069434| dw SpriteModule_Active_bank1D_bounce, |069436| dw SpriteModule_Active_bank1D_bounce, and |069438| dw SpriteModule_Active_bank1D_bounce.
 SpriteModule_Active_bank1D_bounce:
 |06BFFC| JSL SpriteModule_Active_bank1D
 
@@ -12214,6 +12843,7 @@ SpriteModule_Active_bank1D_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0687B5| dw SpritePrep_OldMan_bounce.
 SpritePrep_OldMan_bounce:
 |06C001| JSL SpritePrep_OldMan
 
@@ -12221,6 +12851,7 @@ SpritePrep_OldMan_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |069308| dw TutorialGuardOrBarrier_bounce and |06930A| dw TutorialGuardOrBarrier_bounce.
 TutorialGuardOrBarrier_bounce:
 |06C006| JSL TutorialGuardOrBarrier
 
@@ -12228,6 +12859,7 @@ TutorialGuardOrBarrier_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |069292| dw PullSwitch_bounce, |069294| dw PullSwitch_bounce, |069296| dw PullSwitch_bounce, and |069298| dw PullSwitch_bounce.
 PullSwitch_bounce:
 |06C00B| JSL PullSwitch
 
@@ -12235,6 +12867,7 @@ PullSwitch_bounce:
 
 ;===================================================================================================
 
+; The pointer table entries are |069464| dw Sprite_ED_SomariaPlatform_bounce, |069468| dw Sprite_ED_SomariaPlatform_bounce, |06946A| dw Sprite_ED_SomariaPlatform_bounce, and |06946C| dw Sprite_ED_SomariaPlatform_bounce.
 Sprite_ED_SomariaPlatform_bounce:
 |06C010| JSL Sprite_ED_SomariaPlatform
 
@@ -12242,6 +12875,7 @@ Sprite_ED_SomariaPlatform_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06946E| dw Sprite_F2_MedallionTablet_bounce.
 Sprite_F2_MedallionTablet_bounce:
 |06C015| JSL Sprite_F2_MedallionTablet
 
@@ -12249,6 +12883,7 @@ Sprite_F2_MedallionTablet_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692EE| dw Sprite_32_ArguingBrothers_bounce.
 Sprite_32_ArguingBrothers_bounce:
 |06C01A| JSL Sprite_32_ArguingBrothers
 
@@ -12256,6 +12891,7 @@ Sprite_32_ArguingBrothers_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692F0| dw Sprite_33_RupeePull_bounce.
 Sprite_33_RupeePull_bounce:
 |06C01F| JSL Sprite_33_RupeePull
 
@@ -12263,6 +12899,7 @@ Sprite_33_RupeePull_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692B2| dw Sprite_14_ThievesTownGrate_bounce.
 Sprite_14_ThievesTownGrate_bounce:
 |06C024| JSL Sprite_14_ThievesTownGrate
 
@@ -12270,6 +12907,7 @@ Sprite_14_ThievesTownGrate_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692F2| dw Sprite_34_YoungSnitch_bounce.
 Sprite_34_YoungSnitch_bounce:
 |06C029| JSL Sprite_34_YoungSnitch
 
@@ -12277,6 +12915,7 @@ Sprite_34_YoungSnitch_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686C3| dw SpritePrep_Snitch_bounce_2.
 SpritePrep_Snitch_bounce_2:
 |06C02E| JSL SpritePrep_Snitch
 
@@ -12284,6 +12923,7 @@ SpritePrep_Snitch_bounce_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692F4| dw Sprite_35_Innkeeper_bounce.
 Sprite_35_Innkeeper_bounce:
 |06C033| JSL Sprite_35_Innkeeper
 
@@ -12291,6 +12931,7 @@ Sprite_35_Innkeeper_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0686C5| dw SpritePrep_Snitch_bounce_3.
 SpritePrep_Snitch_bounce_3:
 |06C038| JSL SpritePrep_Snitch
 
@@ -12298,6 +12939,7 @@ SpritePrep_Snitch_bounce_3:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692F6| dw Sprite_36_Witch_bounce.
 Sprite_36_Witch_bounce:
 |06C03D| JSL Sprite_36_Witch
 
@@ -12305,6 +12947,7 @@ Sprite_36_Witch_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692F8| dw Sprite_37_Waterfall_bounce.
 Sprite_37_Waterfall_bounce:
 |06C042| JSL Sprite_37_Waterfall
 
@@ -12312,6 +12955,7 @@ Sprite_37_Waterfall_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692FA| dw Sprite_38_EyeStatue_bounce.
 Sprite_38_EyeStatue_bounce:
 |06C047| JSL Sprite_38_EyeStatue
 
@@ -12319,6 +12963,7 @@ Sprite_38_EyeStatue_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692FE| dw Sprite_3A_MagicBat_bounce.
 Sprite_3A_MagicBat_bounce:
 |06C04C| JSL Sprite_3A_MagicBat
 
@@ -12326,6 +12971,7 @@ Sprite_3A_MagicBat_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069300| dw Sprite_3B_BonkItem_bounce.
 Sprite_3B_BonkItem_bounce:
 |06C051| JSL Sprite_3B_BonkItem
 
@@ -12333,6 +12979,7 @@ Sprite_3B_BonkItem_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069302| dw Sprite_3C_KidInKak_bounce.
 Sprite_3C_KidInKak_bounce:
 |06C056| JSL Sprite_3C_KidInKak
 
@@ -12340,6 +12987,7 @@ Sprite_3C_KidInKak_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069304| dw Sprite_3D_OldSnitch_bounce.
 Sprite_3D_OldSnitch_bounce:
 |06C05B| JSL Sprite_3D_OldSnitch
 
@@ -12347,6 +12995,7 @@ Sprite_3D_OldSnitch_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069372| dw Sprite_74_RunningMan_bounce.
 Sprite_74_RunningMan_bounce:
 |06C060| JSL Sprite_74_RunningMan
 
@@ -12354,6 +13003,7 @@ Sprite_74_RunningMan_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068743| dw SpritePrep_RunningMan_bounce.
 SpritePrep_RunningMan_bounce:
 |06C065| JSL SpritePrep_RunningMan
 
@@ -12361,6 +13011,7 @@ SpritePrep_RunningMan_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069374| dw Sprite_75_BottleMerchant_bounce.
 Sprite_75_BottleMerchant_bounce:
 |06C06A| JSL Sprite_75_BottleMerchant
 
@@ -12368,6 +13019,7 @@ Sprite_75_BottleMerchant_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069376| dw Sprite_76_Zelda_bounce.
 Sprite_76_Zelda_bounce:
 |06C06F| JSL Sprite_76_Zelda
 
@@ -12375,6 +13027,7 @@ Sprite_76_Zelda_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068747| dw SpritePrep_Zelda_bounce.
 SpritePrep_Zelda_bounce:
 |06C074| JSL SpritePrep_Zelda
 
@@ -12382,6 +13035,7 @@ SpritePrep_Zelda_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06937A| dw Sprite_78_MrsSahasrahla_bounce.
 Sprite_78_MrsSahasrahla_bounce:
 |06C079| JSL Sprite_78_MrsSahasrahla
 
@@ -12389,6 +13043,7 @@ Sprite_78_MrsSahasrahla_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069458| dw Sprite_E7_Mushroom_bounce.
 Sprite_E7_Mushroom_bounce:
 |06C07E| JSL Sprite_E7_Mushroom
 
@@ -12396,6 +13051,7 @@ Sprite_E7_Mushroom_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068829| dw SpritePrep_Mushroom_bounce.
 SpritePrep_Mushroom_bounce:
 |06C083| JSL SpritePrep_Mushroom
 
@@ -12403,6 +13059,7 @@ SpritePrep_Mushroom_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06945A| dw Sprite_E8_FakeMasterSword_bounce.
 Sprite_E8_FakeMasterSword_bounce:
 |06C088| JSL Sprite_E8_FakeMasterSword
 
@@ -12410,6 +13067,7 @@ Sprite_E8_FakeMasterSword_bounce:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06882B| dw SpritePrep_FakeMasterSword_bounce.
 SpritePrep_FakeMasterSword_bounce:
 |06C08D| JSL SpritePrep_FakeMasterSword
 
@@ -12417,6 +13075,7 @@ SpritePrep_FakeMasterSword_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692B6| dw Sprite_16_Elder_bounce.
 Sprite_16_Elder_bounce:
 |06C092| JSL Sprite_16_Elder
 
@@ -12424,6 +13083,7 @@ Sprite_16_Elder_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06945C| dw Sprite_E9_MagicShopAssistant_bounce.
 Sprite_E9_MagicShopAssistant_bounce:
 |06C097| JSL Sprite_E9_MagicShopAssistant
 
@@ -12431,6 +13091,7 @@ Sprite_E9_MagicShopAssistant_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06882D| dw SpritePrep_MagicShopAssistant_bounce.
 SpritePrep_MagicShopAssistant_bounce:
 |06C09C| JSL SpritePrep_MagicShopAssistant
 
@@ -12438,6 +13099,7 @@ SpritePrep_MagicShopAssistant_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06945E| dw Sprite_EA_HeartContainer_bounce.
 Sprite_EA_HeartContainer_bounce:
 |06C0A1| JSL Sprite_EA_HeartContainer
 
@@ -12445,6 +13107,7 @@ Sprite_EA_HeartContainer_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |06882F| dw SpritePrep_HeartContainer_bounce.
 SpritePrep_HeartContainer_bounce:
 |06C0A6| JSL SpritePrep_HeartContainer
 
@@ -12452,6 +13115,7 @@ SpritePrep_HeartContainer_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |069460| dw Sprite_EB_HeartPiece_bounce.
 Sprite_EB_HeartPiece_bounce:
 |06C0AB| JSL Sprite_EB_HeartPiece
 
@@ -12459,6 +13123,7 @@ Sprite_EB_HeartPiece_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |068831| dw SpritePrep_HeartPiece.
 SpritePrep_HeartPiece:
 |06C0B0| JSL SpritePrep_HeartContainer
 
@@ -12474,6 +13139,7 @@ Sprite_2E_FluteKid_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692E4| dw Sprite_2D_NecklessMan_bounce.
 Sprite_2D_NecklessMan_bounce:
 |06C0BA| JSL Sprite_2D_NecklessMan
 
@@ -12481,6 +13147,7 @@ Sprite_2D_NecklessMan_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692DC| dw Sprite_29_Adult_bounce.
 Sprite_29_Adult_bounce:
 |06C0BF| JSL Sprite_29_Adult
 
@@ -12488,6 +13155,7 @@ Sprite_29_Adult_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692DE| dw Sprite_2A_SweepingLady_bounce.
 Sprite_2A_SweepingLady_bounce:
 |06C0C4| JSL Sprite_2A_SweepingLady
 
@@ -12495,6 +13163,7 @@ Sprite_2A_SweepingLady_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692E2| dw Sprite_2C_Lumberjacks_bounce.
 Sprite_2C_Lumberjacks_bounce:
 |06C0C9| JSL Sprite_2C_Lumberjacks
 
@@ -12502,6 +13171,7 @@ Sprite_2C_Lumberjacks_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692EC| dw Sprite_31_FortuneTeller_bounce.
 Sprite_31_FortuneTeller_bounce:
 |06C0CE| JSL Sprite_31_FortuneTeller
 
@@ -12509,6 +13179,7 @@ Sprite_31_FortuneTeller_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692E8| dw Sprite_2F_RaceGameLady_bounce.
 Sprite_2F_RaceGameLady_bounce:
 |06C0D3| JSL Sprite_2F_RaceGameLady
 
@@ -12516,6 +13187,7 @@ Sprite_2F_RaceGameLady_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692EA| dw Sprite_30_RaceGameGuy_bounce.
 Sprite_30_RaceGameGuy_bounce:
 |06C0D8| JSL Sprite_30_RaceGameGuy
 
@@ -12523,6 +13195,7 @@ Sprite_30_RaceGameGuy_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692D4| dw Sprite_25_TalkingTree_bounce.
 Sprite_25_TalkingTree_bounce:
 |06C0DD| JSL Sprite_25_TalkingTree
 
@@ -12530,16 +13203,22 @@ Sprite_25_TalkingTree_bounce:
 
 ;===================================================================================================
 
+; The source line is |06C1AB| CMP.w StatueDirection,Y.
 StatueDirection:
 |06C0E2| db $04, $06, $00, $02
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C1C8| AND.w StatuePressMask,Y.
 StatuePressMask:
 |06C0E6| db $01, $02, $04, $08
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C146| LDA.w StatueSpeed.x,Y.
+; The source line is |06C14C| LDA.w StatueSpeed.y,Y.
+; The source line is |06C1D7| LDA.w StatueSpeed.x,Y.
+; The source line is |06C1DD| LDA.w StatueSpeed.y,Y.
 StatueSpeed:
 .x ; bleeds into next
 |06C0EA| db -16,  16
@@ -12549,6 +13228,7 @@ StatueSpeed:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692C2| dw Sprite_1C_Statue.
 Sprite_1C_Statue:
 |06C0F0| LDA.w $0DE0,X
 |06C0F3| BEQ .not_being_pushed
@@ -12612,6 +13292,7 @@ Sprite_1C_Statue:
 
 ;===================================================================================================
 
+; The source line is |06C1E3| JMP.w Statue_HandleGrab.
 Statue_HandleGrab:
 |06C152| LDA.w $0376
 |06C155| AND.b #$02
@@ -12638,6 +13319,7 @@ Statue_HandleGrab:
 
 ;===================================================================================================
 
+; The source line is |06C141| BNE Statue_AbortMovement.
 Statue_AbortMovement:
 |06C175| JSL AbortMovement
 
@@ -12645,6 +13327,7 @@ Statue_AbortMovement:
 
 ;===================================================================================================
 
+; The source line is |06C133| BCC Statue_NotInContact.
 Statue_NotInContact:
 |06C17A| LDA.w $0DF0,X
 |06C17D| BNE .delay_timer
@@ -12760,6 +13443,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C11A| JSR Statue_CheckForSwitch.
 Statue_CheckForSwitch:
 |06C20B| LDY.b #$03
 
@@ -12834,6 +13518,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C10E| JSR SpriteDraw_Statue.
 SpriteDraw_Statue:
 |06C26C| REP #$20
 
@@ -12851,6 +13536,7 @@ SpriteDraw_Statue:
 
 ;===================================================================================================
 
+; The source line is |06C114| JSR Statue_BlockSprites.
 Statue_BlockSprites:
 |06C27F| LDY.b #$0F
 
@@ -12942,6 +13628,7 @@ Statue_BlockSprites:
 ;   we have active flute in Kak
 ;   we have inactive flute outside of Kak
 ;===================================================================================================
+; The pointer table entry is |0692C4| dw Sprite_1D_FluteQuest.
 Sprite_1D_FluteQuest:
 |06C2ED| JSR GetScreenCoordinates_wrapper
 |06C2F0| JSR CheckIfActive_bank06
@@ -12973,16 +13660,22 @@ Sprite_1D_FluteQuest:
 
 ;===================================================================================================
 
+; The source line is |06C358| ADC.w FairyPond_offset_x,X.
+; The source line is |0ECE0A| LDA.l FairyPond_offset_x,X.
 FairyPond_offset_x:
 |06C311| db   0,   4,   8,  12
 |06C315| db  16,  20,  24,   0
 
+; Both callers index by a random value AND $07. The bank_06 caller adds the byte to $02 and stores $0D00. The bank_0E caller adds the byte to $0FDA.
+; The source line is |06C36F| ADC.w FairyPond_offset_y,X.
+; The source line is |0ECE1A| LDA.l FairyPond_offset_y,X.
 FairyPond_offset_y:
 |06C319| db   0,   8,  16,  24
 |06C31D| db  32,  40,   4,  36
 
 ;===================================================================================================
 
+; The pointer table entry is |06936E| dw Sprite_72_FairyPond.
 Sprite_72_FairyPond:
 |06C321| LDA.w $0D90,X
 |06C324| BNE FairyPond_Dust
@@ -13065,6 +13758,7 @@ Sprite_72_FairyPond:
 
 ;===================================================================================================
 
+; The source line is |06C324| BNE FairyPond_Dust.
 FairyPond_Dust:
 |06C398| DEC.w $0DB0,X
 |06C39B| BNE .delay
@@ -13087,6 +13781,8 @@ FairyPond_Dust:
 
 ;===================================================================================================
 
+; The source line is |06C802| LDA.w FairyPond_TossGFXID.pointer+0,Y.
+; The source line is |06C807| LDA.w FairyPond_TossGFXID.pointer+1,Y.
 FairyPond_TossGFXID:
 .bow
 |06C3B3| db $3A ; empty normal bow
@@ -13230,6 +13926,7 @@ FairyPond_TossGFXID:
 
 ;===================================================================================================
 
+; The source line is |06C32E| JMP.w FairyPond_Main.
 FairyPond_Main:
 |06C425| JSR SpriteDraw_FairyPondItem
 |06C428| JSR CheckIfActive_bank06
@@ -13243,6 +13940,7 @@ FairyPond_Main:
 FairyPond_Waterfall:
 |06C431| LDA.w $0D80,X
 |06C434| JSL JumpTableLocal
+; The jump table for |06C434| JSL JumpTableLocal follows.
 |06C438| dw UpgradeFairy_WaitForLink
 |06C43A| dw UpgradeFairy_OfferItemToss
 |06C43C| dw UpgradeFairy_HandleItemToss
@@ -13260,9 +13958,11 @@ FairyPond_Waterfall:
 
 ;===================================================================================================
 
+; The source line is |06C42F| BEQ FairyPond_LakeHylia.
 FairyPond_LakeHylia:
 |06C454| LDA.w $0D80,X
 |06C457| JSL JumpTableLocal
+; The jump table for |06C457| JSL JumpTableLocal follows.
 |06C45B| dw FairyPond_WaitForLink
 |06C45D| dw LakeHyliaFairy_WaitForLink
 |06C45F| dw LakeHyliaFairy_BegForDonation
@@ -13308,6 +14008,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C425| JSR SpriteDraw_FairyPondItem.
 SpriteDraw_FairyPondItem:
 |06C4BD| LDA.b $A0
 |06C4BF| CMP.b #$15 ; ROOM 0115
@@ -13366,6 +14067,7 @@ SpriteDraw_FairyPondItem:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C45B| dw FairyPond_WaitForLink.
 FairyPond_WaitForLink:
 |06C505| STZ.w $02E4
 
@@ -13392,14 +14094,20 @@ FairyPond_WaitForLink:
 
 ;===================================================================================================
 
+; The source line is |06C588| LDA.w FairyPond_Prices,Y.
 FairyPond_Prices:
 |06C52B| db   5,  20,  25,  50
 
+; One caller indexes by $0DC0 and stores two consecutive bytes in $1CF2 and $1CF3. LakeHyliaFairy_BegForDonation indexes by $1CE8 plus $0DC0 and stores the byte in $1CF3.
+; The source line is |06C548| LDA.w FairyPond_PricesBCD+0,Y.
+; The source line is |06C54E| LDA.w FairyPond_PricesBCD+1,Y.
+; The source line is |06C580| LDA.w FairyPond_PricesBCD,Y.
 FairyPond_PricesBCD:
 |06C52F| db $05, $20, $25, $50
 
 ;===================================================================================================
 
+; The pointer table entry is |06C45D| dw LakeHyliaFairy_WaitForLink.
 LakeHyliaFairy_WaitForLink:
 |06C533| LDA.w $1CE8
 |06C536| BNE .negatory
@@ -13434,6 +14142,7 @@ LakeHyliaFairy_WaitForLink:
 
 ;===================================================================================================
 
+; The source line is |06C596| BCC FairyPond_ResetAI.
 #FairyPond_ResetAI:
 |06C565| SEP #$30
 
@@ -13451,6 +14160,8 @@ LakeHyliaFairy_WaitForLink:
 
 ;===================================================================================================
 
+; One caller indexes by $0DC0 and stores two consecutive bytes in $1CF2 and $1CF3. LakeHyliaFairy_BegForDonation indexes by $1CE8 plus $0DC0 and stores the byte in $1CF3.
+; The pointer table entry is |06C45F| dw LakeHyliaFairy_BegForDonation.
 LakeHyliaFairy_BegForDonation:
 |06C578| LDA.w $1CE8
 |06C57B| CLC
@@ -13484,6 +14195,9 @@ LakeHyliaFairy_BegForDonation:
 
 ;===================================================================================================
 
+; check for 100 donated
+; BCD tens for high nibble
+; The pointer table entry is |06C461| dw LakeHyliaFairy_AcceptDonation.
 LakeHyliaFairy_AcceptDonation:
 |06C5A7| LDA.b #$50
 |06C5A9| STA.w $0DF0,X
@@ -13558,6 +14272,7 @@ LakeHyliaFairy_AcceptDonation:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C463| dw LakeHyliaFairy_WaitForDonation.
 LakeHyliaFairy_WaitForDonation:
 |06C60B| LDA.w $0DF0,X
 |06C60E| BNE .exit
@@ -13574,6 +14289,7 @@ LakeHyliaFairy_WaitForDonation:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C465| dw LakeHyliaFairy_SpawnFairy.
 LakeHyliaFairy_SpawnFairy:
 |06C61E| LDA.w $0DF0,X
 |06C621| BNE .exit
@@ -13627,6 +14343,7 @@ LakeHyliaFairy_SpawnFairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C467| dw LakeHyliaFairy_Greetings.
 LakeHyliaFairy_Greetings:
 |06C66D| LDA.b $1A
 |06C66F| AND.b #$07
@@ -13665,6 +14382,7 @@ LakeHyliaFairy_Greetings:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C469| dw LakeHyliaFairy_OfferUpgrade.
 LakeHyliaFairy_OfferUpgrade:
 |06C699| LDA.w $1CE8
 |06C69C| BNE .chose_arrows
@@ -13681,6 +14399,7 @@ LakeHyliaFairy_OfferUpgrade:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C46B| dw LakeHyliaFairy_UpgradeBombs.
 LakeHyliaFairy_UpgradeBombs:
 |06C6A8| INC.w $0D80,X
 
@@ -13720,6 +14439,7 @@ LakeHyliaFairy_UpgradeBombs:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C46D| dw LakeHyliaFairy_RevertTranslucency.
 LakeHyliaFairy_RevertTranslucency:
 |06C6DA| INC.w $0D80,X
 
@@ -13741,6 +14461,7 @@ LakeHyliaFairy_RevertTranslucency:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C46F| dw LakeHyliaFairy_DeleteFairy.
 LakeHyliaFairy_DeleteFairy:
 |06C6EF| LDA.b $1A
 |06C6F1| AND.b #$07
@@ -13775,6 +14496,7 @@ LakeHyliaFairy_DeleteFairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C471| dw LakeHyliaFairy_RestoreAndReset.
 LakeHyliaFairy_RestoreAndReset:
 |06C716| PHX
 
@@ -13792,6 +14514,7 @@ LakeHyliaFairy_RestoreAndReset:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C473| dw LakeHyliaFairy_UpgradeArrows.
 LakeHyliaFairy_UpgradeArrows:
 |06C729| LDA.b #$09
 |06C72B| STA.w $0D80,X
@@ -13828,6 +14551,7 @@ LakeHyliaFairy_UpgradeArrows:
 
 ;===================================================================================================
 
+; The source line is |06C6D7| JMP.w LakeHyliaFairy_RefundRupees.
 LakeHyliaFairy_RefundRupees:
 |06C75A| REP #$20
 
@@ -13842,6 +14566,7 @@ LakeHyliaFairy_RefundRupees:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C475| dw LakeHyliaFairy_GiveDonationStatus.
 LakeHyliaFairy_GiveDonationStatus:
 |06C76B| LDA.b #$52 ; MESSAGE 0152
 |06C76D| LDY.b #$01
@@ -13877,6 +14602,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06C477| dw LakeHyliaFairy_GrantLuck.
 LakeHyliaFairy_GrantLuck:
 |06C783| JSL GetRandomNumber
 |06C787| AND.b #$03
@@ -13905,6 +14631,7 @@ LakeHyliaFairy_GrantLuck:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C438| dw UpgradeFairy_WaitForLink.
 UpgradeFairy_WaitForLink:
 |06C7A9| STZ.w $02E4
 
@@ -13932,6 +14659,7 @@ UpgradeFairy_WaitForLink:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C43A| dw UpgradeFairy_OfferItemToss.
 UpgradeFairy_OfferItemToss:
 |06C7CE| LDA.w $1CE8
 |06C7D1| BNE .no_toss
@@ -13963,6 +14691,7 @@ UpgradeFairy_OfferItemToss:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C43C| dw UpgradeFairy_HandleItemToss.
 UpgradeFairy_HandleItemToss:
 |06C7F5| INC.w $0D80,X
 
@@ -14029,14 +14758,20 @@ UpgradeFairy_HandleItemToss:
 
 ;===================================================================================================
 
+; The source line is |06C634| SBC.w FairyPondFairy_offset_x.
+; The source line is |06C85A| SBC.w FairyPondFairy_offset_x.
 FairyPondFairy_offset_x:
 |06C842| db $00
 
+; Both spawn callers subtract this byte from $02 and store the low byte in $0D00.
+; The source line is |06C644| SBC.w FairyPondFairy_offset_y.
+; The source line is |06C86A| SBC.w FairyPondFairy_offset_y.
 FairyPondFairy_offset_y:
 |06C843| db $50
 
 ;===================================================================================================
 
+; The pointer table entry is |06C43E| dw UpgradeFairy_SpawnFairy.
 UpgradeFairy_SpawnFairy:
 |06C844| LDA.w $0DF0,X
 |06C847| BNE .exit
@@ -14090,6 +14825,7 @@ UpgradeFairy_SpawnFairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C440| dw UpgradeFairy_AskWhoDidThis.
 UpgradeFairy_AskWhoDidThis:
 |06C893| LDA.b $1A
 |06C895| AND.b #$07
@@ -14126,6 +14862,7 @@ UpgradeFairy_AskWhoDidThis:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C442| dw UpgradeFairy_HandleAnswer.
 UpgradeFairy_HandleAnswer:
 |06C8BF| LDA.w $1CE8
 |06C8C2| BNE .liar
@@ -14142,6 +14879,7 @@ UpgradeFairy_HandleAnswer:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C444| dw UpgradeFairy_HandleUpgrade.
 UpgradeFairy_HandleUpgrade:
 |06C8CE| INC.w $0D80,X
 
@@ -14267,6 +15005,7 @@ UpgradeFairy_HandleUpgrade:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C446| dw UpgradeFairy_Retreat.
 UpgradeFairy_Retreat:
 |06C95A| LDA.w $0DE0,X
 |06C95D| TAY
@@ -14308,6 +15047,7 @@ UpgradeFairy_Retreat:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C448| dw UpgradeFairy_FixPalettes.
 UpgradeFairy_FixPalettes:
 |06C982| LDA.b $1A
 |06C984| AND.b #$07
@@ -14342,6 +15082,7 @@ UpgradeFairy_FixPalettes:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C44A| dw UpgradeFairy_HandleItemReceipt.
 UpgradeFairy_HandleItemReceipt:
 |06C9A9| INC.w $0D80,X
 
@@ -14387,6 +15128,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06C44C| dw UpgradeFairy_FinalGoodbye.
 UpgradeFairy_FinalGoodbye:
 |06C9D0| LDA.w $0EB0,X
 |06C9D3| BEQ .reset
@@ -14414,6 +15156,7 @@ UpgradeFairy_FinalGoodbye:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C44E| dw UpgradeFairy_YouLiar.
 UpgradeFairy_YouLiar:
 |06C9ED| INC.w $0D80,X
 
@@ -14425,6 +15168,7 @@ UpgradeFairy_YouLiar:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C450| dw UpgradeFairy_SecondChance.
 UpgradeFairy_SecondChance:
 |06C9F9| LDA.w $1CE8
 |06C9FC| BNE .still_lying
@@ -14441,6 +15185,7 @@ UpgradeFairy_SecondChance:
 
 ;===================================================================================================
 
+; The pointer table entry is |06C452| dw UpgradeFairy_DebaseLink.
 UpgradeFairy_DebaseLink:
 |06CA08| LDA.b #$8C ; MESSAGE 008C
 |06CA0A| LDY.b #$00
@@ -14515,6 +15260,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06C331| JSR SpriteDraw_FairyQueen.
 SpriteDraw_FairyQueen:
 |06CB2E| LDA.l $7EF3CA ; check light/dark world
 |06CB32| BNE SpriteDraw_FatFairy
@@ -14599,6 +15345,7 @@ SpriteDraw_ThinFairy:
 
 ;===================================================================================================
 
+; The source line is |06CB32| BNE SpriteDraw_FatFairy.
 SpriteDraw_FatFairy:
 |06CB89| LDA.b #$0A
 |06CB8B| STA.b $06
@@ -14629,6 +15376,7 @@ SpriteDraw_FatFairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06936C| dw Sprite_71_Leever.
 Sprite_71_Leever:
 |06CBAA| LDA.w $0D80,X
 |06CBAD| BEQ .underground
@@ -14676,6 +15424,7 @@ Sprite_71_Leever:
 
 ;===================================================================================================
 
+; The pointer table entry is |06CBD8| dw rtn(Leever_Underground).
 Leever_Underground:
 |06CBE0| LDA.w $0DF0,X
 |06CBE3| STA.w $0BA0,X
@@ -14700,6 +15449,7 @@ Leever_Underground:
 
 ;===================================================================================================
 
+; No label references this entry. When SPR0TIMERA reaches 0 it increments SPR0AI and sets the timer to $7F.
 UNREACHABLE_06CBFD:
 |06CBFD| LDA.w $0DF0,X
 |06CC00| BNE .exit
@@ -14726,6 +15476,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06CBDA| dw rtn(Leever_Emerge).
 Leever_Emerge:
 |06CC1B| LDA.w $0DF0,X
 |06CC1E| STA.w $0BA0,X
@@ -14767,6 +15518,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06CBDC| dw rtn(Leever_Attack).
 Leever_Attack:
 |06CC44| JSR CheckDamageToAndFromLink_bank06
 
@@ -14827,6 +15579,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06CBDE| dw rtn(Leever_Dig).
 Leever_Dig:
 |06CC92| LDA.w $0DF0,X
 |06CC95| STA.w $0BA0,X
@@ -14855,6 +15608,7 @@ Leever_Dig:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_06CCB6:
 |06CCB6| RTS
 
@@ -14972,6 +15726,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06CBAF| JSR SpriteDraw_Leever.
 SpriteDraw_Leever:
 |06CE4D| JSR GetScreenCoordinates
 
@@ -15086,6 +15841,7 @@ SpriteDraw_Leever:
 
 ;===================================================================================================
 
+; The pointer table entry is |06943A| dw Sprite_D8_Heart.
 Sprite_D8_Heart:
 |06CEC8| JSR SpriteDraw_AbsorbableTransient
 |06CECB| JSR CheckIfActive_bank06
@@ -15127,6 +15883,7 @@ Sprite_D8_Heart:
 
 .not_maxed
 |06CF06| JSL JumpTableLocal
+; The jump table for |06CF06| JSL JumpTableLocal follows.
 |06CF0A| dw HeartRefill_InitializeAscent
 |06CF0C| dw HeartRefill_BeginDescending
 |06CF0E| dw HeartRefill_GlideGroundward
@@ -15134,6 +15891,7 @@ Sprite_D8_Heart:
 
 ;===================================================================================================
 
+; The pointer table entry is |06CF0A| dw HeartRefill_InitializeAscent.
 HeartRefill_InitializeAscent:
 |06CF12| INC.w $0D80,X
 
@@ -15152,6 +15910,7 @@ HeartRefill_InitializeAscent:
 
 ;===================================================================================================
 
+; The pointer table entry is |06CF0C| dw HeartRefill_BeginDescending.
 HeartRefill_BeginDescending:
 |06CF28| LDA.w $0DF0,X
 |06CF2B| BNE .decelerate
@@ -15181,6 +15940,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06CF0E| dw HeartRefill_GlideGroundward.
 HeartRefill_GlideGroundward:
 |06CF3F| LDA.w $0DF0,X
 |06CF42| BNE .exit
@@ -15207,11 +15967,19 @@ HeartRefill_GlideGroundward:
 
 ;===================================================================================================
 
+; The pointer table entry is |06CF10| dw ZeroVelocityXYZ_bank06.
 ZeroVelocityXYZ_bank06:
 |06CF62| STZ.w $0F80,X
 
 ;===================================================================================================
 
+; The source line is |069E6F| JSR ZeroVelocityXY_bank06.
+; The source line is |06C12D| JSR ZeroVelocityXY_bank06.
+; The source line is |06CC31| JMP.w ZeroVelocityXY_bank06.
+; The source line is |06D40E| JSR ZeroVelocityXY_bank06.
+; The source line is |06DDFF| JSR ZeroVelocityXY_bank06.
+; The source line is |06E010| JSR ZeroVelocityXY_bank06.
+; The source line is |06EF3B| JSR ZeroVelocityXY_bank06.
 ZeroVelocityXY_bank06:
 |06CF65| STZ.w $0D50,X
 |06CF68| STZ.w $0D40,X
@@ -15223,6 +15991,9 @@ ZeroVelocityXY_bank06:
 ; This will update the sprite's coordinates to match the ancilla
 ; Until the ancilla has despawned
 ;===================================================================================================
+; The source line is |06CED1| JSR HandleDraggingByAncilla.
+; The source line is |06CFE4| JSR HandleDraggingByAncilla.
+; The source line is |06D0EE| JSR HandleDraggingByAncilla.
 HandleDraggingByAncilla:
 |06CF6C| LDA.w $0DA0,X
 |06CF6F| BEQ .exit ; No ancilla associated with this
@@ -15266,6 +16037,7 @@ HandleDraggingByAncilla:
 
 ;===================================================================================================
 
+; The pointer table entry is |069450| dw Sprite_E3_Fairy.
 Sprite_E3_Fairy:
 |06CF9C| LDA.b #$01
 |06CF9E| STA.w $0BA0,X
@@ -15289,11 +16061,13 @@ Sprite_E3_Fairy:
 
 |06CFB8| LDA.w $0D80,X
 |06CFBB| JSL JumpTableLocal
+; The jump table for |06CFBB| JSL JumpTableLocal follows.
 |06CFBF| dw Fairy_Prancing
 |06CFC1| dw Fairy_HandleCapture
 
 ;===================================================================================================
 
+; The pointer table entry is |06CFBF| dw Fairy_Prancing.
 Fairy_Prancing:
 |06CFC3| LDA.w $0F10,X
 |06CFC6| BNE .not_nabbed_directly
@@ -15326,6 +16100,7 @@ Fairy_Prancing:
 
 ;===================================================================================================
 
+; The pointer table entry is |06CFC1| dw Fairy_HandleCapture.
 Fairy_HandleCapture:
 |06CFEC| LDA.w $1CE8
 |06CFEF| BNE .release
@@ -15365,6 +16140,7 @@ Fairy_HandleCapture:
 
 ;===================================================================================================
 
+; The source line is |06CFB2| JSR Fairy_CheckIfTouchable.
 Fairy_CheckIfTouchable:
 |06D019| LDA.b $11
 |06D01B| CMP.b #$02
@@ -15393,12 +16169,17 @@ Fairy_CheckIfTouchable:
 
 ;===================================================================================================
 
+; The source line is |06D040| AND.w KeyRoomFlagMasks,Y.
+; The source line is |06D1A2| ORA.w KeyRoomFlagMasks,Y.
 KeyRoomFlagMasks:
 |06D038| db $40, $20
 
 ;===================================================================================================
 
+; Shared entry for small key and big key. Clears sprite state when the $0403 bit selected by KeyRoomFlagMasks is set; otherwise draws and continues in Absorbable.
+; The pointer table entry is |069452| dw Sprite_E4_SmallKey.
 Sprite_E4_SmallKey:
+; The pointer table entries are |069452| dw Sprite_E4_SmallKey and |069454| dw Sprite_E5_BigKey.
 Sprite_E5_BigKey:
 |06D03A| LDY.w $0CBA,X
 
@@ -15418,6 +16199,8 @@ Sprite_E5_BigKey:
 
 ;===================================================================================================
 
+; Shared entry for these absorbable drops. Draws a water ripple and the transient absorbable sprite, then falls through to Absorbable.
+; The pointer table entry is |06943C| dw Sprite_D9_GreenRupee.
 Sprite_D9_GreenRupee:
 Sprite_DA_BlueRupee:
 Sprite_DB_RedRupee:
@@ -15428,12 +16211,14 @@ Sprite_DF_SmallMagicDecanter:
 Sprite_E0_LargeMagicDecanter:
 Sprite_E1_ArrowRefill5:
 Sprite_E2_ArrowRefill10:
+; The pointer table entries are |06943C| dw Sprite_D9_GreenRupee, |06943E| dw Sprite_DA_BlueRupee, |069440| dw Sprite_DB_RedRupee, |069442| dw Sprite_DC_BombRefill1, |069444| dw Sprite_DD_BombRefill4, |069446| dw Sprite_DE_BombRefill8, |069448| dw Sprite_DF_SmallMagicDecanter, |06944A| dw Sprite_E0_LargeMagicDecanter, |06944C| dw Sprite_E1_ArrowRefill5, |06944E| dw Sprite_E2_ArrowRefill10, and |069456| dw Sprite_E6_StolenShield.
 Sprite_E6_StolenShield:
 |06D052| JSL DrawRippleIfInWater
 |06D056| JSR SpriteDraw_AbsorbableTransient
 
 ;===================================================================================================
 
+; The source line is |06D050| BRA Absorbable.
 Absorbable:
 |06D059| JSR CheckIfActive_bank06
 |06D05C| JSR MoveSpriteZ_bank06
@@ -15536,6 +16321,7 @@ Absorbable:
 
 ;===================================================================================================
 
+; The source line is |06D237| JSR Absorbable_HandleBlink.
 Absorbable_HandleBlink:
 |06D0F5| LDA.w $0B58,X
 |06D0F8| BEQ .exit
@@ -15573,6 +16359,8 @@ Absorbable_HandleBlink:
 
 ;===================================================================================================
 
+; The source line is |06CECE| JSR TestAbsorption.
+; The source line is |06D0F1| JSR TestAbsorption.
 TestAbsorption:
 |06D11E| LDA.w $0F10,X
 |06D121| BNE .exit
@@ -15588,6 +16376,9 @@ TestAbsorption:
 ;===================================================================================================
 ; This should not be a long routine. Everything that calls it is in bank06.
 ;===================================================================================================
+; The source line is |06CF96| JSL GetAbsorbedAsItem_long.
+; The source line is |06CFCD| JSL GetAbsorbedAsItem_long.
+; The source line is |06D128| JSL GetAbsorbedAsItem_long.
 GetAbsorbedAsItem_long:
 |06D12D| PHB
 |06D12E| PHK
@@ -15601,6 +16392,8 @@ GetAbsorbedAsItem_long:
 
 ;===================================================================================================
 
+; The source line is |06D14E| LDA.w Absorbable_SFX3,Y.
+; The source line is |1DCAE1| LDA.l Absorbable_SFX3,X.
 Absorbable_SFX3:
 |06D135| db $0B ; SFX3.0B - heart
 |06D136| db $0A ; SFX3.0A - green rupee
@@ -15620,6 +16413,7 @@ Absorbable_SFX3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D130| JSR GetAbsorbedAsItem.
 GetAbsorbedAsItem:
 |06D144| STZ.w $0DD0,X
 
@@ -15633,6 +16427,7 @@ GetAbsorbedAsItem:
 
 |06D155| TYA
 |06D156| JSL JumpTableLocal
+; The jump table for |06D156| JSL JumpTableLocal follows.
 |06D15A| dw Absorb_Heart
 |06D15C| dw Absorb_Rupee
 |06D15E| dw Absorb_Rupee
@@ -15652,6 +16447,7 @@ GetAbsorbedAsItem:
 ;===================================================================================================
 ; The value here is saved when the pikit nabs the shield.
 ;===================================================================================================
+; The pointer table entry is |06D176| dw Absorb_Shield.
 Absorb_Shield:
 |06D178| LDA.w $0E30,X
 |06D17B| STA.l $7EF35A
@@ -15660,6 +16456,7 @@ Absorb_Shield:
 
 ;===================================================================================================
 
+; The pointer table entry is |06D174| dw Absorb_BigKey.
 Absorb_BigKey:
 |06D180| STZ.w $02E9
 |06D183| LDY.b #$32 ; ITEMGET 32
@@ -15674,6 +16471,7 @@ Absorb_BigKey:
 
 ;===================================================================================================
 
+; The pointer table entry is |06D172| dw Absorb_SmallKey.
 Absorb_SmallKey:
 |06D18D| LDA.l $7EF36F
 |06D191| INC A
@@ -15681,6 +16479,7 @@ Absorb_SmallKey:
 
 ;===================================================================================================
 
+; The source line is |06D18B| BRA Absorb_FlagKey.
 Absorb_FlagKey:
 |06D196| LDA.w $0E30,X
 |06D199| STA.w $0BC0,X
@@ -15697,6 +16496,7 @@ Absorb_FlagKey:
 
 ;===================================================================================================
 
+; The pointer table entry is |06D170| dw Absorb_Fairy.
 Absorb_Fairy:
 |06D1AD| LDA.b #$31 ; SFX2.31
 |06D1AF| JSL QueueSpriteSFX2WithPan
@@ -15706,11 +16506,13 @@ Absorb_Fairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |06D15A| dw Absorb_Heart.
 Absorb_Heart:
 |06D1B7| LDA.b #$08
 
 ;===================================================================================================
 
+; The source line is |06D1B5| BRA Absorb_AddHealth.
 Absorb_AddHealth:
 |06D1B9| CLC
 |06D1BA| ADC.l $7EF372
@@ -15731,6 +16533,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |06D15C| dw Absorb_Rupee, |06D15E| dw Absorb_Rupee, and |06D160| dw Absorb_Rupee.
 Absorb_Rupee:
 |06D1C6| LDY.w $0E20,X
 
@@ -15762,6 +16565,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |06D162| dw Absorb_Bomb, |06D164| dw Absorb_Bomb, and |06D166| dw Absorb_Bomb.
 Absorb_Bomb:
 |06D1E0| LDY.w $0E20,X
 
@@ -15774,6 +16578,7 @@ Absorb_Bomb:
 
 ;===================================================================================================
 
+; The pointer table entry is |06D168| dw Absorb_SmallMagic.
 Absorb_SmallMagic:
 |06D1F0| LDA.l $7EF373
 |06D1F4| CLC
@@ -15782,11 +16587,13 @@ Absorb_SmallMagic:
 
 ;===================================================================================================
 
+; The pointer table entry is |06D16A| dw Absorb_FullMagic.
 Absorb_FullMagic:
 |06D1F9| LDA.b #$80
 
 ;===================================================================================================
 
+; The source line is |06D1F7| BRA Absorb_AddMagic.
 Absorb_AddMagic:
 |06D1FB| STA.l $7EF373
 
@@ -15796,6 +16603,7 @@ Absorb_AddMagic:
 ; Reads the quantity of arrows as a value in $0EB0,X
 ; defaults to 5
 ;===================================================================================================
+; The pointer table entry is |06D16C| dw Absorb_Arrows_5.
 Absorb_Arrows_5:
 |06D200| LDA.w $0EB0,X
 |06D203| BNE Absorb_AddArrows
@@ -15805,11 +16613,14 @@ Absorb_Arrows_5:
 
 ;===================================================================================================
 
+; The pointer table entry is |06D16E| dw Absorb_Arrows_10.
 Absorb_Arrows_10:
 |06D209| LDA.b #$0A
 
 ;===================================================================================================
 
+; The source line is |06D203| BNE Absorb_AddArrows.
+; The source line is |06D207| BRA Absorb_AddArrows.
 Absorb_AddArrows:
 |06D20B| CLC
 |06D20C| ADC.l $7EF376
@@ -15859,16 +16670,21 @@ endpool
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_06D233:
 |06D233| db $02, $04, $06, $02
 
 ;===================================================================================================
 
+; The source line is |06CEC8| JSR SpriteDraw_AbsorbableTransient.
+; The source line is |06CFAF| JSR SpriteDraw_AbsorbableTransient.
+; The source line is |06D056| JSR SpriteDraw_AbsorbableTransient.
 SpriteDraw_AbsorbableTransient:
 |06D237| JSR Absorbable_HandleBlink
 
 ;===================================================================================================
 
+; The source line is |06D04D| JSR SpriteDraw_Absorbable.
 SpriteDraw_Absorbable:
 |06D23A| LDA.w $0FB3
 |06D23D| BNE .continue
@@ -15969,6 +16785,7 @@ SpriteDraw_Absorbable:
 
 ;===================================================================================================
 
+; The source line is |06D3A0| ORA.w Octorok_hflip,Y.
 #Octorok_hflip:
 |06D2B6| db $40, $00, $00, $00
 
@@ -16158,7 +16975,10 @@ endpool
 
 ;===================================================================================================
 
+; Shared entry for octoroks $08 and $0A. Saves $0DE0, and when $0E00 is nonzero replaces $0DE0 from the direction table.
+; The pointer table entry is |06929A| dw Sprite_08_Octorok.
 Sprite_08_Octorok:
+; The pointer table entry is |06929E| dw Sprite_0A_Octorok4way.
 #Sprite_0A_Octorok4way:
 |06D37F| LDY.w $0DE0,X ; save direction
 |06D382| PHY
@@ -16289,6 +17109,7 @@ Sprite_08_Octorok:
 
 ;===================================================================================================
 
+; The source line is |06D414| BNE Octorock_ShootEmUp.
 Octorock_ShootEmUp:
 |06D43E| LDA.w $0E20,X ; get the octorok type
 |06D441| SEC
@@ -16308,6 +17129,7 @@ Octorock_ShootEmUp:
 
 |06D452| RTS
 
+; The jump table for |06D44B| LDA.w .vectors,Y follows.
 .vectors
 |06D453| dw Octorok_ShootSingle ; Sprite 08
 |06D455| dw $0000
@@ -16339,6 +17161,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |06D453| dw Octorok_ShootSingle.
 Octorok_ShootSingle:
 |06D477| LDA.w $0DF0,X
 |06D47A| CMP.b #$1C
@@ -16372,6 +17195,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06D457| dw Octorok_Shoot4Ways.
 Octorok_Shoot4Ways:
 |06D492| LDA.w $0DF0,X
 |06D495| PHA
@@ -16436,6 +17260,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D47F| JSR Octorok_FireLoogie.
+; The source line is |06D4AD| JSR Octorok_FireLoogie.
 Octorok_FireLoogie:
 |06D4D5| LDA.b #$07 ; SFX2.07
 |06D4D7| JSL QueueSpriteSFX2WithPan
@@ -16501,6 +17327,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D3A8| JSR SpriteDraw_Octorok.
 SpriteDraw_Octorok:
 |06D552| JSR GetScreenCoordinates
 
@@ -16591,6 +17418,7 @@ SpriteDraw_Octorok:
 
 ;===================================================================================================
 
+; The pointer table entry is |0692A2| dw Sprite_0C_OctorokStone.
 Sprite_0C_OctorokStone:
 |06D5C1| LDA.w $0DD0,X
 |06D5C4| CMP.b #$06 ; SPRITE STATE 06
@@ -16614,6 +17442,7 @@ OctorokStone_Crumbling:
 
 ;===================================================================================================
 
+; The source line is |06D5C6| BNE OctorokStone_Active.
 OctorokStone_Active:
 |06D5DC| JSR SpriteDraw_SingleLarge
 |06D5DF| JSR CheckIfActive_bank06
@@ -16655,6 +17484,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D5C8| JSR SpriteDraw_OctorokStoneCrumbling.
 SpriteDraw_OctorokStoneCrumbling:
 |06D64B| JSR GetScreenCoordinates
 
@@ -16755,6 +17585,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692A8| dw Sprite_0F_Octoballoon.
 Sprite_0F_Octoballoon:
 |06D6B2| LDA.w $0E80,X
 
@@ -16856,6 +17687,7 @@ Sprite_0F_Octoballoon:
 
 ;===================================================================================================
 
+; The source line is |06D726| JSR Octoballoon_RecoilLink.
 Octoballoon_RecoilLink:
 |06D733| LDA.b $46
 |06D735| BNE .exit
@@ -16899,6 +17731,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D6C1| JSR Octoballoon_DrawAndBabies.
 Octoballoon_DrawAndBabies:
 |06D78C| STZ.b $0A
 
@@ -17021,6 +17854,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D7A0| JSR FormBabby.
 FormBabby:
 |06D816| LDA.b #$0C ; SFX2.0C
 |06D818| JSL QueueSpriteSFX2WithPan
@@ -17061,12 +17895,14 @@ FormBabby:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_06D84B:
 |06D84B| db $00, $03, $05, $08, $0A, $0C, $0D, $0E
 |06D853| db $0F, $0E, $0D, $0C, $0A, $08, $05, $03
 
 ;===================================================================================================
 
+; The pointer table entry is |0692AA| dw Sprite_10_OctoballoonBaby.
 Sprite_10_OctoballoonBaby:
 |06D85B| LDA.w $0E80,X
 |06D85E| BNE .alive
@@ -17109,6 +17945,19 @@ Sprite_10_OctoballoonBaby:
 
 ;===================================================================================================
 
+; The source line is |06960B| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |0696E5| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069821| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |0698F4| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069C41| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069E2F| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |069F27| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06A2BA| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06A47D| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06CC44| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06D3B8| JSR CheckDamageToAndFromLink_bank06.
+; The source line is |06D8F3| JMP.w CheckDamageToAndFromLink_bank06.
+; The source line is |06DDF7| JSR CheckDamageToAndFromLink_bank06.
 CheckDamageToAndFromLink_bank06:
 |06D893| JSR CheckDamageFromLink
 |06D896| JSR CheckDamageToLink
@@ -17129,6 +17978,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0692A4| dw Sprite_0D_Buzzblob.
 Sprite_0D_Buzzblob:
 |06D8A2| LDA.w $0E00,X
 |06D8A5| BEQ .not_electrified
@@ -17206,6 +18056,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D8E2| JSR Buzzblob_SelectNewDirection.
 Buzzblob_SelectNewDirection:
 |06D90E| JSL GetRandomNumber
 |06D912| AND.b #$07
@@ -17255,6 +18106,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D8BA| JSR SpriteDraw_Buzzblob.
 SpriteDraw_Buzzblob:
 |06D95B| JSR GetScreenCoordinates
 
@@ -17354,6 +18206,10 @@ SpriteDraw_Buzzblob:
 
 ;===================================================================================================
 
+; The source line is |06D06A| JSR BounceOffWall.
+; The source line is |06D72F| JSR BounceOffWall.
+; The source line is |06D890| JSR BounceOffWall.
+; The source line is |06D8F0| JSR BounceOffWall.
 BounceOffWall:
 |06D9C8| LDA.w $0E70,X
 |06D9CB| AND.b #$03
@@ -17374,11 +18230,16 @@ BounceOffWall:
 ;===================================================================================================
 ; These do what's on the tin
 ;===================================================================================================
+; The source line is |06A79B| JSR InvertSpeedXY.
+; The source line is |06D740| JSR InvertSpeedXY.
+; The source line is |06E22F| JSR InvertSpeedXY.
+; The source line is |06F1CA| JSR InvertSpeedXY.
 InvertSpeedXY:
 |06D9DD| JSR InvertSpeedY
 
 ;===================================================================================================
 
+; The source line is |06D9CF| JSR InvertSpeedX.
 InvertSpeedX:
 |06D9E0| LDA.w $0D50,X
 |06D9E3| EOR.b #$FF
@@ -17389,6 +18250,8 @@ InvertSpeedX:
 
 ;===================================================================================================
 
+; The source line is |06D9D9| JSR InvertSpeedY.
+; The source line is |06D9DD| JSR InvertSpeedY.
 InvertSpeedY:
 |06D9EA| LDA.w $0D40,X
 |06D9ED| EOR.b #$FF
@@ -17399,6 +18262,50 @@ InvertSpeedY:
 
 ;===================================================================================================
 
+; The source line is |0694BC| JSR CheckIfActive_bank06.
+; The source line is |069605| JSR CheckIfActive_bank06.
+; The source line is |0696CC| JSR CheckIfActive_bank06.
+; The source line is |069813| JSR CheckIfActive_bank06.
+; The source line is |0698EE| JSR CheckIfActive_bank06.
+; The source line is |069C3B| JSR CheckIfActive_bank06.
+; The source line is |069E29| JSR CheckIfActive_bank06.
+; The source line is |069F0F| JSR CheckIfActive_bank06.
+; The source line is |06A28A| JSR CheckIfActive_bank06.
+; The source line is |06A474| JSR CheckIfActive_bank06.
+; The source line is |06A517| JSR CheckIfActive_bank06.
+; The source line is |06A61F| JSR CheckIfActive_bank06.
+; The source line is |06A87F| JSR CheckIfActive_bank06.
+; The source line is |06A928| JSR CheckIfActive_bank06.
+; The source line is |06AB5B| JSR CheckIfActive_bank06.
+; The source line is |06AD7A| JSR CheckIfActive_bank06.
+; The source line is |06AF6B| JSR CheckIfActive_bank06.
+; The source line is |06B04C| JSR CheckIfActive_bank06.
+; The source line is |06B17E| JSR CheckIfActive_bank06.
+; The source line is |06B208| JSR CheckIfActive_bank06.
+; The source line is |06B27F| JSR CheckIfActive_bank06.
+; The source line is |06B36D| JSR CheckIfActive_bank06.
+; The source line is |06B6AE| JSR CheckIfActive_bank06.
+; The source line is |06B8F6| JSR CheckIfActive_bank06.
+; The source line is |06B958| JSR CheckIfActive_bank06.
+; The source line is |06BA05| JSR CheckIfActive_bank06.
+; The source line is |06BCB7| JSR CheckIfActive_bank06.
+; The source line is |06BDDC| JSR CheckIfActive_bank06.
+; The source line is |06BEC5| JSR CheckIfActive_bank06.
+; The source line is |06BF20| JSR CheckIfActive_bank06.
+; The source line is |06BF91| JSR CheckIfActive_bank06.
+; The source line is |06C111| JSR CheckIfActive_bank06.
+; The source line is |06C2F0| JSR CheckIfActive_bank06.
+; The source line is |06C428| JSR CheckIfActive_bank06.
+; The source line is |06CBC1| JSR CheckIfActive_bank06.
+; The source line is |06CECB| JSR CheckIfActive_bank06.
+; The source line is |06CFB5| JSR CheckIfActive_bank06.
+; The source line is |06D059| JSR CheckIfActive_bank06.
+; The source line is |06D3AF| JSR CheckIfActive_bank06.
+; The source line is |06D5DF| JSR CheckIfActive_bank06.
+; The source line is |06D6C4| JSR CheckIfActive_bank06.
+; The source line is |06D86E| JSR CheckIfActive_bank06.
+; The source line is |06D8D4| JSR CheckIfActive_bank06.
+; The source line is |06DDF1| JSR CheckIfActive_bank06.
 CheckIfActive_bank06:
 |06D9F4| LDA.w $0DD0,X
 |06D9F7| CMP.b #$09 ; SPRITE STATE 09
@@ -17406,6 +18313,11 @@ CheckIfActive_bank06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0685F0| JSR CheckIfActivePermissive_bank06.
+; The source line is |06861B| JSR CheckIfActivePermissive_bank06.
+; The source line is |06B75F| JSR CheckIfActivePermissive_bank06.
+; The source line is |06D5CB| JSR CheckIfActivePermissive_bank06.
+; The source line is |06E003| JSR CheckIfActivePermissive_bank06.
 #CheckIfActivePermissive_bank06:
 |06D9FB| LDA.w $0FC1
 |06D9FE| BNE .inactive
@@ -17430,11 +18342,14 @@ CheckIfActive_bank06:
 ; This table converts a sprite's ID to a class
 ; Add the values in $0E20,X and $0DC0,X to get a class
 ; use that class to index SpriteDraw_IDtoClass ($06:DB0C)
-; TODO verify all
+; Class $00 is shared by many sprite IDs in SpriteDraw_IDtoClass, including OCTOROK
 ;===================================================================================================
+; The source line is |06DC48| LDA.w SpriteDraw_ClassToChar,Y.
+; The source line is |06DD27| LDA.w SpriteDraw_ClassToChar,Y.
+; The source line is |06DD9C| LDA.w SpriteDraw_ClassToChar,Y.
 SpriteDraw_ClassToChar:
 
-; 0x00 - TODO octorok?
+; 0x00 - shared draw class; OCTOROK is one of the IDs that map here
 |06DA11| db $A0, $A2, $A0, $A2
 |06DA15| db $80, $82, $80, $82
 
@@ -17724,6 +18639,9 @@ SpriteDraw_ClassToChar:
 
 ;===================================================================================================
 
+; The source line is |06DC40| LDA.w SpriteDraw_IDtoClass,Y.
+; The source line is |06DD1F| LDA.w SpriteDraw_IDtoClass,Y.
+; The source line is |06DD94| LDA.w SpriteDraw_IDtoClass,Y.
 SpriteDraw_IDtoClass:
 |06DB0C| db $C8 ; 0x00 - RAVEN
 |06DB0D| db $00 ; 0x01 - VULTURE
@@ -17970,6 +18888,67 @@ SpriteDraw_IDtoClass:
 ; SpriteDraw_ClassToChar   ($06:DA11)
 ; SpriteDraw_IDtoClass ($06:DB0C)
 ;===================================================================================================
+; The source line is |0580AB| JSL SpriteDraw_SingleLarge_long.
+; The source line is |058413| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05845F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |058AEA| JSL SpriteDraw_SingleLarge_long.
+; The source line is |058D2F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05933F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |059422| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05947C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |059EC1| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05A8C4| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05A987| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05AA93| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05AB54| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05AF8F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05B64D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05B8AE| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05BEE0| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05D162| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05EE78| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05EF79| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05F030| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05FAE1| JSL SpriteDraw_SingleLarge_long.
+; The source line is |05FC9E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1D9F88| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DA02D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DA120| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DB05C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DC1A6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DC654| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DCCE6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DCF8C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DDAB1| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DDD8D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DDF81| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DE414| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1DE794| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E8049| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E973D| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E9A7B| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1E9B15| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EA16E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EA97A| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EB1FC| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EB269| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EB8C6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EBB3C| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EBCE7| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EBD23| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EC0FD| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EC273| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1ECC04| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1ED1CB| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1ED2A7| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EDA6E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EDB55| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EE0D7| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEB3E| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEEC6| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEF0F| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EEF88| JSL SpriteDraw_SingleLarge_long.
+; The source line is |1EF57D| JSL SpriteDraw_SingleLarge_long.
 SpriteDraw_SingleLarge_long:
 |06DBF8| PHB
 |06DBF9| PHK
@@ -17983,6 +18962,18 @@ SpriteDraw_SingleLarge_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |059691| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1DCFD6| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1DFB0A| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1E8AA3| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1E8DE7| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1E9BE3| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EA462| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EA975| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EDB5B| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EDD42| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EDED4| JSL SpriteDraw_SingleSmall_long.
+; The source line is |1EE21A| JSL SpriteDraw_SingleSmall_long.
 SpriteDraw_SingleSmall_long:
 |06DC00| PHB
 |06DC01| PHK
@@ -17996,6 +18987,7 @@ SpriteDraw_SingleSmall_long:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_06DC08:
 |06DC08| db $00, $00, $01, $01, $01, $02, $02, $02
 |06DC10| db $02, $03, $03, $03, $03, $03, $03, $03
@@ -18003,11 +18995,26 @@ UNREACHABLE_06DC08:
 ;===================================================================================================
 ; Draws a 16x16 sprite
 ;===================================================================================================
+; The source line is |0685B6| JSR SpriteDraw_SingleLarge.
+; The source line is |0694B9| JSR SpriteDraw_SingleLarge.
+; The source line is |069602| JSR SpriteDraw_SingleLarge.
+; The source line is |0696C6| JSR SpriteDraw_SingleLarge.
+; The source line is |06A282| JSR SpriteDraw_SingleLarge.
+; The source line is |06A462| JSR SpriteDraw_SingleLarge.
+; The source line is |06A5DE| JSR SpriteDraw_SingleLarge.
+; The source line is |06A925| JSR SpriteDraw_SingleLarge.
+; The source line is |06AB1E| JSR SpriteDraw_SingleLarge.
+; The source line is |06B8F3| JSR SpriteDraw_SingleLarge.
+; The source line is |06D289| JMP.w SpriteDraw_SingleLarge.
+; The source line is |06D5DC| JSR SpriteDraw_SingleLarge.
+; The source line is |06DBFB| JSR SpriteDraw_SingleLarge.
+; The source line is |06DDEE| JSR SpriteDraw_SingleLarge.
 SpriteDraw_SingleLarge:
 |06DC18| JSR GetScreenCoordinates
 
 ;===================================================================================================
 
+; The source line is |06D5BA| JSR SpriteDraw_SingleLarge_skipcoords.
 SpriteDraw_SingleLarge_skipcoords:
 |06DC1B| LDA.b $00 ; save X coordinate
 |06DC1D| STA.b ($90),Y
@@ -18058,6 +19065,9 @@ SpriteDraw_SingleLarge_skipcoords:
 
 ;===================================================================================================
 
+; The source line is |06A510| JMP.w DrawSpriteShadow_conditional.
+; The source line is |06DC36| BCS DrawSpriteShadow_conditional.
+; The source line is |06DDB4| JMP.w DrawSpriteShadow_conditional.
 DrawSpriteShadow_conditional:
 |06DC54| LDA.w $0E60,X
 |06DC57| AND.b #$10
@@ -18067,6 +19077,49 @@ DrawSpriteShadow_conditional:
 
 ;===================================================================================================
 
+; The source line is |059568| JSL DrawSpriteShadow_long.
+; The source line is |059FA7| JSL DrawSpriteShadow_long.
+; The source line is |05B805| JSL DrawSpriteShadow_long.
+; The source line is |05BE05| JSL DrawSpriteShadow_long.
+; The source line is |05E19E| JSL DrawSpriteShadow_long.
+; The source line is |05E39E| JSL DrawSpriteShadow_long.
+; The source line is |05E3EE| JSL DrawSpriteShadow_long.
+; The source line is |05EA6C| JSL DrawSpriteShadow_long.
+; The source line is |05EBC2| JSL DrawSpriteShadow_long.
+; The source line is |05F255| JSL DrawSpriteShadow_long.
+; The source line is |05F939| JSL DrawSpriteShadow_long.
+; The source line is |05FFFA| JSL DrawSpriteShadow_long.
+; The source line is |0DC0ED| JSL DrawSpriteShadow_long.
+; The source line is |0DC264| JSL DrawSpriteShadow_long.
+; The source line is |0DC3FC| JSL DrawSpriteShadow_long.
+; The source line is |0DC4A0| JSL DrawSpriteShadow_long.
+; The source line is |0DC506| JSL DrawSpriteShadow_long.
+; The source line is |0DC755| JSL DrawSpriteShadow_long.
+; The source line is |0DCDB9| JSL DrawSpriteShadow_long.
+; The source line is |0DCF43| JSL DrawSpriteShadow_long.
+; The source line is |0DD3D5| JSL DrawSpriteShadow_long.
+; The source line is |0DD578| JSL DrawSpriteShadow_long.
+; The source line is |0DD71C| JSL DrawSpriteShadow_long.
+; The source line is |0DDB01| JSL DrawSpriteShadow_long.
+; The source line is |0ED038| JSL DrawSpriteShadow_long.
+; The source line is |1AF94E| JSL DrawSpriteShadow_long.
+; The source line is |1D8230| JSL DrawSpriteShadow_long.
+; The source line is |1D889C| JSL DrawSpriteShadow_long.
+; The source line is |1DC40D| JSL DrawSpriteShadow_long.
+; The source line is |1DC5E9| JSL DrawSpriteShadow_long.
+; The source line is |1DC7E6| JSL DrawSpriteShadow_long.
+; The source line is |1DCCD5| JSL DrawSpriteShadow_long.
+; The source line is |1DDD76| JSL DrawSpriteShadow_long.
+; The source line is |1DF5CB| JSL DrawSpriteShadow_long.
+; The source line is |1DFE69| JSL DrawSpriteShadow_long.
+; The source line is |1EA45D| JSL DrawSpriteShadow_long.
+; The source line is |1EBB37| JSL DrawSpriteShadow_long.
+; The source line is |1EBCDD| JSL DrawSpriteShadow_long.
+; The source line is |1EC687| JSL DrawSpriteShadow_long.
+; The source line is |1EE2DE| JSL DrawSpriteShadow_long.
+; The source line is |1EE887| JSL DrawSpriteShadow_long.
+; The source line is |1EE8AB| JSL DrawSpriteShadow_long.
+; The source line is |1EEDB7| JSL DrawSpriteShadow_long.
 DrawSpriteShadow_long:
 |06DC5C| PHB
 |06DC5D| PHK
@@ -18080,6 +19133,14 @@ DrawSpriteShadow_long:
 
 ;===================================================================================================
 
+; The source line is |05C064| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |05C699| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |05D6B7| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1DD488| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1E9A66| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1EAE41| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1ECAE9| JSL DrawSpriteShadow_custom_height_long.
+; The source line is |1ED9C7| JSL DrawSpriteShadow_custom_height_long.
 DrawSpriteShadow_custom_height_long:
 |06DC64| PHB
 |06DC65| PHK
@@ -18093,11 +19154,28 @@ DrawSpriteShadow_custom_height_long:
 
 ;===================================================================================================
 
+; The source line is |069C23| JMP.w DrawSpriteShadow.
+; The source line is |069E23| JMP.w DrawSpriteShadow.
+; The source line is |069F09| JMP.w DrawSpriteShadow.
+; The source line is |06A217| JMP.w DrawSpriteShadow.
+; The source line is |06A3FD| JMP.w DrawSpriteShadow.
+; The source line is |06AF40| JMP.w DrawSpriteShadow.
+; The source line is |06B336| JMP.w DrawSpriteShadow.
+; The source line is |06B353| JMP.w DrawSpriteShadow.
+; The source line is |06B69A| JSR DrawSpriteShadow.
+; The source line is |06BDC6| JMP.w DrawSpriteShadow.
+; The source line is |06D368| JMP.w DrawSpriteShadow.
+; The source line is |06D807| JMP.w DrawSpriteShadow.
+; The source line is |06D9C5| JMP.w DrawSpriteShadow.
+; The source line is |06DC59| BNE DrawSpriteShadow.
+; The source line is |06DC5F| JSR DrawSpriteShadow.
 DrawSpriteShadow:
 |06DC6C| LDA.b #$0A
 
 ;===================================================================================================
 
+; The source line is |06DC67| JSR DrawSpriteShadow_custom_height.
+; The source line is |06DD3C| JMP.w DrawSpriteShadow_custom_height.
 DrawSpriteShadow_custom_height:
 |06DC6E| CLC
 |06DC6F| ADC.w $0D00,X
@@ -18211,6 +19289,15 @@ DrawSpriteShadow_custom_height:
 
 ;===================================================================================================
 
+; The source line is |06A276| JSR SpriteDraw_SingleSmall.
+; The source line is |06B17B| JSR SpriteDraw_SingleSmall.
+; The source line is |06BEC2| JSR SpriteDraw_SingleSmall.
+; The source line is |06BF1D| JSR SpriteDraw_SingleSmall.
+; The source line is |06BF8E| JSR SpriteDraw_SingleSmall.
+; The source line is |06C3AF| JSR SpriteDraw_SingleSmall.
+; The source line is |06D26F| JMP.w SpriteDraw_SingleSmall.
+; The source line is |06D86B| JSR SpriteDraw_SingleSmall.
+; The source line is |06DC03| JSR SpriteDraw_SingleSmall.
 SpriteDraw_SingleSmall:
 |06DCF7| JSR GetScreenCoordinates
 
@@ -18260,6 +19347,7 @@ SpriteDraw_SingleSmall:
 
 ;===================================================================================================
 
+; The source line is |06DD15| BCS SpriteDraw_SingleSmall_DoShadow.
 SpriteDraw_SingleSmall_DoShadow:
 |06DD33| LDA.w $0E60,X
 |06DD36| AND.b #$10
@@ -18273,6 +19361,7 @@ SpriteDraw_SingleSmall_DoShadow:
 
 ;===================================================================================================
 
+; The source line is |05FC04| JSL SpriteDraw_ThinAndTall_long.
 SpriteDraw_ThinAndTall_long:
 |06DD40| PHB
 |06DD41| PHK
@@ -18286,6 +19375,8 @@ SpriteDraw_ThinAndTall_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06D28C| JMP.w SpriteDraw_ThinAndTall.
+; The source line is |06DD43| JSR SpriteDraw_ThinAndTall.
 SpriteDraw_ThinAndTall:
 |06DD48| JSR GetScreenCoordinates
 
@@ -18379,6 +19470,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |06928E| dw Sprite_02_StalfosHead.
 Sprite_02_StalfosHead:
 ; interesting syncing of layers
 |06DDBF| LDA.b $EE
@@ -18516,6 +19608,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |068508| dw SpriteModule_Carried.
 SpriteModule_Carried:
 |06DE8B| LDA.w $040A
 |06DE8E| STA.w $0C9A,X
@@ -18672,6 +19765,8 @@ SpriteModule_Carried:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06DF42| BNE EXIT_06DF63.
+; The source line is |06DF78| BEQ EXIT_06DF63.
 #EXIT_06DF63:
 |06DF63| RTS
 
@@ -18697,6 +19792,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check for shadow
+; The source line is |06DF2D| JSR CarriedSprite_CheckForThrow.
 CarriedSprite_CheckForThrow:
 |06DF73| LDA.w $0010
 |06DF76| CMP.b #$0E
@@ -18789,6 +19886,10 @@ CarriedSprite_CheckForThrow:
 
 ;===================================================================================================
 
+; The source line is |059ED7| JSL ThrownSprite_TileAndSpriteInteraction_long.
+; The source line is |05BF4C| JSL ThrownSprite_TileAndSpriteInteraction_long.
+; The source line is |05EED1| JSL ThrownSprite_TileAndSpriteInteraction_long.
+; The source line is |1D8279| JSL ThrownSprite_TileAndSpriteInteraction_long.
 ThrownSprite_TileAndSpriteInteraction_long:
 |06DFF8| PHB
 |06DFF9| PHK
@@ -18802,6 +19903,7 @@ ThrownSprite_TileAndSpriteInteraction_long:
 
 ;===================================================================================================
 
+; The pointer table entry is |06850A| dw SpriteModule_Stunned.
 SpriteModule_Stunned:
 |06E000| JSR HandleFreezeAndStunTimer
 |06E003| JSR CheckIfActivePermissive_bank06
@@ -18836,6 +19938,8 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06DFFB| JSR ThrownSprite_TileAndSpriteInteraction.
+; The source line is |06E175| JMP.w ThrownSprite_TileAndSpriteInteraction.
 #ThrownSprite_TileAndSpriteInteraction:
 |06E030| LDA.w $0E70,X
 |06E033| AND.b #$0F
@@ -18908,6 +20012,8 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06E118| JMP.w SetOAMAllotmentTo4.
+; The source line is |06EFEA| JSR SetOAMAllotmentTo4.
 #SetOAMAllotmentTo4:
 |06E09B| LDA.b #$03
 |06E09D| STA.w $0E40,X
@@ -18930,6 +20036,7 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06E567| JMP.w Sprite_SetToFalling.
 #Sprite_SetToFalling:
 |06E0B1| LDA.b #$01 ; SPRITE STATE 01
 |06E0B3| STA.w $0DD0,X
@@ -19074,6 +20181,7 @@ SpriteModule_Stunned:
 
 ;===================================================================================================
 
+; The source line is |06AB5E| JSR ThrowableScenery_InteractWithSpritesAndTiles.
 ThrowableScenery_InteractWithSpritesAndTiles:
 |06E16A| JSR MoveSpriteXY_bank06
 
@@ -19087,6 +20195,7 @@ ThrowableScenery_InteractWithSpritesAndTiles:
 
 ;===================================================================================================
 
+; The source line is |06E166| JSR ThrownSprite_CheckDamageToSprites.
 ThrownSprite_CheckDamageToSprites:
 |06E178| LDA.w $0F10,X
 |06E17B| BNE EXIT_06E1B7
@@ -19130,11 +20239,15 @@ ThrownSprite_CheckDamageToSprites:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06E17B| BNE EXIT_06E1B7.
+; The source line is |06E183| BEQ EXIT_06E1B7.
+; The source line is |06E1EA| BCC EXIT_06E1B7.
 #EXIT_06E1B7:
 |06E1B7| RTS
 
 ;===================================================================================================
 
+; The source line is |06E1B0| JSR ThrownSprite_CheckDamageToSingleSprite.
 ThrownSprite_CheckDamageToSingleSprite:
 |06E1B8| LDA.w $0D10,X
 |06E1BB| STA.b $00
@@ -19179,7 +20292,7 @@ ThrownSprite_CheckDamageToSingleSprite:
 |06E1EA| BCC EXIT_06E1B7
 
 |06E1EC| LDA.w $0E20,Y
-|06E1EF| CMP.b #$3F ; SPRITE 3F - wtf why
+|06E1EF| CMP.b #$3F ; SPRITE 3F tutorial guard: tink and ricochet on overlap
 |06E1F1| BNE .not_tutorial_guard
 
 |06E1F3| JSL PlaceWeaponTinkAtSprite
@@ -19235,12 +20348,16 @@ ThrownSprite_CheckDamageToSingleSprite:
 
 ;===================================================================================================
 
+; The source line is |06B7D4| JSR ApplyRicochet.
+; The source line is |06E037| JSR ApplyRicochet.
+; The source line is |06E1F7| BRA ApplyRicochet.
 ApplyRicochet:
 |06E22F| JSR InvertSpeedXY
 |06E232| JSR HalveSpeedXY
 
 ;===================================================================================================
 
+; The source line is |06E0A1| JSR ThrowableScenery_TransmuteIfValid.
 ThrowableScenery_TransmuteIfValid:
 |06E235| LDA.w $0E20,X
 |06E238| CMP.b #$EC ; SPRITE EC
@@ -19250,6 +20367,8 @@ ThrowableScenery_TransmuteIfValid:
 
 ;===================================================================================================
 
+; The source line is |06813E| JSR TransmuteThrowableToDebris.
+; The source line is |06EFC5| JMP.w TransmuteThrowableToDebris.
 TransmuteThrowableToDebris:
 |06E23F| LDA.w $0DC0,X
 |06E242| BEQ .no_secret
@@ -19276,6 +20395,10 @@ TransmuteThrowableToDebris:
 
 ;===================================================================================================
 
+; The source line is |06A9AC| JSR ScheduleForBreakage.parameterized.
+; The source line is |06AC8F| JSR ScheduleForBreakage.
+; The source line is |06EE6C| JSR ScheduleForBreakage.
+; The source line is |06F1F9| JMP.w ScheduleForBreakage.
 ScheduleForBreakage:
 |06E260| LDA.b #$1F
 
@@ -19292,11 +20415,15 @@ ScheduleForBreakage:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06E23A| BNE EXIT_06E273.
 #EXIT_06E273:
 |06E273| RTS
 
 ;===================================================================================================
 
+; The source line is |06A7A1| JSR HalveSpeedXY.
+; The source line is |06A7A4| JSR HalveSpeedXY.
+; The source line is |06E232| JSR HalveSpeedXY.
 HalveSpeedXY:
 |06E274| LDA.w $0D50,X
 |06E277| ASL A
@@ -19310,6 +20437,7 @@ HalveSpeedXY:
 
 ;===================================================================================================
 
+; The source line is |06E259| LDA.w ThrownItemSFX,Y.
 ThrownItemSFX:
 |06E283| db $1F ; SFX2.1F
 |06E284| db $1F ; SFX2.1F
@@ -19323,6 +20451,7 @@ ThrownItemSFX:
 
 ;===================================================================================================
 
+; The source line is |06E0F9| JSR SpawnLeapingFish.
 SpawnLeapingFish:
 |06E28C| LDA.b #$D2 ; SPRITE D2
 |06E28E| JSL SpawnSpriteDynamically
@@ -19362,11 +20491,13 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06E000| JSR HandleFreezeAndStunTimer.
 HandleFreezeAndStunTimer:
 |06E2BC| JSL DrawRippleIfInWater
 
 ;===================================================================================================
 
+; The source line is |06DF64| JMP.w SpriteModule_Frozen.
 SpriteModule_Frozen:
 |06E2C0| JSR SpriteModule_Active
 
@@ -19509,6 +20640,7 @@ endpool
 ;---------------------------------------------------------------------------------------------------
 ; When being hit with hammer when frozen
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |0684F8| dw SpriteModule_Shatter.
 SpriteModule_Shatter:
 |06E399| LDA.w $0DF0,X
 |06E39C| BNE .delay
@@ -19622,6 +20754,38 @@ SpriteModule_Shatter:
 
 ;===================================================================================================
 
+; The source line is |05972A| JSL GetScreenCoordinates_long.
+; The source line is |059D7F| JSL GetScreenCoordinates_long.
+; The source line is |05A3A2| JSL GetScreenCoordinates_long.
+; The source line is |05B8BA| JSL GetScreenCoordinates_long.
+; The source line is |05E255| JSL GetScreenCoordinates_long.
+; The source line is |05E294| JSL GetScreenCoordinates_long.
+; The source line is |05E638| JSL GetScreenCoordinates_long.
+; The source line is |05FA50| JSL GetScreenCoordinates_long.
+; The source line is |0DBD40| JSL GetScreenCoordinates_long.
+; The source line is |0DC217| JSL GetScreenCoordinates_long.
+; The source line is |0DD982| JSL GetScreenCoordinates_long.
+; The source line is |0DDABB| JSL GetScreenCoordinates_long.
+; The source line is |1AFCB9| JSL GetScreenCoordinates_long.
+; The source line is |1D847E| JSL GetScreenCoordinates_long.
+; The source line is |1D85E5| JSL GetScreenCoordinates_long.
+; The source line is |1DA279| JSL GetScreenCoordinates_long.
+; The source line is |1DBD28| JSL GetScreenCoordinates_long.
+; The source line is |1DBDC6| JSL GetScreenCoordinates_long.
+; The source line is |1DC41C| JSL GetScreenCoordinates_long.
+; The source line is |1DC7EB| JSL GetScreenCoordinates_long.
+; The source line is |1DC869| JSL GetScreenCoordinates_long.
+; The source line is |1DE9AD| JSL GetScreenCoordinates_long.
+; The source line is |1DF822| JSL GetScreenCoordinates_long.
+; The source line is |1E90AC| JSL GetScreenCoordinates_long.
+; The source line is |1E9D56| JSL GetScreenCoordinates_long.
+; The source line is |1E9E80| JSL GetScreenCoordinates_long.
+; The source line is |1EAAAC| JSL GetScreenCoordinates_long.
+; The source line is |1EB209| JSL GetScreenCoordinates_long.
+; The source line is |1EE03E| JSL GetScreenCoordinates_long.
+; The source line is |1EE481| JSL GetScreenCoordinates_long.
+; The source line is |1EEE5A| JSL GetScreenCoordinates_long.
+; The source line is |1EFF78| JSL GetScreenCoordinates_long.
 GetScreenCoordinates_long:
 |06E41C| JSR GetScreenCoordinates_wrapper
 
@@ -19629,6 +20793,11 @@ GetScreenCoordinates_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C2ED| JSR GetScreenCoordinates_wrapper.
+; The source line is |06C32B| JSR GetScreenCoordinates_wrapper.
+; The source line is |06CBB4| JSR GetScreenCoordinates_wrapper.
+; The source line is |06D118| JSR GetScreenCoordinates_wrapper.
+; The source line is |06E41C| JSR GetScreenCoordinates_wrapper.
 GetScreenCoordinates_wrapper:
 |06E420| JSR GetScreenCoordinates
 
@@ -19636,6 +20805,29 @@ GetScreenCoordinates_wrapper:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06853B| JSR GetScreenCoordinates.
+; The source line is |06978D| JSR GetScreenCoordinates.
+; The source line is |06A72F| JSR GetScreenCoordinates.
+; The source line is |06AA50| JSR GetScreenCoordinates.
+; The source line is |06AB87| JSR GetScreenCoordinates.
+; The source line is |06ACAC| JSR GetScreenCoordinates.
+; The source line is |06B86F| JSR GetScreenCoordinates.
+; The source line is |06BB2D| JSR GetScreenCoordinates.
+; The source line is |06CB34| JSR GetScreenCoordinates.
+; The source line is |06CE4D| JSR GetScreenCoordinates.
+; The source line is |06D305| JSR GetScreenCoordinates.
+; The source line is |06D552| JSR GetScreenCoordinates.
+; The source line is |06D64B| JSR GetScreenCoordinates.
+; The source line is |06D7AE| JSR GetScreenCoordinates.
+; The source line is |06D95B| JSR GetScreenCoordinates.
+; The source line is |06DC18| JSR GetScreenCoordinates.
+; The source line is |06DCF7| JSR GetScreenCoordinates.
+; The source line is |06DD48| JSR GetScreenCoordinates.
+; The source line is |06E3D1| JSR GetScreenCoordinates.
+; The source line is |06E420| JSR GetScreenCoordinates.
+; The source line is |06FB3C| JSR GetScreenCoordinates.
+; The source line is |06FC24| JSR GetScreenCoordinates.
+; The source line is |06FE61| JSR GetScreenCoordinates.
 GetScreenCoordinates:
 |06E424| STZ.w $0F00,X
 
@@ -19738,6 +20930,12 @@ GetScreenCoordinates:
 
 ;===================================================================================================
 
+; The source line is |05B88D| JSL CheckSpriteTileCollision_long.
+; The source line is |06A7C6| JSL CheckSpriteTileCollision_long.
+; The source line is |06BCEE| JSL CheckSpriteTileCollision_long.
+; The source line is |06FFCD| JSL CheckSpriteTileCollision_long.
+; The source line is |1D8094| JSL CheckSpriteTileCollision_long.
+; The source line is |1E8B2E| JSL CheckSpriteTileCollision_long.
 CheckSpriteTileCollision_long:
 |06E49C| PHB
 |06E49D| PHK
@@ -19753,6 +20951,7 @@ CheckSpriteTileCollision_long:
 
 ;===================================================================================================
 
+; The source line is |06E4D1| BEQ CheckSpriteTileCollision_set_layer.
 CheckSpriteTileCollision_set_layer:
 |06E4A7| LDA.w $0FB6
 |06E4AA| STA.w $0F20,X
@@ -19761,11 +20960,38 @@ CheckSpriteTileCollision_set_layer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06E4B7| BMI CheckSpriteTileCollision_check_just_one.
+; The source line is |06E4BC| BEQ CheckSpriteTileCollision_check_just_one.
 CheckSpriteTileCollision_check_just_one:
 |06E4AE| JMP.w CheckSpriteTileCollisionSingleLayer
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |069571| JSR CheckSpriteTileCollision.
+; The source line is |069666| JSR CheckSpriteTileCollision.
+; The source line is |069839| JSR CheckSpriteTileCollision.
+; The source line is |0698FA| JSR CheckSpriteTileCollision.
+; The source line is |069CB6| JSR CheckSpriteTileCollision.
+; The source line is |069E67| JSR CheckSpriteTileCollision.
+; The source line is |06A04E| JSR CheckSpriteTileCollision.
+; The source line is |06A25A| JSR CheckSpriteTileCollision.
+; The source line is |06A303| JSR CheckSpriteTileCollision.
+; The source line is |06A496| JSR CheckSpriteTileCollision.
+; The source line is |06A8B8| JSR CheckSpriteTileCollision.
+; The source line is |06A976| JSR CheckSpriteTileCollision.
+; The source line is |06B79E| JSR CheckSpriteTileCollision.
+; The source line is |06C12A| JSR CheckSpriteTileCollision.
+; The source line is |06CBF9| JSR CheckSpriteTileCollision.
+; The source line is |06CC68| JSR CheckSpriteTileCollision.
+; The source line is |06D067| JSR CheckSpriteTileCollision.
+; The source line is |06D3FB| JSR CheckSpriteTileCollision.
+; The source line is |06D5EF| JSR CheckSpriteTileCollision.
+; The source line is |06D72C| JSR CheckSpriteTileCollision.
+; The source line is |06D88D| JSR CheckSpriteTileCollision.
+; The source line is |06D8ED| JSR CheckSpriteTileCollision.
+; The source line is |06E028| JSR CheckSpriteTileCollision.
+; The source line is |06E172| JSR CheckSpriteTileCollision.
+; The source line is |06E49F| JSR CheckSpriteTileCollision.
 CheckSpriteTileCollision:
 |06E4B1| STZ.w $0E70,X
 
@@ -19798,6 +21024,9 @@ CheckSpriteTileCollision:
 
 ;===================================================================================================
 
+; The source line is |06E4AE| JMP.w CheckSpriteTileCollisionSingleLayer.
+; The source line is |06E4C9| JSR CheckSpriteTileCollisionSingleLayer.
+; The source line is |06E4D6| JSR CheckSpriteTileCollisionSingleLayer.
 CheckSpriteTileCollisionSingleLayer:
 |06E4E1| LDA.w $0E40,X
 |06E4E4| AND.b #$20
@@ -19996,6 +21225,8 @@ CheckSpriteTileCollisionSingleLayer:
 
 ;===================================================================================================
 
+; The source line is |06E514| JSR CheckTileInDirection_horizontal.
+; The source line is |06E523| JSR CheckTileInDirection_horizontal.
 CheckTileInDirection_horizontal:
 |06E5BE| JSR CheckTileInDirection
 |06E5C1| BCC .exit
@@ -20032,6 +21263,8 @@ CheckTileInDirection_horizontal:
 
 ;===================================================================================================
 
+; The source line is |06E507| JSR CheckTileInDirection_vertical.
+; The source line is |06E51B| JSR CheckTileInDirection_vertical.
 CheckTileInDirection_vertical:
 |06E5F4| JSR CheckTileInDirection
 |06E5F7| BCC .exit
@@ -20068,6 +21301,7 @@ CheckTileInDirection_vertical:
 
 ;===================================================================================================
 
+; The source line is |06E594| JSR SpriteFall_AdjustPosition.
 SpriteFall_AdjustPosition:
 |06E62A| LDA.w $0310
 |06E62D| CLC
@@ -20157,6 +21391,14 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06E5BE| JSR CheckTileInDirection.
+; The source line is |06E5C3| LDA.w CheckTileInDirection.direction_flag,Y.
+; The source line is |06E5E4| ADC.w CheckTileInDirection.pushback_low,Y.
+; The source line is |06E5ED| ADC.w CheckTileInDirection.pushback_high,Y.
+; The source line is |06E5F4| JSR CheckTileInDirection.
+; The source line is |06E5F9| LDA.w CheckTileInDirection.direction_flag,Y.
+; The source line is |06E61A| ADC.w CheckTileInDirection.pushback_low,Y.
+; The source line is |06E623| ADC.w CheckTileInDirection.pushback_high,Y.
 CheckTileInDirection:
 |06E735| STY.b $08
 
@@ -20170,6 +21412,15 @@ CheckTileInDirection:
 
 ;===================================================================================================
 
+; Fairy
+; Arrghus
+; Kyameron
+; Hover
+; Calls .succeed_and_exit, which sets carry. This path may then clear the sprite and CLC.
+; The source line is |06E049| JSR CheckSpriteTileProperty.
+; The source line is |06E4EA| JSR CheckSpriteTileProperty.
+; The source line is |06E538| JSR CheckSpriteTileProperty.
+; The source line is |06FC8B| JSR CheckSpriteTileProperty.
 CheckSpriteTileProperty:
 |06E742| LDA.b $1B
 |06E744| BEQ .overworld
@@ -20399,8 +21650,7 @@ CheckSpriteTileProperty:
 ;---------------------------------------------------------------------------------------------------
 
 .off_screen
-; [WTF] this JSR is totally pointless and just sets the carry and loads Y.
-; It doesn't even save a byte really, because that SEC : SEP #$21 is stupid
+; Calls .succeed_and_exit, which sets carry. This path may then clear the sprite and CLC.
 |06E858| JSR .succeed_and_exit
 
 |06E85B| LDA.w $0E40,X
@@ -20435,7 +21685,7 @@ CheckSpriteTileProperty:
 ;---------------------------------------------------------------------------------------------------
 
 .succeed_and_exit
-|06E878| SEC ; useless wtf
+|06E878| SEC ; success return used by the tile-interaction callers
 |06E879| SEP #$21
 
 |06E87B| BRA .load_tile_prop_exit
@@ -20450,6 +21700,12 @@ CheckSpriteTileProperty:
 
 ;===================================================================================================
 
+; The source line is |05BB88| JSL GetTileType_long.
+; The source line is |06C231| JSL GetTileType_long.
+; The source line is |088A59| JSL GetTileType_long.
+; The source line is |088C9B| JSL GetTileType_long.
+; The source line is |09B8F5| JSL GetTileType_long.
+; The source line is |1EF7CC| JSL GetTileType_long.
 GetTileType_long:
 |06E881| PHB
 |06E882| PHK
@@ -20463,11 +21719,13 @@ GetTileType_long:
 
 ;===================================================================================================
 
+; The source line is |06E7A4| JSR GetTileTypeForSprite.
 GetTileTypeForSprite:
 |06E889| LDA.w $0F20,X
 
 ;===================================================================================================
 
+; The source line is |06E884| JSR GetTileType.
 GetTileType:
 |06E88C| CMP.b #$01
 
@@ -20551,7 +21809,7 @@ GetTileType:
 ;===================================================================================================
 
 pool CheckSlopedTileCollision
-; TODO analyze and better name
+; Slope height for each pixel X ($00-$07). Rows are TILETYPE $10-$13 after subtracting $10.
 .angle
 |06E8DC| db $07, $06, $05, $04, $03, $02, $01, $00
 |06E8E4| db $00, $01, $02, $03, $04, $05, $06, $07
@@ -20563,6 +21821,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088A87| JSL CheckSlopedTileCollision_long.
+; The source line is |088CB5| JSL CheckSlopedTileCollision_long.
 CheckSlopedTileCollision_long:
 |06E8FC| PHB
 |06E8FD| PHK
@@ -20576,6 +21836,9 @@ CheckSlopedTileCollision_long:
 
 ;===================================================================================================
 
+; The source line is |06E7CB| JSR CheckSlopedTileCollision.
+; The source line is |06E830| JSR CheckSlopedTileCollision.
+; The source line is |06E8FF| JSR CheckSlopedTileCollision.
 CheckSlopedTileCollision:
 |06E904| LDA.b $00
 |06E906| AND.b #$07
@@ -20600,7 +21863,7 @@ CheckSlopedTileCollision:
 
 |06E91F| LDA.b $06
 |06E921| CMP.b #$02
-|06E923| BCC .flip_comparison ; TODO elaborate
+|06E923| BCC .flip_comparison ; TILETYPE $10/$11 compare X against the slope height
 
 |06E925| LDA.b $04
 |06E927| CMP.w .angle,Y
@@ -20617,6 +21880,44 @@ CheckSlopedTileCollision:
 
 ;===================================================================================================
 
+; The source line is |0685F6| JSR MoveSpriteXY_bank06.
+; The source line is |06956E| JSR MoveSpriteXY_bank06.
+; The source line is |069663| JSR MoveSpriteXY_bank06.
+; The source line is |0696EB| JSR MoveSpriteXY_bank06.
+; The source line is |069836| JSR MoveSpriteXY_bank06.
+; The source line is |0698F7| JSR MoveSpriteXY_bank06.
+; The source line is |069CB3| JSR MoveSpriteXY_bank06.
+; The source line is |069E64| JSR MoveSpriteXY_bank06.
+; The source line is |06A04B| JSR MoveSpriteXY_bank06.
+; The source line is |06A300| JSR MoveSpriteXY_bank06.
+; The source line is |06A493| JSR MoveSpriteXY_bank06.
+; The source line is |06A53F| JSR MoveSpriteXY_bank06.
+; The source line is |06A62F| JSR MoveSpriteXY_bank06.
+; The source line is |06A79E| JSR MoveSpriteXY_bank06.
+; The source line is |06A7C3| JSR MoveSpriteXY_bank06.
+; The source line is |06A8B5| JSR MoveSpriteXY_bank06.
+; The source line is |06A973| JSR MoveSpriteXY_bank06.
+; The source line is |06B181| JSR MoveSpriteXY_bank06.
+; The source line is |06B223| JSR MoveSpriteXY_bank06.
+; The source line is |06B792| JSR MoveSpriteXY_bank06.
+; The source line is |06B7C8| JMP.w MoveSpriteXY_bank06.
+; The source line is |06B7F9| JSR MoveSpriteXY_bank06.
+; The source line is |06BF94| JSR MoveSpriteXY_bank06.
+; The source line is |06C124| JSR MoveSpriteXY_bank06.
+; The source line is |06CBF6| JSR MoveSpriteXY_bank06.
+; The source line is |06CC65| JSR MoveSpriteXY_bank06.
+; The source line is |06CED4| JSR MoveSpriteXY_bank06.
+; The source line is |06D05F| JSR MoveSpriteXY_bank06.
+; The source line is |06D3B5| JSR MoveSpriteXY_bank06.
+; The source line is |06D5E5| JSR MoveSpriteXY_bank06.
+; The source line is |06D71E| JSR MoveSpriteXY_bank06.
+; The source line is |06D88A| JSR MoveSpriteXY_bank06.
+; The source line is |06D8EA| JSR MoveSpriteXY_bank06.
+; The source line is |06DE02| JSR MoveSpriteXY_bank06.
+; The source line is |06E020| JSR MoveSpriteXY_bank06.
+; The source line is |06E16A| JSR MoveSpriteXY_bank06.
+; The source line is |06FCB9| JSR MoveSpriteXY_bank06.
+; The source line is |06FFEC| JSR MoveSpriteXY_bank06.
 MoveSpriteXY_bank06:
 |06E932| JSR MoveSpriteX_bank06
 
@@ -20624,6 +21925,9 @@ MoveSpriteXY_bank06:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A2AB| JSR MoveSpriteX_bank06.
+; The source line is |06E337| JSR MoveSpriteX_bank06.
+; The source line is |06E932| JSR MoveSpriteX_bank06.
 MoveSpriteX_bank06:
 |06E938| TXA
 |06E939| CLC
@@ -20638,6 +21942,9 @@ MoveSpriteX_bank06:
 
 ;===================================================================================================
 
+; The source line is |0691E8| JSR MoveSpriteY_bank06.
+; The source line is |06E935| JMP.w MoveSpriteY_bank06.
+; The source line is |06E93D| JSR MoveSpriteY_bank06.
 MoveSpriteY_bank06:
 |06E944| LDA.w $0D40,X
 |06E947| BEQ .exit
@@ -20680,6 +21987,23 @@ MoveSpriteY_bank06:
 
 ;===================================================================================================
 
+; The source line is |0685F9| JSR MoveSpriteZ_bank06.
+; The source line is |06970B| JSR MoveSpriteZ_bank06.
+; The source line is |069CDE| JSR MoveSpriteZ_bank06.
+; The source line is |069E72| JSR MoveSpriteZ_bank06.
+; The source line is |06A6C6| JSR MoveSpriteZ_bank06.
+; The source line is |06A7C0| JSR MoveSpriteZ_bank06.
+; The source line is |06AE6B| JSR MoveSpriteZ_bank06.
+; The source line is |06B184| JSR MoveSpriteZ_bank06.
+; The source line is |06B28C| JSR MoveSpriteZ_bank06.
+; The source line is |06B35F| JSR MoveSpriteZ_bank06.
+; The source line is |06B7F6| JSR MoveSpriteZ_bank06.
+; The source line is |06BEDD| JSR MoveSpriteZ_bank06.
+; The source line is |06BF97| JSR MoveSpriteZ_bank06.
+; The source line is |06CED7| JSR MoveSpriteZ_bank06.
+; The source line is |06D05C| JSR MoveSpriteZ_bank06.
+; The source line is |06D87A| JSR MoveSpriteZ_bank06.
+; The source line is |06E06C| JSR MoveSpriteZ_bank06.
 MoveSpriteZ_bank06:
 |06E972| LDA.w $0F80,X
 
@@ -20713,6 +22037,7 @@ MoveSpriteZ_bank06:
 
 ;===================================================================================================
 
+; The source line is |06E99B| BEQ ProjectSpriteSpeedTowardsLink_InstantExit.
 ProjectSpriteSpeedTowardsLink_InstantExit:
 |06E994| STZ.b $00
 
@@ -20720,6 +22045,17 @@ ProjectSpriteSpeedTowardsLink_InstantExit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06A4A3| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06A716| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06A987| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06D6F9| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06DE13| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06DE42| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EA0A| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EA23| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EBD4| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06EC4A| JSR ProjectSpriteSpeedTowardsLink.
+; The source line is |06F68F| JSR ProjectSpriteSpeedTowardsLink.
 ProjectSpriteSpeedTowardsLink:
 |06E997| STA.b $01
 
@@ -20837,6 +22173,14 @@ ProjectSpriteSpeedTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |068DBC| JSR ApplySpeedTowardsLink.
+; The source line is |0698C2| JSR ApplySpeedTowardsLink.
+; The source line is |069E52| JSR ApplySpeedTowardsLink.
+; The source line is |06A850| JSR ApplySpeedTowardsLink.
+; The source line is |06A9F3| JSR ApplySpeedTowardsLink.
+; The source line is |06CBF3| JSR ApplySpeedTowardsLink.
+; The source line is |06CC62| JSR ApplySpeedTowardsLink.
+; The source line is |06EA1B| JSR ApplySpeedTowardsLink.
 ApplySpeedTowardsLink:
 |06EA0A| JSR ProjectSpriteSpeedTowardsLink
 
@@ -20850,6 +22194,45 @@ ApplySpeedTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |05858D| JSL ApplySpeedTowardsLink_long.
+; The source line is |059003| JSL ApplySpeedTowardsLink_long.
+; The source line is |0595AE| JSL ApplySpeedTowardsLink_long.
+; The source line is |059E2C| JSL ApplySpeedTowardsLink_long.
+; The source line is |05B0A7| JSL ApplySpeedTowardsLink_long.
+; The source line is |05B7DA| JSL ApplySpeedTowardsLink_long.
+; The source line is |05B94E| JSL ApplySpeedTowardsLink_long.
+; The source line is |05BFF3| JSL ApplySpeedTowardsLink_long.
+; The source line is |05C523| JSL ApplySpeedTowardsLink_long.
+; The source line is |05CC12| JSL ApplySpeedTowardsLink_long.
+; The source line is |05CC97| JSL ApplySpeedTowardsLink_long.
+; The source line is |0DDA4E| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D81BB| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D82F7| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D8650| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D8C81| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D91AF| JSL ApplySpeedTowardsLink_long.
+; The source line is |1D939E| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DB379| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DBF64| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DC44A| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DC987| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DD85B| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DDDF8| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DE5BF| JSL ApplySpeedTowardsLink_long.
+; The source line is |1DEFB9| JSL ApplySpeedTowardsLink_long.
+; The source line is |1E938E| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EAC08| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EB0B8| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EB148| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EBC58| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EBF6F| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EC58F| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED2DA| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED2FB| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED5A4| JSL ApplySpeedTowardsLink_long.
+; The source line is |1ED5C3| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EDA48| JSL ApplySpeedTowardsLink_long.
+; The source line is |1EDB02| JSL ApplySpeedTowardsLink_long.
 ApplySpeedTowardsLink_long:
 |06EA18| PHB
 |06EA19| PHK
@@ -20863,6 +22246,29 @@ ApplySpeedTowardsLink_long:
 
 ;===================================================================================================
 
+; The source line is |03EB08| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |03EB20| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1D8AE0| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DA183| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DAEB2| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DAEFD| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DB431| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DC30B| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DCAFA| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DD7A1| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DDCDB| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DDE23| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DDE6E| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DF981| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1DFB35| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E83BF| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E8C56| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E8EA7| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E9119| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E9552| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1E9616| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1EA9A0| JSL ProjectSpriteSpeedTowardsLink_long.
+; The source line is |1EB606| JSL ProjectSpriteSpeedTowardsLink_long.
 ProjectSpriteSpeedTowardsLink_long:
 |06EA20| PHB
 |06EA21| PHK
@@ -20876,6 +22282,39 @@ ProjectSpriteSpeedTowardsLink_long:
 
 ;===================================================================================================
 
+; The source line is |05A1A5| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05A4B9| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05BEC3| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05CFDA| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |05E811| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |08E2B8| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8713| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8986| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8B42| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8B5D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D8B6D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D9561| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1D9E2D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DB2D7| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DBFCE| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DCA69| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DCE4C| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DE7F9| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1DE84A| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EAA2B| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EB965| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1ED442| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1ED75D| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EDDC3| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EDF64| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EE35B| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EE442| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EE5D4| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EEA80| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EEBDA| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EECD7| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EF55F| JSL ProjectSpriteSpeedTowardsLocation_long.
+; The source line is |1EFD94| JSL ProjectSpriteSpeedTowardsLocation_long.
 ProjectSpriteSpeedTowardsLocation_long:
 |06EA28| PHB
 |06EA29| PHK
@@ -20889,6 +22328,7 @@ ProjectSpriteSpeedTowardsLocation_long:
 
 ;===================================================================================================
 
+; The source line is |06EA37| BEQ ProjectSpriteSpeedTowardsLocation_InstantExit.
 ProjectSpriteSpeedTowardsLocation_InstantExit:
 |06EA30| STZ.b $00
 
@@ -20896,6 +22336,8 @@ ProjectSpriteSpeedTowardsLocation_InstantExit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C2D9| JSR ProjectSpriteSpeedTowardsLocation.
+; The source line is |06EA2B| JSR ProjectSpriteSpeedTowardsLocation.
 ProjectSpriteSpeedTowardsLocation:
 |06EA33| STA.b $01
 
@@ -21021,6 +22463,11 @@ ProjectSpriteSpeedTowardsLocation:
 ;   2 - down
 ;   3 - up
 ;===================================================================================================
+; The source line is |05F93F| JSL GetDirectionTowardsLink_long.
+; The source line is |0DC313| JSL GetDirectionTowardsLink_long.
+; The source line is |0DCB57| JSL GetDirectionTowardsLink_long.
+; The source line is |1DE893| JSL GetDirectionTowardsLink_long.
+; The source line is |1EFE5D| JSL GetDirectionTowardsLink_long.
 GetDirectionTowardsLink_long:
 |06EAA6| JSR GetDirectionTowardsLink
 
@@ -21028,6 +22475,17 @@ GetDirectionTowardsLink_long:
 
 ;===================================================================================================
 
+; The source line is |068FFE| JSR GetDirectionTowardsLink.
+; The source line is |069543| JSR GetDirectionTowardsLink.
+; The source line is |06995A| JSR GetDirectionTowardsLink.
+; The source line is |069997| JSR GetDirectionTowardsLink.
+; The source line is |069FE8| JSR GetDirectionTowardsLink.
+; The source line is |06A885| JSR GetDirectionTowardsLink.
+; The source line is |06BC8A| JSR GetDirectionTowardsLink.
+; The source line is |06C143| JSR GetDirectionTowardsLink.
+; The source line is |06C1A6| JSR GetDirectionTowardsLink.
+; The source line is |06EAA6| JSR GetDirectionTowardsLink.
+; The source line is |06F2A5| JSR GetDirectionTowardsLink.
 GetDirectionTowardsLink:
 |06EAAA| JSR GetXDisplacementFromLink
 |06EAAD| STY.b $00
@@ -21071,6 +22529,9 @@ GetDirectionTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |05F944| JSL GetXDisplacementFromLink_long.
+; The source line is |1DE898| JSL GetXDisplacementFromLink_long.
+; The source line is |1EFE62| JSL GetXDisplacementFromLink_long.
 GetXDisplacementFromLink_long:
 |06EAD3| JSR GetXDisplacementFromLink
 
@@ -21078,6 +22539,13 @@ GetXDisplacementFromLink_long:
 
 ;===================================================================================================
 
+; The source line is |068BA5| JSR GetXDisplacementFromLink.
+; The source line is |068ED9| JSR GetXDisplacementFromLink.
+; The source line is |069C96| JSR GetXDisplacementFromLink.
+; The source line is |06E9AD| JSR GetXDisplacementFromLink.
+; The source line is |06EAAA| JSR GetXDisplacementFromLink.
+; The source line is |06EAD3| JSR GetXDisplacementFromLink.
+; The source line is |06F879| JSR GetXDisplacementFromLink.
 GetXDisplacementFromLink:
 |06EAD7| LDY.b #$00
 
@@ -21097,6 +22565,9 @@ GetXDisplacementFromLink:
 
 ;===================================================================================================
 
+; The source line is |05F949| JSL GetYDisplacementFromLink_long.
+; The source line is |1DE89D| JSL GetYDisplacementFromLink_long.
+; The source line is |1EFE67| JSL GetYDisplacementFromLink_long.
 GetYDisplacementFromLink_long:
 |06EAEA| JSR GetYDisplacementFromLink
 
@@ -21104,6 +22575,12 @@ GetYDisplacementFromLink_long:
 
 ;===================================================================================================
 
+; The source line is |069736| JSR GetYDisplacementFromLink.
+; The source line is |069C8F| JSR GetYDisplacementFromLink.
+; The source line is |06E99F| JSR GetYDisplacementFromLink.
+; The source line is |06EAAF| JSR GetYDisplacementFromLink.
+; The source line is |06EAEA| JSR GetYDisplacementFromLink.
+; The source line is |06F885| JSR GetYDisplacementFromLink.
 GetYDisplacementFromLink: 
 |06EAEE| LDY.b #$00
 
@@ -21138,6 +22615,8 @@ GetYDisplacementFromLink:
 
 ;===================================================================================================
 
+; The source line is |06EA49| JSR GetXDisplacement.
+; The source line is |06EB39| JSR GetXDisplacement.
 GetXDisplacement:
 |06EB10| LDY.b #$00
 
@@ -21157,6 +22636,8 @@ GetXDisplacement:
 
 ;===================================================================================================
 
+; The source line is |06EA3B| JSR GetYDisplacement.
+; The source line is |06EB3E| JSR GetYDisplacement.
 GetYDisplacement:
 |06EB23| LDY.b #$00
 
@@ -21176,6 +22657,7 @@ GetYDisplacement:
 
 ;===================================================================================================
 
+; The source line is |1DCA1B| JSL GetDirectionTowardsPoint.
 GetDirectionTowardsPoint:
 |06EB36| PHB
 |06EB37| PHK
@@ -21226,8 +22708,12 @@ GetDirectionTowardsPoint:
 |06EB63| RTL
 
 ;===================================================================================================
-; TODO rename I think?
+; Sword/hitbox clash: recoils the sprite and Link, places a tink, and may fall through to damage
 ;===================================================================================================
+; The source line is |05B02D| JSL ParrySwordAttacks.
+; The source line is |05C25F| JSL ParrySwordAttacks.
+; The source line is |05CBE9| JSL ParrySwordAttacks.
+; The source line is |05CC6E| JSL ParrySwordAttacks.
 ParrySwordAttacks:
 |06EB64| PHB
 |06EB65| PHK
@@ -21357,6 +22843,11 @@ ParrySwordAttacks:
 
 ;===================================================================================================
 
+; Aga always zaps
+; sword 4+ means no zap
+; The source line is |06EC02| BCS TestSwordDamage.
+; The source line is |06F343| JSR TestSwordDamage.
+; The source line is |06F3AF| JSR TestSwordDamage.
 TestSwordDamage:
 |06EC08| LDA.w $0E20,X
 
@@ -21435,6 +22926,9 @@ TestSwordDamage:
 
 ;===================================================================================================
 
+; The source line is |08AC09| JSL CheckMedallionDamageToSprite.
+; The source line is |08B2A2| JSL CheckMedallionDamageToSprite.
+; The source line is |08B6B9| JSL CheckMedallionDamageToSprite.
 CheckMedallionDamageToSprite:
 |06EC62| LDA.w $0C4A,X
 |06EC65| STA.w $0FB5
@@ -21461,6 +22955,7 @@ CheckMedallionDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06ECC5| LDA.l AncillaDamageClasses,X.
 AncillaDamageClasses:
 |06EC84| db $06 ; NOTHING
 |06EC85| db $01 ; SOMARIA BULLET
@@ -21522,6 +23017,9 @@ AncillaDamageClasses:
 
 ;===================================================================================================
 
+; The source line is |088309| JSL CheckAncillaDamageToSprite.
+; The source line is |088E60| JSL CheckAncillaDamageToSprite.
+; The source line is |08E2D1| JSL CheckAncillaDamageToSprite.
 CheckAncillaDamageToSprite:
 |06ECBD| LDY.w $0EF0,X
 |06ECC0| BPL CheckAncillaDamageToSprite_aggressive
@@ -21530,6 +23028,8 @@ CheckAncillaDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06EC7C| JSL CheckAncillaDamageToSprite_aggressive.
+; The source line is |06ECC0| BPL CheckAncillaDamageToSprite_aggressive.
 CheckAncillaDamageToSprite_aggressive:
 |06ECC3| PHX
 
@@ -21561,6 +23061,13 @@ CheckAncillaDamageToSprite_aggressive:
 
 ;===================================================================================================
 
+; The source line is |05BE86| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |06E216| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |06E845| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |06ECCC| BNE CheckAncillaDamageToSprite_preset.
+; The source line is |06ECD6| BCC CheckAncillaDamageToSprite_preset.
+; The source line is |08BBD6| JSL CheckAncillaDamageToSprite_preset.
+; The source line is |0DD677| JSL CheckAncillaDamageToSprite_preset.
 #CheckAncillaDamageToSprite_preset:
 |06ECE6| CMP.b #$0F
 |06ECE8| BNE .not_quake_against_airborne
@@ -21644,6 +23151,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; if dashing, use same as slash
+; force class 3 damage for hammer
+; The source line is |06EC5D| JSL CheckSwordDamageToSprite.
 CheckSwordDamageToSprite:
 |06ED45| LDA.w $0E60,X
 |06ED48| AND.b #$40
@@ -21709,6 +23219,8 @@ CheckSwordDamageToSprite:
 
 ;===================================================================================================
 
+; These high ID sprites just take no damage
+; The source line is |06ED37| BRA ApplyDamageToSprite.
 ApplyDamageToSprite:
 |06ED8F| STA.b $00
 
@@ -21767,6 +23279,8 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; [WEIRD] powder can reset damage, and it's intentional
+; The source line is |1EDAC3| JSL DamageAgahnimWithBalls.
 #DamageAgahnimWithBalls:
 |06EDCB| CMP.b #$F9
 |06EDCD| BNE .dont_fairyize
@@ -21882,6 +23396,7 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; The source line is |06B7AB| JSL SpriteArrow_StickToWall.
 #SpriteArrow_StickToWall:
 |06EE66| LDA.b #$05 ; SFX2.05
 |06EE68| JSL QueueSpriteSFX2WithPan
@@ -21972,6 +23487,10 @@ ApplyDamageToSprite:
 
 ;===================================================================================================
 
+; Sprite $23 RED BARI becomes $24 BLUE BARI on this stun path
+; but they can only be stunned by quake
+; which doesn't work on floating enemies
+; The source line is |06847E| JSR HandleSpriteDamageApplication.
 HandleSpriteDamageApplication:
 |06EECE| LDA.w $0DD0,X
 |06EED1| CMP.b #$09 ; SPRITE STATE 09, SPRITE STATE 0A, SPRITE STATE 0B
@@ -22065,7 +23584,7 @@ HandleSpriteDamageApplication:
 |06EF4E| LDA.w .stun_timers,Y
 |06EF51| STA.w $0B58,X
 
-; [WTF] Red bari become blue when stunned
+; Sprite $23 RED BARI becomes $24 BLUE BARI on this stun path
 ; but they can only be stunned by quake
 ; which doesn't work on floating enemies
 |06EF54| LDA.w $0E20,X
@@ -22179,6 +23698,8 @@ HandleSpriteDamageApplication:
 
 ;===================================================================================================
 
+; The source line is |06D5F7| JSR PrepareSpriteToDie.
+; The source line is |06F1F2| JSR PrepareSpriteToDie.
 #PrepareSpriteToDie:
 |06EFE0| LDA.b #$06 ; SPRITE STATE 06
 |06EFE2| STA.w $0DD0,X
@@ -22195,6 +23716,9 @@ HandleSpriteDamageApplication:
 
 ;===================================================================================================
 
+; The source line is |06EFDE| BNE AttemptKillingOfKin.
+; The source line is |06F029| BNE AttemptKillingOfKin.not_octoballoon.
+; The source line is |06F09D| BNE AttemptKillingOfKin.not_octoballoon.
 AttemptKillingOfKin:
 |06EFEE| CMP.b #$92 ; SPRITE 92
 |06EFF0| BNE .not_helmasaur_king
@@ -22252,6 +23776,7 @@ AttemptKillingOfKin:
 
 ;===================================================================================================
 
+; The source line is |06D6E7| JMP.w OctoballoonEXPLOSIONTIME.
 #OctoballoonEXPLOSIONTIME:
 |06F02B| STZ.w $0EF0,X
 
@@ -22282,11 +23807,13 @@ AttemptKillingOfKin:
 
 ;===================================================================================================
 
+; No label references this RTS.
 #UNREACHABLE_06F04B:
 |06F04B| RTS
 
 ;===================================================================================================
 
+; The source line is |06F01A| BEQ MoldormScreamAndDie.
 #MoldormScreamAndDie:
 |06F04C| LDA.b #$03
 |06F04E| STA.w $0D80,X
@@ -22326,6 +23853,7 @@ AttemptKillingOfKin:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F016| BEQ LanmolasScreamAndDie.
 #LanmolasScreamAndDie:
 |06F07A| LDA.b #$05
 |06F07C| STA.w $0D80,X
@@ -22335,6 +23863,7 @@ AttemptKillingOfKin:
 
 ;===================================================================================================
 
+; The source line is |06F012| BEQ ArmosKnightScreamAndDie.
 ArmosKnightScreamAndDie:
 |06F083| LDA.b #$23
 |06F085| STA.w $0DF0,X
@@ -22345,6 +23874,13 @@ ArmosKnightScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06EFFB| JMP.w RoarAndDisableMenu.
+; The source line is |06F05B| BRA RoarAndDisableMenu.
+; The source line is |06F078| BRA RoarAndDisableMenu.
+; The source line is |06F0C1| BRA RoarAndDisableMenu.
+; The source line is |06F0D2| BRA RoarAndDisableMenu.
+; The source line is |06F0F4| JMP.w RoarAndDisableMenu.
+; The source line is |06F10E| JMP.w RoarAndDisableMenu.
 #RoarAndDisableMenu:
 |06F08D| INC.w $0FFC
 
@@ -22358,6 +23894,7 @@ ArmosKnightScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F025| BEQ RedBariDeathSplit.
 RedBariDeathSplit:
 |06F09A| LDA.w $0DB0,X
 |06F09D| BNE AttemptKillingOfKin.not_octoballoon
@@ -22377,6 +23914,7 @@ RedBariDeathSplit:
 
 ;===================================================================================================
 
+; The source line is |06F00D| JMP.w SidenexxScreamAndDie.
 SidenexxScreamAndDie:
 |06F0B2| LDA.b #$80
 |06F0B4| STA.w $0D80,X
@@ -22391,6 +23929,7 @@ SidenexxScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F002| JMP.w TrinexxRockScreamAndDie.
 TrinexxRockScreamAndDie:
 |06F0C3| LDA.b #$80
 |06F0C5| STA.w $0D80,X
@@ -22405,6 +23944,7 @@ TrinexxRockScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F020| JMP.w AgahnimScreamAndDie.
 AgahnimScreamAndDie:
 |06F0D4| JSL KillFellowSprites
 
@@ -22446,6 +23986,7 @@ AgahnimScreamAndDie:
 
 ;===================================================================================================
 
+; The source line is |06F048| JMP.w StandardTimeToDie.
 StandardTimeToDie:
 |06F111| LDA.w $0E40,X
 |06F114| CLC
@@ -22465,6 +24006,26 @@ StandardTimeToDie:
 ;===================================================================================================
 ; Tests if the sprite in slot X overlaps with Link's hitbox
 ;===================================================================================================
+; The source line is |058F6C| JSL CheckDamageToLink_long.
+; The source line is |0593B1| JSL CheckDamageToLink_long.
+; The source line is |05969C| JSL CheckDamageToLink_long.
+; The source line is |05AB97| JSL CheckDamageToLink_long.
+; The source line is |05B051| JSL CheckDamageToLink_long.
+; The source line is |05BE39| JSL CheckDamageToLink_long.
+; The source line is |05C263| JSL CheckDamageToLink_long.
+; The source line is |05CBF6| JSL CheckDamageToLink_long.
+; The source line is |05CC7B| JSL CheckDamageToLink_long.
+; The source line is |1D80AF| JSL CheckDamageToLink_long.
+; The source line is |1D8634| JSL CheckDamageToLink_long.
+; The source line is |1D8BDD| JSL CheckDamageToLink_long.
+; The source line is |1DC215| JSL CheckDamageToLink_long.
+; The source line is |1DC9C7| JSL CheckDamageToLink_long.
+; The source line is |1DCD51| JSL CheckDamageToLink_long.
+; The source line is |1DD795| JSL CheckDamageToLink_long.
+; The source line is |1DE7A8| JSL CheckDamageToLink_long.
+; The source line is |1DF3E9| JSL CheckDamageToLink_long.
+; The source line is |1E8E24| JSL CheckDamageToLink_long.
+; The source line is |1EC265| JSL CheckDamageToLink_long.
 CheckDamageToLink_long:
 |06F127| PHB
 |06F128| PHK
@@ -22478,6 +24039,60 @@ CheckDamageToLink_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05822B| JSL CheckDamageToLink_same_layer_long.
+; The source line is |058288| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05836E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |058576| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05890E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |059218| JSL CheckDamageToLink_same_layer_long.
+; The source line is |059573| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05A124| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05AFAE| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05B79D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05D743| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05D999| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05DBA6| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05DF26| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E1AD| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E1F6| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E262| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E2A1| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E40A| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E4AD| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E6E8| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E8D1| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05E904| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05ECD9| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05EE82| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05EFBF| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F083| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F31E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F64E| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F6B0| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F74D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05F7F2| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FA71| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FB07| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FC0B| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FCA5| JSL CheckDamageToLink_same_layer_long.
+; The source line is |05FD5D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |0DC38C| JSL CheckDamageToLink_same_layer_long.
+; The source line is |0DC770| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1AF5BB| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1AFC3F| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1D8154| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DA28D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DCAF2| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DDF61| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1DF971| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EA46F| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EA98F| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EE063| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EE09D| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EE4A9| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EEECD| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EF389| JSL CheckDamageToLink_same_layer_long.
+; The source line is |1EF4EE| JSL CheckDamageToLink_same_layer_long.
 CheckDamageToLink_same_layer_long:
 |06F12F| PHB
 |06F130| PHK
@@ -22491,6 +24106,8 @@ CheckDamageToLink_same_layer_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1EF71A| JSL CheckDamageToLink_ignore_layer_long.
+; The source line is |1EFBB9| JSL CheckDamageToLink_ignore_layer_long.
 CheckDamageToLink_ignore_layer_long:
 |06F137| PHB
 |06F138| PHK
@@ -22504,6 +24121,10 @@ CheckDamageToLink_ignore_layer_long:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F1A2| LDA.w SpriteToLinkDirections.standing,Y.
+; The source line is |06F1A8| CMP.w SpriteToLinkDirections.opposing2,Y.
+; The source line is |06F2A8| LDA.w SpriteToLinkDirections.opposing,Y.
+; The source line is |06F332| CMP.w SpriteToLinkDirections.opposing2,Y.
 SpriteToLinkDirections:
 .opposing
 |06F13F| db $04, $06, $00, $02
@@ -22516,12 +24137,21 @@ SpriteToLinkDirections:
 
 ;===================================================================================================
 
+; The source line is |06A51A| JSR CheckDamageToLink.
+; The source line is |06A641| JSR CheckDamageToLink.
+; The source line is |06A936| JSR CheckDamageToLink.
+; The source line is |06CFC8| JSR CheckDamageToLink.
+; The source line is |06D5E2| JSR CheckDamageToLink.
+; The source line is |06D721| JSR CheckDamageToLink.
+; The source line is |06D896| JSR CheckDamageToLink.
+; The source line is |06F12A| JSR CheckDamageToLink.
 CheckDamageToLink:
 |06F14B| LDA.w $037B ; invulnerability flag
 |06F14E| BNE .no_damage
 
 ;===================================================================================================
 
+; The source line is |06D123| JSR CheckDamageToLink_staggered.
 #CheckDamageToLink_staggered:
 |06F150| TXA ; get the sprite's frame rule to limit damage
 |06F151| EOR.b $1A ; to every 4 frames
@@ -22532,6 +24162,16 @@ CheckDamageToLink:
 
 ;===================================================================================================
 
+; The source line is |0694D4| JSR CheckDamageToLink_same_layer.
+; The source line is |06B45F| JSR CheckDamageToLink_same_layer.
+; The source line is |06B796| JSR CheckDamageToLink_same_layer.
+; The source line is |06B8F9| JSR CheckDamageToLink_same_layer.
+; The source line is |06B970| JSR CheckDamageToLink_same_layer.
+; The source line is |06BCA4| JSR CheckDamageToLink_same_layer.
+; The source line is |06BDE4| JSR CheckDamageToLink_same_layer.
+; The source line is |06BE07| JSR CheckDamageToLink_same_layer.
+; The source line is |06C130| JSR CheckDamageToLink_same_layer.
+; The source line is |06F132| JSR CheckDamageToLink_same_layer.
 #CheckDamageToLink_same_layer:
 |06F15A| LDA.w $00EE ; are Link and enemy on the same layer?
 |06F15D| CMP.w $0F20,X
@@ -22541,6 +24181,7 @@ CheckDamageToLink:
 ; this right here is a really weird check that probably never comes up...
 ; apparently, sprites with hitbox 0 have a completely unique method for hitbox?
 ; unless they have one of the other bits in this variable set...
+; The source line is |06F13A| JSR CheckDamageToLink_ignore_layer.
 #CheckDamageToLink_ignore_layer:
 |06F162| LDA.w $0F60,X
 |06F165| BEQ .use_fast_hitbox_0
@@ -22666,6 +24307,7 @@ CheckDamageToLink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry. It clears carry and returns.
 #UNREACHABLE_06F1F7:
 |06F1F7| CLC
 
@@ -22680,6 +24322,7 @@ CheckDamageToLink:
 ; Why is this different? Was hitbox 00 meant to be faster?
 ; this only even runs when other bits (e.g. statis) are unset as well.
 ;===================================================================================================
+; The source line is |06F172| JSR SetupSpriteHitbox00.
 SetupSpriteHitbox00:
 |06F1FC| LDA.w $0F70,X
 |06F1FF| STA.b $0C
@@ -22721,6 +24364,8 @@ SetupSpriteHitbox00:
 
 ;===================================================================================================
 
+; The source line is |06A6B4| JSR Sprite_CheckIfLifted.
+; The source line is |06E15C| JSR Sprite_CheckIfLifted.
 Sprite_CheckIfLifted:
 |06F22E| LDA.b $11
 |06F230| ORA.b $3C
@@ -22758,6 +24403,9 @@ Sprite_CheckIfLifted:
 
 ;===================================================================================================
 
+; The source line is |06AA1C| JSR Sprite_CheckIfLifted_permissive.
+; The source line is |06F24F| BEQ Sprite_CheckIfLifted_permissive.
+; The source line is |06F253| BEQ Sprite_CheckIfLifted_permissive.
 #Sprite_CheckIfLifted_permissive:
 |06F25D| LDA.w $0372
 |06F260| BNE EXIT_06F2AF
@@ -22813,11 +24461,47 @@ Sprite_CheckIfLifted:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F235| BNE EXIT_06F2AF.
+; The source line is |06F23C| BNE EXIT_06F2AF.
+; The source line is |06F245| BEQ EXIT_06F2AF.
+; The source line is |06F25B| BNE EXIT_06F2AF.
+; The source line is |06F260| BNE EXIT_06F2AF.
+; The source line is |06F274| BCC EXIT_06F2AF.
+; The source line is |06F2E1| BNE EXIT_06F2AF.
 #EXIT_06F2AF:
 |06F2AF| RTS
 
 ;===================================================================================================
 
+; The source line is |059E66| JSL CheckDamageFromLink_long.
+; The source line is |05A120| JSL CheckDamageFromLink_long.
+; The source line is |05AB93| JSL CheckDamageFromLink_long.
+; The source line is |05BF3E| JSL CheckDamageFromLink_long.
+; The source line is |05D223| JSL CheckDamageFromLink_long.
+; The source line is |05D575| JSL CheckDamageFromLink_long.
+; The source line is |1DB0A9| JSL CheckDamageFromLink_long.
+; The source line is |1DC211| JSL CheckDamageFromLink_long.
+; The source line is |1DC8E2| JSL CheckDamageFromLink_long.
+; The source line is |1DD75E| JSL CheckDamageFromLink_long.
+; The source line is |1DDAF5| JSL CheckDamageFromLink_long.
+; The source line is |1DE7A4| JSL CheckDamageFromLink_long.
+; The source line is |1DF080| JSL CheckDamageFromLink_long.
+; The source line is |1E8145| JSL CheckDamageFromLink_long.
+; The source line is |1E9480| JSL CheckDamageFromLink_long.
+; The source line is |1E98D5| JSL CheckDamageFromLink_long.
+; The source line is |1EAF10| JSL CheckDamageFromLink_long.
+; The source line is |1EB039| JSL CheckDamageFromLink_long.
+; The source line is |1EB0FF| JSL CheckDamageFromLink_long.
+; The source line is |1EB27B| JSL CheckDamageFromLink_long.
+; The source line is |1EB537| JSL CheckDamageFromLink_long.
+; The source line is |1EB944| JSL CheckDamageFromLink_long.
+; The source line is |1EC261| JSL CheckDamageFromLink_long.
+; The source line is |1EC2CE| JSL CheckDamageFromLink_long.
+; The source line is |1EC55C| JSL CheckDamageFromLink_long.
+; The source line is |1EDADC| JSL CheckDamageFromLink_long.
+; The source line is |1EDD6F| JSL CheckDamageFromLink_long.
+; The source line is |1EDF0C| JSL CheckDamageFromLink_long.
+; The source line is |1EF267| JSL CheckDamageFromLink_long.
 CheckDamageFromLink_long:
 |06F2B0| PHB
 |06F2B1| PHK
@@ -22835,6 +24519,17 @@ CheckDamageFromLink_long:
 
 ;===================================================================================================
 
+; skip Ganon or higher
+; The source line is |0694C4| JSR CheckDamageFromLink.
+; The source line is |06A670| JSR CheckDamageFromLink.
+; The source line is |06A8BB| JSR CheckDamageFromLink.
+; The source line is |06A92E| JSR CheckDamageFromLink.
+; The source line is |06B934| JSR CheckDamageFromLink.
+; The source line is |06CFD3| JSR CheckDamageFromLink.
+; The source line is |06D729| JSR CheckDamageFromLink.
+; The source line is |06D893| JSR CheckDamageFromLink.
+; The source line is |06E01A| JSR CheckDamageFromLink.
+; The source line is |06F2B3| JSR CheckDamageFromLink.
 CheckDamageFromLink:
 |06F2BA| LDA.w $0EF0,X
 |06F2BD| AND.b #$80
@@ -22932,6 +24627,19 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; Hardhat beetle
+; Mini helmasaur
+; Stalfos head
+; Trinexx rock head
+; Trinexx ice head
+; Trinexx fire head
+; Ganon
+; Ganon
+; Blind
+; Lanmolas
+; The source line is |06F335| BNE CheckDamageFromLink_with_recoil.
+; The source line is |06F337| JSR CheckDamageFromLink_with_recoil.
+; The source line is |06F375| BEQ CheckDamageFromLink_with_recoil.
 #CheckDamageFromLink_with_recoil:
 |06F343| JSR TestSwordDamage
 
@@ -23015,6 +24723,13 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; The source line is |06F381| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F385| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F389| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F38D| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F391| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F395| BEQ CheckDamageFromLink_apply_normal_recoil.
+; The source line is |06F470| JMP.w CheckDamageFromLink_apply_normal_recoil.
 #CheckDamageFromLink_apply_normal_recoil:
 |06F39B| LDA.b #$20
 |06F39D| JSR ApplyRecoilToLink
@@ -23047,6 +24762,8 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; The source line is |06F3AD| BNE CheckDamageFromLink_attempt_small_recoil.
+; The source line is |06F46D| JMP.w CheckDamageFromLink_attempt_small_recoil.
 #CheckDamageFromLink_attempt_small_recoil:
 |06F3B8| LDA.b $47
 |06F3BA| BNE .place_tink
@@ -23067,6 +24784,11 @@ CheckDamageFromLink:
 
 ;===================================================================================================
 
+; The source line is |06F340| JMP.w SpriteDamage_ExitWith00.
+; The source line is |06F351| JMP.w SpriteDamage_ExitWith00.
+; The source line is |06F3B3| BRA SpriteDamage_ExitWith00.
+; The source line is |06F3B6| BRA SpriteDamage_ExitWith00.
+; The source line is |06F463| JMP.w SpriteDamage_ExitWith00.
 SpriteDamage_ExitWith00:
 |06F3CD| LDA.b #$00
 
@@ -23074,6 +24796,7 @@ SpriteDamage_ExitWith00:
 
 ;===================================================================================================
 
+; The source line is |06EC04| JML AttemptDamageToLinkWithCollisionCheck.
 AttemptDamageToLinkWithCollisionCheck:
 |06F3D0| TXA
 |06F3D1| EOR.b $1A
@@ -23089,6 +24812,9 @@ AttemptDamageToLinkWithCollisionCheck:
 
 ;===================================================================================================
 
+; The source line is |06EC3C| JSR AttemptDamageToLinkPlusRecoil.
+; The source line is |06F1E8| JSR AttemptDamageToLinkPlusRecoil.
+; The source line is |06F428| JSR AttemptDamageToLinkPlusRecoil.
 #AttemptDamageToLinkPlusRecoil:
 |06F3E1| LDA.w $031F ; make sure Link has no iframes
 |06F3E4| ORA.w $037B ; and isn't invulnerable
@@ -23136,6 +24862,12 @@ AttemptDamageToLinkWithCollisionCheck:
 
 ;===================================================================================================
 
+; The source line is |1DD014| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1DEE59| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1DF091| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1E8413| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1E8A75| JSL AttemptDamageToLinkPlusRecoil_long.
+; The source line is |1ED1B6| JSL AttemptDamageToLinkPlusRecoil_long.
 AttemptDamageToLinkPlusRecoil_long:
 |06F425| PHB
 |06F426| PHK
@@ -23149,6 +24881,7 @@ AttemptDamageToLinkPlusRecoil_long:
 
 ;===================================================================================================
 
+; The source line is |06F406| LDA.w BumpDamageGroups,Y.
 BumpDamageGroups:
 ;   mail:     G    B    R
 |06F42D| db $02, $01, $01 ; 0x00
@@ -23164,6 +24897,7 @@ BumpDamageGroups:
 
 ;===================================================================================================
 
+; The source line is |06F35D| JSR RecoilLinkAndTHUMP.
 RecoilLinkAndTHUMP:
 |06F44B| LDA.b #$30
 |06F44D| JSR ApplyRecoilToLink
@@ -23184,6 +24918,7 @@ RecoilLinkAndTHUMP:
 
 ;===================================================================================================
 
+; The source line is |06F370| JMP.w HelmasaurKing_ApplyRecoilIfEarlyPhase.
 HelmasaurKing_ApplyRecoilIfEarlyPhase:
 |06F466| LDA.w $0DB0,X
 |06F469| CMP.b #$03
@@ -23512,6 +25247,9 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |03EA0E| JSL SetupActionHitbox_long.
+; The source line is |1E8399| JSL SetupActionHitbox_long.
+; The source line is |1EB3BA| JSL SetupActionHitbox_long.
 SetupActionHitbox_long:
 |06F584| PHB
 |06F585| PHK
@@ -23543,6 +25281,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |06F5FE| BMI SetupActionHitbox_spinning.
 SetupActionHitbox_spinning:
 |06F59A| LDA.b $22
 |06F59C| SEC
@@ -23574,6 +25313,8 @@ SetupActionHitbox_spinning:
 
 ;===================================================================================================
 
+; 16 pixels big
+; The source line is |06F5E9| BNE SetupActionHitbox_dashing.
 SetupActionHitbox_dashing:
 |06F5BD| LDA.b $2F
 |06F5BF| LSR A
@@ -23606,6 +25347,10 @@ SetupActionHitbox_dashing:
 
 ;===================================================================================================
 
+; Technically it just exists off screen
+; The source line is |06EB9E| JSR SetupActionHitbox.
+; The source line is |06F2CE| JSR SetupActionHitbox.
+; The source line is |06F587| JSR SetupActionHitbox.
 SetupActionHitbox:
 |06F5E6| LDA.w $0372
 |06F5E9| BNE SetupActionHitbox_dashing
@@ -23706,6 +25451,8 @@ SetupActionHitbox:
 ;===================================================================================================
 ; Is this some sort of fast hitbox calculation?
 ;===================================================================================================
+; The source line is |06EB8E| JSR DoSpriteHitboxesFast.
+; The source line is |06F3D6| JSR DoSpriteHitboxesFast.
 DoSpriteHitboxesFast:
 |06F64B| LDY.b #$00
 
@@ -23767,6 +25514,13 @@ DoSpriteHitboxesFast:
 
 ;===================================================================================================
 
+; The source line is |06D73D| JSR ApplyRecoilToLink.
+; The source line is |06EBF1| JSR ApplyRecoilToLink.
+; The source line is |06F348| JSR ApplyRecoilToLink.
+; The source line is |06F39D| JSR ApplyRecoilToLink.
+; The source line is |06F3BE| JSR ApplyRecoilToLink.
+; The source line is |06F3EF| JSR ApplyRecoilToLink.
+; The source line is |06F44D| JSR ApplyRecoilToLink.
 ApplyRecoilToLink:
 |06F68E| PHA
 
@@ -23790,6 +25544,9 @@ ApplyRecoilToLink:
 
 ;===================================================================================================
 
+; The source line is |06EBF4| JSR PlaceWeaponTinkAtLink.
+; The source line is |06F33D| JSR PlaceWeaponTinkAtLink.
+; The source line is |06F3C9| JSR PlaceWeaponTinkAtLink.
 PlaceWeaponTinkAtLink:
 |06F6A5| LDA.w $0FAC
 |06F6A8| BNE .exit
@@ -23822,6 +25579,11 @@ PlaceWeaponTinkAtLink:
 ; the secondary entry point forces a new weapon tink spark
 ; it also skips the sound effect
 ;===================================================================================================
+; The source line is |06B7C4| JSL PlaceWeaponTinkAtSprite.
+; The source line is |06E1F3| JSL PlaceWeaponTinkAtSprite.
+; The source line is |06EE6F| JSL PlaceWeaponTinkAtSprite.
+; The source line is |1D8084| JSL PlaceWeaponTinkAtSprite.
+; The source line is |1E8FFB| JSL PlaceWeaponTinkAtSprite.
 PlaceWeaponTinkAtSprite:
 |06F6D0| LDA.w $0FAC
 |06F6D3| BNE .no_spark
@@ -23831,6 +25593,10 @@ PlaceWeaponTinkAtSprite:
 
 ;===================================================================================================
 
+; The source line is |059717| JSL PlaceWeaponTinkAtSprite_forced.
+; The source line is |05AB89| JSL PlaceWeaponTinkAtSprite_forced.
+; The source line is |06F1B3| JSL PlaceWeaponTinkAtSprite_forced.
+; The source line is |1E91C0| JSL PlaceWeaponTinkAtSprite_forced.
 #PlaceWeaponTinkAtSprite_forced:
 |06F6DB| LDA.w $0D10,X
 |06F6DE| CMP.b $E2
@@ -23866,6 +25632,8 @@ PlaceWeaponTinkAtSprite:
 ; by moving his hitbox impossibly far off-screen.
 ; In most cases, this functionality is elsewhere...
 ;===================================================================================================
+; The source line is |06F26B| JSR SetupLinkHitbox_conditional.
+; The source line is |06F3D9| JSR SetupLinkHitbox_conditional.
 SetupLinkHitbox_conditional:
 |06F70B| LDA.w $037B
 |06F70E| BNE .no_hitbox
@@ -23877,6 +25645,8 @@ SetupLinkHitbox_conditional:
 ;   width   : 8px
 ;   height  : 8px
 ;===================================================================================================
+; The source line is |06BC6F| JSR SetupLinkHitbox.
+; The source line is |06F167| JSR SetupLinkHitbox.
 #SetupLinkHitbox:
 |06F710| LDA.b #$08
 |06F712| STA.b $02
@@ -24140,6 +25910,14 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068034| JSR SetupSpriteHitbox.
+; The source line is |0683ED| JSR SetupSpriteHitbox.
+; The source line is |06AD22| JSR SetupSpriteHitbox.
+; The source line is |06E1E3| JSR SetupSpriteHitbox.
+; The source line is |06EBFC| JSR SetupSpriteHitbox.
+; The source line is |06F16A| JSR SetupSpriteHitbox.
+; The source line is |06F26E| JSR SetupSpriteHitbox.
+; The source line is |06F2D1| JSR SetupSpriteHitbox.
 SetupSpriteHitbox:
 |06F7F5| LDA.w $0F70,X
 |06F7F8| BMI .too_high
@@ -24195,6 +25973,17 @@ SetupSpriteHitbox:
 
 ;===================================================================================================
 
+; The source line is |068038| JSR CheckIfHitboxesOverlap.
+; The source line is |0683E6| JSR CheckIfHitboxesOverlap.
+; The source line is |06AD26| JSR CheckIfHitboxesOverlap.
+; The source line is |06BC72| JSR CheckIfHitboxesOverlap.
+; The source line is |06E1E7| JSR CheckIfHitboxesOverlap.
+; The source line is |06EBA5| JSR CheckIfHitboxesOverlap.
+; The source line is |06EBFF| JSR CheckIfHitboxesOverlap.
+; The source line is |06F16D| JSR CheckIfHitboxesOverlap.
+; The source line is |06F271| JSR CheckIfHitboxesOverlap.
+; The source line is |06F2D4| JSR CheckIfHitboxesOverlap.
+; The source line is |06F3DC| JSR CheckIfHitboxesOverlap.
 CheckIfHitboxesOverlap:
 |06F83C| PHX
 
@@ -24245,6 +26034,18 @@ CheckIfHitboxesOverlap:
 
 ;===================================================================================================
 
+; The source line is |05A282| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05D7FC| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05D85B| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05D956| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05DFE5| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |05E560| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |0DC326| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |0DDAB7| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EEB3A| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EEF0B| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EEF84| JSL AllocateOAMDeferToPlayer_long.
+; The source line is |1EF023| JSL AllocateOAMDeferToPlayer_long.
 AllocateOAMDeferToPlayer_long:
 |06F86A| PHB
 |06F86B| PHK
@@ -24258,6 +26059,9 @@ AllocateOAMDeferToPlayer_long:
 
 ;===================================================================================================
 
+; The source line is |06B8F0| JSR AllocateOAMDeferToPlayer.
+; The source line is |06BB2A| JSR AllocateOAMDeferToPlayer.
+; The source line is |06F86D| JSR AllocateOAMDeferToPlayer.
 AllocateOAMDeferToPlayer:
 |06F872| LDA.w $0F20,X
 |06F875| CMP.b $EE
@@ -24304,6 +26108,7 @@ AllocateOAMDeferToPlayer:
 ;===================================================================================================
 ; Die
 ;===================================================================================================
+; The pointer table entry is |068500| dw SpriteModule_Die.
 SpriteModule_Die:
 |06F8A8| LDA.w $0E20,X
 |06F8AB| CMP.b #$EC ; SPRITE EC
@@ -24402,6 +26207,7 @@ SpriteModule_Die:
 ; Sprite dying
 ; go poof
 ;===================================================================================================
+; The source line is |1DFF67| JSL MeetYourDemise_long.
 MeetYourDemise_long:
 |06F91D| PHB
 |06F91E| PHK
@@ -24427,6 +26233,13 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; [HARDCODED] counter decrement for vitreous eyeballs
+; override item drop with pikit loot
+; saves shield level
+; Cache this to flag absorbables
+; The source line is |06E3CE| JMP.w MeetYourDemise.
+; The source line is |06F8CD| BEQ MeetYourDemise.
+; The source line is |06F920| JSR MeetYourDemise.
 MeetYourDemise:
 |06F929| LDA.w $0E20,X
 |06F92C| CMP.b #$BE ; SPRITE BE
@@ -24552,6 +26365,9 @@ MeetYourDemise:
 
 ;===================================================================================================
 
+; ForcePrizeDrop can replace that new sprite with a prize.
+; The source line is |06E3CB| JMP.w ForcePrizeDrop.
+; The source line is |06FA5D| JSR ForcePrizeDrop.
 #ForcePrizeDrop:
 |06F9C2| TYA
 
@@ -24574,6 +26390,11 @@ MeetYourDemise:
 
 ;===================================================================================================
 
+; The source line is |06E3B2| JSR PrepareEnemyDrop.
+; The source line is |06F943| JSR PrepareEnemyDrop.
+; The source line is |06F98A| BEQ PrepareEnemyDrop.
+; The source line is |06F990| BNE PrepareEnemyDrop.
+; The source line is |06F994| BRA PrepareEnemyDrop.
 #PrepareEnemyDrop:
 |06F9D7| STA.w $0E20,X
 
@@ -24627,7 +26448,7 @@ MeetYourDemise:
 |06FA1C| LDA.b #$15
 |06FA1E| STA.w $0F10,X
 
-|06FA21| LDA.b #$FF ; TODO why stun timer?
+|06FA21| LDA.b #$FF ; SPR0STUN, the auto-decrementing stun timer. TODO: why this path writes $FF
 |06FA23| STA.w $0B58,X
 
 |06FA26| BRA .post_death_stuff
@@ -24670,6 +26491,7 @@ MeetYourDemise:
 
 ;===================================================================================================
 
+; The source line is |1DF434| JSL ForcePrizeDrop_long.
 ForcePrizeDrop_long:
 |06FA5A| PHB
 |06FA5B| PHK
@@ -24685,6 +26507,7 @@ ForcePrizeDrop_long:
 ; 0 = 100%
 ; 1 = 50%
 ;===================================================================================================
+; The source line is |06F9BD| AND.w PrizePackRarities,Y.
 PrizePackRarities:
 |06FA62| db $01 ; pack 1 :  50%
 |06FA63| db $01 ; pack 2 :  50%
@@ -24699,6 +26522,7 @@ PrizePackRarities:
 ; Upper nibble is used for z-speed
 ; Lower nibble is X-coordinate offset
 ;===================================================================================================
+; The source line is |06F9FD| LDA.w ItemDropBounceProps-$D9,Y.
 ItemDropBounceProps:
 |06FA6A| db $24 ; GREEN RUPEE
 |06FA6B| db $24 ; BLUE RUPEE
@@ -24717,6 +26541,7 @@ ItemDropBounceProps:
 
 ;===================================================================================================
 
+; The source line is |06F9D4| LDA.w PrizePackPrizes,Y.
 PrizePackPrizes:
 
 .pack_1
@@ -24849,6 +26674,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06F8E2| JSR SpriteDraw_DeathPoof.
 SpriteDraw_DeathPoof:
 |06FB30| LDA.w $046C
 |06FB33| CMP.b #$04
@@ -24970,7 +26796,7 @@ pool SpriteModule_Fall2
 |06FBDC| db $FF, $3F, $1F, $0F, $0F, $07, $03, $01
 |06FBE4| db $FF, $3F, $1F, $0F, $07, $03, $01, $00
 
-; TODO verify
+; Added to the fall anim step when that step is below $0C; indexed by SPR0MISCD ($0DE0)
 .head_data_offset
 |06FBEC| db $00, $04, $08, $00
 
@@ -24978,6 +26804,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; When SPR0OAMPROP ($0F50) is 5, the fall timer $0DF0 is set to $3F (.not_frozen is the other path)
+; The pointer table entry is |0684FE| dw SpriteModule_Fall2.
 SpriteModule_Fall2:
 |06FBF0| LDA.w $0DF0,X
 |06FBF3| BNE .falling
@@ -24994,8 +26822,8 @@ SpriteModule_Fall2:
 |06FBFD| CMP.b #$40
 |06FBFF| BCC .continue_a
 
-; TODO wtf does this imply?
-|06FC01| LDA.w $0F50,X
+; When SPR0OAMPROP ($0F50) is 5, the fall timer $0DF0 is set to $3F (.not_frozen is the other path)
+|06FC01| LDA.w $0F50,X ; SPR0OAMPROP
 |06FC04| CMP.b #$05
 |06FC06| BNE .not_frozen
 
@@ -25187,6 +27015,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06FC60| JSR SpriteDraw_FallingHelmaBeetle.
 SpriteDraw_FallingHelmaBeetle:
 |06FD1D| LDA.w $0E20,X
 |06FD20| CMP.b #$13 ; SPRITE 13
@@ -25319,7 +27148,8 @@ pool SpriteDraw_FallingHumanoid
 endpool
 
 ;---------------------------------------------------------------------------------------------------
-; TODO verify name
+; Drawn from SpriteModule_Fall2 after the head offset is applied
+; The source line is |06FC76| JSR SpriteDraw_FallingHumanoid.
 SpriteDraw_FallingHumanoid:
 |06FE61| JSR GetScreenCoordinates
 
@@ -25409,6 +27239,29 @@ SpriteDraw_FallingHumanoid:
 
 ;===================================================================================================
 
+; The source line is |058DD3| JSL CorrectOAMEntries_long.
+; The source line is |0591AC| JSL CorrectOAMEntries_long.
+; The source line is |059CF8| JSL CorrectOAMEntries_long.
+; The source line is |05B5B5| JSL CorrectOAMEntries_long.
+; The source line is |05C150| JSL CorrectOAMEntries_long.
+; The source line is |05D851| JSL CorrectOAMEntries_long.
+; The source line is |05D994| JSL CorrectOAMEntries_long.
+; The source line is |05E626| JSL CorrectOAMEntries_long.
+; The source line is |05FEF2| JSL CorrectOAMEntries_long.
+; The source line is |05FF34| JSL CorrectOAMEntries_long.
+; The source line is |0DD7FA| JSL CorrectOAMEntries_long.
+; The source line is |0DD89A| JSL CorrectOAMEntries_long.
+; The source line is |1AFCE8| JSL CorrectOAMEntries_long.
+; The source line is |1D9BA1| JSL CorrectOAMEntries_long.
+; The source line is |1DB76E| JSL CorrectOAMEntries_long.
+; The source line is |1DBC87| JSL CorrectOAMEntries_long.
+; The source line is |1DFFF2| JSL CorrectOAMEntries_long.
+; The source line is |1E85C1| JSL CorrectOAMEntries_long.
+; The source line is |1E8894| JSL CorrectOAMEntries_long.
+; The source line is |1E8A7D| JSL CorrectOAMEntries_long.
+; The source line is |1E9BC3| JSL CorrectOAMEntries_long.
+; The source line is |1ED173| JSL CorrectOAMEntries_long.
+; The source line is |1ED9D3| JSL CorrectOAMEntries_long.
 CorrectOAMEntries_long:
 |06FEBA| PHB
 |06FEBB| PHK
@@ -25426,6 +27279,12 @@ CorrectOAMEntries_long:
 ;  FF = leave big
 ; A = number of objects
 ;===================================================================================================
+; The source line is |06BC16| JSR CorrectOAMEntries.
+; The source line is |06CB85| JSR CorrectOAMEntries.
+; The source line is |06E419| JMP.w CorrectOAMEntries.
+; The source line is |06FB98| JSR CorrectOAMEntries.
+; The source line is |06FEB6| JSR CorrectOAMEntries.
+; The source line is |06FEBD| JSR CorrectOAMEntries.
 CorrectOAMEntries:
 |06FEC2| JSR GetSpriteCoordinatesRelativeScreen
 
@@ -25528,6 +27387,7 @@ CorrectOAMEntries:
 
 ;===================================================================================================
 
+; The source line is |06FEC2| JSR GetSpriteCoordinatesRelativeScreen.
 GetSpriteCoordinatesRelativeScreen:
 |06FF2C| STY.b $0B
 
@@ -25557,6 +27417,7 @@ GetSpriteCoordinatesRelativeScreen:
 
 ;===================================================================================================
 
+; The source line is |06FEF3| JSR CheckIfXOnScreen.
 CheckIfXOnScreen:
 |06FF4F| REP #$20
 
@@ -25571,6 +27432,7 @@ CheckIfXOnScreen:
 
 ;===================================================================================================
 
+; The source line is |06FF14| JSR CheckIfYOnScreen.
 CheckIfYOnScreen:
 |06FF5C| REP #$20
 
@@ -25594,6 +27456,7 @@ CheckIfYOnScreen:
 
 ;===================================================================================================
 
+; No label references this entry. It calls KillThisSprite and returns.
 UNREACHABLE_06FF73:
 |06FF73| JSL KillThisSprite
 
@@ -25610,6 +27473,24 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0694F7| JSR HandleSpriteRecoil_bank06.
+; The source line is |069608| JSR HandleSpriteRecoil_bank06.
+; The source line is |0696CF| JSR HandleSpriteRecoil_bank06.
+; The source line is |06981E| JSR HandleSpriteRecoil_bank06.
+; The source line is |0698F1| JSR HandleSpriteRecoil_bank06.
+; The source line is |069C3E| JSR HandleSpriteRecoil_bank06.
+; The source line is |069E2C| JSR HandleSpriteRecoil_bank06.
+; The source line is |069F24| JSR HandleSpriteRecoil_bank06.
+; The source line is |06A28D| JSR HandleSpriteRecoil_bank06.
+; The source line is |06A47A| JSR HandleSpriteRecoil_bank06.
+; The source line is |06A92B| JSR HandleSpriteRecoil_bank06.
+; The source line is |06CBC4| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D3B2| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D6EA| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D874| JSR HandleSpriteRecoil_bank06.
+; The source line is |06D8D7| JSR HandleSpriteRecoil_bank06.
+; The source line is |06DDF4| JSR HandleSpriteRecoil_bank06.
+; The source line is |06E01D| JSR HandleSpriteRecoil_bank06.
 HandleSpriteRecoil_bank06:
 |06FF7E| LDA.w $0EA0,X
 |06FF81| BEQ .exit
@@ -25709,6 +27590,7 @@ HandleSpriteRecoil_bank06:
 ;===================================================================================================
 ; FREE ROM: 0x02
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_06FFFE:
 |06FFFE| db $FF, $FF
 

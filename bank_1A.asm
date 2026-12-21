@@ -11,6 +11,9 @@ site SFX_DATA
 
 ;===================================================================================================
 
+; Data. 32 words. Named words: SFX1_01, SFX1_02, SFX1_03, SFX1_04, SFX1_05, SFX1_06, SFX1_07, SFX1_08, SFX1_09, SFX1_0A, SFX1_0B, SFX1_0C, SFX1_0D, SFX1_0E, SFX1_0F, SFX1_10, SFX1_11, SFX1_12, SFX1_13, SFX1_14, SFX1_15, SFX1_16, SFX1_17, SFX1_18, SFX1_0B, SFX1_0C, SFX1_0D, SFX1_0E, SFX1_0F, SFX1_10. $0000 words: 2.
+; The source line is |1A8868:149A| mov.w A, SFX1_Pointers-1+Y.
+; The source line is |1A8870:14A2| mov.w A, SFX1_Pointers-2+Y.
 SFX1_Pointers:
 |1A8B70:17C0| dw SFX1_01
 |1A8B72:17C2| dw SFX1_02
@@ -47,6 +50,8 @@ SFX1_Pointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 32 bytes. Trailing comments run from SFX1 01 through SFX1 20. Bytes that are not $00: SFX1 01=$02, SFX1 03=$04, SFX1 05=$06, SFX1 07=$08, SFX1 09=$0A, SFX1 0B=$0C, SFX1 0D=$0E, SFX1 0F=$10, SFX1 11=$12, SFX1 13=$14, SFX1 15=$16, SFX1 17=$18, SFX1 19=$1A, SFX1 1B=$1C, SFX1 1D=$1E, SFX1 1F=$20.
+; The source line is |1A86FD:132F| mov.w A, SFX1_Accomp-1+X.
 SFX1_Accomp:
 |1A8BB0:1800| db $02 ; SFX1 01
 |1A8BB1:1801| db $00 ; SFX1 02
@@ -83,6 +88,9 @@ SFX1_Accomp:
 
 ;===================================================================================================
 
+; Data. 63 words. Named words: SFX2_01, SFX2_02, SFX2_03, SFX2_04, SFX2_05, SFX2_06, SFX2_07, SFX2_08, SFX2_09, SFX2_0A, SFX2_0B, SFX2_0C, SFX2_0D, SFX2_0E, SFX2_0F, SFX2_10, SFX2_11, SFX2_12, SFX2_13, SFX2_14, SFX2_15, SFX2_16, SFX2_17, SFX2_18, SFX2_19, SFX2_1A, SFX2_1B, SFX2_1C, SFX2_1D, SFX2_1E, SFX2_1F, SFX2_20, SFX2_21, SFX2_22, SFX2_23, SFX2_24, SFX2_25, SFX2_26, SFX2_27, SFX2_28, SFX2_29, SFX2_2A, SFX2_2B, SFX2_2C, SFX2_2D, SFX2_2E, SFX2_2F, SFX2_30, SFX2_31, SFX2_32, SFX2_33, SFX2_34, SFX2_35, SFX2_36, SFX2_37, SFX2_38, SFX2_39, SFX2_3A, SFX2_3B, SFX2_3C, SFX2_3D, SFX2_3E, SFX2_3F. Trailing comments on those words: Same as SFX2_34.
+; The source line is |1A88C6:14F8| mov.w A, SFX2_Pointers-1+Y.
+; The source line is |1A88CE:1500| mov.w A, SFX2_Pointers-2+Y.
 SFX2_Pointers:
 |1A8BD0:1820| dw SFX2_01
 |1A8BD2:1822| dw SFX2_02
@@ -150,6 +158,8 @@ SFX2_Pointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 63 bytes. Trailing comments run from SFX2 01 through SFX2 3F. Bytes that are not $00: SFX2 0D=$3F, SFX2 13=$3E, SFX2 24=$3D, SFX2 29=$3B, SFX2 2C=$3A, SFX2 2E=$39, SFX2 2F=$38, SFX2 34=$33, SFX2 35=$36.
+; The source line is |1A880B:143D| mov.w A, SFX2_Accomp-1+X.
 SFX2_Accomp:
 |1A8C4E:189E| db $00 ; SFX2 01
 |1A8C4F:189F| db $00 ; SFX2 02
@@ -217,6 +227,8 @@ SFX2_Accomp:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 63 bytes. Trailing comments run from SFX2 01 through SFX2 3F. Bytes that are not $00: SFX2 0C=$01, SFX2 29=$3B, SFX2 2A=$01, SFX2 2B=$01, SFX2 2D=$01, SFX2 2E=$01, SFX2 2F=$01, SFX2 35=$01, SFX2 36=$01, SFX2 3C=$01, SFX2 3E=$3C.
+; The source line is |1A8605:1237| mov.w A, SFX2_Echo-1+X.
 SFX2_Echo:
 |1A8C8D:18DD| db $00 ; SFX2 01
 |1A8C8E:18DE| db $00 ; SFX2 02
@@ -284,6 +296,9 @@ SFX2_Echo:
 
 ;===================================================================================================
 
+; Data. 63 words. Named words: SFX3_01, SFX3_02, SFX3_03, SFX3_04, SFX3_05, SFX3_06, SFX3_07, SFX3_08, SFX3_09, SFX3_0A, SFX3_0B, SFX3_0C, SFX3_0D, SFX3_0E, SFX3_0F, SFX3_10, SFX3_11, SFX3_12, SFX3_13, SFX3_14, SFX3_15, SFX3_16, SFX3_17, SFX3_18, SFX3_19, SFX3_1A, SFX3_1B, SFX3_1C, SFX3_1D, SFX3_1E, SFX3_1F, SFX3_20, SFX3_21, SFX3_22, SFX3_23, SFX3_24, SFX3_25, SFX3_26, SFX3_27, SFX3_28, SFX3_29, SFX3_2A, SFX3_2B, SFX3_2C, SFX3_2D, SFX3_2E, SFX3_2F, SFX3_30, SFX3_31, SFX3_32, SFX3_33, SFX3_34, SFX3_35, SFX3_36, SFX3_37, SFX3_38, SFX3_39, SFX3_3A, SFX3_3B, SFX3_3C, SFX3_3D, SFX3_3E, SFX3_3F. Trailing comments on those words: Same as SFX2_07; Same as SFX2_2D.
+; The source line is |1A8924:1556| mov.w A, SFX3_Pointers-1+Y.
+; The source line is |1A892C:155E| mov.w A, SFX3_Pointers-2+Y.
 SFX3_Pointers:
 |1A8CCC:191C| dw SFX3_01
 |1A8CCE:191E| dw SFX3_02
@@ -351,6 +366,8 @@ SFX3_Pointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 63 bytes. Trailing comments run from SFX3 01 through SFX3 3F. Bytes that are not $00: SFX3 0F=$3C, SFX3 10=$3B, SFX3 1A=$38, SFX3 1B=$3A, SFX3 23=$39, SFX3 2D=$37, SFX3 2E=$35, SFX3 2F=$33, SFX3 35=$34, SFX3 3C=$3D, SFX3 3D=$3E, SFX3 3E=$3F.
+; The source line is |1A87C9:13FB| mov.w A, SFX3_Accomp-1+X.
 SFX3_Accomp:
 |1A8D4A:199A| db $00 ; SFX3 01
 |1A8D4B:199B| db $00 ; SFX3 02
@@ -418,6 +435,8 @@ SFX3_Accomp:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. 63 bytes. Trailing comments run from SFX3 01 through SFX3 3F. Bytes that are not $00: SFX3 0C=$01, SFX3 0D=$01, SFX3 0F=$3C, SFX3 10=$3B, SFX3 11=$01, SFX3 12=$01, SFX3 1B=$3A, SFX3 1D=$01, SFX3 1F=$01, SFX3 20=$01, SFX3 21=$01, SFX3 22=$01, SFX3 24=$01, SFX3 2D=$01, SFX3 2E=$01, SFX3 2F=$01, SFX3 31=$01, SFX3 33=$01, SFX3 34=$01, SFX3 35=$01, SFX3 37=$01, SFX3 3C=$3D, SFX3 3D=$3E, SFX3 3E=$3F, SFX3 3F=$01.
+; The source line is |1A8633:1265| mov.w A, SFX3_Echo-1+X.
 SFX3_Echo:
 |1A8D89:19D9| db $00 ; SFX3 01
 |1A8D8A:19DA| db $00 ; SFX3 02
@@ -485,6 +504,8 @@ SFX3_Echo:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CCC:191C| dw SFX3_01.
 SFX3_01:
 |1A8DC8:1A18| db $E0, $07 ; set sfx instrument - fwomp
 |1A8DCA:1A1A| db $0B, $50 ; duration, params
@@ -503,6 +524,8 @@ SFX3_01:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C46:1896| dw SFX2_3C.
 SFX2_3C:
 |1A8DE7:1A37| db $E0, $04 ; set sfx instrument - rrrrr
 |1A8DE9:1A39| db $0C, $6E ; duration, params
@@ -515,6 +538,8 @@ SFX2_3C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 11 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C3C:188C| dw SFX2_37.
 SFX2_37:
 |1A8DF3:1A43| db $E0, $0E ; set sfx instrument - pwing
 |1A8DF5:1A45| db $0A, $3C ; duration, params
@@ -530,6 +555,7 @@ SFX2_37:
 
 ;===================================================================================================
 
+; No label references this block. It has no end marker before SFX3_1C.
 UnusedSFX_1A5B:
 |1A8E0B:1A5B| db $0C, $64 ; duration, params
 |1A8E0D:1A5D| db $F9, $A5, $00, $0A ; enable slide
@@ -537,6 +563,8 @@ UnusedSFX_1A5B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D02:1952| dw SFX3_1C.
 SFX3_1C:
 |1A8E12:1A62| db $E0, $0A ; set sfx instrument - bzzzrt
 |1A8E14:1A64| db $07, $7D ; duration, params
@@ -551,6 +579,8 @@ SFX3_1C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 18 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D2E:197E| dw SFX3_32.
 SFX3_32:
 |1A8E28:1A78| db $E0, $04 ; set sfx instrument - rrrrr
 |1A8E2A:1A7A| db $08, $6E ; duration, params
@@ -573,6 +603,8 @@ SFX3_32:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D36:1986| dw SFX3_36.
 SFX3_36:
 |1A8E57:1AA7| db $E0, $07 ; set sfx instrument - fwomp
 |1A8E59:1AA9| db $08, $3C ; duration, params
@@ -591,6 +623,8 @@ SFX3_36:
 
 ;===================================================================================================
 
+; Data. Command bytes: 6 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D2C:197C| dw SFX3_31.
 SFX3_31:
 |1A8E7A:1ACA| db $E0, $01 ; set sfx instrument - swish
 |1A8E7C:1ACC| db $06, $78 ; duration, params
@@ -601,6 +635,8 @@ SFX3_31:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B94:17E4| dw SFX1_13.
 SFX1_13:
 |1A8E82:1AD2| db $E0, $00 ; set sfx instrument - fwoosh
 |1A8E84:1AD4| db $0B, $3C ; duration, params
@@ -612,6 +648,8 @@ SFX1_13:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B96:17E6| dw SFX1_14.
 SFX1_14:
 |1A8E91:1AE1| db $E0, $00 ; set sfx instrument - fwoosh
 |1A8E93:1AE3| db $0B, $3C ; duration, params
@@ -623,6 +661,8 @@ SFX1_14:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B98:17E8| dw SFX1_15.
 SFX1_15:
 |1A8EA0:1AF0| db $E0, $0A ; set sfx instrument - bzzzrt
 |1A8EA2:1AF2| db $0C, $64 ; duration, params
@@ -634,6 +674,8 @@ SFX1_15:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B9A:17EA| dw SFX1_16.
 SFX1_16:
 |1A8EAF:1AFF| db $E0, $0A ; set sfx instrument - bzzzrt
 |1A8EB1:1B01| db $0C, $64 ; duration, params
@@ -645,6 +687,8 @@ SFX1_16:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entries are |1A8B88:17D8| dw SFX1_0D and |1A8BA8:17F8| dw SFX1_0D.
 SFX1_0D:
 |1A8EBE:1B0E| db $E0, $0E ; set sfx instrument - pwing
 |1A8EC0:1B10| db $10, $28 ; duration, params
@@ -659,6 +703,8 @@ SFX1_0D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, rest, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entries are |1A8B8A:17DA| dw SFX1_0E and |1A8BAA:17FA| dw SFX1_0E.
 SFX1_0E:
 |1A8ECD:1B1D| db $E0, $0E ; set sfx instrument - pwing
 |1A8ECF:1B1F| db $08, $00 ; duration, params
@@ -673,6 +719,8 @@ SFX1_0E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 12 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entries are |1A8B8C:17DC| dw SFX1_0F and |1A8BAC:17FC| dw SFX1_0F.
 SFX1_0F:
 |1A8EDC:1B2C| db $E0, $0E ; set sfx instrument - pwing
 |1A8EDE:1B2E| db $10, $28 ; duration, params
@@ -689,6 +737,8 @@ SFX1_0F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entries are |1A8B8E:17DE| dw SFX1_10 and |1A8BAE:17FE| dw SFX1_10.
 SFX1_10:
 |1A8EEE:1B3E| db $E0, $0E ; set sfx instrument - pwing
 |1A8EF0:1B40| db $08, $00 ; duration, params
@@ -707,6 +757,8 @@ SFX1_10:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D2A:197A| dw SFX3_30.
 SFX3_30:
 |1A8F03:1B53| db $E0, $03 ; set sfx instrument - ting
 |1A8F05:1B55| db $0C, $78 ; duration, params
@@ -718,6 +770,8 @@ SFX3_30:
 
 ;===================================================================================================
 
+; Data. Command bytes: 63 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, loop SFX. The last data line is |1A8F52:1BA2| db $FF ; loop SFX.
+; The pointer table entries are |1A8B86:17D6| dw SFX1_0C and |1A8BA6:17F6| dw SFX1_0C.
 SFX1_0C:
 |1A8F12:1B62| db $E0, $0D ; set sfx instrument - twee
 |1A8F14:1B64| db $16, $1E ; duration, params
@@ -785,6 +839,8 @@ SFX1_0C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 62 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, loop SFX. The last data line is |1A8F92:1BE2| db $FF ; loop SFX.
+; The pointer table entries are |1A8B84:17D4| dw SFX1_0B and |1A8BA4:17F4| dw SFX1_0B.
 SFX1_0B:
 |1A8F53:1BA3| db $E0, $0D ; set sfx instrument - twee
 |1A8F55:1BA5| db $0E, $3C ; duration, params
@@ -851,6 +907,8 @@ SFX1_0B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 63 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B9E:17EE| dw SFX1_18.
 SFX1_18:
 |1A8F93:1BE3| db $E0, $0D ; set sfx instrument - twee
 |1A8F95:1BE5| db $16, $1E ; duration, params
@@ -918,6 +976,8 @@ SFX1_18:
 
 ;===================================================================================================
 
+; Data. Command bytes: 62 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B9C:17EC| dw SFX1_17.
 SFX1_17:
 |1A8FD4:1C24| db $E0, $0D ; set sfx instrument - twee
 |1A8FD6:1C26| db $0E, $3C ; duration, params
@@ -984,12 +1044,16 @@ SFX1_17:
 
 ;===================================================================================================
 
+; Data. Command bytes: 2 data lines. Trailing comments name duration, params, play note. The last data line is |1A9016:1C66| db $A8 ; play note E4.
+; The pointer table entry is |1A8C3A:188A| dw SFX2_36.
 SFX2_36:
 |1A9014:1C64| db $04, $00 ; duration, params
 |1A9016:1C66| db $A8 ; play note E4
 
 ;===================================================================================================
 
+; Data. Command bytes: 26 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C38:1888| dw SFX2_35.
 SFX2_35:
 |1A9017:1C67| db $E0, $13 ; set sfx instrument - brbrbrb
 |1A9019:1C69| db $08, $40 ; duration, params
@@ -1020,6 +1084,8 @@ SFX2_35:
 
 ;===================================================================================================
 
+; Data. Command bytes: 21 data lines. Trailing comments name set sfx instrument, duration, params, volume, enable slide, play note, slide to note, loop SFX. The last data line is |1A906B:1CBB| db $FF ; loop SFX.
+; The pointer table entry is |1A8B80:17D0| dw SFX1_09.
 SFX1_09:
 |1A903E:1C8E| db $E0, $18 ; set sfx instrument - whooo
 |1A9040:1C90| db $60, $32 ; duration, params
@@ -1045,6 +1111,8 @@ SFX1_09:
 
 ;===================================================================================================
 
+; Data. Command bytes: 15 data lines. Trailing comments name set sfx instrument, duration, params, volume, enable slide, play note, slide to note, loop SFX. The last data line is |1A908B:1CDB| db $FF ; loop SFX.
+; The pointer table entry is |1A8B82:17D2| dw SFX1_0A.
 SFX1_0A:
 |1A906C:1CBC| db $E0, $18 ; set sfx instrument - whooo
 |1A906E:1CBE| db $30, $14 ; duration, params
@@ -1064,6 +1132,8 @@ SFX1_0A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 23 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C34:1884| dw SFX2_33.
 SFX2_33:
 |1A908C:1CDC| db $E0, $07 ; set sfx instrument - fwomp
 |1A908E:1CDE| db $18, $3C ; duration, params
@@ -1091,6 +1161,7 @@ SFX2_33:
 
 ;===================================================================================================
 
+; No label references this block. It sets the pling instrument and plays note D6.
 UnusedSFX_1D1C:
 |1A90CC:1D1C| db $E0, $0F ; set sfx instrument - pling
 |1A90CE:1D1E| db $0C, $28 ; duration, params
@@ -1129,6 +1200,8 @@ UnusedSFX_1D1C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C32:1882| dw SFX2_32.
 SFX2_32:
 |1A90F7:1D47| db $E0, $01 ; set sfx instrument - swish
 |1A90F9:1D49| db $18, $3C ; duration, params
@@ -1142,6 +1215,8 @@ SFX2_32:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D26:1976| dw SFX3_2E.
 SFX3_2E:
 |1A910D:1D5D| db $E0, $0B ; set sfx instrument - brrfft
 |1A910F:1D5F| db $30, $78 ; duration, params
@@ -1153,6 +1228,8 @@ SFX3_2E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D32:1982| dw SFX3_34.
 SFX3_34:
 |1A9116:1D66| db $E0, $0B ; set sfx instrument - brrfft
 |1A9118:1D68| db $10, $00 ; duration, params
@@ -1167,6 +1244,8 @@ SFX3_34:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D34:1984| dw SFX3_35.
 SFX3_35:
 |1A9123:1D73| db $E0, $0B ; set sfx instrument - brrfft
 |1A9125:1D75| db $20, $00 ; duration, params
@@ -1181,6 +1260,8 @@ SFX3_35:
 
 ;===================================================================================================
 
+; Data. Command bytes: 13 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D28:1978| dw SFX3_2F.
 SFX3_2F:
 |1A9130:1D80| db $E0, $0E ; set sfx instrument - pwing
 |1A9132:1D82| db $10, $28 ; duration, params
@@ -1198,6 +1279,8 @@ SFX3_2F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 15 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D30:1980| dw SFX3_33.
 SFX3_33:
 |1A9143:1D93| db $E0, $0E ; set sfx instrument - pwing
 |1A9145:1D95| db $08, $00 ; duration, params
@@ -1217,6 +1300,8 @@ SFX3_33:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D24:1974| dw SFX3_2D.
 SFX3_2D:
 |1A9159:1DA9| db $E0, $0F ; set sfx instrument - pling
 |1A915B:1DAB| db $10, $50 ; duration, params
@@ -1230,6 +1315,8 @@ SFX3_2D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D38:1988| dw SFX3_37.
 SFX3_37:
 |1A9164:1DB4| db $E0, $0F ; set sfx instrument - pling
 |1A9166:1DB6| db $08, $00 ; duration, params
@@ -1243,6 +1330,8 @@ SFX3_37:
 
 ;===================================================================================================
 
+; Data. Command bytes: 42 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D22:1972| dw SFX3_2C.
 SFX3_2C:
 |1A9170:1DC0| db $E0, $0A ; set sfx instrument - bzzzrt
 |1A9172:1DC2| db $04, $28 ; duration, params
@@ -1289,6 +1378,8 @@ SFX3_2C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D20:1970| dw SFX3_2B.
 SFX3_2B:
 |1A91A3:1DF3| db $E0, $0A ; set sfx instrument - bzzzrt
 |1A91A5:1DF5| db $07, $64 ; duration, params
@@ -1307,6 +1398,8 @@ SFX3_2B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D1E:196E| dw SFX3_2A.
 SFX3_2A:
 |1A91C2:1E12| db $E0, $0A ; set sfx instrument - bzzzrt
 |1A91C4:1E14| db $0C, $64 ; duration, params
@@ -1318,6 +1411,8 @@ SFX3_2A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D1C:196C| dw SFX3_29.
 SFX3_29:
 |1A91D1:1E21| db $E0, $07 ; set sfx instrument - fwomp
 |1A91D3:1E23| db $0F, $64 ; duration, params
@@ -1336,6 +1431,8 @@ SFX3_29:
 
 ;===================================================================================================
 
+; Data. Command bytes: 26 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D18:1968| dw SFX3_27.
 SFX3_27:
 |1A91F0:1E40| db $E0, $07 ; set sfx instrument - fwomp
 |1A91F2:1E42| db $15, $28 ; duration, params
@@ -1366,6 +1463,8 @@ SFX3_27:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D16:1966| dw SFX3_26.
 SFX3_26:
 |1A922B:1E7B| db $E0, $00 ; set sfx instrument - fwoosh
 |1A922D:1E7D| db $0B, $64 ; duration, params
@@ -1377,6 +1476,8 @@ SFX3_26:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CFE:194E| dw SFX3_1A.
 SFX3_1A:
 |1A923A:1E8A| db $E0, $0F ; set sfx instrument - pling
 |1A923C:1E8C| db $1C, $50 ; duration, params
@@ -1388,6 +1489,8 @@ SFX3_1A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D3A:198A| dw SFX3_38.
 SFX3_38:
 |1A9243:1E93| db $E0, $0F ; set sfx instrument - pling
 |1A9245:1E95| db $0E, $00 ; duration, params
@@ -1399,6 +1502,8 @@ SFX3_38:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D14:1964| dw SFX3_25.
 SFX3_25:
 |1A924D:1E9D| db $E0, $13 ; set sfx instrument - brbrbrb
 |1A924F:1E9F| db $04, $64 ; duration, params
@@ -1413,6 +1518,8 @@ SFX3_25:
 
 ;===================================================================================================
 
+; Data. Command bytes: 20 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, enable slide, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B90:17E0| dw SFX1_11.
 SFX1_11:
 |1A925C:1EAC| db $E0, $16 ; set sfx instrument - aaaaaa
 |1A925E:1EAE| db $20, $3C ; duration, params
@@ -1437,6 +1544,8 @@ SFX1_11:
 
 ;===================================================================================================
 
+; Data. Command bytes: 18 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, enable slide, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B92:17E2| dw SFX1_12.
 SFX1_12:
 |1A9278:1EC8| db $E0, $16 ; set sfx instrument - aaaaaa
 |1A927A:1ECA| db $40, $3C ; duration, params
@@ -1459,6 +1568,7 @@ SFX1_12:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument and ends with $00.
 UnusedSFX_1EE2:
 |1A9292:1EE2| db $E0, $0D ; set sfx instrument - twee
 |1A9294:1EE4| db $0B, $3C ; duration, params
@@ -1470,6 +1580,8 @@ UnusedSFX_1EE2:
 
 ;===================================================================================================
 
+; Data. Command bytes: 16 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C2E:187E| dw SFX2_30.
 SFX2_30:
 |1A92A1:1EF1| db $E0, $15 ; set sfx instrument - uughf
 |1A92A3:1EF3| db $06, $78 ; duration, params
@@ -1490,6 +1602,7 @@ SFX2_30:
 
 ;===================================================================================================
 
+; No label references this block. It sets the uughf instrument and ends with $00.
 UnusedSFX_1F13:
 |1A92C3:1F13| db $E0, $15 ; set sfx instrument - uughf
 |1A92C5:1F15| db $06, $78 ; duration, params
@@ -1517,6 +1630,8 @@ UnusedSFX_1F13:
 
 ;===================================================================================================
 
+; Data. Command bytes: 17 data lines. Trailing comments name set sfx instrument, duration, params, play note, enable slide, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C2C:187C| dw SFX2_2F.
 SFX2_2F:
 |1A92F7:1F47| db $E0, $01 ; set sfx instrument - swish
 |1A92F9:1F49| db $0C, $78 ; duration, params
@@ -1538,7 +1653,10 @@ SFX2_2F:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A8C36:1886| dw SFX2_34.
 SFX2_34:
+; Data. Command bytes: 23 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C3E:188E| dw SFX2_38.
 SFX2_38:
 |1A931F:1F6F| db $E0, $11 ; set sfx instrument - splssh
 |1A9321:1F71| db $0C, $78 ; duration, params
@@ -1566,6 +1684,8 @@ SFX2_38:
 
 ;===================================================================================================
 
+; Data. Command bytes: 17 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C40:1890| dw SFX2_39.
 SFX2_39:
 |1A934C:1F9C| db $E0, $01 ; set sfx instrument - swish
 |1A934E:1F9E| db $0C, $78 ; duration, params
@@ -1587,6 +1707,8 @@ SFX2_39:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C2A:187A| dw SFX2_2E.
 SFX2_2E:
 |1A937A:1FCA| db $E0, $11 ; set sfx instrument - splssh
 |1A937C:1FCC| db $0C ; duration
@@ -1605,6 +1727,8 @@ SFX2_2E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C26:1876| dw SFX2_2C.
 SFX2_2C:
 |1A9389:1FD9| db $E0, $00 ; set sfx instrument - fwoosh
 |1A938B:1FDB| db $0C, $78 ; duration, params
@@ -1617,6 +1741,8 @@ SFX2_2C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C42:1892| dw SFX2_3A.
 SFX2_3A:
 |1A9397:1FE7| db $E0, $00 ; set sfx instrument - fwoosh
 |1A9399:1FE9| db $10, $64 ; duration, params
@@ -1628,6 +1754,8 @@ SFX2_3A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C24:1874| dw SFX2_2B.
 SFX2_2B:
 |1A93A2:1FF2| db $E0, $0E ; set sfx instrument - pwing
 |1A93A4:1FF4| db $08, $28 ; duration, params
@@ -1642,6 +1770,8 @@ SFX2_2B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D10:1960| dw SFX3_23.
 SFX3_23:
 |1A93B1:2001| db $E0, $01 ; set sfx instrument - swish
 |1A93B3:2003| db $0C, $46 ; duration, params
@@ -1655,6 +1785,8 @@ SFX3_23:
 
 ;===================================================================================================
 
+; Data. Command bytes: 11 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D3C:198C| dw SFX3_39.
 SFX3_39:
 |1A93C7:2017| db $E0, $07 ; set sfx instrument - fwomp
 |1A93C9:2019| db $06, $14 ; duration, params
@@ -1670,6 +1802,8 @@ SFX3_39:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C22:1872| dw SFX2_2A.
 SFX2_2A:
 |1A93E3:2033| db $E0, $0C ; set sfx instrument - brrwwww
 |1A93E5:2035| db $06, $50 ; duration, params
@@ -1681,6 +1815,8 @@ SFX2_2A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 6 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D12:1962| dw SFX3_24.
 SFX3_24:
 |1A93F3:2043| db $E0, $0D ; set sfx instrument - twee
 |1A93F5:2045| db $08, $1E ; duration, params
@@ -1691,6 +1827,8 @@ SFX3_24:
 
 ;===================================================================================================
 
+; Data. Command bytes: 25 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D08:1958| dw SFX3_1F.
 SFX3_1F:
 |1A93FB:204B| db $E0, $16 ; set sfx instrument - aaaaaa
 |1A93FD:204D| db $12, $64 ; duration, params
@@ -1720,6 +1858,8 @@ SFX3_1F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 17 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D06:1956| dw SFX3_1E.
 SFX3_1E:
 |1A9441:2091| db $E0, $01 ; set sfx instrument - swish
 |1A9443:2093| db $06, $32 ; duration, params
@@ -1741,7 +1881,10 @@ SFX3_1E:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A8D04:1954| dw SFX3_1D.
 SFX3_1D:
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C28:1878| dw SFX2_2D.
 SFX2_2D:
 |1A9456:20A6| db $E0, $0F ; set sfx instrument - pling
 |1A9458:20A8| db $10, $32 ; duration, params
@@ -1753,6 +1896,8 @@ SFX2_2D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D00:1950| dw SFX3_1B.
 SFX3_1B:
 |1A9466:20B6| db $E0, $0E ; set sfx instrument - pwing
 |1A9468:20B8| db $1C, $3C ; duration, params
@@ -1765,6 +1910,8 @@ SFX3_1B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D3E:198E| dw SFX3_3A.
 SFX3_3A:
 |1A9470:20C0| db $E0, $0E ; set sfx instrument - pwing
 |1A9472:20C2| db $0E, $00 ; duration, params
@@ -1779,6 +1926,8 @@ SFX3_3A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 13 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C30:1880| dw SFX2_31.
 SFX2_31:
 |1A947E:20CE| db $E0, $0D ; set sfx instrument - twee
 |1A9480:20D0| db $04, $50 ; duration, params
@@ -1796,6 +1945,8 @@ SFX2_31:
 
 ;===================================================================================================
 
+; Data. Command bytes: 33 data lines. Trailing comments name set sfx instrument, duration, params, play note. The last data line is |1A94B6:2106| db $8E ; play note D2.
+; The pointer table entry is |1A8CFA:194A| dw SFX3_18.
 SFX3_18:
 |1A948D:20DD| db $E0, $05 ; set sfx instrument - clunk
 |1A948F:20DF| db $04, $78 ; duration, params
@@ -1833,6 +1984,8 @@ SFX3_18:
 
 ;===================================================================================================
 
+; Data. Command bytes: 22 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C12:1862| dw SFX2_22.
 SFX2_22:
 |1A94B7:2107| db $E0, $05 ; set sfx instrument - clunk
 |1A94B9:2109| db $04, $78 ; duration, params
@@ -1859,6 +2012,8 @@ SFX2_22:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CF6:1946| dw SFX3_16.
 SFX3_16:
 |1A94D3:2123| db $E0, $13 ; set sfx instrument - brbrbrb
 |1A94D5:2125| db $04, $50 ; duration, params
@@ -1871,6 +2026,8 @@ SFX3_16:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CF4:1944| dw SFX3_15.
 SFX3_15:
 |1A94DF:212F| db $E0, $13 ; set sfx instrument - brbrbrb
 |1A94E1:2131| db $04, $50 ; duration, params
@@ -1883,6 +2040,8 @@ SFX3_15:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CF0:1940| dw SFX3_13.
 SFX3_13:
 |1A94EB:213B| db $E0, $0D ; set sfx instrument - twee
 |1A94ED:213D| db $06, $50 ; duration, params
@@ -1896,6 +2055,8 @@ SFX3_13:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CEC:193C| dw SFX3_11.
 SFX3_11:
 |1A94FF:214F| db $E0, $07 ; set sfx instrument - fwomp
 |1A9501:2151| db $24, $32 ; duration, params
@@ -1907,6 +2068,8 @@ SFX3_11:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CEE:193E| dw SFX3_12.
 SFX3_12:
 |1A950E:215E| db $E0, $07 ; set sfx instrument - fwomp
 |1A9510:2160| db $24, $32 ; duration, params
@@ -1918,6 +2081,8 @@ SFX3_12:
 
 ;===================================================================================================
 
+; Data. Command bytes: 6 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CEA:193A| dw SFX3_10.
 SFX3_10:
 |1A951D:216D| db $E0, $0E ; set sfx instrument - pwing
 |1A951F:216F| db $10, $1E ; duration, params
@@ -1928,6 +2093,8 @@ SFX3_10:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D40:1990| dw SFX3_3B.
 SFX3_3B:
 |1A9526:2176| db $E0, $0E ; set sfx instrument - pwing
 |1A9528:2178| db $08, $00 ; duration, params
@@ -1940,6 +2107,8 @@ SFX3_3B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CE6:1936| dw SFX3_0E.
 SFX3_0E:
 |1A9532:2182| db $E0, $02 ; set sfx instrument - bomp
 |1A9534:2184| db $04, $50 ; duration, params
@@ -1952,6 +2121,8 @@ SFX3_0E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 5 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CE2:1932| dw SFX3_0C.
 SFX3_0C:
 |1A953E:218E| db $E0, $0D ; set sfx instrument - twee
 |1A9540:2190| db $08, $1E ; duration, params
@@ -1961,6 +2132,8 @@ SFX3_0C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CE0:1930| dw SFX3_0B.
 SFX3_0B:
 |1A9548:2198| db $E0, $0B ; set sfx instrument - brrfft
 |1A954A:219A| db $08, $64 ; duration, params
@@ -1973,6 +2146,8 @@ SFX3_0B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CDE:192E| dw SFX3_0A.
 SFX3_0A:
 |1A9559:21A9| db $E0, $03 ; set sfx instrument - ting
 |1A955B:21AB| db $04, $50 ; duration, params
@@ -1985,6 +2160,8 @@ SFX3_0A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CE4:1934| dw SFX3_0D.
 SFX3_0D:
 |1A9565:21B5| db $E0, $0E ; set sfx instrument - pwing
 |1A9567:21B7| db $04, $46 ; duration, params
@@ -1997,6 +2174,8 @@ SFX3_0D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 16 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CDC:192C| dw SFX3_09.
 SFX3_09:
 |1A9571:21C1| db $E0, $0C ; set sfx instrument - brrwwww
 |1A9573:21C3| db $08, $50 ; duration, params
@@ -2017,6 +2196,8 @@ SFX3_09:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CDA:192A| dw SFX3_08.
 SFX3_08:
 |1A9596:21E6| db $E0, $0C ; set sfx instrument - brrwwww
 |1A9598:21E8| db $05, $50 ; duration, params
@@ -2028,6 +2209,8 @@ SFX3_08:
 
 ;===================================================================================================
 
+; Data. Command bytes: 11 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CD6:1926| dw SFX3_06.
 SFX3_06:
 |1A95A5:21F5| db $E0, $02 ; set sfx instrument - bomp
 |1A95A7:21F7| db $18, $78 ; duration, params
@@ -2043,6 +2226,8 @@ SFX3_06:
 
 ;===================================================================================================
 
+; Data. Command bytes: 36 data lines. Trailing comments name set sfx instrument, duration, enable slide, play note, duration, params, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CD2:1922| dw SFX3_04.
 SFX3_04:
 |1A95BE:220E| db $E0, $12 ; set sfx instrument - weewoo
 |1A95C0:2210| db $0C ; duration
@@ -2083,6 +2268,8 @@ SFX3_04:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, play note, enable slide, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CD8:1928| dw SFX3_07.
 SFX3_07:
 |1A95ED:223D| db $E0, $0C ; set sfx instrument - brrwwww
 |1A95EF:223F| db $04, $46 ; duration, params
@@ -2094,6 +2281,8 @@ SFX3_07:
 
 ;===================================================================================================
 
+; Data. Command bytes: 6 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CD0:1920| dw SFX3_03.
 SFX3_03:
 |1A95FA:224A| db $E0, $13 ; set sfx instrument - brbrbrb
 |1A95FC:224C| db $08, $5A ; duration, params
@@ -2104,6 +2293,8 @@ SFX3_03:
 
 ;===================================================================================================
 
+; Data. Command bytes: 25 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C1C:186C| dw SFX2_27.
 SFX2_27:
 |1A9602:2252| db $E0, $0B ; set sfx instrument - brrfft
 |1A9604:2254| db $10, $78 ; duration, params
@@ -2133,6 +2324,8 @@ SFX2_27:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C1E:186E| dw SFX2_28.
 SFX2_28:
 |1A9637:2287| db $E0, $11 ; set sfx instrument - splssh
 |1A9639:2289| db $0C, $64 ; duration, params
@@ -2144,6 +2337,8 @@ SFX2_28:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C18:1868| dw SFX2_25.
 SFX2_25:
 |1A9646:2296| db $E0, $11 ; set sfx instrument - splssh
 |1A9648:2298| db $0C, $64 ; duration, params
@@ -2155,6 +2350,8 @@ SFX2_25:
 
 ;===================================================================================================
 
+; Data. Command bytes: 4 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C16:1866| dw SFX2_24.
 SFX2_24:
 |1A9655:22A5| db $E0, $11 ; set sfx instrument - splssh
 |1A9657:22A7| db $30, $64 ; duration, params
@@ -2163,6 +2360,8 @@ SFX2_24:
 
 ;===================================================================================================
 
+; Data. Command bytes: 4 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C48:1898| dw SFX2_3D.
 SFX2_3D:
 |1A965B:22AB| db $E0, $11 ; set sfx instrument - splssh
 |1A965D:22AD| db $48, $64 ; duration, params
@@ -2171,6 +2370,8 @@ SFX2_3D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 5 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C14:1864| dw SFX2_23.
 SFX2_23:
 |1A9661:22B1| db $E0, $01 ; set sfx instrument - swish
 |1A9663:22B3| db $08, $3C ; duration, params
@@ -2180,6 +2381,8 @@ SFX2_23:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C08:1858| dw SFX2_1D.
 SFX2_1D:
 |1A966B:22BB| db $E0, $16 ; set sfx instrument - aaaaaa
 |1A966D:22BD| db $0A, $78 ; duration, params
@@ -2193,6 +2396,8 @@ SFX2_1D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C10:1860| dw SFX2_21.
 SFX2_21:
 |1A967F:22CF| db $E0, $02 ; set sfx instrument - bomp
 |1A9681:22D1| db $04, $3C ; duration, params
@@ -2204,6 +2409,8 @@ SFX2_21:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C0E:185E| dw SFX2_20.
 SFX2_20:
 |1A968A:22DA| db $E0, $0D ; set sfx instrument - twee
 |1A968C:22DC| db $12, $3C ; duration, params
@@ -2215,6 +2422,8 @@ SFX2_20:
 
 ;===================================================================================================
 
+; Data. Command bytes: 18 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C0C:185C| dw SFX2_1F.
 SFX2_1F:
 |1A9699:22E9| db $E0, $02 ; set sfx instrument - bomp
 |1A969B:22EB| db $08, $32 ; duration, params
@@ -2237,6 +2446,8 @@ SFX2_1F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 4 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C06:1856| dw SFX2_1C.
 SFX2_1C:
 |1A96B1:2301| db $E0, $11 ; set sfx instrument - splssh
 |1A96B3:2303| db $18, $64 ; duration, params
@@ -2245,6 +2456,8 @@ SFX2_1C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C04:1854| dw SFX2_1B.
 SFX2_1B:
 |1A96B7:2307| db $E0, $11 ; set sfx instrument - splssh
 |1A96B9:2309| db $08, $78 ; duration, params
@@ -2256,6 +2469,8 @@ SFX2_1B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C02:1852| dw SFX2_1A.
 SFX2_1A:
 |1A96C6:2316| db $E0, $01 ; set sfx instrument - swish
 |1A96C8:2318| db $04, $28 ; duration, params
@@ -2269,6 +2484,8 @@ SFX2_1A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 16 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BFA:184A| dw SFX2_16.
 SFX2_16:
 |1A96DC:232C| db $E0, $10 ; set sfx instrument - chshtsh
 |1A96DE:232E| db $18, $78 ; duration, params
@@ -2289,6 +2506,8 @@ SFX2_16:
 
 ;===================================================================================================
 
+; Data. Command bytes: 12 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BFC:184C| dw SFX2_17.
 SFX2_17:
 |1A96F4:2344| db $E0, $10 ; set sfx instrument - chshtsh
 |1A96F6:2346| db $18, $64 ; duration, params
@@ -2305,6 +2524,8 @@ SFX2_17:
 
 ;===================================================================================================
 
+; Data. Command bytes: 16 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BFE:184E| dw SFX2_18.
 SFX2_18:
 |1A9706:2356| db $E0, $10 ; set sfx instrument - chshtsh
 |1A9708:2358| db $18, $78 ; duration, params
@@ -2325,6 +2546,8 @@ SFX2_18:
 
 ;===================================================================================================
 
+; Data. Command bytes: 12 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C00:1850| dw SFX2_19.
 SFX2_19:
 |1A971E:236E| db $E0, $10 ; set sfx instrument - chshtsh
 |1A9720:2370| db $18, $64 ; duration, params
@@ -2341,6 +2564,8 @@ SFX2_19:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BF6:1846| dw SFX2_14.
 SFX2_14:
 |1A9730:2380| db $E0, $07 ; set sfx instrument - fwomp
 |1A9732:2382| db $0C, $28 ; duration, params
@@ -2352,6 +2577,8 @@ SFX2_14:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BF8:1848| dw SFX2_15.
 SFX2_15:
 |1A9740:2390| db $E0, $07 ; set sfx instrument - fwomp
 |1A9742:2392| db $0C, $28 ; duration, params
@@ -2363,6 +2590,8 @@ SFX2_15:
 
 ;===================================================================================================
 
+; Data. Command bytes: 18 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BF4:1844| dw SFX2_13.
 SFX2_13:
 |1A9750:23A0| db $E0, $0D ; set sfx instrument - twee
 |1A9752:23A2| db $08, $46 ; duration, params
@@ -2385,6 +2614,8 @@ SFX2_13:
 
 ;===================================================================================================
 
+; Data. Command bytes: 20 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C4A:189A| dw SFX2_3E.
 SFX2_3E:
 |1A9765:23B5| db $E0, $0D ; set sfx instrument - twee
 |1A9767:23B7| db $04, $00 ; duration, params
@@ -2409,6 +2640,8 @@ SFX2_3E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 17 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BF2:1842| dw SFX2_12.
 SFX2_12:
 |1A977D:23CD| db $E0, $02 ; set sfx instrument - bomp
 |1A977F:23CF| db $0A, $50 ; duration, params
@@ -2430,6 +2663,8 @@ SFX2_12:
 
 ;===================================================================================================
 
+; Data. Command bytes: 5 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BF0:1840| dw SFX2_11.
 SFX2_11:
 |1A97A0:23F0| db $E0, $05 ; set sfx instrument - clunk
 |1A97A2:23F2| db $08, $64 ; duration, params
@@ -2439,6 +2674,8 @@ SFX2_11:
 
 ;===================================================================================================
 
+; Data. Command bytes: 5 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BEE:183E| dw SFX2_10.
 SFX2_10:
 |1A97AA:23FA| db $E0, $05 ; set sfx instrument - clunk
 |1A97AC:23FC| db $08, $78 ; duration, params
@@ -2448,6 +2685,8 @@ SFX2_10:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BEA:183A| dw SFX2_0E.
 SFX2_0E:
 |1A97B4:2404| db $E0, $00 ; set sfx instrument - fwoosh
 |1A97B6:2406| db $18, $32 ; duration, params
@@ -2459,6 +2698,8 @@ SFX2_0E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 22 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BE8:1838| dw SFX2_0D.
 SFX2_0D:
 |1A97C4:2414| db $E0, $00 ; set sfx instrument - fwoosh
 |1A97C6:2416| db $06, $78 ; duration, params
@@ -2485,6 +2726,8 @@ SFX2_0D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C4C:189C| dw SFX2_3F.
 SFX2_3F:
 |1A97E5:2435| db $E0, $0D ; set sfx instrument - twee
 |1A97E7:2437| db $06, $1E ; duration, params
@@ -2497,6 +2740,8 @@ SFX2_3F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C20:1870| dw SFX2_29.
 SFX2_29:
 |1A97EF:243F| db $E0, $01 ; set sfx instrument - swish
 |1A97F1:2441| db $08, $3C ; duration, params
@@ -2515,6 +2760,8 @@ SFX2_29:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C44:1894| dw SFX2_3B.
 SFX2_3B:
 |1A9812:2462| db $E0, $06 ; set sfx instrument - ching
 |1A9814:2464| db $06, $28 ; duration, params
@@ -2527,6 +2774,8 @@ SFX2_3B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CF2:1942| dw SFX3_14.
 SFX3_14:
 |1A981C:246C| db $E0, $06 ; set sfx instrument - ching
 |1A981E:246E| db $04, $50 ; duration, params
@@ -2539,6 +2788,8 @@ SFX3_14:
 
 ;===================================================================================================
 
+; Data. Command bytes: 6 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BE4:1834| dw SFX2_0B.
 SFX2_0B:
 |1A9828:2478| db $E0, $02 ; set sfx instrument - bomp
 |1A982A:247A| db $06, $50 ; duration, params
@@ -2549,6 +2800,8 @@ SFX2_0B:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D48:1998| dw SFX3_3F.
 SFX3_3F:
 |1A9830:2480| db $E0, $0B ; set sfx instrument - brrfft
 |1A9832:2482| db $10, $64 ; duration, params
@@ -2561,6 +2814,8 @@ SFX3_3F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D42:1992| dw SFX3_3C.
 SFX3_3C:
 |1A983A:248A| db $E0, $0B ; set sfx instrument - brrfft
 |1A983C:248C| db $10, $64 ; duration, params
@@ -2573,6 +2828,8 @@ SFX3_3C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D44:1994| dw SFX3_3D.
 SFX3_3D:
 |1A9844:2494| db $E0, $0B ; set sfx instrument - brrfft
 |1A9846:2496| db $10, $64 ; duration, params
@@ -2585,6 +2842,8 @@ SFX3_3D:
 
 ;===================================================================================================
 
+; Data. Command bytes: 21 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D46:1996| dw SFX3_3E.
 SFX3_3E:
 |1A984E:249E| db $E0, $05 ; set sfx instrument - clunk
 |1A9850:24A0| db $30, $64 ; duration, params
@@ -2610,6 +2869,8 @@ SFX3_3E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CE8:1938| dw SFX3_0F.
 SFX3_0F:
 |1A9869:24B9| db $E0, $0B ; set sfx instrument - brrfft
 |1A986B:24BB| db $10, $78 ; duration, params
@@ -2622,6 +2883,8 @@ SFX3_0F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 26 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BEC:183C| dw SFX2_0F.
 SFX2_0F:
 |1A9873:24C3| db $E0, $06 ; set sfx instrument - ching
 |1A9875:24C5| db $0C, $64 ; duration, params
@@ -2652,6 +2915,8 @@ SFX2_0F:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CFC:194C| dw SFX3_19.
 SFX3_19:
 |1A98BA:250A| db $E0, $07 ; set sfx instrument - fwomp
 |1A98BC:250C| db $08, $28 ; duration, params
@@ -2670,6 +2935,7 @@ SFX3_19:
 
 ;===================================================================================================
 
+; No label references this block. It sets the clunk instrument, plays C6, and ends with $00.
 UnusedSFX_252D:
 |1A98DD:252D| db $E0, $05 ; set sfx instrument - clunk
 |1A98DF:252F| db $06, $28 ; duration, params
@@ -2678,6 +2944,7 @@ UnusedSFX_252D:
 
 ;===================================================================================================
 
+; No label references this block. It sets the fwoosh instrument and ends with $00.
 UnusedSFX_2533:
 |1A98E3:2533| db $E0, $00 ; set sfx instrument - fwoosh
 |1A98E5:2535| db $08, $32 ; duration, params
@@ -2704,6 +2971,8 @@ UnusedSFX_2533:
 
 ;===================================================================================================
 
+; Data. Command bytes: 16 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CCE:191E| dw SFX3_02.
 SFX3_02:
 |1A98FE:254E| db $E0, $01 ; set sfx instrument - swish
 |1A9900:2550| db $08, $28 ; duration, params
@@ -2724,6 +2993,8 @@ SFX3_02:
 
 ;===================================================================================================
 
+; Data. Command bytes: 18 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C0A:185A| dw SFX2_1E.
 SFX2_1E:
 |1A9927:2577| db $E0, $01 ; set sfx instrument - swish
 |1A9929:2579| db $08, $28 ; duration, params
@@ -2746,6 +3017,8 @@ SFX2_1E:
 
 ;===================================================================================================
 
+; Data. Command bytes: 5 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CF8:1948| dw SFX3_17.
 SFX3_17:
 |1A9956:25A6| db $E0, $08 ; set sfx instrument - squee
 |1A9958:25A8| db $0C, $50 ; duration, params
@@ -2755,6 +3028,8 @@ SFX3_17:
 
 ;===================================================================================================
 
+; Data. Command bytes: 5 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BE0:1830| dw SFX2_09.
 SFX2_09:
 |1A995D:25AD| db $E0, $00 ; set sfx instrument - fwoosh
 |1A995F:25AF| db $09, $50 ; duration, params
@@ -2764,7 +3039,10 @@ SFX2_09:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A8BDC:182C| dw SFX2_07.
 SFX2_07:
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8CD4:1924| dw SFX3_05.
 SFX3_05:
 |1A9967:25B7| db $E0, $00 ; set sfx instrument - fwoosh
 |1A9969:25B9| db $06, $50 ; duration, params
@@ -2776,6 +3054,8 @@ SFX3_05:
 
 ;===================================================================================================
 
+; Data. Command bytes: 14 data lines. Trailing comments name set sfx instrument, duration, params, play note, duration, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BE2:1832| dw SFX2_0A.
 SFX2_0A:
 |1A9977:25C7| db $E0, $06 ; set sfx instrument - ching
 |1A9979:25C9| db $04, $50 ; duration, params
@@ -2794,6 +3074,8 @@ SFX2_0A:
 
 ;===================================================================================================
 
+; Data. Command bytes: 4 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BDA:182A| dw SFX2_06.
 SFX2_06:
 |1A9987:25D7| db $E0, $03 ; set sfx instrument - ting
 |1A9989:25D9| db $18, $50 ; duration, params
@@ -2802,6 +3084,8 @@ SFX2_06:
 
 ;===================================================================================================
 
+; Data. Command bytes: 4 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BD8:1828| dw SFX2_05.
 SFX2_05:
 |1A998D:25DD| db $E0, $06 ; set sfx instrument - ching
 |1A998F:25DF| db $06, $78 ; duration, params
@@ -2810,6 +3094,8 @@ SFX2_05:
 
 ;===================================================================================================
 
+; Data. Command bytes: 19 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BDE:182E| dw SFX2_08.
 SFX2_08:
 |1A9993:25E3| db $E0, $02 ; set sfx instrument - bomp
 |1A9995:25E5| db $0A, $78 ; duration, params
@@ -2833,6 +3119,8 @@ SFX2_08:
 
 ;===================================================================================================
 
+; Data. Command bytes: 8 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BD0:1820| dw SFX2_01.
 SFX2_01:
 |1A99C4:2614| db $E0, $01 ; set sfx instrument - swish
 |1A99C6:2616| db $04, $46 ; duration, params
@@ -2845,6 +3133,8 @@ SFX2_01:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BD2:1822| dw SFX2_02.
 SFX2_02:
 |1A99D5:2625| db $E0, $01 ; set sfx instrument - swish
 |1A99D7:2627| db $06, $78 ; duration, params
@@ -2856,6 +3146,8 @@ SFX2_02:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BD4:1824| dw SFX2_03.
 SFX2_03:
 |1A99E4:2634| db $E0, $02 ; set sfx instrument - bomp
 |1A99E6:2636| db $0C, $78 ; duration, params
@@ -2867,6 +3159,8 @@ SFX2_03:
 
 ;===================================================================================================
 
+; Data. Command bytes: 7 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BD6:1826| dw SFX2_04.
 SFX2_04:
 |1A99F3:2643| db $E0, $02 ; set sfx instrument - bomp
 |1A99F5:2645| db $0F, $78 ; duration, params
@@ -2878,6 +3172,8 @@ SFX2_04:
 
 ;===================================================================================================
 
+; Data. Command bytes: 3 data lines. Trailing comments name set sfx instrument, duration, params, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B70:17C0| dw SFX1_01.
 SFX1_01:
 |1A9A02:2652| db $E0, $01 ; set sfx instrument - swish
 |1A9A04:2654| db $60, $50 ; duration, params
@@ -2885,6 +3181,7 @@ SFX1_01:
 
 ;===================================================================================================
 
+; No label references this block. It plays G3 and loops with $FF.
 UnusedSFX_2657:
 |1A9A07:2657| db $F9, $9F, $00, $60 ; enable slide
 |1A9A0B:265B| db $9F ; play note G3
@@ -2894,6 +3191,8 @@ UnusedSFX_2657:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, volume, enable slide, play note, duration, slide to note, loop SFX. The last data line is |1A9A26:2676| db $FF ; loop SFX.
+; The pointer table entry is |1A8B72:17C2| dw SFX1_02.
 SFX1_02:
 |1A9A12:2662| db $E0, $01 ; set sfx instrument - swish
 |1A9A14:2664| db $60, $00 ; duration, params
@@ -2908,6 +3207,8 @@ SFX1_02:
 
 ;===================================================================================================
 
+; Data. Command bytes: 3 data lines. Trailing comments name set sfx instrument, duration, params, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8B74:17C4| dw SFX1_03.
 SFX1_03:
 |1A9A27:2677| db $E0, $01 ; set sfx instrument - swish
 |1A9A29:2679| db $60, $32 ; duration, params
@@ -2915,6 +3216,7 @@ SFX1_03:
 
 ;===================================================================================================
 
+; No label references this block. It plays A2 and loops with $FF.
 UnusedSFX_267C:
 |1A9A2C:267C| db $F9, $95, $00, $60 ; enable slide
 |1A9A30:2680| db $95 ; play note A2
@@ -2924,6 +3226,8 @@ UnusedSFX_267C:
 
 ;===================================================================================================
 
+; Data. Command bytes: 10 data lines. Trailing comments name set sfx instrument, duration, params, volume, enable slide, play note, duration, slide to note, loop SFX. The last data line is |1A9A4B:269B| db $FF ; loop SFX.
+; The pointer table entry is |1A8B76:17C6| dw SFX1_04.
 SFX1_04:
 |1A9A37:2687| db $E0, $01 ; set sfx instrument - swish
 |1A9A39:2689| db $60, $00 ; duration, params
@@ -2938,6 +3242,8 @@ SFX1_04:
 
 ;===================================================================================================
 
+; Data. Command bytes: 4 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8BE6:1836| dw SFX2_0C.
 SFX2_0C:
 |1A9A4C:269C| db $E0, $13 ; set sfx instrument - brbrbrb
 |1A9A4E:269E| db $60, $7F ; duration, params
@@ -2946,6 +3252,7 @@ SFX2_0C:
 
 ;===================================================================================================
 
+; No label references this block. It sets the fwomp instrument and ends with $00.
 UnusedSFX_26A2:
 |1A9A52:26A2| db $E0, $07 ; set sfx instrument - fwomp
 |1A9A54:26A4| db $0C, $00 ; duration, params
@@ -2976,6 +3283,8 @@ UnusedSFX_26A2:
 
 ;===================================================================================================
 
+; Data. Command bytes: 17 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D0E:195E| dw SFX3_22.
 SFX3_22:
 |1A9A7F:26CF| db $E0, $14 ; set sfx instrument - bwow
 |1A9A81:26D1| db $18, $7F ; duration, params
@@ -2997,6 +3306,8 @@ SFX3_22:
 
 ;===================================================================================================
 
+; Data. Command bytes: 27 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D1A:196A| dw SFX3_28.
 SFX3_28:
 |1A9AA7:26F7| db $E0, $07 ; set sfx instrument - fwomp
 |1A9AA9:26F9| db $0C, $28 ; duration, params
@@ -3028,12 +3339,16 @@ SFX3_28:
 
 ;===================================================================================================
 
+; Data. Command bytes: 2 data lines. Trailing comments name duration, params, play note. The last data line is |1A9AE8:2738| db $A8 ; play note E4.
+; The pointer table entry is |1A8B7E:17CE| dw SFX1_08.
 SFX1_08:
 |1A9AE6:2736| db $04, $00 ; duration, params
 |1A9AE8:2738| db $A8 ; play note E4
 
 ;===================================================================================================
 
+; Data. Command bytes: 38 data lines. Trailing comments name set sfx instrument, duration, params, volume, play note, loop SFX. The last data line is |1A9B1B:276B| db $FF ; loop SFX.
+; The pointer table entry is |1A8B7C:17CC| dw SFX1_07.
 SFX1_07:
 |1A9AE9:2739| db $E0, $13 ; set sfx instrument - brbrbrb
 |1A9AEB:273B| db $08, $00 ; duration, params
@@ -3076,6 +3391,8 @@ SFX1_07:
 
 ;===================================================================================================
 
+; Data. Command bytes: 12 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D0A:195A| dw SFX3_20.
 SFX3_20:
 |1A9B1C:276C| db $E0, $0F ; set sfx instrument - pling
 |1A9B1E:276E| db $04, $50 ; duration, params
@@ -3092,6 +3409,7 @@ SFX3_20:
 
 ;===================================================================================================
 
+; No label references this block. It sets the bwow instrument and ends with $00.
 UnusedSFX_277E:
 |1A9B2E:277E| db $E0, $14 ; set sfx instrument - bwow
 |1A9B30:2780| db $18, $14 ; duration, params
@@ -3109,6 +3427,7 @@ UnusedSFX_277E:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument and ends with $00.
 UnusedSFX_279D:
 |1A9B4D:279D| db $E0, $0D ; set sfx instrument - twee
 |1A9B4F:279F| db $30, $00 ; duration, params
@@ -3132,6 +3451,7 @@ UnusedSFX_279D:
 
 ;===================================================================================================
 
+; No label references this block. It sets the weewoo instrument and ends with $00.
 UnusedSFX_27C9:
 |1A9B79:27C9| db $E0, $12 ; set sfx instrument - weewoo
 |1A9B7B:27CB| db $12, $5A ; duration, params
@@ -3147,6 +3467,8 @@ UnusedSFX_27C9:
 
 ;===================================================================================================
 
+; Data. Command bytes: 9 data lines. Trailing comments name set sfx instrument, duration, params, enable slide, play note, duration, slide to note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8D0C:195C| dw SFX3_21.
 SFX3_21:
 |1A9B92:27E2| db $E0, $14 ; set sfx instrument - bwow
 |1A9B94:27E4| db $06, $5A ; duration, params
@@ -3160,6 +3482,7 @@ SFX3_21:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument, plays G5 then D6, and ends with $00.
 UnusedSFX_27F6:
 |1A9BA6:27F6| db $E0, $0D ; set sfx instrument - twee
 |1A9BA8:27F8| db $12, $64 ; duration, params
@@ -3172,6 +3495,7 @@ UnusedSFX_27F6:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument, plays D6 then G6, and ends with $00.
 UnusedSFX_2807:
 |1A9BB7:2807| db $E0, $0D ; set sfx instrument - twee
 |1A9BB9:2809| db $12, $64 ; duration, params
@@ -3184,6 +3508,7 @@ UnusedSFX_2807:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument, plays A4 then D4, and ends with $00.
 UnusedSFX_2818:
 |1A9BC8:2818| db $E0, $0D ; set sfx instrument - twee
 |1A9BCA:281A| db $12, $64 ; duration, params
@@ -3196,6 +3521,7 @@ UnusedSFX_2818:
 
 ;===================================================================================================
 
+; No label references this block. It plays C3 three times and ends with $00.
 UnusedSFX_2829:
 |1A9BD9:2829| db $06, $64 ; duration, params
 |1A9BDB:282B| db $98 ; play note C3
@@ -3206,6 +3532,7 @@ UnusedSFX_2829:
 
 ;===================================================================================================
 
+; No label references this block. It sets rrrrr then bomp and ends with $00.
 UnusedSFX_2831:
 |1A9BE1:2831| db $E0, $04 ; set sfx instrument - rrrrr
 |1A9BE3:2833| db $06, $78 ; duration, params
@@ -3219,6 +3546,8 @@ UnusedSFX_2831:
 
 ;===================================================================================================
 
+; Data. Command bytes: 4 data lines. Trailing comments name set sfx instrument, duration, params, play note, end sfx. The last commented byte is $00 with trailing comment end sfx.
+; The pointer table entry is |1A8C1A:186A| dw SFX2_26.
 SFX2_26:
 |1A9BF4:2844| db $E0, $15 ; set sfx instrument - uughf
 |1A9BF6:2846| db $18, $64 ; duration, params
@@ -3227,6 +3556,7 @@ SFX2_26:
 
 ;===================================================================================================
 
+; No label references this block. It sets the twee instrument and plays C#2. The next label is the end marker.
 UnusedSFX_284A:
 |1A9BFA:284A| db $E0, $0D ; set sfx instrument - twee
 |1A9BFC:284C| db $18, $32 ; duration, params
@@ -3234,7 +3564,10 @@ UnusedSFX_284A:
 
 ;===================================================================================================
 
+; The pointer table entry is |1A8B78:17C8| dw SFX1_05.
 SFX1_05:
+; Data. Command bytes: 1 data lines. Trailing comments name end sfx. The last commented byte is $00 with trailing comment end sfx. Directives in the body: site *.
+; The pointer table entry is |1A8B7A:17CA| dw SFX1_06.
 SFX1_06:
 |1A9BFF:284F| db $00 ; end sfx
 
@@ -3242,6 +3575,7 @@ site *
 
 ;===================================================================================================
 
+;                   VOLL VOLR      Pitch      SRCN   ADSR   GAIN  Mult
 SFXInstruments:
 |1A9C00| dw $00E1, INSTRUMENT_DATA_SFX ; Transfer size, transfer address
 
@@ -3277,20 +3611,27 @@ site *
 
 ;===================================================================================================
 
+; Data. Two words, $020C and $2880. The trailing comment on that line is Transfer size, transfer address. The following directive is site $2880. The next top-level label holds the song pointer words, which are not this body.
 Fairy_Theme:
 |1A9CE5| dw $020C, $2880 ; Transfer size, transfer address
 
 site $2880
 
+; Data. 1 word. Named words: Song0B_Segment0.
+; The pointer table entries are |1A9F0D:D014| dw Song0B_FairyTheme and |1B8018:D014| dw Song0B_FairyTheme.
 Song0B_FairyTheme:
 |1A9CE9:2880| dw Song0B_Segment0
 
+; Data. 5 words. Named words: Song0B_Segment1, Song0B_Segment2, Song0B_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1A9CEF:2886| dw $00FF, Song0B_Loop.
 Song0B_Loop:
 |1A9CEB:2882| dw Song0B_Segment1
 |1A9CED:2884| dw Song0B_Segment2
 |1A9CEF:2886| dw $00FF, Song0B_Loop ; Loop point
 |1A9CF3:288A| dw $0000
 
+; Data. 8 words. Named words: Song0B_Segment1_Track0, Song0B_Segment1_Track1, Song0B_Segment1_Track2, Song0B_Segment1_Track3, Song0B_Segment1_Track4, Song0B_Segment1_Track5, Song0B_Segment1_Track6. $0000 words: 1.
+; The pointer table entry is |1A9CEB:2882| dw Song0B_Segment1.
 Song0B_Segment1:
 |1A9CF5:288C| dw Song0B_Segment1_Track0
 |1A9CF7:288E| dw Song0B_Segment1_Track1
@@ -3301,6 +3642,8 @@ Song0B_Segment1:
 |1A9D01:2898| dw Song0B_Segment1_Track6
 |1A9D03:289A| dw $0000
 
+; Data. 8 words. Named words: Song0B_Segment2_Track0, Song0B_Segment2_Track1, Song0B_Segment2_Track2, Song0B_Segment2_Track3, Song0B_Segment2_Track4, Song0B_Segment2_Track5, Song0B_Segment2_Track6. $0000 words: 1.
+; The pointer table entry is |1A9CED:2884| dw Song0B_Segment2.
 Song0B_Segment2:
 |1A9D05:289C| dw Song0B_Segment2_Track0
 |1A9D07:289E| dw Song0B_Segment2_Track1
@@ -3311,6 +3654,8 @@ Song0B_Segment2:
 |1A9D11:28A8| dw Song0B_Segment2_Track6
 |1A9D13:28AA| dw $0000
 
+; Data. 8 words. Named words: Song0B_Segment0_Track0. $0000 words: 7.
+; The pointer table entry is |1A9CE9:2880| dw Song0B_Segment0.
 Song0B_Segment0:
 |1A9D15:28AC| dw Song0B_Segment0_Track0
 |1A9D17:28AE| dw $0000
@@ -3323,6 +3668,8 @@ Song0B_Segment0:
 
 ;===================================================================================================
 
+; Data. Command bytes: 21 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1A9CF5:288C| dw Song0B_Segment1_Track0.
 Song0B_Segment1_Track0:
 |1A9D25:28BC| db $E0, $0F ; set instrument - harp
 |1A9D27:28BE| db $ED, $8C ; set channel volume
@@ -3348,6 +3695,8 @@ Song0B_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note. The last data line is |1A9D58:28EF| db $AE ; play note A#4.
+; The pointer table entry is |1A9CF7:288E| dw Song0B_Segment1_Track1.
 Song0B_Segment1_Track1:
 |1A9D3E:28D5| db $E0, $0F ; set instrument - harp
 |1A9D40:28D7| db $ED, $8C ; set channel volume
@@ -3375,6 +3724,8 @@ Song0B_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note. The last data line is |1A9D73:290A| db $AA ; play note F#4.
+; The pointer table entry is |1A9CF9:2890| dw Song0B_Segment1_Track2.
 Song0B_Segment1_Track2:
 |1A9D59:28F0| db $E0, $0F ; set instrument - harp
 |1A9D5B:28F2| db $ED, $8C ; set channel volume
@@ -3402,6 +3753,8 @@ Song0B_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note. The last data line is |1A9D8E:2925| db $A7 ; play note D#4.
+; The pointer table entry is |1A9CFB:2892| dw Song0B_Segment1_Track3.
 Song0B_Segment1_Track3:
 |1A9D74:290B| db $E0, $0F ; set instrument - harp
 |1A9D76:290D| db $ED, $8C ; set channel volume
@@ -3429,6 +3782,8 @@ Song0B_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 39 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, duration. The last data line is |1A9DB9:2950| db $A5 ; play note C#4.
+; The pointer table entry is |1A9CFD:2894| dw Song0B_Segment1_Track4.
 Song0B_Segment1_Track4:
 |1A9D8F:2926| db $E0, $0F ; set instrument - harp
 |1A9D91:2928| db $ED, $C8 ; set channel volume
@@ -3472,6 +3827,8 @@ Song0B_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 42 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, sustain current note. The last data line is |1A9DE7:297E| db $A3 ; play note B3.
+; The pointer table entry is |1A9CFF:2896| dw Song0B_Segment1_Track5.
 Song0B_Segment1_Track5:
 |1A9DBA:2951| db $E0, $0F ; set instrument - harp
 |1A9DBC:2953| db $ED, $C8 ; set channel volume
@@ -3518,6 +3875,8 @@ Song0B_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 39 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, sustain current note. The last data line is |1A9E12:29A9| db $9E ; play note F#3.
+; The pointer table entry is |1A9D01:2898| dw Song0B_Segment1_Track6.
 Song0B_Segment1_Track6:
 |1A9DE8:297F| db $E0, $0F ; set instrument - harp
 |1A9DEA:2981| db $ED, $C8 ; set channel volume
@@ -3561,6 +3920,8 @@ Song0B_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1A9D05:289C| dw Song0B_Segment2_Track0.
 Song0B_Segment2_Track0:
 |1A9E13:29AA| db $30, $7D ; duration, params
 |1A9E15:29AC| db $BA ; play note A#5
@@ -3583,6 +3944,8 @@ Song0B_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1A9E3A:29D1| db $AF ; play note B4.
+; The pointer table entry is |1A9D07:289E| dw Song0B_Segment2_Track1.
 Song0B_Segment2_Track1:
 |1A9E26:29BD| db $0C ; duration
 |1A9E27:29BE| db $C9 ; rest
@@ -3607,6 +3970,8 @@ Song0B_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1A9E4F:29E6| db $AC ; play note G#4.
+; The pointer table entry is |1A9D09:28A0| dw Song0B_Segment2_Track2.
 Song0B_Segment2_Track2:
 |1A9E3B:29D2| db $18 ; duration
 |1A9E3C:29D3| db $C9 ; rest
@@ -3631,6 +3996,8 @@ Song0B_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1A9E64:29FB| db $A9 ; play note F4.
+; The pointer table entry is |1A9D0B:28A2| dw Song0B_Segment2_Track3.
 Song0B_Segment2_Track3:
 |1A9E50:29E7| db $24 ; duration
 |1A9E51:29E8| db $C9 ; rest
@@ -3655,6 +4022,8 @@ Song0B_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name duration, params, play note, duration. The last data line is |1A9E89:2A20| db $AC ; play note G#4.
+; The pointer table entry is |1A9D0D:28A4| dw Song0B_Segment2_Track4.
 Song0B_Segment2_Track4:
 |1A9E65:29FC| db $24, $7D ; duration, params
 |1A9E67:29FE| db $8B ; play note B1
@@ -3695,6 +4064,8 @@ Song0B_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 41 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note. The last data line is |1A9EB3:2A4A| db $A9 ; play note F4.
+; The pointer table entry is |1A9D0F:28A6| dw Song0B_Segment2_Track5.
 Song0B_Segment2_Track5:
 |1A9E8A:2A21| db $0C ; duration
 |1A9E8B:2A22| db $C9 ; rest
@@ -3740,6 +4111,8 @@ Song0B_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note. The last data line is |1A9ED8:2A6F| db $A7 ; play note D#4.
+; The pointer table entry is |1A9D11:28A8| dw Song0B_Segment2_Track6.
 Song0B_Segment2_Track6:
 |1A9EB4:2A4B| db $18 ; duration
 |1A9EB5:2A4C| db $C9 ; rest
@@ -3780,6 +4153,8 @@ Song0B_Segment2_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set base percussion sample, set song volume, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set song tempo, set instrument, set channel volume, set panning, duration, rest, End. The last data line is |1A9EF4:2A8B| db $00. Directives in the body: site *.
+; The pointer table entry is |1A9D15:28AC| dw Song0B_Segment0_Track0.
 Song0B_Segment0_Track0:
 |1A9ED9:2A70| db $FA, $19 ; set base percussion sample
 |1A9EDB:2A72| db $E5, $B4 ; set song volume
@@ -3799,6 +4174,10 @@ site *
 
 ;===================================================================================================
 
+; Data. Transfer header words $2DAE and SONG_POINTERS, with trailing comment Transfer size, transfer address. Directives in the body: site SONG_POINTERS. Then 27 words. Named words: Song01_TriforceIntro, Song02_LightWorldOverture, Song03_Rain, Song04_BunnyTheme, Song05_LostWoods, Song06_LegendsTheme_Attract, Song07_KakarikoVillage, Song08_MirrorWarp, Song09_DarkWorld, Song0A_PullingTheMasterSword, Song0B_FairyTheme, Song0C_Fugitive, Song0D_SkullWoodsMarch, Song0E_MinigameTheme, Song0F_IntroFanfare. $0000 words: 12.
+; The source line is |008913| LDA.b #SongBank_Overworld_Main.
+; The source line is |008917| LDA.b #>SongBank_Overworld_Main.
+; The source line is |00891B| LDA.b #^SongBank_Overworld_Main.
 SongBank_Overworld_Main:
 |1A9EF5| dw $2DAE, SONG_POINTERS ; Transfer size, transfer address
 
@@ -3833,11 +4212,15 @@ site SONG_POINTERS
 
 ;===================================================================================================
 
+; Data. 3 words. Named words: Song01_Segment0, Song01_Segment1. $0000 words: 1. Trailing comments on those words: Song end.
+; The pointer table entry is |1A9EF9:D000| dw Song01_TriforceIntro.
 Song01_TriforceIntro:
 |1A9F2F:D036| dw Song01_Segment0
 |1A9F31:D038| dw Song01_Segment1
 |1A9F33:D03A| dw $0000 ; Song end
 
+; Data. 8 words. Named words: Song01_Segment0_Track0, Song01_Segment0_Track1, Song01_Segment0_Track2, Song01_Segment0_Track3, Song01_Segment0_Track4. $0000 words: 3.
+; The pointer table entry is |1A9F2F:D036| dw Song01_Segment0.
 Song01_Segment0:
 |1A9F35:D03C| dw Song01_Segment0_Track0
 |1A9F37:D03E| dw Song01_Segment0_Track1
@@ -3850,6 +4233,8 @@ Song01_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 68 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, initiate gradual tempo change, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set instrument, set channel volume, duration, rest, duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1A9F35:D03C| dw Song01_Segment0_Track0.
 Song01_Segment0_Track0:
 |1A9F45:D04C| db $FA, $19 ; set base percussion sample
 |1A9F47:D04E| db $E5, $C8 ; set song volume
@@ -3922,6 +4307,8 @@ Song01_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note. The last data line is |1A9FB9:D0C0| db $B7 ; play note G5.
+; The pointer table entry is |1A9F37:D03E| dw Song01_Segment0_Track1.
 Song01_Segment0_Track1:
 |1A9F9C:D0A3| db $E0, $0F ; set instrument - harp
 |1A9F9E:D0A5| db $ED, $C8 ; set channel volume
@@ -3953,6 +4340,8 @@ Song01_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name set instrument, set channel volume, duration, rest, duration, params, play note, sustain current note. The last data line is |1A9FD8:D0DF| db $C8 ; sustain current note.
+; The pointer table entry is |1A9F39:D040| dw Song01_Segment0_Track2.
 Song01_Segment0_Track2:
 |1A9FBA:D0C1| db $E0, $0F ; set instrument - harp
 |1A9FBC:D0C3| db $ED, $C8 ; set channel volume
@@ -3985,6 +4374,8 @@ Song01_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set instrument, set channel volume, duration, rest, duration, params, play note. The last data line is |1A9FE6:D0ED| db $AE ; play note A#4.
+; The pointer table entry is |1A9F3B:D042| dw Song01_Segment0_Track3.
 Song01_Segment0_Track3:
 |1A9FD9:D0E0| db $E0, $0F ; set instrument - harp
 |1A9FDB:D0E2| db $ED, $C8 ; set channel volume
@@ -4000,6 +4391,8 @@ Song01_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name set instrument, set channel volume, duration, rest, duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1A9F3D:D044| dw Song01_Segment0_Track4.
 Song01_Segment0_Track4:
 |1A9FE7:D0EE| db $E0, $0F ; set instrument - harp
 |1A9FE9:D0F0| db $ED, $C8 ; set channel volume
@@ -4018,15 +4411,21 @@ Song01_Segment0_Track4:
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song02_Segment0.
+; The pointer table entry is |1A9EFB:D002| dw Song02_LightWorldOverture.
 Song02_LightWorldOverture:
 |1A9FF8:D0FF| dw Song02_Segment0
 
+; Data. 5 words. Named words: Song02_Segment1, Song02_Segment2, Song02_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1A9FFE:D105| dw $00FF, Song02_Loop.
 Song02_Loop:
 |1A9FFA:D101| dw Song02_Segment1
 |1A9FFC:D103| dw Song02_Segment2
 |1A9FFE:D105| dw $00FF, Song02_Loop ; Loop point
 |1AA002:D109| dw $0000
 
+; Data. 8 words. Named words: Song02_Segment0_Track0, Song02_Segment0_Track1, Song02_Segment0_Track2, Song02_Segment0_Track3, Song02_Segment0_Track4, Song02_Segment0_Track5, Song02_Segment0_Track6, Song02_Segment0_Track7.
+; The pointer table entry is |1A9FF8:D0FF| dw Song02_Segment0.
 Song02_Segment0:
 |1AA004:D10B| dw Song02_Segment0_Track0
 |1AA006:D10D| dw Song02_Segment0_Track1
@@ -4037,6 +4436,8 @@ Song02_Segment0:
 |1AA010:D117| dw Song02_Segment0_Track6
 |1AA012:D119| dw Song02_Segment0_Track7
 
+; Data. 8 words. Named words: Song02_Segment1_Track0, Song02_Segment1_Track1, Song02_Segment1_Track2, Song02_Segment1_Track3, Song02_Segment1_Track4, Song02_Segment1_Track5, Song02_Segment1_Track7. $0000 words: 1.
+; The pointer table entry is |1A9FFA:D101| dw Song02_Segment1.
 Song02_Segment1:
 |1AA014:D11B| dw Song02_Segment1_Track0
 |1AA016:D11D| dw Song02_Segment1_Track1
@@ -4047,6 +4448,8 @@ Song02_Segment1:
 |1AA020:D127| dw $0000
 |1AA022:D129| dw Song02_Segment1_Track7
 
+; Data. 8 words. Named words: Song02_Segment2_Track0, Song02_Segment2_Track1, Song02_Segment2_Track2, Song02_Segment2_Track3, Song02_Segment2_Track4, Song02_Segment2_Track5, Song02_Segment2_Track6, Song02_Segment2_Track7.
+; The pointer table entry is |1A9FFC:D103| dw Song02_Segment2.
 Song02_Segment2:
 |1AA024:D12B| dw Song02_Segment2_Track0
 |1AA026:D12D| dw Song02_Segment2_Track1
@@ -4059,6 +4462,8 @@ Song02_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 45 data lines. Trailing comments name set base percussion sample, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set song tempo, set song volume, set channel volume, set panning, set instrument, enable vibrato, set global transposition, duration, params, play note, duration, rest, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA004:D10B| dw Song02_Segment0_Track0.
 Song02_Segment0_Track0:
 |1AA034:D13B| db $FA, $19 ; set base percussion sample
 |1AA036:D13D| db $F5, $BB, $00, $00 ; configure EON, EVOLL, EVOLR
@@ -4108,6 +4513,8 @@ Song02_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 48 data lines. Trailing comments name set channel volume, set instrument, set panning, enable vibrato, duration, params, play note. The last data line is |1AA0C8:D1CF| db $95 ; play note A2.
+; The pointer table entry is |1AA006:D10D| dw Song02_Segment0_Track1.
 Song02_Segment0_Track1:
 |1AA084:D18B| db $ED, $FF ; set channel volume
 |1AA086:D18D| db $E0, $11 ; set instrument - trumpet
@@ -4160,6 +4567,8 @@ Song02_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 41 data lines. Trailing comments name set channel volume, set instrument, set panning, duration, params, play note, call segment subroutine. The last data line is |1AA108:D20F| db $A6 ; play note D4.
+; The pointer table entry is |1AA008:D10F| dw Song02_Segment0_Track2.
 Song02_Segment0_Track2:
 |1AA0C9:D1D0| db $ED, $C8 ; set channel volume
 |1AA0CB:D1D2| db $E0, $13 ; set instrument - snare A
@@ -4205,6 +4614,8 @@ Song02_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 35 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, params, play note, duration, rest, call segment subroutine. The last data line is |1AA13D:D244| db $A1 ; play note A3.
+; The pointer table entry is |1AA00A:D111| dw Song02_Segment0_Track3.
 Song02_Segment0_Track3:
 |1AA109:D210| db $ED, $E6 ; set channel volume
 |1AA10B:D212| db $E1, $08 ; set panning - leaning right
@@ -4244,6 +4655,8 @@ Song02_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 35 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, params, play note, duration, rest, call segment subroutine. The last data line is |1AA172:D279| db $A5 ; play note C#4.
+; The pointer table entry is |1AA00C:D113| dw Song02_Segment0_Track4.
 Song02_Segment0_Track4:
 |1AA13E:D245| db $ED, $DC ; set channel volume
 |1AA140:D247| db $E1, $0C ; set panning - leaning left
@@ -4283,6 +4696,8 @@ Song02_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 49 data lines. Trailing comments name set channel volume, set instrument, set panning, enable vibrato, duration, params, play note. The last data line is |1AA1B9:D2C0| db $9D ; play note F3.
+; The pointer table entry is |1AA00E:D115| dw Song02_Segment0_Track5.
 Song02_Segment0_Track5:
 |1AA173:D27A| db $ED, $DC ; set channel volume
 |1AA175:D27C| db $E0, $11 ; set instrument - trumpet
@@ -4336,6 +4751,8 @@ Song02_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name set channel volume, set panning, set instrument, call segment subroutine, duration, params, play note. The last data line is |1AA1CB:D2D2| db $9C ; play note E3.
+; The pointer table entry is |1AA010:D117| dw Song02_Segment0_Track6.
 Song02_Segment0_Track6:
 |1AA1BA:D2C1| db $ED, $C8 ; set channel volume
 |1AA1BC:D2C3| db $E1, $0A ; set panning - balanced
@@ -4349,6 +4766,8 @@ Song02_Segment0_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 40 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AA209:D310| db $A9 ; play note F4.
+; The pointer table entry is |1AA012:D119| dw Song02_Segment0_Track7.
 Song02_Segment0_Track7:
 |1AA1CC:D2D3| db $ED, $B4 ; set channel volume
 |1AA1CE:D2D5| db $E1, $02 ; set panning - leaning right
@@ -4393,6 +4812,8 @@ Song02_Segment0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA014:D11B| dw Song02_Segment1_Track0.
 Song02_Segment1_Track0:
 |1AA20A:D311| db $EF : dw Song02_Sub_D6A0 : db $01 ; call segment subroutine
 |1AA20E:D315| db $EF : dw Song02_Sub_D6DA : db $01 ; call segment subroutine
@@ -4418,6 +4839,8 @@ Song02_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 62 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration. The last data line is |1AA277:D37E| db $95 ; play note A2.
+; The pointer table entry is |1AA016:D11D| dw Song02_Segment1_Track1.
 Song02_Segment1_Track1:
 |1AA22B:D332| db $EF : dw Song02_Sub_D724 : db $01 ; call segment subroutine
 |1AA22F:D336| db $18, $5D ; duration, params
@@ -4484,6 +4907,8 @@ Song02_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 24 data lines. Trailing comments name set channel volume, set instrument, set panning, call segment subroutine, duration, params, play note. The last data line is |1AA29C:D3A3| db $A6 ; play note D4.
+; The pointer table entry is |1AA018:D11F| dw Song02_Segment1_Track2.
 Song02_Segment1_Track2:
 |1AA278:D37F| db $ED, $B4 ; set channel volume
 |1AA27A:D381| db $E0, $13 ; set instrument - snare A
@@ -4512,6 +4937,8 @@ Song02_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 31 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, call segment subroutine, play note, duration, sustain current note. The last data line is |1AA2C4:D3CB| db $EF : dw Song02_Sub_D76A : db $01 ; call segment subroutine.
+; The pointer table entry is |1AA01A:D121| dw Song02_Segment1_Track3.
 Song02_Segment1_Track3:
 |1AA29D:D3A4| db $ED, $DC ; set channel volume
 |1AA29F:D3A6| db $E1, $12 ; set panning - leaning left
@@ -4547,6 +4974,8 @@ Song02_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 12 data lines. Trailing comments name set channel volume, set panning, set instrument, call segment subroutine, rest, duration, params, play note, duration. The last data line is |1AA2DA:D3E1| db $85 ; play note F1.
+; The pointer table entry is |1AA01C:D123| dw Song02_Segment1_Track4.
 Song02_Segment1_Track4:
 |1AA2C8:D3CF| db $ED, $C8 ; set channel volume
 |1AA2CA:D3D1| db $E1, $0A ; set panning - balanced
@@ -4563,6 +4992,8 @@ Song02_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 76 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, set channel fine tuning, call segment subroutine, duration, params, play note, duration, rest. The last data line is |1AA347:D44E| db $A1 ; play note A3.
+; The pointer table entry is |1AA01E:D125| dw Song02_Segment1_Track5.
 Song02_Segment1_Track5:
 |1AA2DB:D3E2| db $ED, $E6 ; set channel volume
 |1AA2DD:D3E4| db $E1, $0A ; set panning - balanced
@@ -4643,6 +5074,8 @@ Song02_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, set channel fine tuning, call segment subroutine, duration, play note, duration, params. The last data line is |1AA371:D478| db $A9 ; play note F4.
+; The pointer table entry is |1AA022:D129| dw Song02_Segment1_Track7.
 Song02_Segment1_Track7:
 |1AA348:D44F| db $ED, $78 ; set channel volume
 |1AA34A:D451| db $E1, $02 ; set panning - leaning right
@@ -4673,6 +5106,8 @@ Song02_Segment1_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA024:D12B| dw Song02_Segment2_Track0.
 Song02_Segment2_Track0:
 |1AA372:D479| db $EF : dw Song02_Sub_D6A0 : db $01 ; call segment subroutine
 |1AA376:D47D| db $EF : dw Song02_Sub_D7CE : db $01 ; call segment subroutine
@@ -4698,6 +5133,8 @@ Song02_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 60 data lines. Trailing comments name call segment subroutine, play note, duration. The last data line is |1AA3D4:D4DB| db $95 ; play note A2.
+; The pointer table entry is |1AA026:D12D| dw Song02_Segment2_Track1.
 Song02_Segment2_Track1:
 |1AA393:D49A| db $EF : dw Song02_Sub_D724 : db $01 ; call segment subroutine
 |1AA397:D49E| db $92 ; play note F#2
@@ -4762,6 +5199,8 @@ Song02_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 23 data lines. Trailing comments name call segment subroutine, duration, params, play note. The last data line is |1AA3FB:D502| db $A6 ; play note D4.
+; The pointer table entry is |1AA028:D12F| dw Song02_Segment2_Track2.
 Song02_Segment2_Track2:
 |1AA3D5:D4DC| db $EF : dw Song02_Sub_D73B : db $04 ; call segment subroutine
 |1AA3D9:D4E0| db $EF : dw Song02_Sub_D81C : db $02 ; call segment subroutine
@@ -4789,6 +5228,8 @@ Song02_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set panning, set instrument, enable vibrato, call segment subroutine, duration, play note. The last data line is |1AA421:D528| db $EF : dw Song02_Sub_D76A : db $01 ; call segment subroutine.
+; The pointer table entry is |1AA02A:D131| dw Song02_Segment2_Track3.
 Song02_Segment2_Track3:
 |1AA3FC:D503| db $E1, $12 ; set panning - leaning left
 |1AA3FE:D505| db $E0, $0A ; set instrument - strings B
@@ -4820,6 +5261,8 @@ Song02_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, call segment subroutine, duration, params, play note, duration. The last data line is |1AA442:D549| db $EF : dw Song02_Sub_D77E : db $01 ; call segment subroutine.
+; The pointer table entry is |1AA02C:D133| dw Song02_Segment2_Track4.
 Song02_Segment2_Track4:
 |1AA425:D52C| db $ED, $DC ; set channel volume
 |1AA427:D52E| db $E1, $10 ; set panning - leaning left
@@ -4844,6 +5287,8 @@ Song02_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 74 data lines. Trailing comments name set channel volume, set instrument, call segment subroutine, duration, params, play note, duration, rest. The last data line is |1AA49A:D5A1| db $A1 ; play note A3.
+; The pointer table entry is |1AA02E:D135| dw Song02_Segment2_Track5.
 Song02_Segment2_Track5:
 |1AA446:D54D| db $ED, $E6 ; set channel volume
 |1AA448:D54F| db $E0, $0B ; set instrument - trombone
@@ -4922,6 +5367,8 @@ Song02_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 58 data lines. Trailing comments name set channel volume, set instrument, set panning, call segment subroutine, duration, params, play note, duration. The last data line is |1AA4FC:D603| db $85 ; play note F1.
+; The pointer table entry is |1AA030:D137| dw Song02_Segment2_Track6.
 Song02_Segment2_Track6:
 |1AA49B:D5A2| db $ED, $A0 ; set channel volume
 |1AA49D:D5A4| db $E0, $13 ; set instrument - snare A
@@ -4984,6 +5431,8 @@ Song02_Segment2_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 22 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA032:D139| dw Song02_Segment2_Track7.
 Song02_Segment2_Track7:
 |1AA4FD:D604| db $EF : dw Song02_Sub_D7A8 : db $01 ; call segment subroutine
 |1AA501:D608| db $EF : dw Song02_Sub_D7CE : db $01 ; call segment subroutine
@@ -5010,6 +5459,9 @@ Song02_Segment2_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, rest, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA062:D169| db $EF : dw Song02_Sub_D623 : db $02.
+; The source line is |1AA1E8:D2EF| db $EF : dw Song02_Sub_D623 : db $02.
 Song02_Sub_D623:
 |1AA51C:D623| db $08, $5F ; duration, params
 |1AA51E:D625| db $AE ; play note A#4
@@ -5032,6 +5484,8 @@ Song02_Sub_D623:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA0EF:D1F6| db $EF : dw Song02_Sub_D63C : db $02.
 Song02_Sub_D63C:
 |1AA535:D63C| db $06 ; duration
 |1AA536:D63D| db $A6 ; play note D4
@@ -5059,6 +5513,8 @@ Song02_Sub_D63C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, params, play note, rest, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA122:D229| db $EF : dw Song02_Sub_D65C : db $02.
 Song02_Sub_D65C:
 |1AA555:D65C| db $08, $5F ; duration, params
 |1AA557:D65E| db $A9 ; play note F4
@@ -5080,6 +5536,8 @@ Song02_Sub_D65C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, params, play note, rest, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA157:D25E| db $EF : dw Song02_Sub_D674 : db $02.
 Song02_Sub_D674:
 |1AA56D:D674| db $08, $5F ; duration, params
 |1AA56F:D676| db $A4 ; play note C4
@@ -5101,6 +5559,8 @@ Song02_Sub_D674:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA1C0:D2C7| db $EF : dw Song02_Sub_D68C : db $03.
 Song02_Sub_D68C:
 |1AA585:D68C| db $03, $79 ; duration, params
 |1AA587:D68E| db $A6 ; play note D4
@@ -5126,6 +5586,9 @@ Song02_Sub_D68C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 31 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, params, play note, rest, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA20A:D311| db $EF : dw Song02_Sub_D6A0 : db $01.
+; The source line is |1AA372:D479| db $EF : dw Song02_Sub_D6A0 : db $01.
 Song02_Sub_D6A0:
 |1AA5A3:D6AA| db $ED, $FA ; set channel volume
 |1AA5A5:D6AC| db $E1, $0A ; set panning - balanced
@@ -5161,6 +5624,9 @@ Song02_Sub_D6A0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 53 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA20E:D315| db $EF : dw Song02_Sub_D6DA : db $01.
+; The source line is |1AA358:D45F| db $EF : dw Song02_Sub_D6DA : db $01.
 Song02_Sub_D6DA:
 |1AA5D3:D6DA| db $30, $6D ; duration, params
 |1AA5D5:D6DC| db $BA ; play note A#5
@@ -5218,6 +5684,9 @@ Song02_Sub_D6DA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA22B:D332| db $EF : dw Song02_Sub_D724 : db $01.
+; The source line is |1AA393:D49A| db $EF : dw Song02_Sub_D724 : db $01.
 Song02_Sub_D724:
 |1AA61D:D724| db $18, $5D ; duration, params
 |1AA61F:D726| db $96 ; play note A#2
@@ -5241,6 +5710,10 @@ Song02_Sub_D724:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA27E:D385| db $EF : dw Song02_Sub_D73B : db $07.
+; The source line is |1AA3D5:D4DC| db $EF : dw Song02_Sub_D73B : db $04.
+; The source line is |1AA3DD:D4E4| db $EF : dw Song02_Sub_D73B : db $03.
 Song02_Sub_D73B:
 |1AA634:D73B| db $18, $6D ; duration, params
 |1AA636:D73D| db $A6 ; play note D4
@@ -5260,6 +5733,9 @@ Song02_Sub_D73B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA2A7:D3AE| db $EF : dw Song02_Sub_D74D : db $01.
+; The source line is |1AA404:D50B| db $EF : dw Song02_Sub_D74D : db $01.
 Song02_Sub_D74D:
 |1AA646:D74D| db $18 ; duration
 |1AA647:D74E| db $C9 ; rest
@@ -5292,6 +5768,9 @@ Song02_Sub_D74D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA2C4:D3CB| db $EF : dw Song02_Sub_D76A : db $01.
+; The source line is |1AA421:D528| db $EF : dw Song02_Sub_D76A : db $01.
 Song02_Sub_D76A:
 |1AA663:D76A| db $18 ; duration
 |1AA664:D76B| db $9C ; play note E3
@@ -5315,6 +5794,11 @@ Song02_Sub_D76A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA2CE:D3D5| db $EF : dw Song02_Sub_D77E : db $01.
+; The source line is |1AA42F:D536| db $EF : dw Song02_Sub_D77E : db $01.
+; The source line is |1AA442:D549| db $EF : dw Song02_Sub_D77E : db $01.
+; The source line is |1AA4A1:D5A8| db $EF : dw Song02_Sub_D77E : db $01.
 Song02_Sub_D77E:
 |1AA677:D77E| db $60 ; duration
 |1AA678:D77F| db $C9 ; rest
@@ -5325,6 +5809,9 @@ Song02_Sub_D77E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 26 data lines. Trailing comments name duration, params, play note, rest, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA2E7:D3EE| db $EF : dw Song02_Sub_D784 : db $01.
+; The source line is |1AA44A:D551| db $EF : dw Song02_Sub_D784 : db $01.
 Song02_Sub_D784:
 |1AA67D:D784| db $0C, $4D ; duration, params
 |1AA67F:D786| db $A6 ; play note D4
@@ -5355,6 +5842,9 @@ Song02_Sub_D784:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA354:D45B| db $EF : dw Song02_Sub_D7A8 : db $01.
+; The source line is |1AA4FD:D604| db $EF : dw Song02_Sub_D7A8 : db $01.
 Song02_Sub_D7A8:
 |1AA6A1:D7A8| db $09 ; duration
 |1AA6A2:D7A9| db $C9 ; rest
@@ -5387,6 +5877,9 @@ Song02_Sub_D7A8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 54 data lines. Trailing comments name duration, play note, rest, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA376:D47D| db $EF : dw Song02_Sub_D7CE : db $01.
+; The source line is |1AA501:D608| db $EF : dw Song02_Sub_D7CE : db $01.
 Song02_Sub_D7CE:
 |1AA6C7:D7CE| db $48 ; duration
 |1AA6C8:D7CF| db $BA ; play note A#5
@@ -5445,6 +5938,8 @@ Song02_Sub_D7CE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA3A7:D4AE| db $EF : dw Song02_Sub_D806 : db $02.
 Song02_Sub_D806:
 |1AA6FF:D806| db $08, $4F ; duration, params
 |1AA701:D808| db $90 ; play note E2
@@ -5469,6 +5964,8 @@ Song02_Sub_D806:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 39 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA3D9:D4E0| db $EF : dw Song02_Sub_D81C : db $02.
 Song02_Sub_D81C:
 |1AA715:D81C| db $06, $6D ; duration, params
 |1AA717:D81E| db $A6 ; play note D4
@@ -5512,6 +6009,8 @@ Song02_Sub_D81C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA40B:D512| db $EF : dw Song02_Sub_D850 : db $02.
 Song02_Sub_D850:
 |1AA749:D850| db $18 ; duration
 |1AA74A:D851| db $9C ; play note E3
@@ -5524,6 +6023,9 @@ Song02_Sub_D850:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set instrument, set channel volume, duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA4C6:D5CD| db $EF : dw Song02_Sub_D858 : db $01.
+; The source line is |1AA4F0:D5F7| db $EF : dw Song02_Sub_D858 : db $01.
 Song02_Sub_D858:
 |1AA751:D858| db $E0, $02 ; set instrument - timpani
 |1AA753:D85A| db $ED, $C8 ; set channel volume
@@ -5539,6 +6041,8 @@ Song02_Sub_D858:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 5 data lines. Trailing comments name duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA4F4:D5FB| db $EF : dw Song02_Sub_D865 : db $01.
 Song02_Sub_D865:
 |1AA75E:D865| db $60 ; duration
 |1AA75F:D866| db $C9 ; rest
@@ -5548,9 +6052,13 @@ Song02_Sub_D865:
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song03_Segment0.
+; The pointer table entry is |1A9EFD:D004| dw Song03_Rain.
 Song03_Rain:
 |1AA763:D86A| dw Song03_Segment0
 
+; Data. 6 words. Named words: Song03_Segment1, Song03_Segment1, Song03_Segment2, Song03_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1AA76B:D872| dw $00FF, Song03_Loop.
 Song03_Loop:
 |1AA765:D86C| dw Song03_Segment1
 |1AA767:D86E| dw Song03_Segment1
@@ -5558,6 +6066,7 @@ Song03_Loop:
 |1AA76B:D872| dw $00FF, Song03_Loop ; Loop point
 |1AA76F:D876| dw $0000
 
+; Data. Eight words. The first six name Song03_Unused0_Track0, Song03_Unused0_Track1, Song03_Unused0_Track2, Song03_Unused0_Track3, Song03_Unused0_Track4, and Song03_Unused0_Track5. The last two are $0000.
 Song03_Unused0:
 |1AA771:D878| dw Song03_Unused0_Track0
 |1AA773:D87A| dw Song03_Unused0_Track1
@@ -5568,6 +6077,8 @@ Song03_Unused0:
 |1AA77D:D884| dw $0000
 |1AA77F:D886| dw $0000
 
+; Data. 8 words. Named words: Song03_Segment0_Track0, Song03_Segment0_Track1, Song03_Segment0_Track2, Song03_Segment0_Track3. $0000 words: 4.
+; The pointer table entry is |1AA763:D86A| dw Song03_Segment0.
 Song03_Segment0:
 |1AA781:D888| dw Song03_Segment0_Track0
 |1AA783:D88A| dw Song03_Segment0_Track1
@@ -5578,6 +6089,8 @@ Song03_Segment0:
 |1AA78D:D894| dw $0000
 |1AA78F:D896| dw $0000
 
+; Data. 8 words. Named words: Song03_Segment1_Track0, Song03_Segment1_Track1, Song03_Segment1_Track2, Song03_Segment1_Track3, Song03_Segment1_Track4, Song03_Segment1_Track5. $0000 words: 2.
+; The pointer table entries are |1AA765:D86C| dw Song03_Segment1 and |1AA767:D86E| dw Song03_Segment1.
 Song03_Segment1:
 |1AA791:D898| dw Song03_Segment1_Track0
 |1AA793:D89A| dw Song03_Segment1_Track1
@@ -5588,6 +6101,7 @@ Song03_Segment1:
 |1AA79D:D8A4| dw $0000
 |1AA79F:D8A6| dw $0000
 
+; Data. Eight words. The first six name Song03_Unused1_Track0, Song03_Unused1_Track1, Song03_Unused1_Track2, Song03_Unused1_Track3, Song03_Unused1_Track4, and Song03_Unused1_Track5. The last two are $0000.
 Song03_Unused1:
 |1AA7A1:D8A8| dw Song03_Unused1_Track0
 |1AA7A3:D8AA| dw Song03_Unused1_Track1
@@ -5598,6 +6112,7 @@ Song03_Unused1:
 |1AA7AD:D8B4| dw $0000
 |1AA7AF:D8B6| dw $0000
 
+; Data. Eight words. The first six name Song03_Unused2_Track0, Song03_Unused2_Track1, Song03_Unused2_Track2, Song03_Unused2_Track3, Song03_Unused2_Track4, and Song03_Unused2_Track5. The last two are $0000.
 Song03_Unused2:
 |1AA7B1:D8B8| dw Song03_Unused2_Track0
 |1AA7B3:D8BA| dw Song03_Unused2_Track1
@@ -5608,6 +6123,8 @@ Song03_Unused2:
 |1AA7BD:D8C4| dw $0000
 |1AA7BF:D8C6| dw $0000
 
+; Data. 8 words. Named words: Song03_Segment2_Track0, Song03_Segment2_Track1, Song03_Segment2_Track2, Song03_Segment2_Track3, Song03_Segment2_Track4, Song03_Segment2_Track5. $0000 words: 2.
+; The pointer table entry is |1AA769:D870| dw Song03_Segment2.
 Song03_Segment2:
 |1AA7C1:D8C8| dw Song03_Segment2_Track0
 |1AA7C3:D8CA| dw Song03_Segment2_Track1
@@ -5620,6 +6137,8 @@ Song03_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA771:D878| dw Song03_Unused0_Track0.
 Song03_Unused0_Track0:
 |1AA7D1:D8D8| db $18 ; duration
 |1AA7D2:D8D9| db $C9 ; rest
@@ -5641,6 +6160,8 @@ Song03_Unused0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AA7F3:D8FA| db $AD ; play note A4.
+; The pointer table entry is |1AA773:D87A| dw Song03_Unused0_Track1.
 Song03_Unused0_Track1:
 |1AA7E3:D8EA| db $18 ; duration
 |1AA7E4:D8EB| db $C9 ; rest
@@ -5661,6 +6182,8 @@ Song03_Unused0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine. The last data line is |1AA7FA:D901| db $EF : dw Song03_Sub_DC20 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AA775:D87C| dw Song03_Unused0_Track2.
 Song03_Unused0_Track2:
 |1AA7F4:D8FB| db $0C, $7D ; duration, params
 |1AA7F6:D8FD| db $90 ; play note E2
@@ -5671,6 +6194,8 @@ Song03_Unused0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AA80E:D915| db $AB ; play note G4.
+; The pointer table entry is |1AA777:D87E| dw Song03_Unused0_Track3.
 Song03_Unused0_Track3:
 |1AA7FE:D905| db $18 ; duration
 |1AA7FF:D906| db $C9 ; rest
@@ -5691,6 +6216,8 @@ Song03_Unused0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, play note. The last data line is |1AA822:D929| db $B2 ; play note D5.
+; The pointer table entry is |1AA779:D880| dw Song03_Unused0_Track4.
 Song03_Unused0_Track4:
 |1AA80F:D916| db $EF : dw Song03_Sub_DC26 : db $01 ; call segment subroutine
 |1AA813:D91A| db $B2 ; play note D5
@@ -5712,6 +6239,8 @@ Song03_Unused0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, play note. The last data line is |1AA836:D93D| db $AD ; play note A4.
+; The pointer table entry is |1AA77B:D882| dw Song03_Unused0_Track5.
 Song03_Unused0_Track5:
 |1AA823:D92A| db $EF : dw Song03_Sub_DC59 : db $01 ; call segment subroutine
 |1AA827:D92E| db $AD ; play note A4
@@ -5733,6 +6262,8 @@ Song03_Unused0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 26 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA781:D888| dw Song03_Segment0_Track0.
 Song03_Segment0_Track0:
 |1AA837:D93E| db $FA, $18 ; set base percussion sample
 |1AA839:D940| db $E5, $C8 ; set song volume
@@ -5763,6 +6294,8 @@ Song03_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AA87B:D982| db $A9 ; play note F4.
+; The pointer table entry is |1AA783:D88A| dw Song03_Segment0_Track1.
 Song03_Segment0_Track1:
 |1AA863:D96A| db $E0, $0A ; set instrument - strings B
 |1AA865:D96C| db $ED, $C8 ; set channel volume
@@ -5786,12 +6319,16 @@ Song03_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1AA880:D987| db $EF : dw Song03_Sub_DC9B : db $03 ; call segment subroutine.
+; The pointer table entry is |1AA785:D88C| dw Song03_Segment0_Track2.
 Song03_Segment0_Track2:
 |1AA87C:D983| db $EF : dw Song03_Sub_DC8C : db $01 ; call segment subroutine
 |1AA880:D987| db $EF : dw Song03_Sub_DC9B : db $03 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AA89C:D9A3| db $A7 ; play note D#4.
+; The pointer table entry is |1AA787:D88E| dw Song03_Segment0_Track3.
 Song03_Segment0_Track3:
 |1AA884:D98B| db $E0, $0A ; set instrument - strings B
 |1AA886:D98D| db $ED, $C8 ; set channel volume
@@ -5815,6 +6352,8 @@ Song03_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA791:D898| dw Song03_Segment1_Track0.
 Song03_Segment1_Track0:
 |1AA89D:D9A4| db $E0, $12 ; set instrument - horn
 |1AA89F:D9A6| db $ED, $C8 ; set channel volume
@@ -5839,6 +6378,8 @@ Song03_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AA8CF:D9D6| db $A9 ; play note F4.
+; The pointer table entry is |1AA793:D89A| dw Song03_Segment1_Track1.
 Song03_Segment1_Track1:
 |1AA8B7:D9BE| db $E0, $12 ; set instrument - horn
 |1AA8B9:D9C0| db $ED, $C8 ; set channel volume
@@ -5862,12 +6403,16 @@ Song03_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1AA8D4:D9DB| db $EF : dw Song03_Sub_DC9B : db $03 ; call segment subroutine.
+; The pointer table entry is |1AA795:D89C| dw Song03_Segment1_Track2.
 Song03_Segment1_Track2:
 |1AA8D0:D9D7| db $EF : dw Song03_Sub_DC8C : db $01 ; call segment subroutine
 |1AA8D4:D9DB| db $EF : dw Song03_Sub_DC9B : db $03 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AA8F0:D9F7| db $A7 ; play note D#4.
+; The pointer table entry is |1AA797:D89E| dw Song03_Segment1_Track3.
 Song03_Segment1_Track3:
 |1AA8D8:D9DF| db $E0, $12 ; set instrument - horn
 |1AA8DA:D9E1| db $ED, $C8 ; set channel volume
@@ -5891,6 +6436,8 @@ Song03_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 68 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note. The last data line is |1AA93A:DA41| db $AE ; play note A#4.
+; The pointer table entry is |1AA799:D8A0| dw Song03_Segment1_Track4.
 Song03_Segment1_Track4:
 |1AA8F1:D9F8| db $E0, $0A ; set instrument - strings B
 |1AA8F3:D9FA| db $ED, $C8 ; set channel volume
@@ -5963,6 +6510,8 @@ Song03_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 68 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note. The last data line is |1AA984:DA8B| db $A9 ; play note F4.
+; The pointer table entry is |1AA79B:D8A2| dw Song03_Segment1_Track5.
 Song03_Segment1_Track5:
 |1AA93B:DA42| db $E0, $0A ; set instrument - strings B
 |1AA93D:DA44| db $ED, $C8 ; set channel volume
@@ -6035,6 +6584,8 @@ Song03_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA7A1:D8A8| dw Song03_Unused1_Track0.
 Song03_Unused1_Track0:
 |1AA985:DA8C| db $18 ; duration
 |1AA986:DA8D| db $C9 ; rest
@@ -6048,6 +6599,8 @@ Song03_Unused1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AA997:DA9E| db $AD ; play note A4.
+; The pointer table entry is |1AA7A3:D8AA| dw Song03_Unused1_Track1.
 Song03_Unused1_Track1:
 |1AA98F:DA96| db $18 ; duration
 |1AA990:DA97| db $C9 ; rest
@@ -6060,6 +6613,8 @@ Song03_Unused1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name duration, params, play note, duration. The last data line is |1AA9A2:DAA9| db $A1 ; play note A3.
+; The pointer table entry is |1AA7A5:D8AC| dw Song03_Unused1_Track2.
 Song03_Unused1_Track2:
 |1AA998:DA9F| db $0C, $7D ; duration, params
 |1AA99A:DAA1| db $94 ; play note G#2
@@ -6074,6 +6629,8 @@ Song03_Unused1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AA9AB:DAB2| db $AB ; play note G4.
+; The pointer table entry is |1AA7A7:D8AE| dw Song03_Unused1_Track3.
 Song03_Unused1_Track3:
 |1AA9A3:DAAA| db $18 ; duration
 |1AA9A4:DAAB| db $C9 ; rest
@@ -6086,6 +6643,8 @@ Song03_Unused1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 33 data lines. Trailing comments name duration, params, play note. The last data line is |1AA9CD:DAD4| db $B2 ; play note D5.
+; The pointer table entry is |1AA7A9:D8B0| dw Song03_Unused1_Track4.
 Song03_Unused1_Track4:
 |1AA9AC:DAB3| db $06, $7B ; duration, params
 |1AA9AE:DAB5| db $B3 ; play note D#5
@@ -6123,6 +6682,8 @@ Song03_Unused1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 33 data lines. Trailing comments name duration, params, play note. The last data line is |1AA9EF:DAF6| db $AD ; play note A4.
+; The pointer table entry is |1AA7AB:D8B2| dw Song03_Unused1_Track5.
 Song03_Unused1_Track5:
 |1AA9CE:DAD5| db $06, $7B ; duration, params
 |1AA9D0:DAD7| db $AE ; play note A#4
@@ -6160,6 +6721,8 @@ Song03_Unused1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA7B1:D8B8| dw Song03_Unused2_Track0.
 Song03_Unused2_Track0:
 |1AA9F0:DAF7| db $18 ; duration
 |1AA9F1:DAF8| db $C9 ; rest
@@ -6181,6 +6744,8 @@ Song03_Unused2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AAA12:DB19| db $AD ; play note A4.
+; The pointer table entry is |1AA7B3:D8BA| dw Song03_Unused2_Track1.
 Song03_Unused2_Track1:
 |1AAA02:DB09| db $18 ; duration
 |1AAA03:DB0A| db $C9 ; rest
@@ -6201,6 +6766,8 @@ Song03_Unused2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine. The last data line is |1AAA19:DB20| db $EF : dw Song03_Sub_DCA1 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AA7B5:D8BC| dw Song03_Unused2_Track2.
 Song03_Unused2_Track2:
 |1AAA13:DB1A| db $0C, $7D ; duration, params
 |1AAA15:DB1C| db $94 ; play note G#2
@@ -6211,6 +6778,8 @@ Song03_Unused2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AAA2D:DB34| db $AB ; play note G4.
+; The pointer table entry is |1AA7B7:D8BE| dw Song03_Unused2_Track3.
 Song03_Unused2_Track3:
 |1AAA1D:DB24| db $18 ; duration
 |1AAA1E:DB25| db $C9 ; rest
@@ -6231,6 +6800,8 @@ Song03_Unused2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 65 data lines. Trailing comments name duration, params, play note. The last data line is |1AAA6F:DB76| db $B2 ; play note D5.
+; The pointer table entry is |1AA7B9:D8C0| dw Song03_Unused2_Track4.
 Song03_Unused2_Track4:
 |1AAA2E:DB35| db $06, $7B ; duration, params
 |1AAA30:DB37| db $B3 ; play note D#5
@@ -6300,6 +6871,8 @@ Song03_Unused2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 65 data lines. Trailing comments name duration, params, play note. The last data line is |1AAAB1:DBB8| db $AD ; play note A4.
+; The pointer table entry is |1AA7BB:D8C2| dw Song03_Unused2_Track5.
 Song03_Unused2_Track5:
 |1AAA70:DB77| db $06, $7B ; duration, params
 |1AAA72:DB79| db $AE ; play note A#4
@@ -6369,6 +6942,8 @@ Song03_Unused2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA7C1:D8C8| dw Song03_Segment2_Track0.
 Song03_Segment2_Track0:
 |1AAAB2:DBB9| db $18 ; duration
 |1AAAB3:DBBA| db $C9 ; rest
@@ -6390,6 +6965,8 @@ Song03_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AAAD4:DBDB| db $AB ; play note G4.
+; The pointer table entry is |1AA7C3:D8CA| dw Song03_Segment2_Track1.
 Song03_Segment2_Track1:
 |1AAAC4:DBCB| db $18 ; duration
 |1AAAC5:DBCC| db $C9 ; rest
@@ -6410,6 +6987,8 @@ Song03_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine. The last data line is |1AAADB:DBE2| db $EF : dw Song03_Sub_DC20 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AA7C5:D8CC| dw Song03_Segment2_Track2.
 Song03_Segment2_Track2:
 |1AAAD5:DBDC| db $0C, $7D ; duration, params
 |1AAAD7:DBDE| db $90 ; play note E2
@@ -6420,6 +6999,8 @@ Song03_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AAAEF:DBF6| db $A9 ; play note F4.
+; The pointer table entry is |1AA7C7:D8CE| dw Song03_Segment2_Track3.
 Song03_Segment2_Track3:
 |1AAADF:DBE6| db $18 ; duration
 |1AAAE0:DBE7| db $C9 ; rest
@@ -6440,6 +7021,8 @@ Song03_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, play note. The last data line is |1AAB03:DC0A| db $B0 ; play note C5.
+; The pointer table entry is |1AA7C9:D8D0| dw Song03_Segment2_Track4.
 Song03_Segment2_Track4:
 |1AAAF0:DBF7| db $EF : dw Song03_Sub_DC26 : db $01 ; call segment subroutine
 |1AAAF4:DBFB| db $B0 ; play note C5
@@ -6461,6 +7044,8 @@ Song03_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name call segment subroutine, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AA7CB:D8D2| dw Song03_Segment2_Track5.
 Song03_Segment2_Track5:
 |1AAB04:DC0B| db $EF : dw Song03_Sub_DC59 : db $01 ; call segment subroutine
 |1AAB08:DC0F| db $AB ; play note G4
@@ -6483,6 +7068,9 @@ Song03_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA7FA:D901| db $EF : dw Song03_Sub_DC20 : db $03.
+; The source line is |1AAADB:DBE2| db $EF : dw Song03_Sub_DC20 : db $03.
 Song03_Sub_DC20:
 |1AAB19:DC20| db $0C ; duration
 |1AAB1A:DC21| db $90 ; play note E2
@@ -6493,6 +7081,9 @@ Song03_Sub_DC20:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA80F:D916| db $EF : dw Song03_Sub_DC26 : db $01.
+; The source line is |1AAAF0:DBF7| db $EF : dw Song03_Sub_DC26 : db $01.
 Song03_Sub_DC26:
 |1AAB1F:DC26| db $06, $7B ; duration, params
 |1AAB21:DC28| db $AF ; play note B4
@@ -6547,6 +7138,9 @@ Song03_Sub_DC26:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA823:D92A| db $EF : dw Song03_Sub_DC59 : db $01.
+; The source line is |1AAB04:DC0B| db $EF : dw Song03_Sub_DC59 : db $01.
 Song03_Sub_DC59:
 |1AAB52:DC59| db $06, $7B ; duration, params
 |1AAB54:DC5B| db $AA ; play note F#4
@@ -6601,6 +7195,9 @@ Song03_Sub_DC59:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA87C:D983| db $EF : dw Song03_Sub_DC8C : db $01.
+; The source line is |1AA8D0:D9D7| db $EF : dw Song03_Sub_DC8C : db $01.
 Song03_Sub_DC8C:
 |1AAB85:DC8C| db $E0, $0A ; set instrument - strings B
 |1AAB87:DC8E| db $ED, $D2 ; set channel volume
@@ -6614,6 +7211,9 @@ Song03_Sub_DC8C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AA880:D987| db $EF : dw Song03_Sub_DC9B : db $03.
+; The source line is |1AA8D4:D9DB| db $EF : dw Song03_Sub_DC9B : db $03.
 Song03_Sub_DC9B:
 |1AAB94:DC9B| db $0C ; duration
 |1AAB95:DC9C| db $8C ; play note C2
@@ -6624,6 +7224,8 @@ Song03_Sub_DC9B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAA19:DB20| db $EF : dw Song03_Sub_DCA1 : db $03.
 Song03_Sub_DCA1:
 |1AAB9A:DCA1| db $0C ; duration
 |1AAB9B:DCA2| db $94 ; play note G#2
@@ -6634,6 +7236,8 @@ Song03_Sub_DCA1:
 
 ;===================================================================================================
 
+; Data. 7 words. Named words: Song04_Segment0, Song04_Segment1, Song04_Segment2, Song04_Segment3, Song04_BunnyTheme. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entries are |1A9EFF:D006| dw Song04_BunnyTheme and |1AABA8:DCAF| dw $00FF, Song04_BunnyTheme.
 Song04_BunnyTheme:
 |1AABA0:DCA7| dw Song04_Segment0
 |1AABA2:DCA9| dw Song04_Segment1
@@ -6642,6 +7246,8 @@ Song04_BunnyTheme:
 |1AABA8:DCAF| dw $00FF, Song04_BunnyTheme ; Loop point
 |1AABAC:DCB3| dw $0000
 
+; Data. 8 words. Named words: Song04_Segment1_Track0, Song04_Segment1_Track1, Song04_Segment1_Track2, Song04_Segment1_Track3, Song04_Segment1_Track4. $0000 words: 3.
+; The pointer table entry is |1AABA2:DCA9| dw Song04_Segment1.
 Song04_Segment1:
 |1AABAE:DCB5| dw Song04_Segment1_Track0
 |1AABB0:DCB7| dw Song04_Segment1_Track1
@@ -6652,6 +7258,8 @@ Song04_Segment1:
 |1AABBA:DCC1| dw $0000
 |1AABBC:DCC3| dw $0000
 
+; Data. 8 words. Named words: Song04_Segment2_Track0, Song04_Segment2_Track1, Song04_Segment2_Track2, Song04_Segment2_Track3, Song04_Segment2_Track4. $0000 words: 3.
+; The pointer table entry is |1AABA4:DCAB| dw Song04_Segment2.
 Song04_Segment2:
 |1AABBE:DCC5| dw Song04_Segment2_Track0
 |1AABC0:DCC7| dw Song04_Segment2_Track1
@@ -6662,6 +7270,8 @@ Song04_Segment2:
 |1AABCA:DCD1| dw $0000
 |1AABCC:DCD3| dw $0000
 
+; Data. 8 words. Named words: Song04_Segment0_Track0, Song04_Segment0_Track1, Song04_Segment0_Track2. $0000 words: 5.
+; The pointer table entry is |1AABA0:DCA7| dw Song04_Segment0.
 Song04_Segment0:
 |1AABCE:DCD5| dw Song04_Segment0_Track0
 |1AABD0:DCD7| dw Song04_Segment0_Track1
@@ -6672,6 +7282,8 @@ Song04_Segment0:
 |1AABDA:DCE1| dw $0000
 |1AABDC:DCE3| dw $0000
 
+; Data. 8 words. Named words: Song04_Segment3_Track0, Song04_Segment3_Track1, Song04_Segment3_Track2, Song04_Segment3_Track3, Song04_Segment3_Track4. $0000 words: 3.
+; The pointer table entry is |1AABA6:DCAD| dw Song04_Segment3.
 Song04_Segment3:
 |1AABDE:DCE5| dw Song04_Segment3_Track0
 |1AABE0:DCE7| dw Song04_Segment3_Track1
@@ -6684,6 +7296,8 @@ Song04_Segment3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name set song volume, set song tempo, set channel volume, set instrument, enable vibrato, call segment subroutine, duration, params, play note, duration, sustain current note, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AABAE:DCB5| dw Song04_Segment1_Track0.
 Song04_Segment1_Track0:
 |1AABEE:DCF5| db $E5, $C8 ; set song volume
 |1AABF0:DCF7| db $E7, $23 ; set song tempo
@@ -6702,6 +7316,8 @@ Song04_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AAC1A:DD21| db $EF : dw Song04_Sub_DE63 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AABB0:DCB7| dw Song04_Segment1_Track1.
 Song04_Segment1_Track1:
 |1AAC08:DD0F| db $ED, $A0 ; set channel volume
 |1AAC0A:DD11| db $E0, $12 ; set instrument - horn
@@ -6719,6 +7335,8 @@ Song04_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine. The last data line is |1AAC26:DD2D| db $EF : dw Song04_Sub_DE6C : db $04 ; call segment subroutine.
+; The pointer table entry is |1AABB2:DCB9| dw Song04_Segment1_Track2.
 Song04_Segment1_Track2:
 |1AAC1E:DD25| db $ED, $C8 ; set channel volume
 |1AAC20:DD27| db $E0, $12 ; set instrument - horn
@@ -6727,6 +7345,8 @@ Song04_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest. The last data line is |1AAC36:DD3D| db $C9 ; rest.
+; The pointer table entry is |1AABB4:DCBB| dw Song04_Segment1_Track3.
 Song04_Segment1_Track3:
 |1AAC2A:DD31| db $EF : dw Song04_Sub_DE79 : db $01 ; call segment subroutine
 |1AAC2E:DD35| db $24, $7D ; duration, params
@@ -6739,6 +7359,8 @@ Song04_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest. The last data line is |1AAC43:DD4A| db $C9 ; rest.
+; The pointer table entry is |1AABB6:DCBD| dw Song04_Segment1_Track4.
 Song04_Segment1_Track4:
 |1AAC37:DD3E| db $EF : dw Song04_Sub_DE97 : db $01 ; call segment subroutine
 |1AAC3B:DD42| db $24, $7D ; duration, params
@@ -6751,6 +7373,8 @@ Song04_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AABBE:DCC5| dw Song04_Segment2_Track0.
 Song04_Segment2_Track0:
 |1AAC44:DD4B| db $EF : dw Song04_Sub_DEB5 : db $01 ; call segment subroutine
 |1AAC48:DD4F| db $24, $7D ; duration, params
@@ -6764,6 +7388,8 @@ Song04_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AAC64:DD6B| db $EF : dw Song04_Sub_DE63 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AABC0:DCC7| dw Song04_Segment2_Track1.
 Song04_Segment2_Track1:
 |1AAC52:DD59| db $ED, $A0 ; set channel volume
 |1AAC54:DD5B| db $E0, $12 ; set instrument - horn
@@ -6781,6 +7407,8 @@ Song04_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine. The last data line is |1AAC70:DD77| db $EF : dw Song04_Sub_DE6C : db $04 ; call segment subroutine.
+; The pointer table entry is |1AABC2:DCC9| dw Song04_Segment2_Track2.
 Song04_Segment2_Track2:
 |1AAC68:DD6F| db $ED, $C8 ; set channel volume
 |1AAC6A:DD71| db $E0, $12 ; set instrument - horn
@@ -6789,6 +7417,8 @@ Song04_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest. The last data line is |1AAC80:DD87| db $C9 ; rest.
+; The pointer table entry is |1AABC4:DCCB| dw Song04_Segment2_Track3.
 Song04_Segment2_Track3:
 |1AAC74:DD7B| db $EF : dw Song04_Sub_DE79 : db $01 ; call segment subroutine
 |1AAC78:DD7F| db $24, $7D ; duration, params
@@ -6801,6 +7431,8 @@ Song04_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest. The last data line is |1AAC8D:DD94| db $C9 ; rest.
+; The pointer table entry is |1AABC6:DCCD| dw Song04_Segment2_Track4.
 Song04_Segment2_Track4:
 |1AAC81:DD88| db $EF : dw Song04_Sub_DE97 : db $01 ; call segment subroutine
 |1AAC85:DD8C| db $24, $7D ; duration, params
@@ -6813,6 +7445,8 @@ Song04_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set channel volume, set instrument, enable vibrato, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AABCE:DCD5| dw Song04_Segment0_Track0.
 Song04_Segment0_Track0:
 |1AAC8E:DD95| db $FA, $17 ; set base percussion sample
 |1AAC90:DD97| db $E5, $C8 ; set song volume
@@ -6832,6 +7466,8 @@ Song04_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AACC0:DDC7| db $EF : dw Song04_Sub_DE63 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AABD0:DCD7| dw Song04_Segment0_Track1.
 Song04_Segment0_Track1:
 |1AACAE:DDB5| db $ED, $A0 ; set channel volume
 |1AACB0:DDB7| db $E0, $12 ; set instrument - horn
@@ -6849,6 +7485,8 @@ Song04_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine. The last data line is |1AACCC:DDD3| db $EF : dw Song04_Sub_DE6C : db $04 ; call segment subroutine.
+; The pointer table entry is |1AABD2:DCD9| dw Song04_Segment0_Track2.
 Song04_Segment0_Track2:
 |1AACC4:DDCB| db $ED, $C8 ; set channel volume
 |1AACC6:DDCD| db $E0, $12 ; set instrument - horn
@@ -6857,6 +7495,8 @@ Song04_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AABDE:DCE5| dw Song04_Segment3_Track0.
 Song04_Segment3_Track0:
 |1AACD0:DDD7| db $EF : dw Song04_Sub_DE97 : db $01 ; call segment subroutine
 |1AACD4:DDDB| db $24, $7D ; duration, params
@@ -6881,6 +7521,8 @@ Song04_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AAD00:DE07| db $EF : dw Song04_Sub_DED3 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AABE0:DCE7| dw Song04_Segment3_Track1.
 Song04_Segment3_Track1:
 |1AACEA:DDF1| db $ED, $A0 ; set channel volume
 |1AACEC:DDF3| db $E0, $12 ; set instrument - horn
@@ -6899,6 +7541,8 @@ Song04_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 5 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine. The last data line is |1AAD10:DE17| db $EF : dw Song04_Sub_DEDC : db $02 ; call segment subroutine.
+; The pointer table entry is |1AABE2:DCE9| dw Song04_Segment3_Track2.
 Song04_Segment3_Track2:
 |1AAD04:DE0B| db $ED, $C8 ; set channel volume
 |1AAD06:DE0D| db $E0, $12 ; set instrument - horn
@@ -6908,6 +7552,8 @@ Song04_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 19 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest. The last data line is |1AAD2C:DE33| db $C9 ; rest.
+; The pointer table entry is |1AABE4:DCEB| dw Song04_Segment3_Track3.
 Song04_Segment3_Track3:
 |1AAD14:DE1B| db $EF : dw Song04_Sub_DE79 : db $01 ; call segment subroutine
 |1AAD18:DE1F| db $24, $7D ; duration, params
@@ -6931,6 +7577,8 @@ Song04_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 19 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AABE6:DCED| dw Song04_Segment3_Track4.
 Song04_Segment3_Track4:
 |1AAD2D:DE34| db $EF : dw Song04_Sub_DEB5 : db $01 ; call segment subroutine
 |1AAD31:DE38| db $24, $7D ; duration, params
@@ -6954,6 +7602,8 @@ Song04_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AABFA:DD01| db $EF : dw Song04_Sub_DE4D : db $01.
 Song04_Sub_DE4D:
 |1AAD46:DE4D| db $0C, $3D ; duration, params
 |1AAD48:DE4F| db $A6 ; play note D4
@@ -6979,6 +7629,11 @@ Song04_Sub_DE4D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAC1A:DD21| db $EF : dw Song04_Sub_DE63 : db $03.
+; The source line is |1AAC64:DD6B| db $EF : dw Song04_Sub_DE63 : db $03.
+; The source line is |1AACC0:DDC7| db $EF : dw Song04_Sub_DE63 : db $03.
+; The source line is |1AACFC:DE03| db $EF : dw Song04_Sub_DE63 : db $03.
 Song04_Sub_DE63:
 |1AAD5C:DE63| db $9A ; play note D3
 |1AAD5D:DE64| db $A1 ; play note A3
@@ -6992,6 +7647,11 @@ Song04_Sub_DE63:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAC26:DD2D| db $EF : dw Song04_Sub_DE6C : db $04.
+; The source line is |1AAC70:DD77| db $EF : dw Song04_Sub_DE6C : db $04.
+; The source line is |1AACCC:DDD3| db $EF : dw Song04_Sub_DE6C : db $04.
+; The source line is |1AAD0C:DE13| db $EF : dw Song04_Sub_DE6C : db $04.
 Song04_Sub_DE6C:
 |1AAD65:DE6C| db $0C, $4D ; duration, params
 |1AAD67:DE6E| db $93 ; play note G2
@@ -7007,6 +7667,10 @@ Song04_Sub_DE6C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 24 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAC2A:DD31| db $EF : dw Song04_Sub_DE79 : db $01.
+; The source line is |1AAC74:DD7B| db $EF : dw Song04_Sub_DE79 : db $01.
+; The source line is |1AAD14:DE1B| db $EF : dw Song04_Sub_DE79 : db $01.
 Song04_Sub_DE79:
 |1AAD72:DE79| db $ED, $C8 ; set channel volume
 |1AAD74:DE7B| db $E0, $12 ; set instrument - horn
@@ -7035,6 +7699,10 @@ Song04_Sub_DE79:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 24 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAC37:DD3E| db $EF : dw Song04_Sub_DE97 : db $01.
+; The source line is |1AAC81:DD88| db $EF : dw Song04_Sub_DE97 : db $01.
+; The source line is |1AACD0:DDD7| db $EF : dw Song04_Sub_DE97 : db $01.
 Song04_Sub_DE97:
 |1AAD90:DE97| db $ED, $A0 ; set channel volume
 |1AAD92:DE99| db $E0, $12 ; set instrument - horn
@@ -7063,6 +7731,9 @@ Song04_Sub_DE97:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 24 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAC44:DD4B| db $EF : dw Song04_Sub_DEB5 : db $01.
+; The source line is |1AAD2D:DE34| db $EF : dw Song04_Sub_DEB5 : db $01.
 Song04_Sub_DEB5:
 |1AADAE:DEB5| db $ED, $C8 ; set channel volume
 |1AADB0:DEB7| db $E0, $12 ; set instrument - horn
@@ -7091,6 +7762,8 @@ Song04_Sub_DEB5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAD00:DE07| db $EF : dw Song04_Sub_DED3 : db $02.
 Song04_Sub_DED3:
 |1AADCC:DED3| db $99 ; play note C#3
 |1AADCD:DED4| db $A0 ; play note G#3
@@ -7104,6 +7777,8 @@ Song04_Sub_DED3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAD10:DE17| db $EF : dw Song04_Sub_DEDC : db $02.
 Song04_Sub_DEDC:
 |1AADD5:DEDC| db $92 ; play note F#2
 |1AADD6:DEDD| db $99 ; play note C#3
@@ -7117,6 +7792,8 @@ Song04_Sub_DEDC:
 
 ;===================================================================================================
 
+; Data. 6 words. Named words: Song05_Segment0, Song05_Segment1, Song05_Segment2, Song05_LostWoods. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entries are |1A9F01:D008| dw Song05_LostWoods and |1AADE4:DEEB| dw $00FF, Song05_LostWoods.
 Song05_LostWoods:
 |1AADDE:DEE5| dw Song05_Segment0
 |1AADE0:DEE7| dw Song05_Segment1
@@ -7124,6 +7801,8 @@ Song05_LostWoods:
 |1AADE4:DEEB| dw $00FF, Song05_LostWoods ; Loop point
 |1AADE8:DEEF| dw $0000
 
+; Data. 8 words. Named words: Song05_Segment0_Track0, Song05_Segment0_Track1, Song05_Segment0_Track2, Song05_Segment0_Track3, Song05_Segment0_Track4, Song05_Segment0_Track7. $0000 words: 2.
+; The pointer table entry is |1AADDE:DEE5| dw Song05_Segment0.
 Song05_Segment0:
 |1AADEA:DEF1| dw Song05_Segment0_Track0
 |1AADEC:DEF3| dw Song05_Segment0_Track1
@@ -7134,6 +7813,8 @@ Song05_Segment0:
 |1AADF6:DEFD| dw $0000
 |1AADF8:DEFF| dw Song05_Segment0_Track7
 
+; Data. 8 words. Named words: Song05_Segment1_Track0, Song05_Segment1_Track1, Song05_Segment1_Track2, Song05_Segment1_Track3, Song05_Segment1_Track4, Song05_Segment1_Track7. $0000 words: 2.
+; The pointer table entry is |1AADE0:DEE7| dw Song05_Segment1.
 Song05_Segment1:
 |1AADFA:DF01| dw Song05_Segment1_Track0
 |1AADFC:DF03| dw Song05_Segment1_Track1
@@ -7144,6 +7825,7 @@ Song05_Segment1:
 |1AAE06:DF0D| dw $0000
 |1AAE08:DF0F| dw Song05_Segment1_Track7
 
+; Data. Eight words. The first five name Song05_Unused0_Track0, Song05_Unused0_Track1, Song05_Unused0_Track2, Song05_Unused0_Track3, and Song05_Unused0_Track4. The next two are $0000. The last names Song05_Unused0_Track7.
 Song05_Unused0:
 |1AAE0A:DF11| dw Song05_Unused0_Track0
 |1AAE0C:DF13| dw Song05_Unused0_Track1
@@ -7154,6 +7836,8 @@ Song05_Unused0:
 |1AAE16:DF1D| dw $0000
 |1AAE18:DF1F| dw Song05_Unused0_Track7
 
+; Data. 8 words. Named words: Song05_Segment2_Track0, Song05_Segment2_Track1, Song05_Segment2_Track2, Song05_Segment2_Track3, Song05_Segment2_Track4, Song05_Segment2_Track7. $0000 words: 2.
+; The pointer table entry is |1AADE2:DEE9| dw Song05_Segment2.
 Song05_Segment2:
 |1AAE1A:DF21| dw Song05_Segment2_Track0
 |1AAE1C:DF23| dw Song05_Segment2_Track1
@@ -7166,6 +7850,8 @@ Song05_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 31 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AADEA:DEF1| dw Song05_Segment0_Track0.
 Song05_Segment0_Track0:
 |1AAE2A:DF31| db $FA, $17 ; set base percussion sample
 |1AAE2C:DF33| db $E5, $C8 ; set song volume
@@ -7201,6 +7887,8 @@ Song05_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, call segment subroutine. The last data line is |1AAE6B:DF72| db $EF : dw Song05_Sub_E250 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AADEC:DEF3| dw Song05_Segment0_Track1.
 Song05_Segment0_Track1:
 |1AAE63:DF6A| db $E0, $09 ; set instrument - strings A
 |1AAE65:DF6C| db $ED, $B4 ; set channel volume
@@ -7209,6 +7897,8 @@ Song05_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 42 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AAEA9:DFB0| db $C9 ; rest.
+; The pointer table entry is |1AADEE:DEF5| dw Song05_Segment0_Track2.
 Song05_Segment0_Track2:
 |1AAE6F:DF76| db $ED, $B4 ; set channel volume
 |1AAE71:DF78| db $E0, $0A ; set instrument - strings B
@@ -7255,6 +7945,8 @@ Song05_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 42 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AAEE4:DFEB| db $C9 ; rest.
+; The pointer table entry is |1AADF0:DEF7| dw Song05_Segment0_Track3.
 Song05_Segment0_Track3:
 |1AAEAA:DFB1| db $ED, $B4 ; set channel volume
 |1AAEAC:DFB3| db $E0, $0A ; set instrument - strings B
@@ -7301,6 +7993,8 @@ Song05_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set channel volume, set instrument, duration, rest, duration, params, play note. The last data line is |1AAEFE:E005| db $BB ; play note B5.
+; The pointer table entry is |1AADF2:DEF9| dw Song05_Segment0_Track4.
 Song05_Segment0_Track4:
 |1AAEE5:DFEC| db $ED, $A0 ; set channel volume
 |1AAEE7:DFEE| db $E0, $16 ; set instrument - flute
@@ -7325,6 +8019,8 @@ Song05_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 24 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AAF24:E02B| db $C9 ; rest.
+; The pointer table entry is |1AADF8:DEFF| dw Song05_Segment0_Track7.
 Song05_Segment0_Track7:
 |1AAEFF:E006| db $ED, $82 ; set channel volume
 |1AAF01:E008| db $E0, $0A ; set instrument - strings B
@@ -7353,6 +8049,8 @@ Song05_Segment0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 10 data lines. Trailing comments name call segment subroutine, sustain current note, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AADFA:DF01| dw Song05_Segment1_Track0.
 Song05_Segment1_Track0:
 |1AAF25:E02C| db $EF : dw Song05_Sub_E25A : db $01 ; call segment subroutine
 |1AAF29:E030| db $EF : dw Song05_Sub_E274 : db $01 ; call segment subroutine
@@ -7367,6 +8065,8 @@ Song05_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name set channel volume, enable vibrato, duration, params, play note. The last data line is |1AAF40:E047| db $96 ; play note A#2.
+; The pointer table entry is |1AADFC:DF03| dw Song05_Segment1_Track1.
 Song05_Segment1_Track1:
 |1AAF35:E03C| db $ED, $C8 ; set channel volume
 |1AAF37:E03E| db $E3, $1E, $14, $1E ; enable vibrato
@@ -7378,11 +8078,15 @@ Song05_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AAF41:E048| db $EF : dw Song05_Sub_E28A : db $01 ; call segment subroutine.
+; The pointer table entry is |1AADFE:DF05| dw Song05_Segment1_Track2.
 Song05_Segment1_Track2:
 |1AAF41:E048| db $EF : dw Song05_Sub_E28A : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AAF6A:E071| db $EF : dw Song05_Sub_E2CA : db $02 ; call segment subroutine.
+; The pointer table entry is |1AAE00:DF07| dw Song05_Segment1_Track3.
 Song05_Segment1_Track3:
 |1AAF45:E04C| db $ED, $C8 ; set channel volume
 |1AAF47:E04E| db $E0, $0A ; set instrument - strings B
@@ -7414,6 +8118,8 @@ Song05_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 47 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AAFAC:E0B3| db $A2 ; play note A#3.
+; The pointer table entry is |1AAE02:DF09| dw Song05_Segment1_Track4.
 Song05_Segment1_Track4:
 |1AAF6E:E075| db $ED, $C8 ; set channel volume
 |1AAF70:E077| db $E0, $0A ; set instrument - strings B
@@ -7465,6 +8171,8 @@ Song05_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, sustain current note, play note, duration, rest. The last data line is |1AAFBB:E0C2| db $C9 ; rest.
+; The pointer table entry is |1AAE08:DF0F| dw Song05_Segment1_Track7.
 Song05_Segment1_Track7:
 |1AAFAD:E0B4| db $EF : dw Song05_Sub_E2D7 : db $01 ; call segment subroutine
 |1AAFB1:E0B8| db $EF : dw Song05_Sub_E274 : db $01 ; call segment subroutine
@@ -7478,6 +8186,8 @@ Song05_Segment1_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 10 data lines. Trailing comments name call segment subroutine, sustain current note, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AAE0A:DF11| dw Song05_Unused0_Track0.
 Song05_Unused0_Track0:
 |1AAFBC:E0C3| db $EF : dw Song05_Sub_E25A : db $01 ; call segment subroutine
 |1AAFC0:E0C7| db $EF : dw Song05_Sub_E274 : db $01 ; call segment subroutine
@@ -7492,6 +8202,8 @@ Song05_Unused0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note. The last data line is |1AAFD9:E0E0| db $9C ; play note E3.
+; The pointer table entry is |1AAE0C:DF13| dw Song05_Unused0_Track1.
 Song05_Unused0_Track1:
 |1AAFCC:E0D3| db $E0, $0A ; set instrument - strings B
 |1AAFCE:E0D5| db $ED, $C8 ; set channel volume
@@ -7504,11 +8216,15 @@ Song05_Unused0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AAFDA:E0E1| db $EF : dw Song05_Sub_E28A : db $01 ; call segment subroutine.
+; The pointer table entry is |1AAE0E:DF15| dw Song05_Unused0_Track2.
 Song05_Unused0_Track2:
 |1AAFDA:E0E1| db $EF : dw Song05_Sub_E28A : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 52 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine, duration, params, play note. The last data line is |1AB029:E130| db $A8 ; play note E4.
+; The pointer table entry is |1AAE10:DF17| dw Song05_Unused0_Track3.
 Song05_Unused0_Track3:
 |1AAFDE:E0E5| db $ED, $C8 ; set channel volume
 |1AAFE0:E0E7| db $E0, $0A ; set instrument - strings B
@@ -7565,6 +8281,8 @@ Song05_Unused0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 52 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AB075:E17C| db $A3 ; play note B3.
+; The pointer table entry is |1AAE12:DF19| dw Song05_Unused0_Track4.
 Song05_Unused0_Track4:
 |1AB02A:E131| db $ED, $C8 ; set channel volume
 |1AB02C:E133| db $E0, $0A ; set instrument - strings B
@@ -7621,6 +8339,8 @@ Song05_Unused0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, sustain current note, play note, duration, rest. The last data line is |1AB084:E18B| db $C9 ; rest.
+; The pointer table entry is |1AAE18:DF1F| dw Song05_Unused0_Track7.
 Song05_Unused0_Track7:
 |1AB076:E17D| db $EF : dw Song05_Sub_E2D7 : db $01 ; call segment subroutine
 |1AB07A:E181| db $EF : dw Song05_Sub_E274 : db $01 ; call segment subroutine
@@ -7634,6 +8354,8 @@ Song05_Unused0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine, duration, params, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AAE1A:DF21| dw Song05_Segment2_Track0.
 Song05_Segment2_Track0:
 |1AB085:E18C| db $ED, $C8 ; set channel volume
 |1AB087:E18E| db $E0, $0A ; set instrument - strings B
@@ -7647,6 +8369,8 @@ Song05_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name set channel volume, enable vibrato, duration, params, play note, sustain current note. The last data line is |1AB0A3:E1AA| db $C8 ; sustain current note.
+; The pointer table entry is |1AAE1C:DF23| dw Song05_Segment2_Track1.
 Song05_Segment2_Track1:
 |1AB098:E19F| db $ED, $C8 ; set channel volume
 |1AB09A:E1A1| db $E3, $1E, $14, $1E ; enable vibrato
@@ -7658,6 +8382,8 @@ Song05_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 29 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, sustain current note. The last data line is |1AB0CB:E1D2| db $C8 ; sustain current note.
+; The pointer table entry is |1AAE1E:DF25| dw Song05_Segment2_Track2.
 Song05_Segment2_Track2:
 |1AB0A4:E1AB| db $ED, $C8 ; set channel volume
 |1AB0A6:E1AD| db $E0, $16 ; set instrument - flute
@@ -7691,6 +8417,8 @@ Song05_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AB0F1:E1F8| db $EF : dw Song05_Sub_E34E : db $02 ; call segment subroutine.
+; The pointer table entry is |1AAE20:DF27| dw Song05_Segment2_Track3.
 Song05_Segment2_Track3:
 |1AB0CC:E1D3| db $ED, $C8 ; set channel volume
 |1AB0CE:E1D5| db $E0, $0A ; set instrument - strings B
@@ -7722,6 +8450,8 @@ Song05_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AB118:E21F| db $EF : dw Song05_Sub_E35B : db $02 ; call segment subroutine.
+; The pointer table entry is |1AAE22:DF29| dw Song05_Segment2_Track4.
 Song05_Segment2_Track4:
 |1AB0F5:E1FC| db $ED, $C8 ; set channel volume
 |1AB0F7:E1FE| db $E0, $0A ; set instrument - strings B
@@ -7752,6 +8482,8 @@ Song05_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine, duration, params, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AAE28:DF2F| dw Song05_Segment2_Track7.
 Song05_Segment2_Track7:
 |1AB11C:E223| db $ED, $8C ; set channel volume
 |1AB11E:E225| db $E0, $0A ; set instrument - strings B
@@ -7765,6 +8497,9 @@ Song05_Segment2_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name rest, play note, duration, params, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAE54:DF5B| db $EF : dw Song05_Sub_E236 : db $01.
+; The source line is |1AAF17:E01E| db $EF : dw Song05_Sub_E236 : db $01.
 Song05_Sub_E236:
 |1AB12F:E236| db $C9 ; rest
 |1AB130:E237| db $AF ; play note B4
@@ -7789,6 +8524,8 @@ Song05_Sub_E236:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAE6B:DF72| db $EF : dw Song05_Sub_E250 : db $02.
 Song05_Sub_E250:
 |1AB149:E250| db $48, $69 ; duration, params
 |1AB14B:E252| db $9C ; play note E3
@@ -7801,6 +8538,9 @@ Song05_Sub_E250:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAF25:E02C| db $EF : dw Song05_Sub_E25A : db $01.
+; The source line is |1AAFBC:E0C3| db $EF : dw Song05_Sub_E25A : db $01.
 Song05_Sub_E25A:
 |1AB153:E25A| db $ED, $C8 ; set channel volume
 |1AB155:E25C| db $E0, $0A ; set instrument - strings B
@@ -7822,6 +8562,11 @@ Song05_Sub_E25A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name sustain current note, play note, duration, rest, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAF29:E030| db $EF : dw Song05_Sub_E274 : db $01.
+; The source line is |1AAFB1:E0B8| db $EF : dw Song05_Sub_E274 : db $01.
+; The source line is |1AAFC0:E0C7| db $EF : dw Song05_Sub_E274 : db $01.
+; The source line is |1AB07A:E181| db $EF : dw Song05_Sub_E274 : db $01.
 Song05_Sub_E274:
 |1AB16D:E274| db $C8 ; sustain current note
 |1AB16E:E275| db $A8 ; play note E4
@@ -7845,6 +8590,9 @@ Song05_Sub_E274:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 47 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAF41:E048| db $EF : dw Song05_Sub_E28A : db $01.
+; The source line is |1AAFDA:E0E1| db $EF : dw Song05_Sub_E28A : db $01.
 Song05_Sub_E28A:
 |1AB183:E28A| db $ED, $C8 ; set channel volume
 |1AB185:E28C| db $E0, $16 ; set instrument - flute
@@ -7896,6 +8644,8 @@ Song05_Sub_E28A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name rest, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAF6A:E071| db $EF : dw Song05_Sub_E2CA : db $02.
 Song05_Sub_E2CA:
 |1AB1C3:E2CA| db $C9 ; rest
 |1AB1C4:E2CB| db $A9 ; play note F4
@@ -7911,6 +8661,9 @@ Song05_Sub_E2CA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAFAD:E0B4| db $EF : dw Song05_Sub_E2D7 : db $01.
+; The source line is |1AB076:E17D| db $EF : dw Song05_Sub_E2D7 : db $01.
 Song05_Sub_E2D7:
 |1AB1D0:E2D7| db $ED, $8C ; set channel volume
 |1AB1D2:E2D9| db $E0, $0A ; set instrument - strings B
@@ -7932,6 +8685,8 @@ Song05_Sub_E2D7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 25 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AAFE6:E0ED| db $EF : dw Song05_Sub_E2F1 : db $02.
 Song05_Sub_E2F1:
 |1AB1EA:E2F1| db $06, $5D ; duration, params
 |1AB1EC:E2F3| db $AB ; play note G4
@@ -7961,6 +8716,8 @@ Song05_Sub_E2F1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 25 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB052:E159| db $EF : dw Song05_Sub_E312 : db $02.
 Song05_Sub_E312:
 |1AB20B:E312| db $06, $5D ; duration, params
 |1AB20D:E314| db $A4 ; play note C4
@@ -7990,6 +8747,9 @@ Song05_Sub_E312:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB08D:E194| db $EF : dw Song05_Sub_E333 : db $01.
+; The source line is |1AB124:E22B| db $EF : dw Song05_Sub_E333 : db $01.
 Song05_Sub_E333:
 |1AB22C:E333| db $0C ; duration
 |1AB22D:E334| db $C9 ; rest
@@ -8017,6 +8777,8 @@ Song05_Sub_E333:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name rest, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB0F1:E1F8| db $EF : dw Song05_Sub_E34E : db $02.
 Song05_Sub_E34E:
 |1AB247:E34E| db $C9 ; rest
 |1AB248:E34F| db $AB ; play note G4
@@ -8032,6 +8794,8 @@ Song05_Sub_E34E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name rest, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB118:E21F| db $EF : dw Song05_Sub_E35B : db $02.
 Song05_Sub_E35B:
 |1AB254:E35B| db $C9 ; rest
 |1AB255:E35C| db $A4 ; play note C4
@@ -8048,10 +8812,14 @@ Song05_Sub_E35B:
 
 ;===================================================================================================
 
+; Data. 2 words. Named words: Song06_Segment0, Song06_Segment1.
+; The pointer table entry is |1A9F03:D00A| dw Song06_LegendsTheme_Attract.
 Song06_LegendsTheme_Attract:
 |1AB263:E36A| dw Song06_Segment0
 |1AB265:E36C| dw Song06_Segment1
 
+; Data. 7 words. Named words: Song06_Segment2, Song06_Segment2, Song06_Segment3, Song06_Segment4, Song06_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1AB26F:E376| dw $00FF, Song06_Loop.
 Song06_Loop:
 |1AB267:E36E| dw Song06_Segment2
 |1AB269:E370| dw Song06_Segment2
@@ -8060,6 +8828,7 @@ Song06_Loop:
 |1AB26F:E376| dw $00FF, Song06_Loop ; Loop point
 |1AB273:E37A| dw $0000
 
+; Data. Eight words. The first four name Song06_Unused0_Track0, Song06_Unused0_Track1, Song06_Unused0_Track2, and Song06_Unused0_Track3. The last four are $0000.
 Song06_Unused0:
 |1AB275:E37C| dw Song06_Unused0_Track0
 |1AB277:E37E| dw Song06_Unused0_Track1
@@ -8070,6 +8839,8 @@ Song06_Unused0:
 |1AB281:E388| dw $0000
 |1AB283:E38A| dw $0000
 
+; Data. 8 words. Named words: Song06_Segment0_Track0, Song06_Segment0_Track1, Song06_Segment0_Track2, Song06_Segment0_Track3. $0000 words: 4.
+; The pointer table entry is |1AB263:E36A| dw Song06_Segment0.
 Song06_Segment0:
 |1AB285:E38C| dw Song06_Segment0_Track0
 |1AB287:E38E| dw Song06_Segment0_Track1
@@ -8080,6 +8851,8 @@ Song06_Segment0:
 |1AB291:E398| dw $0000
 |1AB293:E39A| dw $0000
 
+; Data. 8 words. Named words: Song06_Segment1_Track0, Song06_Segment1_Track1, Song06_Segment1_Track2, Song06_Segment1_Track3, Song06_Segment1_Track4, Song06_Segment1_Track5. $0000 words: 2.
+; The pointer table entry is |1AB265:E36C| dw Song06_Segment1.
 Song06_Segment1:
 |1AB295:E39C| dw Song06_Segment1_Track0
 |1AB297:E39E| dw Song06_Segment1_Track1
@@ -8090,6 +8863,8 @@ Song06_Segment1:
 |1AB2A1:E3A8| dw $0000
 |1AB2A3:E3AA| dw $0000
 
+; Data. 8 words. Named words: Song06_Segment2_Track0, Song06_Segment2_Track1, Song06_Segment2_Track2, Song06_Segment2_Track3, Song06_Segment2_Track4, Song06_Segment2_Track5. $0000 words: 2.
+; The pointer table entries are |1AB267:E36E| dw Song06_Segment2 and |1AB269:E370| dw Song06_Segment2.
 Song06_Segment2:
 |1AB2A5:E3AC| dw Song06_Segment2_Track0
 |1AB2A7:E3AE| dw Song06_Segment2_Track1
@@ -8100,6 +8875,8 @@ Song06_Segment2:
 |1AB2B1:E3B8| dw $0000
 |1AB2B3:E3BA| dw $0000
 
+; Data. 8 words. Named words: Song06_Segment3_Track0, Song06_Segment3_Track1, Song06_Segment3_Track2, Song06_Segment3_Track3, Song06_Segment3_Track4, Song06_Segment3_Track5. $0000 words: 2.
+; The pointer table entry is |1AB26B:E372| dw Song06_Segment3.
 Song06_Segment3:
 |1AB2B5:E3BC| dw Song06_Segment3_Track0
 |1AB2B7:E3BE| dw Song06_Segment3_Track1
@@ -8110,6 +8887,8 @@ Song06_Segment3:
 |1AB2C1:E3C8| dw $0000
 |1AB2C3:E3CA| dw $0000
 
+; Data. 8 words. Named words: Song06_Segment4_Track0, Song06_Segment4_Track1, Song06_Segment4_Track2, Song06_Segment4_Track3, Song06_Segment4_Track4, Song06_Segment4_Track5. $0000 words: 2.
+; The pointer table entry is |1AB26D:E374| dw Song06_Segment4.
 Song06_Segment4:
 |1AB2C5:E3CC| dw Song06_Segment4_Track0
 |1AB2C7:E3CE| dw Song06_Segment4_Track1
@@ -8122,6 +8901,8 @@ Song06_Segment4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name call segment subroutine, duration, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB275:E37C| dw Song06_Unused0_Track0.
 Song06_Unused0_Track0:
 |1AB2D5:E3DC| db $EF : dw Song06_Sub_E728 : db $01 ; call segment subroutine
 |1AB2D9:E3E0| db $48 ; duration
@@ -8141,6 +8922,8 @@ Song06_Unused0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name call segment subroutine, duration, rest, play note, sustain current note. The last data line is |1AB304:E40B| db $C8 ; sustain current note.
+; The pointer table entry is |1AB277:E37E| dw Song06_Unused0_Track1.
 Song06_Unused0_Track1:
 |1AB2E7:E3EE| db $EF : dw Song06_Sub_E740 : db $01 ; call segment subroutine
 |1AB2EB:E3F2| db $18 ; duration
@@ -8172,6 +8955,8 @@ Song06_Unused0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AB312:E419| db $9F ; play note G3.
+; The pointer table entry is |1AB279:E380| dw Song06_Unused0_Track2.
 Song06_Unused0_Track2:
 |1AB305:E40C| db $EF : dw Song06_Sub_E74E : db $01 ; call segment subroutine
 |1AB309:E410| db $0C ; duration
@@ -8187,6 +8972,8 @@ Song06_Unused0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 12 data lines. Trailing comments name call segment subroutine, duration, rest, play note, sustain current note. The last data line is |1AB324:E42B| db $C8 ; sustain current note.
+; The pointer table entry is |1AB27B:E382| dw Song06_Unused0_Track3.
 Song06_Unused0_Track3:
 |1AB313:E41A| db $EF : dw Song06_Sub_E776 : db $01 ; call segment subroutine
 |1AB317:E41E| db $EF : dw Song06_Sub_E78C : db $01 ; call segment subroutine
@@ -8203,6 +8990,8 @@ Song06_Unused0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 26 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB285:E38C| dw Song06_Segment0_Track0.
 Song06_Segment0_Track0:
 |1AB325:E42C| db $FA, $17 ; set base percussion sample
 |1AB327:E42E| db $E5, $C8 ; set song volume
@@ -8233,6 +9022,8 @@ Song06_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB35C:E463| db $A9 ; play note F4.
+; The pointer table entry is |1AB287:E38E| dw Song06_Segment0_Track1.
 Song06_Segment0_Track1:
 |1AB351:E458| db $EF : dw Song06_Sub_E795 : db $01 ; call segment subroutine
 |1AB355:E45C| db $EF : dw Song06_Sub_E78C : db $01 ; call segment subroutine
@@ -8243,12 +9034,16 @@ Song06_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1AB361:E468| db $EF : dw Song06_Sub_E7B2 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AB289:E390| dw Song06_Segment0_Track2.
 Song06_Segment0_Track2:
 |1AB35D:E464| db $EF : dw Song06_Sub_E7A3 : db $01 ; call segment subroutine
 |1AB361:E468| db $EF : dw Song06_Sub_E7B2 : db $03 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB370:E477| db $A7 ; play note D#4.
+; The pointer table entry is |1AB28B:E392| dw Song06_Segment0_Track3.
 Song06_Segment0_Track3:
 |1AB365:E46C| db $EF : dw Song06_Sub_E7B8 : db $01 ; call segment subroutine
 |1AB369:E470| db $18 ; duration
@@ -8262,6 +9057,8 @@ Song06_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB295:E39C| dw Song06_Segment1_Track0.
 Song06_Segment1_Track0:
 |1AB371:E478| db $EF : dw Song06_Sub_E740 : db $01 ; call segment subroutine
 |1AB375:E47C| db $18 ; duration
@@ -8280,6 +9077,8 @@ Song06_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB38D:E494| db $A9 ; play note F4.
+; The pointer table entry is |1AB297:E39E| dw Song06_Segment1_Track1.
 Song06_Segment1_Track1:
 |1AB382:E489| db $EF : dw Song06_Sub_E795 : db $01 ; call segment subroutine
 |1AB386:E48D| db $EF : dw Song06_Sub_E78C : db $01 ; call segment subroutine
@@ -8290,12 +9089,16 @@ Song06_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1AB392:E499| db $EF : dw Song06_Sub_E7B2 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AB299:E3A0| dw Song06_Segment1_Track2.
 Song06_Segment1_Track2:
 |1AB38E:E495| db $EF : dw Song06_Sub_E7A3 : db $01 ; call segment subroutine
 |1AB392:E499| db $EF : dw Song06_Sub_E7B2 : db $03 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB3A1:E4A8| db $A7 ; play note D#4.
+; The pointer table entry is |1AB29B:E3A2| dw Song06_Segment1_Track3.
 Song06_Segment1_Track3:
 |1AB396:E49D| db $EF : dw Song06_Sub_E7B8 : db $01 ; call segment subroutine
 |1AB39A:E4A1| db $18 ; duration
@@ -8309,6 +9112,8 @@ Song06_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 49 data lines. Trailing comments name call segment subroutine, play note. The last data line is |1AB3D5:E4DC| db $AE ; play note A#4.
+; The pointer table entry is |1AB29D:E3A4| dw Song06_Segment1_Track4.
 Song06_Segment1_Track4:
 |1AB3A2:E4A9| db $EF : dw Song06_Sub_E7CA : db $01 ; call segment subroutine
 |1AB3A6:E4AD| db $AC ; play note G#4
@@ -8362,6 +9167,8 @@ Song06_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 37 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AB403:E50A| db $A9 ; play note F4.
+; The pointer table entry is |1AB29F:E3A6| dw Song06_Segment1_Track5.
 Song06_Segment1_Track5:
 |1AB3D6:E4DD| db $E0, $0A ; set instrument - strings B
 |1AB3D8:E4DF| db $ED, $C8 ; set channel volume
@@ -8403,6 +9210,8 @@ Song06_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name call segment subroutine, duration, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB2A5:E3AC| dw Song06_Segment2_Track0.
 Song06_Segment2_Track0:
 |1AB404:E50B| db $EF : dw Song06_Sub_E728 : db $01 ; call segment subroutine
 |1AB408:E50F| db $48 ; duration
@@ -8422,6 +9231,8 @@ Song06_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name call segment subroutine, duration, rest, play note, sustain current note. The last data line is |1AB433:E53A| db $C8 ; sustain current note.
+; The pointer table entry is |1AB2A7:E3AE| dw Song06_Segment2_Track1.
 Song06_Segment2_Track1:
 |1AB416:E51D| db $EF : dw Song06_Sub_E740 : db $01 ; call segment subroutine
 |1AB41A:E521| db $18 ; duration
@@ -8453,6 +9264,8 @@ Song06_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AB441:E548| db $9F ; play note G3.
+; The pointer table entry is |1AB2A9:E3B0| dw Song06_Segment2_Track2.
 Song06_Segment2_Track2:
 |1AB434:E53B| db $EF : dw Song06_Sub_E74E : db $01 ; call segment subroutine
 |1AB438:E53F| db $0C ; duration
@@ -8468,6 +9281,8 @@ Song06_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 12 data lines. Trailing comments name call segment subroutine, duration, rest, play note, sustain current note. The last data line is |1AB453:E55A| db $C8 ; sustain current note.
+; The pointer table entry is |1AB2AB:E3B2| dw Song06_Segment2_Track3.
 Song06_Segment2_Track3:
 |1AB442:E549| db $EF : dw Song06_Sub_E776 : db $01 ; call segment subroutine
 |1AB446:E54D| db $EF : dw Song06_Sub_E78C : db $01 ; call segment subroutine
@@ -8484,6 +9299,8 @@ Song06_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 66 data lines. Trailing comments name call segment subroutine, play note. The last data line is |1AB498:E59F| db $EF : dw Song06_Sub_E806 : db $03 ; call segment subroutine.
+; The pointer table entry is |1AB2AD:E3B4| dw Song06_Segment2_Track4.
 Song06_Segment2_Track4:
 |1AB454:E55B| db $EF : dw Song06_Sub_E7CA : db $01 ; call segment subroutine
 |1AB458:E55F| db $A9 ; play note F4
@@ -8554,6 +9371,8 @@ Song06_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 70 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AB4EA:E5F1| db $EF : dw Song06_Sub_E817 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AB2AF:E3B6| dw Song06_Segment2_Track5.
 Song06_Segment2_Track5:
 |1AB49C:E5A3| db $E0, $0A ; set instrument - strings B
 |1AB49E:E5A5| db $ED, $C8 ; set channel volume
@@ -8628,6 +9447,8 @@ Song06_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB2B5:E3BC| dw Song06_Segment3_Track0.
 Song06_Segment3_Track0:
 |1AB4EE:E5F5| db $EF : dw Song06_Sub_E828 : db $01 ; call segment subroutine
 |1AB4F2:E5F9| db $48 ; duration
@@ -8646,6 +9467,8 @@ Song06_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, play note, sustain current note. The last data line is |1AB509:E610| db $C8 ; sustain current note.
+; The pointer table entry is |1AB2B7:E3BE| dw Song06_Segment3_Track1.
 Song06_Segment3_Track1:
 |1AB4FF:E606| db $EF : dw Song06_Sub_E83F : db $01 ; call segment subroutine
 |1AB503:E60A| db $A9 ; play note F4
@@ -8658,6 +9481,8 @@ Song06_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 31 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AB52B:E632| db $9D ; play note F3.
+; The pointer table entry is |1AB2B9:E3C0| dw Song06_Segment3_Track2.
 Song06_Segment3_Track2:
 |1AB50A:E611| db $EF : dw Song06_Sub_E84B : db $01 ; call segment subroutine
 |1AB50E:E615| db $0C ; duration
@@ -8693,6 +9518,8 @@ Song06_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, play note, sustain current note. The last data line is |1AB536:E63D| db $C8 ; sustain current note.
+; The pointer table entry is |1AB2BB:E3C2| dw Song06_Segment3_Track3.
 Song06_Segment3_Track3:
 |1AB52C:E633| db $EF : dw Song06_Sub_E85F : db $01 ; call segment subroutine
 |1AB530:E637| db $A4 ; play note C4
@@ -8705,6 +9532,8 @@ Song06_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name call segment subroutine. The last data line is |1AB543:E64A| db $EF : dw Song06_Sub_E8A8 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AB2BD:E3C4| dw Song06_Segment3_Track4.
 Song06_Segment3_Track4:
 |1AB537:E63E| db $EF : dw Song06_Sub_E86B : db $01 ; call segment subroutine
 |1AB53B:E642| db $EF : dw Song06_Sub_E88E : db $02 ; call segment subroutine
@@ -8713,6 +9542,8 @@ Song06_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 31 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, call segment subroutine. The last data line is |1AB571:E678| db $EF : dw Song06_Sub_E8C2 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AB2BF:E3C6| dw Song06_Segment3_Track5.
 Song06_Segment3_Track5:
 |1AB547:E64E| db $E0, $0A ; set instrument - strings B
 |1AB549:E650| db $ED, $C8 ; set channel volume
@@ -8748,6 +9579,8 @@ Song06_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB2C5:E3CC| dw Song06_Segment4_Track0.
 Song06_Segment4_Track0:
 |1AB575:E67C| db $EF : dw Song06_Sub_E828 : db $01 ; call segment subroutine
 |1AB579:E680| db $48 ; duration
@@ -8766,6 +9599,8 @@ Song06_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, play note, sustain current note. The last data line is |1AB590:E697| db $C8 ; sustain current note.
+; The pointer table entry is |1AB2C7:E3CE| dw Song06_Segment4_Track1.
 Song06_Segment4_Track1:
 |1AB586:E68D| db $EF : dw Song06_Sub_E83F : db $01 ; call segment subroutine
 |1AB58A:E691| db $A9 ; play note F4
@@ -8778,6 +9613,8 @@ Song06_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 31 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AB5B2:E6B9| db $9E ; play note F#3.
+; The pointer table entry is |1AB2C9:E3D0| dw Song06_Segment4_Track2.
 Song06_Segment4_Track2:
 |1AB591:E698| db $EF : dw Song06_Sub_E84B : db $01 ; call segment subroutine
 |1AB595:E69C| db $0C ; duration
@@ -8813,6 +9650,8 @@ Song06_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, play note, sustain current note. The last data line is |1AB5BD:E6C4| db $C8 ; sustain current note.
+; The pointer table entry is |1AB2CB:E3D2| dw Song06_Segment4_Track3.
 Song06_Segment4_Track3:
 |1AB5B3:E6BA| db $EF : dw Song06_Sub_E85F : db $01 ; call segment subroutine
 |1AB5B7:E6BE| db $A4 ; play note C4
@@ -8825,6 +9664,8 @@ Song06_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name call segment subroutine, play note. The last data line is |1AB5E1:E6E8| db $AB ; play note G4.
+; The pointer table entry is |1AB2CD:E3D4| dw Song06_Segment4_Track4.
 Song06_Segment4_Track4:
 |1AB5BE:E6C5| db $EF : dw Song06_Sub_E86B : db $01 ; call segment subroutine
 |1AB5C2:E6C9| db $EF : dw Song06_Sub_E88E : db $02 ; call segment subroutine
@@ -8856,6 +9697,8 @@ Song06_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 54 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB2CF:E3D6| dw Song06_Segment4_Track5.
 Song06_Segment4_Track5:
 |1AB5E2:E6E9| db $E0, $0A ; set instrument - strings B
 |1AB5E4:E6EB| db $ED, $C8 ; set channel volume
@@ -8914,6 +9757,9 @@ Song06_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB2D5:E3DC| db $EF : dw Song06_Sub_E728 : db $01.
+; The source line is |1AB404:E50B| db $EF : dw Song06_Sub_E728 : db $01.
 Song06_Sub_E728:
 |1AB621:E728| db $E0, $0A ; set instrument - strings B
 |1AB623:E72A| db $ED, $C8 ; set channel volume
@@ -8936,6 +9782,10 @@ Song06_Sub_E728:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB2E7:E3EE| db $EF : dw Song06_Sub_E740 : db $01.
+; The source line is |1AB371:E478| db $EF : dw Song06_Sub_E740 : db $01.
+; The source line is |1AB416:E51D| db $EF : dw Song06_Sub_E740 : db $01.
 Song06_Sub_E740:
 |1AB639:E740| db $E0, $0A ; set instrument - strings B
 |1AB63B:E742| db $ED, $C8 ; set channel volume
@@ -8948,6 +9798,9 @@ Song06_Sub_E740:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 34 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB305:E40C| db $EF : dw Song06_Sub_E74E : db $01.
+; The source line is |1AB434:E53B| db $EF : dw Song06_Sub_E74E : db $01.
 Song06_Sub_E74E:
 |1AB647:E74E| db $E0, $0A ; set instrument - strings B
 |1AB649:E750| db $ED, $D2 ; set channel volume
@@ -8986,6 +9839,9 @@ Song06_Sub_E74E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB313:E41A| db $EF : dw Song06_Sub_E776 : db $01.
+; The source line is |1AB442:E549| db $EF : dw Song06_Sub_E776 : db $01.
 Song06_Sub_E776:
 |1AB66F:E776| db $E0, $0A ; set instrument - strings B
 |1AB671:E778| db $ED, $C8 ; set channel volume
@@ -9006,6 +9862,11 @@ Song06_Sub_E776:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB317:E41E| db $EF : dw Song06_Sub_E78C : db $01.
+; The source line is |1AB355:E45C| db $EF : dw Song06_Sub_E78C : db $01.
+; The source line is |1AB386:E48D| db $EF : dw Song06_Sub_E78C : db $01.
+; The source line is |1AB446:E54D| db $EF : dw Song06_Sub_E78C : db $01.
 Song06_Sub_E78C:
 |1AB685:E78C| db $18 ; duration
 |1AB686:E78D| db $C9 ; rest
@@ -9019,6 +9880,9 @@ Song06_Sub_E78C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB351:E458| db $EF : dw Song06_Sub_E795 : db $01.
+; The source line is |1AB382:E489| db $EF : dw Song06_Sub_E795 : db $01.
 Song06_Sub_E795:
 |1AB68E:E795| db $E0, $0A ; set instrument - strings B
 |1AB690:E797| db $ED, $C8 ; set channel volume
@@ -9031,6 +9895,9 @@ Song06_Sub_E795:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB35D:E464| db $EF : dw Song06_Sub_E7A3 : db $01.
+; The source line is |1AB38E:E495| db $EF : dw Song06_Sub_E7A3 : db $01.
 Song06_Sub_E7A3:
 |1AB69C:E7A3| db $E0, $0A ; set instrument - strings B
 |1AB69E:E7A5| db $ED, $D2 ; set channel volume
@@ -9044,6 +9911,9 @@ Song06_Sub_E7A3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB361:E468| db $EF : dw Song06_Sub_E7B2 : db $03.
+; The source line is |1AB392:E499| db $EF : dw Song06_Sub_E7B2 : db $03.
 Song06_Sub_E7B2:
 |1AB6AB:E7B2| db $0C ; duration
 |1AB6AC:E7B3| db $8C ; play note C2
@@ -9054,6 +9924,9 @@ Song06_Sub_E7B2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB365:E46C| db $EF : dw Song06_Sub_E7B8 : db $01.
+; The source line is |1AB396:E49D| db $EF : dw Song06_Sub_E7B8 : db $01.
 Song06_Sub_E7B8:
 |1AB6B1:E7B8| db $E0, $0A ; set instrument - strings B
 |1AB6B3:E7BA| db $ED, $C8 ; set channel volume
@@ -9070,6 +9943,9 @@ Song06_Sub_E7B8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB3A2:E4A9| db $EF : dw Song06_Sub_E7CA : db $01.
+; The source line is |1AB454:E55B| db $EF : dw Song06_Sub_E7CA : db $01.
 Song06_Sub_E7CA:
 |1AB6C3:E7CA| db $E0, $0A ; set instrument - strings B
 |1AB6C5:E7CC| db $ED, $C8 ; set channel volume
@@ -9095,6 +9971,9 @@ Song06_Sub_E7CA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 33 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB3F0:E4F7| db $EF : dw Song06_Sub_E7E5 : db $01.
+; The source line is |1AB4D6:E5DD| db $EF : dw Song06_Sub_E7E5 : db $01.
 Song06_Sub_E7E5:
 |1AB6DE:E7E5| db $A7 ; play note D#4
 |1AB6DF:E7E6| db $A7 ; play note D#4
@@ -9132,6 +10011,8 @@ Song06_Sub_E7E5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB498:E59F| db $EF : dw Song06_Sub_E806 : db $03.
 Song06_Sub_E806:
 |1AB6FF:E806| db $AA ; play note F#4
 |1AB700:E807| db $AA ; play note F#4
@@ -9153,6 +10034,8 @@ Song06_Sub_E806:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB4EA:E5F1| db $EF : dw Song06_Sub_E817 : db $02.
 Song06_Sub_E817:
 |1AB710:E817| db $A6 ; play note D4
 |1AB711:E818| db $A6 ; play note D4
@@ -9174,6 +10057,9 @@ Song06_Sub_E817:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB4EE:E5F5| db $EF : dw Song06_Sub_E828 : db $01.
+; The source line is |1AB575:E67C| db $EF : dw Song06_Sub_E828 : db $01.
 Song06_Sub_E828:
 |1AB721:E828| db $E0, $0A ; set instrument - strings B
 |1AB723:E82A| db $ED, $C8 ; set channel volume
@@ -9195,6 +10081,9 @@ Song06_Sub_E828:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB4FF:E606| db $EF : dw Song06_Sub_E83F : db $01.
+; The source line is |1AB586:E68D| db $EF : dw Song06_Sub_E83F : db $01.
 Song06_Sub_E83F:
 |1AB738:E83F| db $E0, $0A ; set instrument - strings B
 |1AB73A:E841| db $ED, $00 ; set channel volume
@@ -9205,6 +10094,9 @@ Song06_Sub_E83F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB50A:E611| db $EF : dw Song06_Sub_E84B : db $01.
+; The source line is |1AB591:E698| db $EF : dw Song06_Sub_E84B : db $01.
 Song06_Sub_E84B:
 |1AB744:E84B| db $E0, $0A ; set instrument - strings B
 |1AB746:E84D| db $ED, $D2 ; set channel volume
@@ -9223,6 +10115,9 @@ Song06_Sub_E84B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB52C:E633| db $EF : dw Song06_Sub_E85F : db $01.
+; The source line is |1AB5B3:E6BA| db $EF : dw Song06_Sub_E85F : db $01.
 Song06_Sub_E85F:
 |1AB758:E85F| db $E0, $0A ; set instrument - strings B
 |1AB75A:E861| db $ED, $00 ; set channel volume
@@ -9233,6 +10128,9 @@ Song06_Sub_E85F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 29 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB537:E63E| db $EF : dw Song06_Sub_E86B : db $01.
+; The source line is |1AB5BE:E6C5| db $EF : dw Song06_Sub_E86B : db $01.
 Song06_Sub_E86B:
 |1AB764:E86B| db $E0, $0A ; set instrument - strings B
 |1AB766:E86D| db $ED, $C8 ; set channel volume
@@ -9266,6 +10164,9 @@ Song06_Sub_E86B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB53B:E642| db $EF : dw Song06_Sub_E88E : db $02.
+; The source line is |1AB5C2:E6C9| db $EF : dw Song06_Sub_E88E : db $02.
 Song06_Sub_E88E:
 |1AB787:E88E| db $A8 ; play note E4
 |1AB788:E88F| db $A8 ; play note E4
@@ -9283,6 +10184,8 @@ Song06_Sub_E88E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB53F:E646| db $EF : dw Song06_Sub_E89B : db $02.
 Song06_Sub_E89B:
 |1AB794:E89B| db $A6 ; play note D4
 |1AB795:E89C| db $A6 ; play note D4
@@ -9300,6 +10203,10 @@ Song06_Sub_E89B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB543:E64A| db $EF : dw Song06_Sub_E8A8 : db $02.
+; The source line is |1AB569:E670| db $EF : dw Song06_Sub_E8A8 : db $02.
+; The source line is |1AB604:E70B| db $EF : dw Song06_Sub_E8A8 : db $04.
 Song06_Sub_E8A8:
 |1AB7A1:E8A8| db $A4 ; play note C4
 |1AB7A2:E8A9| db $A4 ; play note C4
@@ -9317,6 +10224,8 @@ Song06_Sub_E8A8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB56D:E674| db $EF : dw Song06_Sub_E8B5 : db $02.
 Song06_Sub_E8B5:
 |1AB7AE:E8B5| db $A2 ; play note A#3
 |1AB7AF:E8B6| db $A2 ; play note A#3
@@ -9334,6 +10243,8 @@ Song06_Sub_E8B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB571:E678| db $EF : dw Song06_Sub_E8C2 : db $02.
 Song06_Sub_E8C2:
 |1AB7BB:E8C2| db $A1 ; play note A3
 |1AB7BC:E8C3| db $A1 ; play note A3
@@ -9351,6 +10262,8 @@ Song06_Sub_E8C2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB5C6:E6CD| db $EF : dw Song06_Sub_E8CF : db $02.
 Song06_Sub_E8CF:
 |1AB7C8:E8CF| db $A7 ; play note D#4
 |1AB7C9:E8D0| db $A7 ; play note D#4
@@ -9368,9 +10281,13 @@ Song06_Sub_E8CF:
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song07_Segment0.
+; The pointer table entry is |1A9F05:D00C| dw Song07_KakarikoVillage.
 Song07_KakarikoVillage:
 |1AB7D5:E8DC| dw Song07_Segment0
 
+; Data. 10 words. Named words: Song07_Segment1, Song07_Segment2, Song07_Segment1, Song07_Segment3, Song07_Segment4, Song07_Segment5, Song07_Segment6, Song07_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1AB7E5:E8EC| dw $00FF, Song07_Loop.
 Song07_Loop:
 |1AB7D7:E8DE| dw Song07_Segment1
 |1AB7D9:E8E0| dw Song07_Segment2
@@ -9382,6 +10299,8 @@ Song07_Loop:
 |1AB7E5:E8EC| dw $00FF, Song07_Loop ; Loop point
 |1AB7E9:E8F0| dw $0000
 
+; Data. 8 words. Named words: Song07_Segment1_Track0, Song07_Segment1_Track1, Song07_Segment1_Track2, Song07_Segment1_Track3, Song07_Segment1_Track4, Song07_Segment1_Track5. $0000 words: 2.
+; The pointer table entries are |1AB7D7:E8DE| dw Song07_Segment1 and |1AB7DB:E8E2| dw Song07_Segment1.
 Song07_Segment1:
 |1AB7EB:E8F2| dw Song07_Segment1_Track0
 |1AB7ED:E8F4| dw Song07_Segment1_Track1
@@ -9392,6 +10311,8 @@ Song07_Segment1:
 |1AB7F7:E8FE| dw $0000
 |1AB7F9:E900| dw $0000
 
+; Data. 8 words. Named words: Song07_Segment2_Track0, Song07_Segment2_Track1, Song07_Segment2_Track2, Song07_Segment2_Track3, Song07_Segment2_Track4, Song07_Segment2_Track5. $0000 words: 2.
+; The pointer table entry is |1AB7D9:E8E0| dw Song07_Segment2.
 Song07_Segment2:
 |1AB7FB:E902| dw Song07_Segment2_Track0
 |1AB7FD:E904| dw Song07_Segment2_Track1
@@ -9402,6 +10323,8 @@ Song07_Segment2:
 |1AB807:E90E| dw $0000
 |1AB809:E910| dw $0000
 
+; Data. 8 words. Named words: Song07_Segment3_Track0, Song07_Segment3_Track1, Song07_Segment3_Track2, Song07_Segment3_Track3, Song07_Segment3_Track4, Song07_Segment3_Track5. $0000 words: 2.
+; The pointer table entry is |1AB7DD:E8E4| dw Song07_Segment3.
 Song07_Segment3:
 |1AB80B:E912| dw Song07_Segment3_Track0
 |1AB80D:E914| dw Song07_Segment3_Track1
@@ -9412,6 +10335,8 @@ Song07_Segment3:
 |1AB817:E91E| dw $0000
 |1AB819:E920| dw $0000
 
+; Data. 8 words. Named words: Song07_Segment4_Track0, Song07_Segment4_Track1, Song07_Segment4_Track2, Song07_Segment4_Track3, Song07_Segment4_Track5. $0000 words: 3.
+; The pointer table entry is |1AB7DF:E8E6| dw Song07_Segment4.
 Song07_Segment4:
 |1AB81B:E922| dw Song07_Segment4_Track0
 |1AB81D:E924| dw Song07_Segment4_Track1
@@ -9422,6 +10347,8 @@ Song07_Segment4:
 |1AB827:E92E| dw $0000
 |1AB829:E930| dw $0000
 
+; Data. 8 words. Named words: Song07_Segment5_Track0, Song07_Segment5_Track1, Song07_Segment5_Track2, Song07_Segment5_Track3, Song07_Segment5_Track5. $0000 words: 3.
+; The pointer table entry is |1AB7E1:E8E8| dw Song07_Segment5.
 Song07_Segment5:
 |1AB82B:E932| dw Song07_Segment5_Track0
 |1AB82D:E934| dw Song07_Segment5_Track1
@@ -9432,6 +10359,8 @@ Song07_Segment5:
 |1AB837:E93E| dw $0000
 |1AB839:E940| dw $0000
 
+; Data. 8 words. Named words: Song07_Segment0_Track0, Song07_Segment0_Track1, Song07_Segment0_Track2, Song07_Segment0_Track3, Song07_Segment0_Track4, Song07_Segment0_Track5. $0000 words: 2.
+; The pointer table entry is |1AB7D5:E8DC| dw Song07_Segment0.
 Song07_Segment0:
 |1AB83B:E942| dw Song07_Segment0_Track0
 |1AB83D:E944| dw Song07_Segment0_Track1
@@ -9442,6 +10371,8 @@ Song07_Segment0:
 |1AB847:E94E| dw $0000
 |1AB849:E950| dw $0000
 
+; Data. 8 words. Named words: Song07_Segment6_Track0, Song07_Segment6_Track1, Song07_Segment6_Track2, Song07_Segment6_Track3, Song07_Segment6_Track4, Song07_Segment6_Track5. $0000 words: 2.
+; The pointer table entry is |1AB7E3:E8EA| dw Song07_Segment6.
 Song07_Segment6:
 |1AB84B:E952| dw Song07_Segment6_Track0
 |1AB84D:E954| dw Song07_Segment6_Track1
@@ -9454,6 +10385,8 @@ Song07_Segment6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB7EB:E8F2| dw Song07_Segment1_Track0.
 Song07_Segment1_Track0:
 |1AB85B:E962| db $EF : dw Song07_Sub_ECDD : db $01 ; call segment subroutine
 |1AB85F:E966| db $48, $6D ; duration, params
@@ -9473,6 +10406,8 @@ Song07_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, params, play note, duration. The last data line is |1AB887:E98E| db $A7 ; play note D#4.
+; The pointer table entry is |1AB7ED:E8F4| dw Song07_Segment1_Track1.
 Song07_Segment1_Track1:
 |1AB874:E97B| db $22, $6D ; duration, params
 |1AB876:E97D| db $96 ; play note A#2
@@ -9496,6 +10431,8 @@ Song07_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB8A4:E9AB| db $EF : dw Song07_Sub_ECFC : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB7EF:E8F6| dw Song07_Segment1_Track2.
 Song07_Segment1_Track2:
 |1AB888:E98F| db $EF : dw Song07_Sub_ECEA : db $01 ; call segment subroutine
 |1AB88C:E993| db $0C ; duration
@@ -9526,6 +10463,8 @@ Song07_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB8C4:E9CB| db $EF : dw Song07_Sub_ED21 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB7F1:E8F8| dw Song07_Segment1_Track3.
 Song07_Segment1_Track3:
 |1AB8A8:E9AF| db $EF : dw Song07_Sub_ED0F : db $01 ; call segment subroutine
 |1AB8AC:E9B3| db $18 ; duration
@@ -9556,6 +10495,8 @@ Song07_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, call segment subroutine, duration, params, play note, duration, sustain current note. The last data line is |1AB8E9:E9F0| db $A9 ; play note F4.
+; The pointer table entry is |1AB7F3:E8FA| dw Song07_Segment1_Track4.
 Song07_Segment1_Track4:
 |1AB8C8:E9CF| db $E0, $16 ; set instrument - flute
 |1AB8CA:E9D1| db $ED, $C8 ; set channel volume
@@ -9578,6 +10519,8 @@ Song07_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, sustain current note, call segment subroutine. The last data line is |1AB913:EA1A| db $B5 ; play note F5.
+; The pointer table entry is |1AB7F5:E8FC| dw Song07_Segment1_Track5.
 Song07_Segment1_Track5:
 |1AB8EA:E9F1| db $E0, $0A ; set instrument - strings B
 |1AB8EC:E9F3| db $ED, $A0 ; set channel volume
@@ -9608,6 +10551,8 @@ Song07_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB7FB:E902| dw Song07_Segment2_Track0.
 Song07_Segment2_Track0:
 |1AB914:EA1B| db $48, $6D ; duration, params
 |1AB916:EA1D| db $B7 ; play note G5
@@ -9628,6 +10573,8 @@ Song07_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, params, play note, duration. The last data line is |1AB93E:EA45| db $9D ; play note F3.
+; The pointer table entry is |1AB7FD:E904| dw Song07_Segment2_Track1.
 Song07_Segment2_Track1:
 |1AB92B:EA32| db $22, $6D ; duration, params
 |1AB92D:EA34| db $8F ; play note D#2
@@ -9651,6 +10598,8 @@ Song07_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB952:EA59| db $A2 ; play note A#3.
+; The pointer table entry is |1AB7FF:E906| dw Song07_Segment2_Track2.
 Song07_Segment2_Track2:
 |1AB93F:EA46| db $EF : dw Song07_Sub_ED3D : db $01 ; call segment subroutine
 |1AB943:EA4A| db $0C ; duration
@@ -9669,6 +10618,8 @@ Song07_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB96C:EA73| db $9D ; play note F3.
+; The pointer table entry is |1AB801:E908| dw Song07_Segment2_Track3.
 Song07_Segment2_Track3:
 |1AB953:EA5A| db $EF : dw Song07_Sub_ED6C : db $01 ; call segment subroutine
 |1AB957:EA5E| db $18 ; duration
@@ -9693,6 +10644,8 @@ Song07_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name duration, params, play note, duration, sustain current note, set instrument. The last data line is |1AB984:EA8B| db $A9 ; play note F4.
+; The pointer table entry is |1AB803:E90A| dw Song07_Segment2_Track4.
 Song07_Segment2_Track4:
 |1AB96D:EA74| db $48, $6D ; duration, params
 |1AB96F:EA76| db $AB ; play note G4
@@ -9718,6 +10671,8 @@ Song07_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, sustain current note. The last data line is |1AB99B:EAA2| db $A9 ; play note F4.
+; The pointer table entry is |1AB805:E90C| dw Song07_Segment2_Track5.
 Song07_Segment2_Track5:
 |1AB985:EA8C| db $EF : dw Song07_Sub_ED95 : db $01 ; call segment subroutine
 |1AB989:EA90| db $30 ; duration
@@ -9736,6 +10691,8 @@ Song07_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB80B:E912| dw Song07_Segment3_Track0.
 Song07_Segment3_Track0:
 |1AB99C:EAA3| db $48, $6D ; duration, params
 |1AB99E:EAA5| db $B7 ; play note G5
@@ -9756,6 +10713,8 @@ Song07_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, params, play note, duration. The last data line is |1AB9C6:EACD| db $9D ; play note F3.
+; The pointer table entry is |1AB80D:E914| dw Song07_Segment3_Track1.
 Song07_Segment3_Track1:
 |1AB9B3:EABA| db $22, $6D ; duration, params
 |1AB9B5:EABC| db $8F ; play note D#2
@@ -9779,6 +10738,8 @@ Song07_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB9DA:EAE1| db $A2 ; play note A#3.
+; The pointer table entry is |1AB80F:E916| dw Song07_Segment3_Track2.
 Song07_Segment3_Track2:
 |1AB9C7:EACE| db $EF : dw Song07_Sub_ED3D : db $01 ; call segment subroutine
 |1AB9CB:EAD2| db $0C ; duration
@@ -9797,6 +10758,8 @@ Song07_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AB9F4:EAFB| db $9D ; play note F3.
+; The pointer table entry is |1AB811:E918| dw Song07_Segment3_Track3.
 Song07_Segment3_Track3:
 |1AB9DB:EAE2| db $EF : dw Song07_Sub_ED6C : db $01 ; call segment subroutine
 |1AB9DF:EAE6| db $18 ; duration
@@ -9821,6 +10784,8 @@ Song07_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name duration, params, play note, duration, sustain current note, set instrument, rest. The last data line is |1ABA0B:EB12| db $C9 ; rest.
+; The pointer table entry is |1AB813:E91A| dw Song07_Segment3_Track4.
 Song07_Segment3_Track4:
 |1AB9F5:EAFC| db $48, $6D ; duration, params
 |1AB9F7:EAFE| db $AB ; play note G4
@@ -9846,6 +10811,8 @@ Song07_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, sustain current note. The last data line is |1ABA22:EB29| db $AE ; play note A#4.
+; The pointer table entry is |1AB815:E91C| dw Song07_Segment3_Track5.
 Song07_Segment3_Track5:
 |1ABA0C:EB13| db $EF : dw Song07_Sub_ED95 : db $01 ; call segment subroutine
 |1ABA10:EB17| db $30 ; duration
@@ -9864,6 +10831,8 @@ Song07_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 24 data lines. Trailing comments name duration, params, play note, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB81B:E922| dw Song07_Segment4_Track0.
 Song07_Segment4_Track0:
 |1ABA23:EB2A| db $48, $6D ; duration, params
 |1ABA25:EB2C| db $AE ; play note A#4
@@ -9892,6 +10861,8 @@ Song07_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, params, play note. The last data line is |1ABA52:EB59| db $9D ; play note F3.
+; The pointer table entry is |1AB81D:E924| dw Song07_Segment4_Track1.
 Song07_Segment4_Track1:
 |1ABA41:EB48| db $24, $6D ; duration, params
 |1ABA43:EB4A| db $8F ; play note D#2
@@ -9913,6 +10884,8 @@ Song07_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ABA64:EB6B| db $A0 ; play note G#3.
+; The pointer table entry is |1AB81F:E926| dw Song07_Segment4_Track2.
 Song07_Segment4_Track2:
 |1ABA53:EB5A| db $EF : dw Song07_Sub_EDA3 : db $01 ; call segment subroutine
 |1ABA57:EB5E| db $EF : dw Song07_Sub_EDB9 : db $02 ; call segment subroutine
@@ -9926,6 +10899,8 @@ Song07_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ABA7C:EB83| db $9D ; play note F3.
+; The pointer table entry is |1AB821:E928| dw Song07_Segment4_Track3.
 Song07_Segment4_Track3:
 |1ABA65:EB6C| db $EF : dw Song07_Sub_EDC0 : db $01 ; call segment subroutine
 |1ABA69:EB70| db $18 ; duration
@@ -9945,6 +10920,8 @@ Song07_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 22 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, sustain current note. The last data line is |1ABA9A:EBA1| db $AE ; play note A#4.
+; The pointer table entry is |1AB825:E92C| dw Song07_Segment4_Track5.
 Song07_Segment4_Track5:
 |1ABA7D:EB84| db $EF : dw Song07_Sub_EDD7 : db $01 ; call segment subroutine
 |1ABA81:EB88| db $30 ; duration
@@ -9971,6 +10948,8 @@ Song07_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB82B:E932| dw Song07_Segment5_Track0.
 Song07_Segment5_Track0:
 |1ABA9B:EBA2| db $48, $6D ; duration, params
 |1ABA9D:EBA4| db $AE ; play note A#4
@@ -9991,6 +10970,8 @@ Song07_Segment5_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, params, play note. The last data line is |1ABAC4:EBCB| db $A6 ; play note D4.
+; The pointer table entry is |1AB82D:E934| dw Song07_Segment5_Track1.
 Song07_Segment5_Track1:
 |1ABAB3:EBBA| db $24, $6D ; duration, params
 |1ABAB5:EBBC| db $8F ; play note D#2
@@ -10012,6 +10993,8 @@ Song07_Segment5_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ABAD6:EBDD| db $A2 ; play note A#3.
+; The pointer table entry is |1AB82F:E936| dw Song07_Segment5_Track2.
 Song07_Segment5_Track2:
 |1ABAC5:EBCC| db $EF : dw Song07_Sub_EDA3 : db $01 ; call segment subroutine
 |1ABAC9:EBD0| db $EF : dw Song07_Sub_EDB9 : db $02 ; call segment subroutine
@@ -10025,6 +11008,8 @@ Song07_Segment5_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ABAEE:EBF5| db $9D ; play note F3.
+; The pointer table entry is |1AB831:E938| dw Song07_Segment5_Track3.
 Song07_Segment5_Track3:
 |1ABAD7:EBDE| db $EF : dw Song07_Sub_EDC0 : db $01 ; call segment subroutine
 |1ABADB:EBE2| db $18 ; duration
@@ -10044,6 +11029,8 @@ Song07_Segment5_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, sustain current note. The last data line is |1ABB07:EC0E| db $C8 ; sustain current note.
+; The pointer table entry is |1AB835:E93C| dw Song07_Segment5_Track5.
 Song07_Segment5_Track5:
 |1ABAEF:EBF6| db $EF : dw Song07_Sub_EDD7 : db $01 ; call segment subroutine
 |1ABAF3:EBFA| db $30 ; duration
@@ -10063,6 +11050,8 @@ Song07_Segment5_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set panning, set channel volume, set instrument, enable vibrato, duration, rest, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB83B:E942| dw Song07_Segment0_Track0.
 Song07_Segment0_Track0:
 |1ABB08:EC0F| db $FA, $18 ; set base percussion sample
 |1ABB0A:EC11| db $E5, $B4 ; set song volume
@@ -10082,6 +11071,8 @@ Song07_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name set panning, set channel volume, set instrument, enable vibrato, duration, params, play note, duration. The last data line is |1ABB41:EC48| db $A7 ; play note D#4.
+; The pointer table entry is |1AB83D:E944| dw Song07_Segment0_Track1.
 Song07_Segment0_Track1:
 |1ABB2C:EC33| db $E1, $05 ; set panning - leaning right
 |1ABB2E:EC35| db $ED, $C8 ; set channel volume
@@ -10101,18 +11092,24 @@ Song07_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1ABB46:EC4D| db $EF : dw Song07_Sub_ECFC : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB83F:E946| dw Song07_Segment0_Track2.
 Song07_Segment0_Track2:
 |1ABB42:EC49| db $EF : dw Song07_Sub_ECEA : db $01 ; call segment subroutine
 |1ABB46:EC4D| db $EF : dw Song07_Sub_ECFC : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1ABB4E:EC55| db $EF : dw Song07_Sub_ED21 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB841:E948| dw Song07_Segment0_Track3.
 Song07_Segment0_Track3:
 |1ABB4A:EC51| db $EF : dw Song07_Sub_ED0F : db $01 ; call segment subroutine
 |1ABB4E:EC55| db $EF : dw Song07_Sub_ED21 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, call segment subroutine. The last data line is |1ABB5D:EC64| db $EF : dw Song07_Sub_EDE5 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB843:E94A| dw Song07_Segment0_Track4.
 Song07_Segment0_Track4:
 |1ABB52:EC59| db $E0, $16 ; set instrument - flute
 |1ABB54:EC5B| db $ED, $C8 ; set channel volume
@@ -10124,6 +11121,8 @@ Song07_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, duration, rest, duration, params, play note. The last data line is |1ABB6C:EC73| db $A9 ; play note F4.
+; The pointer table entry is |1AB845:E94C| dw Song07_Segment0_Track5.
 Song07_Segment0_Track5:
 |1ABB61:EC68| db $EF : dw Song07_Sub_EDEC : db $01 ; call segment subroutine
 |1ABB65:EC6C| db $48 ; duration
@@ -10136,6 +11135,8 @@ Song07_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name set panning, set channel volume, set instrument, enable vibrato, duration, rest, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB84B:E952| dw Song07_Segment6_Track0.
 Song07_Segment6_Track0:
 |1ABB6D:EC74| db $E1, $0F ; set panning - leaning left
 |1ABB6F:EC76| db $ED, $C8 ; set channel volume
@@ -10148,6 +11149,8 @@ Song07_Segment6_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set panning, set channel volume, set instrument, enable vibrato, duration, params, play note, duration. The last data line is |1ABB91:EC98| db $A7 ; play note D#4.
+; The pointer table entry is |1AB84D:E954| dw Song07_Segment6_Track1.
 Song07_Segment6_Track1:
 |1ABB7E:EC85| db $E1, $05 ; set panning - leaning right
 |1ABB80:EC87| db $ED, $C8 ; set channel volume
@@ -10165,6 +11168,8 @@ Song07_Segment6_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name set panning, set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ABBA3:ECAA| db $EF : dw Song07_Sub_EDF7 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB84F:E956| dw Song07_Segment6_Track2.
 Song07_Segment6_Track2:
 |1ABB92:EC99| db $E1, $0D ; set panning - leaning left
 |1ABB94:EC9B| db $E0, $09 ; set instrument - strings A
@@ -10180,6 +11185,8 @@ Song07_Segment6_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name set panning, set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ABBB8:ECBF| db $EF : dw Song07_Sub_EE04 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB851:E958| dw Song07_Segment6_Track3.
 Song07_Segment6_Track3:
 |1ABBA7:ECAE| db $E1, $0B ; set panning - leaning left
 |1ABBA9:ECB0| db $E0, $09 ; set instrument - strings A
@@ -10195,6 +11202,8 @@ Song07_Segment6_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, call segment subroutine. The last data line is |1ABBC6:ECCD| db $EF : dw Song07_Sub_EDE5 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AB853:E95A| dw Song07_Segment6_Track4.
 Song07_Segment6_Track4:
 |1ABBBC:ECC3| db $E0, $16 ; set instrument - flute
 |1ABBBE:ECC5| db $ED, $C8 ; set channel volume
@@ -10205,6 +11214,8 @@ Song07_Segment6_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AB855:E95C| dw Song07_Segment6_Track5.
 Song07_Segment6_Track5:
 |1ABBCA:ECD1| db $EF : dw Song07_Sub_EDEC : db $01 ; call segment subroutine
 |1ABBCE:ECD5| db $48 ; duration
@@ -10217,6 +11228,12 @@ Song07_Segment6_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB85B:E962| db $EF : dw Song07_Sub_ECDD : db $01.
+; The source line is |1AB867:E96E| db $EF : dw Song07_Sub_ECDD : db $01.
+; The source line is |1AB8D0:E9D7| db $EF : dw Song07_Sub_ECDD : db $01.
+; The source line is |1AB8DC:E9E3| db $EF : dw Song07_Sub_ECDD : db $01.
+; The source line is |1AB908:EA0F| db $EF : dw Song07_Sub_ECDD : db $01.
 Song07_Sub_ECDD:
 |1ABBD6:ECDD| db $30, $6D ; duration, params
 |1ABBD8:ECDF| db $AE ; play note A#4
@@ -10230,6 +11247,9 @@ Song07_Sub_ECDD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set panning, set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB888:E98F| db $EF : dw Song07_Sub_ECEA : db $01.
+; The source line is |1ABB42:EC49| db $EF : dw Song07_Sub_ECEA : db $01.
 Song07_Sub_ECEA:
 |1ABBE3:ECEA| db $E1, $0D ; set panning - leaning left
 |1ABBE5:ECEC| db $E0, $09 ; set instrument - strings A
@@ -10245,6 +11265,9 @@ Song07_Sub_ECEA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB8A4:E9AB| db $EF : dw Song07_Sub_ECFC : db $01.
+; The source line is |1ABB46:EC4D| db $EF : dw Song07_Sub_ECFC : db $01.
 Song07_Sub_ECFC:
 |1ABBF5:ECFC| db $0C ; duration
 |1ABBF6:ECFD| db $C9 ; rest
@@ -10268,6 +11291,9 @@ Song07_Sub_ECFC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set panning, set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB8A8:E9AF| db $EF : dw Song07_Sub_ED0F : db $01.
+; The source line is |1ABB4A:EC51| db $EF : dw Song07_Sub_ED0F : db $01.
 Song07_Sub_ED0F:
 |1ABC08:ED0F| db $E1, $0B ; set panning - leaning left
 |1ABC0A:ED11| db $E0, $09 ; set instrument - strings A
@@ -10283,6 +11309,9 @@ Song07_Sub_ED0F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB8C4:E9CB| db $EF : dw Song07_Sub_ED21 : db $01.
+; The source line is |1ABB4E:EC55| db $EF : dw Song07_Sub_ED21 : db $01.
 Song07_Sub_ED21:
 |1ABC1A:ED21| db $18 ; duration
 |1ABC1B:ED22| db $C9 ; rest
@@ -10306,6 +11335,13 @@ Song07_Sub_ED21:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB921:EA28| db $EF : dw Song07_Sub_ED34 : db $01.
+; The source line is |1AB993:EA9A| db $EF : dw Song07_Sub_ED34 : db $01.
+; The source line is |1AB9A9:EAB0| db $EF : dw Song07_Sub_ED34 : db $01.
+; The source line is |1ABA1A:EB21| db $EF : dw Song07_Sub_ED34 : db $01.
+; The source line is |1ABAAD:EBB4| db $EF : dw Song07_Sub_ED34 : db $01.
+; The source line is |1ABB02:EC09| db $EF : dw Song07_Sub_ED34 : db $01.
 Song07_Sub_ED34:
 |1ABC2D:ED34| db $30 ; duration
 |1ABC2E:ED35| db $B2 ; play note D5
@@ -10317,6 +11353,9 @@ Song07_Sub_ED34:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 22 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB93F:EA46| db $EF : dw Song07_Sub_ED3D : db $01.
+; The source line is |1AB9C7:EACE| db $EF : dw Song07_Sub_ED3D : db $01.
 Song07_Sub_ED3D:
 |1ABC36:ED3D| db $E0, $09 ; set instrument - strings A
 |1ABC38:ED3F| db $ED, $B4 ; set channel volume
@@ -10343,6 +11382,11 @@ Song07_Sub_ED3D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB949:EA50| db $EF : dw Song07_Sub_ED59 : db $01.
+; The source line is |1AB9D1:EAD8| db $EF : dw Song07_Sub_ED59 : db $01.
+; The source line is |1ABA5B:EB62| db $EF : dw Song07_Sub_ED59 : db $01.
+; The source line is |1ABACD:EBD4| db $EF : dw Song07_Sub_ED59 : db $01.
 Song07_Sub_ED59:
 |1ABC52:ED59| db $0C ; duration
 |1ABC53:ED5A| db $C9 ; rest
@@ -10366,6 +11410,9 @@ Song07_Sub_ED59:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB953:EA5A| db $EF : dw Song07_Sub_ED6C : db $01.
+; The source line is |1AB9DB:EAE2| db $EF : dw Song07_Sub_ED6C : db $01.
 Song07_Sub_ED6C:
 |1ABC65:ED6C| db $E0, $09 ; set instrument - strings A
 |1ABC67:ED6E| db $ED, $B4 ; set channel volume
@@ -10386,6 +11433,11 @@ Song07_Sub_ED6C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB963:EA6A| db $EF : dw Song07_Sub_ED82 : db $01.
+; The source line is |1AB9EB:EAF2| db $EF : dw Song07_Sub_ED82 : db $01.
+; The source line is |1ABA73:EB7A| db $EF : dw Song07_Sub_ED82 : db $01.
+; The source line is |1ABAE5:EBEC| db $EF : dw Song07_Sub_ED82 : db $01.
 Song07_Sub_ED82:
 |1ABC7B:ED82| db $18 ; duration
 |1ABC7C:ED83| db $C9 ; rest
@@ -10409,6 +11461,9 @@ Song07_Sub_ED82:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AB985:EA8C| db $EF : dw Song07_Sub_ED95 : db $01.
+; The source line is |1ABA0C:EB13| db $EF : dw Song07_Sub_ED95 : db $01.
 Song07_Sub_ED95:
 |1ABC8E:ED95| db $E0, $0A ; set instrument - strings B
 |1ABC90:ED97| db $ED, $A0 ; set channel volume
@@ -10421,6 +11476,9 @@ Song07_Sub_ED95:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABA53:EB5A| db $EF : dw Song07_Sub_EDA3 : db $01.
+; The source line is |1ABAC5:EBCC| db $EF : dw Song07_Sub_EDA3 : db $01.
 Song07_Sub_EDA3:
 |1ABC9C:EDA3| db $E0, $09 ; set instrument - strings A
 |1ABC9E:EDA5| db $ED, $B4 ; set channel volume
@@ -10441,6 +11499,9 @@ Song07_Sub_EDA3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABA57:EB5E| db $EF : dw Song07_Sub_EDB9 : db $02.
+; The source line is |1ABAC9:EBD0| db $EF : dw Song07_Sub_EDB9 : db $02.
 Song07_Sub_EDB9:
 |1ABCB2:EDB9| db $0C ; duration
 |1ABCB3:EDBA| db $C9 ; rest
@@ -10452,6 +11513,9 @@ Song07_Sub_EDB9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABA65:EB6C| db $EF : dw Song07_Sub_EDC0 : db $01.
+; The source line is |1ABAD7:EBDE| db $EF : dw Song07_Sub_EDC0 : db $01.
 Song07_Sub_EDC0:
 |1ABCB9:EDC0| db $E0, $09 ; set instrument - strings A
 |1ABCBB:EDC2| db $ED, $B4 ; set channel volume
@@ -10466,6 +11530,9 @@ Song07_Sub_EDC0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABA6F:EB76| db $EF : dw Song07_Sub_EDD0 : db $02.
+; The source line is |1ABAE1:EBE8| db $EF : dw Song07_Sub_EDD0 : db $02.
 Song07_Sub_EDD0:
 |1ABCC9:EDD0| db $18 ; duration
 |1ABCCA:EDD1| db $C9 ; rest
@@ -10477,6 +11544,9 @@ Song07_Sub_EDD0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABA7D:EB84| db $EF : dw Song07_Sub_EDD7 : db $01.
+; The source line is |1ABAEF:EBF6| db $EF : dw Song07_Sub_EDD7 : db $01.
 Song07_Sub_EDD7:
 |1ABCD0:EDD7| db $E0, $0A ; set instrument - strings B
 |1ABCD2:EDD9| db $ED, $A0 ; set channel volume
@@ -10489,6 +11559,11 @@ Song07_Sub_EDD7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name rest, duration, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABB27:EC2E| db $EF : dw Song07_Sub_EDE5 : db $01.
+; The source line is |1ABB5D:EC64| db $EF : dw Song07_Sub_EDE5 : db $01.
+; The source line is |1ABB79:EC80| db $EF : dw Song07_Sub_EDE5 : db $01.
+; The source line is |1ABBC6:ECCD| db $EF : dw Song07_Sub_EDE5 : db $01.
 Song07_Sub_EDE5:
 |1ABCDE:EDE5| db $C9 ; rest
 |1ABCDF:EDE6| db $30 ; duration
@@ -10499,6 +11574,9 @@ Song07_Sub_EDE5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABB61:EC68| db $EF : dw Song07_Sub_EDEC : db $01.
+; The source line is |1ABBCA:ECD1| db $EF : dw Song07_Sub_EDEC : db $01.
 Song07_Sub_EDEC:
 |1ABCE5:EDEC| db $E0, $0A ; set instrument - strings B
 |1ABCE7:EDEE| db $ED, $A0 ; set channel volume
@@ -10509,6 +11587,8 @@ Song07_Sub_EDEC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABBA3:ECAA| db $EF : dw Song07_Sub_EDF7 : db $01.
 Song07_Sub_EDF7:
 |1ABCF0:EDF7| db $0C ; duration
 |1ABCF1:EDF8| db $C9 ; rest
@@ -10526,6 +11606,8 @@ Song07_Sub_EDF7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABBB8:ECBF| db $EF : dw Song07_Sub_EE04 : db $01.
 Song07_Sub_EE04:
 |1ABCFD:EE04| db $18 ; duration
 |1ABCFE:EE05| db $C9 ; rest
@@ -10543,10 +11625,14 @@ Song07_Sub_EE04:
 
 ;===================================================================================================
 
+; Data. 2 words. Named words: Song08_Segment0. $0000 words: 1. Trailing comments on those words: Song end.
+; The pointer table entry is |1A9F07:D00E| dw Song08_MirrorWarp.
 Song08_MirrorWarp:
 |1ABD0A:EE11| dw Song08_Segment0
 |1ABD0C:EE13| dw $0000 ; Song end
 
+; Data. 8 words. Named words: Song08_Segment0_Track0, Song08_Segment0_Track1, Song08_Segment0_Track2, Song08_Segment0_Track3, Song08_Segment0_Track4, Song08_Segment0_Track5, Song08_Segment0_Track6. $0000 words: 1.
+; The pointer table entry is |1ABD0A:EE11| dw Song08_Segment0.
 Song08_Segment0:
 |1ABD0E:EE15| dw Song08_Segment0_Track0
 |1ABD10:EE17| dw Song08_Segment0_Track1
@@ -10559,6 +11645,8 @@ Song08_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set base percussion sample, set song volume, initiate gradual song volume change, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set song tempo, set channel volume, enable vibrato, set instrument, set panning, initiate gradual panning change, duration, params, play note, slide to note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABD0E:EE15| dw Song08_Segment0_Track0.
 Song08_Segment0_Track0:
 |1ABD1E:EE25| db $FA, $19 ; set base percussion sample
 |1ABD20:EE27| db $E5, $82 ; set song volume
@@ -10583,6 +11671,8 @@ Song08_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name set channel volume, enable vibrato, set instrument, set panning, initiate gradual panning change, duration, params, play note, slide to note, sustain current note. The last data line is |1ABD69:EE70| db $F9, $18, $18, $93 ; slide to note.
+; The pointer table entry is |1ABD10:EE17| dw Song08_Segment0_Track1.
 Song08_Segment0_Track1:
 |1ABD54:EE5B| db $ED, $C8 ; set channel volume
 |1ABD56:EE5D| db $E3, $00, $0A, $64 ; enable vibrato
@@ -10597,6 +11687,8 @@ Song08_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 37 data lines. Trailing comments name set channel volume, set instrument, set panning, initiate gradual panning change, duration, params, play note. The last data line is |1ABDA8:EEAF| db $BE ; play note D6.
+; The pointer table entry is |1ABD12:EE19| dw Song08_Segment0_Track2.
 Song08_Segment0_Track2:
 |1ABD6D:EE74| db $ED, $C8 ; set channel volume
 |1ABD6F:EE76| db $E0, $0F ; set instrument - harp
@@ -10638,6 +11730,8 @@ Song08_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name set channel volume, set instrument, set panning, duration, params, play note, slide to note, sustain current note. The last data line is |1ABDC1:EEC8| db $F9, $00, $30, $97 ; slide to note.
+; The pointer table entry is |1ABD14:EE1B| dw Song08_Segment0_Track3.
 Song08_Segment0_Track3:
 |1ABDA9:EEB0| db $ED, $FA ; set channel volume
 |1ABDAB:EEB2| db $E0, $0A ; set instrument - strings B
@@ -10654,6 +11748,8 @@ Song08_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name set channel volume, set instrument, set panning, duration, params, play note, slide to note. The last data line is |1ABDFF:EF06| db $F9, $00, $18, $9F ; slide to note.
+; The pointer table entry is |1ABD16:EE1D| dw Song08_Segment0_Track4.
 Song08_Segment0_Track4:
 |1ABDC5:EECC| db $ED, $C8 ; set channel volume
 |1ABDC7:EECE| db $E0, $01 ; set instrument - rain
@@ -10685,6 +11781,8 @@ Song08_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 40 data lines. Trailing comments name set channel volume, set instrument, set panning, initiate gradual panning change, duration, params, play note. The last data line is |1ABE36:EF3D| db $94 ; play note G#2.
+; The pointer table entry is |1ABD18:EE1F| dw Song08_Segment0_Track5.
 Song08_Segment0_Track5:
 |1ABE03:EF0A| db $ED, $C8 ; set channel volume
 |1ABE05:EF0C| db $E0, $0F ; set instrument - harp
@@ -10729,6 +11827,8 @@ Song08_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set channel volume, set instrument, duration, params, play note, slide to note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABD1A:EE21| dw Song08_Segment0_Track6.
 Song08_Segment0_Track6:
 |1ABE37:EF3E| db $ED, $C8 ; set channel volume
 |1ABE39:EF40| db $E0, $09 ; set instrument - strings A
@@ -10753,9 +11853,13 @@ Song08_Segment0_Track6:
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song09_Segment0.
+; The pointer table entry is |1A9F09:D010| dw Song09_DarkWorld.
 Song09_DarkWorld:
 |1ABE66:EF6D| dw Song09_Segment0
 
+; Data. 10 words. Named words: Song09_Segment1, Song09_Segment2, Song09_Segment3, Song09_Segment4, Song09_Segment5, Song09_Segment6, Song09_Segment7, Song09_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1ABE76:EF7D| dw $00FF, Song09_Loop.
 Song09_Loop:
 |1ABE68:EF6F| dw Song09_Segment1
 |1ABE6A:EF71| dw Song09_Segment2
@@ -10767,6 +11871,8 @@ Song09_Loop:
 |1ABE76:EF7D| dw $00FF, Song09_Loop ; Loop point
 |1ABE7A:EF81| dw $0000
 
+; Data. 8 words. Named words: Song09_Segment1_Track0, Song09_Segment1_Track1, Song09_Segment1_Track2, Song09_Segment1_Track3, Song09_Segment1_Track4, Song09_Segment1_Track5, Song09_Segment1_Track6, Song09_Segment1_Track7.
+; The pointer table entry is |1ABE68:EF6F| dw Song09_Segment1.
 Song09_Segment1:
 |1ABE7C:EF83| dw Song09_Segment1_Track0
 |1ABE7E:EF85| dw Song09_Segment1_Track1
@@ -10777,6 +11883,8 @@ Song09_Segment1:
 |1ABE88:EF8F| dw Song09_Segment1_Track6
 |1ABE8A:EF91| dw Song09_Segment1_Track7
 
+; Data. 8 words. Named words: Song09_Segment3_Track0, Song09_Segment3_Track1, Song09_Segment3_Track2, Song09_Segment3_Track3, Song09_Segment3_Track4, Song09_Segment3_Track5, Song09_Segment3_Track7. $0000 words: 1.
+; The pointer table entry is |1ABE6C:EF73| dw Song09_Segment3.
 Song09_Segment3:
 |1ABE8C:EF93| dw Song09_Segment3_Track0
 |1ABE8E:EF95| dw Song09_Segment3_Track1
@@ -10787,6 +11895,8 @@ Song09_Segment3:
 |1ABE98:EF9F| dw $0000
 |1ABE9A:EFA1| dw Song09_Segment3_Track7
 
+; Data. 8 words. Named words: Song09_Segment4_Track0, Song09_Segment4_Track1, Song09_Segment4_Track2, Song09_Segment4_Track3, Song09_Segment4_Track4, Song09_Segment4_Track5, Song09_Segment4_Track6, Song09_Segment4_Track7.
+; The pointer table entry is |1ABE6E:EF75| dw Song09_Segment4.
 Song09_Segment4:
 |1ABE9C:EFA3| dw Song09_Segment4_Track0
 |1ABE9E:EFA5| dw Song09_Segment4_Track1
@@ -10797,6 +11907,8 @@ Song09_Segment4:
 |1ABEA8:EFAF| dw Song09_Segment4_Track6
 |1ABEAA:EFB1| dw Song09_Segment4_Track7
 
+; Data. 8 words. Named words: Song09_Segment5_Track0, Song09_Segment5_Track1, Song09_Segment5_Track2, Song09_Segment5_Track3, Song09_Segment5_Track4, Song09_Segment5_Track7. $0000 words: 2.
+; The pointer table entry is |1ABE70:EF77| dw Song09_Segment5.
 Song09_Segment5:
 |1ABEAC:EFB3| dw Song09_Segment5_Track0
 |1ABEAE:EFB5| dw Song09_Segment5_Track1
@@ -10807,6 +11919,8 @@ Song09_Segment5:
 |1ABEB8:EFBF| dw $0000
 |1ABEBA:EFC1| dw Song09_Segment5_Track7
 
+; Data. 8 words. Named words: Song09_Segment0_Track0, Song09_Segment0_Track1, Song09_Segment0_Track2, Song09_Segment0_Track3, Song09_Segment0_Track4, Song09_Segment0_Track5. $0000 words: 2.
+; The pointer table entry is |1ABE66:EF6D| dw Song09_Segment0.
 Song09_Segment0:
 |1ABEBC:EFC3| dw Song09_Segment0_Track0
 |1ABEBE:EFC5| dw Song09_Segment0_Track1
@@ -10817,6 +11931,8 @@ Song09_Segment0:
 |1ABEC8:EFCF| dw $0000
 |1ABECA:EFD1| dw $0000
 
+; Data. 8 words. Named words: Song09_Segment2_Track0, Song09_Segment2_Track1, Song09_Segment2_Track2, Song09_Segment2_Track3, Song09_Segment2_Track4, Song09_Segment2_Track5, Song09_Segment2_Track6, Song09_Segment2_Track7.
+; The pointer table entry is |1ABE6A:EF71| dw Song09_Segment2.
 Song09_Segment2:
 |1ABECC:EFD3| dw Song09_Segment2_Track0
 |1ABECE:EFD5| dw Song09_Segment2_Track1
@@ -10827,6 +11943,8 @@ Song09_Segment2:
 |1ABED8:EFDF| dw Song09_Segment2_Track6
 |1ABEDA:EFE1| dw Song09_Segment2_Track7
 
+; Data. 8 words. Named words: Song09_Segment6_Track0, Song09_Segment6_Track1, Song09_Segment6_Track2, Song09_Segment6_Track3, Song09_Segment6_Track4, Song09_Segment6_Track5, Song09_Segment6_Track7. $0000 words: 1.
+; The pointer table entry is |1ABE72:EF79| dw Song09_Segment6.
 Song09_Segment6:
 |1ABEDC:EFE3| dw Song09_Segment6_Track0
 |1ABEDE:EFE5| dw Song09_Segment6_Track1
@@ -10837,6 +11955,8 @@ Song09_Segment6:
 |1ABEE8:EFEF| dw $0000
 |1ABEEA:EFF1| dw Song09_Segment6_Track7
 
+; Data. 8 words. Named words: Song09_Segment7_Track0, Song09_Segment7_Track1, Song09_Segment7_Track2, Song09_Segment7_Track3, Song09_Segment7_Track4, Song09_Segment7_Track5. $0000 words: 2.
+; The pointer table entry is |1ABE74:EF7B| dw Song09_Segment7.
 Song09_Segment7:
 |1ABEEC:EFF3| dw Song09_Segment7_Track0
 |1ABEEE:EFF5| dw Song09_Segment7_Track1
@@ -10849,6 +11969,8 @@ Song09_Segment7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name call segment subroutine, duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABE7C:EF83| dw Song09_Segment1_Track0.
 Song09_Segment1_Track0:
 |1ABEFC:F003| db $EF : dw Song09_Sub_F556 : db $01 ; call segment subroutine
 |1ABF00:F007| db $EF : dw Song09_Sub_F568 : db $01 ; call segment subroutine
@@ -10860,6 +11982,8 @@ Song09_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1ABF0D:F014| db $EF : dw Song09_Sub_F57F : db $06 ; call segment subroutine.
+; The pointer table entry is |1ABE7E:EF85| dw Song09_Segment1_Track1.
 Song09_Segment1_Track1:
 |1ABF09:F010| db $E0, $14 ; set instrument - snare B
 |1ABF0B:F012| db $ED, $A0 ; set channel volume
@@ -10867,6 +11991,8 @@ Song09_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 24 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, rest. The last data line is |1ABF2E:F035| db $EF : dw Song09_Sub_F5A7 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABE80:EF87| dw Song09_Segment1_Track2.
 Song09_Segment1_Track2:
 |1ABF11:F018| db $EF : dw Song09_Sub_F598 : db $01 ; call segment subroutine
 |1ABF15:F01C| db $18, $3D ; duration, params
@@ -10895,16 +12021,22 @@ Song09_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1ABF32:F039| db $EF : dw Song09_Sub_F5B9 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABE82:EF89| dw Song09_Segment1_Track3.
 Song09_Segment1_Track3:
 |1ABF32:F039| db $EF : dw Song09_Sub_F5B9 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1ABF36:F03D| db $EF : dw Song09_Sub_F616 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABE84:EF8B| dw Song09_Segment1_Track4.
 Song09_Segment1_Track4:
 |1ABF36:F03D| db $EF : dw Song09_Sub_F616 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 5 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ABF41:F048| db $9F ; play note G3.
+; The pointer table entry is |1ABE86:EF8D| dw Song09_Segment1_Track5.
 Song09_Segment1_Track5:
 |1ABF3A:F041| db $EF : dw Song09_Sub_F673 : db $01 ; call segment subroutine
 |1ABF3E:F045| db $54 ; duration
@@ -10914,6 +12046,8 @@ Song09_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note. The last data line is |1ABF57:F05E| db $AB ; play note G4.
+; The pointer table entry is |1ABE88:EF8F| dw Song09_Segment1_Track6.
 Song09_Segment1_Track6:
 |1ABF42:F049| db $E0, $09 ; set instrument - strings A
 |1ABF44:F04B| db $ED, $78 ; set channel volume
@@ -10936,6 +12070,8 @@ Song09_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name call segment subroutine, duration, rest. The last data line is |1ABF61:F068| db $C9 ; rest.
+; The pointer table entry is |1ABE8A:EF91| dw Song09_Segment1_Track7.
 Song09_Segment1_Track7:
 |1ABF58:F05F| db $EF : dw Song09_Sub_F69B : db $01 ; call segment subroutine
 |1ABF5C:F063| db $EF : dw Song09_Sub_F568 : db $01 ; call segment subroutine
@@ -10944,6 +12080,8 @@ Song09_Segment1_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 19 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABE8C:EF93| dw Song09_Segment3_Track0.
 Song09_Segment3_Track0:
 |1ABF62:F069| db $E0, $0A ; set instrument - strings B
 |1ABF64:F06B| db $ED, $C8 ; set channel volume
@@ -10967,6 +12105,8 @@ Song09_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1ABF83:F08A| db $EF : dw Song09_Sub_F6BD : db $04 ; call segment subroutine.
+; The pointer table entry is |1ABE8E:EF95| dw Song09_Segment3_Track1.
 Song09_Segment3_Track1:
 |1ABF7F:F086| db $E0, $14 ; set instrument - snare B
 |1ABF81:F088| db $ED, $A0 ; set channel volume
@@ -10974,6 +12114,8 @@ Song09_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 25 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1ABFA2:F0A9| db $96 ; play note A#2.
+; The pointer table entry is |1ABE90:EF97| dw Song09_Segment3_Track2.
 Song09_Segment3_Track2:
 |1ABF87:F08E| db $EF : dw Song09_Sub_F6D5 : db $01 ; call segment subroutine
 |1ABF8B:F092| db $0C ; duration
@@ -11003,6 +12145,8 @@ Song09_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 66 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note. The last data line is |1ABFF2:F0F9| db $A6 ; play note D4.
+; The pointer table entry is |1ABE92:EF99| dw Song09_Segment3_Track3.
 Song09_Segment3_Track3:
 |1ABFA3:F0AA| db $E0, $11 ; set instrument - trumpet
 |1ABFA5:F0AC| db $ED, $C8 ; set channel volume
@@ -11073,6 +12217,8 @@ Song09_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 32 data lines. Trailing comments name call segment subroutine, duration, rest, play note, duration, params. The last data line is |1AC01A:F121| db $9D ; play note F3.
+; The pointer table entry is |1ABE94:EF9B| dw Song09_Segment3_Track4.
 Song09_Segment3_Track4:
 |1ABFF3:F0FA| db $EF : dw Song09_Sub_F6F3 : db $01 ; call segment subroutine
 |1ABFF7:F0FE| db $0C ; duration
@@ -11109,6 +12255,8 @@ Song09_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, call segment subroutine. The last data line is |1AC036:F13D| db $AD ; play note A4.
+; The pointer table entry is |1ABE96:EF9D| dw Song09_Segment3_Track5.
 Song09_Segment3_Track5:
 |1AC01B:F122| db $E0, $16 ; set instrument - flute
 |1AC01D:F124| db $ED, $B4 ; set channel volume
@@ -11131,6 +12279,8 @@ Song09_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AC04B:F152| db $AB ; play note G4.
+; The pointer table entry is |1ABE9A:EFA1| dw Song09_Segment3_Track7.
 Song09_Segment3_Track7:
 |1AC037:F13E| db $02 ; duration
 |1AC038:F13F| db $C9 ; rest
@@ -11152,6 +12302,8 @@ Song09_Segment3_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, call segment subroutine, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABE9C:EFA3| dw Song09_Segment4_Track0.
 Song09_Segment4_Track0:
 |1AC04C:F153| db $E0, $0A ; set instrument - strings B
 |1AC04E:F155| db $ED, $C8 ; set channel volume
@@ -11163,6 +12315,8 @@ Song09_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC060:F167| db $EF : dw Song09_Sub_F6BD : db $06 ; call segment subroutine.
+; The pointer table entry is |1ABE9E:EFA5| dw Song09_Segment4_Track1.
 Song09_Segment4_Track1:
 |1AC05C:F163| db $E0, $14 ; set instrument - snare B
 |1AC05E:F165| db $ED, $A0 ; set channel volume
@@ -11170,6 +12324,8 @@ Song09_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AC080:F187| db $EF : dw Song09_Sub_F738 : db $02 ; call segment subroutine.
+; The pointer table entry is |1ABEA0:EFA7| dw Song09_Segment4_Track2.
 Song09_Segment4_Track2:
 |1AC064:F16B| db $EF : dw Song09_Sub_F6D5 : db $01 ; call segment subroutine
 |1AC068:F16F| db $0C ; duration
@@ -11200,6 +12356,8 @@ Song09_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 90 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note. The last data line is |1AC0EF:F1F6| db $A4 ; play note C4.
+; The pointer table entry is |1ABEA2:EFA9| dw Song09_Segment4_Track3.
 Song09_Segment4_Track3:
 |1AC084:F18B| db $E0, $11 ; set instrument - trumpet
 |1AC086:F18D| db $ED, $C8 ; set channel volume
@@ -11294,6 +12452,8 @@ Song09_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 57 data lines. Trailing comments name call segment subroutine, duration, rest, play note, duration, params. The last data line is |1AC135:F23C| db $A8 ; play note E4.
+; The pointer table entry is |1ABEA4:EFAB| dw Song09_Segment4_Track4.
 Song09_Segment4_Track4:
 |1AC0F0:F1F7| db $EF : dw Song09_Sub_F6F3 : db $01 ; call segment subroutine
 |1AC0F4:F1FB| db $0C ; duration
@@ -11355,6 +12515,8 @@ Song09_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, call segment subroutine, rest. The last data line is |1AC144:F24B| db $C9 ; rest.
+; The pointer table entry is |1ABEA6:EFAD| dw Song09_Segment4_Track5.
 Song09_Segment4_Track5:
 |1AC136:F23D| db $E0, $16 ; set instrument - flute
 |1AC138:F23F| db $ED, $A0 ; set channel volume
@@ -11365,6 +12527,8 @@ Song09_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, rest. The last data line is |1AC166:F26D| db $C9 ; rest.
+; The pointer table entry is |1ABEA8:EFAF| dw Song09_Segment4_Track6.
 Song09_Segment4_Track6:
 |1AC145:F24C| db $E0, $12 ; set instrument - horn
 |1AC147:F24E| db $ED, $8C ; set channel volume
@@ -11396,6 +12560,8 @@ Song09_Segment4_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 12 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AC176:F27D| db $C9 ; rest.
+; The pointer table entry is |1ABEAA:EFB1| dw Song09_Segment4_Track7.
 Song09_Segment4_Track7:
 |1AC167:F26E| db $02 ; duration
 |1AC168:F26F| db $C9 ; rest
@@ -11412,6 +12578,8 @@ Song09_Segment4_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABEAC:EFB3| dw Song09_Segment5_Track0.
 Song09_Segment5_Track0:
 |1AC177:F27E| db $E0, $0A ; set instrument - strings B
 |1AC179:F280| db $ED, $C8 ; set channel volume
@@ -11436,6 +12604,8 @@ Song09_Segment5_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC199:F2A0| db $EF : dw Song09_Sub_F766 : db $04 ; call segment subroutine.
+; The pointer table entry is |1ABEAE:EFB5| dw Song09_Segment5_Track1.
 Song09_Segment5_Track1:
 |1AC195:F29C| db $E0, $14 ; set instrument - snare B
 |1AC197:F29E| db $ED, $A0 ; set channel volume
@@ -11443,6 +12613,8 @@ Song09_Segment5_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, rest. The last data line is |1AC1D1:F2D8| db $91 ; play note F2.
+; The pointer table entry is |1ABEB0:EFB7| dw Song09_Segment5_Track2.
 Song09_Segment5_Track2:
 |1AC19D:F2A4| db $E0, $18 ; set instrument - piano
 |1AC19F:F2A6| db $ED, $C8 ; set channel volume
@@ -11497,6 +12669,8 @@ Song09_Segment5_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, rest, call segment subroutine. The last data line is |1AC1EF:F2F6| db $EF : dw Song09_Sub_F779 : db $02 ; call segment subroutine.
+; The pointer table entry is |1ABEB2:EFB9| dw Song09_Segment5_Track3.
 Song09_Segment5_Track3:
 |1AC1D2:F2D9| db $E0, $12 ; set instrument - horn
 |1AC1D4:F2DB| db $ED, $A0 ; set channel volume
@@ -11528,6 +12702,8 @@ Song09_Segment5_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, rest. The last data line is |1AC227:F32E| db $A0 ; play note G#3.
+; The pointer table entry is |1ABEB4:EFBB| dw Song09_Segment5_Track4.
 Song09_Segment5_Track4:
 |1AC1F3:F2FA| db $E0, $12 ; set instrument - horn
 |1AC1F5:F2FC| db $ED, $A0 ; set channel volume
@@ -11582,6 +12758,8 @@ Song09_Segment5_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AC246:F34D| db $A7 ; play note D#4.
+; The pointer table entry is |1ABEBA:EFC1| dw Song09_Segment5_Track7.
 Song09_Segment5_Track7:
 |1AC228:F32F| db $E0, $0A ; set instrument - strings B
 |1AC22A:F331| db $ED, $A0 ; set channel volume
@@ -11607,6 +12785,8 @@ Song09_Segment5_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABEBC:EFC3| dw Song09_Segment0_Track0.
 Song09_Segment0_Track0:
 |1AC247:F34E| db $FA, $19 ; set base percussion sample
 |1AC249:F350| db $E5, $C8 ; set song volume
@@ -11630,6 +12810,8 @@ Song09_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC271:F378| db $EF : dw Song09_Sub_F57F : db $04 ; call segment subroutine.
+; The pointer table entry is |1ABEBE:EFC5| dw Song09_Segment0_Track1.
 Song09_Segment0_Track1:
 |1AC26D:F374| db $E0, $14 ; set instrument - snare B
 |1AC26F:F376| db $ED, $A0 ; set channel volume
@@ -11637,6 +12819,8 @@ Song09_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, rest. The last data line is |1AC281:F388| db $EF : dw Song09_Sub_F5A7 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABEC0:EFC7| dw Song09_Segment0_Track2.
 Song09_Segment0_Track2:
 |1AC275:F37C| db $EF : dw Song09_Sub_F598 : db $01 ; call segment subroutine
 |1AC279:F380| db $18, $3D ; duration, params
@@ -11650,16 +12834,22 @@ Song09_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AC285:F38C| db $EF : dw Song09_Sub_F786 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABEC2:EFC9| dw Song09_Segment0_Track3.
 Song09_Segment0_Track3:
 |1AC285:F38C| db $EF : dw Song09_Sub_F786 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AC289:F390| db $EF : dw Song09_Sub_F7C7 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABEC4:EFCB| dw Song09_Segment0_Track4.
 Song09_Segment0_Track4:
 |1AC289:F390| db $EF : dw Song09_Sub_F7C7 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AC29F:F3A6| db $9F ; play note G3.
+; The pointer table entry is |1ABEC6:EFCD| dw Song09_Segment0_Track5.
 Song09_Segment0_Track5:
 |1AC28D:F394| db $E0, $0A ; set instrument - strings B
 |1AC28F:F396| db $ED, $B4 ; set channel volume
@@ -11676,6 +12866,8 @@ Song09_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name call segment subroutine, duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABECC:EFD3| dw Song09_Segment2_Track0.
 Song09_Segment2_Track0:
 |1AC2A0:F3A7| db $EF : dw Song09_Sub_F556 : db $01 ; call segment subroutine
 |1AC2A4:F3AB| db $EF : dw Song09_Sub_F568 : db $01 ; call segment subroutine
@@ -11688,6 +12880,8 @@ Song09_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC2B2:F3B9| db $EF : dw Song09_Sub_F57F : db $06 ; call segment subroutine.
+; The pointer table entry is |1ABECE:EFD5| dw Song09_Segment2_Track1.
 Song09_Segment2_Track1:
 |1AC2AE:F3B5| db $E0, $14 ; set instrument - snare B
 |1AC2B0:F3B7| db $ED, $A0 ; set channel volume
@@ -11695,6 +12889,8 @@ Song09_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 24 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, rest. The last data line is |1AC2D3:F3DA| db $EF : dw Song09_Sub_F5A7 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABED0:EFD7| dw Song09_Segment2_Track2.
 Song09_Segment2_Track2:
 |1AC2B6:F3BD| db $EF : dw Song09_Sub_F598 : db $01 ; call segment subroutine
 |1AC2BA:F3C1| db $18, $3D ; duration, params
@@ -11723,16 +12919,22 @@ Song09_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AC2D7:F3DE| db $EF : dw Song09_Sub_F5B9 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABED2:EFD9| dw Song09_Segment2_Track3.
 Song09_Segment2_Track3:
 |1AC2D7:F3DE| db $EF : dw Song09_Sub_F5B9 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AC2DB:F3E2| db $EF : dw Song09_Sub_F616 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABED4:EFDB| dw Song09_Segment2_Track4.
 Song09_Segment2_Track4:
 |1AC2DB:F3E2| db $EF : dw Song09_Sub_F616 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AC2E7:F3EE| db $A9 ; play note F4.
+; The pointer table entry is |1ABED6:EFDD| dw Song09_Segment2_Track5.
 Song09_Segment2_Track5:
 |1AC2DF:F3E6| db $EF : dw Song09_Sub_F673 : db $01 ; call segment subroutine
 |1AC2E3:F3EA| db $54 ; duration
@@ -11743,6 +12945,8 @@ Song09_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, duration, initiate gradual channel volume change. The last data line is |1AC309:F410| db $B2 ; play note D5.
+; The pointer table entry is |1ABED8:EFDF| dw Song09_Segment2_Track6.
 Song09_Segment2_Track6:
 |1AC2E8:F3EF| db $E0, $09 ; set instrument - strings A
 |1AC2EA:F3F1| db $ED, $78 ; set channel volume
@@ -11774,6 +12978,8 @@ Song09_Segment2_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AC315:F41C| db $AB ; play note G4.
+; The pointer table entry is |1ABEDA:EFE1| dw Song09_Segment2_Track7.
 Song09_Segment2_Track7:
 |1AC30A:F411| db $EF : dw Song09_Sub_F69B : db $01 ; call segment subroutine
 |1AC30E:F415| db $EF : dw Song09_Sub_F568 : db $01 ; call segment subroutine
@@ -11784,6 +12990,8 @@ Song09_Segment2_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, call segment subroutine, sustain current note, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABEDC:EFE3| dw Song09_Segment6_Track0.
 Song09_Segment6_Track0:
 |1AC316:F41D| db $E0, $0A ; set instrument - strings B
 |1AC318:F41F| db $ED, $C8 ; set channel volume
@@ -11805,6 +13013,8 @@ Song09_Segment6_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC335:F43C| db $EF : dw Song09_Sub_F766 : db $04 ; call segment subroutine.
+; The pointer table entry is |1ABEDE:EFE5| dw Song09_Segment6_Track1.
 Song09_Segment6_Track1:
 |1AC331:F438| db $E0, $14 ; set instrument - snare B
 |1AC333:F43A| db $ED, $A0 ; set channel volume
@@ -11812,6 +13022,8 @@ Song09_Segment6_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, rest. The last data line is |1AC36D:F474| db $93 ; play note G2.
+; The pointer table entry is |1ABEE0:EFE7| dw Song09_Segment6_Track2.
 Song09_Segment6_Track2:
 |1AC339:F440| db $E0, $18 ; set instrument - piano
 |1AC33B:F442| db $ED, $C8 ; set channel volume
@@ -11866,6 +13078,8 @@ Song09_Segment6_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, rest. The last data line is |1AC3A2:F4A9| db $A3 ; play note B3.
+; The pointer table entry is |1ABEE2:EFE9| dw Song09_Segment6_Track3.
 Song09_Segment6_Track3:
 |1AC36E:F475| db $E0, $12 ; set instrument - horn
 |1AC370:F477| db $ED, $A0 ; set channel volume
@@ -11920,6 +13134,8 @@ Song09_Segment6_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, rest. The last data line is |1AC3D7:F4DE| db $9D ; play note F3.
+; The pointer table entry is |1ABEE4:EFEB| dw Song09_Segment6_Track4.
 Song09_Segment6_Track4:
 |1AC3A3:F4AA| db $E0, $12 ; set instrument - horn
 |1AC3A5:F4AC| db $ED, $A0 ; set channel volume
@@ -11974,6 +13190,8 @@ Song09_Segment6_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AC3EB:F4F2| db $A9 ; play note F4.
+; The pointer table entry is |1ABEE6:EFED| dw Song09_Segment6_Track5.
 Song09_Segment6_Track5:
 |1AC3D8:F4DF| db $E0, $12 ; set instrument - horn
 |1AC3DA:F4E1| db $ED, $A0 ; set channel volume
@@ -11991,6 +13209,8 @@ Song09_Segment6_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 19 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, call segment subroutine, sustain current note. The last data line is |1AC408:F50F| db $C9 ; rest.
+; The pointer table entry is |1ABEEA:EFF1| dw Song09_Segment6_Track7.
 Song09_Segment6_Track7:
 |1AC3EC:F4F3| db $E0, $0A ; set instrument - strings B
 |1AC3EE:F4F5| db $ED, $C8 ; set channel volume
@@ -12014,6 +13234,8 @@ Song09_Segment6_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABEEC:EFF3| dw Song09_Segment7_Track0.
 Song09_Segment7_Track0:
 |1AC409:F510| db $E0, $0A ; set instrument - strings B
 |1AC40B:F512| db $ED, $C8 ; set channel volume
@@ -12030,6 +13252,8 @@ Song09_Segment7_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC41F:F526| db $EF : dw Song09_Sub_F57F : db $04 ; call segment subroutine.
+; The pointer table entry is |1ABEEE:EFF5| dw Song09_Segment7_Track1.
 Song09_Segment7_Track1:
 |1AC41B:F522| db $E0, $14 ; set instrument - snare B
 |1AC41D:F524| db $ED, $A0 ; set channel volume
@@ -12037,6 +13261,8 @@ Song09_Segment7_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration, rest. The last data line is |1AC42F:F536| db $EF : dw Song09_Sub_F5A7 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABEF0:EFF7| dw Song09_Segment7_Track2.
 Song09_Segment7_Track2:
 |1AC423:F52A| db $EF : dw Song09_Sub_F598 : db $01 ; call segment subroutine
 |1AC427:F52E| db $18, $3D ; duration, params
@@ -12050,16 +13276,22 @@ Song09_Segment7_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AC433:F53A| db $EF : dw Song09_Sub_F786 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABEF2:EFF9| dw Song09_Segment7_Track3.
 Song09_Segment7_Track3:
 |1AC433:F53A| db $EF : dw Song09_Sub_F786 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AC437:F53E| db $EF : dw Song09_Sub_F7C7 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ABEF4:EFFB| dw Song09_Segment7_Track4.
 Song09_Segment7_Track4:
 |1AC437:F53E| db $EF : dw Song09_Sub_F7C7 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ABEF6:EFFD| dw Song09_Segment7_Track5.
 Song09_Segment7_Track5:
 |1AC43B:F542| db $E0, $0A ; set instrument - strings B
 |1AC43D:F544| db $ED, $B4 ; set channel volume
@@ -12077,6 +13309,9 @@ Song09_Segment7_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABEFC:F003| db $EF : dw Song09_Sub_F556 : db $01.
+; The source line is |1AC2A0:F3A7| db $EF : dw Song09_Sub_F556 : db $01.
 Song09_Sub_F556:
 |1AC44F:F556| db $E0, $0A ; set instrument - strings B
 |1AC451:F558| db $ED, $C8 ; set channel volume
@@ -12092,6 +13327,11 @@ Song09_Sub_F556:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF00:F007| db $EF : dw Song09_Sub_F568 : db $01.
+; The source line is |1ABF5C:F063| db $EF : dw Song09_Sub_F568 : db $01.
+; The source line is |1AC2A4:F3AB| db $EF : dw Song09_Sub_F568 : db $01.
+; The source line is |1AC30E:F415| db $EF : dw Song09_Sub_F568 : db $01.
 Song09_Sub_F568:
 |1AC461:F568| db $06 ; duration
 |1AC462:F569| db $AD ; play note A4
@@ -12119,6 +13359,11 @@ Song09_Sub_F568:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF0D:F014| db $EF : dw Song09_Sub_F57F : db $06.
+; The source line is |1AC271:F378| db $EF : dw Song09_Sub_F57F : db $04.
+; The source line is |1AC2B2:F3B9| db $EF : dw Song09_Sub_F57F : db $06.
+; The source line is |1AC41F:F526| db $EF : dw Song09_Sub_F57F : db $04.
 Song09_Sub_F57F:
 |1AC478:F57F| db $0C, $3D ; duration, params
 |1AC47A:F581| db $A9 ; play note F4
@@ -12141,6 +13386,11 @@ Song09_Sub_F57F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF11:F018| db $EF : dw Song09_Sub_F598 : db $01.
+; The source line is |1AC275:F37C| db $EF : dw Song09_Sub_F598 : db $01.
+; The source line is |1AC2B6:F3BD| db $EF : dw Song09_Sub_F598 : db $01.
+; The source line is |1AC423:F52A| db $EF : dw Song09_Sub_F598 : db $01.
 Song09_Sub_F598:
 |1AC491:F598| db $E0, $18 ; set instrument - piano
 |1AC493:F59A| db $ED, $C8 ; set channel volume
@@ -12156,6 +13406,11 @@ Song09_Sub_F598:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, play note, rest, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF2E:F035| db $EF : dw Song09_Sub_F5A7 : db $01.
+; The source line is |1AC281:F388| db $EF : dw Song09_Sub_F5A7 : db $01.
+; The source line is |1AC2D3:F3DA| db $EF : dw Song09_Sub_F5A7 : db $01.
+; The source line is |1AC42F:F536| db $EF : dw Song09_Sub_F5A7 : db $01.
 Song09_Sub_F5A7:
 |1AC4A0:F5A7| db $18 ; duration
 |1AC4A1:F5A8| db $8C ; play note C2
@@ -12176,6 +13431,9 @@ Song09_Sub_F5A7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 77 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF32:F039| db $EF : dw Song09_Sub_F5B9 : db $01.
+; The source line is |1AC2D7:F3DE| db $EF : dw Song09_Sub_F5B9 : db $01.
 Song09_Sub_F5B9:
 |1AC4B2:F5B9| db $E0, $11 ; set instrument - trumpet
 |1AC4B4:F5BB| db $ED, $C8 ; set channel volume
@@ -12257,6 +13515,9 @@ Song09_Sub_F5B9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 77 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF36:F03D| db $EF : dw Song09_Sub_F616 : db $01.
+; The source line is |1AC2DB:F3E2| db $EF : dw Song09_Sub_F616 : db $01.
 Song09_Sub_F616:
 |1AC50F:F616| db $E0, $11 ; set instrument - trumpet
 |1AC511:F618| db $ED, $C8 ; set channel volume
@@ -12338,6 +13599,9 @@ Song09_Sub_F616:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 33 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF3A:F041| db $EF : dw Song09_Sub_F673 : db $01.
+; The source line is |1AC2DF:F3E6| db $EF : dw Song09_Sub_F673 : db $01.
 Song09_Sub_F673:
 |1AC56C:F673| db $E0, $0A ; set instrument - strings B
 |1AC56E:F675| db $ED, $B4 ; set channel volume
@@ -12375,6 +13639,9 @@ Song09_Sub_F673:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF58:F05F| db $EF : dw Song09_Sub_F69B : db $01.
+; The source line is |1AC30A:F411| db $EF : dw Song09_Sub_F69B : db $01.
 Song09_Sub_F69B:
 |1AC594:F69B| db $E0, $0A ; set instrument - strings B
 |1AC596:F69D| db $ED, $A0 ; set channel volume
@@ -12392,6 +13659,10 @@ Song09_Sub_F69B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF72:F079| db $EF : dw Song09_Sub_F6AF : db $01.
+; The source line is |1AC02B:F132| db $EF : dw Song09_Sub_F6AF : db $01.
+; The source line is |1AC041:F148| db $EF : dw Song09_Sub_F6AF : db $01.
 Song09_Sub_F6AF:
 |1AC5A8:F6AF| db $06 ; duration
 |1AC5A9:F6B0| db $AD ; play note A4
@@ -12410,6 +13681,9 @@ Song09_Sub_F6AF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF83:F08A| db $EF : dw Song09_Sub_F6BD : db $04.
+; The source line is |1AC060:F167| db $EF : dw Song09_Sub_F6BD : db $06.
 Song09_Sub_F6BD:
 |1AC5B6:F6BD| db $0C, $3D ; duration, params
 |1AC5B8:F6BF| db $A9 ; play note F4
@@ -12431,6 +13705,9 @@ Song09_Sub_F6BD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABF87:F08E| db $EF : dw Song09_Sub_F6D5 : db $01.
+; The source line is |1AC064:F16B| db $EF : dw Song09_Sub_F6D5 : db $01.
 Song09_Sub_F6D5:
 |1AC5CE:F6D5| db $E0, $18 ; set instrument - piano
 |1AC5D0:F6D7| db $ED, $C8 ; set channel volume
@@ -12462,6 +13739,9 @@ Song09_Sub_F6D5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ABFF3:F0FA| db $EF : dw Song09_Sub_F6F3 : db $01.
+; The source line is |1AC0F0:F1F7| db $EF : dw Song09_Sub_F6F3 : db $01.
 Song09_Sub_F6F3:
 |1AC5EC:F6F3| db $E0, $11 ; set instrument - trumpet
 |1AC5EE:F6F5| db $ED, $C8 ; set channel volume
@@ -12502,6 +13782,9 @@ Song09_Sub_F6F3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC056:F15D| db $EF : dw Song09_Sub_F720 : db $01.
+; The source line is |1AC140:F247| db $EF : dw Song09_Sub_F720 : db $01.
 Song09_Sub_F720:
 |1AC619:F720| db $48, $6D ; duration, params
 |1AC61B:F722| db $AE ; play note A#4
@@ -12529,6 +13812,8 @@ Song09_Sub_F720:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC080:F187| db $EF : dw Song09_Sub_F738 : db $02.
 Song09_Sub_F738:
 |1AC631:F738| db $0C ; duration
 |1AC632:F739| db $93 ; play note G2
@@ -12546,6 +13831,8 @@ Song09_Sub_F738:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC171:F278| db $EF : dw Song09_Sub_F745 : db $01.
 Song09_Sub_F745:
 |1AC63E:F745| db $06 ; duration
 |1AC63F:F746| db $AD ; play note A4
@@ -12568,6 +13855,9 @@ Song09_Sub_F745:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC18A:F291| db $EF : dw Song09_Sub_F757 : db $01.
+; The source line is |1AC23D:F344| db $EF : dw Song09_Sub_F757 : db $01.
 Song09_Sub_F757:
 |1AC650:F757| db $06 ; duration
 |1AC651:F758| db $AE ; play note A#4
@@ -12587,6 +13877,9 @@ Song09_Sub_F757:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC199:F2A0| db $EF : dw Song09_Sub_F766 : db $04.
+; The source line is |1AC335:F43C| db $EF : dw Song09_Sub_F766 : db $04.
 Song09_Sub_F766:
 |1AC65F:F766| db $18, $3D ; duration, params
 |1AC661:F768| db $A9 ; play note F4
@@ -12606,6 +13899,8 @@ Song09_Sub_F766:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, play note, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC1EF:F2F6| db $EF : dw Song09_Sub_F779 : db $02.
 Song09_Sub_F779:
 |1AC672:F779| db $18 ; duration
 |1AC673:F77A| db $A4 ; play note C4
@@ -12623,6 +13918,9 @@ Song09_Sub_F779:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 53 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC285:F38C| db $EF : dw Song09_Sub_F786 : db $01.
+; The source line is |1AC433:F53A| db $EF : dw Song09_Sub_F786 : db $01.
 Song09_Sub_F786:
 |1AC67F:F786| db $E0, $11 ; set instrument - trumpet
 |1AC681:F788| db $ED, $C8 ; set channel volume
@@ -12680,6 +13978,9 @@ Song09_Sub_F786:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 53 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC289:F390| db $EF : dw Song09_Sub_F7C7 : db $01.
+; The source line is |1AC437:F53E| db $EF : dw Song09_Sub_F7C7 : db $01.
 Song09_Sub_F7C7:
 |1AC6C0:F7C7| db $E0, $11 ; set instrument - trumpet
 |1AC6C2:F7C9| db $ED, $C8 ; set channel volume
@@ -12737,6 +14038,9 @@ Song09_Sub_F7C7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC329:F430| db $EF : dw Song09_Sub_F808 : db $01.
+; The source line is |1AC401:F508| db $EF : dw Song09_Sub_F808 : db $01.
 Song09_Sub_F808:
 |1AC701:F808| db $06 ; duration
 |1AC702:F809| db $B0 ; play note C5
@@ -12752,10 +14056,14 @@ Song09_Sub_F808:
 
 ;===================================================================================================
 
+; Data. 2 words. Named words: Song0A_Segment0. $0000 words: 1. Trailing comments on those words: Song end.
+; The pointer table entry is |1A9F0B:D012| dw Song0A_PullingTheMasterSword.
 Song0A_PullingTheMasterSword:
 |1AC70C:F813| dw Song0A_Segment0
 |1AC70E:F815| dw $0000 ; Song end
 
+; Data. 8 words. Named words: Song0A_Segment0_Track0, Song0A_Segment0_Track1, Song0A_Segment0_Track2, Song0A_Segment0_Track3, Song0A_Segment0_Track4, Song0A_Segment0_Track5. $0000 words: 2.
+; The pointer table entry is |1AC70C:F813| dw Song0A_Segment0.
 Song0A_Segment0:
 |1AC710:F817| dw Song0A_Segment0_Track0
 |1AC712:F819| dw Song0A_Segment0_Track1
@@ -12768,6 +14076,8 @@ Song0A_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name set base percussion sample, set song volume, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, set song tempo, set instrument, set channel volume, set panning, initiate gradual panning change, duration, params, play note, initiate gradual song volume change, enable vibrato, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AC710:F817| dw Song0A_Segment0_Track0.
 Song0A_Segment0_Track0:
 |1AC720:F827| db $FA, $18 ; set base percussion sample
 |1AC722:F829| db $E5, $B4 ; set song volume
@@ -12799,6 +14109,8 @@ Song0A_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, set panning, initiate gradual panning change, duration, rest, duration, params, play note, enable vibrato, sustain current note. The last data line is |1AC770:F877| db $C8 ; sustain current note.
+; The pointer table entry is |1AC712:F819| dw Song0A_Segment0_Track1.
 Song0A_Segment0_Track1:
 |1AC750:F857| db $E0, $0F ; set instrument - harp
 |1AC752:F859| db $ED, $DC ; set channel volume
@@ -12826,6 +14138,8 @@ Song0A_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, set panning, initiate gradual panning change, duration, rest, duration, params, play note, enable vibrato, sustain current note. The last data line is |1AC791:F898| db $C8 ; sustain current note.
+; The pointer table entry is |1AC714:F81B| dw Song0A_Segment0_Track2.
 Song0A_Segment0_Track2:
 |1AC771:F878| db $E0, $0F ; set instrument - harp
 |1AC773:F87A| db $ED, $DC ; set channel volume
@@ -12853,6 +14167,8 @@ Song0A_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, set panning, initiate gradual panning change, duration, rest, duration, params, play note, enable vibrato, sustain current note. The last data line is |1AC7B2:F8B9| db $C8 ; sustain current note.
+; The pointer table entry is |1AC716:F81D| dw Song0A_Segment0_Track3.
 Song0A_Segment0_Track3:
 |1AC792:F899| db $E0, $0F ; set instrument - harp
 |1AC794:F89B| db $ED, $DC ; set channel volume
@@ -12880,6 +14196,8 @@ Song0A_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, set panning, initiate gradual panning change, enable vibrato, duration, params, play note, duration, sustain current note. The last data line is |1AC7CF:F8D6| db $C8 ; sustain current note.
+; The pointer table entry is |1AC718:F81F| dw Song0A_Segment0_Track4.
 Song0A_Segment0_Track4:
 |1AC7B3:F8BA| db $E0, $09 ; set instrument - strings A
 |1AC7B5:F8BC| db $ED, $DC ; set channel volume
@@ -12903,6 +14221,8 @@ Song0A_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 24 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AC71A:F821| dw Song0A_Segment0_Track5.
 Song0A_Segment0_Track5:
 |1AC7D0:F8D7| db $E0, $09 ; set instrument - strings A
 |1AC7D2:F8D9| db $ED, $B4 ; set channel volume
@@ -12931,15 +14251,21 @@ Song0A_Segment0_Track5:
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song0C_Segment0.
+; The pointer table entry is |1A9F0F:D016| dw Song0C_Fugitive.
 Song0C_Fugitive:
 |1AC7EF:F8F6| dw Song0C_Segment0
 
+; Data. 5 words. Named words: Song0C_Segment1, Song0C_Segment2, Song0C_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1AC7F5:F8FC| dw $00FF, Song0C_Loop.
 Song0C_Loop:
 |1AC7F1:F8F8| dw Song0C_Segment1
 |1AC7F3:F8FA| dw Song0C_Segment2
 |1AC7F5:F8FC| dw $00FF, Song0C_Loop ; Loop point
 |1AC7F9:F900| dw $0000
 
+; Data. 8 words. Named words: Song0C_Segment0_Track0, Song0C_Segment0_Track1, Song0C_Segment0_Track2, Song0C_Segment0_Track3, Song0C_Segment0_Track4, Song0C_Segment0_Track5. $0000 words: 2.
+; The pointer table entry is |1AC7EF:F8F6| dw Song0C_Segment0.
 Song0C_Segment0:
 |1AC7FB:F902| dw Song0C_Segment0_Track0
 |1AC7FD:F904| dw Song0C_Segment0_Track1
@@ -12950,6 +14276,8 @@ Song0C_Segment0:
 |1AC807:F90E| dw $0000
 |1AC809:F910| dw $0000
 
+; Data. 8 words. Named words: Song0C_Segment1_Track0, Song0C_Segment1_Track1, Song0C_Segment1_Track2, Song0C_Segment1_Track3, Song0C_Segment1_Track4, Song0C_Segment1_Track5. $0000 words: 2.
+; The pointer table entry is |1AC7F1:F8F8| dw Song0C_Segment1.
 Song0C_Segment1:
 |1AC80B:F912| dw Song0C_Segment1_Track0
 |1AC80D:F914| dw Song0C_Segment1_Track1
@@ -12960,6 +14288,8 @@ Song0C_Segment1:
 |1AC817:F91E| dw $0000
 |1AC819:F920| dw $0000
 
+; Data. 8 words. Named words: Song0C_Segment2_Track0, Song0C_Segment2_Track1, Song0C_Segment2_Track2, Song0C_Segment2_Track3, Song0C_Segment2_Track4, Song0C_Segment2_Track5. $0000 words: 2.
+; The pointer table entry is |1AC7F3:F8FA| dw Song0C_Segment2.
 Song0C_Segment2:
 |1AC81B:F922| dw Song0C_Segment2_Track0
 |1AC81D:F924| dw Song0C_Segment2_Track1
@@ -12972,6 +14302,8 @@ Song0C_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set base percussion sample, set song volume, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, set song tempo, set instrument, set channel volume, enable vibrato, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AC7FB:F902| dw Song0C_Segment0_Track0.
 Song0C_Segment0_Track0:
 |1AC82B:F932| db $FA, $18 ; set base percussion sample
 |1AC82D:F934| db $E5, $B4 ; set song volume
@@ -12989,6 +14321,8 @@ Song0C_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AC853:F95A| db $BA ; play note A#5.
+; The pointer table entry is |1AC7FD:F904| dw Song0C_Segment0_Track1.
 Song0C_Segment0_Track1:
 |1AC847:F94E| db $ED, $C8 ; set channel volume
 |1AC849:F950| db $E0, $0B ; set instrument - trombone
@@ -13000,6 +14334,8 @@ Song0C_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AC860:F967| db $B7 ; play note G5.
+; The pointer table entry is |1AC7FF:F906| dw Song0C_Segment0_Track2.
 Song0C_Segment0_Track2:
 |1AC854:F95B| db $ED, $C8 ; set channel volume
 |1AC856:F95D| db $E0, $0B ; set instrument - trombone
@@ -13011,6 +14347,8 @@ Song0C_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AC86D:F974| db $B4 ; play note E5.
+; The pointer table entry is |1AC801:F908| dw Song0C_Segment0_Track3.
 Song0C_Segment0_Track3:
 |1AC861:F968| db $ED, $C8 ; set channel volume
 |1AC863:F96A| db $E0, $0B ; set instrument - trombone
@@ -13022,6 +14360,8 @@ Song0C_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1AC87A:F981| db $B1 ; play note C#5.
+; The pointer table entry is |1AC803:F90A| dw Song0C_Segment0_Track4.
 Song0C_Segment0_Track4:
 |1AC86E:F975| db $ED, $C8 ; set channel volume
 |1AC870:F977| db $E0, $0B ; set instrument - trombone
@@ -13033,6 +14373,8 @@ Song0C_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 5 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note. The last data line is |1AC885:F98C| db $AB ; play note G4.
+; The pointer table entry is |1AC805:F90C| dw Song0C_Segment0_Track5.
 Song0C_Segment0_Track5:
 |1AC87B:F982| db $ED, $C8 ; set channel volume
 |1AC87D:F984| db $E0, $0B ; set instrument - trombone
@@ -13042,6 +14384,8 @@ Song0C_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set song tempo, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AC80B:F912| dw Song0C_Segment1_Track0.
 Song0C_Segment1_Track0:
 |1AC886:F98D| db $E7, $2D ; set song tempo
 |1AC888:F98F| db $EF : dw Song0C_Sub_FA1A : db $02 ; call segment subroutine
@@ -13050,12 +14394,16 @@ Song0C_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1AC895:F99C| db $EF : dw Song0C_Sub_FA59 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC80D:F914| dw Song0C_Segment1_Track1.
 Song0C_Segment1_Track1:
 |1AC891:F998| db $EF : dw Song0C_Sub_FA44 : db $02 ; call segment subroutine
 |1AC895:F99C| db $EF : dw Song0C_Sub_FA59 : db $02 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name set instrument, duration, params, play note, duration, call segment subroutine. The last data line is |1AC8A8:F9AF| db $EF : dw Song0C_Sub_FA6E : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC80F:F916| dw Song0C_Segment1_Track2.
 Song0C_Segment1_Track2:
 |1AC899:F9A0| db $E0, $11 ; set instrument - trumpet
 |1AC89B:F9A2| db $24, $5B ; duration, params
@@ -13074,6 +14422,8 @@ Song0C_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, call segment subroutine. The last data line is |1AC8B2:F9B9| db $EF : dw Song0C_Sub_FA83 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC811:F918| dw Song0C_Segment1_Track3.
 Song0C_Segment1_Track3:
 |1AC8AC:F9B3| db $E0, $11 ; set instrument - trumpet
 |1AC8AE:F9B5| db $EF : dw Song0C_Sub_FA75 : db $01 ; call segment subroutine
@@ -13081,6 +14431,8 @@ Song0C_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC8BE:F9C5| db $EF : dw Song0C_Sub_FA2F : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC813:F91A| dw Song0C_Segment1_Track4.
 Song0C_Segment1_Track4:
 |1AC8B6:F9BD| db $E0, $0E ; set instrument - chimes
 |1AC8B8:F9BF| db $ED, $78 ; set channel volume
@@ -13089,6 +14441,8 @@ Song0C_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, call segment subroutine. The last data line is |1AC8C8:F9CF| db $EF : dw Song0C_Sub_FA83 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC815:F91C| dw Song0C_Segment1_Track5.
 Song0C_Segment1_Track5:
 |1AC8C2:F9C9| db $E0, $02 ; set instrument - timpani
 |1AC8C4:F9CB| db $EF : dw Song0C_Sub_FA75 : db $01 ; call segment subroutine
@@ -13096,6 +14450,8 @@ Song0C_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set song tempo, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AC81B:F922| dw Song0C_Segment2_Track0.
 Song0C_Segment2_Track0:
 |1AC8CC:F9D3| db $E7, $2D ; set song tempo
 |1AC8CE:F9D5| db $EF : dw Song0C_Sub_FA8A : db $02 ; call segment subroutine
@@ -13104,12 +14460,16 @@ Song0C_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1AC8DB:F9E2| db $EF : dw Song0C_Sub_FAC9 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC81D:F924| dw Song0C_Segment2_Track1.
 Song0C_Segment2_Track1:
 |1AC8D7:F9DE| db $EF : dw Song0C_Sub_FAB4 : db $02 ; call segment subroutine
 |1AC8DB:F9E2| db $EF : dw Song0C_Sub_FAC9 : db $02 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name set instrument, duration, params, play note, duration, call segment subroutine. The last data line is |1AC8EE:F9F5| db $EF : dw Song0C_Sub_FADE : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC81F:F926| dw Song0C_Segment2_Track2.
 Song0C_Segment2_Track2:
 |1AC8DF:F9E6| db $E0, $11 ; set instrument - trumpet
 |1AC8E1:F9E8| db $24, $5B ; duration, params
@@ -13128,6 +14488,8 @@ Song0C_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, call segment subroutine. The last data line is |1AC8F8:F9FF| db $EF : dw Song0C_Sub_FAF3 : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC821:F928| dw Song0C_Segment2_Track3.
 Song0C_Segment2_Track3:
 |1AC8F2:F9F9| db $E0, $11 ; set instrument - trumpet
 |1AC8F4:F9FB| db $EF : dw Song0C_Sub_FAE5 : db $01 ; call segment subroutine
@@ -13135,6 +14497,8 @@ Song0C_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AC904:FA0B| db $EF : dw Song0C_Sub_FA9F : db $02 ; call segment subroutine.
+; The pointer table entry is |1AC823:F92A| dw Song0C_Segment2_Track4.
 Song0C_Segment2_Track4:
 |1AC8FC:FA03| db $E0, $0E ; set instrument - chimes
 |1AC8FE:FA05| db $ED, $78 ; set channel volume
@@ -13143,6 +14507,8 @@ Song0C_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AC825:F92C| dw Song0C_Segment2_Track5.
 Song0C_Segment2_Track5:
 |1AC908:FA0F| db $E0, $02 ; set instrument - timpani
 |1AC90A:FA11| db $EF : dw Song0C_Sub_FAE5 : db $01 ; call segment subroutine
@@ -13151,6 +14517,9 @@ Song0C_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC888:F98F| db $EF : dw Song0C_Sub_FA1A : db $02.
+; The source line is |1AC8BA:F9C1| db $EF : dw Song0C_Sub_FA1A : db $02.
 Song0C_Sub_FA1A:
 |1AC913:FA1A| db $0C, $5D ; duration, params
 |1AC915:FA1C| db $A7 ; play note D#4
@@ -13170,6 +14539,9 @@ Song0C_Sub_FA1A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC88C:F993| db $EF : dw Song0C_Sub_FA2F : db $02.
+; The source line is |1AC8BE:F9C5| db $EF : dw Song0C_Sub_FA2F : db $02.
 Song0C_Sub_FA2F:
 |1AC928:FA2F| db $0C, $5D ; duration, params
 |1AC92A:FA31| db $A6 ; play note D4
@@ -13189,6 +14561,8 @@ Song0C_Sub_FA2F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC891:F998| db $EF : dw Song0C_Sub_FA44 : db $02.
 Song0C_Sub_FA44:
 |1AC93D:FA44| db $0C, $5D ; duration, params
 |1AC93F:FA46| db $A2 ; play note A#3
@@ -13208,6 +14582,8 @@ Song0C_Sub_FA44:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC895:F99C| db $EF : dw Song0C_Sub_FA59 : db $02.
 Song0C_Sub_FA59:
 |1AC952:FA59| db $0C, $5D ; duration, params
 |1AC954:FA5B| db $A1 ; play note A3
@@ -13227,6 +14603,8 @@ Song0C_Sub_FA59:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8A8:F9AF| db $EF : dw Song0C_Sub_FA6E : db $02.
 Song0C_Sub_FA6E:
 |1AC967:FA6E| db $24 ; duration
 |1AC968:FA6F| db $99 ; play note C#3
@@ -13238,6 +14616,9 @@ Song0C_Sub_FA6E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8AE:F9B5| db $EF : dw Song0C_Sub_FA75 : db $01.
+; The source line is |1AC8C4:F9CB| db $EF : dw Song0C_Sub_FA75 : db $01.
 Song0C_Sub_FA75:
 |1AC96E:FA75| db $24, $5B ; duration, params
 |1AC970:FA77| db $93 ; play note G2
@@ -13255,6 +14636,9 @@ Song0C_Sub_FA75:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8B2:F9B9| db $EF : dw Song0C_Sub_FA83 : db $02.
+; The source line is |1AC8C8:F9CF| db $EF : dw Song0C_Sub_FA83 : db $02.
 Song0C_Sub_FA83:
 |1AC97C:FA83| db $24 ; duration
 |1AC97D:FA84| db $92 ; play note F#2
@@ -13266,6 +14650,9 @@ Song0C_Sub_FA83:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8CE:F9D5| db $EF : dw Song0C_Sub_FA8A : db $02.
+; The source line is |1AC900:FA07| db $EF : dw Song0C_Sub_FA8A : db $02.
 Song0C_Sub_FA8A:
 |1AC983:FA8A| db $0C, $5D ; duration, params
 |1AC985:FA8C| db $A9 ; play note F4
@@ -13285,6 +14672,9 @@ Song0C_Sub_FA8A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8D2:F9D9| db $EF : dw Song0C_Sub_FA9F : db $02.
+; The source line is |1AC904:FA0B| db $EF : dw Song0C_Sub_FA9F : db $02.
 Song0C_Sub_FA9F:
 |1AC998:FA9F| db $0C, $5D ; duration, params
 |1AC99A:FAA1| db $A8 ; play note E4
@@ -13304,6 +14694,8 @@ Song0C_Sub_FA9F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8D7:F9DE| db $EF : dw Song0C_Sub_FAB4 : db $02.
 Song0C_Sub_FAB4:
 |1AC9AD:FAB4| db $0C, $5D ; duration, params
 |1AC9AF:FAB6| db $A4 ; play note C4
@@ -13323,6 +14715,8 @@ Song0C_Sub_FAB4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8DB:F9E2| db $EF : dw Song0C_Sub_FAC9 : db $02.
 Song0C_Sub_FAC9:
 |1AC9C2:FAC9| db $0C, $5D ; duration, params
 |1AC9C4:FACB| db $A3 ; play note B3
@@ -13342,6 +14736,8 @@ Song0C_Sub_FAC9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8EE:F9F5| db $EF : dw Song0C_Sub_FADE : db $02.
 Song0C_Sub_FADE:
 |1AC9D7:FADE| db $24 ; duration
 |1AC9D8:FADF| db $9B ; play note D#3
@@ -13353,6 +14749,9 @@ Song0C_Sub_FADE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8F4:F9FB| db $EF : dw Song0C_Sub_FAE5 : db $01.
+; The source line is |1AC90A:FA11| db $EF : dw Song0C_Sub_FAE5 : db $01.
 Song0C_Sub_FAE5:
 |1AC9DE:FAE5| db $24, $5B ; duration, params
 |1AC9E0:FAE7| db $95 ; play note A2
@@ -13370,6 +14769,9 @@ Song0C_Sub_FAE5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AC8F8:F9FF| db $EF : dw Song0C_Sub_FAF3 : db $02.
+; The source line is |1AC90E:FA15| db $EF : dw Song0C_Sub_FAF3 : db $02.
 Song0C_Sub_FAF3:
 |1AC9EC:FAF3| db $24 ; duration
 |1AC9ED:FAF4| db $94 ; play note G#2
@@ -13381,10 +14783,14 @@ Song0C_Sub_FAF3:
 
 ;===================================================================================================
 
+; Data. 2 words. Named words: Song01_Segment1. $0000 words: 1. Trailing comments on those words: Song end.
+; The pointer table entry is |1A9F15:D01C| dw Song0F_IntroFanfare.
 Song0F_IntroFanfare:
 |1AC9F3:FAFA| dw Song01_Segment1
 |1AC9F5:FAFC| dw $0000 ; Song end
 
+; Data. 8 words. Named words: Song01_Segment1_Track0, Song01_Segment1_Track1, Song01_Segment1_Track2, Song01_Segment1_Track3, Song01_Segment1_Track4, Song01_Segment1_Track5, Song01_Segment1_Track6, Song01_Segment1_Track7.
+; The pointer table entries are |1A9F31:D038| dw Song01_Segment1 and |1AC9F3:FAFA| dw Song01_Segment1.
 Song01_Segment1:
 |1AC9F7:FAFE| dw Song01_Segment1_Track0
 |1AC9F9:FB00| dw Song01_Segment1_Track1
@@ -13397,6 +14803,8 @@ Song01_Segment1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 23 data lines. Trailing comments name set base percussion sample, set song volume, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set song tempo, set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, call segment subroutine, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AC9F7:FAFE| dw Song01_Segment1_Track0.
 Song01_Segment1_Track0:
 |1ACA07:FB0E| db $FA, $19 ; set base percussion sample
 |1ACA09:FB10| db $E5, $C8 ; set song volume
@@ -13424,6 +14832,8 @@ Song01_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 24 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, call segment subroutine, sustain current note. The last data line is |1ACA5C:FB63| db $C9 ; rest.
+; The pointer table entry is |1AC9F9:FB00| dw Song01_Segment1_Track1.
 Song01_Segment1_Track1:
 |1ACA38:FB3F| db $E0, $0B ; set instrument - trombone
 |1ACA3A:FB41| db $ED, $C8 ; set channel volume
@@ -13452,6 +14862,8 @@ Song01_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 54 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, sustain current note. The last data line is |1ACAA1:FBA8| db $C9 ; rest.
+; The pointer table entry is |1AC9FB:FB02| dw Song01_Segment1_Track2.
 Song01_Segment1_Track2:
 |1ACA5D:FB64| db $E0, $0B ; set instrument - trombone
 |1ACA5F:FB66| db $ED, $C8 ; set channel volume
@@ -13510,6 +14922,8 @@ Song01_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration, rest, sustain current note. The last data line is |1ACAE0:FBE7| db $C9 ; rest.
+; The pointer table entry is |1AC9FD:FB04| dw Song01_Segment1_Track3.
 Song01_Segment1_Track3:
 |1ACAA2:FBA9| db $E0, $11 ; set instrument - trumpet
 |1ACAA4:FBAB| db $ED, $DC ; set channel volume
@@ -13564,6 +14978,8 @@ Song01_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 54 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration, rest, sustain current note. The last data line is |1ACB23:FC2A| db $C9 ; rest.
+; The pointer table entry is |1AC9FF:FB06| dw Song01_Segment1_Track4.
 Song01_Segment1_Track4:
 |1ACAE1:FBE8| db $E0, $11 ; set instrument - trumpet
 |1ACAE3:FBEA| db $ED, $DC ; set channel volume
@@ -13622,6 +15038,8 @@ Song01_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 81 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, call segment subroutine, duration. The last data line is |1ACB92:FC99| db $A7 ; play note D#4.
+; The pointer table entry is |1ACA01:FB08| dw Song01_Segment1_Track5.
 Song01_Segment1_Track5:
 |1ACB24:FC2B| db $E0, $02 ; set instrument - timpani
 |1ACB26:FC2D| db $ED, $C8 ; set channel volume
@@ -13707,6 +15125,8 @@ Song01_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 79 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, call segment subroutine, duration. The last data line is |1ACBFF:FD06| db $A7 ; play note D#4.
+; The pointer table entry is |1ACA03:FB0A| dw Song01_Segment1_Track6.
 Song01_Segment1_Track6:
 |1ACB93:FC9A| db $E0, $0C ; set instrument - cymbal
 |1ACB95:FC9C| db $ED, $DC ; set channel volume
@@ -13790,6 +15210,8 @@ Song01_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, call segment subroutine, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ACA05:FB0C| dw Song01_Segment1_Track7.
 Song01_Segment1_Track7:
 |1ACC00:FD07| db $E0, $0B ; set instrument - trombone
 |1ACC02:FD09| db $ED, $A0 ; set channel volume
@@ -13812,6 +15234,9 @@ Song01_Segment1_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, sustain current note, duration, params, play note, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACA2C:FB33| db $EF : dw Song01_Sub_FD27 : db $02.
+; The source line is |1ACC13:FD1A| db $EF : dw Song01_Sub_FD27 : db $02.
 Song01_Sub_FD27:
 |1ACC20:FD27| db $18 ; duration
 |1ACC21:FD28| db $C8 ; sustain current note
@@ -13832,6 +15257,9 @@ Song01_Sub_FD27:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name sustain current note, play note, duration, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACA30:FB37| db $EF : dw Song01_Sub_FD39 : db $01.
+; The source line is |1ACC17:FD1E| db $EF : dw Song01_Sub_FD39 : db $01.
 Song01_Sub_FD39:
 |1ACC32:FD39| db $C8 ; sustain current note
 |1ACC33:FD3A| db $BD ; play note C#6
@@ -13846,6 +15274,8 @@ Song01_Sub_FD39:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, sustain current note, duration, params, play note, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACA4B:FB52| db $EF : dw Song01_Sub_FD45 : db $02.
 Song01_Sub_FD45:
 |1ACC3E:FD45| db $18 ; duration
 |1ACC3F:FD46| db $C8 ; sustain current note
@@ -13866,6 +15296,9 @@ Song01_Sub_FD45:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 31 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACB2B:FC32| db $EF : dw Song01_Sub_FD57 : db $01.
+; The source line is |1ACB32:FC39| db $EF : dw Song01_Sub_FD57 : db $01.
 Song01_Sub_FD57:
 |1ACC50:FD57| db $E0, $13 ; set instrument - snare A
 |1ACC52:FD59| db $ED, $A0 ; set channel volume
@@ -13901,6 +15334,9 @@ Song01_Sub_FD57:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 30 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, End. The last commented byte is $00 with trailing comment End. Directives in the body: site *.
+; The source line is |1ACB9A:FCA1| db $EF : dw Song01_Sub_FD83 : db $01.
+; The source line is |1ACBA1:FCA8| db $EF : dw Song01_Sub_FD83 : db $01.
 Song01_Sub_FD83:
 |1ACC7C:FD83| db $E0, $13 ; set instrument - snare A
 |1ACC7E:FD85| db $ED, $A0 ; set channel volume
@@ -13937,6 +15373,7 @@ site *
 
 ;===================================================================================================
 
+; Data. Two words, $0688 and SONG_POINTERS_AUX. The trailing comment on that line is Transfer size, transfer address. The following directive is site SONG_POINTERS_AUX. The next top-level label holds later song words, which are not this body.
 SongBank_Overworld_Auxiliary:
 |1ACCA7| dw $0688, SONG_POINTERS_AUX ; Transfer size, transfer address
 
@@ -13944,9 +15381,13 @@ site SONG_POINTERS_AUX
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song0D_Segment0.
+; The pointer table entry is |1A9F11:D018| dw Song0D_SkullWoodsMarch.
 Song0D_SkullWoodsMarch:
 |1ACCAB:2B00| dw Song0D_Segment0
 
+; Data. 9 words. Named words: Song0D_Segment1, Song0D_Segment2, Song0D_Segment1, Song0D_Segment2, Song0D_Segment3, Song0D_Segment4, Song0D_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1ACCB9:2B0E| dw $00FF, Song0D_Loop.
 Song0D_Loop:
 |1ACCAD:2B02| dw Song0D_Segment1
 |1ACCAF:2B04| dw Song0D_Segment2
@@ -13957,6 +15398,8 @@ Song0D_Loop:
 |1ACCB9:2B0E| dw $00FF, Song0D_Loop ; Loop point
 |1ACCBD:2B12| dw $0000
 
+; Data. 8 words. Named words: Song0D_Segment1_Track0, Song0D_Segment1_Track1, Song0D_Segment1_Track2, Song0D_Segment1_Track3, Song0D_Segment1_Track4, Song0D_Segment1_Track5. $0000 words: 2.
+; The pointer table entries are |1ACCAD:2B02| dw Song0D_Segment1 and |1ACCB1:2B06| dw Song0D_Segment1.
 Song0D_Segment1:
 |1ACCBF:2B14| dw Song0D_Segment1_Track0
 |1ACCC1:2B16| dw Song0D_Segment1_Track1
@@ -13967,6 +15410,8 @@ Song0D_Segment1:
 |1ACCCB:2B20| dw $0000
 |1ACCCD:2B22| dw $0000
 
+; Data. 8 words. Named words: Song0D_Segment2_Track0, Song0D_Segment2_Track1, Song0D_Segment2_Track2, Song0D_Segment2_Track3, Song0D_Segment2_Track4, Song0D_Segment2_Track5. $0000 words: 2.
+; The pointer table entries are |1ACCAF:2B04| dw Song0D_Segment2 and |1ACCB3:2B08| dw Song0D_Segment2.
 Song0D_Segment2:
 |1ACCCF:2B24| dw Song0D_Segment2_Track0
 |1ACCD1:2B26| dw Song0D_Segment2_Track1
@@ -13977,6 +15422,8 @@ Song0D_Segment2:
 |1ACCDB:2B30| dw $0000
 |1ACCDD:2B32| dw $0000
 
+; Data. 8 words. Named words: Song0D_Segment3_Track0, Song0D_Segment3_Track1, Song0D_Segment3_Track2, Song0D_Segment3_Track3, Song0D_Segment3_Track4. $0000 words: 3.
+; The pointer table entry is |1ACCB5:2B0A| dw Song0D_Segment3.
 Song0D_Segment3:
 |1ACCDF:2B34| dw Song0D_Segment3_Track0
 |1ACCE1:2B36| dw Song0D_Segment3_Track1
@@ -13987,6 +15434,8 @@ Song0D_Segment3:
 |1ACCEB:2B40| dw $0000
 |1ACCED:2B42| dw $0000
 
+; Data. 8 words. Named words: Song0D_Segment4_Track0, Song0D_Segment4_Track1, Song0D_Segment4_Track2, Song0D_Segment4_Track3, Song0D_Segment4_Track4, Song0D_Segment4_Track5. $0000 words: 2.
+; The pointer table entry is |1ACCB7:2B0C| dw Song0D_Segment4.
 Song0D_Segment4:
 |1ACCEF:2B44| dw Song0D_Segment4_Track0
 |1ACCF1:2B46| dw Song0D_Segment4_Track1
@@ -13997,6 +15446,8 @@ Song0D_Segment4:
 |1ACCFB:2B50| dw $0000
 |1ACCFD:2B52| dw $0000
 
+; Data. 8 words. Named words: Song0D_Segment0_Track0, Song0D_Segment0_Track1, Song0D_Segment0_Track2, Song0D_Segment0_Track3, Song0D_Segment0_Track4. $0000 words: 3.
+; The pointer table entry is |1ACCAB:2B00| dw Song0D_Segment0.
 Song0D_Segment0:
 |1ACCFF:2B54| dw Song0D_Segment0_Track0
 |1ACD01:2B56| dw Song0D_Segment0_Track1
@@ -14009,6 +15460,8 @@ Song0D_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 32 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ACCBF:2B14| dw Song0D_Segment1_Track0.
 Song0D_Segment1_Track0:
 |1ACD0F:2B64| db $E0, $0B ; set instrument - trombone
 |1ACD11:2B66| db $ED, $C8 ; set channel volume
@@ -14045,6 +15498,8 @@ Song0D_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine, play note, rest, duration. The last data line is |1ACD55:2BAA| db $8F ; play note D#2.
+; The pointer table entry is |1ACCC1:2B16| dw Song0D_Segment1_Track1.
 Song0D_Segment1_Track1:
 |1ACD40:2B95| db $E0, $02 ; set instrument - timpani
 |1ACD42:2B97| db $ED, $B4 ; set channel volume
@@ -14065,6 +15520,8 @@ Song0D_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 30 data lines. Trailing comments name call segment subroutine, duration, params, play note, duration. The last data line is |1ACD7D:2BD2| db $A9 ; play note F4.
+; The pointer table entry is |1ACCC3:2B18| dw Song0D_Segment1_Track2.
 Song0D_Segment1_Track2:
 |1ACD56:2BAB| db $EF : dw Song0D_Sub_2ED3 : db $01 ; call segment subroutine
 |1ACD5A:2BAF| db $18, $3D ; duration, params
@@ -14099,6 +15556,8 @@ Song0D_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine, duration, play note, duration, params. The last data line is |1ACD98:2BED| db $8F ; play note D#2.
+; The pointer table entry is |1ACCC5:2B1A| dw Song0D_Segment1_Track3.
 Song0D_Segment1_Track3:
 |1ACD7E:2BD3| db $E0, $11 ; set instrument - trumpet
 |1ACD80:2BD5| db $ED, $C8 ; set channel volume
@@ -14123,6 +15582,8 @@ Song0D_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 31 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note. The last data line is |1ACDC8:2C1D| db $B0 ; play note C5.
+; The pointer table entry is |1ACCC7:2B1C| dw Song0D_Segment1_Track4.
 Song0D_Segment1_Track4:
 |1ACD99:2BEE| db $E0, $0B ; set instrument - trombone
 |1ACD9B:2BF0| db $ED, $A0 ; set channel volume
@@ -14158,6 +15619,8 @@ Song0D_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 22 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine, duration, play note, duration, params. The last data line is |1ACDE9:2C3E| db $A2 ; play note A#3.
+; The pointer table entry is |1ACCC9:2B1E| dw Song0D_Segment1_Track5.
 Song0D_Segment1_Track5:
 |1ACDC9:2C1E| db $E0, $11 ; set instrument - trumpet
 |1ACDCB:2C20| db $ED, $B4 ; set channel volume
@@ -14184,6 +15647,8 @@ Song0D_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 33 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ACCCF:2B24| dw Song0D_Segment2_Track0.
 Song0D_Segment2_Track0:
 |1ACDEA:2C3F| db $20, $5D ; duration, params
 |1ACDEC:2C41| db $B0 ; play note C5
@@ -14221,6 +15686,8 @@ Song0D_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name call segment subroutine, play note, rest, duration. The last data line is |1ACE26:2C7B| db $8F ; play note D#2.
+; The pointer table entry is |1ACCD1:2B26| dw Song0D_Segment2_Track1.
 Song0D_Segment2_Track1:
 |1ACE17:2C6C| db $EF : dw Song0D_Sub_2EC4 : db $01 ; call segment subroutine
 |1ACE1B:2C70| db $88 ; play note G#1
@@ -14238,12 +15705,16 @@ Song0D_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1ACE2B:2C80| db $EF : dw Song0D_Sub_2F24 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACCD3:2B28| dw Song0D_Segment2_Track2.
 Song0D_Segment2_Track2:
 |1ACE27:2C7C| db $EF : dw Song0D_Sub_2F11 : db $01 ; call segment subroutine
 |1ACE2B:2C80| db $EF : dw Song0D_Sub_2F24 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params. The last data line is |1ACE45:2C9A| db $8F ; play note D#2.
+; The pointer table entry is |1ACCD5:2B2A| dw Song0D_Segment2_Track3.
 Song0D_Segment2_Track3:
 |1ACE2F:2C84| db $EF : dw Song0D_Sub_2EE3 : db $01 ; call segment subroutine
 |1ACE33:2C88| db $18 ; duration
@@ -14266,6 +15737,8 @@ Song0D_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 32 data lines. Trailing comments name duration, params, play note. The last data line is |1ACE71:2CC6| db $A7 ; play note D#4.
+; The pointer table entry is |1ACCD7:2B2C| dw Song0D_Segment2_Track4.
 Song0D_Segment2_Track4:
 |1ACE46:2C9B| db $20, $5D ; duration, params
 |1ACE48:2C9D| db $A7 ; play note D#4
@@ -14302,6 +15775,8 @@ Song0D_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 19 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params. The last data line is |1ACE8C:2CE1| db $A2 ; play note A#3.
+; The pointer table entry is |1ACCD9:2B2E| dw Song0D_Segment2_Track5.
 Song0D_Segment2_Track5:
 |1ACE72:2CC7| db $EF : dw Song0D_Sub_2EF8 : db $01 ; call segment subroutine
 |1ACE76:2CCB| db $18 ; duration
@@ -14325,6 +15800,8 @@ Song0D_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 38 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ACCDF:2B34| dw Song0D_Segment3_Track0.
 Song0D_Segment3_Track0:
 |1ACE8D:2CE2| db $E0, $0A ; set instrument - strings B
 |1ACE8F:2CE4| db $ED, $C8 ; set channel volume
@@ -14367,6 +15844,8 @@ Song0D_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration. The last data line is |1ACED2:2D27| db $A3 ; play note B3.
+; The pointer table entry is |1ACCE1:2B36| dw Song0D_Segment3_Track1.
 Song0D_Segment3_Track1:
 |1ACEB7:2D0C| db $E0, $0A ; set instrument - strings B
 |1ACEB9:2D0E| db $ED, $B4 ; set channel volume
@@ -14392,6 +15871,8 @@ Song0D_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1ACEDB:2D30| db $EF : dw Song0D_Sub_2F24 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACCE3:2B38| dw Song0D_Segment3_Track2.
 Song0D_Segment3_Track2:
 |1ACED3:2D28| db $E0, $14 ; set instrument - snare B
 |1ACED5:2D2A| db $ED, $C8 ; set channel volume
@@ -14400,6 +15881,8 @@ Song0D_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration. The last data line is |1ACF05:2D5A| db $8F ; play note D#2.
+; The pointer table entry is |1ACCE5:2B3A| dw Song0D_Segment3_Track3.
 Song0D_Segment3_Track3:
 |1ACEDF:2D34| db $E0, $11 ; set instrument - trumpet
 |1ACEE1:2D36| db $ED, $C8 ; set channel volume
@@ -14440,6 +15923,8 @@ Song0D_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 37 data lines. Trailing comments name set instrument, set panning, set channel volume, duration, params, play note, duration. The last data line is |1ACF2E:2D83| db $9F ; play note G3.
+; The pointer table entry is |1ACCE7:2B3C| dw Song0D_Segment3_Track4.
 Song0D_Segment3_Track4:
 |1ACF06:2D5B| db $E0, $11 ; set instrument - trumpet
 |1ACF08:2D5D| db $E1, $08 ; set panning - leaning right
@@ -14481,6 +15966,8 @@ Song0D_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ACCEF:2B44| dw Song0D_Segment4_Track0.
 Song0D_Segment4_Track0:
 |1ACF2F:2D84| db $20, $6D ; duration, params
 |1ACF31:2D86| db $A9 ; play note F4
@@ -14521,6 +16008,8 @@ Song0D_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, params, play note, duration, rest. The last data line is |1ACF67:2DBC| db $C9 ; rest.
+; The pointer table entry is |1ACCF1:2B46| dw Song0D_Segment4_Track1.
 Song0D_Segment4_Track1:
 |1ACF56:2DAB| db $54, $7D ; duration, params
 |1ACF58:2DAD| db $A4 ; play note C4
@@ -14542,6 +16031,8 @@ Song0D_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 12 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params. The last data line is |1ACF7B:2DD0| db $EF : dw Song0D_Sub_2F40 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACCF3:2B48| dw Song0D_Segment4_Track2.
 Song0D_Segment4_Track2:
 |1ACF68:2DBD| db $EF : dw Song0D_Sub_2F11 : db $01 ; call segment subroutine
 |1ACF6C:2DC1| db $EF : dw Song0D_Sub_2F36 : db $02 ; call segment subroutine
@@ -14558,6 +16049,8 @@ Song0D_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 44 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine. The last data line is |1ACFAB:2E00| db $EF : dw Song0D_Sub_2F57 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACCF5:2B4A| dw Song0D_Segment4_Track3.
 Song0D_Segment4_Track3:
 |1ACF7F:2DD4| db $18, $3D ; duration, params
 |1ACF81:2DD6| db $88 ; play note G#1
@@ -14606,6 +16099,8 @@ Song0D_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 45 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine. The last data line is |1ACFDE:2E33| db $EF : dw Song0D_Sub_2F6B : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACCF7:2B4C| dw Song0D_Segment4_Track4.
 Song0D_Segment4_Track4:
 |1ACFAF:2E04| db $18, $3D ; duration, params
 |1ACFB1:2E06| db $9B ; play note D#3
@@ -14655,6 +16150,8 @@ Song0D_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 8 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, call segment subroutine. The last data line is |1ACFEC:2E41| db $EF : dw Song0D_Sub_2F83 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACCF9:2B4E| dw Song0D_Segment4_Track5.
 Song0D_Segment4_Track5:
 |1ACFE2:2E37| db $E0, $02 ; set instrument - timpani
 |1ACFE4:2E39| db $ED, $B4 ; set channel volume
@@ -14667,6 +16164,8 @@ Song0D_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set instrument, set channel volume, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ACCFF:2B54| dw Song0D_Segment0_Track0.
 Song0D_Segment0_Track0:
 |1ACFF0:2E45| db $FA, $19 ; set base percussion sample
 |1ACFF2:2E47| db $E5, $AA ; set song volume
@@ -14682,11 +16181,15 @@ Song0D_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AD013:2E68| db $EF : dw Song0D_Sub_2F83 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACD01:2B56| dw Song0D_Segment0_Track1.
 Song0D_Segment0_Track1:
 |1AD00F:2E64| db $E0, $02 ; set instrument - timpani
 |1AD011:2E66| db $ED, $B4 ; set channel volume
 |1AD013:2E68| db $EF : dw Song0D_Sub_2F83 : db $01 ; call segment subroutine
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name call segment subroutine, duration, params, play note. The last data line is |1AD027:2E7C| db $EF : dw Song0D_Sub_2F40 : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACD03:2B58| dw Song0D_Segment0_Track2.
 Song0D_Segment0_Track2:
 |1AD017:2E6C| db $EF : dw Song0D_Sub_2ED3 : db $01 ; call segment subroutine
 |1AD01B:2E70| db $18, $3D ; duration, params
@@ -14702,6 +16205,8 @@ Song0D_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 5 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine. The last data line is |1AD035:2E8A| db $EF : dw Song0D_Sub_2F6B : db $01 ; call segment subroutine.
+; The pointer table entry is |1ACD05:2B5A| dw Song0D_Segment0_Track3.
 Song0D_Segment0_Track3:
 |1AD02B:2E80| db $E0, $11 ; set instrument - trumpet
 |1AD02D:2E82| db $ED, $C8 ; set channel volume
@@ -14711,6 +16216,8 @@ Song0D_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 40 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1ACD07:2B5C| dw Song0D_Segment0_Track4.
 Song0D_Segment0_Track4:
 |1AD039:2E8E| db $E0, $11 ; set instrument - trumpet
 |1AD03B:2E90| db $ED, $C8 ; set channel volume
@@ -14755,6 +16262,9 @@ Song0D_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name duration, params, play note, rest, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACD46:2B9B| db $EF : dw Song0D_Sub_2EC4 : db $01.
+; The source line is |1ACE17:2C6C| db $EF : dw Song0D_Sub_2EC4 : db $01.
 Song0D_Sub_2EC4:
 |1AD06F:2EC4| db $18, $7D ; duration, params
 |1AD071:2EC6| db $8C ; play note C2
@@ -14773,6 +16283,9 @@ Song0D_Sub_2EC4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACD56:2BAB| db $EF : dw Song0D_Sub_2ED3 : db $01.
+; The source line is |1AD017:2E6C| db $EF : dw Song0D_Sub_2ED3 : db $01.
 Song0D_Sub_2ED3:
 |1AD07E:2ED3| db $E0, $14 ; set instrument - snare B
 |1AD080:2ED5| db $ED, $C8 ; set channel volume
@@ -14789,6 +16302,10 @@ Song0D_Sub_2ED3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACD82:2BD7| db $EF : dw Song0D_Sub_2EE3 : db $01.
+; The source line is |1ACE2F:2C84| db $EF : dw Song0D_Sub_2EE3 : db $01.
+; The source line is |1AD006:2E5B| db $EF : dw Song0D_Sub_2EE3 : db $01.
 Song0D_Sub_2EE3:
 |1AD08E:2EE3| db $18, $3D ; duration, params
 |1AD090:2EE5| db $8C ; play note C2
@@ -14811,6 +16328,10 @@ Song0D_Sub_2EE3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACDCF:2C24| db $EF : dw Song0D_Sub_2EF8 : db $01.
+; The source line is |1ACE72:2CC7| db $EF : dw Song0D_Sub_2EF8 : db $01.
+; The source line is |1AD031:2E86| db $EF : dw Song0D_Sub_2EF8 : db $01.
 Song0D_Sub_2EF8:
 |1AD0A3:2EF8| db $18, $3D ; duration, params
 |1AD0A5:2EFA| db $9F ; play note G3
@@ -14834,6 +16355,10 @@ Song0D_Sub_2EF8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACE27:2C7C| db $EF : dw Song0D_Sub_2F11 : db $01.
+; The source line is |1ACED7:2D2C| db $EF : dw Song0D_Sub_2F11 : db $01.
+; The source line is |1ACF68:2DBD| db $EF : dw Song0D_Sub_2F11 : db $01.
 Song0D_Sub_2F11:
 |1AD0BC:2F11| db $18, $3D ; duration, params
 |1AD0BE:2F13| db $A9 ; play note F4
@@ -14856,6 +16381,9 @@ Song0D_Sub_2F11:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACE2B:2C80| db $EF : dw Song0D_Sub_2F24 : db $01.
+; The source line is |1ACEDB:2D30| db $EF : dw Song0D_Sub_2F24 : db $01.
 Song0D_Sub_2F24:
 |1AD0CF:2F24| db $18 ; duration
 |1AD0D0:2F25| db $A9 ; play note F4
@@ -14878,6 +16406,8 @@ Song0D_Sub_2F24:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACF6C:2DC1| db $EF : dw Song0D_Sub_2F36 : db $02.
 Song0D_Sub_2F36:
 |1AD0E1:2F36| db $18 ; duration
 |1AD0E2:2F37| db $A9 ; play note F4
@@ -14892,6 +16422,9 @@ Song0D_Sub_2F36:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACF7B:2DD0| db $EF : dw Song0D_Sub_2F40 : db $01.
+; The source line is |1AD027:2E7C| db $EF : dw Song0D_Sub_2F40 : db $01.
 Song0D_Sub_2F40:
 |1AD0EB:2F40| db $18 ; duration
 |1AD0EC:2F41| db $A9 ; play note F4
@@ -14915,6 +16448,9 @@ Song0D_Sub_2F40:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACFAB:2E00| db $EF : dw Song0D_Sub_2F57 : db $01.
+; The source line is |1AD00A:2E5F| db $EF : dw Song0D_Sub_2F57 : db $01.
 Song0D_Sub_2F57:
 |1AD102:2F57| db $18 ; duration
 |1AD103:2F58| db $8C ; play note C2
@@ -14937,6 +16473,9 @@ Song0D_Sub_2F57:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACFDE:2E33| db $EF : dw Song0D_Sub_2F6B : db $01.
+; The source line is |1AD035:2E8A| db $EF : dw Song0D_Sub_2F6B : db $01.
 Song0D_Sub_2F6B:
 |1AD116:2F6B| db $18 ; duration
 |1AD117:2F6C| db $9F ; play note G3
@@ -14960,6 +16499,9 @@ Song0D_Sub_2F6B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 34 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ACFEC:2E41| db $EF : dw Song0D_Sub_2F83 : db $01.
+; The source line is |1AD013:2E68| db $EF : dw Song0D_Sub_2F83 : db $01.
 Song0D_Sub_2F83:
 |1AD12E:2F83| db $18, $7D ; duration, params
 |1AD130:2F85| db $8C ; play note C2
@@ -14998,9 +16540,13 @@ Song0D_Sub_2F83:
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song0E_Segment0.
+; The pointer table entry is |1A9F13:D01A| dw Song0E_MinigameTheme.
 Song0E_MinigameTheme:
 |1AD151:2FA6| dw Song0E_Segment0
 
+; Data. 9 words. Named words: Song0E_Segment1, Song0E_Segment1, Song0E_Segment2, Song0E_Segment2, Song0E_Segment3, Song0E_Segment3, Song0E_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1AD15F:2FB4| dw $00FF, Song0E_Loop.
 Song0E_Loop:
 |1AD153:2FA8| dw Song0E_Segment1
 |1AD155:2FAA| dw Song0E_Segment1
@@ -15011,6 +16557,8 @@ Song0E_Loop:
 |1AD15F:2FB4| dw $00FF, Song0E_Loop ; Loop point
 |1AD163:2FB8| dw $0000
 
+; Data. 8 words. Named words: Song0E_Segment1_Track0, Song0E_Segment1_Track1, Song0E_Segment1_Track2, Song0E_Segment1_Track3. $0000 words: 4.
+; The pointer table entries are |1AD153:2FA8| dw Song0E_Segment1 and |1AD155:2FAA| dw Song0E_Segment1.
 Song0E_Segment1:
 |1AD165:2FBA| dw Song0E_Segment1_Track0
 |1AD167:2FBC| dw Song0E_Segment1_Track1
@@ -15021,6 +16569,8 @@ Song0E_Segment1:
 |1AD171:2FC6| dw $0000
 |1AD173:2FC8| dw $0000
 
+; Data. 8 words. Named words: Song0E_Segment3_Track0, Song0E_Segment3_Track1, Song0E_Segment3_Track2, Song0E_Segment3_Track3, Song0E_Segment3_Track4. $0000 words: 3.
+; The pointer table entries are |1AD15B:2FB0| dw Song0E_Segment3 and |1AD15D:2FB2| dw Song0E_Segment3.
 Song0E_Segment3:
 |1AD175:2FCA| dw Song0E_Segment3_Track0
 |1AD177:2FCC| dw Song0E_Segment3_Track1
@@ -15031,6 +16581,8 @@ Song0E_Segment3:
 |1AD181:2FD6| dw $0000
 |1AD183:2FD8| dw $0000
 
+; Data. 8 words. Named words: Song0E_Segment2_Track0, Song0E_Segment2_Track1, Song0E_Segment2_Track2, Song0E_Segment2_Track3. $0000 words: 4.
+; The pointer table entries are |1AD157:2FAC| dw Song0E_Segment2 and |1AD159:2FAE| dw Song0E_Segment2.
 Song0E_Segment2:
 |1AD185:2FDA| dw Song0E_Segment2_Track0
 |1AD187:2FDC| dw Song0E_Segment2_Track1
@@ -15041,6 +16593,8 @@ Song0E_Segment2:
 |1AD191:2FE6| dw $0000
 |1AD193:2FE8| dw $0000
 
+; Data. 8 words. Named words: Song0E_Segment0_Track0, Song0E_Segment0_Track1, Song0E_Segment0_Track2, Song0E_Segment0_Track3, Song0E_Segment0_Track4. $0000 words: 3.
+; The pointer table entry is |1AD151:2FA6| dw Song0E_Segment0.
 Song0E_Segment0:
 |1AD195:2FEA| dw Song0E_Segment0_Track0
 |1AD197:2FEC| dw Song0E_Segment0_Track1
@@ -15053,6 +16607,8 @@ Song0E_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD165:2FBA| dw Song0E_Segment1_Track0.
 Song0E_Segment1_Track0:
 |1AD1A5:2FFA| db $E0, $16 ; set instrument - flute
 |1AD1A7:2FFC| db $ED, $FA ; set channel volume
@@ -15061,6 +16617,8 @@ Song0E_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note. The last data line is |1AD1C3:3018| db $9E ; play note F#3.
+; The pointer table entry is |1AD167:2FBC| dw Song0E_Segment1_Track1.
 Song0E_Segment1_Track1:
 |1AD1AE:3003| db $E0, $18 ; set instrument - piano
 |1AD1B0:3005| db $ED, $C8 ; set channel volume
@@ -15084,6 +16642,8 @@ Song0E_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AD1C8:301D| db $EF : dw Song0E_Sub_313C : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD169:2FBE| dw Song0E_Segment1_Track2.
 Song0E_Segment1_Track2:
 |1AD1C4:3019| db $E0, $0A ; set instrument - strings B
 |1AD1C6:301B| db $ED, $C8 ; set channel volume
@@ -15091,6 +16651,8 @@ Song0E_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set instrument, set channel volume, duration, rest, duration, params, play note. The last data line is |1AD1E2:3037| db $9B ; play note D#3.
+; The pointer table entry is |1AD16B:2FC0| dw Song0E_Segment1_Track3.
 Song0E_Segment1_Track3:
 |1AD1CC:3021| db $E0, $18 ; set instrument - piano
 |1AD1CE:3023| db $ED, $C8 ; set channel volume
@@ -15115,6 +16677,8 @@ Song0E_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD175:2FCA| dw Song0E_Segment3_Track0.
 Song0E_Segment3_Track0:
 |1AD1E3:3038| db $E0, $18 ; set instrument - piano
 |1AD1E5:303A| db $ED, $FA ; set channel volume
@@ -15123,6 +16687,8 @@ Song0E_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 26 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note. The last data line is |1AD208:305D| db $8E ; play note D2.
+; The pointer table entry is |1AD177:2FCC| dw Song0E_Segment3_Track1.
 Song0E_Segment3_Track1:
 |1AD1EC:3041| db $E0, $18 ; set instrument - piano
 |1AD1EE:3043| db $ED, $C8 ; set channel volume
@@ -15153,6 +16719,8 @@ Song0E_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AD20D:3062| db $EF : dw Song0E_Sub_3150 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD179:2FCE| dw Song0E_Segment3_Track2.
 Song0E_Segment3_Track2:
 |1AD209:305E| db $E0, $12 ; set instrument - horn
 |1AD20B:3060| db $ED, $C8 ; set channel volume
@@ -15160,6 +16728,8 @@ Song0E_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 26 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note. The last data line is |1AD22D:3082| db $9A ; play note D3.
+; The pointer table entry is |1AD17B:2FD0| dw Song0E_Segment3_Track3.
 Song0E_Segment3_Track3:
 |1AD211:3066| db $E0, $18 ; set instrument - piano
 |1AD213:3068| db $ED, $C8 ; set channel volume
@@ -15190,6 +16760,8 @@ Song0E_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 26 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note. The last data line is |1AD24A:309F| db $95 ; play note A2.
+; The pointer table entry is |1AD17D:2FD2| dw Song0E_Segment3_Track4.
 Song0E_Segment3_Track4:
 |1AD22E:3083| db $E0, $18 ; set instrument - piano
 |1AD230:3085| db $ED, $C8 ; set channel volume
@@ -15220,6 +16792,8 @@ Song0E_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD185:2FDA| dw Song0E_Segment2_Track0.
 Song0E_Segment2_Track0:
 |1AD24B:30A0| db $E0, $16 ; set instrument - flute
 |1AD24D:30A2| db $ED, $FA ; set channel volume
@@ -15228,6 +16802,8 @@ Song0E_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note. The last data line is |1AD269:30BE| db $9A ; play note D3.
+; The pointer table entry is |1AD187:2FDC| dw Song0E_Segment2_Track1.
 Song0E_Segment2_Track1:
 |1AD254:30A9| db $E0, $18 ; set instrument - piano
 |1AD256:30AB| db $ED, $C8 ; set channel volume
@@ -15251,6 +16827,8 @@ Song0E_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name set instrument, set channel volume, call segment subroutine. The last data line is |1AD26E:30C3| db $EF : dw Song0E_Sub_3174 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD189:2FDE| dw Song0E_Segment2_Track2.
 Song0E_Segment2_Track2:
 |1AD26A:30BF| db $E0, $0A ; set instrument - strings B
 |1AD26C:30C1| db $ED, $C8 ; set channel volume
@@ -15258,6 +16836,8 @@ Song0E_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set instrument, set channel volume, duration, rest, duration, params, play note. The last data line is |1AD288:30DD| db $97 ; play note B2.
+; The pointer table entry is |1AD18B:2FE0| dw Song0E_Segment2_Track3.
 Song0E_Segment2_Track3:
 |1AD272:30C7| db $E0, $18 ; set instrument - piano
 |1AD274:30C9| db $ED, $C8 ; set channel volume
@@ -15282,6 +16862,8 @@ Song0E_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set base percussion sample, set song volume, set song tempo, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, initiate gradual echo volume change, set instrument, set channel volume, duration, params, play note, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD195:2FEA| dw Song0E_Segment0_Track0.
 Song0E_Segment0_Track0:
 |1AD289:30DE| db $FA, $19 ; set base percussion sample
 |1AD28B:30E0| db $E5, $B4 ; set song volume
@@ -15306,6 +16888,8 @@ Song0E_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note. The last data line is |1AD2B9:310E| db $C8 ; sustain current note.
+; The pointer table entry is |1AD197:2FEC| dw Song0E_Segment0_Track1.
 Song0E_Segment0_Track1:
 |1AD2AC:3101| db $E0, $18 ; set instrument - piano
 |1AD2AE:3103| db $ED, $C8 ; set channel volume
@@ -15321,6 +16905,8 @@ Song0E_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note. The last data line is |1AD2C9:311E| db $C8 ; sustain current note.
+; The pointer table entry is |1AD199:2FEE| dw Song0E_Segment0_Track2.
 Song0E_Segment0_Track2:
 |1AD2BA:310F| db $E0, $12 ; set instrument - horn
 |1AD2BC:3111| db $ED, $C8 ; set channel volume
@@ -15338,6 +16924,8 @@ Song0E_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note. The last data line is |1AD2D7:312C| db $C8 ; sustain current note.
+; The pointer table entry is |1AD19B:2FF0| dw Song0E_Segment0_Track3.
 Song0E_Segment0_Track3:
 |1AD2CA:311F| db $E0, $18 ; set instrument - piano
 |1AD2CC:3121| db $ED, $C8 ; set channel volume
@@ -15353,6 +16941,8 @@ Song0E_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name set instrument, set channel volume, duration, params, play note, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD19D:2FF2| dw Song0E_Segment0_Track4.
 Song0E_Segment0_Track4:
 |1AD2D8:312D| db $E0, $18 ; set instrument - piano
 |1AD2DA:312F| db $ED, $C8 ; set channel volume
@@ -15369,6 +16959,9 @@ Song0E_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD1A9:2FFE| db $EF : dw Song0E_Sub_313C : db $01.
+; The source line is |1AD1C8:301D| db $EF : dw Song0E_Sub_313C : db $01.
 Song0E_Sub_313C:
 |1AD2E7:313C| db $0C, $5D ; duration, params
 |1AD2E9:313E| db $A9 ; play note F4
@@ -15392,6 +16985,9 @@ Song0E_Sub_313C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 35 data lines. Trailing comments name duration, params, play note, rest, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD1E7:303C| db $EF : dw Song0E_Sub_3150 : db $01.
+; The source line is |1AD20D:3062| db $EF : dw Song0E_Sub_3150 : db $01.
 Song0E_Sub_3150:
 |1AD2FB:3150| db $0C, $5D ; duration, params
 |1AD2FD:3152| db $B0 ; play note C5
@@ -15431,6 +17027,9 @@ Song0E_Sub_3150:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name duration, params, play note, duration, rest, End, end of transfer. Directives in the body: site *.
+; The source line is |1AD24F:30A4| db $EF : dw Song0E_Sub_3174 : db $01.
+; The source line is |1AD26E:30C3| db $EF : dw Song0E_Sub_3174 : db $01.
 Song0E_Sub_3174:
 |1AD31F:3174| db $0C, $5D ; duration, params
 |1AD321:3176| db $A8 ; play note E4
@@ -15462,9 +17061,12 @@ site *
 ; FREE ROM: 0x49
 ; including garbage
 ;===================================================================================================
+; No label references these bytes. They follow the SPC end-of-transfer marker.
+; Bytes: $77, $00, $00, $00, $00, $01, $FF, $00, $00
 GARBAGE_1AD337:
 |1AD337| db $77, $00, $00, $00, $00, $01, $FF, $00, $00
 
+; No label references these $FF bytes.
 NULL_1AD340:
 |1AD340| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |1AD348| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -15477,6 +17079,10 @@ NULL_1AD340:
 
 ;===================================================================================================
 
+; Data. Transfer header words $1060 and SONG_POINTERS, with trailing comment Transfer size, transfer address. Directives in the body: site SONG_POINTERS. Then 35 words. Named words: Song20_TriforceRoom, Song21_EndingTheme, Song22_Credits. $0000 words: 32.
+; The source line is |008931| LDA.b #SongBank_Credits_Main.
+; The source line is |008935| LDA.b #>SongBank_Credits_Main.
+; The source line is |008939| LDA.b #^SongBank_Credits_Main.
 SongBank_Credits_Main:
 |1AD380| dw $1060, SONG_POINTERS ; Transfer size, transfer address
 
@@ -15519,9 +17125,13 @@ site SONG_POINTERS
 
 ;===================================================================================================
 
+; Data. 1 word. Named words: Song20_Segment0.
+; The pointer table entry is |1AD3C2:D03E| dw Song20_TriforceRoom.
 Song20_TriforceRoom:
 |1AD3CA:D046| dw Song20_Segment0
 
+; Data. 7 words. Named words: Song20_Segment1, Song20_Segment1, Song20_Segment2, Song20_Segment3, Song20_Loop. $00FF words: 1. $0000 words: 1. Trailing comments on those words: Loop point.
+; The pointer table entry is |1AD3D4:D050| dw $00FF, Song20_Loop.
 Song20_Loop:
 |1AD3CC:D048| dw Song20_Segment1
 |1AD3CE:D04A| dw Song20_Segment1
@@ -15530,6 +17140,8 @@ Song20_Loop:
 |1AD3D4:D050| dw $00FF, Song20_Loop ; Loop point
 |1AD3D8:D054| dw $0000
 
+; Data. 8 words. Named words: Song20_Segment1_Track0, Song20_Segment1_Track1, Song20_Segment1_Track2, Song20_Segment1_Track3, Song20_Segment1_Track4, Song20_Segment1_Track5. $0000 words: 2.
+; The pointer table entries are |1AD3CC:D048| dw Song20_Segment1 and |1AD3CE:D04A| dw Song20_Segment1.
 Song20_Segment1:
 |1AD3DA:D056| dw Song20_Segment1_Track0
 |1AD3DC:D058| dw Song20_Segment1_Track1
@@ -15540,6 +17152,8 @@ Song20_Segment1:
 |1AD3E6:D062| dw $0000
 |1AD3E8:D064| dw $0000
 
+; Data. 8 words. Named words: Song20_Segment0_Track0, Song20_Segment0_Track1, Song20_Segment0_Track2, Song20_Segment0_Track3, Song20_Segment0_Track4. $0000 words: 3.
+; The pointer table entry is |1AD3CA:D046| dw Song20_Segment0.
 Song20_Segment0:
 |1AD3EA:D066| dw Song20_Segment0_Track0
 |1AD3EC:D068| dw Song20_Segment0_Track1
@@ -15550,6 +17164,8 @@ Song20_Segment0:
 |1AD3F6:D072| dw $0000
 |1AD3F8:D074| dw $0000
 
+; Data. 8 words. Named words: Song20_Segment2_Track0, Song20_Segment2_Track1, Song20_Segment2_Track2, Song20_Segment2_Track3, Song20_Segment2_Track4, Song20_Segment2_Track5. $0000 words: 2.
+; The pointer table entry is |1AD3D0:D04C| dw Song20_Segment2.
 Song20_Segment2:
 |1AD3FA:D076| dw Song20_Segment2_Track0
 |1AD3FC:D078| dw Song20_Segment2_Track1
@@ -15560,6 +17176,8 @@ Song20_Segment2:
 |1AD406:D082| dw $0000
 |1AD408:D084| dw $0000
 
+; Data. 8 words. Named words: Song20_Segment3_Track0, Song20_Segment3_Track1, Song20_Segment3_Track2, Song20_Segment3_Track3, Song20_Segment3_Track4, Song20_Segment3_Track5. $0000 words: 2.
+; The pointer table entry is |1AD3D2:D04E| dw Song20_Segment3.
 Song20_Segment3:
 |1AD40A:D086| dw Song20_Segment3_Track0
 |1AD40C:D088| dw Song20_Segment3_Track1
@@ -15572,6 +17190,8 @@ Song20_Segment3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name set song volume, initiate gradual song volume change, set panning, set song tempo, set channel volume, duration, params, play note, duration, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD3DA:D056| dw Song20_Segment1_Track0.
 Song20_Segment1_Track0:
 |1AD41A:D096| db $E5, $78 ; set song volume
 |1AD41C:D098| db $E6, $8C, $C8 ; initiate gradual song volume change
@@ -15592,6 +17212,8 @@ Song20_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name set panning, duration, params, play note, duration. The last data line is |1AD43D:D0B9| db $91 ; play note F2.
+; The pointer table entry is |1AD3DC:D058| dw Song20_Segment1_Track1.
 Song20_Segment1_Track1:
 |1AD434:D0B0| db $E1, $06 ; set panning - leaning right
 |1AD436:D0B2| db $60, $7D ; duration, params
@@ -15604,6 +17226,8 @@ Song20_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name set channel volume, set panning, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AD451:D0CD| db $A8 ; play note E4.
+; The pointer table entry is |1AD3DE:D05A| dw Song20_Segment1_Track2.
 Song20_Segment1_Track2:
 |1AD43E:D0BA| db $ED, $78 ; set channel volume
 |1AD440:D0BC| db $E1, $08 ; set panning - leaning right
@@ -15622,6 +17246,8 @@ Song20_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note. The last data line is |1AD462:D0DE| db $98 ; play note C3.
+; The pointer table entry is |1AD3E0:D05C| dw Song20_Segment1_Track3.
 Song20_Segment1_Track3:
 |1AD452:D0CE| db $0C ; duration
 |1AD453:D0CF| db $C9 ; rest
@@ -15642,6 +17268,8 @@ Song20_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note. The last data line is |1AD473:D0EF| db $9D ; play note F3.
+; The pointer table entry is |1AD3E2:D05E| dw Song20_Segment1_Track4.
 Song20_Segment1_Track4:
 |1AD463:D0DF| db $18 ; duration
 |1AD464:D0E0| db $C9 ; rest
@@ -15662,6 +17290,8 @@ Song20_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, duration, call segment subroutine. The last data line is |1AD487:D103| db $A8 ; play note E4.
+; The pointer table entry is |1AD3E4:D060| dw Song20_Segment1_Track5.
 Song20_Segment1_Track5:
 |1AD474:D0F0| db $E0, $18 ; set instrument - piano
 |1AD476:D0F2| db $ED, $DC ; set channel volume
@@ -15679,6 +17309,8 @@ Song20_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 29 data lines. Trailing comments name set base percussion sample, set song volume, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, set song tempo, initiate gradual tempo change, set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, sustain current note, initiate gradual song volume change, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD3EA:D066| dw Song20_Segment0_Track0.
 Song20_Segment0_Track0:
 |1AD488:D104| db $FA, $19 ; set base percussion sample
 |1AD48A:D106| db $E5, $B4 ; set song volume
@@ -15712,6 +17344,8 @@ Song20_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, params, play note, duration, sustain current note. The last data line is |1AD4D1:D14D| db $C8 ; sustain current note.
+; The pointer table entry is |1AD3EC:D068| dw Song20_Segment0_Track1.
 Song20_Segment0_Track1:
 |1AD4B9:D135| db $E0, $0A ; set instrument - strings B
 |1AD4BB:D137| db $ED, $B4 ; set channel volume
@@ -15734,6 +17368,8 @@ Song20_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, sustain current note. The last data line is |1AD4EC:D168| db $C9 ; rest.
+; The pointer table entry is |1AD3EE:D06A| dw Song20_Segment0_Track2.
 Song20_Segment0_Track2:
 |1AD4D2:D14E| db $E0, $0A ; set instrument - strings B
 |1AD4D4:D150| db $ED, $B4 ; set channel volume
@@ -15758,6 +17394,8 @@ Song20_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, sustain current note. The last data line is |1AD505:D181| db $C9 ; rest.
+; The pointer table entry is |1AD3F0:D06C| dw Song20_Segment0_Track3.
 Song20_Segment0_Track3:
 |1AD4ED:D169| db $E0, $0A ; set instrument - strings B
 |1AD4EF:D16B| db $ED, $B4 ; set channel volume
@@ -15780,6 +17418,8 @@ Song20_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 22 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, sustain current note. The last data line is |1AD522:D19E| db $C9 ; rest.
+; The pointer table entry is |1AD3F2:D06E| dw Song20_Segment0_Track4.
 Song20_Segment0_Track4:
 |1AD506:D182| db $E0, $0A ; set instrument - strings B
 |1AD508:D184| db $ED, $B4 ; set channel volume
@@ -15806,6 +17446,8 @@ Song20_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD3FA:D076| dw Song20_Segment2_Track0.
 Song20_Segment2_Track0:
 |1AD523:D19F| db $18, $7D ; duration, params
 |1AD525:D1A1| db $B0 ; play note C5
@@ -15825,6 +17467,8 @@ Song20_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name set panning, duration, params, play note, duration. The last data line is |1AD541:D1BD| db $98 ; play note C3.
+; The pointer table entry is |1AD3FC:D078| dw Song20_Segment2_Track1.
 Song20_Segment2_Track1:
 |1AD536:D1B2| db $E1, $06 ; set panning - leaning right
 |1AD538:D1B4| db $60, $7D ; duration, params
@@ -15839,6 +17483,8 @@ Song20_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name set channel volume, set panning, duration, rest, duration, params, play note, call segment subroutine, sustain current note. The last data line is |1AD559:D1D5| db $A8 ; play note E4.
+; The pointer table entry is |1AD3FE:D07A| dw Song20_Segment2_Track2.
 Song20_Segment2_Track2:
 |1AD542:D1BE| db $ED, $8C ; set channel volume
 |1AD544:D1C0| db $E1, $08 ; set panning - leaning right
@@ -15861,6 +17507,8 @@ Song20_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 24 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note. The last data line is |1AD572:D1EE| db $9F ; play note G3.
+; The pointer table entry is |1AD400:D07C| dw Song20_Segment2_Track3.
 Song20_Segment2_Track3:
 |1AD55A:D1D6| db $0C ; duration
 |1AD55B:D1D7| db $C9 ; rest
@@ -15889,6 +17537,8 @@ Song20_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 24 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note. The last data line is |1AD58B:D207| db $A4 ; play note C4.
+; The pointer table entry is |1AD402:D07E| dw Song20_Segment2_Track4.
 Song20_Segment2_Track4:
 |1AD573:D1EF| db $18 ; duration
 |1AD574:D1F0| db $C9 ; rest
@@ -15917,6 +17567,8 @@ Song20_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine, sustain current note. The last data line is |1AD59D:D219| db $A8 ; play note E4.
+; The pointer table entry is |1AD404:D080| dw Song20_Segment2_Track5.
 Song20_Segment2_Track5:
 |1AD58C:D208| db $18, $7D ; duration, params
 |1AD58E:D20A| db $B0 ; play note C5
@@ -15935,6 +17587,8 @@ Song20_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 40 data lines. Trailing comments name duration, params, play note, duration, initiate gradual tempo change, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD40A:D086| dw Song20_Segment3_Track0.
 Song20_Segment3_Track0:
 |1AD59E:D21A| db $30, $7D ; duration, params
 |1AD5A0:D21C| db $A6 ; play note D4
@@ -15979,6 +17633,8 @@ Song20_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, params, play note. The last data line is |1AD5D4:D250| db $93 ; play note G2.
+; The pointer table entry is |1AD40C:D088| dw Song20_Segment3_Track1.
 Song20_Segment3_Track1:
 |1AD5CB:D247| db $48, $7D ; duration, params
 |1AD5CD:D249| db $96 ; play note A#2
@@ -15992,6 +17648,8 @@ Song20_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 40 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AD5FD:D279| db $B2 ; play note D5.
+; The pointer table entry is |1AD40E:D08A| dw Song20_Segment3_Track2.
 Song20_Segment3_Track2:
 |1AD5D5:D251| db $08 ; duration
 |1AD5D6:D252| db $C9 ; rest
@@ -16036,6 +17694,8 @@ Song20_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 32 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AD61E:D29A| db $9A ; play note D3.
+; The pointer table entry is |1AD410:D08C| dw Song20_Segment3_Track3.
 Song20_Segment3_Track3:
 |1AD5FE:D27A| db $0C ; duration
 |1AD5FF:D27B| db $C9 ; rest
@@ -16072,6 +17732,8 @@ Song20_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 32 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AD63F:D2BB| db $9F ; play note G3.
+; The pointer table entry is |1AD412:D08E| dw Song20_Segment3_Track4.
 Song20_Segment3_Track4:
 |1AD61F:D29B| db $18 ; duration
 |1AD620:D29C| db $C9 ; rest
@@ -16108,6 +17770,8 @@ Song20_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 38 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD414:D090| dw Song20_Segment3_Track5.
 Song20_Segment3_Track5:
 |1AD640:D2BC| db $30, $7D ; duration, params
 |1AD642:D2BE| db $A6 ; play note D4
@@ -16150,6 +17814,10 @@ Song20_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD42D:D0A9| db $EF : dw Song20_Sub_D2E3 : db $01.
+; The source line is |1AD44C:D0C8| db $EF : dw Song20_Sub_D2E3 : db $01.
+; The source line is |1AD482:D0FE| db $EF : dw Song20_Sub_D2E3 : db $01.
 Song20_Sub_D2E3:
 |1AD667:D2E3| db $18 ; duration
 |1AD668:D2E4| db $A8 ; play note E4
@@ -16165,6 +17833,10 @@ Song20_Sub_D2E3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD52B:D1A7| db $EF : dw Song20_Sub_D2EE : db $01.
+; The source line is |1AD550:D1CC| db $EF : dw Song20_Sub_D2EE : db $01.
+; The source line is |1AD594:D210| db $EF : dw Song20_Sub_D2EE : db $01.
 Song20_Sub_D2EE:
 |1AD672:D2EE| db $18 ; duration
 |1AD673:D2EF| db $A4 ; play note C4
@@ -16184,6 +17856,8 @@ Song20_Sub_D2EE:
 
 ;===================================================================================================
 
+; Data. 10 words. Named words: Song22_Segment0, Song22_Segment1, Song22_Segment2, Song22_Segment3, Song22_Segment4, Song22_Segment5, Song22_Segment6, Song22_Segment7, Song22_Segment8. $0000 words: 1. Trailing comments on those words: Song end.
+; The pointer table entry is |1AD3C6:D042| dw Song22_Credits.
 Song22_Credits:
 |1AD681:D2FD| dw Song22_Segment0
 |1AD683:D2FF| dw Song22_Segment1
@@ -16196,6 +17870,8 @@ Song22_Credits:
 |1AD691:D30D| dw Song22_Segment8
 |1AD693:D30F| dw $0000 ; Song end
 
+; Data. 8 words. Named words: Song22_Segment5_Track0, Song22_Segment5_Track1, Song22_Segment5_Track2, Song22_Segment5_Track3, Song22_Segment5_Track4, Song22_Segment5_Track5, Song22_Segment5_Track6, Song22_Segment5_Track7.
+; The pointer table entry is |1AD68B:D307| dw Song22_Segment5.
 Song22_Segment5:
 |1AD695:D311| dw Song22_Segment5_Track0
 |1AD697:D313| dw Song22_Segment5_Track1
@@ -16206,6 +17882,8 @@ Song22_Segment5:
 |1AD6A1:D31D| dw Song22_Segment5_Track6
 |1AD6A3:D31F| dw Song22_Segment5_Track7
 
+; Data. 8 words. Named words: Song22_Segment6_Track0, Song22_Segment6_Track1, Song22_Segment6_Track2, Song22_Segment6_Track3, Song22_Segment6_Track5, Song22_Segment6_Track6, Song22_Segment6_Track7. $0000 words: 1.
+; The pointer table entry is |1AD68D:D309| dw Song22_Segment6.
 Song22_Segment6:
 |1AD6A5:D321| dw Song22_Segment6_Track0
 |1AD6A7:D323| dw Song22_Segment6_Track1
@@ -16216,6 +17894,8 @@ Song22_Segment6:
 |1AD6B1:D32D| dw Song22_Segment6_Track6
 |1AD6B3:D32F| dw Song22_Segment6_Track7
 
+; Data. 8 words. Named words: Song22_Segment0_Track0, Song22_Segment0_Track1, Song22_Segment0_Track2, Song22_Segment0_Track3, Song22_Segment0_Track4. $0000 words: 3.
+; The pointer table entry is |1AD681:D2FD| dw Song22_Segment0.
 Song22_Segment0:
 |1AD6B5:D331| dw Song22_Segment0_Track0
 |1AD6B7:D333| dw Song22_Segment0_Track1
@@ -16226,6 +17906,8 @@ Song22_Segment0:
 |1AD6C1:D33D| dw $0000
 |1AD6C3:D33F| dw $0000
 
+; Data. 8 words. Named words: Song22_Segment1_Track0, Song22_Segment1_Track1, Song22_Segment1_Track2, Song22_Segment1_Track3, Song22_Segment1_Track4, Song22_Segment1_Track5. $0000 words: 2.
+; The pointer table entry is |1AD683:D2FF| dw Song22_Segment1.
 Song22_Segment1:
 |1AD6C5:D341| dw Song22_Segment1_Track0
 |1AD6C7:D343| dw Song22_Segment1_Track1
@@ -16236,6 +17918,8 @@ Song22_Segment1:
 |1AD6D1:D34D| dw $0000
 |1AD6D3:D34F| dw $0000
 
+; Data. 8 words. Named words: Song22_Segment2_Track0, Song22_Segment2_Track1, Song22_Segment2_Track2, Song22_Segment2_Track3, Song22_Segment2_Track4, Song22_Segment2_Track5, Song22_Segment2_Track7. $0000 words: 1.
+; The pointer table entry is |1AD685:D301| dw Song22_Segment2.
 Song22_Segment2:
 |1AD6D5:D351| dw Song22_Segment2_Track0
 |1AD6D7:D353| dw Song22_Segment2_Track1
@@ -16246,6 +17930,8 @@ Song22_Segment2:
 |1AD6E1:D35D| dw $0000
 |1AD6E3:D35F| dw Song22_Segment2_Track7
 
+; Data. 8 words. Named words: Song22_Segment3_Track0, Song22_Segment3_Track1, Song22_Segment3_Track2, Song22_Segment3_Track3, Song22_Segment3_Track4, Song22_Segment3_Track5, Song22_Segment3_Track6, Song22_Segment3_Track7.
+; The pointer table entry is |1AD687:D303| dw Song22_Segment3.
 Song22_Segment3:
 |1AD6E5:D361| dw Song22_Segment3_Track0
 |1AD6E7:D363| dw Song22_Segment3_Track1
@@ -16256,6 +17942,8 @@ Song22_Segment3:
 |1AD6F1:D36D| dw Song22_Segment3_Track6
 |1AD6F3:D36F| dw Song22_Segment3_Track7
 
+; Data. 8 words. Named words: Song22_Segment4_Track0, Song22_Segment4_Track1, Song22_Segment4_Track2, Song22_Segment4_Track3, Song22_Segment4_Track4, Song22_Segment4_Track5, Song22_Segment4_Track7. $0000 words: 1.
+; The pointer table entry is |1AD689:D305| dw Song22_Segment4.
 Song22_Segment4:
 |1AD6F5:D371| dw Song22_Segment4_Track0
 |1AD6F7:D373| dw Song22_Segment4_Track1
@@ -16266,6 +17954,8 @@ Song22_Segment4:
 |1AD701:D37D| dw $0000
 |1AD703:D37F| dw Song22_Segment4_Track7
 
+; Data. 8 words. Named words: Song22_Segment7_Track0, Song22_Segment7_Track1, Song22_Segment7_Track2, Song22_Segment7_Track3, Song22_Segment7_Track4, Song22_Segment7_Track5, Song22_Segment7_Track6, Song22_Segment7_Track7.
+; The pointer table entry is |1AD68F:D30B| dw Song22_Segment7.
 Song22_Segment7:
 |1AD705:D381| dw Song22_Segment7_Track0
 |1AD707:D383| dw Song22_Segment7_Track1
@@ -16276,6 +17966,8 @@ Song22_Segment7:
 |1AD711:D38D| dw Song22_Segment7_Track6
 |1AD713:D38F| dw Song22_Segment7_Track7
 
+; Data. 8 words. Named words: Song22_Segment8_Track0, Song22_Segment8_Track1, Song22_Segment8_Track2, Song22_Segment8_Track3, Song22_Segment8_Track4, Song22_Segment8_Track5, Song22_Segment8_Track6, Song22_Segment8_Track7.
+; The pointer table entry is |1AD691:D30D| dw Song22_Segment8.
 Song22_Segment8:
 |1AD715:D391| dw Song22_Segment8_Track0
 |1AD717:D393| dw Song22_Segment8_Track1
@@ -16288,6 +17980,8 @@ Song22_Segment8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 29 data lines. Trailing comments name duration, params, play note, duration, sustain current note, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD695:D311| dw Song22_Segment5_Track0.
 Song22_Segment5_Track0:
 |1AD725:D3A1| db $18, $7D ; duration, params
 |1AD727:D3A3| db $A4 ; play note C4
@@ -16321,6 +18015,8 @@ Song22_Segment5_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name duration, params, play note. The last data line is |1AD769:D3E5| db $97 ; play note B2.
+; The pointer table entry is |1AD697:D313| dw Song22_Segment5_Track1.
 Song22_Segment5_Track1:
 |1AD756:D3D2| db $60, $5D ; duration, params
 |1AD758:D3D4| db $8C ; play note C2
@@ -16341,6 +18037,8 @@ Song22_Segment5_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 25 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AD783:D3FF| db $EF : dw Song22_Sub_DD3F : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD699:D315| dw Song22_Segment5_Track2.
 Song22_Segment5_Track2:
 |1AD76A:D3E6| db $0C ; duration
 |1AD76B:D3E7| db $C9 ; rest
@@ -16370,6 +18068,8 @@ Song22_Segment5_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 32 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AD7A7:D423| db $9A ; play note D3.
+; The pointer table entry is |1AD69B:D317| dw Song22_Segment5_Track3.
 Song22_Segment5_Track3:
 |1AD787:D403| db $18 ; duration
 |1AD788:D404| db $C9 ; rest
@@ -16406,6 +18106,8 @@ Song22_Segment5_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 32 data lines. Trailing comments name duration, rest, duration, params, play note. The last data line is |1AD7C8:D444| db $9F ; play note G3.
+; The pointer table entry is |1AD69D:D319| dw Song22_Segment5_Track4.
 Song22_Segment5_Track4:
 |1AD7A8:D424| db $18 ; duration
 |1AD7A9:D425| db $C9 ; rest
@@ -16442,6 +18144,8 @@ Song22_Segment5_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 40 data lines. Trailing comments name set panning, set instrument, enable vibrato, duration, rest, set channel volume, duration, params, play note, call segment subroutine. The last data line is |1AD7FF:D47B| db $A3 ; play note B3.
+; The pointer table entry is |1AD69F:D31B| dw Song22_Segment5_Track5.
 Song22_Segment5_Track5:
 |1AD7C9:D445| db $E1, $0A ; set panning - balanced
 |1AD7CB:D447| db $E0, $09 ; set instrument - strings A
@@ -16486,6 +18190,8 @@ Song22_Segment5_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name set channel volume, set instrument, set panning, duration, rest, call segment subroutine. The last data line is |1AD812:D48E| db $EF : dw Song22_Sub_DD6D : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6A1:D31D| dw Song22_Segment5_Track6.
 Song22_Segment5_Track6:
 |1AD800:D47C| db $ED, $C8 ; set channel volume
 |1AD802:D47E| db $E0, $11 ; set instrument - trumpet
@@ -16506,6 +18212,8 @@ Song22_Segment5_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 24 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, rest, duration, params, play note, sustain current note, call segment subroutine. The last data line is |1AD840:D4BC| db $EF : dw Song22_Sub_DDED : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6A3:D31F| dw Song22_Segment5_Track7.
 Song22_Segment5_Track7:
 |1AD816:D492| db $ED, $78 ; set channel volume
 |1AD818:D494| db $E1, $0C ; set panning - leaning left
@@ -16534,6 +18242,8 @@ Song22_Segment5_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 29 data lines. Trailing comments name duration, params, play note, sustain current note, duration, rest, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD6A5:D321| dw Song22_Segment6_Track0.
 Song22_Segment6_Track0:
 |1AD844:D4C0| db $0C, $4D ; duration, params
 |1AD846:D4C2| db $A4 ; play note C4
@@ -16567,6 +18277,8 @@ Song22_Segment6_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 45 data lines. Trailing comments name duration, params, play note, duration. The last data line is |1AD8A2:D51E| db $93 ; play note G2.
+; The pointer table entry is |1AD6A7:D323| dw Song22_Segment6_Track1.
 Song22_Segment6_Track1:
 |1AD872:D4EE| db $60, $5D ; duration, params
 |1AD874:D4F0| db $8C ; play note C2
@@ -16616,6 +18328,8 @@ Song22_Segment6_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 163 data lines. Trailing comments name set channel volume, set instrument, set panning, enable vibrato, duration, params, play note, duration, call segment subroutine. The last data line is |1AD952:D5CE| db $97 ; play note B2.
+; The pointer table entry is |1AD6A9:D325| dw Song22_Segment6_Track2.
 Song22_Segment6_Track2:
 |1AD8A3:D51F| db $ED, $C8 ; set channel volume
 |1AD8A5:D521| db $E0, $11 ; set instrument - trumpet
@@ -16783,6 +18497,8 @@ Song22_Segment6_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 5 data lines. Trailing comments name set channel volume, initiate gradual channel volume change, set instrument, set panning, call segment subroutine. The last data line is |1AD95C:D5D8| db $EF : dw Song22_Sub_DE67 : db $0C ; call segment subroutine.
+; The pointer table entry is |1AD6AB:D327| dw Song22_Segment6_Track3.
 Song22_Segment6_Track3:
 |1AD953:D5CF| db $ED, $3C ; set channel volume
 |1AD955:D5D1| db $EE, $FF, $78 ; initiate gradual channel volume change
@@ -16792,6 +18508,8 @@ Song22_Segment6_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 70 data lines. Trailing comments name duration, params, play note, rest, duration, call segment subroutine. The last data line is |1AD9B0:D62C| db $EF : dw Song22_Sub_DE7E : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6AF:D32B| dw Song22_Segment6_Track5.
 Song22_Segment6_Track5:
 |1AD960:D5DC| db $0C, $4D ; duration, params
 |1AD962:D5DE| db $9C ; play note E3
@@ -16866,6 +18584,8 @@ Song22_Segment6_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 45 data lines. Trailing comments name set panning, set instrument, set channel volume, enable vibrato, call segment subroutine, duration, play note, duration, params. The last data line is |1AD9ED:D669| db $A3 ; play note B3.
+; The pointer table entry is |1AD6B1:D32D| dw Song22_Segment6_Track6.
 Song22_Segment6_Track6:
 |1AD9B4:D630| db $E1, $06 ; set panning - leaning right
 |1AD9B6:D632| db $E0, $16 ; set instrument - flute
@@ -16915,6 +18635,8 @@ Song22_Segment6_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 29 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADA17:D693| db $EF : dw Song22_Sub_DDED : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6B3:D32F| dw Song22_Segment6_Track7.
 Song22_Segment6_Track7:
 |1AD9EE:D66A| db $04 ; duration
 |1AD9EF:D66B| db $C9 ; rest
@@ -16948,6 +18670,8 @@ Song22_Segment6_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name set base percussion sample, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, set song tempo, set song volume, initiate gradual song volume change, set instrument, set channel volume, set panning, enable vibrato, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD6B5:D331| dw Song22_Segment0_Track0.
 Song22_Segment0_Track0:
 |1ADA1B:D697| db $FA, $19 ; set base percussion sample
 |1ADA1D:D699| db $F5, $FF, $1E, $1E ; configure EON, EVOLL, EVOLR
@@ -16968,6 +18692,8 @@ Song22_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, params, play note. The last data line is |1ADA4B:D6C7| db $8C ; play note C2.
+; The pointer table entry is |1AD6B7:D333| dw Song22_Segment0_Track1.
 Song22_Segment0_Track1:
 |1ADA3C:D6B8| db $ED, $DC ; set channel volume
 |1ADA3E:D6BA| db $E1, $04 ; set panning - leaning right
@@ -16981,6 +18707,8 @@ Song22_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1ADA66:D6E2| db $95 ; play note A2.
+; The pointer table entry is |1AD6B9:D335| dw Song22_Segment0_Track2.
 Song22_Segment0_Track2:
 |1ADA4C:D6C8| db $ED, $E6 ; set channel volume
 |1ADA4E:D6CA| db $E1, $07 ; set panning - leaning right
@@ -17005,6 +18733,8 @@ Song22_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADA7A:D6F6| db $EF : dw Song22_Sub_DEC4 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6BB:D337| dw Song22_Segment0_Track3.
 Song22_Segment0_Track3:
 |1ADA67:D6E3| db $ED, $C8 ; set channel volume
 |1ADA69:D6E5| db $E1, $0A ; set panning - balanced
@@ -17022,6 +18752,8 @@ Song22_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADA91:D70D| db $EF : dw Song22_Sub_DECD : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6BD:D339| dw Song22_Segment0_Track4.
 Song22_Segment0_Track4:
 |1ADA7E:D6FA| db $ED, $C8 ; set channel volume
 |1ADA80:D6FC| db $E1, $0A ; set panning - balanced
@@ -17039,6 +18771,8 @@ Song22_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD6C5:D341| dw Song22_Segment1_Track0.
 Song22_Segment1_Track0:
 |1ADA95:D711| db $24, $7D ; duration, params
 |1ADA97:D713| db $A6 ; play note D4
@@ -17059,6 +18793,8 @@ Song22_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 5 data lines. Trailing comments name duration, params, play note. The last data line is |1ADAAE:D72A| db $93 ; play note G2.
+; The pointer table entry is |1AD6C7:D343| dw Song22_Segment1_Track1.
 Song22_Segment1_Track1:
 |1ADAA9:D725| db $60, $7D ; duration, params
 |1ADAAB:D727| db $8C ; play note C2
@@ -17068,11 +18804,15 @@ Song22_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1ADAAF:D72B| db $EF : dw Song22_Sub_DEE5 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6C9:D345| dw Song22_Segment1_Track2.
 Song22_Segment1_Track2:
 |1ADAAF:D72B| db $EF : dw Song22_Sub_DEE5 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADABF:D73B| db $9F ; play note G3.
+; The pointer table entry is |1AD6CB:D347| dw Song22_Segment1_Track3.
 Song22_Segment1_Track3:
 |1ADAB3:D72F| db $18 ; duration
 |1ADAB4:D730| db $C9 ; rest
@@ -17086,6 +18826,8 @@ Song22_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 5 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ADAC7:D743| db $A3 ; play note B3.
+; The pointer table entry is |1AD6CD:D349| dw Song22_Segment1_Track4.
 Song22_Segment1_Track4:
 |1ADAC0:D73C| db $EF : dw Song22_Sub_DEF7 : db $01 ; call segment subroutine
 |1ADAC4:D740| db $18 ; duration
@@ -17095,6 +18837,8 @@ Song22_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADAE6:D762| db $A8 ; play note E4.
+; The pointer table entry is |1AD6CF:D34B| dw Song22_Segment1_Track5.
 Song22_Segment1_Track5:
 |1ADAC8:D744| db $E0, $0A ; set instrument - strings B
 |1ADACA:D746| db $ED, $78 ; set channel volume
@@ -17120,6 +18864,8 @@ Song22_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name set channel volume, initiate gradual channel volume change, call segment subroutine, duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD6D5:D351| dw Song22_Segment2_Track0.
 Song22_Segment2_Track0:
 |1ADAE7:D763| db $ED, $78 ; set channel volume
 |1ADAE9:D765| db $EE, $50, $B4 ; initiate gradual channel volume change
@@ -17137,6 +18883,8 @@ Song22_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, params, play note. The last data line is |1ADB06:D782| db $93 ; play note G2.
+; The pointer table entry is |1AD6D7:D353| dw Song22_Segment2_Track1.
 Song22_Segment2_Track1:
 |1ADAFD:D779| db $60, $7D ; duration, params
 |1ADAFF:D77B| db $8C ; play note C2
@@ -17150,6 +18898,8 @@ Song22_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ADB0F:D78B| db $EF : dw Song22_Sub_DF44 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6D9:D355| dw Song22_Segment2_Track2.
 Song22_Segment2_Track2:
 |1ADB07:D783| db $EF : dw Song22_Sub_DEE5 : db $01 ; call segment subroutine
 |1ADB0B:D787| db $0C ; duration
@@ -17160,6 +18910,8 @@ Song22_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADB2B:D7A7| db $9F ; play note G3.
+; The pointer table entry is |1AD6DB:D357| dw Song22_Segment2_Track3.
 Song22_Segment2_Track3:
 |1ADB13:D78F| db $18 ; duration
 |1ADB14:D790| db $C9 ; rest
@@ -17182,6 +18934,8 @@ Song22_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name call segment subroutine, duration, rest, play note, duration, params. The last data line is |1ADB45:D7C1| db $A3 ; play note B3.
+; The pointer table entry is |1AD6DD:D359| dw Song22_Segment2_Track4.
 Song22_Segment2_Track4:
 |1ADB2C:D7A8| db $EF : dw Song22_Sub_DEF7 : db $01 ; call segment subroutine
 |1ADB30:D7AC| db $18 ; duration
@@ -17207,6 +18961,8 @@ Song22_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 12 data lines. Trailing comments name set channel volume, initiate gradual channel volume change, call segment subroutine, duration, play note. The last data line is |1ADB5A:D7D6| db $AF ; play note B4.
+; The pointer table entry is |1AD6DF:D35B| dw Song22_Segment2_Track5.
 Song22_Segment2_Track5:
 |1ADB46:D7C2| db $ED, $50 ; set channel volume
 |1ADB48:D7C4| db $EE, $50, $78 ; initiate gradual channel volume change
@@ -17223,6 +18979,8 @@ Song22_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 43 data lines. Trailing comments name set panning, set channel volume, set instrument, duration, rest, initiate gradual channel volume change, duration, params, play note. The last data line is |1ADB8B:D807| db $A9 ; play note F4.
+; The pointer table entry is |1AD6E3:D35F| dw Song22_Segment2_Track7.
 Song22_Segment2_Track7:
 |1ADB5B:D7D7| db $E1, $08 ; set panning - leaning right
 |1ADB5D:D7D9| db $ED, $50 ; set channel volume
@@ -17270,6 +19028,8 @@ Song22_Segment2_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD6E5:D361| dw Song22_Segment3_Track0.
 Song22_Segment3_Track0:
 |1ADB8C:D808| db $EF : dw Song22_Sub_DF6F : db $01 ; call segment subroutine
 |1ADB90:D80C| db $EF : dw Song22_Sub_DF9B : db $01 ; call segment subroutine
@@ -17277,6 +19037,8 @@ Song22_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, params, play note. The last data line is |1ADB9E:D81A| db $93 ; play note G2.
+; The pointer table entry is |1AD6E7:D363| dw Song22_Segment3_Track1.
 Song22_Segment3_Track1:
 |1ADB95:D811| db $60, $7D ; duration, params
 |1ADB97:D813| db $95 ; play note A2
@@ -17290,6 +19052,8 @@ Song22_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADBB0:D82C| db $EF : dw Song22_Sub_DD3F : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6E9:D365| dw Song22_Segment3_Track2.
 Song22_Segment3_Track2:
 |1ADB9F:D81B| db $0C ; duration
 |1ADBA0:D81C| db $C9 ; rest
@@ -17308,6 +19072,8 @@ Song22_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADBCC:D848| db $9F ; play note G3.
+; The pointer table entry is |1AD6EB:D367| dw Song22_Segment3_Track3.
 Song22_Segment3_Track3:
 |1ADBB4:D830| db $18 ; duration
 |1ADBB5:D831| db $C9 ; rest
@@ -17331,6 +19097,8 @@ Song22_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADBE7:D863| db $A3 ; play note B3.
+; The pointer table entry is |1AD6ED:D369| dw Song22_Segment3_Track4.
 Song22_Segment3_Track4:
 |1ADBCD:D849| db $18 ; duration
 |1ADBCE:D84A| db $C9 ; rest
@@ -17356,6 +19124,8 @@ Song22_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 35 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADC0E:D88A| db $AF ; play note B4.
+; The pointer table entry is |1AD6EF:D36B| dw Song22_Segment3_Track5.
 Song22_Segment3_Track5:
 |1ADBE8:D864| db $04 ; duration
 |1ADBE9:D865| db $C9 ; rest
@@ -17395,6 +19165,8 @@ Song22_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, call segment subroutine. The last data line is |1ADC1D:D899| db $EF : dw Song22_Sub_DF9B : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD6F1:D36D| dw Song22_Segment3_Track6.
 Song22_Segment3_Track6:
 |1ADC0F:D88B| db $E0, $16 ; set instrument - flute
 |1ADC11:D88D| db $ED, $C8 ; set channel volume
@@ -17405,6 +19177,8 @@ Song22_Segment3_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 23 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine. The last data line is |1ADC3B:D8B7| db $A9 ; play note F4.
+; The pointer table entry is |1AD6F3:D36F| dw Song22_Segment3_Track7.
 Song22_Segment3_Track7:
 |1ADC21:D89D| db $30, $7D ; duration, params
 |1ADC23:D89F| db $A8 ; play note E4
@@ -17432,6 +19206,8 @@ Song22_Segment3_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD6F5:D371| dw Song22_Segment4_Track0.
 Song22_Segment4_Track0:
 |1ADC3C:D8B8| db $EF : dw Song22_Sub_DF05 : db $01 ; call segment subroutine
 |1ADC40:D8BC| db $EF : dw Song22_Sub_DFE7 : db $01 ; call segment subroutine
@@ -17443,6 +19219,8 @@ Song22_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, params, play note. The last data line is |1ADC53:D8CF| db $8C ; play note C2.
+; The pointer table entry is |1AD6F7:D373| dw Song22_Segment4_Track1.
 Song22_Segment4_Track1:
 |1ADC4A:D8C6| db $60, $7D ; duration, params
 |1ADC4C:D8C8| db $8C ; play note C2
@@ -17456,6 +19234,8 @@ Song22_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ADC67:D8E3| db $93 ; play note G2.
+; The pointer table entry is |1AD6F9:D375| dw Song22_Segment4_Track2.
 Song22_Segment4_Track2:
 |1ADC54:D8D0| db $EF : dw Song22_Sub_DEE5 : db $01 ; call segment subroutine
 |1ADC58:D8D4| db $0C ; duration
@@ -17477,6 +19257,8 @@ Song22_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 25 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1ADC84:D900| db $9C ; play note E3.
+; The pointer table entry is |1AD6FB:D377| dw Song22_Segment4_Track3.
 Song22_Segment4_Track3:
 |1ADC68:D8E4| db $18 ; duration
 |1ADC69:D8E5| db $C9 ; rest
@@ -17506,6 +19288,8 @@ Song22_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1ADC9C:D918| db $9F ; play note G3.
+; The pointer table entry is |1AD6FD:D379| dw Song22_Segment4_Track4.
 Song22_Segment4_Track4:
 |1ADC85:D901| db $EF : dw Song22_Sub_DEF7 : db $01 ; call segment subroutine
 |1ADC89:D905| db $18 ; duration
@@ -17531,6 +19315,8 @@ Song22_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, duration, play note, duration, params, sustain current note. The last data line is |1ADCA9:D925| db $C8 ; sustain current note.
+; The pointer table entry is |1AD6FF:D37B| dw Song22_Segment4_Track5.
 Song22_Segment4_Track5:
 |1ADC9D:D919| db $EF : dw Song22_Sub_DF51 : db $01 ; call segment subroutine
 |1ADCA1:D91D| db $EF : dw Song22_Sub_DFE7 : db $01 ; call segment subroutine
@@ -17541,6 +19327,8 @@ Song22_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 32 data lines. Trailing comments name duration, params, play note, duration, sustain current note. The last data line is |1ADCCB:D947| db $C8 ; sustain current note.
+; The pointer table entry is |1AD703:D37F| dw Song22_Segment4_Track7.
 Song22_Segment4_Track7:
 |1ADCAA:D926| db $30, $7D ; duration, params
 |1ADCAC:D928| db $AB ; play note G4
@@ -17577,6 +19365,8 @@ Song22_Segment4_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 99 data lines. Trailing comments name set instrument, set panning, enable vibrato, duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD705:D381| dw Song22_Segment7_Track0.
 Song22_Segment7_Track0:
 |1ADCCC:D948| db $E0, $0B ; set instrument - trombone
 |1ADCCE:D94A| db $E1, $08 ; set panning - leaning right
@@ -17680,6 +19470,8 @@ Song22_Segment7_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, params, play note. The last data line is |1ADD6F:D9EB| db $97 ; play note B2.
+; The pointer table entry is |1AD707:D383| dw Song22_Segment7_Track1.
 Song22_Segment7_Track1:
 |1ADD5A:D9D6| db $30, $7D ; duration, params
 |1ADD5C:D9D8| db $8C ; play note C2
@@ -17703,6 +19495,8 @@ Song22_Segment7_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 86 data lines. Trailing comments name set channel volume, set instrument, set panning, enable vibrato, duration, params, play note, duration, call segment subroutine. The last data line is |1ADDD3:DA4F| db $EF : dw Song22_Sub_DD6D : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD709:D385| dw Song22_Segment7_Track2.
 Song22_Segment7_Track2:
 |1ADD70:D9EC| db $ED, $C8 ; set channel volume
 |1ADD72:D9EE| db $E0, $11 ; set instrument - trumpet
@@ -17793,11 +19587,15 @@ Song22_Segment7_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1ADDD7:DA53| db $EF : dw Song22_Sub_E003 : db $08 ; call segment subroutine.
+; The pointer table entry is |1AD70B:D387| dw Song22_Segment7_Track3.
 Song22_Segment7_Track3:
 |1ADDD7:DA53| db $EF : dw Song22_Sub_E003 : db $08 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 45 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, rest, duration, params, play note. The last data line is |1ADE0E:DA8A| db $9F ; play note G3.
+; The pointer table entry is |1AD70D:D389| dw Song22_Segment7_Track4.
 Song22_Segment7_Track4:
 |1ADDDB:DA57| db $ED, $E6 ; set channel volume
 |1ADDDD:DA59| db $E1, $07 ; set panning - leaning right
@@ -17847,6 +19645,8 @@ Song22_Segment7_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 50 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, params, play note, sustain current note, duration, call segment subroutine. The last data line is |1ADE59:DAD5| db $EF : dw Song22_Sub_DE7E : db $01 ; call segment subroutine.
+; The pointer table entry is |1AD70F:D38B| dw Song22_Segment7_Track5.
 Song22_Segment7_Track5:
 |1ADE0F:DA8B| db $ED, $C8 ; set channel volume
 |1ADE11:DA8D| db $E1, $0A ; set panning - balanced
@@ -17901,6 +19701,8 @@ Song22_Segment7_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 48 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, call segment subroutine, play note, duration, sustain current note, duration, params. The last data line is |1ADE98:DB14| db $A3 ; play note B3.
+; The pointer table entry is |1AD711:D38D| dw Song22_Segment7_Track6.
 Song22_Segment7_Track6:
 |1ADE5D:DAD9| db $ED, $B4 ; set channel volume
 |1ADE5F:DADB| db $E1, $06 ; set panning - leaning right
@@ -17953,6 +19755,8 @@ Song22_Segment7_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 71 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, params, play note, sustain current note, call segment subroutine, duration. The last data line is |1ADF00:DB7C| db $9F ; play note G3.
+; The pointer table entry is |1AD713:D38F| dw Song22_Segment7_Track7.
 Song22_Segment7_Track7:
 |1ADE99:DB15| db $ED, $C8 ; set channel volume
 |1ADE9B:DB17| db $E1, $0C ; set panning - leaning left
@@ -18028,6 +19832,8 @@ Song22_Segment7_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name set instrument, set panning, enable vibrato, call segment subroutine, duration, params, play note, initiate gradual song volume change, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD715:D391| dw Song22_Segment8_Track0.
 Song22_Segment8_Track0:
 |1ADF01:DB7D| db $E0, $0B ; set instrument - trombone
 |1ADF03:DB7F| db $E1, $08 ; set panning - leaning right
@@ -18053,6 +19859,8 @@ Song22_Segment8_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 70 data lines. Trailing comments name set channel volume, set instrument, set panning, enable vibrato, duration, params, play note, duration, sustain current note. The last data line is |1ADF81:DBFD| db $C8 ; sustain current note.
+; The pointer table entry is |1AD717:D393| dw Song22_Segment8_Track1.
 Song22_Segment8_Track1:
 |1ADF27:DBA3| db $ED, $FF ; set channel volume
 |1ADF29:DBA5| db $E0, $11 ; set instrument - trumpet
@@ -18127,6 +19935,8 @@ Song22_Segment8_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name set instrument, set panning, enable vibrato, set channel volume, duration, rest, call segment subroutine, duration, params, play note, sustain current note. The last data line is |1ADF99:DC15| db $C8 ; sustain current note.
+; The pointer table entry is |1AD719:D395| dw Song22_Segment8_Track2.
 Song22_Segment8_Track2:
 |1ADF82:DBFE| db $E0, $09 ; set instrument - strings A
 |1ADF84:DC00| db $E1, $0E ; set panning - leaning left
@@ -18145,6 +19955,8 @@ Song22_Segment8_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, duration, rest. The last data line is |1ADFA2:DC1E| db $C9 ; rest.
+; The pointer table entry is |1AD71B:D397| dw Song22_Segment8_Track3.
 Song22_Segment8_Track3:
 |1ADF9A:DC16| db $EF : dw Song22_Sub_E003 : db $04 ; call segment subroutine
 |1ADF9E:DC1A| db $60 ; duration
@@ -18155,6 +19967,8 @@ Song22_Segment8_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 45 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, params, play note, sustain current note, duration. The last data line is |1ADFE7:DC63| db $C8 ; sustain current note.
+; The pointer table entry is |1AD71D:D399| dw Song22_Segment8_Track4.
 Song22_Segment8_Track4:
 |1ADFA3:DC1F| db $ED, $C8 ; set channel volume
 |1ADFA5:DC21| db $E1, $0A ; set panning - balanced
@@ -18204,6 +20018,8 @@ Song22_Segment8_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 45 data lines. Trailing comments name set channel volume, set panning, set instrument, enable vibrato, duration, rest, duration, params, play note, sustain current note. The last data line is |1AE02B:DCA7| db $C8 ; sustain current note.
+; The pointer table entry is |1AD71F:D39B| dw Song22_Segment8_Track5.
 Song22_Segment8_Track5:
 |1ADFE8:DC64| db $ED, $B4 ; set channel volume
 |1ADFEA:DC66| db $E1, $0C ; set panning - leaning left
@@ -18253,6 +20069,8 @@ Song22_Segment8_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name set instrument, set panning, enable vibrato, call segment subroutine, duration, params, play note, duration, sustain current note. The last data line is |1AE043:DCBF| db $C8 ; sustain current note.
+; The pointer table entry is |1AD721:D39D| dw Song22_Segment8_Track6.
 Song22_Segment8_Track6:
 |1AE02C:DCA8| db $E0, $0A ; set instrument - strings B
 |1AE02E:DCAA| db $E1, $0E ; set panning - leaning left
@@ -18271,6 +20089,8 @@ Song22_Segment8_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name set channel volume, set instrument, set panning, enable vibrato, duration, params, play note, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AD723:D39F| dw Song22_Segment8_Track7.
 Song22_Segment8_Track7:
 |1AE044:DCC0| db $ED, $FA ; set channel volume
 |1AE046:DCC2| db $E0, $0A ; set instrument - strings B
@@ -18295,6 +20115,8 @@ Song22_Segment8_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name duration, params, play note, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD749:D3C5| db $EF : dw Song22_Sub_DCDB : db $01.
 Song22_Sub_DCDB:
 |1AE05F:DCDB| db $30, $6D ; duration, params
 |1AE061:DCDD| db $B0 ; play note C5
@@ -18319,6 +20141,9 @@ Song22_Sub_DCDB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 25 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD74D:D3C9| db $EF : dw Song22_Sub_DCF6 : db $01.
+; The source line is |1AD83C:D4B8| db $EF : dw Song22_Sub_DCF6 : db $01.
 Song22_Sub_DCF6:
 |1AE07A:DCF6| db $0C, $27 ; duration, params
 |1AE07C:DCF8| db $A9 ; play note F4
@@ -18348,6 +20173,9 @@ Song22_Sub_DCF6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD751:D3CD| db $EF : dw Song22_Sub_DD1B : db $01.
+; The source line is |1AD86D:D4E9| db $EF : dw Song22_Sub_DD1B : db $01.
 Song22_Sub_DD1B:
 |1AE09F:DD1B| db $0C, $2B ; duration, params
 |1AE0A1:DD1D| db $A6 ; play note D4
@@ -18380,6 +20208,9 @@ Song22_Sub_DD1B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD783:D3FF| db $EF : dw Song22_Sub_DD3F : db $01.
+; The source line is |1ADBB0:D82C| db $EF : dw Song22_Sub_DD3F : db $01.
 Song22_Sub_DD3F:
 |1AE0C3:DD3F| db $0C ; duration
 |1AE0C4:DD40| db $C9 ; rest
@@ -18393,6 +20224,9 @@ Song22_Sub_DD3F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 25 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD7DC:D458| db $EF : dw Song22_Sub_DD48 : db $01.
+; The source line is |1ADE55:DAD1| db $EF : dw Song22_Sub_DD48 : db $01.
 Song22_Sub_DD48:
 |1AE0CC:DD48| db $0C, $27 ; duration, params
 |1AE0CE:DD4A| db $A0 ; play note G#3
@@ -18422,6 +20256,9 @@ Song22_Sub_DD48:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 80 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD812:D48E| db $EF : dw Song22_Sub_DD6D : db $01.
+; The source line is |1ADDD3:DA4F| db $EF : dw Song22_Sub_DD6D : db $01.
 Song22_Sub_DD6D:
 |1AE0F1:DD6D| db $0C, $59 ; duration, params
 |1AE0F3:DD6F| db $99 ; play note C#3
@@ -18506,6 +20343,9 @@ Song22_Sub_DD6D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 30 data lines. Trailing comments name duration, params, play note, duration, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD838:D4B4| db $EF : dw Song22_Sub_DDC5 : db $01.
+; The source line is |1ADEB9:DB35| db $EF : dw Song22_Sub_DDC5 : db $01.
 Song22_Sub_DDC5:
 |1AE149:DDC5| db $30, $6D ; duration, params
 |1AE14B:DDC7| db $AB ; play note G4
@@ -18540,6 +20380,9 @@ Song22_Sub_DDC5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 29 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD840:D4BC| db $EF : dw Song22_Sub_DDED : db $01.
+; The source line is |1ADA17:D693| db $EF : dw Song22_Sub_DDED : db $01.
 Song22_Sub_DDED:
 |1AE171:DDED| db $0C, $2B ; duration, params
 |1AE173:DDEF| db $A6 ; play note D4
@@ -18573,6 +20416,9 @@ Song22_Sub_DDED:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 45 data lines. Trailing comments name duration, play note, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD869:D4E5| db $EF : dw Song22_Sub_DE0F : db $01.
+; The source line is |1ADA13:D68F| db $EF : dw Song22_Sub_DE0F : db $01.
 Song22_Sub_DE0F:
 |1AE193:DE0F| db $48 ; duration
 |1AE194:DE10| db $B0 ; play note C5
@@ -18622,6 +20468,8 @@ Song22_Sub_DE0F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 41 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD901:D57D| db $EF : dw Song22_Sub_DE3C : db $02.
 Song22_Sub_DE3C:
 |1AE1C0:DE3C| db $0C, $4F ; duration, params
 |1AE1C2:DE3E| db $92 ; play note F#2
@@ -18667,6 +20515,8 @@ Song22_Sub_DE3C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD95C:D5D8| db $EF : dw Song22_Sub_DE67 : db $0C.
 Song22_Sub_DE67:
 |1AE1EB:DE67| db $0C, $5D ; duration, params
 |1AE1ED:DE69| db $A9 ; play note F4
@@ -18692,6 +20542,9 @@ Song22_Sub_DE67:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD9B0:D62C| db $EF : dw Song22_Sub_DE7E : db $01.
+; The source line is |1ADE59:DAD5| db $EF : dw Song22_Sub_DE7E : db $01.
 Song22_Sub_DE7E:
 |1AE202:DE7E| db $0C, $2B ; duration, params
 |1AE204:DE80| db $9E ; play note F#3
@@ -18724,6 +20577,9 @@ Song22_Sub_DE7E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name duration, rest, duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD9BE:D63A| db $EF : dw Song22_Sub_DE9F : db $01.
+; The source line is |1ADE67:DAE3| db $EF : dw Song22_Sub_DE9F : db $01.
 Song22_Sub_DE9F:
 |1AE223:DE9F| db $18 ; duration
 |1AE224:DEA0| db $C9 ; rest
@@ -18756,6 +20612,8 @@ Song22_Sub_DE9F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AD9C5:D641| db $EF : dw Song22_Sub_DEBC : db $02.
 Song22_Sub_DEBC:
 |1AE240:DEBC| db $18 ; duration
 |1AE241:DEBD| db $9E ; play note F#3
@@ -18768,6 +20626,14 @@ Song22_Sub_DEBC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADA7A:D6F6| db $EF : dw Song22_Sub_DEC4 : db $01.
+; The source line is |1ADAB8:D734| db $EF : dw Song22_Sub_DEC4 : db $01.
+; The source line is |1ADB18:D794| db $EF : dw Song22_Sub_DEC4 : db $01.
+; The source line is |1ADB24:D7A0| db $EF : dw Song22_Sub_DEC4 : db $01.
+; The source line is |1ADBB9:D835| db $EF : dw Song22_Sub_DEC4 : db $01.
+; The source line is |1ADBC1:D83D| db $EF : dw Song22_Sub_DEC4 : db $01.
+; The source line is |1ADC6D:D8E9| db $EF : dw Song22_Sub_DEC4 : db $01.
 Song22_Sub_DEC4:
 |1AE248:DEC4| db $18 ; duration
 |1AE249:DEC5| db $C9 ; rest
@@ -18781,6 +20647,8 @@ Song22_Sub_DEC4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADA91:D70D| db $EF : dw Song22_Sub_DECD : db $01.
 Song22_Sub_DECD:
 |1AE251:DECD| db $18 ; duration
 |1AE252:DECE| db $C9 ; rest
@@ -18794,6 +20662,9 @@ Song22_Sub_DECD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 15 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADA9E:D71A| db $EF : dw Song22_Sub_DED6 : db $01.
+; The source line is |1ADADD:D759| db $EF : dw Song22_Sub_DED6 : db $01.
 Song22_Sub_DED6:
 |1AE25A:DED6| db $24 ; duration
 |1AE25B:DED7| db $A6 ; play note D4
@@ -18813,6 +20684,10 @@ Song22_Sub_DED6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADAAF:D72B| db $EF : dw Song22_Sub_DEE5 : db $01.
+; The source line is |1ADB07:D783| db $EF : dw Song22_Sub_DEE5 : db $01.
+; The source line is |1ADC54:D8D0| db $EF : dw Song22_Sub_DEE5 : db $01.
 Song22_Sub_DEE5:
 |1AE269:DEE5| db $0C ; duration
 |1AE26A:DEE6| db $C9 ; rest
@@ -18834,6 +20709,10 @@ Song22_Sub_DEE5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADAC0:D73C| db $EF : dw Song22_Sub_DEF7 : db $01.
+; The source line is |1ADB2C:D7A8| db $EF : dw Song22_Sub_DEF7 : db $01.
+; The source line is |1ADC85:D901| db $EF : dw Song22_Sub_DEF7 : db $01.
 Song22_Sub_DEF7:
 |1AE27B:DEF7| db $18 ; duration
 |1AE27C:DEF8| db $C9 ; rest
@@ -18851,6 +20730,9 @@ Song22_Sub_DEF7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADAEC:D768| db $EF : dw Song22_Sub_DF05 : db $01.
+; The source line is |1ADC3C:D8B8| db $EF : dw Song22_Sub_DF05 : db $01.
 Song22_Sub_DF05:
 |1AE289:DF05| db $24, $7D ; duration, params
 |1AE28B:DF07| db $B2 ; play note D5
@@ -18882,6 +20764,9 @@ Song22_Sub_DF05:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 35 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADAF0:D76C| db $EF : dw Song22_Sub_DF21 : db $01.
+; The source line is |1ADB4F:D7CB| db $EF : dw Song22_Sub_DF21 : db $01.
 Song22_Sub_DF21:
 |1AE2A5:DF21| db $24 ; duration
 |1AE2A6:DF22| db $A8 ; play note E4
@@ -18921,6 +20806,9 @@ Song22_Sub_DF21:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADB0F:D78B| db $EF : dw Song22_Sub_DF44 : db $01.
+; The source line is |1ADBA4:D820| db $EF : dw Song22_Sub_DF44 : db $01.
 Song22_Sub_DF44:
 |1AE2C8:DF44| db $0C ; duration
 |1AE2C9:DF45| db $C9 ; rest
@@ -18938,6 +20826,9 @@ Song22_Sub_DF44:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 29 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADB4B:D7C7| db $EF : dw Song22_Sub_DF51 : db $01.
+; The source line is |1ADC9D:D919| db $EF : dw Song22_Sub_DF51 : db $01.
 Song22_Sub_DF51:
 |1AE2D5:DF51| db $04 ; duration
 |1AE2D6:DF52| db $C9 ; rest
@@ -18971,6 +20862,9 @@ Song22_Sub_DF51:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 43 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADB8C:D808| db $EF : dw Song22_Sub_DF6F : db $01.
+; The source line is |1ADC19:D895| db $EF : dw Song22_Sub_DF6F : db $01.
 Song22_Sub_DF6F:
 |1AE2F3:DF6F| db $2A, $7D ; duration, params
 |1AE2F5:DF71| db $B0 ; play note C5
@@ -19018,6 +20912,9 @@ Song22_Sub_DF6F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 27 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADB90:D80C| db $EF : dw Song22_Sub_DF9B : db $01.
+; The source line is |1ADC1D:D899| db $EF : dw Song22_Sub_DF9B : db $01.
 Song22_Sub_DF9B:
 |1AE31F:DF9B| db $2A ; duration
 |1AE320:DF9C| db $B0 ; play note C5
@@ -19049,6 +20946,8 @@ Song22_Sub_DF9B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 5 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADBE0:D85C| db $EF : dw Song22_Sub_DFB6 : db $03.
 Song22_Sub_DFB6:
 |1AE33A:DFB6| db $18 ; duration
 |1AE33B:DFB7| db $C9 ; rest
@@ -19058,6 +20957,8 @@ Song22_Sub_DFB6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 35 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADBF3:D86F| db $EF : dw Song22_Sub_DFBB : db $01.
 Song22_Sub_DFBB:
 |1AE33F:DFBB| db $2A ; duration
 |1AE340:DFBC| db $B0 ; play note C5
@@ -19097,6 +20998,8 @@ Song22_Sub_DFBB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADC30:D8AC| db $EF : dw Song22_Sub_DFDE : db $02.
 Song22_Sub_DFDE:
 |1AE362:DFDE| db $18 ; duration
 |1AE363:DFDF| db $C9 ; rest
@@ -19110,6 +21013,9 @@ Song22_Sub_DFDE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADC40:D8BC| db $EF : dw Song22_Sub_DFE7 : db $01.
+; The source line is |1ADCA1:D91D| db $EF : dw Song22_Sub_DFE7 : db $01.
 Song22_Sub_DFE7:
 |1AE36B:DFE7| db $24 ; duration
 |1AE36C:DFE8| db $A8 ; play note E4
@@ -19142,6 +21048,9 @@ Song22_Sub_DFE7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 20 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADDD7:DA53| db $EF : dw Song22_Sub_E003 : db $08.
+; The source line is |1ADF9A:DC16| db $EF : dw Song22_Sub_E003 : db $04.
 Song22_Sub_E003:
 |1AE387:E003| db $0C, $5D ; duration, params
 |1AE389:E005| db $A9 ; play note F4
@@ -19166,6 +21075,9 @@ Song22_Sub_E003:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 31 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1ADF09:DB85| db $EF : dw Song22_Sub_E019 : db $01.
+; The source line is |1ADF8E:DC0A| db $EF : dw Song22_Sub_E019 : db $01.
 Song22_Sub_E019:
 |1AE39D:E019| db $18, $4D ; duration, params
 |1AE39F:E01B| db $B0 ; play note C5
@@ -19201,6 +21113,8 @@ Song22_Sub_E019:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 17 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End. Directives in the body: site *.
+; The source line is |1AE034:DCB0| db $EF : dw Song22_Sub_E047 : db $02.
 Song22_Sub_E047:
 |1AE3CB:E047| db $18, $4D ; duration, params
 |1AE3CD:E049| db $A4 ; play note C4
@@ -19224,11 +21138,14 @@ site *
 
 ;===================================================================================================
 
+; Data. Two words, $1038 and CREDITS_AUX_POINTER. The trailing comment on that line is Transfer size, transfer address. The following directive is site CREDITS_AUX_POINTER. The next top-level label holds later song words, which are not this body.
 SongBank_Credits_Auxiliary:
 |1AE3E4| dw $1038, CREDITS_AUX_POINTER ; Transfer size, transfer address
 
 site CREDITS_AUX_POINTER
 
+; Data. 16 words. Named words: Song21_Segment0, Song21_Segment1, Song21_Segment2, Song21_Segment3, Song21_Segment4, Song21_Segment5, Song21_Segment6, Song21_Segment7, Song21_Segment8, Song21_Segment9, Song21_SegmentA, Song21_SegmentB, Song21_SegmentC, Song21_SegmentD, Song21_SegmentE. $0000 words: 1. Trailing comments on those words: Song end.
+; The pointer table entry is |1AD3C4:D040| dw Song21_EndingTheme.
 Song21_EndingTheme:
 |1AE3E8:2900| dw Song21_Segment0
 |1AE3EA:2902| dw Song21_Segment1
@@ -19247,6 +21164,8 @@ Song21_EndingTheme:
 |1AE404:291C| dw Song21_SegmentE
 |1AE406:291E| dw $0000 ; Song end
 
+; Data. 8 words. Named words: Song21_Segment1_Track0, Song21_Segment1_Track1, Song21_Segment1_Track2, Song21_Segment1_Track3, Song21_Segment1_Track4, Song21_Segment1_Track5, Song21_Segment1_Track6, Song21_Segment1_Track7.
+; The pointer table entry is |1AE3EA:2902| dw Song21_Segment1.
 Song21_Segment1:
 |1AE408:2920| dw Song21_Segment1_Track0
 |1AE40A:2922| dw Song21_Segment1_Track1
@@ -19257,6 +21176,8 @@ Song21_Segment1:
 |1AE414:292C| dw Song21_Segment1_Track6
 |1AE416:292E| dw Song21_Segment1_Track7
 
+; Data. 8 words. Named words: Song21_Segment2_Track2, Song21_Segment2_Track3, Song21_Segment2_Track4, Song21_Segment2_Track5. $0000 words: 4.
+; The pointer table entry is |1AE3EC:2904| dw Song21_Segment2.
 Song21_Segment2:
 |1AE418:2930| dw $0000
 |1AE41A:2932| dw $0000
@@ -19267,6 +21188,8 @@ Song21_Segment2:
 |1AE424:293C| dw $0000
 |1AE426:293E| dw $0000
 
+; Data. 8 words. Named words: Song21_Segment5_Track0, Song21_Segment5_Track1, Song21_Segment5_Track2, Song21_Segment5_Track3, Song21_Segment5_Track4. $0000 words: 3.
+; The pointer table entry is |1AE3F2:290A| dw Song21_Segment5.
 Song21_Segment5:
 |1AE428:2940| dw Song21_Segment5_Track0
 |1AE42A:2942| dw Song21_Segment5_Track1
@@ -19277,6 +21200,8 @@ Song21_Segment5:
 |1AE434:294C| dw $0000
 |1AE436:294E| dw $0000
 
+; Data. 8 words. Named words: Song21_Segment6_Track0, Song21_Segment6_Track1, Song21_Segment6_Track2, Song21_Segment6_Track3, Song21_Segment6_Track4. $0000 words: 3.
+; The pointer table entry is |1AE3F4:290C| dw Song21_Segment6.
 Song21_Segment6:
 |1AE438:2950| dw Song21_Segment6_Track0
 |1AE43A:2952| dw Song21_Segment6_Track1
@@ -19287,6 +21212,8 @@ Song21_Segment6:
 |1AE444:295C| dw $0000
 |1AE446:295E| dw $0000
 
+; Data. 8 words. Named words: Song21_Segment8_Track0, Song21_Segment8_Track1. $0000 words: 6.
+; The pointer table entry is |1AE3F8:2910| dw Song21_Segment8.
 Song21_Segment8:
 |1AE448:2960| dw Song21_Segment8_Track0
 |1AE44A:2962| dw Song21_Segment8_Track1
@@ -19297,6 +21224,8 @@ Song21_Segment8:
 |1AE454:296C| dw $0000
 |1AE456:296E| dw $0000
 
+; Data. 8 words. Named words: Song21_Segment9_Track0, Song21_Segment9_Track1, Song21_Segment9_Track2. $0000 words: 5.
+; The pointer table entry is |1AE3FA:2912| dw Song21_Segment9.
 Song21_Segment9:
 |1AE458:2970| dw Song21_Segment9_Track0
 |1AE45A:2972| dw Song21_Segment9_Track1
@@ -19307,6 +21236,8 @@ Song21_Segment9:
 |1AE464:297C| dw $0000
 |1AE466:297E| dw $0000
 
+; Data. 8 words. Named words: Song21_SegmentA_Track0, Song21_SegmentA_Track1, Song21_SegmentA_Track2, Song21_SegmentA_Track3. $0000 words: 4.
+; The pointer table entry is |1AE3FC:2914| dw Song21_SegmentA.
 Song21_SegmentA:
 |1AE468:2980| dw Song21_SegmentA_Track0
 |1AE46A:2982| dw Song21_SegmentA_Track1
@@ -19317,6 +21248,8 @@ Song21_SegmentA:
 |1AE474:298C| dw $0000
 |1AE476:298E| dw $0000
 
+; Data. 8 words. Named words: Song21_Segment0_Track0, Song21_Segment0_Track1, Song21_Segment0_Track2, Song21_Segment0_Track3, Song21_Segment0_Track4, Song21_Segment0_Track5, Song21_Segment0_Track6, Song21_Segment0_Track7.
+; The pointer table entry is |1AE3E8:2900| dw Song21_Segment0.
 Song21_Segment0:
 |1AE478:2990| dw Song21_Segment0_Track0
 |1AE47A:2992| dw Song21_Segment0_Track1
@@ -19327,6 +21260,8 @@ Song21_Segment0:
 |1AE484:299C| dw Song21_Segment0_Track6
 |1AE486:299E| dw Song21_Segment0_Track7
 
+; Data. 8 words. Named words: Song21_SegmentD_Track0, Song21_SegmentD_Track1, Song21_SegmentD_Track2, Song21_SegmentD_Track3, Song21_SegmentD_Track4. $0000 words: 3.
+; The pointer table entry is |1AE402:291A| dw Song21_SegmentD.
 Song21_SegmentD:
 |1AE488:29A0| dw Song21_SegmentD_Track0
 |1AE48A:29A2| dw Song21_SegmentD_Track1
@@ -19337,6 +21272,8 @@ Song21_SegmentD:
 |1AE494:29AC| dw $0000
 |1AE496:29AE| dw $0000
 
+; Data. 8 words. Named words: Song21_SegmentE_Track0, Song21_SegmentE_Track1, Song21_SegmentE_Track2, Song21_SegmentE_Track3, Song21_SegmentE_Track4, Song21_SegmentE_Track5, Song21_SegmentE_Track6, Song21_SegmentE_Track7.
+; The pointer table entry is |1AE404:291C| dw Song21_SegmentE.
 Song21_SegmentE:
 |1AE498:29B0| dw Song21_SegmentE_Track0
 |1AE49A:29B2| dw Song21_SegmentE_Track1
@@ -19347,6 +21284,8 @@ Song21_SegmentE:
 |1AE4A4:29BC| dw Song21_SegmentE_Track6
 |1AE4A6:29BE| dw Song21_SegmentE_Track7
 
+; Data. 8 words. Named words: Song21_Segment3_Track0, Song21_Segment3_Track1, Song21_Segment3_Track2, Song21_Segment3_Track5. $0000 words: 4.
+; The pointer table entry is |1AE3EE:2906| dw Song21_Segment3.
 Song21_Segment3:
 |1AE4A8:29C0| dw Song21_Segment3_Track0
 |1AE4AA:29C2| dw Song21_Segment3_Track1
@@ -19357,6 +21296,8 @@ Song21_Segment3:
 |1AE4B4:29CC| dw $0000
 |1AE4B6:29CE| dw $0000
 
+; Data. 8 words. Named words: Song21_Segment4_Track0, Song21_Segment4_Track1, Song21_Segment4_Track2, Song21_Segment4_Track3, Song21_Segment4_Track4, Song21_Segment4_Track5, Song21_Segment4_Track6, Song21_Segment4_Track7.
+; The pointer table entry is |1AE3F0:2908| dw Song21_Segment4.
 Song21_Segment4:
 |1AE4B8:29D0| dw Song21_Segment4_Track0
 |1AE4BA:29D2| dw Song21_Segment4_Track1
@@ -19367,6 +21308,8 @@ Song21_Segment4:
 |1AE4C4:29DC| dw Song21_Segment4_Track6
 |1AE4C6:29DE| dw Song21_Segment4_Track7
 
+; Data. 8 words. Named words: Song21_Segment7_Track0, Song21_Segment7_Track1, Song21_Segment7_Track2, Song21_Segment7_Track3, Song21_Segment7_Track4. $0000 words: 3.
+; The pointer table entry is |1AE3F6:290E| dw Song21_Segment7.
 Song21_Segment7:
 |1AE4C8:29E0| dw Song21_Segment7_Track0
 |1AE4CA:29E2| dw Song21_Segment7_Track1
@@ -19377,6 +21320,8 @@ Song21_Segment7:
 |1AE4D4:29EC| dw $0000
 |1AE4D6:29EE| dw $0000
 
+; Data. 8 words. Named words: Song21_SegmentB_Track0, Song21_SegmentB_Track1, Song21_SegmentB_Track2, Song21_SegmentB_Track3, Song21_SegmentB_Track4, Song21_SegmentB_Track5. $0000 words: 2.
+; The pointer table entry is |1AE3FE:2916| dw Song21_SegmentB.
 Song21_SegmentB:
 |1AE4D8:29F0| dw Song21_SegmentB_Track0
 |1AE4DA:29F2| dw Song21_SegmentB_Track1
@@ -19387,6 +21332,8 @@ Song21_SegmentB:
 |1AE4E4:29FC| dw $0000
 |1AE4E6:29FE| dw $0000
 
+; Data. 8 words. Named words: Song21_SegmentC_Track0, Song21_SegmentC_Track1, Song21_SegmentC_Track2, Song21_SegmentC_Track3, Song21_SegmentC_Track4, Song21_SegmentC_Track5. $0000 words: 2.
+; The pointer table entry is |1AE400:2918| dw Song21_SegmentC.
 Song21_SegmentC:
 |1AE4E8:2A00| dw Song21_SegmentC_Track0
 |1AE4EA:2A02| dw Song21_SegmentC_Track1
@@ -19397,6 +21344,7 @@ Song21_SegmentC:
 |1AE4F4:2A0C| dw $0000
 |1AE4F6:2A0E| dw $0000
 
+; Data. Eight words. They name Song21_Unused0_Track0, Song21_Unused0_Track1, Song21_Unused0_Track2, Song21_Unused0_Track3, Song21_Unused0_Track4, Song21_Unused0_Track5, Song21_Unused0_Track6, and Song21_Unused0_Track7.
 Song21_Unused0:
 |1AE4F8:2A10| dw Song21_Unused0_Track0
 |1AE4FA:2A12| dw Song21_Unused0_Track1
@@ -19409,6 +21357,8 @@ Song21_Unused0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set song volume, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, set song tempo, initiate gradual tempo change, set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, params, play note, duration, initiate gradual channel volume change, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE408:2920| dw Song21_Segment1_Track0.
 Song21_Segment1_Track0:
 |1AE508:2A20| db $E5, $C8 ; set song volume
 |1AE50A:2A22| db $F5, $FF, $28, $28 ; configure EON, EVOLL, EVOLR
@@ -19440,6 +21390,8 @@ Song21_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, params, play note, initiate gradual channel volume change, duration, sustain current note. The last data line is |1AE562:2A7A| db $C8 ; sustain current note.
+; The pointer table entry is |1AE40A:2922| dw Song21_Segment1_Track1.
 Song21_Segment1_Track1:
 |1AE53F:2A57| db $E0, $0B ; set instrument - trombone
 |1AE541:2A59| db $ED, $C8 ; set channel volume
@@ -19462,6 +21414,8 @@ Song21_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 34 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note. The last data line is |1AE58B:2AA3| db $8C ; play note C2.
+; The pointer table entry is |1AE40C:2924| dw Song21_Segment1_Track2.
 Song21_Segment1_Track2:
 |1AE563:2A7B| db $E0, $09 ; set instrument - strings A
 |1AE565:2A7D| db $ED, $DC ; set channel volume
@@ -19500,6 +21454,8 @@ Song21_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, params, play note, initiate gradual channel volume change, duration, sustain current note. The last data line is |1AE5AF:2AC7| db $C8 ; sustain current note.
+; The pointer table entry is |1AE40E:2926| dw Song21_Segment1_Track3.
 Song21_Segment1_Track3:
 |1AE58C:2AA4| db $E0, $0B ; set instrument - trombone
 |1AE58E:2AA6| db $ED, $B4 ; set channel volume
@@ -19522,6 +21478,8 @@ Song21_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, play note. The last data line is |1AE5D0:2AE8| db $A4 ; play note C4.
+; The pointer table entry is |1AE410:2928| dw Song21_Segment1_Track4.
 Song21_Segment1_Track4:
 |1AE5B0:2AC8| db $E0, $0A ; set instrument - strings B
 |1AE5B2:2ACA| db $ED, $8C ; set channel volume
@@ -19547,6 +21505,8 @@ Song21_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 15 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, duration, rest, call segment subroutine, duration, params, play note. The last data line is |1AE5E9:2B01| db $9C ; play note E3.
+; The pointer table entry is |1AE412:292A| dw Song21_Segment1_Track5.
 Song21_Segment1_Track5:
 |1AE5D1:2AE9| db $ED, $A0 ; set channel volume
 |1AE5D3:2AEB| db $E0, $0A ; set instrument - strings B
@@ -19566,6 +21526,8 @@ Song21_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 31 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, call segment subroutine, play note, duration, params. The last data line is |1AE619:2B31| db $89 ; play note A1.
+; The pointer table entry is |1AE414:292C| dw Song21_Segment1_Track6.
 Song21_Segment1_Track6:
 |1AE5EA:2B02| db $E0, $02 ; set instrument - timpani
 |1AE5EC:2B04| db $ED, $C8 ; set channel volume
@@ -19601,6 +21563,8 @@ Song21_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine, duration, params, play note, duration, rest. The last data line is |1AE641:2B59| db $C9 ; rest.
+; The pointer table entry is |1AE416:292E| dw Song21_Segment1_Track7.
 Song21_Segment1_Track7:
 |1AE61A:2B32| db $E0, $0C ; set instrument - cymbal
 |1AE61C:2B34| db $ED, $C8 ; set channel volume
@@ -19632,6 +21596,8 @@ Song21_Segment1_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE41C:2934| dw Song21_Segment2_Track2.
 Song21_Segment2_Track2:
 |1AE642:2B5A| db $56, $7D ; duration, params
 |1AE644:2B5C| db $8C ; play note C2
@@ -19647,6 +21613,8 @@ Song21_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 33 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, call segment subroutine, duration, rest, duration, params, play note. The last data line is |1AE677:2B8F| db $AB ; play note G4.
+; The pointer table entry is |1AE41E:2936| dw Song21_Segment2_Track3.
 Song21_Segment2_Track3:
 |1AE64E:2B66| db $ED, $A0 ; set channel volume
 |1AE650:2B68| db $E0, $0A ; set instrument - strings B
@@ -19684,6 +21652,8 @@ Song21_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name duration, params, play note, duration, call segment subroutine. The last data line is |1AE696:2BAE| db $A4 ; play note C4.
+; The pointer table entry is |1AE420:2938| dw Song21_Segment2_Track4.
 Song21_Segment2_Track4:
 |1AE678:2B90| db $48, $7D ; duration, params
 |1AE67A:2B92| db $A4 ; play note C4
@@ -19715,6 +21685,8 @@ Song21_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, duration, params, play note, duration, set panning, rest. The last data line is |1AE6D0:2BE8| db $AB ; play note G4.
+; The pointer table entry is |1AE422:293A| dw Song21_Segment2_Track5.
 Song21_Segment2_Track5:
 |1AE697:2BAF| db $ED, $A0 ; set channel volume
 |1AE699:2BB1| db $E0, $0A ; set instrument - strings B
@@ -19769,6 +21741,8 @@ Song21_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 24 data lines. Trailing comments name initiate gradual tempo change, set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE428:2940| dw Song21_Segment5_Track0.
 Song21_Segment5_Track0:
 |1AE6D1:2BE9| db $E8, $5A, $1A ; initiate gradual tempo change
 |1AE6D4:2BEC| db $E0, $0A ; set instrument - strings B
@@ -19797,6 +21771,8 @@ Song21_Segment5_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AE728:2C40| db $B0 ; play note C5.
+; The pointer table entry is |1AE42A:2942| dw Song21_Segment5_Track1.
 Song21_Segment5_Track1:
 |1AE6FC:2C14| db $E0, $0A ; set instrument - strings B
 |1AE6FE:2C16| db $ED, $A0 ; set channel volume
@@ -19828,6 +21804,8 @@ Song21_Segment5_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note. The last data line is |1AE746:2C5E| db $8C ; play note C2.
+; The pointer table entry is |1AE42C:2944| dw Song21_Segment5_Track2.
 Song21_Segment5_Track2:
 |1AE729:2C41| db $E0, $09 ; set instrument - strings A
 |1AE72B:2C43| db $ED, $DC ; set channel volume
@@ -19855,6 +21833,8 @@ Song21_Segment5_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, call segment subroutine. The last data line is |1AE759:2C71| db $EF : dw Song21_Sub_3611 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE42E:2946| dw Song21_Segment5_Track3.
 Song21_Segment5_Track3:
 |1AE747:2C5F| db $E0, $0A ; set instrument - strings B
 |1AE749:2C61| db $ED, $B4 ; set channel volume
@@ -19866,6 +21846,8 @@ Song21_Segment5_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 10 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, play note, duration. The last data line is |1AE772:2C8A| db $A4 ; play note C4.
+; The pointer table entry is |1AE430:2948| dw Song21_Segment5_Track4.
 Song21_Segment5_Track4:
 |1AE75D:2C75| db $E0, $0A ; set instrument - strings B
 |1AE75F:2C77| db $ED, $8C ; set channel volume
@@ -19880,6 +21862,8 @@ Song21_Segment5_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, call segment subroutine, initiate gradual tempo change, duration, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE438:2950| dw Song21_Segment6_Track0.
 Song21_Segment6_Track0:
 |1AE773:2C8B| db $E0, $0A ; set instrument - strings B
 |1AE775:2C8D| db $ED, $C8 ; set channel volume
@@ -19910,6 +21894,8 @@ Song21_Segment6_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 21 data lines. Trailing comments name duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AE7BC:2CD4| db $AB ; play note G4.
+; The pointer table entry is |1AE43A:2952| dw Song21_Segment6_Track1.
 Song21_Segment6_Track1:
 |1AE79D:2CB5| db $08 ; duration
 |1AE79E:2CB6| db $C9 ; rest
@@ -19935,6 +21921,8 @@ Song21_Segment6_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 26 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration. The last data line is |1AE7DD:2CF5| db $97 ; play note B2.
+; The pointer table entry is |1AE43C:2954| dw Song21_Segment6_Track2.
 Song21_Segment6_Track2:
 |1AE7BD:2CD5| db $E0, $09 ; set instrument - strings A
 |1AE7BF:2CD7| db $ED, $DC ; set channel volume
@@ -19965,6 +21953,8 @@ Song21_Segment6_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 50 data lines. Trailing comments name duration, params, play note, duration. The last data line is |1AE823:2D3B| db $A3 ; play note B3.
+; The pointer table entry is |1AE43E:2956| dw Song21_Segment6_Track3.
 Song21_Segment6_Track3:
 |1AE7DE:2CF6| db $48, $5D ; duration, params
 |1AE7E0:2CF8| db $A4 ; play note C4
@@ -20019,6 +22009,8 @@ Song21_Segment6_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 69 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration. The last data line is |1AE86F:2D87| db $9D ; play note F3.
+; The pointer table entry is |1AE440:2958| dw Song21_Segment6_Track4.
 Song21_Segment6_Track4:
 |1AE824:2D3C| db $E0, $09 ; set instrument - strings A
 |1AE826:2D3E| db $ED, $B4 ; set channel volume
@@ -20092,6 +22084,8 @@ Song21_Segment6_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name set song volume, initiate gradual song volume change, set instrument, set channel volume, set panning, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE448:2960| dw Song21_Segment8_Track0.
 Song21_Segment8_Track0:
 |1AE870:2D88| db $E5, $64 ; set song volume
 |1AE872:2D8A| db $E6, $5A, $C8 ; initiate gradual song volume change
@@ -20103,6 +22097,8 @@ Song21_Segment8_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine. The last data line is |1AE886:2D9E| db $EF : dw Song21_Sub_3670 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE44A:2962| dw Song21_Segment8_Track1.
 Song21_Segment8_Track1:
 |1AE880:2D98| db $E0, $0A ; set instrument - strings B
 |1AE882:2D9A| db $ED, $64 ; set channel volume
@@ -20111,17 +22107,23 @@ Song21_Segment8_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE458:2970| dw Song21_Segment9_Track0.
 Song21_Segment9_Track0:
 |1AE88A:2DA2| db $EF : dw Song21_Sub_364D : db $01 ; call segment subroutine
 |1AE88E:2DA6| db $00 ; End
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AE88F:2DA7| db $EF : dw Song21_Sub_3670 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE45A:2972| dw Song21_Segment9_Track1.
 Song21_Segment9_Track1:
 |1AE88F:2DA7| db $EF : dw Song21_Sub_3670 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AE8A0:2DB8| db $A8 ; play note E4.
+; The pointer table entry is |1AE45C:2974| dw Song21_Segment9_Track2.
 Song21_Segment9_Track2:
 |1AE893:2DAB| db $EF : dw Song21_Sub_3693 : db $01 ; call segment subroutine
 |1AE897:2DAF| db $60 ; duration
@@ -20137,17 +22139,23 @@ Song21_Segment9_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE468:2980| dw Song21_SegmentA_Track0.
 Song21_SegmentA_Track0:
 |1AE8A1:2DB9| db $EF : dw Song21_Sub_364D : db $01 ; call segment subroutine
 |1AE8A5:2DBD| db $00 ; End
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 1 data lines. Trailing comments name call segment subroutine. The last data line is |1AE8A6:2DBE| db $EF : dw Song21_Sub_3670 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE46A:2982| dw Song21_SegmentA_Track1.
 Song21_SegmentA_Track1:
 |1AE8A6:2DBE| db $EF : dw Song21_Sub_3670 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AE8B9:2DD1| db $A6 ; play note D4.
+; The pointer table entry is |1AE46C:2984| dw Song21_SegmentA_Track2.
 Song21_SegmentA_Track2:
 |1AE8AA:2DC2| db $EF : dw Song21_Sub_3693 : db $01 ; call segment subroutine
 |1AE8AE:2DC6| db $60 ; duration
@@ -20165,6 +22173,8 @@ Song21_SegmentA_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 16 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration. The last data line is |1AE8D0:2DE8| db $97 ; play note B2.
+; The pointer table entry is |1AE46E:2986| dw Song21_SegmentA_Track3.
 Song21_SegmentA_Track3:
 |1AE8BA:2DD2| db $E0, $09 ; set instrument - strings A
 |1AE8BC:2DD4| db $ED, $C8 ; set channel volume
@@ -20185,6 +22195,8 @@ Song21_SegmentA_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set base percussion sample, set song volume, initiate gradual song volume change, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, set song tempo, set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, initiate gradual tempo change, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE478:2990| dw Song21_Segment0_Track0.
 Song21_Segment0_Track0:
 |1AE8D1:2DE9| db $FA, $19 ; set base percussion sample
 |1AE8D3:2DEB| db $E5, $78 ; set song volume
@@ -20212,6 +22224,8 @@ Song21_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name call segment subroutine, sustain current note. The last data line is |1AE905:2E1D| db $C8 ; sustain current note.
+; The pointer table entry is |1AE47A:2992| dw Song21_Segment0_Track1.
 Song21_Segment0_Track1:
 |1AE8FF:2E17| db $EF : dw Song21_Sub_36A5 : db $01 ; call segment subroutine
 |1AE903:2E1B| db $C8 ; sustain current note
@@ -20220,6 +22234,8 @@ Song21_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 6 data lines. Trailing comments name call segment subroutine, play note, sustain current note. The last data line is |1AE90E:2E26| db $C8 ; sustain current note.
+; The pointer table entry is |1AE47C:2994| dw Song21_Segment0_Track2.
 Song21_Segment0_Track2:
 |1AE906:2E1E| db $EF : dw Song21_Sub_36C0 : db $01 ; call segment subroutine
 |1AE90A:2E22| db $96 ; play note A#2
@@ -20230,6 +22246,8 @@ Song21_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name call segment subroutine, sustain current note. The last data line is |1AE915:2E2D| db $C8 ; sustain current note.
+; The pointer table entry is |1AE47E:2996| dw Song21_Segment0_Track3.
 Song21_Segment0_Track3:
 |1AE90F:2E27| db $EF : dw Song21_Sub_36CE : db $01 ; call segment subroutine
 |1AE913:2E2B| db $C8 ; sustain current note
@@ -20238,6 +22256,8 @@ Song21_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, play note, duration, sustain current note. The last data line is |1AE921:2E39| db $C8 ; sustain current note.
+; The pointer table entry is |1AE480:2998| dw Song21_Segment0_Track4.
 Song21_Segment0_Track4:
 |1AE916:2E2E| db $EF : dw Song21_Sub_36E9 : db $01 ; call segment subroutine
 |1AE91A:2E32| db $B0 ; play note C5
@@ -20251,6 +22271,8 @@ Song21_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 12 data lines. Trailing comments name call segment subroutine, duration, sustain current note, play note. The last data line is |1AE930:2E48| db $C8 ; sustain current note.
+; The pointer table entry is |1AE482:299A| dw Song21_Segment0_Track5.
 Song21_Segment0_Track5:
 |1AE922:2E3A| db $EF : dw Song21_Sub_36FB : db $01 ; call segment subroutine
 |1AE926:2E3E| db $08 ; duration
@@ -20267,6 +22289,8 @@ Song21_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 11 data lines. Trailing comments name call segment subroutine, sustain current note, duration, play note. The last data line is |1AE93E:2E56| db $C8 ; sustain current note.
+; The pointer table entry is |1AE484:299C| dw Song21_Segment0_Track6.
 Song21_Segment0_Track6:
 |1AE931:2E49| db $EF : dw Song21_Sub_3718 : db $01 ; call segment subroutine
 |1AE935:2E4D| db $C8 ; sustain current note
@@ -20282,6 +22306,8 @@ Song21_Segment0_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 14 data lines. Trailing comments name call segment subroutine, duration, sustain current note, play note. The last data line is |1AE94F:2E67| db $C8 ; sustain current note.
+; The pointer table entry is |1AE486:299E| dw Song21_Segment0_Track7.
 Song21_Segment0_Track7:
 |1AE93F:2E57| db $EF : dw Song21_Sub_3733 : db $01 ; call segment subroutine
 |1AE943:2E5B| db $18 ; duration
@@ -20300,6 +22326,8 @@ Song21_Segment0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 28 data lines. Trailing comments name initiate gradual tempo change, set instrument, set channel volume, set panning, call segment subroutine, duration, params, play note, duration, enable vibrato, set song tempo, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE488:29A0| dw Song21_SegmentD_Track0.
 Song21_SegmentD_Track0:
 |1AE950:2E68| db $E8, $78, $1A ; initiate gradual tempo change
 |1AE953:2E6B| db $E0, $18 ; set instrument - piano
@@ -20332,6 +22360,8 @@ Song21_SegmentD_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 27 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, params, play note, duration. The last data line is |1AE9B4:2ECC| db $B0 ; play note C5.
+; The pointer table entry is |1AE48A:29A2| dw Song21_SegmentD_Track1.
 Song21_SegmentD_Track1:
 |1AE982:2E9A| db $E0, $09 ; set instrument - strings A
 |1AE984:2E9C| db $ED, $A0 ; set channel volume
@@ -20363,6 +22393,8 @@ Song21_SegmentD_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note. The last data line is |1AE9D2:2EEA| db $8A ; play note A#1.
+; The pointer table entry is |1AE48C:29A4| dw Song21_SegmentD_Track2.
 Song21_SegmentD_Track2:
 |1AE9B5:2ECD| db $E0, $0A ; set instrument - strings B
 |1AE9B7:2ECF| db $ED, $DC ; set channel volume
@@ -20390,6 +22422,8 @@ Song21_SegmentD_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 26 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine, duration, params, play note, duration, enable vibrato. The last data line is |1AEA01:2F19| db $A8 ; play note E4.
+; The pointer table entry is |1AE48E:29A6| dw Song21_SegmentD_Track3.
 Song21_SegmentD_Track3:
 |1AE9D3:2EEB| db $E0, $18 ; set instrument - piano
 |1AE9D5:2EED| db $ED, $B4 ; set channel volume
@@ -20420,6 +22454,8 @@ Song21_SegmentD_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 70 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note. The last data line is |1AEA4B:2F63| db $9F ; play note G3.
+; The pointer table entry is |1AE490:29A8| dw Song21_SegmentD_Track4.
 Song21_SegmentD_Track4:
 |1AEA02:2F1A| db $E0, $18 ; set instrument - piano
 |1AEA04:2F1C| db $ED, $B4 ; set channel volume
@@ -20494,6 +22530,8 @@ Song21_SegmentD_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 37 data lines. Trailing comments name set song volume, set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, params, play note, duration, initiate gradual tempo change, sustain current note, initiate gradual song volume change, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE498:29B0| dw Song21_SegmentE_Track0.
 Song21_SegmentE_Track0:
 |1AEA4C:2F64| db $E5, $C8 ; set song volume
 |1AEA4E:2F66| db $E0, $12 ; set instrument - horn
@@ -20535,6 +22573,8 @@ Song21_SegmentE_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 30 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, call segment subroutine, duration, params, play note, duration, sustain current note. The last data line is |1AEAAD:2FC5| db $C8 ; sustain current note.
+; The pointer table entry is |1AE49A:29B2| dw Song21_SegmentE_Track1.
 Song21_SegmentE_Track1:
 |1AEA83:2F9B| db $E0, $0B ; set instrument - trombone
 |1AEA85:2F9D| db $ED, $C8 ; set channel volume
@@ -20569,6 +22609,8 @@ Song21_SegmentE_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 49 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration, sustain current note. The last data line is |1AEAE5:2FFD| db $C8 ; sustain current note.
+; The pointer table entry is |1AE49C:29B4| dw Song21_SegmentE_Track2.
 Song21_SegmentE_Track2:
 |1AEAAE:2FC6| db $E0, $09 ; set instrument - strings A
 |1AEAB0:2FC8| db $ED, $DC ; set channel volume
@@ -20622,6 +22664,8 @@ Song21_SegmentE_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 93 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration, sustain current note. The last data line is |1AEB67:307F| db $C8 ; sustain current note.
+; The pointer table entry is |1AE49E:29B6| dw Song21_SegmentE_Track3.
 Song21_SegmentE_Track3:
 |1AEAE6:2FFE| db $E0, $0B ; set instrument - trombone
 |1AEAE8:3000| db $ED, $B4 ; set channel volume
@@ -20719,6 +22763,8 @@ Song21_SegmentE_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, sustain current note. The last data line is |1AEB92:30AA| db $C8 ; sustain current note.
+; The pointer table entry is |1AE4A0:29B8| dw Song21_SegmentE_Track4.
 Song21_SegmentE_Track4:
 |1AEB68:3080| db $E0, $0A ; set instrument - strings B
 |1AEB6A:3082| db $ED, $8C ; set channel volume
@@ -20759,6 +22805,8 @@ Song21_SegmentE_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 95 data lines. Trailing comments name set instrument, set channel volume, set panning, enable vibrato, duration, rest, duration, params, play note, call segment subroutine, sustain current note. The last data line is |1AEC01:3119| db $C8 ; sustain current note.
+; The pointer table entry is |1AE4A2:29BA| dw Song21_SegmentE_Track5.
 Song21_SegmentE_Track5:
 |1AEB93:30AB| db $E0, $0B ; set instrument - trombone
 |1AEB95:30AD| db $ED, $C8 ; set channel volume
@@ -20858,6 +22906,8 @@ Song21_SegmentE_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 42 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine, play note, duration, params, duration, sustain current note. The last data line is |1AEC3A:3152| db $C8 ; sustain current note.
+; The pointer table entry is |1AE4A4:29BC| dw Song21_SegmentE_Track6.
 Song21_SegmentE_Track6:
 |1AEC02:311A| db $E0, $02 ; set instrument - timpani
 |1AEC04:311C| db $ED, $DC ; set channel volume
@@ -20904,6 +22954,8 @@ Song21_SegmentE_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 28 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, sustain current note. The last data line is |1AEC5A:3172| db $C8 ; sustain current note.
+; The pointer table entry is |1AE4A6:29BE| dw Song21_SegmentE_Track7.
 Song21_SegmentE_Track7:
 |1AEC3B:3153| db $E0, $0C ; set instrument - cymbal
 |1AEC3D:3155| db $ED, $C8 ; set channel volume
@@ -20936,6 +22988,8 @@ Song21_SegmentE_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE4A8:29C0| dw Song21_Segment3_Track0.
 Song21_Segment3_Track0:
 |1AEC5B:3173| db $ED, $A0 ; set channel volume
 |1AEC5D:3175| db $E0, $0A ; set instrument - strings B
@@ -20947,6 +23001,8 @@ Song21_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 19 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, duration, rest, call segment subroutine. The last data line is |1AEC89:31A1| db $EF : dw Song21_Sub_3800 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE4AA:29C2| dw Song21_Segment3_Track1.
 Song21_Segment3_Track1:
 |1AEC6E:3186| db $ED, $A0 ; set channel volume
 |1AEC70:3188| db $E0, $0A ; set instrument - strings B
@@ -20970,6 +23026,8 @@ Song21_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 13 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, duration, params, play note. The last data line is |1AECA0:31B8| db $9F ; play note G3.
+; The pointer table entry is |1AE4AC:29C4| dw Song21_Segment3_Track2.
 Song21_Segment3_Track2:
 |1AEC8D:31A5| db $ED, $A0 ; set channel volume
 |1AEC8F:31A7| db $E0, $0A ; set instrument - strings B
@@ -20987,12 +23045,16 @@ Song21_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 2 data lines. Trailing comments name call segment subroutine. The last data line is |1AECA5:31BD| db $EF : dw Song21_Sub_3829 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE4B2:29CA| dw Song21_Segment3_Track5.
 Song21_Segment3_Track5:
 |1AECA1:31B9| db $EF : dw Song21_Sub_380B : db $01 ; call segment subroutine
 |1AECA5:31BD| db $EF : dw Song21_Sub_3829 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name call segment subroutine, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE4B8:29D0| dw Song21_Segment4_Track0.
 Song21_Segment4_Track0:
 |1AECA9:31C1| db $EF : dw Song21_Sub_3838 : db $01 ; call segment subroutine
 |1AECAD:31C5| db $EF : dw Song21_Sub_3870 : db $01 ; call segment subroutine
@@ -21001,6 +23063,8 @@ Song21_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, call segment subroutine, duration, play note. The last data line is |1AECCF:31E7| db $AF ; play note B4.
+; The pointer table entry is |1AE4BA:29D2| dw Song21_Segment4_Track1.
 Song21_Segment4_Track1:
 |1AECB3:31CB| db $ED, $A0 ; set channel volume
 |1AECB5:31CD| db $E0, $0A ; set instrument - strings B
@@ -21025,6 +23089,8 @@ Song21_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name duration, params, play note, initiate gradual tempo change, duration. The last data line is |1AECE0:31F8| db $9F ; play note G3.
+; The pointer table entry is |1AE4BC:29D4| dw Song21_Segment4_Track2.
 Song21_Segment4_Track2:
 |1AECD0:31E8| db $60, $7D ; duration, params
 |1AECD2:31EA| db $A1 ; play note A3
@@ -21043,6 +23109,8 @@ Song21_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 10 data lines. Trailing comments name call segment subroutine, rest, duration, params, play note. The last data line is |1AECEE:3206| db $B7 ; play note G5.
+; The pointer table entry is |1AE4BE:29D6| dw Song21_Segment4_Track3.
 Song21_Segment4_Track3:
 |1AECE1:31F9| db $EF : dw Song21_Sub_38B8 : db $01 ; call segment subroutine
 |1AECE5:31FD| db $C9 ; rest
@@ -21057,6 +23125,8 @@ Song21_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, rest, duration, duration, params, play note. The last data line is |1AED03:321B| db $BB ; play note B5.
+; The pointer table entry is |1AE4C0:29D8| dw Song21_Segment4_Track4.
 Song21_Segment4_Track4:
 |1AECEF:3207| db $EF : dw Song21_Sub_38B8 : db $01 ; call segment subroutine
 |1AECF3:320B| db $C9 ; rest
@@ -21078,6 +23148,8 @@ Song21_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AED1A:3232| db $B2 ; play note D5.
+; The pointer table entry is |1AE4C2:29DA| dw Song21_Segment4_Track5.
 Song21_Segment4_Track5:
 |1AED04:321C| db $EF : dw Song21_Sub_380B : db $01 ; call segment subroutine
 |1AED08:3220| db $48 ; duration
@@ -21099,6 +23171,8 @@ Song21_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name call segment subroutine, rest, duration, duration, params, play note. The last data line is |1AED2E:3246| db $BE ; play note D6.
+; The pointer table entry is |1AE4C4:29DC| dw Song21_Segment4_Track6.
 Song21_Segment4_Track6:
 |1AED1B:3233| db $EF : dw Song21_Sub_38B8 : db $01 ; call segment subroutine
 |1AED1F:3237| db $C9 ; rest
@@ -21119,6 +23193,8 @@ Song21_Segment4_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, rest, duration, duration, params, play note. The last data line is |1AED43:325B| db $C9 ; rest.
+; The pointer table entry is |1AE4C6:29DE| dw Song21_Segment4_Track7.
 Song21_Segment4_Track7:
 |1AED2F:3247| db $EF : dw Song21_Sub_38B8 : db $01 ; call segment subroutine
 |1AED33:324B| db $C9 ; rest
@@ -21140,6 +23216,8 @@ Song21_Segment4_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 32 data lines. Trailing comments name initiate gradual tempo change, set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE4C8:29E0| dw Song21_Segment7_Track0.
 Song21_Segment7_Track0:
 |1AED44:325C| db $E8, $5A, $1A ; initiate gradual tempo change
 |1AED47:325F| db $E0, $0A ; set instrument - strings B
@@ -21176,6 +23254,8 @@ Song21_Segment7_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 33 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, call segment subroutine. The last data line is |1AEDAF:32C7| db $B0 ; play note C5.
+; The pointer table entry is |1AE4CA:29E2| dw Song21_Segment7_Track1.
 Song21_Segment7_Track1:
 |1AED7A:3292| db $E0, $0A ; set instrument - strings B
 |1AED7C:3294| db $ED, $A0 ; set channel volume
@@ -21213,6 +23293,8 @@ Song21_Segment7_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 21 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration. The last data line is |1AEDCB:32E3| db $8C ; play note C2.
+; The pointer table entry is |1AE4CC:29E4| dw Song21_Segment7_Track2.
 Song21_Segment7_Track2:
 |1AEDB0:32C8| db $E0, $09 ; set instrument - strings A
 |1AEDB2:32CA| db $ED, $DC ; set channel volume
@@ -21238,6 +23320,8 @@ Song21_Segment7_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 19 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration, call segment subroutine. The last data line is |1AEDEF:3307| db $EF : dw Song21_Sub_3611 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE4CE:29E6| dw Song21_Segment7_Track3.
 Song21_Segment7_Track3:
 |1AEDCC:32E4| db $E0, $0A ; set instrument - strings B
 |1AEDCE:32E6| db $ED, $B4 ; set channel volume
@@ -21261,6 +23345,8 @@ Song21_Segment7_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, call segment subroutine, play note. The last data line is |1AEE0B:3323| db $A4 ; play note C4.
+; The pointer table entry is |1AE4D0:29E8| dw Song21_Segment7_Track4.
 Song21_Segment7_Track4:
 |1AEDF3:330B| db $E0, $0A ; set instrument - strings B
 |1AEDF5:330D| db $ED, $8C ; set channel volume
@@ -21281,6 +23367,8 @@ Song21_Segment7_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, call segment subroutine, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE4D8:29F0| dw Song21_SegmentB_Track0.
 Song21_SegmentB_Track0:
 |1AEE0C:3324| db $ED, $8C ; set channel volume
 |1AEE0E:3326| db $E0, $11 ; set instrument - trumpet
@@ -21292,6 +23380,8 @@ Song21_SegmentB_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 16 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, duration, rest, call segment subroutine. The last data line is |1AEE37:334F| db $EF : dw Song21_Sub_3800 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE4DA:29F2| dw Song21_SegmentB_Track1.
 Song21_SegmentB_Track1:
 |1AEE1F:3337| db $ED, $B4 ; set channel volume
 |1AEE21:3339| db $E0, $0A ; set instrument - strings B
@@ -21312,6 +23402,8 @@ Song21_SegmentB_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, params, play note. The last data line is |1AEE44:335C| db $93 ; play note G2.
+; The pointer table entry is |1AE4DC:29F4| dw Song21_SegmentB_Track2.
 Song21_SegmentB_Track2:
 |1AEE3B:3353| db $60, $7D ; duration, params
 |1AEE3D:3355| db $95 ; play note A2
@@ -21325,6 +23417,8 @@ Song21_SegmentB_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 37 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine, play note. The last data line is |1AEE72:338A| db $AF ; play note B4.
+; The pointer table entry is |1AE4DE:29F6| dw Song21_SegmentB_Track3.
 Song21_SegmentB_Track3:
 |1AEE45:335D| db $E0, $0A ; set instrument - strings B
 |1AEE47:335F| db $ED, $64 ; set channel volume
@@ -21366,6 +23460,8 @@ Song21_SegmentB_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 30 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, call segment subroutine. The last data line is |1AEE9A:33B2| db $B7 ; play note G5.
+; The pointer table entry is |1AE4E0:29F8| dw Song21_SegmentB_Track4.
 Song21_SegmentB_Track4:
 |1AEE73:338B| db $E0, $0A ; set instrument - strings B
 |1AEE75:338D| db $ED, $64 ; set channel volume
@@ -21400,6 +23496,8 @@ Song21_SegmentB_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 31 data lines. Trailing comments name set channel volume, set panning, duration, params, play note, duration, rest, call segment subroutine. The last data line is |1AEEBC:33D4| db $EF : dw Song21_Sub_3829 : db $01 ; call segment subroutine.
+; The pointer table entry is |1AE4E2:29FA| dw Song21_SegmentB_Track5.
 Song21_SegmentB_Track5:
 |1AEE9B:33B3| db $ED, $C8 ; set channel volume
 |1AEE9D:33B5| db $E1, $08 ; set panning - leaning right
@@ -21435,6 +23533,8 @@ Song21_SegmentB_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 4 data lines. Trailing comments name call segment subroutine, play note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE4E8:2A00| dw Song21_SegmentC_Track0.
 Song21_SegmentC_Track0:
 |1AEEC0:33D8| db $EF : dw Song21_Sub_3838 : db $01 ; call segment subroutine
 |1AEEC4:33DC| db $EF : dw Song21_Sub_3870 : db $01 ; call segment subroutine
@@ -21443,6 +23543,8 @@ Song21_SegmentC_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 20 data lines. Trailing comments name set channel volume, set instrument, enable vibrato, set panning, call segment subroutine, duration, play note. The last data line is |1AEEE6:33FE| db $AB ; play note G4.
+; The pointer table entry is |1AE4EA:2A02| dw Song21_SegmentC_Track1.
 Song21_SegmentC_Track1:
 |1AEECA:33E2| db $ED, $B4 ; set channel volume
 |1AEECC:33E4| db $E0, $0A ; set instrument - strings B
@@ -21467,6 +23569,8 @@ Song21_SegmentC_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name duration, params, play note, initiate gradual tempo change, duration. The last data line is |1AEEF7:340F| db $93 ; play note G2.
+; The pointer table entry is |1AE4EC:2A04| dw Song21_SegmentC_Track2.
 Song21_SegmentC_Track2:
 |1AEEE7:33FF| db $60, $7D ; duration, params
 |1AEEE9:3401| db $95 ; play note A2
@@ -21485,6 +23589,8 @@ Song21_SegmentC_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 41 data lines. Trailing comments name set instrument, set channel volume, set panning, call segment subroutine, play note, duration. The last data line is |1AEF29:3441| db $AF ; play note B4.
+; The pointer table entry is |1AE4EE:2A06| dw Song21_SegmentC_Track3.
 Song21_SegmentC_Track3:
 |1AEEF8:3410| db $E0, $0A ; set instrument - strings B
 |1AEEFA:3412| db $ED, $64 ; set channel volume
@@ -21530,6 +23636,8 @@ Song21_SegmentC_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 35 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, call segment subroutine, duration. The last data line is |1AEF59:3471| db $B5 ; play note F5.
+; The pointer table entry is |1AE4F0:2A08| dw Song21_SegmentC_Track4.
 Song21_SegmentC_Track4:
 |1AEF2A:3442| db $E0, $0A ; set instrument - strings B
 |1AEF2C:3444| db $ED, $64 ; set channel volume
@@ -21569,6 +23677,8 @@ Song21_SegmentC_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 17 data lines. Trailing comments name call segment subroutine, duration, play note. The last data line is |1AEF70:3488| db $B2 ; play note D5.
+; The pointer table entry is |1AE4F2:2A0A| dw Song21_SegmentC_Track5.
 Song21_SegmentC_Track5:
 |1AEF5A:3472| db $EF : dw Song21_Sub_380B : db $01 ; call segment subroutine
 |1AEF5E:3476| db $48 ; duration
@@ -21590,6 +23700,8 @@ Song21_SegmentC_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set song volume, configure EON, EVOLL, EVOLR, configure EDL, EFB, FIR, set song tempo, set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, sustain current note, initiate gradual song volume change, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE4F8:2A10| dw Song21_Unused0_Track0.
 Song21_Unused0_Track0:
 |1AEF71:3489| db $E5, $C8 ; set song volume
 |1AEF73:348B| db $F5, $FF, $28, $28 ; configure EON, EVOLL, EVOLR
@@ -21613,6 +23725,8 @@ Song21_Unused0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name call segment subroutine, sustain current note. The last data line is |1AEF9B:34B3| db $C8 ; sustain current note.
+; The pointer table entry is |1AE4FA:2A12| dw Song21_Unused0_Track1.
 Song21_Unused0_Track1:
 |1AEF96:34AE| db $EF : dw Song21_Sub_36A5 : db $01 ; call segment subroutine
 |1AEF9A:34B2| db $C8 ; sustain current note
@@ -21620,6 +23734,8 @@ Song21_Unused0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 5 data lines. Trailing comments name call segment subroutine, play note, sustain current note. The last data line is |1AEFA3:34BB| db $C8 ; sustain current note.
+; The pointer table entry is |1AE4FC:2A14| dw Song21_Unused0_Track2.
 Song21_Unused0_Track2:
 |1AEF9C:34B4| db $EF : dw Song21_Sub_36C0 : db $01 ; call segment subroutine
 |1AEFA0:34B8| db $96 ; play note A#2
@@ -21629,6 +23745,8 @@ Song21_Unused0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 3 data lines. Trailing comments name call segment subroutine, play note, sustain current note. The last data line is |1AEFA9:34C1| db $C8 ; sustain current note.
+; The pointer table entry is |1AE4FE:2A16| dw Song21_Unused0_Track3.
 Song21_Unused0_Track3:
 |1AEFA4:34BC| db $EF : dw Song21_Sub_36CE : db $01 ; call segment subroutine
 |1AEFA8:34C0| db $AF ; play note B4
@@ -21636,6 +23754,8 @@ Song21_Unused0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 7 data lines. Trailing comments name call segment subroutine, play note, duration. The last data line is |1AEFB3:34CB| db $A3 ; play note B3.
+; The pointer table entry is |1AE500:2A18| dw Song21_Unused0_Track4.
 Song21_Unused0_Track4:
 |1AEFAA:34C2| db $EF : dw Song21_Sub_36E9 : db $01 ; call segment subroutine
 |1AEFAE:34C6| db $BB ; play note B5
@@ -21647,6 +23767,8 @@ Song21_Unused0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 10 data lines. Trailing comments name call segment subroutine, duration, rest, play note. The last data line is |1AEFC0:34D8| db $9D ; play note F3.
+; The pointer table entry is |1AE502:2A1A| dw Song21_Unused0_Track5.
 Song21_Unused0_Track5:
 |1AEFB4:34CC| db $EF : dw Song21_Sub_36FB : db $01 ; call segment subroutine
 |1AEFB8:34D0| db $08 ; duration
@@ -21661,6 +23783,8 @@ Song21_Unused0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 9 data lines. Trailing comments name call segment subroutine, rest, duration, play note. The last data line is |1AEFCC:34E4| db $9A ; play note D3.
+; The pointer table entry is |1AE504:2A1C| dw Song21_Unused0_Track6.
 Song21_Unused0_Track6:
 |1AEFC1:34D9| db $EF : dw Song21_Sub_3718 : db $01 ; call segment subroutine
 |1AEFC5:34DD| db $C9 ; rest
@@ -21674,6 +23798,8 @@ Song21_Unused0_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 13 data lines. Trailing comments name call segment subroutine, duration, rest, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The pointer table entry is |1AE506:2A1E| dw Song21_Unused0_Track7.
 Song21_Unused0_Track7:
 |1AEFCD:34E5| db $EF : dw Song21_Sub_3733 : db $01 ; call segment subroutine
 |1AEFD1:34E9| db $18 ; duration
@@ -21691,6 +23817,12 @@ Song21_Unused0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 34 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE521:2A39| db $EF : dw Song21_Sub_34F5 : db $01.
+; The source line is |1AE549:2A61| db $EF : dw Song21_Sub_34F5 : db $01.
+; The source line is |1AE6DE:2BF6| db $EF : dw Song21_Sub_34F5 : db $01.
+; The source line is |1AE959:2E71| db $EF : dw Song21_Sub_34F5 : db $01.
+; The source line is |1AE98C:2EA4| db $EF : dw Song21_Sub_34F5 : db $01.
 Song21_Sub_34F5:
 |1AEFDD:34F5| db $10, $3D ; duration, params
 |1AEFDF:34F7| db $AB ; play note G4
@@ -21729,6 +23861,15 @@ Song21_Sub_34F5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE525:2A3D| db $EF : dw Song21_Sub_3525 : db $01.
+; The source line is |1AE54D:2A65| db $EF : dw Song21_Sub_3525 : db $01.
+; The source line is |1AE6E2:2BFA| db $EF : dw Song21_Sub_3525 : db $01.
+; The source line is |1AE712:2C2A| db $EF : dw Song21_Sub_3525 : db $01.
+; The source line is |1AE95D:2E75| db $EF : dw Song21_Sub_3525 : db $01.
+; The source line is |1AE990:2EA8| db $EF : dw Song21_Sub_3525 : db $01.
+; The source line is |1AED66:327E| db $EF : dw Song21_Sub_3525 : db $01.
+; The source line is |1AED9B:32B3| db $EF : dw Song21_Sub_3525 : db $01.
 Song21_Sub_3525:
 |1AF00D:3525| db $24, $6D ; duration, params
 |1AF00F:3527| db $B0 ; play note C5
@@ -21769,6 +23910,10 @@ Song21_Sub_3525:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 34 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE596:2AAE| db $EF : dw Song21_Sub_3557 : db $01.
+; The source line is |1AE751:2C69| db $EF : dw Song21_Sub_3557 : db $01.
+; The source line is |1AE9D9:2EF1| db $EF : dw Song21_Sub_3557 : db $01.
 Song21_Sub_3557:
 |1AF03F:3557| db $10, $3D ; duration, params
 |1AF041:3559| db $A3 ; play note B3
@@ -21807,6 +23952,11 @@ Song21_Sub_3557:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 36 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE59A:2AB2| db $EF : dw Song21_Sub_3587 : db $01.
+; The source line is |1AE755:2C6D| db $EF : dw Song21_Sub_3587 : db $01.
+; The source line is |1AE9DD:2EF5| db $EF : dw Song21_Sub_3587 : db $01.
+; The source line is |1AEDEB:3303| db $EF : dw Song21_Sub_3587 : db $01.
 Song21_Sub_3587:
 |1AF06F:3587| db $24, $6D ; duration, params
 |1AF071:3589| db $A9 ; play note F4
@@ -21847,6 +23997,10 @@ Song21_Sub_3587:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE5BA:2AD2| db $EF : dw Song21_Sub_35B9 : db $01.
+; The source line is |1AE620:2B38| db $EF : dw Song21_Sub_35B9 : db $01.
+; The source line is |1AE767:2C7F| db $EF : dw Song21_Sub_35B9 : db $01.
 Song21_Sub_35B9:
 |1AF0A1:35B9| db $18 ; duration
 |1AF0A2:35BA| db $C9 ; rest
@@ -21858,6 +24012,10 @@ Song21_Sub_35B9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE5BE:2AD6| db $EF : dw Song21_Sub_35C0 : db $01.
+; The source line is |1AE76B:2C83| db $EF : dw Song21_Sub_35C0 : db $01.
+; The source line is |1AEE04:331C| db $EF : dw Song21_Sub_35C0 : db $01.
 Song21_Sub_35C0:
 |1AF0A8:35C0| db $48 ; duration
 |1AF0A9:35C1| db $C9 ; rest
@@ -21872,6 +24030,8 @@ Song21_Sub_35C0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE5DD:2AF5| db $EF : dw Song21_Sub_35CB : db $01.
 Song21_Sub_35CB:
 |1AF0B3:35CB| db $60 ; duration
 |1AF0B4:35CC| db $C9 ; rest
@@ -21885,6 +24045,11 @@ Song21_Sub_35CB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 6 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE5F2:2B0A| db $EF : dw Song21_Sub_35D4 : db $01.
+; The source line is |1AE610:2B28| db $EF : dw Song21_Sub_35D4 : db $01.
+; The source line is |1AEC08:3120| db $EF : dw Song21_Sub_35D4 : db $01.
+; The source line is |1AEC22:313A| db $EF : dw Song21_Sub_35D4 : db $01.
 Song21_Sub_35D4:
 |1AF0BC:35D4| db $30, $7D ; duration, params
 |1AF0BE:35D6| db $89 ; play note A1
@@ -21895,6 +24060,10 @@ Song21_Sub_35D4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 4 data lines. Trailing comments name duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE656:2B6E| db $EF : dw Song21_Sub_35DB : db $01.
+; The source line is |1AEC7B:3193| db $EF : dw Song21_Sub_35DB : db $01.
+; The source line is |1AEE33:334B| db $EF : dw Song21_Sub_35DB : db $01.
 Song21_Sub_35DB:
 |1AF0C3:35DB| db $60 ; duration
 |1AF0C4:35DC| db $C9 ; rest
@@ -21903,6 +24072,8 @@ Song21_Sub_35DB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 8 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE686:2B9E| db $EF : dw Song21_Sub_35DF : db $03.
 Song21_Sub_35DF:
 |1AF0C7:35DF| db $48 ; duration
 |1AF0C8:35E0| db $A4 ; play note C4
@@ -21915,6 +24086,8 @@ Song21_Sub_35DF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 30 data lines. Trailing comments name duration, play note, duration, params, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE70E:2C26| db $EF : dw Song21_Sub_35E7 : db $01.
 Song21_Sub_35E7:
 |1AF0CF:35E7| db $18 ; duration
 |1AF0D0:35E8| db $B0 ; play note C5
@@ -21949,6 +24122,9 @@ Song21_Sub_35E7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE759:2C71| db $EF : dw Song21_Sub_3611 : db $01.
+; The source line is |1AEDEF:3307| db $EF : dw Song21_Sub_3611 : db $01.
 Song21_Sub_3611:
 |1AF0F9:3611| db $18, $3D ; duration, params
 |1AF0FB:3613| db $A4 ; play note C4
@@ -21967,6 +24143,9 @@ Song21_Sub_3611:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 31 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE782:2C9A| db $EF : dw Song21_Sub_3623 : db $01.
+; The source line is |1AE7A8:2CC0| db $EF : dw Song21_Sub_3623 : db $01.
 Song21_Sub_3623:
 |1AF10B:3623| db $48, $7D ; duration, params
 |1AF10D:3625| db $AB ; play note G4
@@ -22002,6 +24181,10 @@ Song21_Sub_3623:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 34 data lines. Trailing comments name duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE87B:2D93| db $EF : dw Song21_Sub_364D : db $01.
+; The source line is |1AE88A:2DA2| db $EF : dw Song21_Sub_364D : db $01.
+; The source line is |1AE8A1:2DB9| db $EF : dw Song21_Sub_364D : db $01.
 Song21_Sub_364D:
 |1AF135:364D| db $0C, $5D ; duration, params
 |1AF137:364F| db $B4 ; play note E5
@@ -22040,6 +24223,10 @@ Song21_Sub_364D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 34 data lines. Trailing comments name duration, params, play note, sustain current note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE886:2D9E| db $EF : dw Song21_Sub_3670 : db $01.
+; The source line is |1AE88F:2DA7| db $EF : dw Song21_Sub_3670 : db $01.
+; The source line is |1AE8A6:2DBE| db $EF : dw Song21_Sub_3670 : db $01.
 Song21_Sub_3670:
 |1AF158:3670| db $0C, $5D ; duration, params
 |1AF15A:3672| db $B7 ; play note G5
@@ -22078,6 +24265,9 @@ Song21_Sub_3670:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 11 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE893:2DAB| db $EF : dw Song21_Sub_3693 : db $01.
+; The source line is |1AE8AA:2DC2| db $EF : dw Song21_Sub_3693 : db $01.
 Song21_Sub_3693:
 |1AF17B:3693| db $E0, $09 ; set instrument - strings A
 |1AF17D:3695| db $ED, $C8 ; set channel volume
@@ -22093,6 +24283,9 @@ Song21_Sub_3693:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE8FF:2E17| db $EF : dw Song21_Sub_36A5 : db $01.
+; The source line is |1AEF96:34AE| db $EF : dw Song21_Sub_36A5 : db $01.
 Song21_Sub_36A5:
 |1AF18D:36A5| db $E0, $09 ; set instrument - strings A
 |1AF18F:36A7| db $ED, $C8 ; set channel volume
@@ -22116,6 +24309,9 @@ Song21_Sub_36A5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE906:2E1E| db $EF : dw Song21_Sub_36C0 : db $01.
+; The source line is |1AEF9C:34B4| db $EF : dw Song21_Sub_36C0 : db $01.
 Song21_Sub_36C0:
 |1AF1A8:36C0| db $E0, $09 ; set instrument - strings A
 |1AF1AA:36C2| db $ED, $DC ; set channel volume
@@ -22127,6 +24323,9 @@ Song21_Sub_36C0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name set instrument, set channel volume, enable vibrato, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE90F:2E27| db $EF : dw Song21_Sub_36CE : db $01.
+; The source line is |1AEFA4:34BC| db $EF : dw Song21_Sub_36CE : db $01.
 Song21_Sub_36CE:
 |1AF1B6:36CE| db $E0, $09 ; set instrument - strings A
 |1AF1B8:36D0| db $ED, $C8 ; set channel volume
@@ -22150,6 +24349,9 @@ Song21_Sub_36CE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE916:2E2E| db $EF : dw Song21_Sub_36E9 : db $01.
+; The source line is |1AEFAA:34C2| db $EF : dw Song21_Sub_36E9 : db $01.
 Song21_Sub_36E9:
 |1AF1D1:36E9| db $E0, $0F ; set instrument - harp
 |1AF1D3:36EB| db $ED, $B4 ; set channel volume
@@ -22168,6 +24370,9 @@ Song21_Sub_36E9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 25 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE922:2E3A| db $EF : dw Song21_Sub_36FB : db $01.
+; The source line is |1AEFB4:34CC| db $EF : dw Song21_Sub_36FB : db $01.
 Song21_Sub_36FB:
 |1AF1E3:36FB| db $E0, $0F ; set instrument - harp
 |1AF1E5:36FD| db $ED, $B4 ; set channel volume
@@ -22197,6 +24402,9 @@ Song21_Sub_36FB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 23 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE931:2E49| db $EF : dw Song21_Sub_3718 : db $01.
+; The source line is |1AEFC1:34D9| db $EF : dw Song21_Sub_3718 : db $01.
 Song21_Sub_3718:
 |1AF200:3718| db $E0, $0F ; set instrument - harp
 |1AF202:371A| db $ED, $B4 ; set channel volume
@@ -22224,6 +24432,9 @@ Song21_Sub_3718:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 25 data lines. Trailing comments name set instrument, set channel volume, set panning, duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AE93F:2E57| db $EF : dw Song21_Sub_3733 : db $01.
+; The source line is |1AEFCD:34E5| db $EF : dw Song21_Sub_3733 : db $01.
 Song21_Sub_3733:
 |1AF21B:3733| db $E0, $0F ; set instrument - harp
 |1AF21D:3735| db $ED, $B4 ; set channel volume
@@ -22253,6 +24464,9 @@ Song21_Sub_3733:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 65 data lines. Trailing comments name duration, params, play note, duration, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEA58:2F70| db $EF : dw Song21_Sub_3750 : db $01.
+; The source line is |1AEA8D:2FA5| db $EF : dw Song21_Sub_3750 : db $01.
 Song21_Sub_3750:
 |1AF238:3750| db $18, $5D ; duration, params
 |1AF23A:3752| db $B5 ; play note F5
@@ -22322,6 +24536,8 @@ Song21_Sub_3750:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEBC4:30DC| db $EF : dw Song21_Sub_37AC : db $02.
 Song21_Sub_37AC:
 |1AF294:37AC| db $18 ; duration
 |1AF295:37AD| db $C9 ; rest
@@ -22335,6 +24551,9 @@ Song21_Sub_37AC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 55 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEC65:317D| db $EF : dw Song21_Sub_37B5 : db $01.
+; The source line is |1AEE16:332E| db $EF : dw Song21_Sub_37B5 : db $01.
 Song21_Sub_37B5:
 |1AF29D:37B5| db $18 ; duration
 |1AF29E:37B6| db $C9 ; rest
@@ -22394,6 +24613,9 @@ Song21_Sub_37B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 19 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEC69:3181| db $EF : dw Song21_Sub_37ED : db $01.
+; The source line is |1AEE1A:3332| db $EF : dw Song21_Sub_37ED : db $01.
 Song21_Sub_37ED:
 |1AF2D5:37ED| db $18 ; duration
 |1AF2D6:37EE| db $C9 ; rest
@@ -22417,6 +24639,9 @@ Song21_Sub_37ED:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 10 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEC89:31A1| db $EF : dw Song21_Sub_3800 : db $01.
+; The source line is |1AEE37:334F| db $EF : dw Song21_Sub_3800 : db $01.
 Song21_Sub_3800:
 |1AF2E8:3800| db $30 ; duration
 |1AF2E9:3801| db $C9 ; rest
@@ -22431,6 +24656,10 @@ Song21_Sub_3800:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 29 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AECA1:31B9| db $EF : dw Song21_Sub_380B : db $01.
+; The source line is |1AED04:321C| db $EF : dw Song21_Sub_380B : db $01.
+; The source line is |1AEF5A:3472| db $EF : dw Song21_Sub_380B : db $01.
 Song21_Sub_380B:
 |1AF2F3:380B| db $48, $7D ; duration, params
 |1AF2F5:380D| db $B0 ; play note C5
@@ -22464,6 +24693,9 @@ Song21_Sub_380B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 14 data lines. Trailing comments name duration, play note, duration, params, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AECA5:31BD| db $EF : dw Song21_Sub_3829 : db $01.
+; The source line is |1AEEBC:33D4| db $EF : dw Song21_Sub_3829 : db $01.
 Song21_Sub_3829:
 |1AF311:3829| db $30 ; duration
 |1AF312:382A| db $A8 ; play note E4
@@ -22482,6 +24714,9 @@ Song21_Sub_3829:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 55 data lines. Trailing comments name duration, rest, duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AECA9:31C1| db $EF : dw Song21_Sub_3838 : db $01.
+; The source line is |1AEEC0:33D8| db $EF : dw Song21_Sub_3838 : db $01.
 Song21_Sub_3838:
 |1AF320:3838| db $18 ; duration
 |1AF321:3839| db $C9 ; rest
@@ -22541,6 +24776,9 @@ Song21_Sub_3838:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 30 data lines. Trailing comments name duration, rest, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AECAD:31C5| db $EF : dw Song21_Sub_3870 : db $01.
+; The source line is |1AEEC4:33DC| db $EF : dw Song21_Sub_3870 : db $01.
 Song21_Sub_3870:
 |1AF358:3870| db $18 ; duration
 |1AF359:3871| db $C9 ; rest
@@ -22575,6 +24813,9 @@ Song21_Sub_3870:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 41 data lines. Trailing comments name duration, params, play note, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AECBD:31D5| db $EF : dw Song21_Sub_388E : db $01.
+; The source line is |1AEED4:33EC| db $EF : dw Song21_Sub_388E : db $01.
 Song21_Sub_388E:
 |1AF376:388E| db $48, $7D ; duration, params
 |1AF378:3890| db $A8 ; play note E4
@@ -22620,6 +24861,11 @@ Song21_Sub_388E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 12 data lines. Trailing comments name set channel volume, set instrument, set panning, duration, rest, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AECE1:31F9| db $EF : dw Song21_Sub_38B8 : db $01.
+; The source line is |1AECEF:3207| db $EF : dw Song21_Sub_38B8 : db $01.
+; The source line is |1AED1B:3233| db $EF : dw Song21_Sub_38B8 : db $01.
+; The source line is |1AED2F:3247| db $EF : dw Song21_Sub_38B8 : db $01.
 Song21_Sub_38B8:
 |1AF3A0:38B8| db $ED, $8C ; set channel volume
 |1AF3A2:38BA| db $E0, $0F ; set instrument - harp
@@ -22636,6 +24882,9 @@ Song21_Sub_38B8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 7 data lines. Trailing comments name duration, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AED0E:3226| db $EF : dw Song21_Sub_38C7 : db $02.
+; The source line is |1AEF64:347C| db $EF : dw Song21_Sub_38C7 : db $02.
 Song21_Sub_38C7:
 |1AF3AF:38C7| db $48 ; duration
 |1AF3B0:38C8| db $B0 ; play note C5
@@ -22647,6 +24896,9 @@ Song21_Sub_38C7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AED62:327A| db $EF : dw Song21_Sub_38CE : db $01.
+; The source line is |1AED97:32AF| db $EF : dw Song21_Sub_38CE : db $01.
 Song21_Sub_38CE:
 |1AF3B6:38CE| db $20, $7D ; duration, params
 |1AF3B8:38D0| db $B5 ; play note F5
@@ -22669,6 +24921,8 @@ Song21_Sub_38CE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEDE7:32FF| db $EF : dw Song21_Sub_38E8 : db $01.
 Song21_Sub_38E8:
 |1AF3D0:38E8| db $20, $7D ; duration, params
 |1AF3D2:38EA| db $AD ; play note A4
@@ -22691,6 +24945,9 @@ Song21_Sub_38E8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 18 data lines. Trailing comments name duration, params, play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEE4B:3363| db $EF : dw Song21_Sub_3902 : db $01.
+; The source line is |1AEEFE:3416| db $EF : dw Song21_Sub_3902 : db $01.
 Song21_Sub_3902:
 |1AF3EA:3902| db $0C, $5D ; duration, params
 |1AF3EC:3904| db $B0 ; play note C5
@@ -22713,6 +24970,9 @@ Song21_Sub_3902:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEE67:337F| db $EF : dw Song21_Sub_3915 : db $02.
+; The source line is |1AEF1A:3432| db $EF : dw Song21_Sub_3915 : db $04.
 Song21_Sub_3915:
 |1AF3FD:3915| db $B0 ; play note C5
 |1AF3FE:3916| db $B0 ; play note C5
@@ -22726,6 +24986,10 @@ Song21_Sub_3915:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes: 9 data lines. Trailing comments name play note, End. The last commented byte is $00 with trailing comment End.
+; The source line is |1AEE83:339B| db $EF : dw Song21_Sub_391E : db $03.
+; The source line is |1AEF3A:3452| db $EF : dw Song21_Sub_391E : db $03.
+; The source line is |1AEF4A:3462| db $EF : dw Song21_Sub_391E : db $02.
 Song21_Sub_391E:
 |1AF406:391E| db $B4 ; play note E5
 |1AF407:391F| db $B4 ; play note E5
@@ -22739,6 +25003,9 @@ Song21_Sub_391E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Command bytes, including lines that also hold a dw operand: 18 data lines. Trailing comments name play note, End, end of transfer. Directives in the body: site *.
+; The source line is |1AEE87:339F| db $EF : dw Song21_Sub_3927 : db $01.
+; The source line is |1AEF3E:3456| db $EF : dw Song21_Sub_3927 : db $01.
 Song21_Sub_3927:
 |1AF40F:3927| db $B5 ; play note F5
 |1AF410:3928| db $B5 ; play note F5
@@ -22768,11 +25035,14 @@ site *
 ; FREE ROM: 0xDC
 ; including garbage
 ;===================================================================================================
+; No label references these bytes. They follow the SPC end-of-transfer marker.
+; Bytes: $34, $00, $00, $00, $00, $01, $FF, $00, $00, $00, $00, $00
 GARBAGE_1AF424:
 |1AF424| db $34, $00, $00, $00, $00, $01, $FF, $00, $00, $00, $00, $00
 
 ;===================================================================================================
 
+; No label references these $FF bytes.
 NULL_1AF430:
 |1AF430| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |1AF438| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -22866,6 +25136,7 @@ endpool
 ; This handles the animation for waterfalls, such as in Swamp Palace or the waterfall fairy.
 ; Also handles the Ganon Tower and Pyramid opening cutscenes.
 ;===================================================================================================
+; The source line is |06C042| JSL Sprite_37_Waterfall.
 Sprite_37_Waterfall:
 |1AF5A5| PHB
 |1AF5A6| PHK
@@ -22882,11 +25153,14 @@ Sprite_37_Waterfall:
 .main
 |1AF5AD| LDA.w $0E80,X
 |1AF5B0| JSL JumpTableLocal
+; The jump table for |1AF5B0| JSL JumpTableLocal follows.
 |1AF5B4| dw Waterfall
 |1AF5B6| dw BatCrash
 
 ;===================================================================================================
 
+; Code. JSR CheckIfActive_bank1A, then JSL CheckDamageToLink_same_layer_long. BCC .exit skips the rest when carry is clear, and .exit is RTS. When carry is set, LDA.b $8A and CMP.b #$43, and BEQ .on_gt_screen. That path is PHX, JSL AncillaAdd_GTCutscene, PLX, and RTS. The other path is PHX, JSL AncillaAdd_WaterfallSplash, PLX, and the .exit RTS. CheckIfActive_bank1A reads $0CAA,X and $0F00,X only after $0DD0,X equals $09, $0FC1 is zero, and $11 is zero. If $0DD0,X is not $09, or $0FC1 is nonzero, or $11 is nonzero, BNE .inactive pulls the return address without those reads, and RTS returns to this routine's caller. After those three tests, a negative $0CAA,X or a zero $0F00,X goes to .active and RTS returns to Waterfall. When $0CAA,X is not negative and $0F00,X is nonzero, .inactive pulls the return address and RTS returns to this routine's caller. The later pool BatCrash bytes sit after this body and are not this code.
+; The pointer table entry is |1AF5B4| dw Waterfall.
 Waterfall:
 |1AF5B8| JSR CheckIfActive_bank1A
 |1AF5BB| JSL CheckDamageToLink_same_layer_long
@@ -22931,6 +25205,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Play this sound on the last frame
+; The pointer table entry is |1AF5B6| dw BatCrash.
 BatCrash:
 |1AF5D9| JSR SpriteDraw_BatCrash
 |1AF5DC| JSR CheckIfActive_bank1A
@@ -22986,6 +25262,7 @@ BatCrash:
 .timer_running
 |1AF62E| LDA.w $0D80,X
 |1AF631| JSL JumpTableLocal
+; The jump table for |1AF631| JSL JumpTableLocal follows.
 |1AF635| dw BatCrash_Approach
 |1AF637| dw BatCrash_Ascend
 |1AF639| dw BatCrash_DiveBomb
@@ -22994,6 +25271,7 @@ BatCrash:
 ;===================================================================================================
 ; The part of the cutscene where the bat approaches the pyramid.
 ;===================================================================================================
+; The pointer table entry is |1AF635| dw BatCrash_Approach.
 BatCrash_Approach:
 |1AF63D| LDA.w $0D90,X
 |1AF640| ASL A
@@ -23022,6 +25300,9 @@ BatCrash_Approach:
 
 ;===================================================================================================
 
+; Code. LDA.b $1A, AND.b #$07, and BNE .done_Y skips the Y step when any of those bits are set. Otherwise REP #$20, LDA.w .position_y,Y, CMP.w $0FDA, and SEP #$30. BCC .ypos_not_reached does DEC.w $0D40,X. When carry is set, INC.w $0D40,X and BRA .done_Y. At .done_Y, LDA.b $1A, AND.b #$0F, and BNE .exit; otherwise INC.w $0D50,X. .exit is RTS. The word load uses .position_y from pool BatCrash BatCrash_Approach.
+; The source line is |1AF64C| BCS BatCrash_HandleYMovement.
+; The source line is |1AF6C5| JMP.w BatCrash_HandleYMovement.
 #BatCrash_HandleYMovement:
 |1AF660| LDA.b $1A
 |1AF662| AND.b #$07
@@ -23054,6 +25335,7 @@ BatCrash_Approach:
 ;===================================================================================================
 ; Fly the bat off screen to prepare for a divebomb
 ;===================================================================================================
+; The pointer table entry is |1AF637| dw BatCrash_Ascend.
 BatCrash_Ascend:
 |1AF684| LDA.w $0E00,X
 |1AF687| BNE .ascending
@@ -23106,6 +25388,7 @@ BatCrash_Ascend:
 ;===================================================================================================
 ; Portion of the cutscene where the bat crashes downwards.
 ;===================================================================================================
+; The pointer table entry is |1AF639| dw BatCrash_DiveBomb.
 BatCrash_DiveBomb:
 |1AF6C8| LDA.w $0E00,X
 |1AF6CB| BNE .descending
@@ -23136,6 +25419,7 @@ BatCrash_DiveBomb:
 ;===================================================================================================
 ; Just adds a delay before the duck swoops in.
 ;===================================================================================================
+; The pointer table entry is |1AF63B| dw BatCrash_StallTheInevitable.
 BatCrash_StallTheInevitable:
 |1AF6E9| LDA.w $0E00,X
 |1AF6EC| BNE .stayin_alive
@@ -23150,6 +25434,7 @@ BatCrash_StallTheInevitable:
 ;===================================================================================================
 ; This is what actually spawns the bat.
 ;===================================================================================================
+; The source line is |029E9C| JSL SpawnBatCrashCutscene.
 SpawnBatCrashCutscene:
 |1AF6F5| LDA.b #$37 ; SPRITE 37
 |1AF6F7| JSL SpawnSpriteDynamically
@@ -23202,6 +25487,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; This does the smaller table properties
+; The source line is |1AF5E3| JSR BatCrash_DrawHardcodedGarbageMask.
 BatCrash_DrawHardcodedGarbageMask:
 |1AF750| REP #$20
 
@@ -23270,6 +25557,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDY.b #$1D, then loop .next_particle: LDA.w .offset_x,Y to $00, LDA.w .offset_y,Y to $01, LDA.w .speed_x,Y to $02, LDA.w .speed_y,Y to $03, PHY, JSL GarnishSpawn_PyramidDebris, PLY, DEY, and BPL .next_particle. After the loop, LDA.b #$20, STA.w $0EE0,X, and RTS. Those loads use pool BatCrash_SpawnDebris. The later pool SpriteDraw_BatCrash bytes sit after this RTS and are not this code.
+; The source line is |1AF6DF| JSR BatCrash_SpawnDebris.
 BatCrash_SpawnDebris:
 |1AF7E5| LDY.b #$1D
 
@@ -23357,6 +25646,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. REP #$20, then STA.b $90 of #$0960 and STA.b $92 of #$0A78, then SEP #$20. LDA.w $0DE0,X, ASL A twice, ADC.w $0DC0,X, and TAY. LDA.w .pointer_low,Y to $08, LDA.w .pointer_high to $09, LDA.w .obj_count,Y, JSL TabulatedSpriteDraw, and RTS. The loads use pool SpriteDraw_BatCrash, which sits above this label. The later pool SpriteDraw_Drunkard bytes sit after this RTS and are not this code.
+; The source line is |1AF5D9| JSR SpriteDraw_BatCrash.
 SpriteDraw_BatCrash:
 |1AF833| REP #$20
 
@@ -23405,6 +25696,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. PHB, PHK, and PLB. LDA.w $0DC0,X, ASL A, ADC.w $0DC0,X, then ASL A three times, ADC.b #<.oam_groups, and STA.b $08. LDA.b #>.oam_groups, ADC.b #$00, and STA.b $09. LDA.b #$03, STA.b $06, STZ.b $07, and JMP.w SpriteDraw_Drunkard_continue. This body has no RTS or RTL. The later pool SpriteDraw_RaceGameLady bytes sit after that jump and are not this code.
+; The source line is |1EF5F7| JSL SpriteDraw_Drunkard.
 SpriteDraw_Drunkard:
 |1AF88C| PHB
 |1AF88D| PHK
@@ -23463,6 +25756,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. PHB, PHK, and PLB. LDA.b #$02, STA.b $06, and STZ.b $07. LDA.w $0DE0,X, ASL A, ADC.w $0DC0,X, then ASL A four times, ADC.b #<.oam_groups, and STA.b $08. LDA.b #>.oam_groups, ADC.b #$00, and STA.b $09. This body has no jump, call, RTS, or RTL. The next top-level label holds the later draw and RTL.
+; The source line is |05E6BB| JSL SpriteDraw_RaceGameLady.
+; The source line is |0DCB4C| JSL SpriteDraw_RaceGameLady.
+; The source line is |1AFED8| JSL SpriteDraw_RaceGameLady.
 SpriteDraw_RaceGameLady:
 |1AF92C| PHB
 |1AF92D| PHK
@@ -23488,6 +25785,8 @@ SpriteDraw_RaceGameLady:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. JSL TabulatedSpriteDraw.player_deferred, JSL DrawSpriteShadow_long, PLB, and RTL.
+; The source line is |1AF8A9| JMP.w SpriteDraw_Drunkard_continue.
 #SpriteDraw_Drunkard_continue:
 |1AF94A| JSL TabulatedSpriteDraw.player_deferred
 |1AF94E| JSL DrawSpriteShadow_long
@@ -23499,6 +25798,10 @@ SpriteDraw_RaceGameLady:
 ;===================================================================================================
 ; Standard activeness check for sprites
 ;===================================================================================================
+; The source line is |1AF5B8| JSR CheckIfActive_bank1A.
+; The source line is |1AF5DC| JSR CheckIfActive_bank1A.
+; The source line is |1AFC3C| JSR CheckIfActive_bank1A.
+; The source line is |1AFEDC| JSR CheckIfActive_bank1A.
 CheckIfActive_bank1A:
 |1AF954| LDA.w $0DD0,X
 |1AF957| CMP.b #$09 ; SPRITE STATE 09
@@ -23537,6 +25840,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The sprite module handlers are being used to determine how much is spawned!
+; If any worm is alive (9) and another isn't gone, Y=7
+; Or if 2 are dying and 1 is not gone (4+4+n)
+; The source line is |05A3EB| JSL Lanmola_SpawnShrapnel.
 Lanmola_SpawnShrapnel:
 |1AF981| LDY.b #$03
 
@@ -23605,8 +25912,8 @@ Lanmola_SpawnShrapnel:
 |1AF9E5| RTL
 
 ;===================================================================================================
-; Unreachable pickle routine.
-; Nice!
+; No label references this entry.
+; A is sign-extended and added to $0FDA. $0F50 is saved, Cukeman runs, $0F50 is restored, then Get16BitSpriteCoords_long.
 ;===================================================================================================
 UNREACHABLE_1AF9E6:
 |1AF9E6| LDY.b #$00
@@ -23640,6 +25947,8 @@ UNREACHABLE_1AF9E6:
 ; Called every frame before spritedraw for.
 ; Checks for player interaction with a custom hitbox.
 ;===================================================================================================
+; The source line is |06D8B6| JSL Cukeman.
+; The source line is |1AF9FF| JSL Cukeman.
 Cukeman:
 |1AFA0C| LDA.w $0EB0,X
 |1AFA0F| BEQ .exit
@@ -23762,6 +26071,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b #$00, XBA, and LDA.w $0DC0,X. REP #$20, ASL A three times, STA.b $00, ASL A, ADC.b $00, ADC.w #.oam_groups, and STA.b $08. SEP #$20, LDA.b #$03, JSL TabulatedSpriteDraw, and RTS. The add uses .oam_groups from pool SpriteDraw_Cukeman.
+; The source line is |1AFA6C| JSR SpriteDraw_Cukeman.
 SpriteDraw_Cukeman:
 |1AFB0E| LDA.b #$00
 |1AFB10| XBA
@@ -23787,9 +26098,10 @@ SpriteDraw_Cukeman:
 |1AFB2B| RTS
 
 ;===================================================================================================
-; [WTF]
+; Increments SPR0DROP and spawns the dust garnish when the low nibble is 0.
 ; This reuses the stun/key drop flag.
 ;===================================================================================================
+; The source line is |05E9AC| JSL RunningMan_SpawnDustGarnish.
 RunningMan_SpawnDustGarnish:
 |1AFB2C| INC.w $0CBA,X
 
@@ -23906,6 +26218,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Count the number of nonempty slots
+; skips mirror portal
+; Get screen ID, ignoring world of screen
+; The source line is |0681DE| JSL SubstituteAlternateSecret.
 SubstituteAlternateSecret:
 |1AFBDB| PHB
 |1AFBDC| PHK
@@ -23981,8 +26297,9 @@ SubstituteAlternateSecret:
 |1AFC30| RTL
 
 ;===================================================================================================
-; This was the hardest sprite to name.
+; Draws the sprite, returns unless active, checks damage to Link, and can abort movement and repel a dash. A later path requires a lamp, no dash, and a push distance, then advances the push. That later path also requires $7EF3CC equal to $01 and $28 at least $18. The push counter $0ED0,X advances only on alternate frames, and movement runs only when that counter is at least 8.
 ;===================================================================================================
+; The source line is |06A85B| JSL Sprite_EE_CastleMantle.
 Sprite_EE_CastleMantle:
 |1AFC31| PHB
 |1AFC32| PHK
@@ -24084,6 +26401,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b #$20 and JSL AllocateOAMInRegionB. JSL GetScreenCoordinates_long, and BCS .exit skips the draw when carry is set. Otherwise PHX, LDX.b #$05, and loop .next_object writes six OAM entries: LDA.b $00 plus .offset_x,X, LDA.b $02 plus .offset_y,X, .char,X, and .prop,X, then DEX and BPL .next_object. PLX, LDY.b #$02, LDA.b #$05, JSL CorrectOAMEntries_long, and .exit RTS. The table loads use pool SpriteDraw_CastleMantle. The later pool SpriteDraw_Mothula bytes sit after this RTS and are not this code.
+; The source line is |1AFC39| JSR SpriteDraw_CastleMantle.
 SpriteDraw_CastleMantle:
 |1AFCB3| LDA.b #$20
 |1AFCB5| JSL AllocateOAMInRegionB
@@ -24170,6 +26489,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. PHB, PHK, PLB, JSR .draw_her, PLB, and RTL. .draw_her loads $0DC0,X, shifts it in 16-bit mode, ADC.w #.oam_groups into $08, sets $90 to #$0920 and $92 to #$0A68, LDA.b #$08, and JSL TabulatedSpriteDraw. LDA.w $0F00,X and BNE .exit skips the extra objects when that byte is nonzero. Otherwise it adds $0F70,X to $02, loops X from #$08 through .next_object, writes OAM using .offset_x,X, and after Y plus #$0010, CMP.w #$0100 and BCC .off_screeen skips storing #$F0. Then DEX, BPL .next_object, PLX, and .exit RTS. The .offset_x words sit after that RTS. The later pool PurchaseGoldenBee bytes sit after those words and are not this code.
+; The source line is |1EBE82| JSL SpriteDraw_Mothula.
 SpriteDraw_Mothula:
 |1AFDAD| PHB
 |1AFDAE| PHK
@@ -24332,6 +26653,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; spawns 5 sprites
+; all red rupees
+; The source line is |05EB68| JSL PurchaseGoldenBee.
 PurchaseGoldenBee:
 |1AFE88| PHB
 |1AFE89| PHK
@@ -24388,6 +26712,7 @@ PurchaseGoldenBee:
 ;===================================================================================================
 ; Secret powder lady
 ;===================================================================================================
+; The source line is |05E6AF| JSL ChickenLady.
 ChickenLady:
 |1AFECF| JSR .main
 
@@ -24430,6 +26755,7 @@ ChickenLady:
 ; If you're above this guy when he spawns, he won't let you play.
 ; He'll also move left 9 pixels, so you can exit.
 ;===================================================================================================
+; The source line is |068BB9| JSL SpritePrep_DiggingGameGuy.
 SpritePrep_DiggingGameGuy:
 |1AFF00| LDA.w $0D00,X
 |1AFF03| STA.b $00
@@ -24475,11 +26801,14 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTL. The cited branch is BNE EXIT_1AFF3B after LDA.b $11, ORA.w $02E4, and ORA.w $0FC1.
+; The source line is |1AFF44| BNE EXIT_1AFF3B.
 #EXIT_1AFF3B:
 |1AFF3B| RTL
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079FD1| JSL SpawnHammeredSplash.
 SpawnHammeredSplash:
 ; Don't spawn a splash if the game is paused, or during a cutscene
 |1AFF3C| LDA.b $11
@@ -24651,6 +26980,7 @@ SpawnHammeredSplash:
 ;===================================================================================================
 ; FREE ROM: 0x02
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_1AFFFE:
 |1AFFFE| db $FF, $FF
 

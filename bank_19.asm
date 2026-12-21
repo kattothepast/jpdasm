@@ -14,6 +14,10 @@ CREDITS_AUX_POINTER = $2900
 
 ;===================================================================================================
 
+; Data. Transfer header dw $0070, SAMPLE_POINTERS, then 28 word pairs. Trailing comments number the pairs $00 through $1B and name each pair. The cited loads take the low, high, and bank of this address for LoadIntroSongBank, which then calls LoadSongBank. LoadSongBank reads a size word and a destination word from the pointer in $00.
+; The source line is |008901| LDA.b #SamplePointers.
+; The source line is |008905| LDA.b #>SamplePointers.
+; The source line is |008909| LDA.b #^SamplePointers.
 SamplePointers:
 |198000| dw $0070, SAMPLE_POINTERS ; Transfer size, transfer address
 
@@ -52,6 +56,7 @@ site *
 
 ;===================================================================================================
 
+; Data. Transfer header dw $7AA0, SAMPLE_DATA, with the body comment naming transfer size and transfer address, then incbin lines of files under bin/brr/. The site SAMPLE_DATA addresses on those includes match the ARAM start words in the preceding pointer-pair table. LoadSongBank reads a size word and a destination word from the current transfer pointer.
 SampleData:
 |198074| dw $7AA0, SAMPLE_DATA ; Transfer size, transfer address
 
@@ -85,6 +90,7 @@ site *
 
 ;===================================================================================================
 
+; SRCN, ADSR1, ADSR2, GAIN, MULT (big endian)
 InstrumentData:
 |19FB18| dw $00AE, INSTRUMENT_DATA ; Transfer size, transfer address
 
@@ -120,9 +126,12 @@ site INSTRUMENT_DATA
 ;---------------------------------------------------------------------------------------------------
 
 ; stacc and attack table (dumb that it's here)
+; The source line is |19FF77:0BA9| mov.w A, NoteStacc+Y.
 NoteStacc:
 |19FBB2:3D96| db $32, $65, $7F, $98, $B2, $CB, $E5, $FC
 
+; Data. Sixteen bytes on two db lines. The cited SPC700 load reads NoteAttack+Y after A is masked with #$0F and moved to Y, then stores the byte at $0210+X.
+; The source line is |19FF81:0BB3| mov.w A, NoteAttack+Y.
 NoteAttack:
 |19FBBA:3D9E| db $19, $32, $4C, $65, $72, $7F, $8C, $98
 |19FBC2:3DA6| db $A5, $B2, $BF, $CB, $D8, $E5, $F2, $FC
@@ -131,6 +140,7 @@ site *
 
 ;===================================================================================================
 
+; Data. Transfer header dw $0F9E, SPC_ENGINE, then the included SPC700 source. The included file sets site SPC_ENGINE. Song-bank trailers in other banks use dw $0000, SPC_ENGINE as an end-of-transfer address. A whole-word tip search finds no pointer or load of the label SPCEngine.
 SPCEngine:
 |19FBCA| dw $0F9E, SPC_ENGINE ; Transfer size, transfer address
 

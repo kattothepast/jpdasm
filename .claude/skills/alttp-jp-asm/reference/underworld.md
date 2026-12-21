@@ -94,7 +94,7 @@ Each frame calls `JSL HandleRoomLayerEffect` (`$0286A6`), indexes `pool Module07
 ### Related Transition Modules (`bank_02.asm`)
 - `Module0F_SpotlightClose` (`$02987D`): iris close transition (starts with `JSL HandleAllSprites`).
 - `Module10_SpotlightOpen` (`$0299D2`): iris open transition (starts with `JSL HandleAllSprites`).
-- `Module11_UnderworldFallingEntrance` (`$0299F4`): indexes `.vectors` by `SUBSUB` (`$B0`), including `Module_11_00_SetSongAndInit` (`$0299FC`), `Module11_02_LoadEntrance`, `Module11_04_FadeAndLoadQuadrants`, and `Module11_05_LoadQuadrants`.
+- `Module11_UnderworldFallingEntrance` (`$0299F4`): indexes `.vectors` by `SUBSUB` (`$B0`), including `Module11_00_SetSongAndInit` (`$0299FC`), `Module11_02_LoadEntrance`, `Module11_04_FadeAndLoadQuadrants`, and `Module11_05_LoadQuadrants`.
 
 ---
 

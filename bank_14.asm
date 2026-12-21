@@ -1,6 +1,8 @@
 org $148000
 
 ;===================================================================================================
+; Continuation of GFX_47 from bank_13.asm; sheet ends at $1484A6
+;===================================================================================================
 
 |148000| db $FC, $FB, $F8, $F7, $F1
 |148005| db $EF, $E2, $DE, $C4, $BC, $FF, $FE, $FC
@@ -359,6 +361,8 @@ org $148000
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Repeat word, EXT Raw block, Copy past, End of GFX 48. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D008| db ^GFX_48, |00D0E7| db >GFX_48, and |00D1C6| db <GFX_48.
 GFX_48:
 |1484A7| db $0F ; Raw block
 |1484A8| db $E4, $1B, $B4, $4B, $9C, $63, $AE, $31
@@ -716,6 +720,8 @@ GFX_48:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat word, Raw block, Repeat byte, Copy past, EXT Raw block, Increment fill, End of GFX 49. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D009| db ^GFX_49, |00D0E8| db >GFX_49, and |00D1C7| db <GFX_49.
 GFX_49:
 |1488C3| db $4B ; Repeat word
 |1488C4| dw $7EBE
@@ -1212,6 +1218,8 @@ GFX_49:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, Increment fill, Copy past, EXT Repeat byte, EXT Raw block, End of GFX 4A. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D00A| db ^GFX_4A, |00D0E9| db >GFX_4A, and |00D1C8| db <GFX_4A.
 GFX_4A:
 |148D6A| db $06 ; Raw block
 |148D6B| db $FF, $00, $80, $7F, $BF, $40, $A0
@@ -1699,6 +1707,8 @@ GFX_4A:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat word, Raw block, Repeat byte, Copy past, EXT Repeat byte, EXT Raw block, End of GFX 4B. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D00B| db ^GFX_4B, |00D0EA| db >GFX_4B, and |00D1C9| db <GFX_4B.
 GFX_4B:
 |14923F| db $43 ; Repeat word
 |149240| dw $23C4
@@ -2155,6 +2165,8 @@ GFX_4B:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Repeat word, Copy past, EXT Raw block, End of GFX 4C. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D00C| db ^GFX_4C, |00D0EB| db >GFX_4C, and |00D1CA| db <GFX_4C.
 GFX_4C:
 |1496F0| db $0F ; Raw block
 |1496F1| db $70, $8F, $4F, $BF, $B8, $7F, $63, $FF
@@ -2585,6 +2597,8 @@ GFX_4C:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, EXT Raw block, Copy past, End of GFX 4D. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D00D| db ^GFX_4D, |00D0EC| db >GFX_4D, and |00D1CB| db <GFX_4D.
 GFX_4D:
 |149B9A| db $19 ; Raw block
 |149B9B| db $07, $F8, $07, $FB, $FF, $F7, $FF, $EF
@@ -3056,6 +3070,8 @@ GFX_4D:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Repeat word, Copy past, EXT Raw block, End of GFX 4E. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D00E| db ^GFX_4E, |00D0ED| db >GFX_4E, and |00D1CC| db <GFX_4E.
 GFX_4E:
 |14A0DA| db $04 ; Raw block
 |14A0DB| db $07, $FF, $C1, $FF, $F8
@@ -3551,6 +3567,8 @@ GFX_4E:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat word, Repeat byte, Raw block, Copy past, EXT Repeat byte, EXT Raw block, End of GFX 4F. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D00F| db ^GFX_4F, |00D0EE| db >GFX_4F, and |00D1CD| db <GFX_4F.
 GFX_4F:
 |14A600| db $4F ; Repeat word
 |14A601| dw $48C8
@@ -4020,6 +4038,8 @@ GFX_4F:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat byte, Raw block, Repeat word, Copy past, EXT Raw block, End of GFX 50. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D010| db ^GFX_50, |00D0EF| db >GFX_50, and |00D1CE| db <GFX_50.
 GFX_50:
 |14AA2B| db $23 ; Repeat byte
 |14AA2C| db $00
@@ -4467,6 +4487,8 @@ GFX_50:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Raw block, Repeat byte, Raw block, Repeat word, Copy past, End of GFX 51. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D011| db ^GFX_51, |00D0F0| db >GFX_51, and |00D1CF| db <GFX_51.
 GFX_51:
 |14AEBC| db $E0, $21 ; EXT Raw block
 |14AEBE| db $0F, $00, $1C, $04, $3F, $0F, $77, $17
@@ -4971,6 +4993,8 @@ GFX_51:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, Copy past, End of GFX 52. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D012| db ^GFX_52, |00D0F1| db >GFX_52, and |00D1D0| db <GFX_52.
 GFX_52:
 |14B37C| db $02 ; Raw block
 |14B37D| db $C0, $7F, $C1
@@ -5493,6 +5517,8 @@ GFX_52:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Copy past, EXT Raw block, Repeat word, End of GFX 53. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D013| db ^GFX_53, |00D0F2| db >GFX_53, and |00D1D1| db <GFX_53.
 GFX_53:
 |14B7FF| db $0F ; Raw block
 |14B800| db $FF, $00, $B6, $59, $A3, $5D, $EE, $11
@@ -5977,6 +6003,8 @@ GFX_53:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Repeat word, EXT Raw block, Copy past, End of GFX 54. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D014| db ^GFX_54, |00D0F3| db >GFX_54, and |00D1D2| db <GFX_54.
 GFX_54:
 |14BD28| db $11 ; Raw block
 |14BD29| db $3F, $C0, $7F, $80, $8F, $70, $87, $78
@@ -6397,6 +6425,8 @@ GFX_54:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Raw block, Repeat byte, Raw block, Repeat word, Copy past, End of GFX 55. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D015| db ^GFX_55, |00D0F4| db >GFX_55, and |00D1D3| db <GFX_55.
 GFX_55:
 |14C252| db $E0, $2B ; EXT Raw block
 |14C254| db $D9, $39, $CC, $3C, $E6, $9E, $E3, $9F
@@ -6850,6 +6880,8 @@ GFX_55:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Raw block, Repeat word, Raw block, Repeat byte, Copy past, Increment fill, End of GFX 56. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D016| db ^GFX_56, |00D0F5| db >GFX_56, and |00D1D4| db <GFX_56.
 GFX_56:
 |14C749| db $E0, $23 ; EXT Raw block
 |14C74B| db $00, $FF, $03, $FC, $05, $FB, $0A, $F6
@@ -7350,6 +7382,8 @@ GFX_56:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat word, Repeat byte, Raw block, Copy past, End of GFX 57. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D017| db ^GFX_57, |00D0F6| db >GFX_57, and |00D1D5| db <GFX_57.
 GFX_57:
 |14CC2C| db $4E ; Repeat word
 |14CC2D| dw $FF00
@@ -7807,6 +7841,8 @@ GFX_57:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Repeat word, EXT Repeat byte, EXT Raw block, Copy past, End of GFX 58. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D018| db ^GFX_58, |00D0F7| db >GFX_58, and |00D1D6| db <GFX_58.
 GFX_58:
 |14D0E6| db $0F ; Raw block
 |14D0E7| db $FF, $00, $FF, $10, $BB, $54, $C7, $28
@@ -8300,6 +8336,8 @@ GFX_58:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Repeat word, Raw block, Repeat byte, EXT Repeat byte, Copy past, End of GFX 59. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D019| db ^GFX_59, |00D0F8| db >GFX_59, and |00D1D7| db <GFX_59.
 GFX_59:
 |14D440| db $43 ; Repeat word
 |14D441| dw $00FF
@@ -8769,6 +8807,8 @@ GFX_59:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, EXT Raw block, Copy past, Increment fill, End of GFX 5A. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D01A| db ^GFX_5A, |00D0F9| db >GFX_5A, and |00D1D8| db <GFX_5A.
 GFX_5A:
 |14D81B| db $07 ; Raw block
 |14D81C| db $2F, $30, $4D, $CE, $10, $F0, $04, $FC
@@ -9253,6 +9293,8 @@ GFX_5A:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Repeat word, Copy past, EXT Raw block, End of GFX 5B. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D01B| db ^GFX_5B, |00D0FA| db >GFX_5B, and |00D1D9| db <GFX_5B.
 GFX_5B:
 |14DCC3| db $12 ; Raw block
 |14DCC4| db $1B, $1C, $62, $E3, $08, $F8, $23, $FF
@@ -9751,6 +9793,8 @@ GFX_5B:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, Copy past, EXT Raw block, EXT Repeat byte, End of GFX 5C. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D01C| db ^GFX_5C, |00D0FB| db >GFX_5C, and |00D1DA| db <GFX_5C.
 GFX_5C:
 |14E11D| db $03 ; Raw block
 |14E11E| db $C0, $C0, $8F, $9F
@@ -10171,6 +10215,8 @@ GFX_5C:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Repeat byte, Copy past, Increment fill, EXT Repeat byte, End of GFX 5D. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D01D| db ^GFX_5D, |00D0FC| db >GFX_5D, and |00D1DB| db <GFX_5D.
 GFX_5D:
 |14E4BD| db $04 ; Raw block
 |14E4BE| db $0E, $FF, $1E, $FF, $3C
@@ -10560,6 +10606,8 @@ GFX_5D:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Copy past, Repeat byte, EXT Raw block, EXT Repeat byte, End of GFX 5E. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D01E| db ^GFX_5E, |00D0FD| db >GFX_5E, and |00D1DC| db <GFX_5E.
 GFX_5E:
 |14E878| db $05 ; Raw block
 |14E879| db $FF, $00, $D7, $EF, $EB, $F7
@@ -10936,6 +10984,8 @@ GFX_5E:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat word, Copy past, Repeat byte, EXT Repeat byte, End of GFX 5F. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D01F| db ^GFX_5F, |00D0FE| db >GFX_5F, and |00D1DD| db <GFX_5F.
 GFX_5F:
 |14EC63| db $05 ; Raw block
 |14EC64| db $FF, $00, $D7, $EF, $EB, $F7
@@ -11347,6 +11397,8 @@ GFX_5F:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name Raw block, Repeat byte, Repeat word, EXT Raw block, Copy past, End of GFX 60. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D020| db ^GFX_60, |00D0FF| db >GFX_60, and |00D1DE| db <GFX_60.
 GFX_60:
 |14EFC4| db $0F ; Raw block
 |14EFC5| db $FF, $00, $FC, $03, $F8, $07, $F3, $0F
@@ -11763,6 +11815,8 @@ GFX_60:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 61. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D021| db ^GFX_61, |00D100| db >GFX_61, and |00D1DF| db <GFX_61.
 GFX_61:
 |14F4FB| db $E7, $FF ; EXT Repeat byte
 |14F4FD| db $00
@@ -11772,6 +11826,8 @@ GFX_61:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 62. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D022| db ^GFX_62, |00D101| db >GFX_62, and |00D1E0| db <GFX_62.
 GFX_62:
 |14F502| db $E7, $FF ; EXT Repeat byte
 |14F504| db $00
@@ -11781,6 +11837,8 @@ GFX_62:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 63. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D023| db ^GFX_63, |00D102| db >GFX_63, and |00D1E1| db <GFX_63.
 GFX_63:
 |14F509| db $E7, $FF ; EXT Repeat byte
 |14F50B| db $00
@@ -11790,6 +11848,8 @@ GFX_63:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 64. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D024| db ^GFX_64, |00D103| db >GFX_64, and |00D1E2| db <GFX_64.
 GFX_64:
 |14F510| db $E7, $FF ; EXT Repeat byte
 |14F512| db $00
@@ -11799,6 +11859,8 @@ GFX_64:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 65. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D025| db ^GFX_65, |00D104| db >GFX_65, and |00D1E3| db <GFX_65.
 GFX_65:
 |14F517| db $E7, $FF ; EXT Repeat byte
 |14F519| db $00
@@ -11808,6 +11870,8 @@ GFX_65:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 66. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D026| db ^GFX_66, |00D105| db >GFX_66, and |00D1E4| db <GFX_66.
 GFX_66:
 |14F51E| db $E7, $FF ; EXT Repeat byte
 |14F520| db $00
@@ -11817,6 +11881,8 @@ GFX_66:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 67. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D027| db ^GFX_67, |00D106| db >GFX_67, and |00D1E5| db <GFX_67.
 GFX_67:
 |14F525| db $E7, $FF ; EXT Repeat byte
 |14F527| db $00
@@ -11826,6 +11892,8 @@ GFX_67:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 68. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D028| db ^GFX_68, |00D107| db >GFX_68, and |00D1E6| db <GFX_68.
 GFX_68:
 |14F52C| db $E7, $FF ; EXT Repeat byte
 |14F52E| db $00
@@ -11835,6 +11903,8 @@ GFX_68:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 69. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D029| db ^GFX_69, |00D108| db >GFX_69, and |00D1E7| db <GFX_69.
 GFX_69:
 |14F533| db $E7, $FF ; EXT Repeat byte
 |14F535| db $00
@@ -11844,6 +11914,8 @@ GFX_69:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 6A. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D02A| db ^GFX_6A, |00D109| db >GFX_6A, and |00D1E8| db <GFX_6A.
 GFX_6A:
 |14F53A| db $E7, $FF ; EXT Repeat byte
 |14F53C| db $00
@@ -11853,6 +11925,8 @@ GFX_6A:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 6B. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D02B| db ^GFX_6B, |00D10A| db >GFX_6B, and |00D1E9| db <GFX_6B.
 GFX_6B:
 |14F541| db $E7, $FF ; EXT Repeat byte
 |14F543| db $00
@@ -11862,6 +11936,8 @@ GFX_6B:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 6C. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D02C| db ^GFX_6C, |00D10B| db >GFX_6C, and |00D1EA| db <GFX_6C.
 GFX_6C:
 |14F548| db $E7, $FF ; EXT Repeat byte
 |14F54A| db $00
@@ -11871,6 +11947,8 @@ GFX_6C:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 6D. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D02D| db ^GFX_6D, |00D10C| db >GFX_6D, and |00D1EB| db <GFX_6D.
 GFX_6D:
 |14F54F| db $E7, $FF ; EXT Repeat byte
 |14F551| db $00
@@ -11880,6 +11958,8 @@ GFX_6D:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 6E. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D02E| db ^GFX_6E, |00D10D| db >GFX_6E, and |00D1EC| db <GFX_6E.
 GFX_6E:
 |14F556| db $E7, $FF ; EXT Repeat byte
 |14F558| db $00
@@ -11889,6 +11969,8 @@ GFX_6E:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 6F. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D02F| db ^GFX_6F, |00D10E| db >GFX_6F, and |00D1ED| db <GFX_6F.
 GFX_6F:
 |14F55D| db $E7, $FF ; EXT Repeat byte
 |14F55F| db $00
@@ -11898,6 +11980,8 @@ GFX_6F:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Repeat byte, End of GFX 70. The stream ends in this body window with a terminating $FF. Cited background load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D030| db ^GFX_70, |00D10F| db >GFX_70, and |00D1EE| db <GFX_70.
 GFX_70:
 |14F564| db $E7, $FF ; EXT Repeat byte
 |14F566| db $00
@@ -11907,6 +11991,8 @@ GFX_70:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Raw block, Copy past, Raw block, Repeat byte, Repeat word, End of GFX 7F. The stream ends in this body window with a terminating $FF. Cited sprite load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D03F| db ^GFX_7F, |00D11E| db >GFX_7F, and |00D1FD| db <GFX_7F.
 GFX_7F:
 |14F56B| db $E0, $2F ; EXT Raw block
 |14F56D| db $07, $00, $0F, $07, $1D, $0C, $19, $08
@@ -12290,6 +12376,8 @@ GFX_7F:
 
 ;===================================================================================================
 
+; Data. Compressed byte stream whose body comments name EXT Raw block, Repeat byte, Copy past, Raw block, Repeat word, Increment fill, EXT Repeat byte. This file's body window does not contain the terminating $FF; the stream continues at the start of bank_15.asm until that file's End of GFX comment. Cited sprite load-table bytes store the bank, high, and low of this address.
+; The load table entries are |00D040| db ^GFX_80, |00D11F| db >GFX_80, and |00D1FE| db <GFX_80.
 GFX_80:
 |14FB43| db $E0, $2F ; EXT Raw block
 |14FB45| db $00, $00, $44, $00, $CF, $00, $DF, $08

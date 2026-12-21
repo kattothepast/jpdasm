@@ -3,6 +3,9 @@ org $078000
 ;===================================================================================================
 ; Link's main handler
 ;===================================================================================================
+; The source line is |028849| JSL Link.
+; The source line is |029BA8| JSL Link.
+; The source line is |02A499| JSL Link.
 Link:
 |078000| PHB
 |078001| PHK
@@ -45,6 +48,67 @@ PlayLinkSFX1Panned:
 
 ;===================================================================================================
 
+; Code. JSR GetLinkSFXPan; STA.w $012E; RTS. Return instructions in this body: RTS.
+; The source line is |0780C0| JSR PlayLinkSFX2Panned.
+; The source line is |078323| JSR PlayLinkSFX2Panned.
+; The source line is |078371| JSR PlayLinkSFX2Panned.
+; The source line is |078770| JSR PlayLinkSFX2Panned.
+; The source line is |0787A6| JSR PlayLinkSFX2Panned.
+; The source line is |0787B9| JSR PlayLinkSFX2Panned.
+; The source line is |078960| JSR PlayLinkSFX2Panned.
+; The source line is |0789C3| JSR PlayLinkSFX2Panned.
+; The source line is |078A83| JSR PlayLinkSFX2Panned.
+; The source line is |078DE2| JSR PlayLinkSFX2Panned.
+; The source line is |078E36| JSR PlayLinkSFX2Panned.
+; The source line is |07901A| JSR PlayLinkSFX2Panned.
+; The source line is |0795BB| JSR PlayLinkSFX2Panned.
+; The source line is |0795CC| JSR PlayLinkSFX2Panned.
+; The source line is |0796D6| JSR PlayLinkSFX2Panned.
+; The source line is |079DDA| JSR PlayLinkSFX2Panned.
+; The source line is |079DE1| JSR PlayLinkSFX2Panned.
+; The source line is |079E46| JSR PlayLinkSFX2Panned.
+; The source line is |079FCE| JSR PlayLinkSFX2Panned.
+; The source line is |07A084| JSR PlayLinkSFX2Panned.
+; The source line is |07A29A| JSR PlayLinkSFX2Panned.
+; The source line is |07A394| JSR PlayLinkSFX2Panned.
+; The source line is |07A3AE| JSR PlayLinkSFX2Panned.
+; The source line is |07A3E9| JSR PlayLinkSFX2Panned.
+; The source line is |07A454| JSR PlayLinkSFX2Panned.
+; The source line is |07A47B| JSR PlayLinkSFX2Panned.
+; The source line is |07A525| JSR PlayLinkSFX2Panned.
+; The source line is |07A606| JSR PlayLinkSFX2Panned.
+; The source line is |07A72C| JSR PlayLinkSFX2Panned.
+; The source line is |07A736| JSR PlayLinkSFX2Panned.
+; The source line is |07A947| JSR PlayLinkSFX2Panned.
+; The source line is |07AD7F| JSR PlayLinkSFX2Panned.
+; The source line is |07AD99| JSR PlayLinkSFX2Panned.
+; The source line is |07ADA0| JSR PlayLinkSFX2Panned.
+; The source line is |07ADF4| JSR PlayLinkSFX2Panned.
+; The source line is |07AE3A| JSR PlayLinkSFX2Panned.
+; The source line is |07B00F| JSR PlayLinkSFX2Panned.
+; The source line is |07B0BF| JSR PlayLinkSFX2Panned.
+; The source line is |07B420| JSR PlayLinkSFX2Panned.
+; The source line is |07BBEE| JSR PlayLinkSFX2Panned.
+; The source line is |07BC29| JSR PlayLinkSFX2Panned.
+; The source line is |07BF32| JSR PlayLinkSFX2Panned.
+; The source line is |07BFEF| JSR PlayLinkSFX2Panned.
+; The source line is |07C07F| JSR PlayLinkSFX2Panned.
+; The source line is |07C6CA| JSR PlayLinkSFX2Panned.
+; The source line is |07C981| JSR PlayLinkSFX2Panned.
+; The source line is |07C9DD| JSR PlayLinkSFX2Panned.
+; The source line is |07CA4F| JSR PlayLinkSFX2Panned.
+; The source line is |07CAAC| JSR PlayLinkSFX2Panned.
+; The source line is |07D122| JSR PlayLinkSFX2Panned.
+; The source line is |07D15F| JSR PlayLinkSFX2Panned.
+; The source line is |07D1A1| JSR PlayLinkSFX2Panned.
+; The source line is |07D1AC| JSR PlayLinkSFX2Panned.
+; The source line is |07D1D4| JSR PlayLinkSFX2Panned.
+; The source line is |07D1DF| JSR PlayLinkSFX2Panned.
+; The source line is |07ED90| JSR PlayLinkSFX2Panned.
+; The source line is |07F26D| JSR PlayLinkSFX2Panned.
+; The source line is |07F274| JSR PlayLinkSFX2Panned.
+; The source line is |07F35D| JSR PlayLinkSFX2Panned.
+; The source line is |07F364| JSR PlayLinkSFX2Panned.
 PlayLinkSFX2Panned:
 |078028| JSR GetLinkSFXPan
 |07802B| STA.w $012E
@@ -53,6 +117,26 @@ PlayLinkSFX2Panned:
 
 ;===================================================================================================
 
+; Code. JSR GetLinkSFXPan; STA.w $012F; RTS. Return instructions in this body: RTS.
+; The source line is |078189| JSR PlayLinkSFX3Panned.
+; The source line is |0784C7| JSR PlayLinkSFX3Panned.
+; The source line is |078FF1| JSR PlayLinkSFX3Panned.
+; The source line is |079219| JSR PlayLinkSFX3Panned.
+; The source line is |0793C6| JSR PlayLinkSFX3Panned.
+; The source line is |0799B7| JSR PlayLinkSFX3Panned.
+; The source line is |07A371| JSR PlayLinkSFX3Panned.
+; The source line is |07A4E3| JSR PlayLinkSFX3Panned.
+; The source line is |07A51B| JSR PlayLinkSFX3Panned.
+; The source line is |07A5BB| JSR PlayLinkSFX3Panned.
+; The source line is |07A5FB| JSR PlayLinkSFX3Panned.
+; The source line is |07A6AA| JSR PlayLinkSFX3Panned.
+; The source line is |07A721| JSR PlayLinkSFX3Panned.
+; The source line is |07A84F| JSR PlayLinkSFX3Panned.
+; The source line is |07A88D| JSR PlayLinkSFX3Panned.
+; The source line is |07AF80| JSR PlayLinkSFX3Panned.
+; The source line is |07BB94| JSR PlayLinkSFX3Panned.
+; The source line is |07C1C3| JSR PlayLinkSFX3Panned.
+; The source line is |07C621| JSR PlayLinkSFX3Panned.
 PlayLinkSFX3Panned:
 |07802F| JSR GetLinkSFXPan
 |078032| STA.w $012F
@@ -61,6 +145,10 @@ PlayLinkSFX3Panned:
 
 ;===================================================================================================
 
+; Code. STA.w $0CF8; JSL CalculateLinkSFXPan; ORA.w $0CF8; RTS. Return instructions in this body: RTS. The body window also contains pool LinkControlHandler, which is named for a later label and is not this label's data.
+; The source line is |078021| JSR GetLinkSFXPan.
+; The source line is |078028| JSR GetLinkSFXPan.
+; The source line is |07802F| JSR GetLinkSFXPan.
 GetLinkSFXPan:
 |078036| STA.w $0CF8
 
@@ -110,6 +198,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; kill Link if he has 0 HP or >=21
+; The source line is |078019| JSR LinkControlHandler.
 LinkControlHandler:
 |07807F| LDA.w $0373 ; is damage queued for Link?
 |078082| BEQ .no_damage
@@ -214,6 +304,8 @@ LinkControlHandler:
 
 ;===================================================================================================
 
+; check player 2 B for debug cheats
+; The pointer table entry is |078041| dw LinkState_Default.
 LinkState_Default:
 |078109| JSR CacheCameraPropertiesIfOutdoors
 
@@ -242,7 +334,7 @@ LinkState_Default:
 ;---------------------------------------------------------------------------------------------------
 
 .no_bunny
-|078129| STZ.w $02CA ; I have no clue TODO set related to $0302 which is ????
+|078129| STZ.w $02CA ; PUSHFALL
 
 |07812C| LDA.b $4D
 |07812E| BEQ .not_recoiling
@@ -250,6 +342,7 @@ LinkState_Default:
 ;---------------------------------------------------------------------------------------------------
 
 ; state 1D continues from here
+; The source line is |07B406| BRL HandleLinkFromState1D.
 #HandleLinkFromState1D:
 |078130| STZ.w $0301
 |078133| STZ.w $037A
@@ -537,7 +630,7 @@ LinkState_Default:
 ;---------------------------------------------------------------------------------------------------
 
 .finish_up
-; TODO analyze and verify these
+; After direction is chosen, run diagonal collision, apply velocity, then cardinal collision
 |0782B5| JSR HandleLinkDiagonalCollision
 |0782B8| JSL HandleLinkVelocity
 |0782BC| JSR HandleLinkCardinalCollision
@@ -557,6 +650,8 @@ LinkState_Default:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. CLC; RTS. Return instructions in this body: RTS.
+; The source line is |0782DA| BEQ EXIT_0782D2.
 #EXIT_0782D2:
 |0782D2| CLC
 
@@ -564,6 +659,9 @@ LinkState_Default:
 
 ;===================================================================================================
 
+; Code. LDA.w $03F5 (temp bunny timer); ORA.w $03F6; BEQ EXIT_0782D2; LDA.w $03F7; BNE .tick_timer; LDA.b $5D (if we're already a bunny, don't do anything); CMP.b #$17 (LINKSTATE 17); BEQ .exit_clear_timer; CMP.b #$1C (LINKSTATE 1C); BEQ .exit_clear_timer; LDA.w $0309; AND.b #$02; BEQ .ignore_carry; STZ.w $0308; .ignore_carry; LDA.w $0308; AND.b #$80; PHA; JSL ResetLinkProperties_A; PLA; STA.w $0308; LDX.b #$04; .next_ancilla; LDA.w $0C4A,X; CMP.b #$30 (ANCILLA 30); BEQ .kill_ancilla; CMP.b #$31 (ANCILLA 31); BNE .skip_ancilla; .kill_ancilla; STZ.w $0C4A,X; .skip_ancilla; DEX; BPL .next_ancilla; JSR CancelDash; LDY.b #$04; LDA.b #$23 (ANCILLA 23); JSL AncillaAdd_CapePoof; LDA.b #$14 (SFX2.14); JSR PlayLinkSFX2Panned; LDA.b #$14; STA.w $02E2; LDA.b #$01; STA.w $037B; STA.w $03F7; LDA.b #$0C; STA.b $4B; .tick_timer; DEC.w $02E2; BPL .dont_revert; LDA.b #$1C (LINKSTATE 1C); STA.b $5D; LDA.b #$01; STA.w $02E0; STA.b $56; JSL RefreshEquipmentPalettes_bunny; STZ.b $4B; STZ.w $037B; STZ.w $03F7; BRA .dont_revert; .exit_clear_timer; STZ.w $03F5; STZ.w $03F6; CLC; RTS; .dont_revert; SEC; RTS. Return instructions in this body: RTS.
+; The source line is |07811A| JSR HandleBunnyTransformation.
+; The source line is |078F83| JSR HandleBunnyTransformation.
 HandleBunnyTransformation:
 |0782D4| LDA.w $03F5 ; temp bunny timer
 |0782D7| ORA.w $03F6
@@ -675,6 +773,8 @@ HandleBunnyTransformation:
 
 ;===================================================================================================
 
+; Code. LDA.w $03F5; ORA.w $03F6; BNE .delay_change_back; LDY.b #$04; LDA.b #$23 (ANCILLA 23); JSL AncillaAdd_CapePoof; LDA.b #$15 (SFX2.15); JSR PlayLinkSFX2Panned; LDA.b #$20; STA.w $02E2; LDA.b #$00 (LINKSTATE 00); STA.b $5D; JSL ResetLinkProperties_C; STZ.w $03F7; STZ.b $56; STZ.w $02E0; JSL RefreshEquipmentPalettes_sword_and_mail; STZ.w $03F7; BRL LinkState_Default. This body has no RTS, RTL, or RTI. The last instruction is BRL LinkState_Default. These local targets are branched to but are not defined in this body window: .delay_change_back.
+; The pointer table entry is |078079| dw LinkState_TemporaryBunny.
 LinkState_TemporaryBunny:
 |07835F| LDA.w $03F5
 |078362| ORA.w $03F6
@@ -708,6 +808,7 @@ LinkState_TemporaryBunny:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this RTS.
 #UNREACHABLE_078393:
 |078393| RTS
 
@@ -722,6 +823,8 @@ LinkState_TemporaryBunny:
 
 ;===================================================================================================
 
+; check for ice
+; The pointer table entry is |07806F| dw LinkState_Bunny.
 LinkState_Bunny:
 |07839B| JSR CacheCameraPropertiesIfOutdoors
 
@@ -734,7 +837,7 @@ LinkState_Bunny:
 |0783A9| STA.w $037F
 
 .dont_toggle_oob
-|0783AC| STZ.w $02CA
+|0783AC| STZ.w $02CA ; PUSHFALL
 
 |0783AF| LDA.w $0345
 |0783B2| BNE LinkState_Bunny.recache
@@ -886,6 +989,8 @@ LinkState_Bunny:
 
 ;===================================================================================================
 
+; Code. LDA.b $4D; BEQ .no_recoil; STZ.w $0301; STZ.w $037A; STZ.w $020B; STZ.w $0350; STZ.w $030D; STZ.w $030E; STZ.w $030A; STZ.b $3B; STZ.w $0308; STZ.w $0309; STZ.w $0376; STZ.b $48; LDA.b $50; AND.b #$FE; STA.b $50; STZ.b $25; LDA.w $0360; BEQ .no_zapping; JSR ResetSwordAndItemUsage; LDA.b #$01; STA.w $037B; STZ.w $0300; LDA.b #$02; STA.b $3D; STZ.b $2E; LDA.b $67; AND.b #$F0; STA.b $67; LDA.b #$2B (SFX3.2B); JSR PlayLinkSFX3Panned; LDA.b #$07 (LINKSTATE 07); STA.b $5D; BRL LinkState_Zapped; .no_zapping; LDA.b #$02 (LINKSTATE 02); STA.b $5D; BRL LinkState_Recoil; .no_recoil; LDA.b #$FF; STA.b $24; STA.b $25; STA.b $29; STZ.w $02C6; LDA.b $46; BEQ .definitely_no_recoil; STZ.w $030D; STZ.w $030E; STZ.w $030A; STZ.b $3B; STZ.w $0308; STZ.w $0309; STZ.w $0376; LDA.b $3A; AND.b #$80; BNE .dont_allow_turn; LDA.b $50; AND.b #$FE; STA.b $50; .dont_allow_turn; BRL HandleRecoilAndTimer; .definitely_no_recoil; JSR HandleAPress; LDA.b $F0; AND.b #$0F; BNE .pressing_d_pad; STA.b $30; STA.b $31; STA.b $67; STA.b $26; STZ.b $2E; LDA.b $48; AND.b #$F6; STA.b $48; LDX.b #$20; STX.w $0371; LDX.b #$13; STX.w $0375; BRA .handle_the_animation; .pressing_d_pad; STA.b $67; CMP.b $26; BEQ .directions_do_match; STZ.b $2A; STZ.b $2B; STZ.b $6B; STZ.b $48; LDX.b #$20; STX.w $0371; LDX.b #$13; STX.w $0375; .directions_do_match; STA.b $26; .handle_the_animation; JSL HandleLinkAnimation_FullLongEntry; STZ.w $0302; JSR HandleIndoorCameraAndDoors; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |078071| dw LinkState_HoldingBigRock.
 LinkState_HoldingBigRock:
 |07847B| LDA.b $4D
 |07847D| BEQ .no_recoil
@@ -1049,6 +1154,8 @@ LinkState_HoldingBigRock:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.w #$00C0; STA.b $3C; SEP #$20; LDA.b #$19 (LINKSTATE 19); STA.b $5D; LDA.b #$01; STA.w $037B; STA.w $0FFC; RTL. Return instructions in this body: RTL.
+; The source line is |05F417| JSL StartEtherTabletCutscene.
 StartEtherTabletCutscene:
 |078554| REP #$20
 
@@ -1068,6 +1175,8 @@ StartEtherTabletCutscene:
 
 ;===================================================================================================
 
+; Code. STZ.b $4D; STZ.b $46; STZ.w $0373; REP #$20; DEC.b $3C; LDA.b $3C; BMI .spinning; BEQ .spawn_medallion; CMP.w #$00A0; BEQ .add_lightning; CMP.w #$00BF; BEQ .sword_up; SEP #$20; RTS; .spinning; SEP #$20; STZ.b $3C; STZ.b $3D; RTS; .sword_up; SEP #$20; LDA.b #$01; STA.w $03EF; RTS; .spawn_medallion; SEP #$20; LDX.b #$00; LDY.b #$04; LDA.b #$29 (ANCILLA 29); JSL AncillaAdd_FallingPrize; LDA.b #$01; STA.w $02E4; STZ.w $0FFC; RTS; .add_lightning; SEP #$20; LDA.b $20; PHA; LDA.b $21; PHA; LDA.b $22; PHA; LDA.b $23; PHA; LDA.b #$37; STA.b $20; LDA.b #$00; STA.b $21; LDA.b #$B0; STA.b $22; LDA.b #$06; STA.b $23; LDY.b #$00; LDA.b #$18 (ANCILLA 18); JSL AncillaAdd_EtherSpell; PLA; STA.b $23; PLA; STA.b $22; PLA; STA.b $21; PLA; STA.b $20; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |078073| dw LinkState_ReceivingEther.
 LinkState_ReceivingEther:
 |07856A| STZ.b $4D
 |07856C| STZ.b $46
@@ -1179,6 +1288,8 @@ LinkState_ReceivingEther:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.w #$00E0; STA.b $3C; SEP #$20; LDA.b #$1A (LINKSTATE 1A); STA.b $5D; LDA.b #$01; STA.w $037B; STA.w $0112; RTL. Return instructions in this body: RTL.
+; The source line is |05F3AD| JSL StartBombosTabletCutscene.
 StartBombosTabletCutscene:
 |0785DF| REP #$20
 
@@ -1198,6 +1309,8 @@ StartBombosTabletCutscene:
 
 ;===================================================================================================
 
+; Code. STZ.b $4D; STZ.b $46; STZ.w $0373; REP #$20; DEC.b $3C; LDA.b $3C; BMI .spinning; BEQ .spawn_medallion; CMP.w #$00A0; BEQ .EXPLOSION; CMP.w #$00DF; BEQ .sword_up; SEP #$20; RTS; .sword_up; SEP #$20; LDA.b #$01; STA.w $03EF; RTS; .spinning; SEP #$20; STZ.b $3C; STZ.b $3D; RTS; .spawn_medallion; SEP #$20; LDY.b #$04; LDX.b #$05; LDA.b #$29 (ANCILLA 29); JSL AncillaAdd_FallingPrize; LDA.b #$01; STA.w $02E4; RTS; .EXPLOSION; SEP #$20; LDA.b $20; PHA; LDA.b $21; PHA; LDA.b $22; PHA; LDA.b $23; PHA; LDA.b #$B0; STA.b $20; LDA.b #$0E; STA.b $21; LDA.b #$78; STA.b $22; LDA.b #$03; STA.b $23; LDY.b #$00; LDA.b #$19 (ANCILLA 19); JSL AncillaAdd_BombosSpell; PLA; STA.b $23; PLA; STA.b $22; PLA; STA.b $21; PLA; STA.b $20; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |078075| dw LinkState_ReceivingBombos.
 LinkState_ReceivingBombos:
 |0785F5| STZ.b $4D
 |0785F7| STZ.b $46
@@ -1304,6 +1417,8 @@ LinkState_ReceivingBombos:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.w #$0001; STA.b $3C; SEP #$20; LDA.b #$1B (LINKSTATE 1B); STA.b $5D; RTL. Return instructions in this body: RTL.
+; The source line is |1EE0C5| JSL InitiateDesertCutscene.
 InitiateDesertCutscene:
 |078667| REP #$20
 
@@ -1319,6 +1434,8 @@ InitiateDesertCutscene:
 
 ;===================================================================================================
 
+; Code. DEC.b $3C; LDA.b $3C; BNE .delay; LDA.b #$00 (LINKSTATE 00); STA.b $5D; JSR PerformDesertPrayer; .delay; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |078077| dw LinkState_ReadingDesertTablet.
 LinkState_ReadingDesertTablet:
 |078675| DEC.b $3C
 
@@ -1336,6 +1453,7 @@ LinkState_ReadingDesertTablet:
 ;===================================================================================================
 ; This is dumb and hacky
 ;===================================================================================================
+; The source line is |07801C| JSR HandleSomariaAndGraves.
 HandleSomariaAndGraves:
 |078683| LDA.b $1B
 |078685| BNE .ignore_graves
@@ -1384,20 +1502,21 @@ HandleSomariaAndGraves:
 ;===================================================================================================
 ; State 0x02 and 0x06
 ;===================================================================================================
+; The pointer table entries are |078045| dw LinkState_Recoil and |07804D| dw LinkState_Recoil.
 LinkState_Recoil:
-; cache coordinates
-; not sure why this is interleaved?
-|0786AF| LDA.b $20
-|0786B1| STA.b $3E
+; Cache POSY/POSX. The stores look interleaved because CALC keeps the low bytes
+; in $3E/$3F and the high bytes in $40/$41.
+|0786AF| LDA.b $20 ; POSY
+|0786B1| STA.b $3E ; CALCYL
 
 |0786B3| LDA.b $21
-|0786B5| STA.b $40
+|0786B5| STA.b $40 ; CALCYH
 
-|0786B7| LDA.b $22
-|0786B9| STA.b $3F
+|0786B7| LDA.b $22 ; POSX
+|0786B9| STA.b $3F ; CALCXL
 
 |0786BB| LDA.b $23
-|0786BD| STA.b $41
+|0786BD| STA.b $41 ; CALCXH
 
 |0786BF| JSR HandleChangeInZVelocity
 
@@ -1435,8 +1554,8 @@ LinkState_Recoil:
 .no_deep_water_interaction
 |0786F0| INC.w $02C6
 
-; TODO??
-|0786F3| LDA.w $02C6
+; BOUNCESHIFT ($02C6) counts bounce steps; 4 ends the bounce
+|0786F3| LDA.w $02C6 ; BOUNCESHIFT
 |0786F6| CMP.b #$04
 |0786F8| BEQ .done_bouncing
 
@@ -1459,6 +1578,14 @@ LinkState_Recoil:
 
 ;===================================================================================================
 
+; Code. STZ.b $68; STZ.b $69; STZ.b $6A; JSR HandleLinkRecoiling; DEC.b $46; LDA.b $46; BEQ .delay; .airborne; BRL HandleLinkRecoilVelocity; .delay; INC A; STA.b $46; LDA.b $24; AND.b #$FE; BEQ .no_height; BPL .airborne; .no_height; LDA.b $29; BPL .airborne; LDA.b $4D; BNE .not_special_recoil; BRL HandleLinkRecoilVelocity_and_reset; .not_special_recoil; STZ.w $037B; LDA.b $5D; STA.b $72; LDA.b $5D; CMP.b #$06 (LINKSTATE 06); BEQ .jumping; STZ.b $3C; STZ.b $3A; STZ.b $3D; STZ.b $79; .jumping; JSR SplashUponLanding; LDA.w $02E0; BEQ .not_bunny; LDA.w $0345; BEQ .not_bunny; BRL CheckLayerForChange.preserve_layer; .not_bunny; LDA.w $02F8; BEQ .no_guaranteed_thud; STZ.w $02F8; BRA .play_thud; .no_guaranteed_thud; LDA.b $72; CMP.b #$02 (LINKSTATE 02); BEQ .skip_thud_sfx; LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BEQ .skip_thud_sfx; .play_thud; LDA.b #$21 (SFX2.21); JSR PlayLinkSFX2Panned; .skip_thud_sfx; LDY.b $5D; CPY.b #$04 (LINKSTATE 04); BNE .not_swimming; JSR ForciblyUnequipCape_quietly; LDA.b $1B; BEQ .dont_swap_layers; LDA.b $72; CMP.b #$02 (LINKSTATE 02); BEQ .dont_swap_layers; LDA.l $7EF356; BEQ .dont_swap_layers; LDA.b #$01; STA.b $EE; .dont_swap_layers; LDA.b #$15 (ANCILLA 15); LDY.b #$00; JSL AncillaAdd_Splash; .not_swimming; LDY.b #$00; JSR TileDetect_MainHandler; LDA.w $0357; AND.b #$01; BEQ .not_in_thick_grass; LDA.b #$1A (SFX2.1A); JSR PlayLinkSFX2Panned; .not_in_thick_grass; LDA.w $0359; AND.b #$01; BEQ .skip_sploosh_sfx; LDA.w $012E; CMP.b #$24 (SFX2.24); BEQ .skip_sploosh_sfx; LDA.b #$1C (SFX2.1C); JSR PlayLinkSFX2Panned; .skip_sploosh_sfx; LDA.w $0341; AND.b #$01; BEQ CheckLayerForChange; LDA.b #$04 (LINKSTATE 04); STA.b $5D; JSR SetToDeepWater; JSR ResetSwordAndItemUsage; LDA.b #$15 (ANCILLA 15); LDY.b #$00; JSL AncillaAdd_Splash. This body has no RTS, RTL, or RTI. The last instruction is JSL AncillaAdd_Splash, so this path continues past the body window.
+; The source line is |078206| BRL HandleRecoilAndTimer.
+; The source line is |0783F8| BRL HandleRecoilAndTimer.
+; The source line is |078507| BRL HandleRecoilAndTimer.
+; The source line is |0786C9| BPL HandleRecoilAndTimer.
+; The source line is |0786CD| BPL HandleRecoilAndTimer.
+; The source line is |078704| BNE HandleRecoilAndTimer.
+; The source line is |07A864| JSR HandleRecoilAndTimer.
 HandleRecoilAndTimer:
 |07870B| STZ.b $68
 |07870D| STZ.b $69
@@ -1617,6 +1744,10 @@ HandleRecoilAndTimer:
 
 ;===================================================================================================
 
+; Code. LDA.b $EE; CMP.b #$02; BNE .dont_reset_layer; STZ.b $EE; .dont_reset_layer; LDA.w $047A; BEQ .preserve_layer; JSL HandleLayerChange; .preserve_layer; STZ.b $24; STZ.b $25; STZ.b $4D; STZ.b $5E; STZ.b $50; STZ.w $0301; STZ.w $037A; STZ.w $0300; STZ.w $037B; STZ.w $0360; STZ.b $27; STZ.b $28. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $28, so this path continues past the body window.
+; The source line is |0786ED| BRL CheckLayerForChange.
+; The source line is |078755| BRL CheckLayerForChange.preserve_layer.
+; The source line is |0787C1| BEQ CheckLayerForChange.
 CheckLayerForChange:
 |0787D5| LDA.b $EE
 |0787D7| CMP.b #$02
@@ -1651,12 +1782,16 @@ CheckLayerForChange:
 
 ;===================================================================================================
 
+; Code. STZ.b $2E; STZ.b $46. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $46, so this path continues past the body window.
+; The source line is |078730| BRL HandleLinkRecoilVelocity_and_reset.
 HandleLinkRecoilVelocity_and_reset:
 |078803| STZ.b $2E
 |078805| STZ.b $46
 
 ;===================================================================================================
 
+; Code. LDA.b $5D; CMP.b #$05 (LINKSTATE 05); BEQ .icy_or_low_timer; LDA.b $46; CMP.b #$21; BCC .icy_or_low_timer; DEC.w $02C5; BPL .delay_flagging; LSR A; LSR A; LSR A; LSR A; STA.w $02C5; .icy_or_low_timer; JSR FlagWalkDirections; LDA.b $5D; CMP.b #$06 (LINKSTATE 06); BEQ .find_spot; JSR HandleLinkDiagonalCollision; LDA.b $67; AND.b #$03; BNE .going_horizontally; STZ.b $28; .going_horizontally; LDA.b $67; AND.b #$0C; BNE .find_spot; STZ.b $27; .find_spot; JSL FinalizeMovement; .delay_flagging; LDA.b $5D; CMP.b #$06 (LINKSTATE 06); BEQ .jumping_out_of_water; JSR HandleLinkCardinalCollision; STZ.w $0302; .jumping_out_of_water; JSR HandleIndoorCameraAndDoors; LDA.b $24; BEQ .not_airborne; CMP.b #$E0; BCC .skip_pit_detect; .not_airborne; JSR TileDetect_BigArea; LDA.b $59; AND.b #$0F; CMP.b #$0F; BNE .skip_pit_detect; LDA.b #$01 (LINKSTATE 01); STA.b $5D; LDA.b #$04; STA.b $5E; .skip_pit_detect; STZ.b $25; RTS. Return instructions in this body: RTS.
+; The source line is |07871A| BRL HandleLinkRecoilVelocity.
 HandleLinkRecoilVelocity:
 |078807| LDA.b $5D
 |078809| CMP.b #$05 ; LINKSTATE 05
@@ -1742,6 +1877,7 @@ HandleLinkRecoilVelocity:
 ;===================================================================================================
 ; Appears completely unused
 ;===================================================================================================
+; The pointer table entry is |07804B| dw LinkState_OnIce.
 LinkState_OnIce:
 |07886C| LDA.b $1B
 |07886E| BNE .indoors
@@ -1908,6 +2044,9 @@ LinkState_OnIce:
 ;===================================================================================================
 ; Does what's on the tin.
 ;===================================================================================================
+; The source line is |0786BF| JSR HandleChangeInZVelocity.
+; The source line is |078DC7| JSR HandleChangeInZVelocity.preset.
+; The source line is |07A6EA| JSR HandleChangeInZVelocity.preset.
 HandleChangeInZVelocity:
 |078920| LDX.b #$02
 
@@ -1937,6 +2076,11 @@ HandleChangeInZVelocity:
 
 ;===================================================================================================
 
+; Code. LDA.b $29; SEC; SBC.b $00; STA.b $29; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07892E| BPL ApplyZSpeedChange.
+; The source line is |078934| BPL ApplyZSpeedChange.
+; The source line is |078987| JSR ApplyZSpeedChange.
+; The source line is |078A13| JSR ApplyZSpeedChange.
 #ApplyZSpeedChange:
 |078940| LDA.b $29
 |078942| SEC
@@ -1948,6 +2092,8 @@ HandleChangeInZVelocity:
 
 ;===================================================================================================
 
+; Code. LDA.b #$01; STA.b $66; STZ.b $50; STZ.b $27; STZ.b $28; STZ.w $0351; LDA.b $46; BNE .continue; LDA.w $0362; BNE .continue; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; JSR FindTileToLandOnSouth; LDA.b $1B; BNE .continue; LDA.b #$02; STA.b $EE; .continue; LDA.w $0362; STA.b $29; LDA.w $0363; STA.w $02C7; LDA.w $0364; STA.b $24; LDA.w $0365; STA.b $25; LDA.b #$02; STA.b $00; JSR ApplyZSpeedChange; JSL FinalizeMovement; LDA.b $29; BPL .adjust_velocity; CMP.b #$A0; BCS .not_maxed_out; LDA.b #$A0; STA.b $29; .not_maxed_out; REP #$20; LDA.b $24; CMP.w #$FFF0; BCC .adjust_velocity; STZ.b $24; SEP #$20; JSR SplashUponLanding; LDA.b $5B; BEQ .not_near_pit; LDA.b #$01 (LINKSTATE 01); STA.b $5D; .not_near_pit; LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BEQ .skip_sfx; CMP.b #$01 (LINKSTATE 01); BEQ .skip_sfx; LDA.w $0345; BNE .skip_sfx; LDA.b #$21 (SFX2.21); JSR PlayLinkSFX2Panned; .skip_sfx; STZ.w $037B; STZ.b $78; STZ.b $4D; LDA.b #$FF; STA.b $29; STA.b $24; STA.b $25; STZ.b $46; LDA.b $1B; BNE .no_layer_reset; STZ.b $EE; .no_layer_reset; BRA .finisher_up; .adjust_velocity; SEP #$20; LDA.w $0364; SEC; SBC.b $24; STA.b $30; .finisher_up; LDA.b $29; STA.w $0362; LDA.w $02C7; STA.w $0363; LDA.b $24; STA.w $0364; LDA.b $25; STA.w $0365; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |078057| dw LinkState_HoppingSouthOW.
 LinkState_HoppingSouthOW:
 |078948| LDA.b #$01
 |07894A| STA.b $66
@@ -2089,6 +2235,10 @@ LinkState_HoppingSouthOW:
 
 ;===================================================================================================
 
+; we won't be swimming
+; The source line is |078B82| BRL LinkState_HandlingJump.
+; The source line is |078CE6| BRL LinkState_HandlingJump.
+; The source line is |078E64| BRL LinkState_HandlingJump.
 LinkState_HandlingJump:
 |0789FF| LDA.w $0362
 |078A02| STA.b $29
@@ -2259,6 +2409,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $21; STA.b $33; LDA.b $20; STA.b $32; SEC; SBC.b $3E; STA.b $30; .next_y; LDA.b $66; ASL A; TAY; REP #$20; LDA.w .offset_x,Y; CLC; ADC.b $20; STA.b $20; SEP #$20; JSR TileDetectOnMovement_Vertical; LDA.w $0343; ORA.b $59; ORA.w $035B; ORA.w $0357; ORA.w $0341; AND.b #$07; CMP.b #$07; BNE .next_y; LDA.w $0341; AND.b #$07; BEQ .didnt_find_water; LDA.b #$01; STA.w $0345; LDA.b $4D; CMP.b #$04; BEQ .leave_recoil_state; LDA.b #$02; STA.b $4D; .leave_recoil_state; LDA.w $0026; STA.w $0340; JSL HaltAcceleration; STZ.w $0376; STZ.b $5E; .didnt_find_water; LDA.b $59; AND.b #$07; BEQ .didnt_find_pit; LDA.b #$09; STA.b $5C; STZ.b $5A; LDA.b #$01; STA.b $5B; .didnt_find_pit; LDA.b $66; ASL A; TAY; REP #$20; LDA.w .offset_y,Y; CLC; ADC.b $20; STA.b $20; SEP #$20; LDA.b $20; STA.b $3E; LDA.b $21; STA.b $40; LDA.b #$01; STA.b $46; LDA.b $24; CMP.b #$F0; BCC .z_coord_fine; LDA.b #$00; .z_coord_fine; STA.b $00; STZ.b $01; REP #$20; LDA.b $20; SEC; SBC.b $32; CLC; ADC.b $00; STA.w $0364; STA.b $24; SEP #$20; RTS. Return instructions in this body: RTS. The body indexes .offset_x, defined at bank_07.asm line 2381, before this label: bank_07.asm line 2382: dw  -8; bank_07.asm line 2383: dw   8. The body indexes .offset_y, defined at bank_07.asm line 2385, before this label: bank_07.asm line 2386: dw -16; bank_07.asm line 2387: dw  16.
+; The source line is |078963| JSR FindTileToLandOnSouth.
+; The source line is |07CA37| JSR FindTileToLandOnSouth.
 FindTileToLandOnSouth:
 |078ACB| LDA.b $21
 |078ACD| STA.b $33
@@ -2382,6 +2535,8 @@ FindTileToLandOnSouth:
 
 ;===================================================================================================
 
+; Code. LDX.b #$01; LDA.b $28; BPL .moving_right; LDX.b #$02; .moving_right; TXA; ORA.b #$04; STA.b $67; STZ.b $50; STZ.b $27; STZ.w $0351; BRL LinkState_HandlingJump. This body has no RTS, RTL, or RTI. The last instruction is BRL LinkState_HandlingJump. The body window also contains pool FindVerticalHopTile, which is named for a later label and is not this label's data.
+; The pointer table entry is |078059| dw LinkState_HoppingHorizontallyOW.
 LinkState_HoppingHorizontallyOW:
 |078B6E| LDX.b #$01
 
@@ -2405,7 +2560,7 @@ LinkState_HoppingHorizontallyOW:
 ;===================================================================================================
 
 pool FindVerticalHopTile
-; TODO verify
+; Indexed by absolute KNBX ($28) >> 4; written to HOPVZ2 ($0362/$0363)
 .speed_z
 |078B85| db $20, $20, $20, $28
 |078B89| db $30, $38, $40, $48
@@ -2418,6 +2573,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $21; STA.b $33; LDA.b $20; STA.b $32; SEC; SBC.b $3E; STA.b $30; LDA.b $66; ASL A; TAY; REP #$20; LDA.w .offset_x,Y; CLC; ADC.b $20; STA.b $20; SEP #$20; JSR TileDetectOnMovement_Vertical; LDA.w $0343; ORA.w $035B; ORA.w $0357; ORA.w $0341; AND.b #$07; CMP.b #$07; BEQ .no_tiles_flagged; LDA.b $33; STA.b $21; LDA.b $32; STA.b $20; LDY.b #$00; LDA.b #$01; STA.b $46; LDA.b $28; BPL .x_speed_positive; LDY.b #$FF; EOR.b #$FF; INC A; .x_speed_positive; LSR A; LSR A; LSR A; LSR A; TAX; LDA.w .speed_z,X; STA.w $0362; STA.w $0363; LDA.w .speed_x,X; CPY.b #$FF; BNE .dont_invert_x_speed; EOR.b #$FF; INC A; .dont_invert_x_speed; STA.b $28; BRA .check_for_water; .no_tiles_flagged; LDA.b $66; ASL A; TAY; REP #$20; LDA.w .offset_y,Y; CLC; ADC.b $20; STA.b $20; SEP #$20; LDA.b $20; STA.b $3E; LDA.b $21; STA.b $40; LDA.b #$01; STA.b $46; LDA.b $24; CMP.b #$FF; BNE .dont_zero_z_coord; LDA.b #$00; .dont_zero_z_coord; STA.b $00; STZ.b $01; REP #$20; LDA.b $20; SEC; SBC.b $32; CLC; ADC.b $00; STA.w $0364; STA.b $24; SEP #$20; .check_for_water; LDA.w $0341; AND.b #$07; BEQ .exit; LDA.b #$02; STA.b $4D. This body has no RTS, RTL, or RTI. The last instruction is STA.b $4D, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .exit. The body indexes .offset_x, defined at bank_07.asm line 2381, before this label: bank_07.asm line 2382: dw  -8; bank_07.asm line 2383: dw   8. The body indexes .speed_z, defined at bank_07.asm line 2543, before this label: bank_07.asm line 2544: db $20, $20, $20, $28; bank_07.asm line 2545: db $30, $38, $40, $48. The body indexes .speed_x, defined at bank_07.asm line 2547, before this label: bank_07.asm line 2548: db $10, $1C, $1C, $1C; bank_07.asm line 2549: db $1C, $1C, $1C, $1C. The body indexes .offset_y, defined at bank_07.asm line 2385, before this label: bank_07.asm line 2386: dw -16; bank_07.asm line 2387: dw  16.
+; The source line is |07CA31| JSR FindVerticalHopTile.
 FindVerticalHopTile:
 |078B95| LDA.b $21
 |078B97| STA.b $33
@@ -2551,6 +2708,10 @@ FindVerticalHopTile:
 
 ;===================================================================================================
 
+; Code. LDA.b #$01; STA.w $0345; LDA.w $0026; STA.w $0340; JSL HaltAcceleration; STZ.w $0376; STZ.b $5E; .exit; RTS. Return instructions in this body: RTS. The body window also contains pool LinkState_0F, which is named for a later label and is not this label's data.
+; The source line is |0786DF| JSR SetToDeepWater.
+; The source line is |0787C7| JSR SetToDeepWater.
+; The source line is |078A4D| JSR SetToDeepWater.
 #SetToDeepWater:
 |078C3E| LDA.b #$01
 |078C40| STA.w $0345
@@ -2592,6 +2753,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDY.b #$03; LDA.b $28; BPL .x_speed_positive; LDY.b #$02; .x_speed_positive; STY.b $66; STZ.b $50; STZ.b $27; STZ.w $0351; LDA.b $46; BNE .proceed_to_jump; LDA.w $0362; BNE .proceed_to_jump; LDA.b $5D; SEC; SBC.b #$0F (LINKSTATE 0F); ASL A; ASL A; STA.b $00; TYA; AND.b #$FD; ASL A; CLC; ADC.b $00; TAX; LDA.b $22; PHA; LDA.b $23; PHA; REP #$20; LDA.b $22; CLC; ADC.w .offset_x,X; STA.b $22; SEP #$20; TXA; LSR A; LSR A; TAX; LDA.w .speed_x,X; CPY.b #$02; BNE .keep_speed_positive; EOR.b #$FF; INC A; .keep_speed_positive; STA.b $28; LDA.b $24; CMP.b #$FF; BNE .dont_zero_z; LDA.b #$00; .dont_zero_z; CLC; ADC.w .offset_z,X; STA.w $0364; STA.b $24; TXA; ASL A; TAX; REP #$20; LDA.w .offset_y,X; CLC; ADC.b $20; STA.b $20; SEP #$20; LDA.b $20; STA.b $3E; LDA.b $21; STA.b $40; PLA; STA.b $23; PLA; STA.b $22; LDA.b $1B; BNE .proceed_to_jump; LDA.b #$02; STA.b $EE; .proceed_to_jump; BRL LinkState_HandlingJump. This body has no RTS, RTL, or RTI. The last instruction is BRL LinkState_HandlingJump. The body window also contains pool FindHorizontalHopTile, which is named for a later label and is not this label's data. The body indexes .offset_x, defined at bank_07.asm line 2711, before this label: bank_07.asm line 2712: dw $FFE8; bank_07.asm line 2713: dw $0018; bank_07.asm line 2714: dw $FFE8; bank_07.asm line 2715: dw $0018. The body indexes .speed_x, defined at bank_07.asm line 2721, before this label: bank_07.asm line 2722: db $10; bank_07.asm line 2723: db $18. The body indexes .offset_z, defined at bank_07.asm line 2725, before this label: bank_07.asm line 2726: db $20; bank_07.asm line 2727: db $50. The body indexes .offset_y, defined at bank_07.asm line 2717, before this label: bank_07.asm line 2718: dw $0020; bank_07.asm line 2719: dw $0050.
+; The pointer table entries are |07805F| dw LinkState_0F and |078061| dw LinkState_0F.
 LinkState_0F:
 |078C63| LDY.b #$03
 
@@ -2727,7 +2890,7 @@ pool FindHorizontalHopTile
 |078CFD| db $1C, $24, $24, $24, $24, $24, $24, $26
 |078D05| db $26, $26, $26, $26, $26, $26, $28, $28
 
-; TODO verify
+; Indexed by absolute distance from Link X to the hop target, >> 3; written to HOPVZ2 ($0362/$0363)
 .speed_z
 |078D0D| db $14, $14, $14, $14, $14, $14, $14, $18
 |078D15| db $18, $20, $20, $20, $24, $24, $24, $26
@@ -2737,6 +2900,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $23; STA.b $33; LDA.b $22; STA.b $32; LDX.b #$07; .find_next; PHX; PHY; REP #$20; LDA.w .offset_x_a,Y; CLC; ADC.b $22; STA.b $22; SEP #$20; LDA.b $66; ASL A; TAY; JSR TileDetectOnMovement_Horizontal; PLY; PLX; LDA.w $0343; ORA.w $035B; ORA.w $0357; ORA.w $0341; ORA.b $59; AND.b #$07; CMP.b #$07; BNE .doesnt_work; LDA.w $0341; AND.b #$07; CMP.b #$07; BNE .water_handled; LDA.b #$01; STA.w $0345; INC A; STA.b $4D; LDA.w $0026; STA.w $0340; STZ.w $02CB; STZ.b $5E; STZ.w $0376; JSR ResetAllAcceleration; BRA .water_handled; .doesnt_work; DEX; BPL .find_next; REP #$20; LDA.w .offset_x_b,Y; CLC; ADC.b $32; STA.b $22; SEP #$20; .water_handled; PHX; REP #$20; LDA.w .offset_x_c,Y; CLC; ADC.b $22; STA.b $22; LDA.b $32; SEC; SBC.b $22; BPL .positive; EOR.w #$FFFF; INC A; .positive; LSR A; LSR A; LSR A; TAX; SEP #$20; LDA.w .speed_x,X; CPY.b #$02; BEQ .dont_invert; EOR.b #$FF; INC A; .dont_invert; STA.b $28; LDA.w .speed_z,X; STA.w $0362; STA.w $0363; PLX; RTS. Return instructions in this body: RTS. The body indexes .offset_x_a, defined at bank_07.asm line 2852, before this label: bank_07.asm line 2853: dw  -8; bank_07.asm line 2854: dw   8. The body indexes .offset_x_b, defined at bank_07.asm line 2856, before this label: bank_07.asm line 2857: dw -32; bank_07.asm line 2858: dw  32. The body indexes .offset_x_c, defined at bank_07.asm line 2860, before this label: bank_07.asm line 2861: dw -16; bank_07.asm line 2862: dw  16. The body indexes .speed_x, defined at bank_07.asm line 2864, before this label: bank_07.asm line 2865: db $14, $14, $14, $18, $18, $18, $18, $1C; bank_07.asm line 2866: db $1C, $24, $24, $24, $24, $24, $24, $26; bank_07.asm line 2867: db $26, $26, $26, $26, $26, $26, $28, $28. The body indexes .speed_z, defined at bank_07.asm line 2870, before this label: bank_07.asm line 2871: db $14, $14, $14, $14, $14, $14, $14, $18; bank_07.asm line 2872: db $18, $20, $20, $20, $24, $24, $24, $26; bank_07.asm line 2873: db $26, $26, $26, $26, $26, $26, $28, $28.
+; The source line is |07CA26| JSR FindHorizontalHopTile.
 FindHorizontalHopTile:
 |078D25| LDA.b $23
 |078D27| STA.b $33
@@ -2860,6 +3025,8 @@ FindHorizontalHopTile:
 
 ;===================================================================================================
 
+; Code. STZ.w $0351; LDA.b #$02; STA.b $00; JSR HandleChangeInZVelocity.preset; JSL FinalizeMovement; LDA.b $24; BPL .exit; JSR SplashUponLanding; LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BEQ .no_sfx; LDA.w $0345; BNE .no_sfx; LDA.b #$21 (SFX2.21); JSR PlayLinkSFX2Panned; .no_sfx; STZ.w $037B; STZ.b $4D; LDA.b #$FF; STA.b $29; STA.b $24; STA.b $25; STZ.b $46; STZ.b $50; .exit; RTS. Return instructions in this body: RTS. The body window also contains pool LinkState_HoppingDiagonallyDownOW, which is named for a later label and is not this label's data.
+; The pointer table entry is |07805B| dw LinkState_HoppingDiagonallyUpOW.
 LinkState_HoppingDiagonallyUpOW:
 |078DC0| STZ.w $0351
 
@@ -2916,6 +3083,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDY.b #$03; LDA.b $28; BPL .down_right; LDY.b #$02; .down_right; STY.b $66; STZ.b $50; STZ.b $27; STZ.w $0351; LDA.b $46; BNE .underworld; LDA.w $0362; BNE .underworld; LDA.b #$01; STA.b $66; PHY; LDA.b $22; PHA; LDA.b $23; PHA; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; JSR FindLandingSpotDiagonallyDown; PLA; STA.b $23; PLA; STA.b $22; PLX; REP #$20; LDA.b $20; SEC; SBC.b $32; LSR A; LSR A; LSR A; TAY; SEP #$20; LDA.w .speed_x,Y; CPX.b #$02; BNE .dont_invert; EOR.b #$FF; INC A; .dont_invert; STA.b $28; LDA.b $1B; BNE .underworld; LDA.b #$02; STA.b $EE; .underworld; BRL LinkState_HandlingJump. This body has no RTS, RTL, or RTI. The last instruction is BRL LinkState_HandlingJump. The body window also contains pool FindLandingSpotDiagonallyDown, which is named for a later label and is not this label's data. The body indexes .speed_x, defined at bank_07.asm line 3051, before this label: bank_07.asm line 3052: db $04, $04, $04, $0A, $0A, $0A, $0B, $12; bank_07.asm line 3053: db $12, $12, $14, $14, $14, $14, $16, $16; bank_07.asm line 3054: db $1A, $1A, $1A, $1A, $1C, $1C, $1C, $1C.
+; The pointer table entry is |07805D| dw LinkState_HoppingDiagonallyDownOW.
 LinkState_HoppingDiagonallyDownOW:
 |078E0F| LDY.b #$03
 
@@ -3018,6 +3187,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $21; STA.b $33; LDA.b $20; STA.b $32; SEC; SBC.b $3E; STA.b $30; .check_next; LDY.b #$00; LDA.b $28; BMI .positive_x_jump; LDY.b #$02; .positive_x_jump; PHY; REP #$20; LDA.w .offset_x,Y; CLC; ADC.b $22; STA.b $22; LDA.b $66; AND.w #$00FF; ASL A; TAY; LDA.w .offset_y,Y; CLC; ADC.b $20; STA.b $20; SEP #$20; JSR TileDetectOnMovement_Vertical; PLY; TYA; LSR A; TAY; LDA.w .detection_masks,Y; STA.b $72; LDA.w $0343; ORA.w $035B; ORA.w $0357; ORA.w $0341; AND.b $72; CMP.b $72; BNE .check_next; LDA.w $0341; AND.b $72; BEQ .didnt_find_water; LDA.b #$01; STA.w $0345; LDA.b #$02; STA.b $4D; LDA.w $0026; STA.w $0340; JSL HaltAcceleration; STZ.b $5E; STZ.w $0376; .didnt_find_water; LDA.b $66; ASL A; TAY; REP #$20; LDA.w .offset_y_2,Y; CLC; ADC.b $20; STA.b $20; SEP #$20; LDA.b $20; STA.b $3E; LDA.b $21; STA.b $40; LDA.b #$01; STA.b $46; LDA.b $24; STA.b $00; STZ.b $01; REP #$20; LDA.b $20; SEC; SBC.b $32; CLC; ADC.b $00; STA.w $0364; STA.b $24; SEP #$20; RTS. Return instructions in this body: RTS. The body indexes .offset_x, defined at bank_07.asm line 3143, before this label: bank_07.asm line 3144: dw $FFF8; bank_07.asm line 3145: dw $0008. The body indexes .offset_y, defined at bank_07.asm line 3147, before this label: bank_07.asm line 3148: dw $FFF7; bank_07.asm line 3149: dw $0009. The body indexes .detection_masks, defined at bank_07.asm line 3155, before this label: bank_07.asm line 3156: db $06; bank_07.asm line 3157: db $03. The body indexes .offset_y_2, defined at bank_07.asm line 3151, before this label: bank_07.asm line 3152: dw $FFE8; bank_07.asm line 3153: dw $0018.
+; The source line is |078E39| JSR FindLandingSpotDiagonallyDown.
+; The source line is |07C470| JSR FindLandingSpotDiagonallyDown.
 FindLandingSpotDiagonallyDown:
 |078E75| LDA.b $21
 |078E77| STA.b $33
@@ -3141,6 +3313,13 @@ FindLandingSpotDiagonallyDown:
 
 ;===================================================================================================
 
+; check for deep water
+; check for some type of recoil
+; set to swim state
+; The source line is |078748| JSR SplashUponLanding.
+; The source line is |0789A7| JSR SplashUponLanding.
+; The source line is |078A73| JSR SplashUponLanding.
+; The source line is |078DD2| JSR SplashUponLanding.
 SplashUponLanding:
 |078F17| PHX
 |078F18| PHY
@@ -3203,6 +3382,10 @@ SplashUponLanding:
 
 ;===================================================================================================
 
+; Data. db $08; db $04; db $02; db $01.
+; The source line is |079081| LDA.w WalkDirectionFlags,X.
+; The source line is |079112| LDA.w WalkDirectionFlags,X.
+; The source line is |07913C| LDA.w WalkDirectionFlags,X.
 WalkDirectionFlags:
 |078F5B| db $08
 |078F5C| db $04
@@ -3211,11 +3394,16 @@ WalkDirectionFlags:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. db $07, $0F, $0F.
+; The source line is |079013| AND.w LinkDashSFXMasks,X.
 LinkDashSFXMasks:
 |078F5F| db $07, $0F, $0F
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. db $FF (0x00 - No follower); db $00 (0x01 - Zelda); db $02 (0x02 - Old man that stops following you); db $00 (0x03 - Unused old man); db $00 (0x04 - Normal old man); db $00 (0x05 - Zelda rescue telepathy); db $00 (0x06 - Blind maiden); db $00 (0x07 - Frogsmith); db $00 (0x08 - Smithy); db $00 (0x09 - Locksmith); db $00 (0x0A - Kiki); db $00 (0x0B - Unused old man); db $00 (0x0C - Purple chest); db $00 (0x0D - Super bomb); db $00 (0x0E - Master Sword telepathy).
+; The source line is |07902A| CMP.w FollowerReactionToDashing,X.
+; The source line is |07B2AA| CMP.w FollowerReactionToDashing,X.
 FollowerReactionToDashing:
 |078F62| db $FF ; 0x00 - No follower
 |078F63| db $00 ; 0x01 - Zelda
@@ -3235,6 +3423,8 @@ FollowerReactionToDashing:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. db $FF (0x00 - No follower); db $00 (0x01 - Zelda); db $03 (0x02 - Old man that stops following you ⇒ FOLLOWER 03); db $00 (0x03 - Unused old man); db $00 (0x04 - Normal old man); db $00 (0x05 - Zelda rescue telepathy); db $00 (0x06 - Blind maiden); db $00 (0x07 - Frogsmith); db $00 (0x08 - Smithy); db $00 (0x09 - Locksmith); db $00 (0x0A - Kiki); db $00 (0x0B - Unused old man); db $00 (0x0C - Purple chest); db $00 (0x0D - Super bomb); db $00 (0x0E - Master Sword telepathy).
+; The source line is |07902F| LDA.w FollowerDashReplacement,X.
 FollowerDashReplacement:
 |078F71| db $FF ; 0x00 - No follower
 |078F72| db $00 ; 0x01 - Zelda
@@ -3254,6 +3444,8 @@ FollowerDashReplacement:
 
 ;===================================================================================================
 
+; Code. JSR CacheCameraPropertiesIfOutdoors; JSR HandleBunnyTransformation; BCC .not_bunnifying; LDA.b $5D; CMP.b #$17 (LINKSTATE 17); BNE .not_bunny; BRL LinkState_Bunny; .not_bunny; RTS; .not_bunnifying; LDA.w $0372; BNE .still_dashing; STZ.w $037B; STZ.w $0374; STZ.b $5E; LDA.b #$00 (LINKSTATE 00); STA.b $5D; STZ.b $50; BRL .exit; .still_dashing; BIT.b $3A; BPL .no_b_press; LDA.b $3C; CMP.b #$09; BCC .no_b_press; LDA.b #$09; STA.b $3C; .no_b_press; STZ.w $02CA (PUSHFALL); LDA.b $4D; BEQ .not_recoiling; STZ.w $037B; STZ.w $0374; STZ.b $5E; STZ.b $50; STZ.w $0372; STZ.b $48; LDA.w $0360; BEQ .bonking; LDA.b $55; BEQ .no_cape; JSR ForciblyUnequipCape_quietly; .no_cape; JSR ResetSwordAndItemUsage; LDA.b #$01; STA.w $037B; STZ.w $0300; LDA.b #$02; STA.b $3D; STZ.b $2E; LDA.b $67; AND.b #$F0; STA.b $67; LDA.b #$2B (SFX3.2B); JSR PlayLinkSFX3Panned; LDA.b #$07 (LINKSTATE 07); STA.b $5D; BRL LinkState_Zapped; .bonking; LDA.b #$02 (LINKSTATE 02); STA.b $5D; BRL LinkState_Recoil; .not_recoiling; LDA.w $0374; LSR A; LSR A; LSR A; LSR A; TAX; LDA.w $0374; BNE .dont_tick_dash_timer; LDA.b $4F; DEC.b $4F; .dont_tick_dash_timer; AND.w LinkDashSFXMasks,X; BNE .no_sfx; LDA.b #$23 (SFX2.23); JSR PlayLinkSFX2Panned; .no_sfx; DEC.w $0374; BPL .skip_follower_logic; STZ.w $0374; LDA.l $7EF3CC; TAX; CMP.w FollowerReactionToDashing,X; BNE .dont_replace; LDA.w FollowerDashReplacement,X; STA.l $7EF3CC; .dont_replace; BRL .continue_from_follower; .skip_follower_logic; LDA.b #$00; STA.b $4F; BIT.b $F2; BMI .holding_a; STZ.b $2E; STZ.w $0374; STZ.b $5E; LDA.b #$00 (LINKSTATE 00); STA.b $5D; STZ.w $0372; BIT.b $3A; BMI .b_held; STZ.b $50; .b_held; BRL .exit; .holding_a; LDY.b #$00; LDA.b #$1E (ANCILLA 1E); JSL AncillaAdd_DashDust_charging; STZ.b $30; STZ.b $31; LDA.b #$40; STA.w $02F1; LDA.b #$10; STA.b $5E; LDA.b $3A; AND.b #$80; BNE .cant_turn; LDA.b $6C; BNE .cant_turn; LDA.b $F0; AND.b #$0F; BNE .dpad_held; .cant_turn; LDA.b $2F; LSR A; TAX; LDA.w WalkDirectionFlags,X; .dpad_held; STA.b $26; STA.b $67; STA.w $0340; STZ.b $6B; JSL HandleLinkAnimation_FullLongEntry; LDA.b $20; STA.b $00; STA.b $3E; LDA.b $22; STA.b $01; STA.b $3F; LDA.b $21; STA.b $02; STA.b $40; LDA.b $23; STA.b $03; STA.b $41; JSR HandleLinkMovingFloor; JSR ApplyConveyorToLink; LDA.w $02F5; BEQ .not_on_somaria_platform; JSL HandleLinkVelocityAndSandDrag_long; .not_on_somaria_platform; LDA.b $20; SEC; SBC.b $3E; STA.b $30; LDA.b $22; SEC; SBC.b $3F; STA.b $31; JSR HandleLinkCardinalCollision; JSR HandleIndoorCameraAndDoors; BRL .exit; .continue_from_follower; LDA.b $2E; CMP.b #$06; BCC .dont_reset_anim_step; STZ.b $2E; .dont_reset_anim_step; DEC.w $02F1; LDA.w $02F1; CMP.b #$20; BCS .dont_reset_anim_timer; LDA.b #$20; STA.w $02F1; .dont_reset_anim_timer; LDY.b #$00; LDA.b #$1E (ANCILLA 1E); JSL AncillaAdd_DashDust; STZ.b $79; LDA.l $7EF359; INC A; AND.b #$FE; BEQ .no_sword; LDY.b #$07; JSR TileDetect_MainHandler; .no_sword; LDA.l $7EF3C5; BEQ .game_state_0; LDA.b #$80; TSB.b $3A; LDA.b #$09; STA.b $3C; .game_state_0; STZ.b $46; LDA.b $2F; LSR A; TAX; LDA.w WalkDirectionFlags,X; STA.b $00; LDA.b $F0; AND.b #$0F; BEQ .no_direction_change; CMP.b $00; BEQ .no_direction_change; LDA.b #$12 (LINKSTATE 12); STA.b $5D; LDA.b $3A; AND.b #$7F; STA.b $3A; STZ.b $3C; STZ.b $3D; BRL LinkState_ExitingDash; .no_direction_change; LDA.b $49; AND.b #$0F; BNE .dont_turn; LDA.b $2F; LSR A; TAX; LDA.w WalkDirectionFlags,X; .dont_turn; STA.b $67; STA.b $26; JSR HandleLinkDiagonalCollision; JSL HandleLinkVelocity; JSR HandleLinkCardinalCollision; JSL HandleLinkAnimation_FullLongEntry; STZ.w $0302; JSR HandleIndoorCameraAndDoors; .exit; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |078063| dw LinkState_Dashing.
 LinkState_Dashing:
 |078F80| JSR CacheCameraPropertiesIfOutdoors
 
@@ -3300,7 +3492,7 @@ LinkState_Dashing:
 |078FB4| STA.b $3C
 
 .no_b_press
-|078FB6| STZ.w $02CA
+|078FB6| STZ.w $02CA ; PUSHFALL
 
 |078FB9| LDA.b $4D
 |078FBB| BEQ .not_recoiling
@@ -3615,6 +3807,8 @@ LinkState_Dashing:
 
 ;===================================================================================================
 
+; Code. JSR CacheCameraPropertiesIfOutdoors; LDA.b $F0; AND.b #$0F; BNE .dpad_pressed; LDA.w $0374; CMP.b #$10; BCC .low_dash_timer; .dpad_pressed; STZ.w $0374; STZ.b $5E; LDA.b #$00 (LINKSTATE 00); STA.b $5D; STZ.w $0372; STZ.w $032B; LDA.b $3C; CMP.b #$09; BCS .finish_up; STZ.b $50; BRA .finish_up; .low_dash_timer; LDA.w $0374; CLC; ADC.b #$01; STA.w $0374; .finish_up; JSL HandleLinkAnimation_FullLongEntry; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |078065| dw LinkState_ExitingDash.
 LinkState_ExitingDash:
 |079158| JSR CacheCameraPropertiesIfOutdoors
 
@@ -3661,6 +3855,38 @@ LinkState_ExitingDash:
 
 ;===================================================================================================
 
+; Code. LDA.w $0372; BEQ .exit; PHX; LDX.b #$04; .next_ancilla; LDA.w $0C4A,X; CMP.b #$1E (ANCILLA 1E); BNE .dont_delete; STZ.w $0C4A,X; .dont_delete; DEX; BPL .next_ancilla; PLX; STZ.w $0374; STZ.b $5E; STZ.w $0372; STZ.b $50; STZ.w $032B; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |078316| JSR CancelDash.
+; The source line is |0791B3| JSR CancelDash.
+; The source line is |0792FC| JSR CancelDash.
+; The source line is |079320| JSR CancelDash.
+; The source line is |079379| JSR CancelDash.
+; The source line is |079455| JSR CancelDash.
+; The source line is |079A12| JSR CancelDash.
+; The source line is |07BBDD| JSR CancelDash.
+; The source line is |07BC01| JSR CancelDash.
+; The source line is |07BC4C| JSR CancelDash.
+; The source line is |07BC9E| JSR CancelDash.
+; The source line is |07BD22| JSR CancelDash.
+; The source line is |07BEFF| JSR CancelDash.
+; The source line is |07BF6F| JSR CancelDash.
+; The source line is |07BFAF| JSR CancelDash.
+; The source line is |07BFF7| JSR CancelDash.
+; The source line is |07C02C| JSR CancelDash.
+; The source line is |07C07A| JSR CancelDash.
+; The source line is |07C143| JSR CancelDash.
+; The source line is |07C66A| JSR CancelDash.
+; The source line is |07C69A| JSR CancelDash.
+; The source line is |07C6E7| JSR CancelDash.
+; The source line is |07C75F| JSR CancelDash.
+; The source line is |07C933| JSR CancelDash.
+; The source line is |07C9B0| JSR CancelDash.
+; The source line is |07C9EF| JSR CancelDash.
+; The source line is |07CA68| JSR CancelDash.
+; The source line is |07CAAF| JSR CancelDash.
+; The source line is |07CAE7| JSR CancelDash.
+; The source line is |07CB5D| JSR CancelDash.
+; The source line is |07D231| BRL CancelDash.
 CancelDash:
 |07918F| LDA.w $0372
 |079192| BEQ .exit
@@ -3693,6 +3919,29 @@ CancelDash:
 
 ;===================================================================================================
 
+; Code. JSR CancelDash; RTL. Return instructions in this body: RTL.
+; The source line is |058237| JSL CancelDash_long.
+; The source line is |05857C| JSL CancelDash_long.
+; The source line is |05999C| JSL CancelDash_long.
+; The source line is |05DF2C| JSL CancelDash_long.
+; The source line is |05E239| JSL CancelDash_long.
+; The source line is |05E417| JSL CancelDash_long.
+; The source line is |05E90A| JSL CancelDash_long.
+; The source line is |05EFE5| JSL CancelDash_long.
+; The source line is |05F098| JSL CancelDash_long.
+; The source line is |05F659| JSL CancelDash_long.
+; The source line is |05FD3B| JSL CancelDash_long.
+; The source line is |06BDEF| JSL CancelDash_long.
+; The source line is |08E87D| JSL CancelDash_long.
+; The source line is |0DC52F| JSL CancelDash_long.
+; The source line is |0DC77D| JSL CancelDash_long.
+; The source line is |1DC516| JSL CancelDash_long.
+; The source line is |1DD79B| JSL CancelDash_long.
+; The source line is |1DF977| JSL CancelDash_long.
+; The source line is |1EA995| JSL CancelDash_long.
+; The source line is |1EF503| JSL CancelDash_long.
+; The source line is |1EF725| JSL CancelDash_long.
+; The source line is |1EFCC1| JSL CancelDash_long.
 CancelDash_long:
 |0791B3| JSR CancelDash
 
@@ -3700,35 +3949,58 @@ CancelDash_long:
 
 ;===================================================================================================
 
+; Data. db $18, $E8, $00, $00.
+; The source line is |07921E| LDA.w RepelBonkSpeedY,X.
 RepelBonkSpeedY:
 |0791B7| db $18, $E8, $00, $00
 
+; Indexed by $66. The loaded byte is stored in $28.
+; The source line is |079223| LDA.w RepelBonkSpeedX,X.
 RepelBonkSpeedX:
 |0791BB| db $00, $00, $18, $E8
 
+; Indexed by $66 when $034A is nonzero. The loaded byte is stored in $0338.
+; The source line is |079240| LDA.w TileReboundAFlaggingY,X.
 TileReboundAFlaggingY:
 |0791BF| db $01, $00, $00, $00
 
+; Indexed by $66 when $034A is nonzero. The loaded byte is stored in $033A.
+; The source line is |079246| LDA.w TileReboundAFlaggingX,X.
 TileReboundAFlaggingX:
 |0791C3| db $00, $00, $01, $00
 
 ;===================================================================================================
 
+; Data. dw $0180, $0180, $0000, $0000; dw $0100, $0100, $0000, $0000.
+; The source line is |07925E| LDA.w IceRepelAccelY,X.
 IceRepelAccelY:
 |0791C7| dw $0180, $0180, $0000, $0000
 |0791CF| dw $0100, $0100, $0000, $0000
 
+; Indexed by $66 doubled, plus ($034A minus 1) times 8. The loaded word is stored in $033E.
+; The source line is |079264| LDA.w IceRepelAccelX,X.
 IceRepelAccelX:
 |0791D7| dw $0000, $0000, $0180, $0180
 |0791DF| dw $0000, $0000, $0100, $0100
 
 ;===================================================================================================
 
+; Data. db $08, $04, $02, $01.
+; The source line is |079238| LDA.w RepelDirectionMasks,X.
+; The source line is |0792B3| LDA.w RepelDirectionMasks,Y.
 RepelDirectionMasks:
 |0791E7| db $08, $04, $02, $01
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.w $0372; BEQ .not_even_dashing; LDA.w $02F1; CMP.b #$40; BNE .continue; .not_even_dashing; BRL .exit; .continue; JSL HaltAcceleration; LDY.b #$01; LDA.b #$1D (ANCILLA 1D); JSL AncillaAdd_DashTremor; JSL LetsGetReadyToRumble; LDA.w $012F; AND.b #$3F; CMP.b #$1B (SFX3.1B); BEQ LinkApplyTileRebound; CMP.b #$32 (SFX3.32); BEQ LinkApplyTileRebound; LDA.b #$03 (SFX3.03); JSR PlayLinkSFX3Panned. This body has no RTS, RTL, or RTI. The last instruction is JSR PlayLinkSFX3Panned, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .exit.
+; The source line is |079294| JSR RepelDash.
+; The source line is |07BDCE| JSR RepelDash.
+; The source line is |07BE24| JSR RepelDash.
+; The source line is |07BE49| JSR RepelDash.
+; The source line is |07C808| JSR RepelDash.
+; The source line is |07C85E| JSR RepelDash.
+; The source line is |07C883| JSR RepelDash.
 RepelDash:
 |0791EB| LDA.w $0372
 |0791EE| BEQ .not_even_dashing
@@ -3764,6 +4036,13 @@ RepelDash:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDX.b $66; LDA.w RepelBonkSpeedY,X; STA.b $27; LDA.w RepelBonkSpeedX,X; STA.b $28; LDA.b #$18; STA.b $46; LDA.b #$24; STA.b $29; STA.w $02C7; LDA.w $034A; BEQ .not_on_any_ice; LDA.w RepelDirectionMasks,X; STA.w $0340; STA.b $67; LDA.w TileReboundAFlaggingY,X; STA.w $0338; LDA.w TileReboundAFlaggingX,X; STA.w $033A; PHX; LDA.w $034A; DEC A; ASL A; ASL A; ASL A; STA.b $08; TXA; ASL A; CLC; ADC.b $08; TAX; REP #$20; LDA.w IceRepelAccelY,X; STA.w $033C; LDA.w IceRepelAccelX,X; STA.w $033E; SEP #$20; PLX; .not_on_any_ice; LDA.b #$01; STA.b $4D; STA.w $02F8; STZ.b $74; STZ.w $0360; STZ.b $5E; STZ.b $50; STZ.b $6B; TXA; AND.b #$02; BNE .dont_reset_x; STZ.b $31; BRA .exit; .dont_reset_x; STZ.b $30; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |079211| BEQ LinkApplyTileRebound.
+; The source line is |079215| BEQ LinkApplyTileRebound.
+; The source line is |07BD28| BRL LinkApplyTileRebound.
+; The source line is |07C149| BRL LinkApplyTileRebound.
+; The source line is |07C765| BRL LinkApplyTileRebound.
+; The source line is |07CB60| BRL LinkApplyTileRebound.
 #LinkApplyTileRebound:
 |07921C| LDX.b $66
 
@@ -3852,6 +4131,23 @@ RepelDash:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; PHX; LDA.b $2F; LSR A; STA.b $66; JSR RepelDash; PLX; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |01CFE5| JSL RepelDash_long.
+; The source line is |05957E| JSL RepelDash_long.
+; The source line is |05A12E| JSL RepelDash_long.
+; The source line is |05B7A7| JSL RepelDash_long.
+; The source line is |05D74D| JSL RepelDash_long.
+; The source line is |05D9A3| JSL RepelDash_long.
+; The source line is |05DBB2| JSL RepelDash_long.
+; The source line is |05F32A| JSL RepelDash_long.
+; The source line is |05FD6A| JSL RepelDash_long.
+; The source line is |0694DD| JSL RepelDash_long.
+; The source line is |06B904| JSL RepelDash_long.
+; The source line is |06BCAF| JSL RepelDash_long.
+; The source line is |06C13A| JSL RepelDash_long.
+; The source line is |1AFC49| JSL RepelDash_long.
+; The source line is |1D815E| JSL RepelDash_long.
+; The source line is |1E947C| JSL RepelDash_long.
 RepelDash_long:
 |07928B| PHB
 |07928C| PHK
@@ -3873,6 +4169,9 @@ RepelDash_long:
 
 ;===================================================================================================
 
+; Code. STZ.b $67; LDY.b #$00; LDA.b $27; BEQ .zero_y; BMI .negative_y; LDY.b #$01; .negative_y; JSR .flag_one; .zero_y; LDY.b #$02; LDA.b $28; BEQ .exit; BMI .flag_one; LDY.b #$03; .flag_one; LDA.w RepelDirectionMasks,Y; TSB.b $67; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07881F| JSR FlagWalkDirections.
+; The source line is |07B4BD| JSR FlagWalkDirections.
 FlagWalkDirections:
 |07929A| STZ.b $67
 
@@ -3909,32 +4208,42 @@ FlagWalkDirections:
 
 ;===================================================================================================
 
+; Data. db $0A, $09, $06, $05, $08, $04, $02, $01.
+; The source line is |079405| LDA.w PitFallAnimationFlags,X.
 PitFallAnimationFlags:
 |0792B9| db $0A, $09, $06, $05, $08, $04, $02, $01
 
+; Indexed by the flag index stored in $02C9. $67 is ANDed with the loaded byte.
+; The source line is |0793EF| AND.w PitFallDirectionFlags,X.
 PitFallDirectionFlags:
 |0792C1| db $05, $06, $09, $0A, $04, $08, $01, $02
 
+; The loop compares $59 AND $0F with each byte, starting at index 3.
+; The source line is |0793D1| CMP.w PitFallDetectionFlags,X.
 PitFallDetectionFlags:
 |0792C9| db $0C, $03, $0A, $05
 
 ;===================================================================================================
 
+; Reached while COLLIDE is set; PUSHFALL counts up and clamps at $1F
+; check for udlr
+; cache udlr
+; The pointer table entry is |078043| dw LinkState_Pits.
 LinkState_Pits:
 |0792CD| STZ.b $67
 
-|0792CF| LDA.w $0302
+|0792CF| LDA.w $0302 ; COLLIDE
 |0792D2| BEQ .no_wall_touch
 
-; TODO is this possible to reach?
-|0792D4| INC.w $02CA
+; Reached while COLLIDE is set; PUSHFALL counts up and clamps at $1F
+|0792D4| INC.w $02CA ; PUSHFALL
 
 |0792D7| LDA.w $02CA
 |0792DA| CMP.b #$20
 |0792DC| BNE .no_wall_touch
 
 |0792DE| LDA.b #$1F
-|0792E0| STA.w $02CA
+|0792E0| STA.w $02CA ; PUSHFALL
 
 |0792E3| BRA .check_for_pits
 
@@ -4030,6 +4339,8 @@ LinkState_Pits:
 
 ;===================================================================================================
 
+; Code. JSR TileDetect_BigArea; LDA.b #$04; STA.b $5E; LDA.b $59; AND.b #$0F; BNE .prepare_to_fall; STZ.b $5B; STZ.b $5E; LDY.b #$00 (LINKSTATE 00); LDA.w $02E0; BEQ .set_state; LDY.b #$17 (LINKSTATE 17); LDA.l $7EF357; BEQ .set_state; LDY.b #$1C (LINKSTATE 1C); .set_state; STY.b $5D; JSR CancelDash; LDA.b $3A; AND.b #$80; BNE .sword_not_out; LDA.b $50; AND.b #$FE; STA.b $50; .sword_not_out; BRL EXIT_079420; .prepare_to_fall; CMP.b #$0F; BNE .dont_fall_just_yet; LDA.b $5B; CMP.b #$02; BEQ .already_falling; LDA.l $7EF357; BEQ .no_pearl; STZ.w $03F7; STZ.b $56; STZ.w $02E0; STZ.w $03F5; STZ.w $03F6; .no_pearl; STZ.b $67; STZ.b $00; LDA.b #$02; STA.b $5B; LDA.b #$01; STA.w $037B; STZ.b $3A; STZ.b $3C; STZ.w $0301; STZ.w $037A; STZ.b $46; STZ.b $4D; LDA.b #$1F (SFX3.1F); JSR PlayLinkSFX3Panned; .already_falling; BRA DetermineConsequencesOfFalling; .dont_fall_just_yet; LDX.b #$03; .check_next_flag; LDA.b $59; AND.b #$0F; CMP.w PitFallDetectionFlags,X; BNE .skip; TXA; CLC; ADC.b #$04; TAX; BRA .set_flag_index; .skip; DEX; BPL .check_next_flag; LDX.b #$03; LDA.b $59; .shift; LSR A; BCS .set_flag_index; DEX; BPL .shift; .set_flag_index; STX.w $02C9; LDA.b $67; AND.w PitFallDirectionFlags,X; BEQ .not_very_slippery; LDA.b $67; STA.b $26; LDA.b #$06; STA.b $5E; BRA .continue; .not_very_slippery; LDA.b $67; STA.b $00; LDX.w $02C9; LDA.w PitFallAnimationFlags,X; TSB.b $67; LDA.b $00; BEQ .dont_animate; .continue; JSL HandleLinkAnimation_FullLongEntry; .dont_animate; JSR HandleLinkDiagonalCollision; JSL HandleLinkVelocity; JSR HandleLinkCardinalCollision; JSL ApplyLinksMovementToCamera. This body has no RTS, RTL, or RTI. The last instruction is JSL ApplyLinksMovementToCamera, so this path continues past the body window.
+; The source line is |079314| BNE HandleLinkFallingInPit.
 HandleLinkFallingInPit:
 |079355| JSR TileDetect_BigArea
 
@@ -4193,11 +4504,17 @@ HandleLinkFallingInPit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |079388| BRL EXIT_079420.
+; The source line is |079438| BPL EXIT_079420.
+; The source line is |079453| BNE EXIT_079420.
 #EXIT_079420:
 |079420| RTS
 
 ;===================================================================================================
 
+; Code. STZ.b $50; STZ.b $46; STZ.b $24; STZ.b $25; STZ.b $29; STZ.b $4D; STZ.w $0373; STZ.w $02E1; JSR ForciblyUnequipCape_quietly; DEC.b $5C; BPL EXIT_079420; INC.b $5A; LDX.b $5A; LDA.b #$09; STA.b $5C; LDA.l $7EF3CC; CMP.b #$0D (FOLLOWER 0D); BEQ .no_hud_numbers; CPX.b #$01; BNE .no_hud_numbers; STX.w $02F9; .no_hud_numbers; CPX.b #$06; BNE EXIT_079420; JSR CancelDash; LDY.b #$07; STY.b $11; LDA.b #$06; STA.b $5A; LDA.b #$03; STA.b $5B; LDA.b #$0C; STA.b $4B; LDA.b #$10; STA.b $57; LDA.b $20; SEC; SBC.b $E8; STA.b $00; STZ.b $01; STZ.w $0308; STZ.w $0309; STZ.w $0376; STZ.w $030B; REP #$30; LDA.b $1B; AND.w #$00FF; BEQ .overworld_pit; LDA.b $00; PHA; SEP #$30; LDA.b $A0; STA.b $A2; JSL FullyUpdateRoomFlags; REP #$30; PLA; STA.b $00; LDX.w #$0070; LDA.b $A0; .check_next_room; CMP.l RoomsWithPitDamage,X; BEQ UnderworldPitDoDamage; DEX; DEX; BPL .check_next_room; .overworld_pit; SEP #$20; LDA.b $A0; STA.b $A2; LDA.l $7EC000; STA.b $A0; REP #$20; LDA.w #$0010; CLC; ADC.b $00; STA.b $00; LDA.b $20; STA.b $51; SEC; SBC.b $00; STA.b $20; SEP #$30; LDA.b $1B; BNE HandleLayerOfDestination; LDA.b $8A; CMP.b #$05 (OW 05); BNE .overworld_pit_transition; JSL TakeDamageFromPit; RTS; .overworld_pit_transition; JSL GetPitEntranceDestination; LDA.b #$11; STA.b $10; STZ.b $11; STZ.b $B0; RTS. Return instructions in this body: RTS.
+; The source line is |0793C9| BRA DetermineConsequencesOfFalling.
 DetermineConsequencesOfFalling:
 |079421| STZ.b $50
 |079423| STZ.b $46
@@ -4355,6 +4672,9 @@ DetermineConsequencesOfFalling:
 
 ;===================================================================================================
 
+; Code. LDX.w $063C; LDA.l LayerOfDestination.for_0476,X; STA.w $0476; LDA.l LayerOfDestination.for_EE,X; STA.b $EE; RTS. Return instructions in this body: RTS.
+; The source line is |0794CE| BNE HandleLayerOfDestination.
+; The source line is |07D135| JSR HandleLayerOfDestination.
 HandleLayerOfDestination:
 |0794E8| LDX.w $063C
 
@@ -4368,6 +4688,8 @@ HandleLayerOfDestination:
 
 ;===================================================================================================
 
+; Code. SEP #$30; LDA.b #$14; STA.b $11; LDA.l $7EF36D; SEC; SBC.b #$08; STA.l $7EF36D; CMP.b #$A8; BCC .exit; LDA.b #$00; STA.l $7EF36D; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |0794A5| BEQ UnderworldPitDoDamage.
 UnderworldPitDoDamage:
 |0794F9| SEP #$30
 
@@ -4390,11 +4712,16 @@ UnderworldPitDoDamage:
 
 ;===================================================================================================
 
+; No label references these two bytes.
 UNREACHABLE_079515:
 |079515| db $21, $24
 
 ;===================================================================================================
 
+; Unused old man
+; Delete super bomb follower
+; The source line is |028DE2| JSL HandleUnderworldLandingFromPit.
+; The source line is |029B17| JSL HandleUnderworldLandingFromPit.
 HandleUnderworldLandingFromPit:
 |079517| PHB
 |079518| PHK
@@ -4603,16 +4930,32 @@ HandleUnderworldLandingFromPit:
 
 ;===================================================================================================
 
+; Data. db $02, $00, $01, $00.
+; The source line is |0796AA| LDA.w SwimAnimationStep,X.
+; The source line is |0DA327| LDA.l SwimAnimationStep,X.
 SwimAnimationStep:
 |07962C| db $02, $00, $01, $00
 
 ;===================================================================================================
 
+; Data. dw $00F0.
+; The source line is |079815| LDA.w MaxSwimAcceleration.
+; The source line is |0798E2| LDA.w MaxSwimAcceleration.
+; The source line is |079926| CMP.w MaxSwimAcceleration.
+; The source line is |079938| CMP.w MaxSwimAcceleration.
+; The source line is |079948| LDA.w MaxSwimAcceleration.
+; The source line is |07E461| LDA.w MaxSwimAcceleration.
 MaxSwimAcceleration:
 |079630| dw $00F0
 
 ;===================================================================================================
 
+; Treading water
+; Actual swimming animation
+; Movement handler
+; Increment the counter
+; reset stroke
+; The pointer table entry is |078049| dw LinkState_Swimming.
 LinkState_Swimming:
 |079632| LDA.b $4D
 |079634| BEQ .not_diving
@@ -4765,6 +5108,13 @@ LinkState_Swimming:
 
 ;===================================================================================================
 
+; Code. LDA.b $49; AND.b #$0F; BNE .did_movement; LDA.b $F0; AND.b #$0F; BNE .did_movement; STZ.b $30; STZ.b $31; JSR FlagIceAcceleration; LDA.w $034A; BEQ .check_if_swimming; LDA.w $0372; BEQ .not_dashing; LDA.w $0340; BRA .did_movement; .not_dashing; LDA.w $033C; ORA.w $033D; ORA.w $033E; ORA.w $033F; BNE .finish_up; STZ.b $48; JSL HaltAcceleration; BRA .finish_up; .check_if_swimming; LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BEQ .finish_up; STZ.b $2E; BRA .finish_up; .did_movement; CMP.w $0340; BEQ .dont_reset; STZ.b $2A; STZ.b $2B; STZ.b $6B; STZ.b $48; .dont_reset; STA.w $0340; JSR SetIceMaxAccel; JSR SetMomentum; JSR SetMaxAccel; .finish_up; JSR HandleLinkDiagonalCollision; JSL HandleLinkVelocity; JSR HandleLinkCardinalCollision; JSL HandleLinkAnimation_FullLongEntry; STZ.w $0302; JSR HandleIndoorCameraAndDoors; RTS. Return instructions in this body: RTS.
+; The source line is |078266| BRL HandleAcceleratedMovement.
+; The source line is |07841B| BRL HandleAcceleratedMovement.
+; The source line is |0796C1| BEQ HandleAcceleratedMovement.
+; The source line is |0796CF| BEQ HandleAcceleratedMovement.
+; The source line is |0796E9| BPL HandleAcceleratedMovement.
+; The source line is |0796F8| BNE HandleAcceleratedMovement.
 HandleAcceleratedMovement:
 |079705| LDA.b $49
 |079707| AND.b #$0F
@@ -4848,6 +5198,8 @@ HandleAcceleratedMovement:
 
 ;===================================================================================================
 
+; check for ice
+; The source line is |079715| JSR FlagIceAcceleration.
 FlagIceAcceleration:
 |079775| REP #$20
 
@@ -4879,6 +5231,8 @@ FlagIceAcceleration:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.w $034A; AND.w #$00FF; BEQ .exit; LDX.b #$02; .next; LDA.w #$0180; STA.w $0334,X; DEX; DEX; BPL .next; .exit; SEP #$20; RTS. Return instructions in this body: RTS. The body window also contains pool SetMomentum, which is named for a later label and is not this label's data.
+; The source line is |079757| JSR SetIceMaxAccel.
 SetIceMaxAccel:
 |079796| REP #$20
 
@@ -4916,6 +5270,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. SEP #$20; LDA.b $F0; AND.b #$0F; STA.b $00; STZ.b $01; REP #$30; LDA.w #$0003; STA.b $02; LDX.w #$0002; STX.b $04; .next; LDY.w #$0000; LDA.b $00; AND.b $02; BEQ .skip; AND.b $04; BNE .pressed_left; LDY.w #$0001; .pressed_left; LDA.w #$0020; STA.w $0326,X; LDA.w $034A; AND.w #$00FF; BEQ .not_on_ice; PHY; DEC A; ASL A; TAY; LDA.w .momentum,Y; STA.w $0326,X; PLY; .not_on_ice; LDA.w $0340; ORA.b $67; AND.b $02; CMP.b $02; BNE .did_a_left_press; LDA.w #$0002; STA.w $032B,X; BRA .continue; .did_a_left_press; TYA; STA.w $0338,X; STZ.w $032B,X; .continue; LDA.w $0334,X; BNE .skip; LDA.w MaxSwimAcceleration; STA.w $0334,X; .skip; ASL.b $02; ASL.b $02; ASL.b $04; ASL.b $04; DEX; DEX; BPL .next; SEP #$30; RTS. Return instructions in this body: RTS. The body indexes .momentum, defined at bank_07.asm line 5212, before this label: bank_07.asm line 5213: dw $0020; bank_07.asm line 5214: dw $0008.
+; The source line is |07975A| JSR SetMomentum.
 SetMomentum:
 |0797B7| SEP #$20
 
@@ -5008,6 +5364,29 @@ SetMomentum:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; STZ.w $02CB; STZ.w $034F; STZ.w $032A; JSR ResetAllAcceleration; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |02E839| JSL HaltAcceleration.
+; The source line is |078158| JSL HaltAcceleration.
+; The source line is |0783DB| JSL HaltAcceleration.
+; The source line is |078B1B| JSL HaltAcceleration.
+; The source line is |078C49| JSL HaltAcceleration.
+; The source line is |078EDA| JSL HaltAcceleration.
+; The source line is |0791FA| JSL HaltAcceleration.
+; The source line is |0795F4| JSL HaltAcceleration.
+; The source line is |079737| JSL HaltAcceleration.
+; The source line is |07983E| JSL HaltAcceleration.
+; The source line is |07AA05| JSL HaltAcceleration.
+; The source line is |07ACD1| JSL HaltAcceleration.
+; The source line is |07BC23| JSL HaltAcceleration.
+; The source line is |07BF11| JSL HaltAcceleration.
+; The source line is |07C39C| JSL HaltAcceleration.
+; The source line is |07C6BC| JSL HaltAcceleration.
+; The source line is |07C943| JSL HaltAcceleration.
+; The source line is |07D27F| JSL HaltAcceleration.
+; The source line is |07D296| JSL HaltAcceleration.
+; The source line is |07F157| JSL HaltAcceleration.
+; The source line is |07F196| JSL HaltAcceleration.
+; The source line is |1EA9C5| JSL HaltAcceleration.
 HaltAcceleration:
 |07982A| PHB
 |07982B| PHK
@@ -5025,6 +5404,8 @@ HaltAcceleration:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; JSL HaltAcceleration; LDY.b #$00 (LINKSTATE 00); LDA.b $56; BEQ .dont_bunny; LDA.l $7EF357; BNE .dont_bunny; LDY.b #$17 (LINKSTATE 17); .dont_bunny; STY.b $5D; LDA.w $0340; STA.b $26; STZ.w $0345; STZ.w $037B; STZ.b $5A; STZ.b $5B; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |029534| JSL ResetStateAfterDamagingPit.
 ResetStateAfterDamagingPit:
 |07983B| PHB
 |07983C| PHK
@@ -5061,6 +5442,15 @@ ResetStateAfterDamagingPit:
 ;===================================================================================================
 ; Resets a bunch of swimming properties
 ;===================================================================================================
+; The source line is |078269| JSR ResetAllAcceleration.
+; The source line is |07841E| JSR ResetAllAcceleration.
+; The source line is |078D79| JSR ResetAllAcceleration.
+; The source line is |07963C| JSR ResetAllAcceleration.
+; The source line is |079678| JSR ResetAllAcceleration.
+; The source line is |079836| JSR ResetAllAcceleration.
+; The source line is |07AB23| JSR ResetAllAcceleration.
+; The source line is |07BDAE| JSR ResetAllAcceleration.
+; The source line is |07C7F9| JSR ResetAllAcceleration.
 ResetAllAcceleration:
 |079863| REP #$20
 
@@ -5096,6 +5486,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. REP #$30; LDX.w #$0002; LDA.w #$0003; STA.b $02; .next; LDA.b $F0; AND.b $02; BEQ .next_axis; LDA.w $033C,X; BEQ .check_max; LDA.w $0334,X; CMP.w #$0180; BCC .check_max; LDY.w #$0000; .check_next; LDA.w .max_speeds,Y; CMP.w $033C,X; BCS .set; INY; INY; CPY.w #$0012; BNE .check_next; BRA .set; .check_max; LDA.w $0334,X; BEQ .no_max; CLC; ADC.w #$00A0; CMP.w #$0180; BCC .set; LDA.w #$0180; BRA .set; .no_max; LDA.w #$0001; STA.w $033C,X; LDA.w MaxSwimAcceleration; .set; STA.w $0334,X; .next_axis; ASL.b $02; ASL.b $02; DEX; DEX; BPL .next; SEP #$30; RTS. Return instructions in this body: RTS. The body indexes .max_speeds, defined at bank_07.asm line 5424, before this label: bank_07.asm line 5425: dw $0080, $00A0, $00C0, $00E0; bank_07.asm line 5426: dw $0100, $0120, $0140, $0160; bank_07.asm line 5427: dw $0180.
+; The source line is |0796E3| JSR HandleSwimAccels.
 HandleSwimAccels:
 |079898| REP #$30
 
@@ -5167,6 +5559,8 @@ HandleSwimAccels:
 
 ;===================================================================================================
 
+; Code. REP #$30; LDA.w $034A; AND.w #$00FF; BNE .exit; LDA.w $034F; AND.w #$00FF; BNE .exit; LDX.w #$0002; LDA.w #$0003; STA.b $02; .next; LDA.b $F0; AND.b $02; BEQ .set; LDA.w $032B,X; CMP.w #$0002; BEQ .set; LDA.w $032F,X; BNE .reset; STZ.w $032F,X; LDA.w $033C,X; CMP.w MaxSwimAcceleration; BCC .to_next; CMP.w $0334,X; BEQ .reset; BCC .to_next; .reset; STZ.w $032B,X; LDA.w $033C,X; CMP.w MaxSwimAcceleration; BCC .set; LDA.w #$0001; STA.w $032B,X; STA.w $032F,X; BRA .to_next; .set; LDA.w MaxSwimAcceleration; STA.w $0334,X; STZ.w $032F,X; .to_next; ASL.b $02; ASL.b $02; DEX; DEX; BPL .next; .exit; SEP #$30; RTS. Return instructions in this body: RTS.
+; The source line is |07975D| JSR SetMaxAccel.
 SetMaxAccel:
 |0798F3| REP #$30
 
@@ -5240,6 +5634,8 @@ SetMaxAccel:
 
 ;===================================================================================================
 
+; Code. JSR CacheCameraPropertiesIfOutdoors; JSL HandleZapMosaic; DEC.b $3D; BPL LinkState_ShowingOffItem; LDA.b #$02; STA.b $3D; LDA.w $0300; INC A; STA.w $0300; AND.b #$01; BEQ .normal_palette; JSL RefreshEquipmentPalettes_zap; BRA .continue; .normal_palette; JSL RefreshEquipmentPalettes_sword_and_mail; .continue; LDA.w $0300; CMP.b #$08; BNE LinkState_ShowingOffItem; STZ.w $0300; LDA.b #$00 (LINKSTATE 00); STA.b $5D; STZ.w $037B; STZ.w $0360; STZ.b $4D; LDA.b #$00; JSL ResetZapMosaic. This body has no RTS, RTL, or RTI. The last instruction is JSL ResetZapMosaic, so this path continues past the body window.
+; The pointer table entry is |07804F| dw LinkState_Zapped.
 LinkState_Zapped:
 |07995C| JSR CacheCameraPropertiesIfOutdoors
 |07995F| JSL HandleZapMosaic
@@ -5283,11 +5679,44 @@ LinkState_Zapped:
 
 ;===================================================================================================
 
+; Code. RTS. Return instructions in this body: RTS.
+; The pointer table entry is |07806B| dw LinkState_ShowingOffItem.
 LinkState_ShowingOffItem:
 |07999C| RTS
 
 ;===================================================================================================
 
+; Checks for prizes
+; crystal
+; pendants
+; The source line is |0589B4| JSL GrantItemReceipt.
+; The source line is |05DF49| JSL GrantItemReceipt.
+; The source line is |05E45B| JSL GrantItemReceipt.
+; The source line is |05EB1D| JSL GrantItemReceipt.
+; The source line is |05EE91| JSL GrantItemReceipt.
+; The source line is |05EFCE| JSL GrantItemReceipt.
+; The source line is |05EFEE| JSL GrantItemReceipt.
+; The source line is |05F0A1| JSL GrantItemReceipt.
+; The source line is |05F200| JSL GrantItemReceipt.
+; The source line is |05F662| JSL GrantItemReceipt.
+; The source line is |05F6ED| JSL GrantItemReceipt.
+; The source line is |05F78A| JSL GrantItemReceipt.
+; The source line is |05F82F| JSL GrantItemReceipt.
+; The source line is |05FD44| JSL GrantItemReceipt.
+; The source line is |06B0C9| JSL GrantItemReceipt.
+; The source line is |06B561| JSL GrantItemReceipt.
+; The source line is |06B9D4| JSL GrantItemReceipt.
+; The source line is |06BD6C| JSL GrantItemReceipt.
+; The source line is |06BE81| JSL GrantItemReceipt.
+; The source line is |06C9C0| JSL GrantItemReceipt.
+; The source line is |06D186| JSL GrantItemReceipt.
+; The source line is |07B59F| JSL GrantItemReceipt.
+; The source line is |08C472| JSL GrantItemReceipt.
+; The source line is |08CB6A| JSL GrantItemReceipt.
+; The source line is |08D01B| JSL GrantItemReceipt.
+; The source line is |1DDF71| JSL GrantItemReceipt.
+; The source line is |1EE9FE| JSL GrantItemReceipt.
+; The source line is |1EF35E| JSL GrantItemReceipt.
 GrantItemReceipt:
 |07999D| PHB
 |07999E| PHK
@@ -5393,6 +5822,7 @@ GrantItemReceipt:
 
 ;===================================================================================================
 
+; No label references this entry. It sets carry, restores the data bank, and returns long.
 UNREACHABLE_079A19:
 |079A19| SEC
 
@@ -5402,6 +5832,8 @@ UNREACHABLE_079A19:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; REP #$20; LDA.w #$215A; STA.b $20; LDA.w #$0940; STA.b $22; SEP #$20; LDA.b #$16 (LINKSTATE 16); STA.b $5D; STZ.w $037C; STZ.w $037D; LDA.b #$03; STA.w $0374; LDA.b #$20 (ANCILLA 20); JSL AncillaAdd_Blanket; PLB; RTL. Return instructions in this body: RTL. The body window also contains pool LinkState_Sleeping, which is named for a later label and is not this label's data.
+; The source line is |028284| JSL TuckLinkIntoBed.
 TuckLinkIntoBed:
 |079A1C| PHB
 |079A1D| PHK
@@ -5447,6 +5879,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.w $037C; ASL A; TAX; JMP.w (.vectors,X). This body has no RTS, RTL, or RTI. The last instruction is JMP.w (.vectors,X), so this path continues past the body window. The body indexes .vectors, defined at bank_07.asm line 5812, before this label: bank_07.asm line 5813: dw SnoringInBed; bank_07.asm line 5814: dw SittingUpInBed; bank_07.asm line 5815: dw JumpingOutOfBed.
+; The pointer table entry is |07806D| dw LinkState_Sleeping.
 LinkState_Sleeping:
 |079A4A| LDA.w $037C
 |079A4D| ASL A
@@ -5456,6 +5890,8 @@ LinkState_Sleeping:
 
 ;===================================================================================================
 
+; Code. LDA.b $1A; AND.b #$1F; BNE .exit; LDY.b #$01; LDA.b #$21 (ANCILLA 21); JSL AncillaAdd_Snoring; .exit; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079A44| dw SnoringInBed.
 SnoringInBed:
 |079A52| LDA.b $1A
 |079A54| AND.b #$1F
@@ -5470,6 +5906,8 @@ SnoringInBed:
 
 ;===================================================================================================
 
+; Code. LDA.b $11; BNE .exit; DEC.w $0374; BPL .exit; STZ.w $0374; LDA.b $F4; AND.b #$E0; STA.b $00; LDA.b $F4; ASL A; ASL A; ASL A; ASL A; ORA.b $00; ORA.b $F6; AND.b #$F0; BEQ .exit; INC.w $037D; LDA.b #$06; STA.b $2F; INC.w $037C; LDA.b #$04; STA.w $0374; .exit; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079A46| dw SittingUpInBed.
 SittingUpInBed:
 |079A61| LDA.b $11
 |079A63| BNE .exit
@@ -5511,6 +5949,8 @@ SittingUpInBed:
 
 ;===================================================================================================
 
+; Code. DEC.w $0374; BPL .exit; LDA.b #$04; STA.b $27; LDA.b #$15; STA.b $28; LDA.b #$18; STA.b $29; STA.w $02C7; LDA.b #$10; STA.b $46; LDA.b #$02; STA.b $4D; LDA.b #$06 (LINKSTATE 06); STA.b $5D; .exit; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079A48| dw JumpingOutOfBed.
 JumpingOutOfBed:
 |079A91| DEC.w $0374
 |079A94| BPL .exit
@@ -5539,6 +5979,8 @@ JumpingOutOfBed:
 
 ;===================================================================================================
 
+; Code. DEC.w $02E3; BPL EXIT_079AD5; STZ.w $02E3; LDA.w $0301; ORA.w $037A; BNE EXIT_079AD5; LDA.b $3C; CMP.b #$09; BCS .spin_attack; LDA.w $0372; BNE EXIT_079AD5; JSR CheckForSwordSwing; BRA EXIT_079AD5; .spin_attack; JSR HandleSwordControls. This body has no RTS, RTL, or RTI. The last instruction is JSR HandleSwordControls, so this path continues past the body window.
+; The source line is |0781C9| JSR HandleSwordCooldown.
 HandleSwordCooldown:
 |079AB2| DEC.w $02E3
 |079AB5| BPL EXIT_079AD5
@@ -5564,6 +6006,12 @@ HandleSwordCooldown:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool HandleYItem, which is named for a later label and is not this label's data.
+; The source line is |079AB5| BPL EXIT_079AD5.
+; The source line is |079AC0| BNE EXIT_079AD5.
+; The source line is |079ACB| BNE EXIT_079AD5.
+; The source line is |079AD0| BRA EXIT_079AD5.
+; The source line is |079B04| BCC EXIT_079AD5.
 #EXIT_079AD5:
 |079AD5| RTS
 
@@ -5601,6 +6049,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $3C; BEQ .sword_not_out; CMP.b #$09; BCC EXIT_079AD5; .sword_not_out; LDA.w $02E0; BEQ .not_bunny; LDA.w $0303; CMP.b #$0B (can use bottle); BEQ .not_bunny; CMP.b #$14 (can use mirror); BEQ .not_bunny; RTS; .not_bunny; LDY.w $03FC (check for item override); BEQ .just_use_item_already; LDA.w $02E0; BNE .just_use_item_already; CPY.b #$02; BEQ .force_bow; BRL LinkItem_Shovel; .force_bow; BRL LinkItem_Bow; .just_use_item_already; LDY.w $0304; CPY.w $0303; BEQ .dont_remove_cape; LDA.w $0304; CMP.b #$08; BNE .cant_flute; LDA.l $7EF34C; AND.b #$02; BEQ .cant_flute; LDA.b $3A; AND.b #$BF; STA.b $3A; .cant_flute; LDA.w $0304; CMP.b #$13; BNE .dont_remove_cape; LDA.b $55; BEQ .dont_remove_cape; JSR ForciblyUnequipCape; .dont_remove_cape; LDA.w $0301; ORA.w $037A; BNE .dont_copy_item; LDY.w $0303; STY.w $0304; .dont_copy_item; BEQ .exit; CPY.b #$05; BEQ .rod; CPY.b #$06; BNE .not_rod; .rod; LDA.w $0304; SEC; SBC.b #$05; INC A; STA.w $0307; .not_rod; DEY; BMI .exit; TYA; ASL A; TAX; JMP.w (.vectors,X); .exit; RTS. Return instructions in this body: RTS. The body indexes .vectors, defined at bank_07.asm line 5955, before this label: bank_07.asm line 5956: dw LinkItem_Bombs; bank_07.asm line 5957: dw LinkItem_Boomerang; bank_07.asm line 5958: dw LinkItem_Bow; bank_07.asm line 5959: dw LinkItem_Hammer; bank_07.asm line 5961: dw LinkItem_Rod; bank_07.asm line 5962: dw LinkItem_Rod; bank_07.asm line 5963: dw LinkItem_Net; bank_07.asm line 5964: dw LinkItem_ShovelAndFlute; bank_07.asm line 5966: dw LinkItem_Lamp; bank_07.asm line 5967: dw LinkItem_Powder; bank_07.asm line 5968: dw LinkItem_Bottle; bank_07.asm line 5969: dw LinkItem_Book; bank_07.asm line 5971: dw LinkItem_CaneOfByrna; bank_07.asm line 5972: dw LinkItem_Hookshot; bank_07.asm line 5973: dw LinkItem_Bombos; bank_07.asm line 5974: dw LinkItem_Ether; bank_07.asm line 5976: dw LinkItem_Quake; bank_07.asm line 5977: dw LinkItem_CaneOfSomaria; bank_07.asm line 5978: dw LinkItem_Cape; bank_07.asm line 5979: dw LinkItem_Mirror.
+; The source line is |0781C0| JSR HandleYItem.
+; The source line is |078421| JSR HandleYItem.
 HandleYItem:
 |079AFE| LDA.b $3C
 |079B00| BEQ .sword_not_out
@@ -5710,6 +6161,8 @@ HandleYItem:
 
 ;===================================================================================================
 
+; Data. dw EXIT_07AA8A; dw HandleDO_LiftCarryThrow; dw EXIT_07B2D6; dw HandleDO_PullObject; dw EXIT_07B510; dw EXIT_07B5A8; dw HandleDO_StatueDrag; dw EXIT_07B3F5.
+; The source line is |079C39| JMP.w (HandleDO_vectors,X).
 HandleDO_vectors:
 |079B82| dw EXIT_07AA8A
 |079B84| dw HandleDO_LiftCarryThrow
@@ -5723,6 +6176,7 @@ HandleDO_vectors:
 ;===================================================================================================
 ; Used to check $7EF379
 ;===================================================================================================
+; The source line is |079C1F| LDA.w AbilityChecks,X.
 AbilityChecks:
 |079B92| db $E0 ; 11100000 - Lift, read, talk
 |079B93| db $40 ; 01000000 - Read
@@ -5735,6 +6189,12 @@ AbilityChecks:
 
 ;===================================================================================================
 
+; Rupee pull sprite will set this flag
+; Make sure we're facing up
+; And statues will set this flag
+; Reached when USEY1 ($0301) or USEY2 ($037A) was set; clears the boomerang slot if ANCILLA 05 is active
+; The source line is |0781B0| JSR HandleAPress.
+; The source line is |07850A| JSR HandleAPress.
 HandleAPress:
 |079B9A| STZ.w $02F4
 
@@ -5818,7 +6278,7 @@ HandleAPress:
 |079C02| STZ.w $0301
 |079C05| STZ.w $037A
 
-; TODO investigate when this activates and what happens
+; Reached when USEY1 ($0301) or USEY2 ($037A) was set; clears the boomerang slot if ANCILLA 05 is active
 |079C08| JSR ResetBoomerangYStuff
 
 |079C0B| STZ.w $035F
@@ -5887,16 +6347,21 @@ HandleAPress:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_079C52:
 |079C52| RTS
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_079C53:
 |079C53| db $00, $01, $01
 
 ;===================================================================================================
 
+; Look for a free slot to make beam
+; The source line is |079CEA| JSR HandleSwordSFXAndBeam.
+; The source line is |079D5B| BRL HandleSwordSFXAndBeam.
 HandleSwordSFXAndBeam:
 |079C56| LDA.b $67
 |079C58| AND.b #$F0
@@ -5963,11 +6428,19 @@ HandleSwordSFXAndBeam:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |079CCD| BNE EXIT_079CAE.
+; The source line is |079CD5| BPL EXIT_079CAE.
+; The source line is |079CE4| BEQ EXIT_079CAE.
 #EXIT_079CAE:
 |079CAE| RTS
 
 ;===================================================================================================
 
+; Data. db $01, $00, $00, $00, $00, $03, $00, $00; db $01, $00, $03, $03, $03, $03, $04, $04; db $01, $05.
+; The source line is |079D11| LDA.w SwordSwingTimers,X.
+; The source line is |079DAB| LDA.w SwordSwingTimers,X.
+; The source line is |079DEE| LDA.w SwordSwingTimers,X.
 SwordSwingTimers:
 |079CAF| db $01, $00, $00, $00, $00, $03, $00, $00
 |079CB7| db $01, $00, $03, $03, $03, $03, $04, $04
@@ -5975,6 +6448,8 @@ SwordSwingTimers:
 
 ;===================================================================================================
 
+; Data. db $01 (SFX2.01); db $02 (SFX2.02); db $03 (SFX2.03); db $04 (SFX2.04).
+; The source line is |079CA4| ORA.w SwordSwingSFX,X.
 SwordSwingSFX:
 |079CC1| db $01 ; SFX2.01
 |079CC2| db $02 ; SFX2.02
@@ -5982,13 +6457,15 @@ SwordSwingSFX:
 |079CC4| db $04 ; SFX2.04
 
 ;===================================================================================================
-; Seems to be some unused offsets for the sword
+; No label references these bytes.
 ;===================================================================================================
 UNREACHABLE_079CC5:
 |079CC5| db $00, $09, $12, $1B
 
 ;===================================================================================================
 
+; Code. LDA.b $3B; AND.b #$10; BNE EXIT_079CAE; BIT.b $3A; BMI .pressing_b; BIT.b $F4; BPL EXIT_079CAE; LDX.b $6C; BEQ .not_in_door; JSR TileDetect_SwordSwingDeepInDoor; LDA.b $0E; AND.b #$30; EOR.b #$30; BEQ EXIT_079CAE; .not_in_door; LDA.b #$80; TSB.b $3A; JSR HandleSwordSFXAndBeam; LDA.b #$01; TSB.b $50; STZ.b $2E; .pressing_b; BIT.b $F0; BMI .holding_b; LDA.b #$01; TSB.b $3A; .holding_b; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $3D; BPL .finish_up; INC.b $3C; LDA.b $3C; CMP.b #$09; BCS HandleSwordControls; TAX; LDA.w SwordSwingTimers,X; STA.b $3D; CPX.b #$05; BNE .no_swing_sparkle; LDA.l $7EF359; BEQ .weak_or_no_sword; CMP.b #$01; BEQ .weak_or_no_sword; CMP.b #$FF; BEQ .weak_or_no_sword; LDY.b #$04; LDA.b #$26 (ANCILLA 26); JSL AncillaAdd_SwordSwingSparkle; .weak_or_no_sword; LDY.b #$01; LDA.l $7EF359; BEQ .finish_up; CMP.b #$FF; BEQ .finish_up; CMP.b #$01; BEQ .fighter_sword; LDY.b #$06; .fighter_sword; JSR TileDetect_MainHandler; BRA .finish_up; .no_swing_sparkle; CPX.b #$04; BCC .finish_up; LDA.b $3A; AND.b #$01; BEQ .finish_up; BIT.b $F0; BPL .finish_up; LDA.b $3A; AND.b #$FE; STA.b $3A; BRL HandleSwordSFXAndBeam; .finish_up; JSR CalculateSwordHitbox; RTS. Return instructions in this body: RTS.
+; The source line is |079ACD| JSR CheckForSwordSwing.
 CheckForSwordSwing:
 |079CC9| LDA.b $3B
 |079CCB| AND.b #$10
@@ -6120,6 +6597,9 @@ CheckForSwordSwing:
 
 ;===================================================================================================
 
+; Code. BIT.b $F0; BMI .holding_b; LDA.b $79; CMP.b #$30; BCC ResetSwordAndItemUsage; JSR ResetSwordAndItemUsage; STZ.b $79; BRL ActivateSpinAttack. This body has no RTS, RTL, or RTI. The last instruction is BRL ActivateSpinAttack. These local targets are branched to but are not defined in this body window: .holding_b.
+; The source line is |079AD2| JSR HandleSwordControls.
+; The source line is |079D0E| BCS HandleSwordControls.
 HandleSwordControls:
 |079D62| BIT.b $F0
 |079D64| BMI .holding_b
@@ -6137,6 +6617,22 @@ HandleSwordControls:
 ;===================================================================================================
 ; Resets speed, spin timers, direction change
 ;===================================================================================================
+; The source line is |078170| JSR ResetSwordAndItemUsage.
+; The source line is |0784AE| JSR ResetSwordAndItemUsage.
+; The source line is |0786E2| JSR ResetSwordAndItemUsage.
+; The source line is |0787CA| JSR ResetSwordAndItemUsage.
+; The source line is |078A50| JSR ResetSwordAndItemUsage.
+; The source line is |078FD8| JSR ResetSwordAndItemUsage.
+; The source line is |079BF7| JSR ResetSwordAndItemUsage.
+; The source line is |079D6A| BCC ResetSwordAndItemUsage.
+; The source line is |079D6C| JSR ResetSwordAndItemUsage.
+; The source line is |079D9F| BEQ ResetSwordAndItemUsage.
+; The source line is |07A836| JSR ResetSwordAndItemUsage.
+; The source line is |07B10D| JSR ResetSwordAndItemUsage.
+; The source line is |07BEFC| JSR ResetSwordAndItemUsage.
+; The source line is |07C936| JSR ResetSwordAndItemUsage.
+; The source line is |07F175| JSR ResetSwordAndItemUsage.
+; The source line is |07F22A| JSR ResetSwordAndItemUsage.
 #ResetSwordAndItemUsage:
 |079D74| STZ.b $5E
 
@@ -6315,11 +6811,25 @@ HandleSwordControls:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |079D8C| BRL EXIT_079E52.
+; The source line is |079E14| BEQ EXIT_079E52.
+; The source line is |079E1D| BEQ EXIT_079E52.
+; The source line is |079E21| BEQ EXIT_079E52.
+; The source line is |079E3A| BCS EXIT_079E52.
+; The source line is |079E42| BNE EXIT_079E52.
+; The source line is |079E4D| BRA EXIT_079E52.
+; The source line is |079E57| BEQ EXIT_079E52.
+; The source line is |079E5B| BEQ EXIT_079E52.
+; The source line is |079E6B| BEQ EXIT_079E52.
 #EXIT_079E52:
 |079E52| RTS
 
 ;===================================================================================================
 
+; Code. LDA.l $7EF359; BEQ EXIT_079E52; CMP.b #$FF; BEQ EXIT_079E52; CMP.b #$02; BCS .not_fighter_sword; .set_sword_hitbox_offsets; LDY.b #$27; LDA.b $3C; STA.b $02; STZ.b $03; CMP.b #$09; BEQ EXIT_079E52; BCC .slashing; LDA.b $02; SEC; SBC.b #$0A; STA.b $02; LDY.b #$03; .slashing; REP #$30; LDA.b $2F; AND.w #$00FF; TAX; LDA.l LinkAnimationDirectionToTableOffset,X; STA.b $04; TYA; AND.w #$00FF; ASL A; CLC; ADC.b $04; TAX; LDA.l LinkAnimationDataOffsets,X; CLC; ADC.b $02; TAX; SEP #$20; LDA.l AttackHitboxY,X; STA.b $44; LDA.l AttackHitboxX,X; STA.b $45; SEP #$10; RTS; .not_fighter_sword; LDA.b $3C; CMP.b #$09; BCS .set_sword_hitbox_offsets; ASL A; STA.b $04; LDA.b $2F; LSR A; STA.b $0E; ASL A; ASL A; ASL A; CLC; ADC.b $0E; ASL A; CLC; ADC.b $04; TAX; LDA.l SwordSwingTipTile,X; CMP.b #$FF; BEQ .no_hitbox; TXA; LSR A; TAX; LDA.l SwordSwingTipOffsetY,X; STA.b $44; LDA.l SwordSwingTipOffsetX,X; STA.b $45. Return instructions in this body: RTS. The last instruction is STA.b $45, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .no_hitbox.
+; The source line is |079D5E| JSR CalculateSwordHitbox.
+; The source line is |079E4F| JSR CalculateSwordHitbox.
 CalculateSwordHitbox:
 |079E53| LDA.l $7EF359
 |079E57| BEQ EXIT_079E52
@@ -6428,6 +6938,9 @@ CalculateSwordHitbox:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS; .no_hitbox; BRL .set_sword_hitbox_offsets. Return instructions in this body: RTS. The last instruction is BRL .set_sword_hitbox_offsets. These local targets are branched to but are not defined in this body window: .set_sword_hitbox_offsets.
+; The source line is |079EE5| BNE EXIT_079ED8.
+; The source line is |079EEA| BCC EXIT_079ED8.
 #EXIT_079ED8:
 |079ED8| RTS
 
@@ -6438,11 +6951,18 @@ CalculateSwordHitbox:
 
 ;===================================================================================================
 
+; Data. db $03, $03, $05.
+; The source line is |079F00| LDA.w RodAndCaneAnimationTimer.
+; The source line is |079F27| LDA.w RodAndCaneAnimationTimer,X.
+; The source line is |07AEDB| LDA.w RodAndCaneAnimationTimer.
+; The source line is |07AF02| LDA.w RodAndCaneAnimationTimer,X.
 RodAndCaneAnimationTimer:
 |079EDC| db $03, $03, $05
 
 ;===================================================================================================
 
+; Code. BIT.b $3A; BVS .in_action; LDA.b $6C; BNE EXIT_079ED8; JSR TestYButton; BCC EXIT_079ED8; LDX.b #$00; JSR CheckMagicCost; BCC .lacking_magic; LDA.w $020B; BNE .lacking_magic; LDA.b #$01; STA.w $0350; JSR CreateRodShot; LDA.w RodAndCaneAnimationTimer; STA.b $3D; STZ.b $2E; STZ.w $0300; STZ.w $0301; LDA.b #$01; TSB.w $0301; .in_action; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $3D; BPL EXIT_079F48; LDA.w $0300; INC A; STA.w $0300; TAX; LDA.w RodAndCaneAnimationTimer,X; STA.b $3D; CPX.b #$03; BNE EXIT_079F48; STZ.b $5E; STZ.w $0300; STZ.b $3D; STZ.w $0350; LDA.w $0301; AND.b #$FE; STA.w $0301; .lacking_magic; LDA.b $3A; AND.b #$BF; STA.b $3A. This body has no RTS, RTL, or RTI. The last instruction is STA.b $3A, so this path continues past the body window.
+; The pointer table entries are |079ADE| dw LinkItem_Rod and |079AE0| dw LinkItem_Rod.
 LinkItem_Rod:
 |079EDF| BIT.b $3A
 |079EE1| BVS .in_action
@@ -6518,6 +7038,10 @@ LinkItem_Rod:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool CreateRodShot, which is named for a later label and is not this label's data.
+; The source line is |079F1D| BPL EXIT_079F48.
+; The source line is |079F2E| BNE EXIT_079F48.
+; The source line is |079F7F| BRL EXIT_079F48.
 #EXIT_079F48:
 |079F48| RTS
 
@@ -6533,6 +7057,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.w $0307; DEC A; ASL A; TAX; JMP.w (.vectors,X). This body has no RTS, RTL, or RTI. The last instruction is JMP.w (.vectors,X), so this path continues past the body window. The body indexes .vectors, defined at bank_07.asm line 6972, before this label: bank_07.asm line 6973: dw CreateFireShot; bank_07.asm line 6974: dw CreateIceShot.
+; The source line is |079EFD| JSR CreateRodShot.
 CreateRodShot:
 |079F4D| LDA.w $0307
 |079F50| DEC A
@@ -6543,6 +7069,8 @@ CreateRodShot:
 
 ;===================================================================================================
 
+; Code. LDA.b #$0B (ANCILLA 0B); LDY.b #$01; JSL AncillaAdd_IceRodShot; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079F4B| dw CreateIceShot.
 CreateIceShot:
 |079F56| LDA.b #$0B ; ANCILLA 0B
 |079F58| LDY.b #$01
@@ -6552,6 +7080,8 @@ CreateIceShot:
 
 ;===================================================================================================
 
+; Code. LDA.b #$02 (ANCILLA 02); LDY.b #$01; JSL AncillaAdd_FireRodShot; RTS. Return instructions in this body: RTS. The body window also contains pool LinkItem_Hammer, which is named for a later label and is not this label's data.
+; The pointer table entry is |079F49| dw CreateFireShot.
 CreateFireShot:
 |079F5F| LDA.b #$02 ; ANCILLA 02
 |079F61| LDY.b #$01
@@ -6570,6 +7100,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.w $0301; AND.b #$10; BNE .bounce_to_exit; BIT.b $3A; BVS .in_action; LDA.b $6C; BNE .bounce_to_exit; JSR TestYButton_unfiltered; BCS .pressed_y; .bounce_to_exit; BRL EXIT_079F48; .pressed_y; LDA.w .timers; STA.b $3D; LDA.b #$01; TSB.b $50; STZ.b $2E; LDA.w $0301; AND.b #$00; ORA.b #$02; STA.w $0301; STZ.w $0300; .in_action; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $3D; BPL EXIT_079FF2; LDA.w $0300; INC A; STA.w $0300; TAX; LDA.w .timers,X; STA.b $3D; CPX.b #$01; BNE .no_impact_yet; PHX; LDY.b #$03; JSR TileDetect_MainHandler; LDY.b #$00; LDA.b #$16 (ANCILLA 16); JSL Ancilla_AddHitStars; PLX; LDA.w $012E; BNE .no_impact_yet; LDA.b #$10 (SFX2.10); JSR PlayLinkSFX2Panned; JSL SpawnHammeredSplash; .no_impact_yet; CPX.b #$03; BNE EXIT_079FF2; STZ.w $0300; STZ.b $3D; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.b $50; AND.b #$FE; STA.b $50; LDA.w $0301; AND.b #$FD; STA.w $0301. This body has no RTS, RTL, or RTI. The last instruction is STA.w $0301, so this path continues past the body window. The body indexes .timers, defined at bank_07.asm line 7013, before this label: bank_07.asm line 7014: db  3,  3, 16.
+; The pointer table entry is |079ADC| dw LinkItem_Hammer.
 LinkItem_Hammer:
 |079F6B| LDA.w $0301
 |079F6E| AND.b #$10
@@ -6671,6 +7203,12 @@ LinkItem_Hammer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool LinkItem_Bow, which is named for a later label and is not this label's data.
+; The source line is |079FA5| BPL EXIT_079FF2.
+; The source line is |079FD7| BNE EXIT_079FF2.
+; The source line is |079FFC| BNE EXIT_079FF2.
+; The source line is |07A001| BCC EXIT_079FF2.
+; The source line is |07A026| BPL EXIT_079FF2.
 #EXIT_079FF2:
 |079FF2| RTS
 
@@ -6685,6 +7223,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; This caches Link's coordinates and direction for use with the arrow add routine
+; but nothing else ever adds arrows, so there's no reason to cache these
+; over just using Link's properties directly
+; The pointer table entry is |079ADA| dw LinkItem_Bow.
 LinkItem_Bow:
 |079FF6| BIT.b $3A
 |079FF8| BVS .in_action
@@ -6817,11 +7359,17 @@ LinkItem_Bow:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07A037| BNE EXIT_07A0AA.
+; The source line is |07A0A4| BCC EXIT_07A0AA.
+; The source line is |07A0B1| BNE EXIT_07A0AA.
 #EXIT_07A0AA:
 |07A0AA| RTS
 
 ;===================================================================================================
 
+; Code. BIT.b $3A; BVS .in_action; LDA.b $6C; BNE EXIT_07A0AA; JSR TestYButton; BCC .exit; LDA.w $035F; BNE .exit; STZ.b $2E; LDA.w $0301; AND.b #$00; ORA.b #$80; STA.w $0301; STZ.w $0300; LDA.b #$07; STA.b $3D; LDY.b #$00; LDA.b #$05 (ANCILLA 05); JSL AncillaAdd_Boomerang; LDA.b $3C; CMP.b #$09; BCS ResetBoomerangYStuff; LDA.b $72; BNE .in_action; LDA.b $F0; AND.b #$0F; STA.b $26; BRA .continue; .in_action; LDA.b #$01; TSB.b $50; .continue; LDA.w $0301; BEQ ResetBoomerangYStuff; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $3D; BPL .exit; LDA.b #$05; STA.b $3D; LDA.w $0300; INC A; STA.w $0300; CMP.b #$02; BNE .exit. This body has no RTS, RTL, or RTI. The last instruction is BNE .exit, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .exit.
+; The pointer table entry is |079AD8| dw LinkItem_Boomerang.
 LinkItem_Boomerang:
 |07A0AB| BIT.b $3A
 |07A0AD| BVS .in_action
@@ -6895,6 +7443,10 @@ LinkItem_Boomerang:
 
 ;===================================================================================================
 
+; Code. STZ.w $0301; STZ.w $0300; STZ.b $3D; LDA.b $3A; AND.b #$BF; STA.b $3A; AND.b #$80; BNE .exit; LDA.b $50; AND.b #$FE; STA.b $50; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |079C08| JSR ResetBoomerangYStuff.
+; The source line is |07A0DC| BCS ResetBoomerangYStuff.
+; The source line is |07A0F1| BEQ ResetBoomerangYStuff.
 #ResetBoomerangYStuff:
 |07A10F| STZ.w $0301
 |07A112| STZ.w $0300
@@ -6917,6 +7469,8 @@ LinkItem_Boomerang:
 
 ;===================================================================================================
 
+; can't use with super bombs
+; The pointer table entry is |079AD6| dw LinkItem_Bombs.
 LinkItem_Bombs:
 |07A128| LDA.b $6C
 |07A12A| BNE EXIT_07A14A
@@ -6941,11 +7495,19 @@ LinkItem_Bombs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07A12A| BNE EXIT_07A14A.
+; The source line is |07A132| BEQ EXIT_07A14A.
+; The source line is |07A137| BCC EXIT_07A14A.
+; The source line is |07A14E| BCC EXIT_07A14A.
+; The source line is |07A160| BEQ EXIT_07A14A.
 #EXIT_07A14A:
 |07A14A| RTS
 
 ;===================================================================================================
 
+; Code. JSR TestYButton; BCC EXIT_07A14A; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.l $7EF34F; DEC A; TAX; LDA.l $7EF35C,X; BEQ EXIT_07A14A; CMP.b #$03; BCC LinkItem_UselessBottle; CMP.b #$03; BEQ LinkItem_RedPotion; CMP.b #$04; BEQ LinkItem_GreenPotion; CMP.b #$05; BEQ LinkItem_BluePotion; CMP.b #$06; BEQ .fairy; BRL LinkItem_BeeBottle; .fairy; BRL LinkItem_FairyBottle. This body has no RTS, RTL, or RTI. The last instruction is BRL LinkItem_FairyBottle.
+; The pointer table entry is |079AEA| dw LinkItem_Bottle.
 LinkItem_Bottle:
 |07A14B| JSR TestYButton
 |07A14E| BCC EXIT_07A14A
@@ -6983,6 +7545,8 @@ LinkItem_Bottle:
 
 ;===================================================================================================
 
+; Code. LDA.l $7EF36C; CMP.l $7EF36D; BNE .can_drink. This body has no RTS, RTL, or RTI. The last instruction is BNE .can_drink, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .can_drink.
+; The source line is |07A168| BEQ LinkItem_RedPotion.
 LinkItem_RedPotion:
 |07A17C| LDA.l $7EF36C
 |07A180| CMP.l $7EF36D
@@ -6990,6 +7554,8 @@ LinkItem_RedPotion:
 
 ;===================================================================================================
 
+; Code. BRL LinkGoBeep; .can_drink; LDA.b #$02; STA.l $7EF35C,X; STZ.w $0301; LDA.b #$04; STA.b $11; LDA.b $10; STA.w $010C; LDA.b #$0E; STA.b $10; LDA.b #$07; STA.w $0208; JSL RebuildHUD_long; RTS. Return instructions in this body: RTS.
+; The source line is |07A164| BCC LinkItem_UselessBottle.
 #LinkItem_UselessBottle:
 |07A186| BRL LinkGoBeep
 
@@ -7019,6 +7585,8 @@ LinkItem_RedPotion:
 
 ;===================================================================================================
 
+; Code. LDA.l $7EF36E; CMP.b #$80; BNE .can_drink; BRL LinkGoBeep; .can_drink; LDA.b #$02; STA.l $7EF35C,X; STZ.w $0301; LDA.b #$08; STA.b $11; LDA.b $10; STA.w $010C; LDA.b #$0E; STA.b $10; LDA.b #$07; STA.w $0208; JSL RebuildHUD_long; BRA EXIT_07A239. This body has no RTS, RTL, or RTI. The last instruction is BRA EXIT_07A239.
+; The source line is |07A16C| BEQ LinkItem_GreenPotion.
 LinkItem_GreenPotion:
 |07A1A9| LDA.l $7EF36E
 |07A1AD| CMP.b #$80
@@ -7050,6 +7618,8 @@ LinkItem_GreenPotion:
 
 ;===================================================================================================
 
+; Code. LDA.l $7EF36C; CMP.l $7EF36D; BNE .can_drink; LDA.l $7EF36E; CMP.b #$80; BNE .can_drink; BRL LinkGoBeep; .can_drink; LDA.b #$02; STA.l $7EF35C,X; STZ.w $0301; LDA.b #$09; STA.b $11; LDA.b $10; STA.w $010C; LDA.b #$0E; STA.b $10; LDA.b #$07; STA.w $0208; JSL RebuildHUD_long; BRA EXIT_07A239. This body has no RTS, RTL, or RTI. The last instruction is BRA EXIT_07A239.
+; The source line is |07A170| BEQ LinkItem_BluePotion.
 LinkItem_BluePotion:
 |07A1D5| LDA.l $7EF36C
 |07A1D9| CMP.l $7EF36D
@@ -7085,6 +7655,8 @@ LinkItem_BluePotion:
 
 ;===================================================================================================
 
+; Code. STZ.w $0301; JSL ReleaseFairy; BPL .released; BRL LinkGoBeep; .released; LDA.b #$02; STA.l $7EF35C,X; JSL RebuildHUD_long; BRA EXIT_07A239. This body has no RTS, RTL, or RTI. The last instruction is BRA EXIT_07A239.
+; The source line is |07A179| BRL LinkItem_FairyBottle.
 LinkItem_FairyBottle:
 |07A20B| STZ.w $0301
 
@@ -7103,6 +7675,8 @@ LinkItem_FairyBottle:
 
 ;===================================================================================================
 
+; Code. STZ.w $0301; JSL ReleaseBeeFromBottle; BPL .released; BRL LinkGoBeep; .released; LDA.b #$02; STA.l $7EF35C,X; JSL RebuildHUD_long. This body has no RTS, RTL, or RTI. The last instruction is JSL RebuildHUD_long, so this path continues past the body window.
+; The source line is |07A176| BRL LinkItem_BeeBottle.
 LinkItem_BeeBottle:
 |07A223| STZ.w $0301
 
@@ -7119,17 +7693,26 @@ LinkItem_BeeBottle:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07A1D3| BRA EXIT_07A239.
+; The source line is |07A209| BRA EXIT_07A239.
+; The source line is |07A221| BRA EXIT_07A239.
 #EXIT_07A239:
 |07A239| RTS
 
 ;===================================================================================================
 
+; No label references this entry. It clears carry and continues at LinkItem_Lamp.
 UNREACHABLE_07A23A:
 |07A23A| CLC
 |07A23B| BPL LinkItem_Lamp
 
 ;===================================================================================================
 
+; Powder ancilla $1A checks the tile and writes FIRETILE. For the lamp, the
+; powder routine then clears that ancilla slot, and LightTorch reads FIRETILE.
+; Reset sword, for whatever reason
+; The pointer table entry is |079AE6| dw LinkItem_Lamp.
 LinkItem_Lamp:
 |07A23D| LDA.b $6C
 |07A23F| BNE EXIT_07A278
@@ -7144,7 +7727,8 @@ LinkItem_Lamp:
 |07A24E| JSR CheckMagicCost
 |07A251| BCC .no_magic
 
-; [WTF] it only does this to get collision
+; Powder ancilla $1A checks the tile and writes FIRETILE. For the lamp, the
+; powder routine then clears that ancilla slot, and LightTorch reads FIRETILE.
 |07A253| LDY.b #$00
 |07A255| LDA.b #$1A ; ANCILLA 1A
 |07A257| JSL AncillaAdd_MagicPowder
@@ -7176,6 +7760,11 @@ LinkItem_Lamp:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool LinkItem_Powder, which is named for a later label and is not this label's data.
+; The source line is |07A23F| BNE EXIT_07A278.
+; The source line is |07A244| BCC EXIT_07A278.
+; The source line is |07A274| BNE EXIT_07A278.
+; The source line is |07A289| BNE EXIT_07A278.
 #EXIT_07A278:
 |07A278| RTS
 
@@ -7192,6 +7781,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. BIT.b $3A; BVS .in_use; LDA.b $6C; BNE EXIT_07A278; JSR TestYButton; BCC EXIT_07A302; LDA.l $7EF344; CMP.b #$02; BEQ .is_powder; LDA.b #$3C (SFX2.3C); JSR PlayLinkSFX2Panned; BRA .no_tile_detect; .is_powder; LDX.b #$02; JSR CheckMagicCost; BCC .no_tile_detect; LDA.w .timer; STA.b $3D; STZ.w $0300; STZ.b $2E; LDA.b $67; AND.b #$F0; STA.b $67; STZ.w $0301; LDA.b #$40; TSB.w $0301; .in_use; STZ.b $30; STZ.b $31; STZ.b $67; STZ.b $2A; STZ.b $2B; STZ.b $6B; DEC.b $3D; BPL EXIT_07A302; LDA.w $0300; INC A; STA.w $0300; TAX; LDA.w .timer,X; STA.b $3D; CPX.b #$04; BNE .dont_make_powder; LDY.b #$00; LDA.b #$1A (ANCILLA 1A); JSL AncillaAdd_MagicPowder; .dont_make_powder; CPX.b #$09; BNE EXIT_07A302; LDA.b $11; BNE .no_tile_detect; LDY.b #$01; JSR TileDetect_MainHandler; BRA .no_tile_detect ([USELESS] BRANCH); .no_tile_detect; STZ.w $0301; STZ.w $0300; LDA.b $3A; AND.b #$BF; STA.b $3A. This body has no RTS, RTL, or RTI. The last instruction is STA.b $3A, so this path continues past the body window. The body indexes .timer, defined at bank_07.asm line 7677, before this label: bank_07.asm line 7678: db $02, $01, $01, $03; bank_07.asm line 7679: db $02, $02, $02, $02; bank_07.asm line 7680: db $06, $00.
+; The pointer table entry is |079AE8| dw LinkItem_Powder.
 LinkItem_Powder:
 |07A283| BIT.b $3A
 |07A285| BVS .in_use
@@ -7286,11 +7877,20 @@ LinkItem_Powder:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07A28E| BCC EXIT_07A302.
+; The source line is |07A2CC| BPL EXIT_07A302.
+; The source line is |07A2E9| BNE EXIT_07A302.
+; The source line is |07A307| BEQ EXIT_07A302.
+; The source line is |07A322| BNE EXIT_07A302.
+; The source line is |07A327| BCC EXIT_07A302.
 #EXIT_07A302:
 |07A302| RTS
 
 ;===================================================================================================
 
+; Code. LDA.l $7EF34C; BEQ EXIT_07A302; CMP.b #$01; BEQ LinkItem_Shovel; BRL LinkItem_Flute. This body has no RTS, RTL, or RTI. The last instruction is BRL LinkItem_Flute. The body window also contains pool LinkItem_Shovel, which is named for a later label and is not this label's data.
+; The pointer table entry is |079AE4| dw LinkItem_ShovelAndFlute.
 LinkItem_ShovelAndFlute:
 |07A303| LDA.l $7EF34C
 |07A307| BEQ EXIT_07A302
@@ -7317,6 +7917,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. BIT.b $3A; BVS .in_use; LDA.b $6C; BNE EXIT_07A302; JSR TestYButton; BCC EXIT_07A302; LDA.w .timer; STA.b $3D; STZ.w $030D; STZ.w $0300; LDA.b #$01; STA.w $037A; LDA.b #$01; TSB.b $50; STZ.b $2E; .in_use; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $3D; BMI .continue; RTS; .continue; LDX.w $030D; INX; STX.w $030D; LDA.w .timer,X; STA.b $3D; LDA.w .pose,X; STA.w $0300; CMP.b #$01; BNE .finish_up; LDY.b #$02; PHX; JSR TileDetect_MainHandler; PLX; LDA.w $04B2; BEQ .not_flute_spot; LDA.b #$1B (SFX3.1B); JSR PlayLinkSFX3Panned; PHX; LDY.b #$00; LDA.b #$36 (ANCILLA 36); JSL AncillaAdd_DugUpFlute; PLX; .not_flute_spot; LDA.w $0357; ORA.w $035B; AND.b #$01; BNE .dont_clink; PHX; LDY.b #$00; LDA.b #$16 (ANCILLA 16); JSL Ancilla_AddHitStars; PLX; LDA.b #$05 (SFX2.05); JSR PlayLinkSFX2Panned; BRA .finish_up; .dont_clink; PHX; LDY.b #$00; LDA.b #$17 (ANCILLA 17); JSL AncillaAdd_ShovelDirt; LDA.w $03FC; BEQ .not_dig_game; JSL SpawnDiggingGamePrize; .not_dig_game; PLX; LDA.b #$12 (SFX2.12); JSR PlayLinkSFX2Panned; .finish_up; CPX.b #$03; BNE EXIT_07A3CA; STZ.w $030D; STZ.w $0300; LDA.b $3A; AND.b #$80; STA.b $3A; STZ.w $037A; LDA.b $50; AND.b #$FE; STA.b $50. Return instructions in this body: RTS. The last instruction is STA.b $50, so this path continues past the body window. The body indexes .timer, defined at bank_07.asm line 7807, before this label: bank_07.asm line 7808: db   7,  18,  16; bank_07.asm line 7809: db   7,  18,  16. The body indexes .pose, defined at bank_07.asm line 7811, before this label: bank_07.asm line 7812: db $00, $01, $02; bank_07.asm line 7813: db $00, $01, $02.
+; The source line is |079B25| BRL LinkItem_Shovel.
+; The source line is |07A30B| BEQ LinkItem_Shovel.
 LinkItem_Shovel:
 |07A31C| BIT.b $3A
 |07A31E| BVS .in_use
@@ -7457,11 +8060,21 @@ LinkItem_Shovel:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07A3B3| BNE EXIT_07A3CA.
+; The source line is |07A3D5| BNE EXIT_07A3CA.
+; The source line is |07A3E0| BCC EXIT_07A3CA.
+; The source line is |07A3EE| BNE EXIT_07A3CA.
+; The source line is |07A3F4| BNE EXIT_07A3CA.
+; The source line is |07A3FA| BEQ EXIT_07A3CA.
+; The source line is |07A403| BEQ EXIT_07A3CA.
 #EXIT_07A3CA:
 |07A3CA| RTS
 
 ;===================================================================================================
 
+; Code. BIT.b $3A; BVC .can_use; DEC.w $03F0; LDA.w $03F0; BNE EXIT_07A3CA; LDA.b $3A; AND.b #$BF; STA.b $3A; .can_use; JSR TestYButton; BCC EXIT_07A3CA; LDA.b #$80; STA.w $03F0; LDA.b #$13 (SFX2.13); JSR PlayLinkSFX2Panned; LDA.b $1B; BNE EXIT_07A3CA; LDA.b $8A; AND.b #$40; BNE EXIT_07A3CA; LDA.b $10; CMP.b #$0B; BEQ EXIT_07A3CA; LDX.b #$04; .look_for_duck; LDA.w $0C4A,X; CMP.b #$27 (ANCILLA 27); BEQ EXIT_07A3CA; DEX; BPL .look_for_duck; LDA.l $7EF34C; CMP.b #$02; BNE .have_activated_flute; REP #$20; LDA.b $8A; CMP.w #$0018 (OW 18); BNE .dont_blow_up_weathervane; LDA.b $20; CMP.w #$0760; BCC .dont_blow_up_weathervane; CMP.w #$07E0; BCS .dont_blow_up_weathervane; LDA.b $22; CMP.w #$01CF; BCC .dont_blow_up_weathervane; CMP.w #$0230; BCS .dont_blow_up_weathervane; SEP #$20; LDA.b #$2D; STA.b $11; LDY.b #$00; LDA.b #$37 (ANCILLA 37); JSL AncillaAdd_ExplodingWeatherVane; .dont_blow_up_weathervane; SEP #$20; BRA EXIT_07A44E; .have_activated_flute; LDY.b #$04; LDA.b #$27 (ANCILLA 27); JSL AncillaAdd_Duck_take_off; STZ.w $03F8. This body has no RTS, RTL, or RTI. The last instruction is STZ.w $03F8, so this path continues past the body window.
+; The source line is |07A30D| BRL LinkItem_Flute.
 LinkItem_Flute:
 |07A3CB| BIT.b $3A
 |07A3CD| BVC .can_use
@@ -7563,11 +8176,16 @@ LinkItem_Flute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07A441| BRA EXIT_07A44E.
+; The source line is |07A467| BNE EXIT_07A44E.
 #EXIT_07A44E:
 |07A44E| RTS
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.b #$13 (SFX2.13); JSR PlayLinkSFX2Panned; LDY.b #$04; LDA.b #$27 (ANCILLA 27); JSL AncillaAdd_Duck_take_off; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |029E2A| JSL CallForDuckIndoors.
 CallForDuckIndoors:
 |07A44F| PHB
 |07A450| PHK
@@ -7586,6 +8204,8 @@ CallForDuckIndoors:
 
 ;===================================================================================================
 
+; Code. BIT.b $3A; BVS .exit; LDA.b $6C; BNE EXIT_07A44E; JSR TestYButton; BCC .exit; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.w $02ED; BNE .do_prayer; LDA.b #$3C (SFX2.3C); JSR PlayLinkSFX2Panned; BRA .exit; .do_prayer; BRL PerformDesertPrayer; .exit; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079AEC| dw LinkItem_Book.
 LinkItem_Book:
 |07A461| BIT.b $3A
 |07A463| BVS .exit
@@ -7619,6 +8239,8 @@ LinkItem_Book:
 
 ;===================================================================================================
 
+; Code. JSR TestYButton; BCC .exit; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.b $6C; BNE .cannot_ether; LDA.w $0FFC; BNE .cannot_ether; LDA.w $0403; AND.b #$80; BNE .cannot_ether; LDA.l $7EF359; INC A; AND.b #$FE; BEQ .cannot_ether; LDA.l $7EF3D3; BEQ .allow_ether; LDA.l $7EF3CC; CMP.b #$0D (FOLLOWER 0D); BNE .allow_ether; .cannot_ether; BRL LinkGoBeep; .allow_ether; LDA.w $0C4A; ORA.w $0C4B; ORA.w $0C4C; BNE .exit; LDX.b #$01; JSR CheckMagicCost; BCC .exit; LDA.b #$08 (LINKSTATE 08); STA.b $5D; LDA.b #$01; TSB.b $50; LDA.w .anim_timer; STA.b $3D; STZ.w $031C; STZ.w $031D; STZ.w $0324; LDA.b #$23 (SFX3.23); JSR PlayLinkSFX3Panned; .exit; RTS; pool LinkItem_Ether LinkState_UsingEther; .anim_step; db $00, $01, $02, $03; db $00, $01, $02, $03; db $04, $05, $06, $07; .anim_timer; db   5,   5,   5,   5; db   5,   5,   5,   5; db   7,   7,   3,   3; endpool. Return instructions in this body: RTS.
+; The pointer table entry is |079AF4| dw LinkItem_Ether.
 LinkItem_Ether:
 |07A484| JSR TestYButton
 |07A487| BCC .exit
@@ -7701,6 +8323,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. INC.w $0FC1; DEC.b $3D; BPL .exit; INC.w $031D; LDX.w $031D; CPX.b #$0B; BNE .not_last_step; LDX.b #$0B; BRA .continue; .not_last_step; CPX.b #$04; BNE .skip_swish_sfx; PHX; LDA.b #$23 (SFX3.23); JSR PlayLinkSFX3Panned; PLX; .skip_swish_sfx; CPX.b #$09; BNE .skip_ding_sfx; LDA.b #$2C (SFX2.2C); JSR PlayLinkSFX2Panned; .skip_ding_sfx; CPX.b #$0C; BNE .continue; LDA.b #$0A; STA.w $031D; TAX; .continue; LDA.w .anim_timer,X; STA.b $3D; LDA.w .anim_step,X; STA.w $031C; LDA.w $0324; BNE .exit; CPX.b #$0A; BNE .exit; LDA.b #$01; STA.w $0324; LDY.b #$00; LDA.b #$18 (ANCILLA 18); JSL AncillaAdd_EtherSpell; STZ.b $4D; STZ.w $0046; .exit; RTS. Return instructions in this body: RTS. The body indexes .anim_timer, defined at bank_07.asm line 8209, before this label: bank_07.asm line 8210: db   5,   5,   5,   5; bank_07.asm line 8211: db   5,   5,   5,   5; bank_07.asm line 8212: db   7,   7,   3,   3. The body indexes .anim_step, defined at bank_07.asm line 8204, before this label: bank_07.asm line 8205: db $00, $01, $02, $03; bank_07.asm line 8206: db $00, $01, $02, $03; bank_07.asm line 8207: db $04, $05, $06, $07.
+; The pointer table entry is |078051| dw LinkState_UsingEther.
 LinkState_UsingEther:
 |07A4FF| INC.w $0FC1
 
@@ -7776,6 +8400,8 @@ LinkState_UsingEther:
 
 ;===================================================================================================
 
+; Code. JSR TestYButton; BCC .exit; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.b $6C; BNE .cannot_bombos; LDA.w $0FFC; BNE .cannot_bombos; LDA.w $0403; AND.b #$80; BNE .cannot_bombos; LDA.l $7EF359; INC A; AND.b #$FE; BEQ .cannot_bombos; LDA.l $7EF3D3; BEQ .allow_bombos; LDA.l $7EF3CC; CMP.b #$0D (FOLLOWER 0D); BNE .allow_bombos; .cannot_bombos; BRL LinkGoBeep; .allow_bombos; LDA.w $0C4A; ORA.w $0C4B; ORA.w $0C4C; BNE .exit; LDX.b #$01; JSR CheckMagicCost; BCC .exit; LDA.b #$09 (LINKSTATE 09); STA.b $5D; LDA.b #$01; TSB.b $50; LDA.w .anim_timer; STA.b $3D; LDA.w .anim_step; STA.w $031C; STZ.w $031D; STZ.w $0324; LDA.b #$23 (SFX3.23); JSR PlayLinkSFX3Panned; .exit; RTS; pool LinkItem_Bombos LinkState_UsingBombos; .anim_step; db $00, $01, $02, $03; db $00, $01, $02, $03; db $08, $09, $0A, $0B; db $0C, $0A, $08, $0D; db $0E, $0F, $10, $11; .anim_timer; db   5,   5,   5,   5; db   5,   5,   5,   5; db   3,   3,   3,   3; db   3,   7,   1,   1; db   1,   1,   1,  13; endpool. Return instructions in this body: RTS.
+; The pointer table entry is |079AF2| dw LinkItem_Bombos.
 LinkItem_Bombos:
 |07A559| JSR TestYButton
 |07A55C| BCC .exit
@@ -7864,6 +8490,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. INC.w $0FC1; DEC.b $3D; BPL .exit; INC.w $031D; LDX.w $031D; CPX.b #$04; BNE .skip_swish_sfx; PHX; LDA.b #$23 (SFX3.23); JSR PlayLinkSFX3Panned; PLX; .skip_swish_sfx; CPX.b #$0A; BNE .skip_ping_sfx; PHX; LDA.b #$2C (SFX2.2C); JSR PlayLinkSFX2Panned; PLX; .skip_ping_sfx; CPX.b #$14; BNE .dont_reset_step; LDA.b #$13; STA.w $031D; TAX; .dont_reset_step; LDA.w .anim_timer,X; STA.b $3D; LDA.w .anim_step,X; STA.w $031C; LDA.w $0324; BNE .exit; CPX.b #$13; BNE .exit; LDA.b #$01; STA.w $0324; LDY.b #$00; LDA.b #$19 (ANCILLA 19); JSL AncillaAdd_BombosSpell; STZ.b $4D; STZ.w $0046; .exit; RTS. Return instructions in this body: RTS. The body indexes .anim_timer, defined at bank_07.asm line 8372, before this label: bank_07.asm line 8373: db   5,   5,   5,   5; bank_07.asm line 8374: db   5,   5,   5,   5; bank_07.asm line 8375: db   3,   3,   3,   3; bank_07.asm line 8376: db   3,   7,   1,   1; bank_07.asm line 8377: db   1,   1,   1,  13. The body indexes .anim_step, defined at bank_07.asm line 8365, before this label: bank_07.asm line 8366: db $00, $01, $02, $03; bank_07.asm line 8367: db $00, $01, $02, $03; bank_07.asm line 8368: db $08, $09, $0A, $0B; bank_07.asm line 8369: db $0C, $0A, $08, $0D; bank_07.asm line 8370: db $0E, $0F, $10, $11.
+; The pointer table entry is |078053| dw LinkState_UsingBombos.
 LinkState_UsingBombos:
 |07A5E7| INC.w $0FC1
 
@@ -7933,6 +8561,8 @@ LinkState_UsingBombos:
 
 ;===================================================================================================
 
+; Code. JSR TestYButton; BCC .exit; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.b $6C; BNE .cannot_quake; LDA.w $0FFC; BNE .cannot_quake; LDA.w $0403; AND.b #$80; BNE .cannot_quake; LDA.l $7EF359; INC A; AND.b #$FE; BEQ .cannot_quake; LDA.l $7EF3D3; BEQ .allow_quake; LDA.l $7EF3CC; CMP.b #$0D (FOLLOWER 0D); BNE .allow_quake; .cannot_quake; BRL LinkGoBeep; .allow_quake; LDA.w $0C4A; ORA.w $0C4B; ORA.w $0C4C; BNE .exit; LDX.b #$01; JSR CheckMagicCost; BCC .exit; LDA.b #$0A (LINKSTATE 0A); STA.b $5D; LDA.b #$01; TSB.b $50; LDA.w .anim_timer; STA.b $3D; LDA.w .anim_step; STA.w $031C; STZ.w $031D; STZ.w $0324; STZ.b $46; LDA.b #$28; STA.w $0362; STA.w $0363; STZ.w $0364; LDA.b #$23 (SFX3.23); JSR PlayLinkSFX3Panned; .exit; RTS; pool LinkItem_Quake LinkState_UsingQuake; .anim_step; db $00, $01, $02, $03; db $00, $01, $02, $03; db $12, $13, $14, $16; .anim_timer; db   5,   5,   5,   5; db   5,   5,   5,   5; db   5,   5,   5,  19; endpool. Return instructions in this body: RTS.
+; The pointer table entry is |079AF6| dw LinkItem_Quake.
 LinkItem_Quake:
 |07A63B| JSR TestYButton
 |07A63E| BCC .exit
@@ -8024,6 +8654,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. INC.w $0FC1; STZ.b $27; STZ.b $28; LDA.w $031D; CMP.b #$0A; BNE .not_ascending; LDA.w $0362; STA.b $29; LDA.w $0363; STA.w $02C7; LDA.w $0364; STA.b $24; LDA.b #$02; STA.b $00; STA.b $4D; JSR HandleChangeInZVelocity.preset; JSL FinalizeMovement; LDA.b $29; STA.w $0362; LDA.w $02C7; STA.w $0363; LDA.b $24; STA.w $0364; BMI .still_ascending; LDY.b #$14; LDA.b $29; BPL .done_ascending; LDY.b #$15; .done_ascending; STY.w $031C; BRA .exit; .not_ascending; DEC.b $3D; BPL .exit; .still_ascending; INC.w $031D; LDX.w $031D; CPX.b #$04; BNE .skip_swish_sfx; PHX; LDA.b #$23 (SFX3.23); JSR PlayLinkSFX3Panned; PLX; .skip_swish_sfx; CPX.b #$0A; BNE .skip_ping_sfx; PHX; LDA.b #$2C (SFX2.2C); JSR PlayLinkSFX2Panned; PLX; .skip_ping_sfx; CPX.b #$0B; BNE .skip_boom_sfx; LDA.b #$0C (SFX2.0C); JSR PlayLinkSFX2Panned; .skip_boom_sfx; CPX.b #$0C; BNE .dont_reset_step; LDA.b #$0B; STA.w $031D; TAX; .dont_reset_step; LDA.w .anim_timer,X; STA.b $3D; LDA.w .anim_step,X; STA.w $031C; LDA.w $0324; BNE .exit; CPX.b #$0B; BNE .exit; LDA.b #$01; STA.w $0324; LDY.b #$00; LDA.b #$1C (ANCILLA 1C); JSL AncillaAdd_QuakeSpell; STZ.b $4D; STZ.w $0046; .exit; RTS. Return instructions in this body: RTS. The body indexes .anim_timer, defined at bank_07.asm line 8536, before this label: bank_07.asm line 8537: db   5,   5,   5,   5; bank_07.asm line 8538: db   5,   5,   5,   5; bank_07.asm line 8539: db   5,   5,   5,  19. The body indexes .anim_step, defined at bank_07.asm line 8531, before this label: bank_07.asm line 8532: db $00, $01, $02, $03; bank_07.asm line 8533: db $00, $01, $02, $03; bank_07.asm line 8534: db $12, $13, $14, $16.
+; The pointer table entry is |078055| dw LinkState_UsingQuake.
 LinkState_UsingQuake:
 |07A6C6| INC.w $0FC1
 
@@ -8151,6 +8783,8 @@ LinkState_UsingQuake:
 
 ;===================================================================================================
 
+; Code. LDY.b #$00; TYX; LDA.b #$2A (ANCILLA 2A); JSL AncillaAdd_SpinAttackInitSpark. This body has no RTS, RTL, or RTI. The last instruction is JSL AncillaAdd_SpinAttackInitSpark, so this path continues past the body window.
+; The source line is |079D71| BRL ActivateSpinAttack.
 ActivateSpinAttack:
 |07A76A| LDY.b #$00
 |07A76C| TYX
@@ -8160,6 +8794,8 @@ ActivateSpinAttack:
 
 ;===================================================================================================
 
+; Code. LDA.b #$03 (LINKSTATE 03); STA.b $5D; LDA.b $2F; LSR A; TAX; LDA.w SpinAttack.data_offset,X; STA.w $031E; TAX; LDA.w SpinAttack.anim_timer_a; STA.b $3D; LDA.w SpinAttack.anim_step,X; STA.w $031C; STZ.w $031D; LDA.b #$90; STA.b $3C; LDA.b #$01; TSB.b $50; LDA.b #$80; STA.b $3A; BRL LinkState_SpinAttack. This body has no RTS, RTL, or RTI. The last instruction is BRL LinkState_SpinAttack.
+; The source line is |07A7A3| JSR AnimateVictorySpin.
 AnimateVictorySpin:
 |07A773| LDA.b #$03 ; LINKSTATE 03
 |07A775| STA.b $5D
@@ -8192,11 +8828,14 @@ AnimateVictorySpin:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_07A79F:
 |07A79F| RTS
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; JSR AnimateVictorySpin; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |029B99| JSL AnimateVictorySpin_long.
 AnimateVictorySpin_long:
 |07A7A0| PHB
 |07A7A1| PHK
@@ -8210,6 +8849,15 @@ AnimateVictorySpin_long:
 
 ;===================================================================================================
 
+; Data. .anim_step; db $0A, $0B, $0A, $06, $07, $08, $09, $02, $03, $04, $05, $0A (up); db $00, $01, $00, $02, $03, $04, $05, $06, $07, $08, $09, $00 (down); db $0C, $0D, $0C, $04, $05, $06, $07, $08, $09, $02, $03, $0C (left); db $0E, $0F, $0E, $08, $09, $02, $03, $04, $05, $06, $07, $0E (right); .anim_timer_a; db $03, $09, $03 (up); db $01, $01, $01 (down); db $01, $01, $01 (left); db $01, $01, $05 (right); .anim_timer_b; db $01, $05, $01 (up); db $01, $01, $01 (down); db $01, $01, $01 (left); db $01, $01, $05 (right); .data_offset; db $00 (up); db $0C (down); db $18 (left); db $24 (right).
+; The source line is |07A77B| LDA.w SpinAttack.data_offset,X.
+; The source line is |07A782| LDA.w SpinAttack.anim_timer_a.
+; The source line is |07A787| LDA.w SpinAttack.anim_step,X.
+; The source line is |07A8C8| LDA.w SpinAttack.anim_step,X.
+; The source line is |07A8D1| LDY.w SpinAttack.anim_timer_b,X.
+; The source line is |07A8EE| LDA.w SpinAttack.data_offset,X.
+; The source line is |07A8F5| LDA.w SpinAttack.anim_timer_a.
+; The source line is |07A8FA| LDA.w SpinAttack.anim_step,X.
 SpinAttack:
 
 .anim_step
@@ -8238,6 +8886,8 @@ SpinAttack:
 
 ;===================================================================================================
 
+; Code. JSR CacheCameraPropertiesIfOutdoors; LDA.b $4D; BEQ .not_recoiling; LDX.b #$04; .next_ancilla; LDA.w $0C4A,X; CMP.b #$2A (ANCILLA 2A); BEQ .delete_ancilla; CMP.b #$2B (ANCILLA 2B); BNE .skip_ancilla; .delete_ancilla; STZ.w $0C4A,X; .skip_ancilla; DEX; BPL .next_ancilla; STZ.b $25; LDA.b $50; AND.b #$FE; STA.b $50; STZ.b $3D; STZ.b $3C; STZ.b $3A; STZ.b $3B; STZ.w $031C; STZ.w $031D; STZ.b $5E; LDA.b $1B; BNE .useless_branch; .useless_branch; LDA.w $0360; BEQ .not_electrocuted; LDA.b $55; BEQ .no_cape; JSR ForciblyUnequipCape_quietly; .no_cape; JSR ResetSwordAndItemUsage; LDA.b #$01; STA.w $037B; STZ.w $0300; LDA.b #$02; STA.b $3D; STZ.b $2E; LDA.b $67; AND.b #$F0; STA.b $67; LDA.b #$2B (SFX3.2B); JSR PlayLinkSFX3Panned; LDA.b #$07 (LINKSTATE 07); STA.b $5D; BRL LinkState_Zapped; .not_electrocuted; LDA.b #$02 (LINKSTATE 02); STA.b $5D; BRL LinkState_Recoil; .not_recoiling; LDA.b $46; BEQ .not_rebounding; JSR HandleRecoilAndTimer; BRA .done_rebound; .not_rebounding; STZ.b $67; JSL HandleLinkVelocity; JSR HandleLinkCardinalCollision; LDA.b #$03 (LINKSTATE 03); STA.b $5D; STZ.w $0302; JSR HandleIndoorCameraAndDoors; .done_rebound; DEC.b $3D; BPL EXIT_07A8DB; LDA.w $031D; INC A; STA.w $031D; CMP.b #$02; BNE .skip_swoosh_sfx; LDA.b #$23 (SFX3.23); JSR PlayLinkSFX3Panned; .skip_swoosh_sfx; LDA.w $031D; CMP.b #$0C; BNE .still_spinning; LDA.b $50; AND.b #$FE; STA.b $50; STZ.b $3D; STZ.b $3C; STZ.w $031C; STZ.w $031D; LDA.b $5D; CMP.b #$1E (LINKSTATE 1E); BEQ .victory_spin; LDX.b #$00; LDA.b $3C; BEQ .dont_preserve_b_button; LDA.b $F0; AND.b #$80; TAX; .dont_preserve_b_button; STX.b $3A; .victory_spin; LDA.b #$00 (LINKSTATE 00); STA.b $5D; BRA EXIT_07A8DB; .still_spinning; LDA.w $031D; CLC; ADC.w $031E; TAX; LDA.w SpinAttack.anim_step,X; STA.w $031C; LDX.w $031D; LDY.w SpinAttack.anim_timer_b,X; STY.b $3D; LDY.b #$08; JSR TileDetect_MainHandler. This body has no RTS, RTL, or RTI. The last instruction is JSR TileDetect_MainHandler, so this path continues past the body window.
+; The pointer table entries are |078047| dw LinkState_SpinAttack and |07807D| dw LinkState_SpinAttack.
 LinkState_SpinAttack:
 |07A7F4| JSR CacheCameraPropertiesIfOutdoors
 
@@ -8429,11 +9079,16 @@ LinkState_SpinAttack:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07A87E| BPL EXIT_07A8DB.
+; The source line is |07A8BE| BRA EXIT_07A8DB.
+; The source line is |07A911| BCC EXIT_07A8DB.
 #EXIT_07A8DB:
 |07A8DB| RTS
 
 ;===================================================================================================
 
+; No label references this entry. It spawns ancilla $2A, sets LINKSTATE to $1E, and indexes SpinAttack.data_offset.
 UNREACHABLE_07A8DC:
 |07A8DC| LDY.b #$00
 |07A8DE| LDX.b #$01
@@ -8466,6 +9121,8 @@ UNREACHABLE_07A8DC:
 
 ;===================================================================================================
 
+; check for kiki
+; The pointer table entry is |079AFC| dw LinkItem_Mirror.
 LinkItem_Mirror:
 |07A90A| BIT.b $3A
 |07A90C| BVS .continue
@@ -8512,6 +9169,16 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; Code. LDA.b #$3C (SFX2.3C); JSR PlayLinkSFX2Panned; BRA .exit. This body has no RTS, RTL, or RTI. The last instruction is BRA .exit. These local targets are branched to but are not defined in this body window: .exit.
+; The source line is |07A186| BRL LinkGoBeep.
+; The source line is |07A1B1| BRL LinkGoBeep.
+; The source line is |07A1E7| BRL LinkGoBeep.
+; The source line is |07A214| BRL LinkGoBeep.
+; The source line is |07A22C| BRL LinkGoBeep.
+; The source line is |07A4B6| BRL LinkGoBeep.
+; The source line is |07A58B| BRL LinkGoBeep.
+; The source line is |07A66D| BRL LinkGoBeep.
+; The source line is |07A934| BNE LinkGoBeep.
 #LinkGoBeep:
 |07A945| LDA.b #$3C ; SFX2.3C
 |07A947| JSR PlayLinkSFX2Panned
@@ -8520,6 +9187,11 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; cache dark worldness
+; The source line is |07A939| BNE AttemptMirrorWarp.
+; The source line is |07A93D| BNE AttemptMirrorWarp.
+; The source line is |07A943| BNE AttemptMirrorWarp.
+; The source line is |07D13F| JSR AttemptMirrorWarp.
 #AttemptMirrorWarp:
 |07A94C| LDA.b $1B
 |07A94E| BEQ .overworld
@@ -8565,6 +9237,8 @@ LinkItem_Mirror:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. STA.b $11; STZ.w $03F8; LDA.b #$01; STA.w $02DB; STZ.b $B0; STZ.b $27; STZ.b $28; LDA.b #$14 (LINKSTATE 14); STA.b $5D; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07A9D3| BRA SetGameModeLikeMirror.
 #SetGameModeLikeMirror:
 |07A985| STA.b $11
 
@@ -8586,6 +9260,11 @@ LinkItem_Mirror:
 
 ;===================================================================================================
 
+; check for world and original world
+; bonk if worlds didn't match
+; check for world and original world
+; become bunny
+; The pointer table entry is |078069| dw LinkState_CrossingWorlds.
 LinkState_CrossingWorlds:
 |07A99A| JSL ResetLinkProperties_B
 
@@ -8751,6 +9430,8 @@ LinkState_CrossingWorlds:
 
 ;===================================================================================================
 
+; Code. LDA.b #$05; STA.b $11; LDA.b $10; STA.w $010C; LDA.b #$0E; STA.b $10; LDA.b #$01; STA.w $0FC1; LDA.b #$16; STA.w $030B; STZ.w $030A; LDA.b #$02; STA.w $0308; LDA.b #$01; TSB.b $50; STZ.b $2E; LDA.b $67; AND.b #$F0; STA.b $67; LDA.b #$11 (SFX1.11); STA.w $012D; LDA.b #$F2 (SONG F2 - half volume); STA.w $012C. This body has no RTS, RTL, or RTI. The last instruction is STA.w $012C, so this path continues past the body window.
+; The pointer table entry is |079C3F| dw PerformDesertPrayer.
 PerformDesertPrayer:
 |07AA55| LDA.b #$05
 |07AA57| STA.b $11
@@ -8789,11 +9470,15 @@ PerformDesertPrayer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079B82| dw EXIT_07AA8A.
 #EXIT_07AA8A:
 |07AA8A| RTS
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDY.b #$00; JSR TileDetect_MainHandler; STZ.b $2E; LDA.l $7EF3CC; CMP.b #$0C (FOLLOWER 0C); BEQ .have_purple_chest; CMP.b #$0D (FOLLOWER 0D); BNE .dont_have_superbomb; LDA.b #$FE; STA.w $04B4; STZ.w $04B5; .have_purple_chest; LDA.l $7EF3D3; BEQ .check_for_pearl; LDA.b #$00; STA.l $7EF3D3; BRA .clear_follower; .dont_have_superbomb; LDA.l $7EF3CC; CMP.b #$09 (FOLLOWER 09); BEQ .clear_follower; CMP.b #$0A (FOLLOWER 0A); BNE .not_kiki; .clear_follower; LDA.b #$00; STA.l $7EF3CC; BRA .check_for_pearl; .not_kiki; LDY.b #$07 (FOLLOWER 07); LDA.l $7EF3CC; CMP.b #$08 (FOLLOWER 08); BEQ .smithy; LDY.b #$08 (FOLLOWER 08); CMP.b #$07 (FOLLOWER 07); BNE .check_for_pearl; .smithy; TYA; STA.l $7EF3CC; JSL LoadFollowerGraphics; LDY.b #$04; LDA.b #$40 (ANCILLA 40); JSL AncillaAdd_DwarfPoof; .check_for_pearl; LDA.l $7EF357; BNE .have_pearl; LDY.b #$04; LDA.b #$23 (ANCILLA 23); JSL AncillaAdd_BunnyPoof; JSR ForciblyUnequipCape_quietly; STZ.w $02E2; BRA .exit; .have_pearl; LDA.b $55; BEQ .exit; JSR ForciblyUnequipCape; STZ.w $02E2; .exit; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |00DB92| JSL HandleFollowersAfterMirroring.
 HandleFollowersAfterMirroring:
 |07AA8B| PHB
 |07AA8C| PHK
@@ -8901,6 +9586,7 @@ HandleFollowersAfterMirroring:
 
 ;===================================================================================================
 
+; The pointer table entry is |079AF0| dw LinkItem_Hookshot.
 LinkItem_Hookshot:
 ; y press?
 |07AB0E| LDA.b $3A
@@ -8954,11 +9640,22 @@ LinkItem_Hookshot:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07AB12| BNE EXIT_07AB54.
+; The source line is |07AB16| BNE EXIT_07AB54.
+; The source line is |07AB1C| BNE EXIT_07AB54.
+; The source line is |07AB21| BCC EXIT_07AB54.
+; The source line is |07AB7C| BPL EXIT_07AB54.
 #EXIT_07AB54:
 |07AB54| RTS
 
 ;===================================================================================================
 
+; Data. .offset_y; db $F8 (up); db $F0 (down); db $00 (left); db $00 (right); .offset_x; db $00 (up); db $00 (down); db $04 (left); db $F4 (right); .speed_y; db $C0 (up); db $40 (down); db $00 (left); db $00 (right); .speed_x; db $00 (up); db $00 (down); db $C0 (left); db $40 (right).
+; The source line is |07ABEB| LDA.w Hookdrag.offset_y,Y.
+; The source line is |07ABF8| LDA.w Hookdrag.offset_x,Y.
+; The source line is |07AC07| LDA.w Hookdrag.speed_y,Y.
+; The source line is |07AC0E| LDA.w Hookdrag.speed_x,Y.
 Hookdrag:
 
 .offset_y
@@ -8989,6 +9686,10 @@ Hookdrag:
 
 ;===================================================================================================
 
+; artificial delay to force a minimum stutter
+; reset link state
+; no movement when it's 0 or 1 pixels
+; The pointer table entry is |078067| dw LinkState_Hookshotting.
 LinkState_Hookshotting:
 |07AB65| STZ.w $0373
 |07AB68| STZ.b $4D
@@ -9182,6 +9883,9 @@ LinkState_Hookshotting:
 
 ;===================================================================================================
 
+; Low nibble of TACTPIT ($59) starts pit fall: LINKSTATE 01, FALLTM ($5C) = 9, FALLPOSE ($5A) = 0, SLIP ($5B) = 1
+; The source line is |07ABCF| BRL DeleteHookshot.
+; The source line is |07AC55| BEQ DeleteHookshot.
 DeleteHookshot:
 |07AC5A| LDX.w $039D
 
@@ -9291,8 +9995,8 @@ DeleteHookshot:
 ;---------------------------------------------------------------------------------------------------
 
 .not_on_deep_water
-; TODO ANALYZE
-|07ACF9| LDA.b $59
+; Low nibble of TACTPIT ($59) starts pit fall: LINKSTATE 01, FALLTM ($5C) = 9, FALLPOSE ($5A) = 0, SLIP ($5B) = 1
+|07ACF9| LDA.b $59 ; TACTPIT
 |07ACFB| AND.b #$0F
 |07ACFD| BEQ .not_pit
 
@@ -9343,6 +10047,9 @@ DeleteHookshot:
 
 ;===================================================================================================
 
+; different SFX in mire
+; The source line is |07AC57| BRL DragLinkWithHookshot.
+; The source line is |07AD22| BRL DragLinkWithHookshot.go_backwards.
 DragLinkWithHookshot:
 |07AD32| JSL FinalizeMovement
 
@@ -9428,12 +10135,19 @@ DragLinkWithHookshot:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07AD2F| BRL EXIT_07ADA6.
+; The source line is |07ADC1| BNE EXIT_07ADA6.
+; The source line is |07ADC6| BCC EXIT_07ADA6.
 #EXIT_07ADA6:
 |07ADA6| RTS
 
 ;===================================================================================================
 ; How long each tick of the tock lasts for cape.
 ;===================================================================================================
+; The source line is |07ADE0| LDA.w CapeSapTimers,Y.
+; The source line is |07AE12| LDA.w CapeSapTimers,Y.
+; The source line is |07AE93| LDA.w CapeSapTimers,Y.
 CapeSapTimers:
 |07ADA7| db $04 ; normal
 |07ADA8| db $08 ; 1/2 magic
@@ -9441,6 +10155,8 @@ CapeSapTimers:
 
 ;===================================================================================================
 
+; Code. LDA.b $55; BNE .cape_active; DEC.w $02E2; BMI .delay_active; LDA.b $67; AND.b #$F0; STA.b $67; BRL HaltLinkWhenUsingItems; .delay_active; STZ.w $02E2; LDA.b $6C; BNE EXIT_07ADA6; JSR TestYButton; BCC EXIT_07ADA6; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.l $7EF36E; BEQ CannotEquipCape; STZ.w $0300; LDA.b #$01; STA.b $55; LDA.l $7EF37B; TAY; LDA.w CapeSapTimers,Y; STA.b $4C; LDA.b #$14; STA.w $02E2; LDY.b #$04; LDA.b #$23 (ANCILLA 23); JSL AncillaAdd_CapePoof; LDA.b #$14 (SFX2.14); JSR PlayLinkSFX2Panned; BRA .exit; .cape_active; LDA.b #$01; STA.w $037B; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $4C; LDA.b $4C; BNE .dont_sap; LDA.l $7EF37B; TAY; LDA.w CapeSapTimers,Y; STA.b $4C; LDA.l $7EF36E; DEC A; STA.l $7EF36E; BEQ ForciblyUnequipCape; .dont_sap; DEC.w $02E2; BPL .exit; STZ.w $02E2; LDA.b $F4; AND.b #$40; BEQ .exit. This body has no RTS, RTL, or RTI. The last instruction is BEQ .exit, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .exit.
+; The pointer table entry is |079AFA| dw LinkItem_Cape.
 LinkItem_Cape:
 |07ADAA| LDA.b $55
 |07ADAC| BNE .cape_active
@@ -9536,6 +10252,11 @@ LinkItem_Cape:
 
 ;===================================================================================================
 
+; Code. LDY.b #$04; LDA.b #$23 (ANCILLA 23); JSL AncillaAdd_CapePoof; LDA.b #$15 (SFX2.15); JSR PlayLinkSFX2Panned. This body has no RTS, RTL, or RTI. The last instruction is JSR PlayLinkSFX2Panned, so this path continues past the body window.
+; The source line is |079B53| JSR ForciblyUnequipCape.
+; The source line is |07AB06| JSR ForciblyUnequipCape.
+; The source line is |07AE20| BEQ ForciblyUnequipCape.
+; The source line is |07AEA5| JSR ForciblyUnequipCape.
 #ForciblyUnequipCape:
 |07AE30| LDY.b #$04
 |07AE32| LDA.b #$23 ; ANCILLA 23
@@ -9546,6 +10267,23 @@ LinkItem_Cape:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b #$20; STA.w $02E2; STZ.w $037B; STZ.b $55; STZ.w $0360; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07816D| JSR ForciblyUnequipCape_quietly.
+; The source line is |078779| JSR ForciblyUnequipCape_quietly.
+; The source line is |078F51| JSR ForciblyUnequipCape_quietly.
+; The source line is |078FD5| JSR ForciblyUnequipCape_quietly.
+; The source line is |079433| JSR ForciblyUnequipCape_quietly.
+; The source line is |079608| JSR ForciblyUnequipCape_quietly.
+; The source line is |07A833| JSR ForciblyUnequipCape_quietly.
+; The source line is |07AA0D| JSR ForciblyUnequipCape_quietly.
+; The source line is |07AAFA| JSR ForciblyUnequipCape_quietly.
+; The source line is |07ACE1| JSR ForciblyUnequipCape_quietly.
+; The source line is |07BD25| JSR ForciblyUnequipCape_quietly.
+; The source line is |07BF1C| JSR ForciblyUnequipCape_quietly.
+; The source line is |07C146| JSR ForciblyUnequipCape_quietly.
+; The source line is |07C762| JSR ForciblyUnequipCape_quietly.
+; The source line is |07C953| JSR ForciblyUnequipCape_quietly.
+; The source line is |07F172| JSR ForciblyUnequipCape_quietly.
 #ForciblyUnequipCape_quietly:
 |07AE3D| LDA.b #$20
 |07AE3F| STA.w $02E2
@@ -9559,12 +10297,26 @@ LinkItem_Cape:
 
 ;===================================================================================================
 
+; Code. BRL DisplayNoMagicMessage. This body has no RTS, RTL, or RTI. The last instruction is BRL DisplayNoMagicMessage.
+; The source line is |07ADD2| BEQ CannotEquipCape.
 CannotEquipCape:
 |07AE4B| BRL DisplayNoMagicMessage
 
 ;===================================================================================================
 ; Seems to just be an extra guard, as deleting the routine doesn't let you move.
 ;===================================================================================================
+; The source line is |079CFB| JSR HaltLinkWhenUsingItems.
+; The source line is |079F12| JSR HaltLinkWhenUsingItems.
+; The source line is |079F9A| JSR HaltLinkWhenUsingItems.
+; The source line is |07A01B| JSR HaltLinkWhenUsingItems.
+; The source line is |07A0F3| JSR HaltLinkWhenUsingItems.
+; The source line is |07A33F| JSR HaltLinkWhenUsingItems.
+; The source line is |07ADB9| BRL HaltLinkWhenUsingItems.
+; The source line is |07ADFE| JSR HaltLinkWhenUsingItems.
+; The source line is |07AEED| JSR HaltLinkWhenUsingItems.
+; The source line is |07AF60| JSR HaltLinkWhenUsingItems.
+; The source line is |07B012| JSR HaltLinkWhenUsingItems.
+; The source line is |07B1D1| JSR HaltLinkWhenUsingItems.
 HaltLinkWhenUsingItems:
 ; Allow movement if conveyor room like ice palace.
 |07AE4E| LDA.b $AD
@@ -9594,12 +10346,22 @@ HaltLinkWhenUsingItems:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07AE6C| BEQ EXIT_07AE70.
+; The source line is |07AE76| BEQ EXIT_07AE70.
+; The source line is |07AE7A| BEQ EXIT_07AE70.
+; The source line is |07AE81| BNE EXIT_07AE70.
+; The source line is |07AEB0| BNE EXIT_07AE70.
+; The source line is |07AEB4| BNE EXIT_07AE70.
+; The source line is |07AEB9| BCC EXIT_07AE70.
+; The source line is |07AECC| BCC EXIT_07AE70.
 #EXIT_07AE70:
 |07AE70| RTS
 
 ;===================================================================================================
 ; Handles the cape's passive magic drain effect
 ;===================================================================================================
+; The source line is |0781D9| JSR HandleCapePassive_LiftCheck.
 HandleCapePassive_LiftCheck:
 |07AE71| LDA.w $0308
 |07AE74| AND.b #$80
@@ -9607,6 +10369,8 @@ HandleCapePassive_LiftCheck:
 
 ;===================================================================================================
 
+; check if we have no magic, both before and after draining
+; The source line is |0780FF| JSR HandleCapePassive.
 HandleCapePassive:
 |07AE78| LDA.b $55
 |07AE7A| BEQ EXIT_07AE70
@@ -9645,6 +10409,8 @@ HandleCapePassive:
 
 ;===================================================================================================
 
+; Code. BIT.b $3A; BVS .in_action; LDA.w $02F5; BNE EXIT_07AE70; LDA.b $6C; BNE EXIT_07AE70; JSR TestYButton; BCC EXIT_07AE70; LDX.b #$04; .next_ancilla; LDA.w $0C4A,X; CMP.b #$2C (ANCILLA 2C); BEQ .found_block; DEX; BPL .next_ancilla; LDX.b #$04; JSR CheckMagicCost; BCC EXIT_07AE70; .found_block; LDA.b #$01; STA.w $0350; LDY.b #$01; LDA.b #$2C (ANCILLA 2C); JSL AncillaAdd_SomariaBlock; LDA.w RodAndCaneAnimationTimer; STA.b $3D; STZ.b $2E; STZ.w $0300; STZ.w $0301; LDA.b #$08; TSB.w $037A; .in_action; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $3D; BPL EXIT_07AF23; LDA.w $0300; INC A; STA.w $0300; TAX; LDA.w RodAndCaneAnimationTimer,X; STA.b $3D; CPX.b #$03; BNE EXIT_07AF23; STZ.b $5E; STZ.w $0300; STZ.b $3D; STZ.w $0350; LDA.b $3A; AND.b #$BF; STA.b $3A; LDA.w $037A; AND.b #$F7; STA.w $037A. This body has no RTS, RTL, or RTI. The last instruction is STA.w $037A, so this path continues past the body window.
+; The pointer table entry is |079AF8| dw LinkItem_CaneOfSomaria.
 LinkItem_CaneOfSomaria:
 |07AEA9| BIT.b $3A
 |07AEAB| BVS .in_action
@@ -9736,11 +10502,20 @@ LinkItem_CaneOfSomaria:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07AEF8| BPL EXIT_07AF23.
+; The source line is |07AF09| BNE EXIT_07AF23.
+; The source line is |07AF2A| BCS EXIT_07AF23.
+; The source line is |07AF32| BNE EXIT_07AF23.
+; The source line is |07AF37| BCC EXIT_07AF23.
 #EXIT_07AF23:
 |07AF23| RTS
 
 ;===================================================================================================
 
+; Data. db 19; db  7; db 13.
+; The source line is |07AF4A| LDA.w ByrnaAnimationTimers.
+; The source line is |07AF74| LDA.w ByrnaAnimationTimers,X.
 ByrnaAnimationTimers:
 |07AF24| db 19
 |07AF25| db  7
@@ -9748,6 +10523,8 @@ ByrnaAnimationTimers:
 
 ;===================================================================================================
 
+; Code. JSR SearchForByrnaSpark; BCS EXIT_07AF23; BIT.b $3A; BVS .in_action; LDA.b $6C; BNE EXIT_07AF23; JSR TestYButton; BCC EXIT_07AF23; LDX.b #$08; JSR CheckMagicCost; BCC .lack_magic; LDY.b #$00; LDA.b #$30 (ANCILLA 30); JSL AncillaAdd_CaneOfByrnaInitSpark; STZ.b $79; LDA.w ByrnaAnimationTimers; STA.b $3D; STZ.w $030D; STZ.w $0300; LDA.b #$08; STA.w $037A; LDA.b #$01; TSB.b $50; STZ.b $2E; .in_action; JSR HaltLinkWhenUsingItems; LDA.b $67; AND.b #$F0; STA.b $67; DEC.b $3D; BPL EXIT_07AF9D; LDX.w $0300; INX; STX.w $0300; LDA.w ByrnaAnimationTimers,X; STA.b $3D; CPX.b #$01; BNE .skip_sfx; PHX; LDA.b #$2A (SFX3.2A); JSR PlayLinkSFX3Panned; PLX; .skip_sfx; CPX.b #$03; BNE EXIT_07AF9D; .lack_magic; STZ.w $030D; STZ.w $0300; LDA.b $3A; AND.b #$80; STA.b $3A; STZ.w $037A; LDA.b $50; AND.b #$FE; STA.b $50. This body has no RTS, RTL, or RTI. The last instruction is STA.b $50, so this path continues past the body window.
+; The pointer table entry is |079AEE| dw LinkItem_CaneOfByrna.
 LinkItem_CaneOfByrna:
 |07AF27| JSR SearchForByrnaSpark
 |07AF2A| BCS EXIT_07AF23
@@ -9838,11 +10615,19 @@ LinkItem_CaneOfByrna:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07AF6B| BPL EXIT_07AF9D.
+; The source line is |07AF86| BNE EXIT_07AF9D.
+; The source line is |07AFE7| BNE EXIT_07AF9D.
+; The source line is |07AFEC| BCC EXIT_07AF9D.
 #EXIT_07AF9D:
 |07AF9D| RTS
 
 ;===================================================================================================
 
+; Code. LDA.w $037A; AND.b #$08; BNE .cane_not_equipped; LDX.b #$04; .next; LDA.w $0C4A,X; CMP.b #$31 (ANCILLA 31); BEQ .found_spark; DEX; BPL .next; .cane_not_equipped; CLC; RTS; .found_spark; SEC; RTS. Return instructions in this body: RTS. The body window also contains pool LinkItem_Net, which is named for a later label and is not this label's data.
+; The source line is |07AF27| JSR SearchForByrnaSpark.
+; The source line is |07D208| JSR SearchForByrnaSpark.
 SearchForByrnaSpark:
 |07AF9E| LDA.w $037A
 |07AFA1| AND.b #$08
@@ -9890,6 +10675,8 @@ endpool
 
 ;===================================================================================================
 
+; in door
+; The pointer table entry is |079AE2| dw LinkItem_Net.
 LinkItem_Net:
 |07AFE1| BIT.b $3A
 |07AFE3| BVS .in_action
@@ -9987,6 +10774,26 @@ LinkItem_Net:
 
 ;===================================================================================================
 
+; Code. BIT.b $3A; BVS .fail; LDA.b $46; BNE .fail. This body has no RTS, RTL, or RTI. The last instruction is BNE .fail, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .fail.
+; The source line is |079EE7| JSR TestYButton.
+; The source line is |079FFE| JSR TestYButton.
+; The source line is |07A0B3| JSR TestYButton.
+; The source line is |07A134| JSR TestYButton.
+; The source line is |07A14B| JSR TestYButton.
+; The source line is |07A241| JSR TestYButton.
+; The source line is |07A28B| JSR TestYButton.
+; The source line is |07A324| JSR TestYButton.
+; The source line is |07A3DD| JSR TestYButton.
+; The source line is |07A469| JSR TestYButton.
+; The source line is |07A484| JSR TestYButton.
+; The source line is |07A559| JSR TestYButton.
+; The source line is |07A63B| JSR TestYButton.
+; The source line is |07A90E| JSR TestYButton.
+; The source line is |07AB1E| JSR TestYButton.
+; The source line is |07ADC3| JSR TestYButton.
+; The source line is |07AEB6| JSR TestYButton.
+; The source line is |07AF34| JSR TestYButton.
+; The source line is |07AFE9| JSR TestYButton.
 TestYButton:
 |07B05C| BIT.b $3A
 |07B05E| BVS .fail
@@ -9996,6 +10803,8 @@ TestYButton:
 
 ;===================================================================================================
 
+; Code. LDA.b $F4; AND.b #$40; BEQ .fail; TSB.b $3A; SEC; RTS; .fail; CLC; RTS. Return instructions in this body: RTS.
+; The source line is |079F7A| JSR TestYButton_unfiltered.
 #TestYButton_unfiltered:
 |07B064| LDA.b $F4
 |07B066| AND.b #$40
@@ -10014,6 +10823,11 @@ TestYButton:
 
 ;===================================================================================================
 
+; Data. .cost; db $10, $08, $04 (rod); db $20, $10, $08 (medallion); db $08, $04, $02 (powder); db $08, $04, $02; db $08, $04, $02 (somaria); db $10, $08, $04; db $04, $02, $02 (lamp); db $08, $04, $02; db $10, $08, $04 (byrna); .offset; db $00 (rod); db $03 (medallion); db $06 (powder); db $09; db $0C (somaria); db $0F; db $12 (lamp); db $15; db $18 (byrna).
+; The source line is |07B096| LDA.w ItemMagicCost.offset,X.
+; The source line is |07B09F| LDA.w ItemMagicCost.cost,X.
+; The source line is |07B0D5| LDA.w ItemMagicCost.offset,X.
+; The source line is |07B0DE| LDA.w ItemMagicCost.cost,X.
 ItemMagicCost:
 
 .cost
@@ -10040,6 +10854,15 @@ ItemMagicCost:
 
 ;===================================================================================================
 
+; unused doesn't get a message
+; The source line is |079EEE| JSR CheckMagicCost.
+; The source line is |07A24E| JSR CheckMagicCost.
+; The source line is |07A2A1| JSR CheckMagicCost.
+; The source line is |07A4C6| JSR CheckMagicCost.
+; The source line is |07A59B| JSR CheckMagicCost.
+; The source line is |07A67D| JSR CheckMagicCost.
+; The source line is |07AEC9| JSR CheckMagicCost.
+; The source line is |07AF3B| JSR CheckMagicCost.
 CheckMagicCost:
 |07B094| STX.b $02
 
@@ -10075,6 +10898,8 @@ CheckMagicCost:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b #$3C (SFX2.3C); JSR PlayLinkSFX2Panned; REP #$20; LDA.w #$0079 (MESSAGE 0079); STA.w $1CF0; SEP #$20; JSL PrepAndDisplayMessage; .fail; CLC; RTS. Return instructions in this body: RTS.
+; The source line is |07AE4B| BRL DisplayNoMagicMessage.
 #DisplayNoMagicMessage:
 |07B0BD| LDA.b #$3C ; SFX2.3C
 |07B0BF| JSR PlayLinkSFX2Panned
@@ -10095,6 +10920,10 @@ CheckMagicCost:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.w ItemMagicCost.offset,X; CLC; ADC.l $7EF37B; TAX; LDA.w ItemMagicCost.cost,X; STA.b $00; LDA.l $7EF36E; CLC; ADC.b $00; STA.l $7EF36E; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |0880C5| JSL RefundMagic.
+; The source line is |08E16D| JSL RefundMagic.
+; The source line is |099859| JSL RefundMagic.
 RefundMagic:
 |07B0D2| PHB
 |07B0D3| PHK
@@ -10119,6 +10948,9 @@ RefundMagic:
 
 ;===================================================================================================
 
+; Code. STZ.w $030A; STZ.b $3B; STZ.w $0308; STZ.w $0309; STZ.w $0376; LDA.b $50; AND.b #$FE; STA.b $50; RTL. Return instructions in this body: RTL.
+; The source line is |02993C| JSL ResetBasicActions.
+; The source line is |02B33E| JSL ResetBasicActions.
 ResetBasicActions:
 |07B0F0| STZ.w $030A
 
@@ -10136,6 +10968,8 @@ ResetBasicActions:
 
 ;===================================================================================================
 
+; Match the facing tile against LinkToss.liftable_tiles, then spawn the throwable
+; The pointer table entry is |079C41| dw PerformThrow.
 PerformThrow:
 |07B105| LDA.w $0314
 |07B108| ORA.w $02EC
@@ -10192,7 +11026,7 @@ PerformThrow:
 .continue_b
 |07B13E| LDX.b #$08
 
-; TODO analyze
+; Match the facing tile against LinkToss.liftable_tiles, then spawn the throwable
 .next_a
 |07B140| CMP.w LinkToss.liftable_tiles,X
 |07B143| BEQ .matched
@@ -10248,6 +11082,9 @@ PerformThrow:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool LinkToss: .timer_a; db $06, $07, $07; .timer_b; db $05; dw $000A, $0017, $0012, $0012; dw $0008, $0008, $FFFE, $0011; .liftable_tiles; db $54, $52, $50, $FF (Hint tile / Sign, Gray rock, Green bush, $FF); db $51, $53, $55, $56 (Dark bush, Black rock, Big gray rock, Big black rock); db $57 (Bonk rocks); .heavy_lift_animation_timers; db   8,  24,   8,  24; db   8,  32,   6,   8; db  13,  13; .heavy_lift_animation_steps; db $00, $01, $00, $01; db $00, $01, $00, $01; db $02, $03; endpool. There is no top-level LinkToss label. The next top-level label is HandleDO_LiftCarryThrow.
+; The source line is |07B1B6| BEQ EXIT_07B181.
+; The source line is |07B1EB| BNE EXIT_07B181.
 #EXIT_07B181:
 |07B181| RTS
 
@@ -10261,15 +11098,15 @@ pool LinkToss
 .timer_b
 |07B185| db $05
 
-; TODO unused?
+; No bank_07.asm instruction loads these words; only .timer_a and .timer_b are read
 |07B186| dw $000A, $0017, $0012, $0012
 |07B18E| dw $0008, $0008, $FFFE, $0011
 
-; TODO name each
+; Compared against Link's facing tile; values.asm names $50–$57 as liftables
 .liftable_tiles
-|07B196| db $54, $52, $50, $FF
-|07B19A| db $51, $53, $55, $56
-|07B19E| db $57
+|07B196| db $54, $52, $50, $FF ; Hint tile / Sign, Gray rock, Green bush, $FF
+|07B19A| db $51, $53, $55, $56 ; Dark bush, Black rock, Big gray rock, Big black rock
+|07B19E| db $57 ; Bonk rocks
 
 .heavy_lift_animation_timers
 |07B19F| db   8,  24,   8,  24
@@ -10285,6 +11122,8 @@ endpool
 
 ;===================================================================================================
 
+; Code. LDA.w $0308; BEQ EXIT_07B181; LDA.w $0309; AND.b #$02; BEQ .dont_toss; LDA.w $030B; CMP.b #$05; BCC .dont_toss; LDA.w LinkToss.timer_b; STA.w $030B; .dont_toss; LDA.w $0309; BEQ .skip_collision; JSR HaltLinkWhenUsingItems; .skip_collision; LDA.w $0309; AND.b #$01; BEQ .dont_reset_anim; STZ.b $2E; STZ.b $2D; LDA.b $67; AND.b #$F0; STA.b $67; .dont_reset_anim; DEC.w $030B; LDA.w $030B; BNE EXIT_07B181; LDA.w $0309; AND.b #$02; BEQ .dont_try_to_reset_strafe; STZ.w $0308; STZ.b $48; STZ.b $5E; LDA.b $5D; CMP.b #$18 (LINKSTATE 18); BNE .reset_dirlock; LDA.b #$00 (LINKSTATE 00); STA.b $5D; BRL .reset_dirlock; .dont_try_to_reset_strafe; LDA.w $0300; BEQ .not_doing_heavy_lift; INC A; CMP.b #$09; BEQ .reset_dirlock; STA.w $0300; TAX; LDA.w LinkToss.heavy_lift_animation_timers,X; STA.w $030B; LDA.w LinkToss.heavy_lift_animation_steps,X; STA.w $030A; CPX.b #$06; BNE EXIT_07B269; STZ.w $0B9C; LDA.b $1B; BEQ .throwing_out_doors; JSL HandleUnderworldLiftables; BRA .continue_indoors; .throwing_out_doors; JSL HandleOverworldLiftables; .continue_indoors; AND.b #$0F; INC A; PHA; LDA.b #$18 (LINKSTATE 18); STA.b $5D; LDA.b #$01; STA.w $0314; PLA; JSL SpawnThrowableTerrain; ASL.b $F6; LSR.b $F6; BRA EXIT_07B269; .not_doing_heavy_lift; LDX.w $030A; INX; LDA.w LinkToss.timer_a,X; STA.w $030B; STX.w $030A; CPX.b #$03; BNE EXIT_07B269; .reset_dirlock; STZ.w $0309; LDA.b $50; AND.b #$FE; STA.b $50. This body has no RTS, RTL, or RTI. The last instruction is STA.b $50, so this path continues past the body window.
+; The pointer table entry is |079B84| dw HandleDO_LiftCarryThrow.
 HandleDO_LiftCarryThrow:
 |07B1B3| LDA.w $0308
 |07B1B6| BEQ EXIT_07B181
@@ -10420,11 +11259,21 @@ HandleDO_LiftCarryThrow:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07B148| BRL EXIT_07B269.
+; The source line is |07B224| BNE EXIT_07B269.
+; The source line is |07B24D| BRA EXIT_07B269.
+; The source line is |07B25E| BNE EXIT_07B269.
+; The source line is |07B26D| BNE EXIT_07B269.
+; The source line is |07B275| BNE EXIT_07B269.
+; The source line is |07B27A| BMI EXIT_07B269.
 #EXIT_07B269:
 |07B269| RTS
 
 ;===================================================================================================
 
+; Code. LDA.w $02F5; BNE EXIT_07B269; LDA.w $0314; ORA.w $02EC; BNE EXIT_07B269; BIT.w $0308; BMI EXIT_07B269; LDA.b $1B; BNE .pointless_branch; .pointless_branch; STZ.b $3B; LDA.b #$1D; STA.w $0374; LDA.b #$40; STA.w $02F1; LDA.b #$11 (LINKSTATE 11); STA.b $5D; LDA.b #$01; STA.w $0372; LDA.b $3A; AND.b #$80; STA.b $3A; STZ.w $0308; STZ.w $0301; STZ.b $48; STZ.b $6B; LDA.l $7EF3CC; TAX; CMP.w FollowerReactionToDashing,X; BNE EXIT_07B2D6; STZ.b $5E; LDX.w $02CF; LDA.w $1A00,X; STA.w $7EF3CD; LDA.w $1A14,X; STA.w $7EF3CE; LDA.w $1A28,X; STA.w $7EF3CF; LDA.w $1A3C,X; STA.w $7EF3D0; LDA.b $EE; STA.w $7EF3D2; LDA.b #$40; STA.w $02D2. This body has no RTS, RTL, or RTI. The last instruction is STA.w $02D2, so this path continues past the body window.
+; The pointer table entry is |079C43| dw PerformDash.
 PerformDash:
 |07B26A| LDA.w $02F5
 |07B26D| BNE EXIT_07B269
@@ -10498,11 +11347,17 @@ PerformDash:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079B86| dw EXIT_07B2D6.
+; The source line is |07B2AD| BNE EXIT_07B2D6.
+; The source line is |07B2E1| BCS EXIT_07B2D6.
 #EXIT_07B2D6:
 |07B2D6| RTS
 
 ;===================================================================================================
 
+; Code. LDA.b $3A; AND.b #$80; BEQ .no_press; LDA.b $3C; CMP.b #$09; BCS EXIT_07B2D6; .no_press; LDA.b #$01; STA.w $0376; TSB.b $50; STZ.b $2E; STZ.w $030A; LDA.w LinkStrain.timer; STA.w $030B; STZ.w $030D; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079C45| dw PerformGrab.
 PerformGrab:
 |07B2D7| LDA.b $3A
 |07B2D9| AND.b #$80
@@ -10529,6 +11384,9 @@ PerformGrab:
 
 ;===================================================================================================
 
+; Data. db $04; db $08; db $01; db $02.
+; The source line is |07B31B| AND.w LinkPull_Directions,X.
+; The source line is |07B380| AND.w LinkPull_Directions,X.
 LinkPull_Directions:
 |07B2F9| db $04
 |07B2FA| db $08
@@ -10537,6 +11395,16 @@ LinkPull_Directions:
 
 ;===================================================================================================
 
+; Data. .timer; db   0,   5,   5,  12,   5,   5,  12; .char; db $00, $01, $02, $03, $01, $02, $03.
+; The source line is |07B2EF| LDA.w LinkStrain.timer.
+; The source line is |07B336| LDA.w LinkStrain.char,X.
+; The source line is |07B33C| LDA.w LinkStrain.timer,X.
+; The source line is |07B368| LDA.w LinkStrain.timer.
+; The source line is |07B3A5| LDA.w LinkStrain.char,X.
+; The source line is |07B3AB| LDA.w LinkStrain.timer,X.
+; The source line is |07B3E2| LDA.w LinkStrain.timer.
+; The source line is |07B446| LDA.w LinkStrain.char,X.
+; The source line is |07B44C| LDA.w LinkStrain.timer,X.
 LinkStrain:
 .timer
 |07B2FD| db   0,   5,   5,  12,   5,   5,  12
@@ -10546,6 +11414,9 @@ LinkStrain:
 
 ;===================================================================================================
 
+; check for udlr
+; check for A
+; The pointer table entry is |079B88| dw HandleDO_PullObject.
 HandleDO_PullObject:
 |07B30B| LDA.b $67
 |07B30D| AND.b #$F0
@@ -10613,6 +11484,8 @@ HandleDO_PullObject:
 
 ;===================================================================================================
 
+; Code. LDA.b #$02; STA.w $0376; LDA.b #$01; TSB.b $50; STZ.b $2E; STZ.w $030A; LDA.w LinkStrain.timer; STA.w $030B; STZ.w $030D; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079C4B| dw PerformStatueDrag.
 PerformStatueDrag:
 |07B35A| LDA.b #$02
 |07B35C| STA.w $0376
@@ -10631,6 +11504,9 @@ PerformStatueDrag:
 
 ;===================================================================================================
 
+; check for udlr
+; check for A
+; The pointer table entry is |079B8E| dw HandleDO_StatueDrag.
 HandleDO_StatueDrag:
 |07B372| LDA.b #$14
 |07B374| STA.b $5E
@@ -10713,6 +11589,8 @@ HandleDO_StatueDrag:
 
 ;===================================================================================================
 
+; Code. LDA.b $2F; BNE EXIT_07B3F5; JSL ResetLinkProperties_A; LDA.b #$02; STA.w $0376; TSB.b $50; STZ.b $2E; STZ.w $030A; LDA.w LinkStrain.timer; STA.w $030B; STZ.w $030D; LDA.b #$1D (LINKSTATE 1D); STA.b $5D; STZ.b $27; STZ.b $28; STZ.b $3A. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $3A, so this path continues past the body window.
+; The pointer table entry is |079C4D| dw PerformRupeePull.
 PerformRupeePull:
 |07B3CE| LDA.b $2F
 |07B3D0| BNE EXIT_07B3F5
@@ -10741,6 +11619,9 @@ PerformRupeePull:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool LinkState_TreePull, which is named for a later label and is not this label's data.
+; The pointer table entry is |079B90| dw EXIT_07B3F5.
+; The source line is |07B3D0| BNE EXIT_07B3F5.
 #EXIT_07B3F5:
 |07B3F5| RTS
 
@@ -10757,7 +11638,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO bad branch names
+; GRABBING ($0376) nonzero starts the strain timers; releasing A returns to LINKSTATE 00
+; The pointer table entry is |07807B| dw LinkState_TreePull.
 LinkState_TreePull:
 |07B3FF| JSR CacheCameraPropertiesIfOutdoors
 
@@ -10769,7 +11651,7 @@ LinkState_TreePull:
 ;---------------------------------------------------------------------------------------------------
 
 .not_recoiling
-|07B409| LDA.w $0376
+|07B409| LDA.w $0376 ; GRABBING
 |07B40C| BEQ .strain_adjusted
 
 |07B40E| LDA.b $3A
@@ -10941,6 +11823,8 @@ LinkState_TreePull:
 
 ;===================================================================================================
 
+; Code. REP #$30; LDA.b $1B; AND.w #$00FF; BEQ .overworld; .underworld; LDA.b $A0; ASL A; TAY; LDA.w SignTextUnderworld,Y; BRA .set_message; .overworld; LDA.l $7EF3C5; AND.w #$00FF; CMP.w #$0002; BCS .rain_over; LDA.w #$0038 (MESSAGE 0038); BRA .set_message; .rain_over; LDA.b $8A; ASL A; TAY; LDA.w SignTextOverworld,Y; .set_message; STA.w $1CF0; SEP #$30; JSL PrepAndDisplayMessage; STZ.b $3B. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $3B, so this path continues past the body window.
+; The pointer table entry is |079C47| dw PerformRead.
 PerformRead:
 |07B4DB| REP #$30
 
@@ -10987,6 +11871,8 @@ PerformRead:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool PerformOpenChest, which is named for a later label and is not this label's data.
+; The pointer table entry is |079B8A| dw EXIT_07B510.
 #EXIT_07B510:
 |07B510| RTS
 
@@ -11076,6 +11962,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $2F; BNE EXIT_07B5A8; LDA.w $02E9; BNE EXIT_07B5A8; LDA.b $4D; BNE EXIT_07B5A8; STZ.b $3B; LDA.b $76; JSL OpenChestForItem; BCC .failed_to_open; LDA.b #$01; STA.w $02E9; LDY.b $0C; BMI .failed_to_open; LDA.w .overflow_replacement,Y; STA.b $03; CMP.b #$FF; BEQ .no_replacement; TYA; ASL A; TAX; LDA.l AncillaAdd_ItemReceipt.sram_write+0,X; STA.b $00; LDA.l AncillaAdd_ItemReceipt.sram_write+1,X; STA.b $01; LDA.b #$7E; STA.b $02; LDA.b [$00]; BEQ .no_replacement; LDY.b $03; .no_replacement; JSL GrantItemReceipt; BRA EXIT_07B5A8; .failed_to_open; STZ.w $02E9. This body has no RTS, RTL, or RTI. The last instruction is STZ.w $02E9, so this path continues past the body window. The body indexes .overflow_replacement, defined at bank_07.asm line 11726, before this label: bank_07.asm line 11727: db $FF (FIGHTER SWORD); bank_07.asm line 11728: db $FF (MASTER SWORD); bank_07.asm line 11729: db $FF (TEMPERED SWORD); bank_07.asm line 11730: db $FF (BUTTER SWORD); bank_07.asm line 11731: db $FF (FIGHTER SHIELD); bank_07.asm line 11732: db $FF (FIRE SHIELD); bank_07.asm line 11733: db $FF (MIRROR SHIELD); bank_07.asm line 11734: db $FF (FIRE ROD); bank_07.asm line 11735: db $FF (ICE ROD); bank_07.asm line 11736: db $FF (HAMMER); bank_07.asm line 11737: db $FF (HOOKSHOT); bank_07.asm line 11738: db $FF (BOW); bank_07.asm line 11739: db $44 (BOOMERANG => 10 arrows (ITEMGET 44)); bank_07.asm line 11740: db $FF (POWDER); bank_07.asm line 11741: db $FF (BOTTLE REFILL (BEE)); bank_07.asm line 11742: db $FF (BOMBOS); bank_07.asm line 11743: db $FF (ETHER); bank_07.asm line 11744: db $FF (QUAKE); bank_07.asm line 11745: db $35 (LAMP => Blue rupee (ITEMGET 35)); bank_07.asm line 11746: db $FF (SHOVEL); bank_07.asm line 11747: db $FF (FLUTE); bank_07.asm line 11748: db $FF (SOMARIA); bank_07.asm line 11749: db $FF (BOTTLE); bank_07.asm line 11750: db $FF (HEART PIECE); bank_07.asm line 11751: db $FF (BYRNA); bank_07.asm line 11752: db $FF (CAPE); bank_07.asm line 11753: db $FF (MIRROR); bank_07.asm line 11754: db $FF (GLOVE); bank_07.asm line 11755: db $FF (MITTS); bank_07.asm line 11756: db $FF (BOOK); bank_07.asm line 11757: db $FF (FLIPPERS); bank_07.asm line 11758: db $FF (PEARL); bank_07.asm line 11759: db $FF (CRYSTAL); bank_07.asm line 11760: db $FF (NET); bank_07.asm line 11761: db $FF (BLUE MAIL); bank_07.asm line 11762: db $FF (RED MAIL); bank_07.asm line 11763: db $FF (SMALL KEY); bank_07.asm line 11764: db $FF (COMPASS); bank_07.asm line 11765: db $FF (HEART CONTAINER FROM 4/4); bank_07.asm line 11766: db $FF (BOMB); bank_07.asm line 11767: db $FF (3 BOMBS); bank_07.asm line 11768: db $FF (MUSHROOM); bank_07.asm line 11769: db $46 (RED BOOMERANG => 300 rupees (ITEMGET 46)); bank_07.asm line 11770: db $FF (FULL BOTTLE (RED)); bank_07.asm line 11771: db $FF (FULL BOTTLE (GREEN)); bank_07.asm line 11772: db $FF (FULL BOTTLE (BLUE)); bank_07.asm line 11773: db $FF (POTION REFILL (RED)); bank_07.asm line 11774: db $FF (POTION REFILL (GREEN)); bank_07.asm line 11775: db $FF (POTION REFILL (BLUE)); bank_07.asm line 11776: db $FF (10 BOMBS); bank_07.asm line 11777: db $FF (BIG KEY); bank_07.asm line 11778: db $FF (MAP); bank_07.asm line 11779: db $FF (1 RUPEE); bank_07.asm line 11780: db $FF (5 RUPEES); bank_07.asm line 11781: db $FF (20 RUPEES); bank_07.asm line 11782: db $FF (GREEN PENDANT); bank_07.asm line 11783: db $FF (BLUE PENDANT); bank_07.asm line 11784: db $FF (RED PENDANT); bank_07.asm line 11785: db $FF (TOSSED BOW); bank_07.asm line 11786: db $FF (SILVERS); bank_07.asm line 11787: db $FF (FULL BOTTLE (BEE)); bank_07.asm line 11788: db $FF (FULL BOTTLE (FAIRY)); bank_07.asm line 11789: db $FF (BOSS HC); bank_07.asm line 11790: db $FF (SANC HC); bank_07.asm line 11791: db $FF (100 RUPEES); bank_07.asm line 11792: db $FF (50 RUPEES); bank_07.asm line 11793: db $FF (HEART); bank_07.asm line 11794: db $FF (ARROW); bank_07.asm line 11795: db $FF (10 ARROWS); bank_07.asm line 11796: db $FF (SMALL MAGIC); bank_07.asm line 11797: db $FF (300 RUPEES); bank_07.asm line 11798: db $FF (20 RUPEES GREEN); bank_07.asm line 11799: db $FF (FULL BOTTLE (GOOD BEE)); bank_07.asm line 11800: db $FF (TOSSED FIGHTER SWORD); bank_07.asm line 11801: db $FF (FLUTE (ACTIVATED)); bank_07.asm line 11802: db $FF (BOOTS).
+; The pointer table entry is |079C49| dw PerformOpenChest.
 PerformOpenChest:
 |07B55D| LDA.b $2F
 |07B55F| BNE EXIT_07B5A8
@@ -11133,12 +12021,19 @@ PerformOpenChest:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The pointer table entry is |079B8C| dw EXIT_07B5A8.
+; The source line is |07B55F| BNE EXIT_07B5A8.
+; The source line is |07B564| BNE EXIT_07B5A8.
+; The source line is |07B568| BNE EXIT_07B5A8.
+; The source line is |07B5A3| BRA EXIT_07B5A8.
 #EXIT_07B5A8:
 |07B5A8| RTS
 
 ;===================================================================================================
 ; Looks for a new A press.
 ;===================================================================================================
+; The source line is |079BC6| JSR TestAButton.
 TestAButton:
 |07B5A9| LDA.b $3B ; This flags A already being down
 |07B5AB| AND.b #$80
@@ -11164,6 +12059,8 @@ TestAButton:
 
 ;===================================================================================================
 
+; Code. LDA.b $3B; AND.b #$80; BEQ .unpressed; LDA.b $F6; AND.b #$80; BEQ .unpressed; LDA.w $0309; AND.b #$01; BNE .unpressed; STZ.w $030D (reset grab); STZ.w $030E; STZ.w $030A; STZ.b $3B; LDA.b $50; AND.b #$FE; STA.b $50; LDA.w $0305 (NOWINDOW; $01 clears the window registers); CMP.b #$01; BNE .leave_windows; STZ.b $1E (TMWQ); STZ.b $1F (TSWQ); .leave_windows; SEC; RTS; .unpressed; CLC; RTS. Return instructions in this body: RTS.
+; The source line is |0781AB| JSR HandleTossing.
 HandleTossing:
 |07B5BF| LDA.b $3B
 |07B5C1| AND.b #$80
@@ -11187,12 +12084,12 @@ HandleTossing:
 |07B5DF| AND.b #$FE
 |07B5E1| STA.b $50
 
-|07B5E3| LDA.w $0305 ; [WTF] WHY IS THIS HERE?
+|07B5E3| LDA.w $0305 ; NOWINDOW; $01 clears the window registers
 |07B5E6| CMP.b #$01
 |07B5E8| BNE .leave_windows
 
-|07B5EA| STZ.b $1E
-|07B5EC| STZ.b $1F
+|07B5EA| STZ.b $1E ; TMWQ
+|07B5EC| STZ.b $1F ; TSWQ
 
 .leave_windows
 |07B5EE| SEC
@@ -11206,6 +12103,7 @@ HandleTossing:
 
 ;===================================================================================================
 
+; No label references this entry. R held skips the clear of $3B, and B held skips the clear of $3A bit 5.
 UNREACHABLE_07B5F2:
 |07B5F2| LDA.b $F2
 |07B5F4| AND.b #$10
@@ -11265,6 +12163,9 @@ UNREACHABLE_07B5F2:
 
 ;===================================================================================================
 
+; Data. db $07; db $0B; db $0D; db $0E.
+; The source line is |07B6E5| LDA.w StoppedFlags,Y.
+; The source line is |07B77C| LDA.w StoppedFlags,Y.
 StoppedFlags:
 |07B634| db $07
 |07B635| db $0B
@@ -11273,6 +12174,13 @@ StoppedFlags:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. JSR CheckIfRoomNeedsDoubleLayerCheck; BCC .no_layer_change; JSR FlagObstructions; JSR CreateVelocityFromMovingBackground; .no_layer_change; LDA.b $67; AND.b #$0F; STA.b $67. This body has no RTS, RTL, or RTI. The last instruction is STA.b $67, so this path continues past the body window.
+; The source line is |0782B5| JSR HandleLinkDiagonalCollision.
+; The source line is |078466| JSR HandleLinkDiagonalCollision.
+; The source line is |078828| JSR HandleLinkDiagonalCollision.
+; The source line is |079143| JSR HandleLinkDiagonalCollision.
+; The source line is |079412| JSR HandleLinkDiagonalCollision.
+; The source line is |079760| JSR HandleLinkDiagonalCollision.
 HandleLinkDiagonalCollision:
 |07B638| JSR CheckIfRoomNeedsDoubleLayerCheck
 |07B63B| BCC .no_layer_change
@@ -11287,6 +12195,8 @@ HandleLinkDiagonalCollision:
 
 ;===================================================================================================
 
+; Code. LDA.b #$0F; STA.b $42; STA.b $43; STZ.b $6A; LDA.b $67; AND.b #$0C; BNE FlagObstructions_vertical_component; BRL UpdateDiagonalMovementFlags. This body has no RTS, RTL, or RTI. The last instruction is BRL UpdateDiagonalMovementFlags.
+; The source line is |07B63D| JSR FlagObstructions.
 FlagObstructions:
 |07B649| LDA.b #$0F
 |07B64B| STA.b $42
@@ -11302,6 +12212,10 @@ FlagObstructions:
 
 ;===================================================================================================
 
+; checks doors
+; moving left
+; moving right
+; The source line is |07B655| BNE FlagObstructions_vertical_component.
 FlagObstructions_vertical_component:
 |07B65A| INC.b $6A
 
@@ -11408,6 +12322,11 @@ FlagObstructions_vertical_component:
 
 ;===================================================================================================
 
+; checks doors
+; moving up
+; moving down
+; The source line is |07B69E| BRA FlagObstructions_horizontal_component.
+; The source line is |07B6B0| BEQ FlagObstructions_horizontal_component.
 FlagObstructions_horizontal_component:
 |07B6EA| LDA.b $67
 |07B6EC| AND.b #$03
@@ -11524,6 +12443,9 @@ FlagObstructions_horizontal_component:
 
 ;===================================================================================================
 
+; Code. LDA.b $67; AND.b #$0F; BEQ .dont_update_direction; LDA.b $6B; AND.b #$0F; BEQ .dont_update_direction; STA.b $67; .dont_update_direction; LDA.b $6A; STZ.b $6A; CMP.b #$02; BNE .exit; LDY.b #$01; LDA.b $2F; AND.b #$04; BEQ .not_facing_left; LDY.b #$02; .not_facing_left; STY.b $6A; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07B657| BRL UpdateDiagonalMovementFlags.
+; The source line is |07B6F0| BRL UpdateDiagonalMovementFlags.
 UpdateDiagonalMovementFlags:
 |07B789| LDA.b $67
 |07B78B| AND.b #$0F
@@ -11559,6 +12481,9 @@ UpdateDiagonalMovementFlags:
 
 ;===================================================================================================
 
+; Data. db $08; db $04; db $02; db $01.
+; The source line is |07BA6F| LDA.w AutoMove49Directions,Y.
+; The source line is |07C539| LDA.w AutoMove49Directions,Y.
 AutoMove49Directions:
 |07B7AC| db $08
 |07B7AD| db $04
@@ -11567,6 +12492,18 @@ AutoMove49Directions:
 
 ;===================================================================================================
 
+; Code. STZ.b $6E; STZ.b $38; LDA.b $6B; AND.b #$30; BNE .no_kickback; JSR HandleLinkDiagonalKickback; LDA.b $6D; BEQ .no_kickback; BRL CheckCollisionSingleLayerRun; .no_kickback; JSR CheckIfRoomNeedsDoubleLayerCheck; BCC CheckCollisionSingleLayerRun; LDA.w $046C; CMP.b #$02; BCC .run_vertical_first; LDA.w $046C; CMP.b #$03; BEQ .run_vertical_first; LDA.b #$02; STA.w $0315; REP #$20; JSR TileDetect_BigArea; SEP #$20; LDA.b $0E; STA.w $0316; BEQ .run_vertical_first; LDA.b $30; STA.b $00; CLC; ADC.w $0310; STA.b $30; LDA.b $31; STA.b $01; CLC; ADC.w $0312; STA.b $31; LDA.b $0E; CMP.b #$0C; BEQ .run_vertical_first; CMP.b #$03; BEQ .run_vertical_first; CMP.b #$0A; BEQ .run_horizontal_first; CMP.b #$05; BEQ .run_horizontal_first; AND.b #$0C; BNE .detected_on_axis; LDA.b $0E; AND.b #$03; BNE .detected_on_axis; BRA .run_vertical_first; .detected_on_axis; LDA.b $00; BNE .run_horizontal_first; LDA.b $01; BEQ .run_vertical_first; LDA.w $0310; BPL .run_horizontal_first; .run_vertical_first; JSR RunSlopeCollisionChecks_VerticalFirst; BRA .continue; .run_horizontal_first; JSR RunSlopeCollisionChecks_HorizontalFirst; .continue; JSR CreateVelocityFromMovingBackground. This body has no RTS, RTL, or RTI. The last instruction is JSR CreateVelocityFromMovingBackground, so this path continues past the body window.
+; The source line is |0782BC| JSR HandleLinkCardinalCollision.
+; The source line is |07846D| JSR HandleLinkCardinalCollision.
+; The source line is |078845| JSR HandleLinkCardinalCollision.
+; The source line is |0790C6| JSR HandleLinkCardinalCollision.
+; The source line is |07914A| JSR HandleLinkCardinalCollision.
+; The source line is |079419| JSR HandleLinkCardinalCollision.
+; The source line is |079767| JSR HandleLinkCardinalCollision.
+; The source line is |07A86F| JSR HandleLinkCardinalCollision.
+; The source line is |07ABBE| BRL HandleLinkCardinalCollision.
+; The source line is |07AD1F| JSR HandleLinkCardinalCollision.
+; The source line is |07B4D4| JSR HandleLinkCardinalCollision.
 HandleLinkCardinalCollision:
 |07B7B0| STZ.b $6E
 |07B7B2| STZ.b $38
@@ -11667,6 +12604,9 @@ HandleLinkCardinalCollision:
 
 ;===================================================================================================
 
+; Code. LDA.w $046C; CMP.b #$02; BEQ CheckCollisionWithMovingWallLayer; CMP.b #$03; BEQ FlagAndRunSlopeChecks_HorizontalFirst; CMP.b #$04; BEQ FlagAndRunSlopeChecks_VerticalFirst; LDA.b $30; ORA.b $31; BNE FlagAndRunSlopeChecks_VerticalFirst; LDA.b $5D; CMP.b #$13 (LINKSTATE 13); BEQ .skip_pit_stuff; CMP.b #$08 (LINKSTATE 08); BEQ .skip_pit_stuff; CMP.b #$09 (LINKSTATE 09); BEQ .skip_pit_stuff; CMP.b #$0A (LINKSTATE 0A); BEQ .skip_pit_stuff; CMP.b #$03 (LINKSTATE 03); BEQ .skip_pit_stuff; JSR TileDetect_BigArea; LDA.b $59; AND.b #$0F; BEQ .skip_pit_stuff; LDA.b #$01 (LINKSTATE 01); STA.b $5D; LDA.w $0372; BNE .skip_pit_stuff; LDA.b #$04; STA.b $5E; .skip_pit_stuff; BRL CalculateSaveFlagVelocity. This body has no RTS, RTL, or RTI. The last instruction is BRL CalculateSaveFlagVelocity.
+; The source line is |07B7C1| BRL CheckCollisionSingleLayerRun.
+; The source line is |07B7C7| BCC CheckCollisionSingleLayerRun.
 CheckCollisionSingleLayerRun:
 |07B834| LDA.w $046C
 |07B837| CMP.b #$02
@@ -11718,6 +12658,8 @@ CheckCollisionSingleLayerRun:
 
 ;===================================================================================================
 
+; Code. JSR TileDetect_BigArea; LDA.b $0E; ORA.w $0316; CMP.b #$0F; BNE FlagAndRunSlopeChecks_VerticalFirst; LDA.w $031F; BNE .actively_blinking; LDA.b #$3A; STA.w $031F; .actively_blinking; LDA.b $67; BNE FlagAndRunSlopeChecks_VerticalFirst; LDA.w $0310; BEQ .no_moving_floor_y; LDA.b $30; EOR.b #$FF; INC A; STA.b $30; .no_moving_floor_y; LDA.w $0312; BEQ FlagAndRunSlopeChecks_VerticalFirst; LDA.b $31; EOR.b #$FF; INC A; STA.b $31. This body has no RTS, RTL, or RTI. The last instruction is STA.b $31, so this path continues past the body window.
+; The source line is |07B839| BEQ CheckCollisionWithMovingWallLayer.
 CheckCollisionWithMovingWallLayer:
 |07B878| JSR TileDetect_BigArea
 
@@ -11756,6 +12698,12 @@ CheckCollisionWithMovingWallLayer:
 
 ;===================================================================================================
 
+; Code. LDA.b #$01; STA.w $0315; JSR RunSlopeCollisionChecks_VerticalFirst; BRA CalculateSaveFlagVelocity. This body has no RTS, RTL, or RTI. The last instruction is BRA CalculateSaveFlagVelocity.
+; The source line is |07B841| BEQ FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B847| BNE FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B882| BNE FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B890| BNE FlagAndRunSlopeChecks_VerticalFirst.
+; The source line is |07B8A1| BEQ FlagAndRunSlopeChecks_VerticalFirst.
 FlagAndRunSlopeChecks_VerticalFirst:
 |07B8AA| LDA.b #$01
 |07B8AC| STA.w $0315
@@ -11766,6 +12714,8 @@ FlagAndRunSlopeChecks_VerticalFirst:
 
 ;===================================================================================================
 
+; Code. LDA.b #$01; STA.w $0315; JSR RunSlopeCollisionChecks_HorizontalFirst. This body has no RTS, RTL, or RTI. The last instruction is JSR RunSlopeCollisionChecks_HorizontalFirst, so this path continues past the body window.
+; The source line is |07B83D| BEQ FlagAndRunSlopeChecks_HorizontalFirst.
 FlagAndRunSlopeChecks_HorizontalFirst:
 |07B8B4| LDA.b #$01
 |07B8B6| STA.w $0315
@@ -11774,6 +12724,9 @@ FlagAndRunSlopeChecks_HorizontalFirst:
 
 ;===================================================================================================
 
+; Code. LDY.b #$00; JSR TileDetect_MainHandler; LDA.b $6A; BEQ .not_moving_diagonal; STZ.b $6B; .not_moving_diagonal; LDA.b $5D; CMP.b #$0B (LINKSTATE 0B); BEQ .no_y_movement; LDY.b #$08; LDA.b $20; SEC; SBC.b $3E; STA.b $30; BEQ .no_y_movement; BMI .negative_y_movement; LDY.b #$04; .negative_y_movement; LDA.b $67; AND.b #$03; STA.b $67; TYA; TSB.b $67; .no_y_movement; LDY.b #$02; LDA.b $22; SEC; SBC.b $3F; STA.b $31; BEQ .no_x_movement; BMI .negative_x_movement; LDY.b #$01; .negative_x_movement; LDA.b $67; AND.b #$0C; STA.b $67; TYA; TSB.b $67; .no_x_movement; LDA.b $1B; BEQ .exit; LDA.w $046C; CMP.b #$04; BNE .exit; LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BNE .exit; LDY.b #$F7; LDA.w $0310; BEQ .no_floor_y_velocity; BMI .negative_floor_y_velocity; LDY.b #$FB; .negative_floor_y_velocity; EOR.b #$FF; INC A; CLC; ADC.b $30; BNE .no_floor_y_velocity; TYA; AND.b $67; STA.b $67; .no_floor_y_velocity; LDY.b #$FD; LDA.w $0312; BEQ .exit; BMI .negative_floor_x_velocity; LDY.b #$FE; .negative_floor_x_velocity; EOR.b #$FF; INC A; CLC; ADC.b $31; BNE .exit; TYA; AND.b $67; STA.b $67; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07B875| BRL CalculateSaveFlagVelocity.
+; The source line is |07B8B2| BRA CalculateSaveFlagVelocity.
 CalculateSaveFlagVelocity:
 |07B8BC| LDY.b #$00
 |07B8BE| JSR TileDetect_MainHandler
@@ -11885,6 +12838,9 @@ CalculateSaveFlagVelocity:
 
 ;===================================================================================================
 
+; Code. LDA.b $6B; AND.b #$20; BNE .moving_horizontally_into_slope; JSR StartMovementCollisionChecks_Vertical; .moving_horizontally_into_slope; LDA.b $6B; AND.b #$10; BNE .exit; JSR StartMovementCollisionChecks_Horizontal; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07B829| JSR RunSlopeCollisionChecks_VerticalFirst.
+; The source line is |07B8AF| JSR RunSlopeCollisionChecks_VerticalFirst.
 RunSlopeCollisionChecks_VerticalFirst:
 |07B93F| LDA.b $6B
 |07B941| AND.b #$20
@@ -11904,6 +12860,9 @@ RunSlopeCollisionChecks_VerticalFirst:
 
 ;===================================================================================================
 
+; Code. LDA.b $6B; AND.b #$10; BNE .moving_vertically_into_slope; JSR StartMovementCollisionChecks_Horizontal; .moving_vertically_into_slope; LDA.b $6B; AND.b #$20; BNE .exit; JSR StartMovementCollisionChecks_Vertical; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07B82E| JSR RunSlopeCollisionChecks_HorizontalFirst.
+; The source line is |07B8B9| JSR RunSlopeCollisionChecks_HorizontalFirst.
 RunSlopeCollisionChecks_HorizontalFirst:
 |07B952| LDA.b $6B
 |07B954| AND.b #$10
@@ -11923,6 +12882,9 @@ RunSlopeCollisionChecks_HorizontalFirst:
 
 ;===================================================================================================
 
+; Code. LDA.w $046C; BEQ .no_layer_change; CMP.b #$04; BEQ .no_layer_change; CMP.b #$02; BCC .change_layer; CMP.b #$03; BNE .useless ([USELESS] 0-length branch); .useless; REP #$20; LDA.b $E6; SEC; SBC.b $E8; CLC; ADC.b $20; STA.b $20; STA.w $0318; LDA.b $E0; SEC; SBC.b $E2; CLC; ADC.b $22; STA.b $22; STA.w $031A; SEP #$20; .change_layer; LDA.b #$01; STA.b $EE; SEC; RTS; .no_layer_change; CLC; RTS. Return instructions in this body: RTS.
+; The source line is |07B638| JSR CheckIfRoomNeedsDoubleLayerCheck.
+; The source line is |07B7C4| JSR CheckIfRoomNeedsDoubleLayerCheck.
 CheckIfRoomNeedsDoubleLayerCheck:
 |07B965| LDA.w $046C
 |07B968| BEQ .no_layer_change
@@ -11974,6 +12936,9 @@ CheckIfRoomNeedsDoubleLayerCheck:
 
 ;===================================================================================================
 
+; Code. LDA.w $046C; CMP.b #$01; BEQ .reset_and_exit; REP #$20; LDA.b $20; SEC; SBC.w $0318; STA.b $00; LDA.b $22; SEC; SBC.w $031A; STA.b $02; LDA.b $E8; SEC; SBC.b $E6; CLC; ADC.b $20; STA.b $20; LDA.b $E2; SEC; SBC.b $E0; CLC; ADC.b $22; STA.b $22; SEP #$20; LDA.b $67; BEQ .reset_and_exit; LDA.b $30; CLC; ADC.b $00; STA.b $30; LDA.b $31; CLC; ADC.b $02; STA.b $31; .reset_and_exit; STZ.b $EE; RTS. Return instructions in this body: RTS.
+; The source line is |07B640| JSR CreateVelocityFromMovingBackground.
+; The source line is |07B831| JSR CreateVelocityFromMovingBackground.
 CreateVelocityFromMovingBackground:
 |07B99C| LDA.w $046C
 |07B99F| CMP.b #$01
@@ -12027,12 +12992,18 @@ CreateVelocityFromMovingBackground:
 
 ;===================================================================================================
 
+; Data. dw $0008 (up); dw $0018 (down); dw $0010 (left); dw $0010 (right).
+; The source line is |07BB7C| ADC.w RupeeTileOffset_y,Y.
+; The source line is |07C609| ADC.w RupeeTileOffset_y,Y.
 RupeeTileOffset_y:
 |07B9E0| dw $0008 ; up
 |07B9E2| dw $0018 ; down
 |07B9E4| dw $0010 ; left
 |07B9E6| dw $0010 ; right
 
+; Both callers index by $66 doubled. The loaded word is added to $22 and stored in $02.
+; The source line is |07BB87| ADC.w RupeeTileOffset_x,Y.
+; The source line is |07C614| ADC.w RupeeTileOffset_x,Y.
 RupeeTileOffset_x:
 |07B9E8| dw $0008 ; up
 |07B9EA| dw $0008 ; down
@@ -12041,6 +13012,11 @@ RupeeTileOffset_x:
 
 ;===================================================================================================
 
+; Data. db $08 (green); db $08 (blue); db $08 (red).
+; The source line is |07BD1C| LDA.w SpikeDamageValues,Y.
+; The source line is |07C13D| LDA.w SpikeDamageValues,Y.
+; The source line is |07C759| LDA.w SpikeDamageValues,Y.
+; The source line is |07CB57| LDA.w SpikeDamageValues,Y.
 SpikeDamageValues:
 |07B9F0| db $08 ; green
 |07B9F1| db $08 ; blue
@@ -12048,6 +13024,9 @@ SpikeDamageValues:
 
 ;===================================================================================================
 
+; Code. LDA.b $30; BNE .moving_on_axis; RTS; .moving_on_axis; LDA.b $6C; CMP.b #$01; BNE .not_in_vertical_door; LDY.b #$00; LDA.b $20; CMP.b #$80; BCC .negative_y; BRA .continue_y; .not_in_vertical_door; LDY.b #$00; LDA.b $30; BMI .negative_y; .continue_y; LDY.b #$02; .negative_y; TYA; LSR A; STA.b $66; JSR TileDetectOnMovement_Vertical; LDA.b $1B; BNE StartMovementCollisionChecks_Vertical_HandleIndoors; BRL StartMovementCollisionChecks_Vertical_HandleOutdoors. Return instructions in this body: RTS. The last instruction is BRL StartMovementCollisionChecks_Vertical_HandleOutdoors.
+; The source line is |07B945| JSR StartMovementCollisionChecks_Vertical.
+; The source line is |07B961| JSR StartMovementCollisionChecks_Vertical.
 StartMovementCollisionChecks_Vertical:
 |07B9F3| LDA.b $30
 |07B9F5| BNE .moving_on_axis
@@ -12089,6 +13068,8 @@ StartMovementCollisionChecks_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.w $0308; BMI .carrying_something; LDA.b $46; BEQ .not_taking_damage; .carrying_something; LDA.b $0E; LSR A; LSR A; LSR A; LSR A; TSB.b $0E; BRL ResetDoorPropsVertical_door_pre; .not_taking_damage; LDA.b $6C; CMP.b #$02; BNE HandleAutoDoorFlagging_Vertical; LDA.b $6A; BNE .not_moving_diagonally; LDA.w $046C; CMP.b #$03; BNE .no_moving_floor; LDA.b $EE; BEQ .no_moving_floor; BRL CheckForMasksRupeesConveyors_Vertical; .no_moving_floor; JSR AddInLinksYVelocity; BRL ChangeAxisOfPerpendicularDoorMovement_Vertical; .not_moving_diagonally; LDA.b $62; BEQ HandleAutoDoorFlagging_Vertical; JSR AddInLinksYVelocity; BRA ResetDoorPropsVertical. This body has no RTS, RTL, or RTI. The last instruction is BRA ResetDoorPropsVertical.
+; The source line is |07BA19| BNE StartMovementCollisionChecks_Vertical_HandleIndoors.
 StartMovementCollisionChecks_Vertical_HandleIndoors:
 |07BA1E| LDA.w $0308
 |07BA21| BMI .carrying_something
@@ -12139,6 +13120,9 @@ StartMovementCollisionChecks_Vertical_HandleIndoors:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$70; BEQ ResetDoorPropsVertical_door_pre; STZ.b $05; LDA.b $0F; AND.b #$07; BEQ .no_auto_move; LDY.b #$00; LDA.b $30; BMI .negative_y; LDY.b #$01; .negative_y; LDA.w AutoMove49Directions,Y; STA.b $49; .no_auto_move; LDA.b #$01; STA.b $6C; STZ.w $03F3; LDA.b $0E; AND.b #$70; CMP.b #$70; BEQ .dont_snap; LDA.b $0E; AND.b #$05; BNE .handle_falling_too; LDA.b $0E; AND.b #$20; BNE .dont_snap; BRA ResetDoorPropsVertical_door_pre; .handle_falling_too; STZ.b $6B; JSR AddInLinksYVelocityFalling; JSR CalculateSnapScratch_Vertical; STZ.b $6C; LDA.b $0E; AND.b #$20; BEQ .dont_snap; LDA.b $0E; AND.b #$01; BNE .dont_snap; LDA.b $22; AND.b #$07; CMP.b #$01; BNE .dont_snap; LDA.b $22; AND.b #$F8; STA.b $22; .dont_snap; LDA.w $0315; AND.b #$02; BNE .exit; LDA.b $50; AND.b #$FD; STA.b $50; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07BA36| BNE HandleAutoDoorFlagging_Vertical.
+; The source line is |07BA52| BEQ HandleAutoDoorFlagging_Vertical.
 HandleAutoDoorFlagging_Vertical:
 |07BA59| LDA.b $0E
 |07BA5B| AND.b #$70
@@ -12223,6 +13207,10 @@ HandleAutoDoorFlagging_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.w $0315; AND.b #$02; BNE ResetDoorPropsVertical; STZ.b $6C. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $6C, so this path continues past the body window.
+; The source line is |07BA2F| BRL ResetDoorPropsVertical_door_pre.
+; The source line is |07BA5D| BEQ ResetDoorPropsVertical_door_pre.
+; The source line is |07BA8F| BRA ResetDoorPropsVertical_door_pre.
 ResetDoorPropsVertical_door_pre:
 |07BAC3| LDA.w $0315
 |07BAC6| AND.b #$02
@@ -12232,6 +13220,9 @@ ResetDoorPropsVertical_door_pre:
 
 ;===================================================================================================
 
+; Code. LDA.w $0315; AND.b #$02; BNE CheckForMasksRupeesConveyors_Vertical; LDA.b $50; AND.b #$FD; STA.b $50; STZ.b $49; STZ.b $EF. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $EF, so this path continues past the body window.
+; The source line is |07BA57| BRA ResetDoorPropsVertical.
+; The source line is |07BAC8| BNE ResetDoorPropsVertical.
 ResetDoorPropsVertical:
 |07BACC| LDA.w $0315
 |07BACF| AND.b #$02
@@ -12246,6 +13237,9 @@ ResetDoorPropsVertical:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$07; BNE HandleMasksRupeesConveyors_Vertical; LDA.b $0C; AND.b #$05; BEQ HandleMasksRupeesConveyors_Vertical; STZ.w $03F3; JSR FlagMovingIntoSlopes_Vertical; LDA.b $6B; AND.b #$0F; BEQ HandleMasksRupeesConveyors_Vertical; RTS. Return instructions in this body: RTS.
+; The source line is |07BA47| BRL CheckForMasksRupeesConveyors_Vertical.
+; The source line is |07BAD1| BNE CheckForMasksRupeesConveyors_Vertical.
 CheckForMasksRupeesConveyors_Vertical:
 |07BADD| LDA.b $0E
 |07BADF| AND.b #$07
@@ -12267,6 +13261,10 @@ CheckForMasksRupeesConveyors_Vertical:
 
 ;===================================================================================================
 
+; check for spikes
+; The source line is |07BAE1| BNE HandleMasksRupeesConveyors_Vertical.
+; The source line is |07BAE7| BEQ HandleMasksRupeesConveyors_Vertical.
+; The source line is |07BAF3| BEQ HandleMasksRupeesConveyors_Vertical.
 HandleMasksRupeesConveyors_Vertical:
 |07BAF6| STZ.b $6B
 
@@ -12441,6 +13439,11 @@ HandleMasksRupeesConveyors_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.w $036D; AND.b #$07; CMP.b #$07; BNE CheckForWaterTiles_Vertical; JSR RunLedgeHopTimer; BCC CheckForWaterTiles_Vertical; JSR CancelDash; INC.w $047A; LDA.b #$01; STA.w $037B; LDA.b #$02; STA.b $4D; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; BRA HandleUnderworldHopOntoWater_Vertical. This body has no RTS, RTL, or RTI. The last instruction is BRA HandleUnderworldHopOntoWater_Vertical.
+; The source line is |07BBA9| BRA CheckForLedgeTile_Vertical.
+; The source line is |07BBBD| BRA CheckForLedgeTile_Vertical.
+; The source line is |07BBC4| BNE CheckForLedgeTile_Vertical.
+; The source line is |07BBCA| BNE CheckForLedgeTile_Vertical.
 CheckForLedgeTile_Vertical:
 |07BBCF| LDA.w $036D
 |07BBD2| AND.b #$07
@@ -12467,6 +13470,9 @@ CheckForLedgeTile_Vertical:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.w $0341; AND.b #$07; CMP.b #$07; BNE .on_deep_water; LDA.w $0345; BNE .on_deep_water; JSR CancelDash; LDA.b $1D; BNE .no_layer_change; JSL HandleLayerChange; BRA HandleUnderworldHopOntoWater_Vertical; .no_layer_change; LDA.b #$01; STA.w $0345; LDA.b $26; STA.w $0340; STZ.w $0308; STZ.w $0309; STZ.w $0376; STZ.b $5E; JSL HaltAcceleration; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned. This body has no RTS, RTL, or RTI. The last instruction is JSR PlayLinkSFX2Panned, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .on_deep_water.
+; The source line is |07BBD6| BNE CheckForWaterTiles_Vertical.
+; The source line is |07BBDB| BCC CheckForWaterTiles_Vertical.
 CheckForWaterTiles_Vertical:
 |07BBF3| LDA.w $0341
 |07BBF6| AND.b #$07
@@ -12507,6 +13513,10 @@ CheckForWaterTiles_Vertical:
 
 ;===================================================================================================
 
+; If TACTSTAIR ($58) low 3 bits are not 7, run HandleLinkStairDetection
+; TACTAUTOST ($02C0) bits: SUBMODE $08 when bits $70 are clear, otherwise SUBMODE $10; MODE becomes $07
+; The source line is |07BBF1| BRA HandleUnderworldHopOntoWater_Vertical.
+; The source line is |07BC0C| BRA HandleUnderworldHopOntoWater_Vertical.
 #HandleUnderworldHopOntoWater_Vertical:
 |07BC2C| LDA.b #$01
 |07BC2E| STA.w $037B
@@ -12562,9 +13572,9 @@ CheckForWaterTiles_Vertical:
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO stairs
+; If TACTSTAIR ($58) low 3 bits are not 7, run HandleLinkStairDetection
 .continue
-|07BC74| LDA.b $58
+|07BC74| LDA.b $58 ; TACTSTAIR
 |07BC76| AND.b #$07
 |07BC78| CMP.b #$07
 |07BC7A| BNE HandleLinkStairDetection
@@ -12583,7 +13593,7 @@ CheckForWaterTiles_Vertical:
 |07BC8C| AND.b #$77
 |07BC8E| BEQ .no_stairs
 
-; TODO good submodule info
+; TACTAUTOST ($02C0) bits: SUBMODE $08 when bits $70 are clear, otherwise SUBMODE $10; MODE becomes $07
 |07BC90| LDY.b #$08
 |07BC92| AND.b #$70
 |07BC94| BEQ .merged_layer_stairs
@@ -12591,10 +13601,10 @@ CheckForWaterTiles_Vertical:
 |07BC96| LDY.b #$10
 
 .merged_layer_stairs
-|07BC98| STY.b $11
+|07BC98| STY.b $11 ; SUBMODE
 
 |07BC9A| LDA.b #$07
-|07BC9C| STA.b $10
+|07BC9C| STA.b $10 ; MODE
 
 |07BC9E| JSR CancelDash
 
@@ -12613,6 +13623,9 @@ CheckForWaterTiles_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.b $5E; CMP.b #$02; BNE .not_stair_speed; LDX.b #$10; LDA.w $0372; BNE .dashing_speed; LDX.b #$00; .dashing_speed; STX.b $5E; .not_stair_speed; LDA.b $57; CMP.b #$01; BNE HandleUnderworldPitSlip_Vertical; LDX.b #$02; STX.b $57. This body has no RTS, RTL, or RTI. The last instruction is STX.b $57, so this path continues past the body window.
+; The source line is |07BC7A| BNE HandleLinkStairDetection.
+; The source line is |07BCA5| BNE HandleLinkStairDetection.
 HandleLinkStairDetection:
 |07BCB0| LDA.b $5E
 |07BCB2| CMP.b #$02
@@ -12638,6 +13651,7 @@ HandleLinkStairDetection:
 
 ;===================================================================================================
 
+; The source line is |07BCC5| BNE HandleUnderworldPitSlip_Vertical.
 HandleUnderworldPitSlip_Vertical:
 ; check for pits
 |07BCCB| LDA.b $59
@@ -12671,6 +13685,9 @@ HandleUnderworldPitSlip_Vertical:
 
 ;===================================================================================================
 
+; Code. STZ.b $5A; LDA.w $02E8; AND.b #$07; BEQ .check_collision_type; LDA.b $46; ORA.w $031F; ORA.b $55; BNE .no_spike_damage; LDA.b $20; LDY.b $66; BNE .didnt_move; AND.b #$04; BEQ .not_on_4px_edge; BRA .check_collision_type; .didnt_move; AND.b #$04; BEQ .check_collision_type; .not_on_4px_edge; LDA.w $031F; BNE .check_collision_type; LDA.l $7EF35B; TAY; LDA.w SpikeDamageValues,Y; STA.w $0373; JSR CancelDash; JSR ForciblyUnequipCape_quietly; BRL LinkApplyTileRebound; .no_spike_damage; LDA.w $02E8; AND.b #$07; STA.b $0E; .check_collision_type; LDA.w $046C; BEQ .ignore_layer; CMP.b #$04; BEQ .ignore_layer; LDA.b $EE; BNE HandlePushingBonkingSnaps_Vertical; .ignore_layer; LDA.b $5F; ORA.b $60; BEQ .not_pushing_block; LDA.b $6A; BNE .not_pushing_block; LDA.b $5F; STA.w $02C2; DEC.b $61; BPL HandlePushingBonkingSnaps_Vertical; REP #$20; LDY.b #$0F; LDA.b $5F; .check_next_block; ASL A; BCC .skip_block; PHA; PHY; SEP #$20; JSR FindFreeMovingBlockSlot; BCS .no_free_slot; STX.b $0E; TYA; ASL A; TAX; JSR InitializePushBlock; BCS .no_free_slot; LDA.b $0E; ASL A; TAY; JSR DrawSinglePushBlock; TYX; LDY.b $66; TYA; ASL A; STA.w $05F8,X; STA.w $0474; LDA.w $05F0,X; CPY.b #$01; BNE .not_pushing_down; DEC A; .not_pushing_down; AND.b #$0F; STA.w $05E8,X; .no_free_slot; REP #$20; PLY; PLA; .skip_block; DEY; BPL .check_next_block; SEP #$20; .not_pushing_block; LDA.b #$15; STA.b $61. This body has no RTS, RTL, or RTI. The last instruction is STA.b $61, so this path continues past the body window.
+; The source line is |07BCCF| BEQ HandleUnderworldSpikeBlockCollision_Vertical.
+; The source line is |07BCD5| BNE HandleUnderworldSpikeBlockCollision_Vertical.
 HandleUnderworldSpikeBlockCollision_Vertical:
 |07BCF0| STZ.b $5A
 
@@ -12816,6 +13833,14 @@ HandleUnderworldSpikeBlockCollision_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$07; BNE .check_for_swimming; BRL RestartPushingTimer_UnflagDoors_Vertical; .check_for_swimming; LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BNE .not_swimming_or_moving; LDA.w $0310; BNE .moving_floor_active; JSR ResetAllAcceleration; .moving_floor_active; LDA.b $6A; BEQ .not_swimming_or_moving; JSR AddInLinksYVelocityFalling; BRA .check_for_bonk; .not_swimming_or_moving; LDA.b $0E; AND.b #$02; BNE .do_a_bonk; LDA.b $0E; AND.b #$05; CMP.b #$05; BNE .no_bonk; .do_a_bonk; LDA.b $0E; PHA; JSR BonkAndSmash; JSR RepelDash; PLA; STA.b $0E; .no_bonk; LDA.b #$01; STA.w $0302; LDA.b $0E; AND.b #$02; CMP.b #$02; BNE .check_diagonal_direction; JSR AddInLinksYVelocityFalling; BRA .check_for_bonk; .check_diagonal_direction; LDA.b $6A; CMP.b #$01; BNE .not_diagonal_facing_vertically; .diagonal_facing_horizontally; BRL RestartPushingTimer_Vertical; .not_diagonal_facing_vertically; JSR AddInLinksYVelocityFalling; LDA.b $6A; CMP.b #$02; BEQ .diagonal_facing_horizontally; .check_for_bonk; LDA.b $0E; AND.b #$05; CMP.b #$05; BEQ .definitely_bonk; AND.b #$04; BEQ .no_bonk_this_way; LDY.b #$01; LDA.b $30; BMI .already_negative; EOR.b #$FF; INC A; .already_negative; BPL .extra_positive_check; LDY.b #$FF; .extra_positive_check; STY.b $00; STZ.b $01; LDA.b $0E; AND.b #$02; BNE HandlePushingObstruction_Vertical; LDA.b $22; AND.b #$07; BNE .do_not_bonk; JSR BonkAndSmash; JSR RepelDash; BRA HandlePushingObstruction_Vertical; .no_bonk_this_way; LDY.b #$01; LDA.b $30; BPL .already_positive; EOR.b #$FF; INC A; .already_positive; BPL .make_sure_not_negative; LDY.b #$FF; .make_sure_not_negative; STY.b $00; STZ.b $01; LDA.b $0E; AND.b #$02; BNE HandlePushingObstruction_Vertical; LDA.b $22; AND.b #$07; BNE .do_not_bonk; .definitely_bonk; JSR BonkAndSmash; JSR RepelDash; BRA HandlePushingObstruction_Vertical; .do_not_bonk; JSR AddAbsoluteScratchToXCoord; JMP.w HandleNudging. This body has no RTS, RTL, or RTI. The last instruction is JMP.w HandleNudging, so this path continues past the body window.
+; The source line is |07BC86| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BD3D| BNE HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BD50| BPL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BF5B| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07BFA0| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07C0AD| BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07C153| BRL HandlePushingBonkingSnaps_Vertical.
 HandlePushingBonkingSnaps_Vertical:
 |07BD9A| LDA.b $0E
 |07BD9C| AND.b #$07
@@ -12970,6 +13995,11 @@ HandlePushingBonkingSnaps_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.b $66; ASL A; CMP.b $2F; BNE RestartPushingTimer_Vertical; LDA.w $0315; AND.b #$01; ASL A; TSB.b $48; LDA.b $3C; BNE .dont_run_push_timer; DEC.w $0371; BPL EXIT_07BE97; .dont_run_push_timer; LDY.w $0315; LDA.w $02F6; AND.b #$20; BEQ .not_a_flaggable_door; LDA.w $0315; ASL A; ASL A; ASL A; TAY; .not_a_flaggable_door; TYA; TSB.b $48; BRA RestartPushingTimer_Vertical. This body has no RTS, RTL, or RTI. The last instruction is BRA RestartPushingTimer_Vertical.
+; The source line is |07BE19| BNE HandlePushingObstruction_Vertical.
+; The source line is |07BE27| BRA HandlePushingObstruction_Vertical.
+; The source line is |07BE3E| BNE HandlePushingObstruction_Vertical.
+; The source line is |07BE4C| BRA HandlePushingObstruction_Vertical.
 HandlePushingObstruction_Vertical:
 |07BE54| LDA.b $66
 |07BE56| ASL A
@@ -13008,6 +14038,8 @@ HandlePushingObstruction_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.b $EE; BNE EXIT_07BE97; LDA.b $48; AND.b #$F6; STA.b $48. This body has no RTS, RTL, or RTI. The last instruction is STA.b $48, so this path continues past the body window.
+; The source line is |07BDA0| BRL RestartPushingTimer_UnflagDoors_Vertical.
 RestartPushingTimer_UnflagDoors_Vertical:
 |07BE82| LDA.b $EE
 |07BE84| BNE EXIT_07BE97
@@ -13018,6 +14050,10 @@ RestartPushingTimer_UnflagDoors_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.b #$20; STA.w $0371; LDA.b $48; AND.b #$FD; STA.b $48. This body has no RTS, RTL, or RTI. The last instruction is STA.b $48, so this path continues past the body window.
+; The source line is |07BDEC| BRL RestartPushingTimer_Vertical.
+; The source line is |07BE59| BNE RestartPushingTimer_Vertical.
+; The source line is |07BE80| BRA RestartPushingTimer_Vertical.
 RestartPushingTimer_Vertical:
 |07BE8C| LDA.b #$20
 |07BE8E| STA.w $0371
@@ -13028,11 +14064,16 @@ RestartPushingTimer_Vertical:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07BE6A| BPL EXIT_07BE97.
+; The source line is |07BE84| BNE EXIT_07BE97.
 #EXIT_07BE97:
 |07BE97| RTS
 
 ;===================================================================================================
 
+; Code. LDA.b $5E; CMP.b #$02; BNE .not_stair_speed; LDX.b #$10; LDA.w $0372; BNE .dashing; LDX.b #$00; .dashing; STX.b $5E; .not_stair_speed; LDA.b $59; AND.b #$05; BEQ HandleLiftablesBeforeDeepWater_Vertical; LDA.b $0E; AND.b #$02; BNE HandleLiftablesBeforeDeepWater_Vertical; LDA.b $5D; CMP.b #$05 (LINKSTATE 05); BEQ .exit; CMP.b #$02 (LINKSTATE 02); BEQ .exit; LDA.b #$09; STA.b $5C; STZ.b $5A; LDA.b #$01; STA.b $5B; LDA.b #$01 (LINKSTATE 01); STA.b $5D; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07BA1B| BRL StartMovementCollisionChecks_Vertical_HandleOutdoors.
 StartMovementCollisionChecks_Vertical_HandleOutdoors:
 |07BE98| LDA.b $5E
 |07BE9A| CMP.b #$02
@@ -13080,6 +14121,9 @@ StartMovementCollisionChecks_Vertical_HandleOutdoors:
 
 ;===================================================================================================
 
+; Code. LDA.w $0366; AND.b #$02; BEQ .not_touching_some_liftable; LDA.w $036A; LSR A; STA.w $0368; BRA .index_is_set; .not_touching_some_liftable; STZ.w $0368; .index_is_set; LDA.w $0341; AND.b #$02; BEQ HandleLinkEnteringWater_Vertical; BRA TestWaterEntryVertical. This body has no RTS, RTL, or RTI. The last instruction is BRA TestWaterEntryVertical.
+; The source line is |07BEAD| BEQ HandleLiftablesBeforeDeepWater_Vertical.
+; The source line is |07BEB3| BNE HandleLiftablesBeforeDeepWater_Vertical.
 HandleLiftablesBeforeDeepWater_Vertical:
 |07BECE| LDA.w $0366
 |07BED1| AND.b #$02
@@ -13103,6 +14147,7 @@ HandleLiftablesBeforeDeepWater_Vertical:
 
 ;===================================================================================================
 
+; No label references this entry. If $0341 low 3 bits are not all set, it continues at HandleLinkEnteringWater_Vertical; otherwise it falls into TestWaterEntryVertical.
 UNREACHABLE_07BEEA:
 |07BEEA| LDA.w $0341
 |07BEED| AND.b #$07
@@ -13111,6 +14156,8 @@ UNREACHABLE_07BEEA:
 
 ;===================================================================================================
 
+; Code. LDA.w $0345; BNE HandleLinkEnteringWater_Vertical; LDA.b $4D; BNE HandleLinkEnteringWater_Vertical; JSR ResetSwordAndItemUsage; JSR CancelDash; LDA.b #$01; STA.w $0345; LDA.b $26; STA.w $0340; STZ.w $0376; STZ.b $5E; JSL HaltAcceleration; LDA.w $0351; CMP.b #$01; BNE .jump_into_water; JSR ForciblyUnequipCape_quietly; LDA.l $7EF356; BEQ .jump_into_water; LDA.w $02E0; BNE HandleLinkEnteringWater_Vertical; LDA.b #$04 (LINKSTATE 04); STA.b $5D; BRA HandleLinkEnteringWater_Vertical; .jump_into_water; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; LDA.b $3E; STA.b $20; LDA.b $40; STA.b $21; LDA.b $3F; STA.b $22; LDA.b $41; STA.b $23; LDA.b #$01; STA.w $037B; JSR HopInOrOutOfWater_Vertical. This body has no RTS, RTL, or RTI. The last instruction is JSR HopInOrOutOfWater_Vertical, so this path continues past the body window.
+; The source line is |07BEE8| BRA TestWaterEntryVertical.
 TestWaterEntryVertical:
 |07BEF3| LDA.w $0345
 |07BEF6| BNE HandleLinkEnteringWater_Vertical
@@ -13174,6 +14221,13 @@ TestWaterEntryVertical:
 
 ;===================================================================================================
 
+; Code. LDA.w $0345; BEQ .not_on_deep_water; LDA.w $036D; AND.b #$07; BEQ .no_ledge; STA.b $0E; BRL HandlePushingBonkingSnaps_Vertical; .no_ledge; LDA.b $58; AND.b #$07; CMP.b #$07; BEQ .stairs_detected; LDA.w $0343; AND.b #$07; CMP.b #$07; BNE .not_on_deep_water; .stairs_detected; JSR CancelDash; STZ.w $0345; LDA.b $4D; BNE .not_on_deep_water; LDA.w $0340; STA.b $26; LDA.b #$01; STA.w $037B; LDA.b #$15 (ANCILLA 15); LDY.b #$00; JSL AncillaAdd_Splash; BRL HopInOrOutOfWater_Vertical; .not_on_deep_water; LDA.w $036E; AND.b #$02; BNE .horizontal_ledge_detected; LDA.w $0370; AND.b #$22; BEQ .no_weird_ledges; .horizontal_ledge_detected; LDA.b #$07; STA.b $0E; BRL HandlePushingBonkingSnaps_Vertical; .no_weird_ledges; LDA.w $036D; AND.b #$70; BEQ CheckForNorthSouthLedges; JSR RunLedgeHopTimer; BCC CheckForNorthSouthLedges; JSR CancelDash; LDA.b #$01; STA.w $037B; STA.b $78; LDA.b #$0B (LINKSTATE 0B); STA.b $5D; STZ.b $46; LDA.b #$FF; STA.w $0364; STA.w $0365; STZ.b $48; STZ.b $5E; LDY.b #$02; LDX.b #$14; LDA.w $0345; BEQ .jumping_into_water; LDY.b #$04; LDX.b #$0E; .jumping_into_water; STX.w $0362; STX.w $0363; STY.b $4D; RTS. Return instructions in this body: RTS.
+; The source line is |07BEE6| BEQ HandleLinkEnteringWater_Vertical.
+; The source line is |07BEF1| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BEF6| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BEFA| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BF28| BNE HandleLinkEnteringWater_Vertical.
+; The source line is |07BF2E| BRA HandleLinkEnteringWater_Vertical.
 HandleLinkEnteringWater_Vertical:
 |07BF4D| LDA.w $0345
 |07BF50| BEQ .not_on_deep_water
@@ -13279,6 +14333,9 @@ HandleLinkEnteringWater_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.w $036D; AND.b #$07; BEQ .dont_hop; JSR RunLedgeHopTimer; BCC .dont_hop; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; LDA.b #$01; STA.w $037B; JSR CancelDash; STZ.b $48; STZ.b $5E; BRL FindValidLandingTile_North; .dont_hop; LDA.w $0345; BEQ .not_in_water; BRL OverworldRecoverAndDoGraves; .not_in_water; LDA.w $036F; AND.b #$07; BEQ CheckOverworldHopTiles_Vertical; LDA.w $036D; AND.b #$77; BNE CheckOverworldHopTiles_Vertical; LDX.b #$04; LDA.b $76; CMP.b #$2F; BEQ .check_north_east; LDX.b #$01; .check_north_east; TXA; AND.w $036F; BEQ CheckOverworldHopTiles_Vertical; JSR RunLedgeHopTimer; BCC CheckOverworldHopTiles_Vertical; JSR CancelDash; LDX.b #$10; LDA.w $036F; AND.b #$04; BNE .dont_invert_recoil; TXA; EOR.b #$FF; INC A; TAX; .dont_invert_recoil; LDA.b #$01; STA.w $037B; STX.b $28; STZ.b $48; STZ.b $5E; LDA.b #$01; STA.w $037B; STA.b $78; LDA.b #$02; STA.b $4D; LDA.b #$14; STA.w $0362; STA.w $0363; LDA.b #$FF; STA.w $0364; STZ.b $46; LDA.b #$0E (LINKSTATE 0E); STA.b $5D; RTS. Return instructions in this body: RTS.
+; The source line is |07BFA8| BEQ CheckForNorthSouthLedges.
+; The source line is |07BFAD| BCC CheckForNorthSouthLedges.
 CheckForNorthSouthLedges:
 |07BFE1| LDA.w $036D
 |07BFE4| AND.b #$07
@@ -13376,6 +14433,11 @@ CheckForNorthSouthLedges:
 
 ;===================================================================================================
 
+; Code. LDA.w $036E; AND.b #$70; BEQ OverworldRecoverAndDoGraves; LDA.w $036D; AND.b #$77; BNE OverworldRecoverAndDoGraves; JSR RunLedgeHopTimer; BCC OverworldRecoverAndDoGraves; JSR CancelDash; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; LDY.b #$03; LDA.w $036E; AND.b #$40; BNE .diagonal_north_ledge; LDY.b #$02; .diagonal_north_ledge; STY.b $66; LDA.b #$01; STA.w $037B; STZ.b $48; STZ.b $5E; BRL FindValidLandingTile_DiagonalNorth. This body has no RTS, RTL, or RTI. The last instruction is BRL FindValidLandingTile_DiagonalNorth.
+; The source line is |07C00E| BEQ CheckOverworldHopTiles_Vertical.
+; The source line is |07C015| BNE CheckOverworldHopTiles_Vertical.
+; The source line is |07C025| BEQ CheckOverworldHopTiles_Vertical.
+; The source line is |07C02A| BCC CheckOverworldHopTiles_Vertical.
 CheckOverworldHopTiles_Vertical:
 |07C067| LDA.w $036E
 |07C06A| AND.b #$70
@@ -13414,6 +14476,11 @@ CheckOverworldHopTiles_Vertical:
 
 ;===================================================================================================
 
+; Code. LDA.b $58; AND.b #$07; CMP.b #$07; BNE OverworldHandleStairsAndPushGraves; LDA.b $46; BEQ .not_recoiling; LDA.b $58; AND.b #$07; STA.b $0E; BRL HandlePushingBonkingSnaps_Vertical; .not_recoiling; LDA.b $66; AND.b #$02; BNE OverworldHandleStairsAndPushGraves; LDA.b #$02; STA.b $5E; LDA.b #$01; STA.b $57; RTS. Return instructions in this body: RTS.
+; The source line is |07C006| BRL OverworldRecoverAndDoGraves.
+; The source line is |07C06C| BEQ OverworldRecoverAndDoGraves.
+; The source line is |07C073| BNE OverworldRecoverAndDoGraves.
+; The source line is |07C078| BCC OverworldRecoverAndDoGraves.
 OverworldRecoverAndDoGraves:
 |07C09B| LDA.b $58
 |07C09D| AND.b #$07
@@ -13444,6 +14511,8 @@ OverworldRecoverAndDoGraves:
 
 ;===================================================================================================
 ; This is where superspeed happens
+; The source line is |07C0A1| BNE OverworldHandleStairsAndPushGraves.
+; The source line is |07C0B4| BNE OverworldHandleStairsAndPushGraves.
 OverworldHandleStairsAndPushGraves:
 |07C0BF| LDA.b $5E
 |07C0C1| CMP.b #$02
@@ -13486,6 +14555,10 @@ OverworldHandleStairsAndPushGraves:
 
 ;===================================================================================================
 
+; Code. STZ.b $6B; LDA.w $02E7; AND.b #$02; BEQ .reset_push_timer; LDA.b $66; BNE .reset_push_timer; LDA.w $0372; BNE .dashing; DEC.b $61; BPL CheckForSpikeTouch; .dashing; LDA.b $0E; PHA; LDY.b #$04; LDA.b #$24 (ANCILLA 24); JSL AncillaAdd_GraveStone; PLA; STA.b $0E; .reset_push_timer; LDA.b #$34; STA.b $61. This body has no RTS, RTL, or RTI. The last instruction is STA.b $61, so this path continues past the body window.
+; The source line is |07C0DE| BEQ CheckForGravePush.
+; The source line is |07C0E4| BNE CheckForGravePush.
+; The source line is |07C0ED| BEQ CheckForGravePush.
 CheckForGravePush:
 |07C0F0| STZ.b $6B
 
@@ -13519,6 +14592,8 @@ CheckForGravePush:
 
 ;===================================================================================================
 
+; Code. LDA.w $02E8; AND.b #$07; BEQ .not_touching_spike; LDA.b $55; BNE .invulnerable; LDA.w $031F; BNE .invulnerable; LDA.b $20; LDY.b $66; BNE .didnt_move; AND.b #$04; BEQ .not_on_4px_edge; BRA .not_touching_spike; .didnt_move; AND.b #$04; BEQ .not_touching_spike; .not_on_4px_edge; LDA.l $7EF35B; TAY; LDA.w SpikeDamageValues,Y; STA.w $0373; JSR CancelDash; JSR ForciblyUnequipCape_quietly; BRL LinkApplyTileRebound; .invulnerable; LDA.w $02E8; AND.b #$07; STA.b $0E; .not_touching_spike; BRL HandlePushingBonkingSnaps_Vertical. This body has no RTS, RTL, or RTI. The last instruction is BRL HandlePushingBonkingSnaps_Vertical.
+; The source line is |07C104| BPL CheckForSpikeTouch.
 CheckForSpikeTouch:
 |07C118| LDA.w $02E8
 |07C11B| AND.b #$07
@@ -13567,6 +14642,16 @@ CheckForSpikeTouch:
 ;===================================================================================================
 ; This code is weird, particularly the dashing part.
 ;===================================================================================================
+; The source line is |07BBD8| JSR RunLedgeHopTimer.
+; The source line is |07BFAA| JSR RunLedgeHopTimer.
+; The source line is |07BFE8| JSR RunLedgeHopTimer.
+; The source line is |07C027| JSR RunLedgeHopTimer.
+; The source line is |07C075| JSR RunLedgeHopTimer.
+; The source line is |07C665| JSR RunLedgeHopTimer.
+; The source line is |07C9D6| JSR RunLedgeHopTimer.
+; The source line is |07CA48| JSR RunLedgeHopTimer.
+; The source line is |07CAA5| JSR RunLedgeHopTimer.
+; The source line is |07CAD3| JSR RunLedgeHopTimer.
 RunLedgeHopTimer:
 |07C156| LDA.b $4D
 |07C158| CMP.b #$01
@@ -13612,6 +14697,11 @@ RunLedgeHopTimer:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. CLC; RTS. Return instructions in this body: RTS.
+; The source line is |07C186| BNE EXIT_AND_CLC.
+; The source line is |07C18D| BEQ EXIT_AND_CLC.
+; The source line is |07C194| BEQ EXIT_AND_CLC.
+; The source line is |07C19B| BEQ EXIT_AND_CLC.
 #EXIT_AND_CLC:
 |07C188| CLC
 
@@ -13619,6 +14709,13 @@ RunLedgeHopTimer:
 
 ;===================================================================================================
 
+; Code. LDA.w $0372; BEQ EXIT_AND_CLC; LDA.w $02F1; CMP.b #$40; BEQ EXIT_AND_CLC; LDA.w $02EF; AND.b #$70; BEQ EXIT_AND_CLC; JSL SmashRockPileFromHere; BCC .didnt_break_here; JSR .break_pile; .didnt_break_here; JSL SmashRockPileFromAbove; BCC .exit; .break_pile; LDX.b #$08; .check_next; CMP.w LinkToss.liftable_tiles,X; BEQ .match; DEX; BPL .check_next; BRA .exit; .match; CPX.b #$02; BEQ .play_sfx; CPX.b #$04; BNE .skip_sfx; .play_sfx; PHX; LDA.b #$32 (SFX3.32); JSR PlayLinkSFX3Panned; PLX; .skip_sfx; TXA; JSL SpawnImmediatelySmashedTerrain; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07BDCB| JSR BonkAndSmash.
+; The source line is |07BE21| JSR BonkAndSmash.
+; The source line is |07BE46| JSR BonkAndSmash.
+; The source line is |07C805| JSR BonkAndSmash.
+; The source line is |07C85B| JSR BonkAndSmash.
+; The source line is |07C880| JSR BonkAndSmash.
 BonkAndSmash:
 |07C18A| LDA.w $0372
 |07C18D| BEQ EXIT_AND_CLC
@@ -13680,6 +14777,11 @@ BonkAndSmash:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $51; AND.w #$0007; LDY.b $30; BPL .positive; SEC; SBC.w #$0008; .positive; EOR.w #$FFFF; INC A; CLC; ADC.b $20; STA.b $20; SEP #$20; RTS. Return instructions in this body: RTS.
+; The source line is |07BA93| JSR AddInLinksYVelocityFalling.
+; The source line is |07BDB5| JSR AddInLinksYVelocityFalling.
+; The source line is |07BDE1| JSR AddInLinksYVelocityFalling.
+; The source line is |07BDEF| JSR AddInLinksYVelocityFalling.
 AddInLinksYVelocityFalling:
 |07C1CD| REP #$20
 
@@ -13706,6 +14808,8 @@ AddInLinksYVelocityFalling:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$04; BEQ .invert_first; LDY.b #$01; LDA.b $30; BMI .negative_y_a; EOR.b #$FF; INC A; .negative_y_a; BPL .positive_y_a; LDY.b #$FF; .positive_y_a; STY.b $00; STZ.b $01; BRA AddAbsoluteScratchToXCoord; .invert_first; LDY.b #$01; LDA.b $30; BPL .positive_y_b; EOR.b #$FF; INC A; .positive_y_b; BPL .positive_y_c; LDY.b #$FF; .positive_y_c; STY.b $00; STZ.b $01. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $01, so this path continues past the body window.
+; The source line is |07BA96| JSR CalculateSnapScratch_Vertical.
 CalculateSnapScratch_Vertical:
 |07C1E8| LDA.b $0E
 |07C1EA| AND.b #$04
@@ -13749,6 +14853,9 @@ CalculateSnapScratch_Vertical:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $00; CMP.w #$0080; BCC .positive; ORA.w #$FF00; .positive; CLC; ADC.b $22; STA.b $22; SEP #$20; RTS. Return instructions in this body: RTS.
+; The source line is |07BE4E| JSR AddAbsoluteScratchToXCoord.
+; The source line is |07C1FF| BRA AddAbsoluteScratchToXCoord.
 AddAbsoluteScratchToXCoord:
 |07C212| REP #$20
 
@@ -13769,6 +14876,8 @@ AddAbsoluteScratchToXCoord:
 
 ;===================================================================================================
 
+; Code. LDA.b #$02; TSB.b $50; LDA.b $0E; LSR A; LSR A; LSR A; LSR A; ORA.b $0E; AND.b #$0F; STA.b $00; AND.b #$07; BNE .dont_clear_doorway; STZ.b $6C; BRA .exit; .dont_clear_doorway; LDA.b $22; CMP.b #$80; BCC .x_low_positive; LDY.b #$01; LDA.b $30; BMI .keep_negative_x; EOR.b #$FF; INC A; .keep_negative_x; BPL .keep_y1_positive; LDY.b #$FF; .keep_y1_positive; STY.b $00; STZ.b $01; LDY.b #$04; BRA .continue; .x_low_positive; LDY.b #$01; LDA.b $30; BPL .keep_positive_x; EOR.b #$FF; INC A; .keep_positive_x; BPL .keep_y2_positive; LDY.b #$FF; .keep_y2_positive; STY.b $00; STZ.b $01; LDY.b #$06; .continue; LDA.b $50; AND.b #$01; BNE .cannot_turn; STY.b $2F; .cannot_turn; REP #$20; LDA.b $00; CMP.w #$0080; BCC .positive; ORA.w #$FF00; .positive; CLC; ADC.b $22; STA.b $22; SEP #$20; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07BA4D| BRL ChangeAxisOfPerpendicularDoorMovement_Vertical.
 ChangeAxisOfPerpendicularDoorMovement_Vertical:
 |07C226| LDA.b #$02
 |07C228| TSB.b $50
@@ -13866,6 +14975,9 @@ ChangeAxisOfPerpendicularDoorMovement_Vertical:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $30; AND.w #$00FF; CMP.w #$0080; BCC .positive; ORA.w #$FF00; .positive; EOR.w #$FFFF; INC A; CLC; ADC.b $20; STA.b $20; SEP #$20; RTS. Return instructions in this body: RTS. The body window also contains pool HopInOrOutOfWater_Vertical, which is named for a later label and is not this label's data.
+; The source line is |07BA4A| JSR AddInLinksYVelocity.
+; The source line is |07BA54| JSR AddInLinksYVelocity.
 AddInLinksYVelocity:
 |07C288| REP #$20
 
@@ -13904,6 +15016,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $1B; BNE .indoors; LDX.b #$02; BRA .continue; .indoors; LDX.b $1D; LDA.w $047A; BEQ .continue; LDX.b #$00; .continue; STX.b $00; LDA.w .speed_y,X; TAX; LDA.b $66; BNE .dont_invert; TXA; EOR.b #$FF; INC A; TAX; .dont_invert; STX.b $27; STZ.b $28; LDX.b $00; LDA.w .speed_z,X; STA.b $29; STA.w $02C7; STZ.b $24; STZ.b $25; LDA.w .timer,X; STA.b $46; LDA.b $4D; CMP.b #$02; BEQ .already_recoiling; LDA.b #$01; STA.b $4D; STZ.w $0360; .already_recoiling; LDA.b #$06 (LINKSTATE 06); STA.b $5D; RTS. Return instructions in this body: RTS. The body window also contains pool FindValidLandingTile_North, which is named for a later label and is not this label's data. The body indexes .speed_y, defined at bank_07.asm line 14798, before this label: bank_07.asm line 14799: db 24, 16, 16. The body indexes .speed_z, defined at bank_07.asm line 14801, before this label: bank_07.asm line 14802: db 36, 24, 24. The body indexes .timer, defined at bank_07.asm line 14804, before this label: bank_07.asm line 14805: db 16, 16, 16.
+; The source line is |07BC31| JSR HopInOrOutOfWater_Vertical.
+; The source line is |07BC71| JSR HopInOrOutOfWater_Vertical.
+; The source line is |07BF4A| JSR HopInOrOutOfWater_Vertical.
+; The source line is |07BF8B| BRL HopInOrOutOfWater_Vertical.
 HopInOrOutOfWater_Vertical:
 |07C2AC| LDA.b $1B
 |07C2AE| BNE .indoors
@@ -13990,6 +15107,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $20; STA.b $32; PHA; LDA.b $21; STA.b $33; PHA; .next; REP #$20; LDA.b $20; SEC; SBC.w #$0010; STA.b $20; SEP #$20; LDA.b $66; ASL A; TAY; JSR TileDetectOnMovement_Vertical; LDA.w $0343; ORA.w $035B; ORA.w $0357; ORA.w $0341; AND.b #$07; CMP.b #$07; BNE .next; LDA.w $0341; AND.b #$07; BEQ .didnt_find_water; LDA.b #$01; STA.b $4D; STZ.w $0360; LDA.b #$01; STA.w $0345; LDA.b $26; STA.w $0340; JSL HaltAcceleration; STZ.w $0376; STZ.b $5E; .didnt_find_water; REP #$20; LDA.b $20; SEC; SBC.w #$0010; STA.b $20; LDA.b $32; SEC; SBC.b $20; STA.b $32; SEP #$20; PLA; STA.b $21; PLA; STA.b $20; LDA.b $32; LSR A; LSR A; LSR A; TAY; LDA.w .recoil_y,Y; TAX; LDA.b $66; BNE .dont_flip; TXA; EOR.b #$FF; INC A; TAX; .dont_flip; STX.b $27; STZ.b $28; LDA.w .recoil_z,Y; STA.b $29; STA.w $02C7; STZ.b $24; STZ.b $25; LDA.w .timer,Y; STA.b $46; LDA.b #$02; STA.b $4D; STZ.w $0360; LDA.b #$06 (LINKSTATE 06); STA.b $5D; RTS. Return instructions in this body: RTS. The body window also contains pool FindValidLandingTile_DiagonalNorth, which is named for a later label and is not this label's data. The body indexes .recoil_y, defined at bank_07.asm line 14879, before this label: bank_07.asm line 14880: db $10, $10, $14, $14, $18, $18, $1C, $1C; bank_07.asm line 14881: db $20, $20, $24, $24, $28, $28, $2C, $2C; bank_07.asm line 14882: db $30, $30, $30, $30, $30, $30, $30, $30; bank_07.asm line 14883: db $30, $30, $30, $30, $30, $30, $30, $30. The body indexes .recoil_z, defined at bank_07.asm line 14885, before this label: bank_07.asm line 14886: db $18, $18, $18, $18, $1C, $1C, $1C, $1C; bank_07.asm line 14887: db $20, $20, $20, $20, $24, $24, $24, $24; bank_07.asm line 14888: db $28, $28, $28, $28, $2C, $2C, $2C, $2C; bank_07.asm line 14889: db $30, $30, $30, $30, $34, $34, $34, $34. The body indexes .timer, defined at bank_07.asm line 14891, before this label: bank_07.asm line 14892: db $10, $10, $14, $14, $18, $18, $1C, $1C; bank_07.asm line 14893: db $20, $20, $24, $24, $28, $28, $2C, $2C; bank_07.asm line 14894: db $30, $30, $30, $30, $30, $30, $30, $30; bank_07.asm line 14895: db $30, $30, $30, $30, $30, $30, $30, $30.
+; The source line is |07BFFE| BRL FindValidLandingTile_North.
 FindValidLandingTile_North:
 |07C355| LDA.b $20
 |07C357| STA.b $32
@@ -14143,6 +15262,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $3E; PHA; LDA.b $22; PHA; LDA.b $23; PHA; LDX.b $66; PHX; LDY.b #$01; CPX.b #$02; BNE .positive; LDY.b #$FF; .positive; STY.b $28; LDA.b #$00; STA.b $66; JSR FindLandingSpotDiagonallyDown; PLX; PLA; STA.b $23; PLA; STA.b $22; PLA; STA.b $3E; REP #$20; LDA.b $32; SEC; SBC.b $20; LSR A; LSR A; LSR A; TAY; LDA.b $32; STA.b $20; SEP #$20; LDA.w .recoil_y,Y; EOR.b #$FF; INC A; STA.b $27; LDA.w .recoil_x,Y; CPX.b #$02; BNE .dont_flip_sign; EOR.b #$FF; INC A; .dont_flip_sign; STA.b $28; LDA.w .recoil_z,Y; STA.b $29; STA.w $02C7; STZ.b $24; STZ.b $25; STZ.w $0364; LDA.b #$02; STA.b $4D; STZ.w $0360; LDA.b #$0D (LINKSTATE 0D); STA.b $5D; RTS. Return instructions in this body: RTS. The body indexes .recoil_y, defined at bank_07.asm line 15032, before this label: bank_07.asm line 15033: db $08, $08, $08, $08, $10, $10, $14, $14; bank_07.asm line 15034: db $18, $18, $18, $18, $20, $20, $20, $20; bank_07.asm line 15035: db $08, $14, $14, $14, $18, $18, $18, $18; bank_07.asm line 15036: db $1C, $1C, $1C, $1C, $20, $20, $20, $20. The body indexes .recoil_x, defined at bank_07.asm line 15038, before this label: bank_07.asm line 15039: db $08, $08, $08, $08, $10, $10, $10, $10; bank_07.asm line 15040: db $18, $18, $18, $18, $10, $10, $10, $10; bank_07.asm line 15041: db $08, $14, $14, $14, $18, $18, $18, $18; bank_07.asm line 15042: db $1C, $1C, $1C, $1C, $20, $20, $20, $20. The body indexes .recoil_z, defined at bank_07.asm line 15044, before this label: bank_07.asm line 15045: db $20, $20, $20, $20, $20, $20, $20, $20; bank_07.asm line 15046: db $24, $24, $24, $24, $28, $28, $28, $28; bank_07.asm line 15047: db $20, $28, $28, $28, $2C, $2C, $2C, $2C; bank_07.asm line 15048: db $30, $30, $30, $30, $34, $34, $34, $34; bank_07.asm line 15049: db $E0, $FF, $20, $00.
+; The source line is |07C098| BRL FindValidLandingTile_DiagonalNorth.
+; The source line is |07CABB| BRL FindValidLandingTile_DiagonalNorth.
 FindValidLandingTile_DiagonalNorth:
 |07C456| LDA.b $3E
 |07C458| PHA
@@ -14233,6 +15355,9 @@ FindValidLandingTile_DiagonalNorth:
 
 ;===================================================================================================
 
+; Code. LDA.b $31; BNE .moving_on_axis; RTS; .moving_on_axis; LDA.b $6C; CMP.b #$02; BNE .not_in_horizontal_door; LDY.b #$04; LDA.b $22; CMP.b #$80; BCC .negative_x; BRA .continue_x; .not_in_horizontal_door; LDY.b #$04; LDA.b $31; BMI .negative_x; .continue_x; LDY.b #$06; .negative_x; TYA; LSR A; STA.b $66; JSR TileDetectOnMovement_Horizontal; LDA.b $1B; BNE StartMovementCollisionChecks_Horizontal_HandleIndoors; BRL StartMovementCollisionChecks_Horizontal_HandleOutdoors. Return instructions in this body: RTS. The last instruction is BRL StartMovementCollisionChecks_Horizontal_HandleOutdoors.
+; The source line is |07B94E| JSR StartMovementCollisionChecks_Horizontal.
+; The source line is |07B958| JSR StartMovementCollisionChecks_Horizontal.
 StartMovementCollisionChecks_Horizontal:
 |07C4BD| LDA.b $31
 |07C4BF| BNE .moving_on_axis
@@ -14273,6 +15398,8 @@ StartMovementCollisionChecks_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.w $0308; BMI .carrying_something; LDA.b $46; BEQ .not_taking_damage; .carrying_something; LDA.b $0E; LSR A; LSR A; LSR A; LSR A; TSB.b $0E; BRL ResetDoorPropsHorizontal; .not_taking_damage; LDA.b $6A; BNE .not_moving_diagonally; STZ.b $57; .not_moving_diagonally; LDA.b $6C; CMP.b #$01; BNE HandleAutoDoorFlagging_Horizontal; LDA.b $6A; BNE HandleAutoDoorFlagging_Horizontal; LDA.w $046C; CMP.b #$03; BNE .no_moving_floor; LDA.b $EE; BEQ .no_moving_floor; BRL CheckForMasksRupeesConveyors_Horizontal; .no_moving_floor; JSR SnapOnX; JSR ChangeAxisOfPerpendicularDoorMovement_Horizontal; BRL HandleNudgingInADoor. This body has no RTS, RTL, or RTI. The last instruction is BRL HandleNudgingInADoor.
+; The source line is |07C4E3| BNE StartMovementCollisionChecks_Horizontal_HandleIndoors.
 StartMovementCollisionChecks_Horizontal_HandleIndoors:
 |07C4E8| LDA.w $0308
 |07C4EB| BMI .carrying_something
@@ -14322,6 +15449,9 @@ StartMovementCollisionChecks_Horizontal_HandleIndoors:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$70; BEQ ResetDoorPropsHorizontal; STZ.b $05; LDA.b $0F; AND.b #$07; BEQ .no_auto_move; LDY.b #$02; LDA.b $31; BMI .negative_x; LDY.b #$03; .negative_x; LDA.w AutoMove49Directions,Y; STA.b $49; .no_auto_move; LDA.b #$02; STA.b $6C; STZ.w $03F3; LDA.b $0E; AND.b #$70; CMP.b #$70; BEQ .dont_snap; LDA.b $0E; AND.b #$07; BNE .go_snap; LDA.b $0E; AND.b #$70; BNE .dont_snap; BRA ResetDoorPropsHorizontal; .go_snap; STZ.b $6B; STZ.b $6C; JSR SnapOnX; JML CalculateSnapScratch_Horizontal; .dont_snap; LDA.w $0315; AND.b #$02; BNE .exit; LDA.b $50; AND.b #$FD; STA.b $50; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07C506| BNE HandleAutoDoorFlagging_Horizontal.
+; The source line is |07C50A| BNE HandleAutoDoorFlagging_Horizontal.
 HandleAutoDoorFlagging_Horizontal:
 |07C523| LDA.b $0E
 |07C525| AND.b #$70
@@ -14389,6 +15519,10 @@ HandleAutoDoorFlagging_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.w $0315; AND.b #$02; BNE CheckForMasksRupeesConveyors_Horizontal; LDA.b $50; AND.b #$FD; STA.b $50; STZ.b $6C; STZ.b $EF; STZ.b $49. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $49, so this path continues past the body window.
+; The source line is |07C4F9| BRL ResetDoorPropsHorizontal.
+; The source line is |07C527| BEQ ResetDoorPropsHorizontal.
+; The source line is |07C559| BRA ResetDoorPropsHorizontal.
 ResetDoorPropsHorizontal:
 |07C574| LDA.w $0315
 |07C577| AND.b #$02
@@ -14404,6 +15538,9 @@ ResetDoorPropsHorizontal:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$02; BNE HandleMasksRupeesConveyors_Horizontal; LDA.b $0C; AND.b #$05; BEQ HandleMasksRupeesConveyors_Horizontal; STZ.w $03F3; JSR FlagMovingIntoSlopes_Horizontal; LDA.b $6B; AND.b #$0F; BEQ HandleMasksRupeesConveyors_Horizontal; RTS. Return instructions in this body: RTS.
+; The source line is |07C517| BRL CheckForMasksRupeesConveyors_Horizontal.
+; The source line is |07C579| BNE CheckForMasksRupeesConveyors_Horizontal.
 CheckForMasksRupeesConveyors_Horizontal:
 |07C587| LDA.b $0E
 |07C589| AND.b #$02
@@ -14425,6 +15562,10 @@ CheckForMasksRupeesConveyors_Horizontal:
 
 ;===================================================================================================
 
+; Code. STZ.b $6B; LDA.b $EE; BNE .lower_layer; LDA.w $034C; AND.b #$07; BEQ .no_mask_1C; LDA.b #$01; TSB.w $0322; BRA .check_for_rupee_tiles; .no_mask_1C; LDA.w $02E8; AND.b #$07; BNE .check_for_rupee_tiles; LDA.b $0E; AND.b #$02; BNE .check_for_rupee_tiles; LDA.w $0322; AND.b #$FE; STA.w $0322; BRA .check_for_rupee_tiles; .lower_layer; LDA.w $0320; AND.b #$07; BEQ .no_mask0C; LDA.b #$02; TSB.w $0322; BRA .check_for_rupee_tiles; .no_mask0C; LDA.w $0322; AND.b #$FD; STA.w $0322; .check_for_rupee_tiles; LDA.w $02F7; AND.b #$22; BEQ .no_rupee_tiles; LDX.b #$00; AND.b #$20; BEQ .no_rupee_from_this_side; LDX.b #$08; .no_rupee_from_this_side; STX.b $00; STZ.b $01; LDA.b $66; ASL A; TAY; REP #$20; LDA.l $7EF360; CLC; ADC.w #$0005; STA.l $7EF360; LDA.b $20; CLC; ADC.w RupeeTileOffset_y,Y; SEC; SBC.b $00; STA.b $00; LDA.b $22; CLC; ADC.w RupeeTileOffset_x,Y; STA.b $02; SEP #$20; JSL DeleteRupeeTile; LDA.b #$0A (SFX3.0A); JSR PlayLinkSFX3Panned; .no_rupee_tiles; LDY.b #$01 (up); LDA.w $03F1; AND.b #$22; BEQ .no_conveyor_ud; AND.b #$20; BEQ .up_conveyor; LDY.b #$02 (down); .up_conveyor; STY.w $03F3; BRA CheckForLedgeTile_Horizontal; .no_conveyor_ud; LDY.b #$03 (left); LDA.w $03F2; AND.b #$22; BEQ .no_conveyor_lr; AND.b #$20; BEQ .left_conveyor; LDY.b #$04 (right); .left_conveyor; STY.w $03F3; BRA CheckForLedgeTile_Horizontal; .no_conveyor_lr; LDA.w $02E8; AND.b #$07; BNE CheckForLedgeTile_Horizontal; LDA.b $0E; AND.b #$02; BNE CheckForLedgeTile_Horizontal; STZ.w $03F3. This body has no RTS, RTL, or RTI. The last instruction is STZ.w $03F3, so this path continues past the body window.
+; The source line is |07C58B| BNE HandleMasksRupeesConveyors_Horizontal.
+; The source line is |07C591| BEQ HandleMasksRupeesConveyors_Horizontal.
+; The source line is |07C59D| BEQ HandleMasksRupeesConveyors_Horizontal.
 HandleMasksRupeesConveyors_Horizontal:
 |07C5A0| STZ.b $6B
 
@@ -14572,6 +15713,11 @@ HandleMasksRupeesConveyors_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.w $036E; AND.b #$07; CMP.b #$07; BNE CheckForWaterTiles_Horizontal; JSR RunLedgeHopTimer; BCC CheckForWaterTiles_Horizontal; JSR CancelDash; INC.w $047A; LDA.b #$02; STA.b $4D; BRA HandleUnderworldHopOntoWater_Horizontal. This body has no RTS, RTL, or RTI. The last instruction is BRA HandleUnderworldHopOntoWater_Horizontal.
+; The source line is |07C636| BRA CheckForLedgeTile_Horizontal.
+; The source line is |07C64A| BRA CheckForLedgeTile_Horizontal.
+; The source line is |07C651| BNE CheckForLedgeTile_Horizontal.
+; The source line is |07C657| BNE CheckForLedgeTile_Horizontal.
 CheckForLedgeTile_Horizontal:
 |07C65C| LDA.w $036E
 |07C65F| AND.b #$07
@@ -14592,6 +15738,9 @@ CheckForLedgeTile_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.w $0341; AND.b #$07; CMP.b #$07; BNE .not_deep_water; LDA.w $0345; BNE .not_deep_water; LDA.b $5D; CMP.b #$06 (LINKSTATE 06); BEQ .not_deep_water; LDA.b $3E; STA.b $20; LDA.b $40; STA.b $21; LDA.b $3F; STA.b $22; LDA.b $41; STA.b $23; JSR CancelDash; LDA.b $1D; BNE .dont_change_layer; JSL HandleLayerChange; BRA HandleUnderworldHopOntoWater_Horizontal; .dont_change_layer; LDA.b #$01; STA.w $0345; LDA.b $26; STA.w $0340; STZ.w $0308; STZ.w $0309; STZ.w $0376; STZ.b $5E; JSL HaltAcceleration. This body has no RTS, RTL, or RTI. The last instruction is JSL HaltAcceleration, so this path continues past the body window. These local targets are branched to but are not defined in this body window: .not_deep_water.
+; The source line is |07C663| BNE CheckForWaterTiles_Horizontal.
+; The source line is |07C668| BCC CheckForWaterTiles_Horizontal.
 CheckForWaterTiles_Horizontal:
 |07C676| LDA.w $0341
 |07C679| AND.b #$07
@@ -14643,6 +15792,9 @@ CheckForWaterTiles_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.b #$01; STA.w $037B; JSR HopInOrOutOfWater_Horizontal; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; BRA HandleUnderworldPitSlip_Horizontal; .not_deep_water; LDA.w $0343; AND.b #$07; CMP.b #$07; BNE HandleUnderworldPitSlip_Horizontal; LDA.w $0345; BEQ HandleUnderworldPitSlip_Horizontal; LDA.b $4D; BEQ .not_in_recoil; LDA.b #$07; STA.b $0E; BRA HandleUnderworldPitSlip_Horizontal; .not_in_recoil; JSR CancelDash; LDA.b $4D; BNE HandleUnderworldPitSlip_Horizontal; LDA.w $0340; STA.b $26; STZ.w $0345; LDA.b #$15 (ANCILLA 15); LDY.b #$00; JSL AncillaAdd_Splash; LDA.b #$01; STA.w $037B; JSR HopInOrOutOfWater_Horizontal. This body has no RTS, RTL, or RTI. The last instruction is JSR HopInOrOutOfWater_Horizontal, so this path continues past the body window.
+; The source line is |07C674| BRA HandleUnderworldHopOntoWater_Horizontal.
+; The source line is |07C6A5| BRA HandleUnderworldHopOntoWater_Horizontal.
 #HandleUnderworldHopOntoWater_Horizontal:
 |07C6C0| LDA.b #$01
 |07C6C2| STA.w $037B
@@ -14692,6 +15844,12 @@ CheckForWaterTiles_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.b $59; AND.b #$05; BEQ HandleUnderworldSpikeBlockCollision_Horizontal; LDA.b $0E; AND.b #$02; BNE HandleUnderworldSpikeBlockCollision_Horizontal; LDA.b $5D; CMP.b #$05 (LINKSTATE 05); BEQ .exit; CMP.b #$02 (LINKSTATE 02); BEQ .exit; LDA.b #$09; STA.b $5C; STZ.b $5A; LDA.b #$01; STA.b $5B; LDA.b #$01 (LINKSTATE 01); STA.b $5D; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07C6CD| BRA HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6D6| BNE HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6DB| BEQ HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6E5| BRA HandleUnderworldPitSlip_Horizontal.
+; The source line is |07C6EC| BNE HandleUnderworldPitSlip_Horizontal.
 HandleUnderworldPitSlip_Horizontal:
 |07C706| LDA.b $59
 |07C708| AND.b #$05
@@ -14724,6 +15882,9 @@ HandleUnderworldPitSlip_Horizontal:
 
 ;===================================================================================================
 
+; Code. STZ.b $5B; LDA.w $02E8; AND.b #$07; BEQ .check_collision_type; LDA.b $46; ORA.w $031F; ORA.b $55; BNE .no_spike_damage; LDA.b $22; LDY.b $66; CPY.b #$02; BNE .didnt_move; AND.b #$04; BEQ .not_on_4px_edge; BRA .check_collision_type; .didnt_move; AND.b #$04; BEQ .check_collision_type; .not_on_4px_edge; LDA.w $031F; BNE .check_collision_type; LDA.l $7EF35B; TAY; LDA.w SpikeDamageValues,Y; STA.w $0373; JSR CancelDash; JSR ForciblyUnequipCape_quietly; BRL LinkApplyTileRebound; .no_spike_damage; LDA.w $02E8; AND.b #$07; STA.b $0E; .check_collision_type; LDA.w $046C; BEQ .ignore_layer; CMP.b #$04; BEQ .ignore_layer; LDA.b $EE; BNE CancelStairDragWithHorizontals; .ignore_layer; LDA.b $5F; ORA.b $60; BEQ .not_pushing_block; LDA.b $6A; BNE .not_pushing_block; LDA.b $5F; STA.w $02C2; DEC.b $61; BPL CancelStairDragWithHorizontals; REP #$20; LDY.b #$0F; LDA.b $5F; .check_next_block; ASL A; BCC .skip_block; PHA; PHY; SEP #$20; JSR FindFreeMovingBlockSlot; BCS .no_free_slot; STX.b $0E; TYA; ASL A; TAX; JSR InitializePushBlock; BCS .no_free_slot; LDA.b $0E; ASL A; TAY; JSR DrawSinglePushBlock; TYX; LDY.b $66; TYA; ASL A; STA.w $05F8,X; STA.w $0474; LDA.w $05E4,X; CPY.b #$02; BEQ .not_pushing_left; DEC A; .not_pushing_left; AND.b #$0F; STA.w $05E8,X; .no_free_slot; REP #$20; PLY; PLA; .skip_block; DEY; BPL .check_next_block; SEP #$20; .not_pushing_block; LDA.b #$15; STA.b $61. This body has no RTS, RTL, or RTI. The last instruction is STA.b $61, so this path continues past the body window.
+; The source line is |07C70A| BEQ HandleUnderworldSpikeBlockCollision_Horizontal.
+; The source line is |07C710| BNE HandleUnderworldSpikeBlockCollision_Horizontal.
 HandleUnderworldSpikeBlockCollision_Horizontal:
 |07C72B| STZ.b $5B
 
@@ -14870,6 +16031,9 @@ HandleUnderworldSpikeBlockCollision_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.b $6A; BNE HandlePushingBonkingSnaps_Horizontal; STZ.b $57; LDA.b $5E; CMP.b #$02; BNE HandlePushingBonkingSnaps_Horizontal; STZ.b $5E. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $5E, so this path continues past the body window.
+; The source line is |07C77A| BNE CancelStairDragWithHorizontals.
+; The source line is |07C78D| BPL CancelStairDragWithHorizontals.
 CancelStairDragWithHorizontals:
 |07C7D7| LDA.b $6A
 |07C7D9| BNE HandlePushingBonkingSnaps_Horizontal
@@ -14884,6 +16048,11 @@ CancelStairDragWithHorizontals:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$07; BNE .check_swimming; BRL RestartPushingTimer_UnflagDoors_Horizontal; .check_swimming; LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BNE .not_swimming_or_moving; LDA.w $0312; BNE .not_swimming_or_moving; JSR ResetAllAcceleration; .not_swimming_or_moving; LDA.b $0E; AND.b #$02; BEQ .do_no_bonk; LDA.b $0E; PHA; JSR BonkAndSmash; JSR RepelDash; PLA; STA.b $0E; .do_no_bonk; LDA.b #$01; STA.w $0302; LDA.b $0E; AND.b #$07; CMP.b #$07; BNE .no_x_snap; JSR SnapOnX; BRA .check_for_bonk; .no_x_snap; LDA.b $6A; CMP.b #$02; BNE .not_horizontally_facing_diagonal; .diagonal_facing_vertically; BRL RestartPushingTimer_Horizontal; .not_horizontally_facing_diagonal; JSR SnapOnX; LDA.b $6A; CMP.b #$01; BEQ .diagonal_facing_vertically; .check_for_bonk; LDA.b $0E; AND.b #$05; CMP.b #$05; BEQ .definitely_bonk; AND.b #$04; BEQ .no_bonk_this_way; LDY.b #$01; LDA.b $31; BMI .already_negative; EOR.b #$FF; INC A; .already_negative; BPL .extra_positive_check; LDY.b #$FF; .extra_positive_check; STY.b $00; STZ.b $01; LDA.b $0E; AND.b #$02; BNE HandlePushingObstruction_Horizontal; LDA.b $20; AND.b #$07; BNE .do_not_bonk; JSR BonkAndSmash; JSR RepelDash; BRA HandlePushingObstruction_Horizontal; .no_bonk_this_way; LDY.b #$01; LDA.b $31; BPL .already_positive; EOR.b #$FF; INC A; .already_positive; BPL .make_sure_not_negative; LDY.b #$FF; .make_sure_not_negative; STY.b $00; STZ.b $01; LDA.b $0E; AND.b #$02; BNE HandlePushingObstruction_Horizontal; LDA.b $20; AND.b #$07; BNE .do_not_bonk; .definitely_bonk; JSR BonkAndSmash; JSR RepelDash; BRA HandlePushingObstruction_Horizontal; .do_not_bonk; JSR AddAbsoluteScratchToYCoord; JMP.w HandleNudging. This body has no RTS, RTL, or RTI. The last instruction is JMP.w HandleNudging, so this path continues past the body window.
+; The source line is |07C7D9| BNE HandlePushingBonkingSnaps_Horizontal.
+; The source line is |07C7E1| BNE HandlePushingBonkingSnaps_Horizontal.
+; The source line is |07C99F| BRL HandlePushingBonkingSnaps_Horizontal.
+; The source line is |07CB6A| BRL HandlePushingBonkingSnaps_Horizontal.
 HandlePushingBonkingSnaps_Horizontal:
 |07C7E5| LDA.b $0E
 |07C7E7| AND.b #$07
@@ -15023,6 +16192,11 @@ HandlePushingBonkingSnaps_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.b $66; ASL A; CMP.b $2F; BNE RestartPushingTimer_Horizontal; LDA.w $0315; AND.b #$01; ASL A; TSB.b $48; LDA.b $3C; BNE .dont_run_push_timer; DEC.w $0371; BPL EXIT_07C8D1; .dont_run_push_timer; LDY.w $0315; LDA.w $02F6; AND.b #$20; BEQ .not_a_flaggable_door; LDA.w $0315; ASL A; ASL A; ASL A; TAY; .not_a_flaggable_door; TYA; TSB.b $48; BRA RestartPushingTimer_Horizontal. This body has no RTS, RTL, or RTI. The last instruction is BRA RestartPushingTimer_Horizontal.
+; The source line is |07C853| BNE HandlePushingObstruction_Horizontal.
+; The source line is |07C861| BRA HandlePushingObstruction_Horizontal.
+; The source line is |07C878| BNE HandlePushingObstruction_Horizontal.
+; The source line is |07C886| BRA HandlePushingObstruction_Horizontal.
 HandlePushingObstruction_Horizontal:
 |07C88E| LDA.b $66
 |07C890| ASL A
@@ -15061,9 +16235,10 @@ HandlePushingObstruction_Horizontal:
 
 ;===================================================================================================
 
+; The source line is |07C7EB| BRL RestartPushingTimer_UnflagDoors_Horizontal.
 RestartPushingTimer_UnflagDoors_Horizontal:
-; TODO why does this check for layer???
-|07C8BC| LDA.b $EE
+; LAYER ($EE) nonzero exits before the door unflag and the push timer restart
+|07C8BC| LDA.b $EE ; LAYER
 |07C8BE| BNE EXIT_07C8D1
 
 |07C8C0| LDA.b $48
@@ -15072,6 +16247,10 @@ RestartPushingTimer_UnflagDoors_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.b #$20; STA.w $0371; LDA.b $48; AND.b #$FD; STA.b $48. This body has no RTS, RTL, or RTI. The last instruction is STA.b $48, so this path continues past the body window.
+; The source line is |07C826| BRL RestartPushingTimer_Horizontal.
+; The source line is |07C893| BNE RestartPushingTimer_Horizontal.
+; The source line is |07C8BA| BRA RestartPushingTimer_Horizontal.
 RestartPushingTimer_Horizontal:
 |07C8C6| LDA.b #$20
 |07C8C8| STA.w $0371
@@ -15082,11 +16261,16 @@ RestartPushingTimer_Horizontal:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS.
+; The source line is |07C8A4| BPL EXIT_07C8D1.
+; The source line is |07C8BE| BNE EXIT_07C8D1.
 #EXIT_07C8D1:
 |07C8D1| RTS
 
 ;===================================================================================================
 
+; Code. LDA.b $6A; BNE .no_speed_reset; STZ.b $57; LDA.b $5E; CMP.b #$02; BNE .no_speed_reset; STZ.b $5E; .no_speed_reset; LDA.b $59; AND.b #$05; BEQ HandleLiftablesBeforeDeepWater_Horizontal; LDA.b $0E; AND.b #$02; BNE HandleLiftablesBeforeDeepWater_Horizontal; LDA.b $5D; CMP.b #$05 (LINKSTATE 05); BEQ .exit; CMP.b #$02 (LINKSTATE 02); BEQ .exit; LDA.b #$09; STA.b $5C; STZ.b $5A; LDA.b #$01; STA.b $5B; LDA.b #$01 (LINKSTATE 01); STA.b $5D; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07C4E5| BRL StartMovementCollisionChecks_Horizontal_HandleOutdoors.
 StartMovementCollisionChecks_Horizontal_HandleOutdoors:
 |07C8D2| LDA.b $6A
 |07C8D4| BNE .no_speed_reset
@@ -15131,6 +16315,9 @@ StartMovementCollisionChecks_Horizontal_HandleOutdoors:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.w $0366; AND.b #$02; BEQ .not_touching_some_liftable; LDA.w $036A; LSR A; STA.w $0369; BRA .index_is_set; .not_touching_some_liftable; STZ.w $0369; .index_is_set; LDA.w $0341; AND.b #$04; BEQ HandleLinkEnteringWater_Horizontal; BRA TestWaterEntry_Horizontal. This body has no RTS, RTL, or RTI. The last instruction is BRA TestWaterEntry_Horizontal.
+; The source line is |07C8E4| BEQ HandleLiftablesBeforeDeepWater_Horizontal.
+; The source line is |07C8EA| BNE HandleLiftablesBeforeDeepWater_Horizontal.
 HandleLiftablesBeforeDeepWater_Horizontal:
 |07C905| LDA.w $0366
 |07C908| AND.b #$02
@@ -15154,6 +16341,7 @@ HandleLiftablesBeforeDeepWater_Horizontal:
 
 ;===================================================================================================
 
+; No label references this entry. If $0341 low 3 bits are not all set, it continues at HandleLinkEnteringWater_Horizontal; otherwise it falls into TestWaterEntry_Horizontal.
 UNREACHABLE_07C921:
 |07C921| LDA.w $0341
 |07C924| AND.b #$07
@@ -15162,6 +16350,8 @@ UNREACHABLE_07C921:
 
 ;===================================================================================================
 
+; Code. LDA.w $0345; BNE HandleLinkEnteringWater_Horizontal; LDA.b $4D; BNE HandleLinkEnteringWater_Horizontal; JSR CancelDash; JSR ResetSwordAndItemUsage; LDA.b #$01; STA.w $0345; LDA.b $26; STA.w $0340; JSL HaltAcceleration; STZ.w $0376; STZ.b $5E; LDA.w $0351; CMP.b #$01; BNE .jump_into_water; JSR ForciblyUnequipCape_quietly; LDA.l $7EF356; BEQ .jump_into_water; LDA.w $02E0; BNE HandleLinkEnteringWater_Horizontal; LDA.b #$04 (LINKSTATE 04); STA.b $5D; BRA HandleLinkEnteringWater_Horizontal; .jump_into_water; LDA.b $3E; STA.b $20; LDA.b $40; STA.b $21; LDA.b $3F; STA.b $22; LDA.b $41; STA.b $23; LDA.b #$01; STA.w $037B; JSR HopInOrOutOfWater_Horizontal; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned. This body has no RTS, RTL, or RTI. The last instruction is JSR PlayLinkSFX2Panned, so this path continues past the body window.
+; The source line is |07C91F| BRA TestWaterEntry_Horizontal.
 TestWaterEntry_Horizontal:
 |07C92A| LDA.w $0345
 |07C92D| BNE HandleLinkEnteringWater_Horizontal
@@ -15225,6 +16415,13 @@ TestWaterEntry_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.w $0345; BEQ .not_on_deep_water; LDA.w $036E; AND.b #$07; CMP.b #$07; BEQ .no_horizontal_ledges; BRA .no_vertical_ledges; .not_on_deep_water; LDA.w $036D; AND.b #$42; BEQ .no_vertical_ledges; .no_horizontal_ledges; LDA.b #$07; STA.b $0E; BRL HandlePushingBonkingSnaps_Horizontal; .no_vertical_ledges; LDA.w $0343; AND.b #$07; CMP.b #$07; BNE HandleLinkLedgeTile_Horizontal; LDA.w $0345; BEQ HandleLinkLedgeTile_Horizontal; JSR CancelDash; LDA.b $4D; BNE HandleLinkLedgeTile_Horizontal; LDA.w $0340; STA.b $26; STZ.w $0345; LDA.b #$15 (ANCILLA 15); LDY.b #$00; JSL AncillaAdd_Splash; LDA.b #$01; STA.w $037B; BRL HopInOrOutOfWater_Horizontal. This body has no RTS, RTL, or RTI. The last instruction is BRL HopInOrOutOfWater_Horizontal.
+; The source line is |07C91D| BEQ HandleLinkEnteringWater_Horizontal.
+; The source line is |07C928| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C92D| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C931| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C95F| BNE HandleLinkEnteringWater_Horizontal.
+; The source line is |07C965| BRA HandleLinkEnteringWater_Horizontal.
 HandleLinkEnteringWater_Horizontal:
 |07C984| LDA.w $0345
 |07C987| BEQ .not_on_deep_water
@@ -15276,6 +16473,10 @@ HandleLinkEnteringWater_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.w $036E; AND.b #$07; BEQ CheckForWeirdLedges_Horizontal; JSR RunLedgeHopTimer; BCC CheckForWeirdLedges_Horizontal; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; LDX.b #$10; LDA.b $66; AND.b #$01; BNE .positive; TXA; EOR.b #$FF; INC A; TAX; .positive; STX.b $28; JSR CancelDash; LDA.b #$02; STA.b $4D; LDA.b #$14; STA.w $0362; STA.w $0363; LDA.b #$FF; STA.w $0364; LDA.b #$0C (LINKSTATE 0C); STA.b $5D; LDA.b #$01; STA.w $037B; STA.b $78; STZ.b $48; STZ.b $5E; LDA.b $1B; BNE .indoors; LDA.b #$02; STA.b $EE; .indoors; LDA.b $66; AND.b #$FD; ASL A; TAY; LDA.b $22; PHA; LDA.b $23; PHA; JSR FindHorizontalHopTile; LDA.b #$01; STA.b $66; CPX.b #$FF; BEQ .find_south; JSR FindVerticalHopTile; BRL .finish; .find_south; JSR FindTileToLandOnSouth; .finish; PLA; STA.b $23; PLA; STA.b $22; RTS. Return instructions in this body: RTS.
+; The source line is |07C9A9| BNE HandleLinkLedgeTile_Horizontal.
+; The source line is |07C9AE| BEQ HandleLinkLedgeTile_Horizontal.
+; The source line is |07C9B5| BNE HandleLinkLedgeTile_Horizontal.
 HandleLinkLedgeTile_Horizontal:
 |07C9CF| LDA.w $036E
 |07C9D2| AND.b #$07
@@ -15365,7 +16566,9 @@ HandleLinkLedgeTile_Horizontal:
 |07CA40| RTS
 
 ;===================================================================================================
-; TODO these weird EP tiles?
+; TACTEP ($0370) bits $77 run the ledge hop timer, then set LINKSTATE $0F or $10
+; The source line is |07C9D4| BEQ CheckForWeirdLedges_Horizontal.
+; The source line is |07C9D9| BCC CheckForWeirdLedges_Horizontal.
 CheckForWeirdLedges_Horizontal:
 |07CA41| LDA.w $0370
 |07CA44| AND.b #$77
@@ -15423,6 +16626,9 @@ CheckForWeirdLedges_Horizontal:
 
 ;===================================================================================================
 
+; Code. LDA.w $036E; AND.b #$70; BEQ .dont_hop; LDA.w $036E; AND.b #$07; BNE .dont_hop; LDA.w $0370; AND.b #$77; BNE .dont_hop; LDA.b $5D; CMP.b #$0D (LINKSTATE 0D); BEQ .dont_hop; JSR RunLedgeHopTimer; BCC .dont_hop; LDA.b #$20 (SFX2.20); JSR PlayLinkSFX2Panned; JSR CancelDash; LDA.b #$01; STA.w $037B; STZ.b $48; STZ.b $5E; BRL FindValidLandingTile_DiagonalNorth; .dont_hop; LDA.w $036F; AND.b #$07; BEQ .dont_quickhop; LDA.w $036E; AND.b #$07; BNE .dont_quickhop; LDA.w $0370; AND.b #$77; BNE .dont_quickhop; JSR RunLedgeHopTimer; BCC .dont_quickhop; LDX.b #$10; LDA.b $66; AND.b #$01; BNE .dont_invert; TXA; EOR.b #$FF; INC A; TAX; .dont_invert; STX.b $28; JSR CancelDash; LDA.b #$02; STA.b $4D; LDA.b #$14; STA.w $0362; STA.w $0363; LDA.b #$FF; STA.w $0364; LDA.b #$0E (LINKSTATE 0E); STA.b $5D; STZ.b $46; LDA.b #$01; STA.w $037B; STA.b $78; STZ.b $48; STZ.b $5E; RTS; .dont_quickhop; LDA.b $0E; AND.b #$02; BNE .slope_reset; LDA.b $0C; AND.b #$05; BEQ .slope_reset; LDA.w $0372; BEQ .not_dashing; LDA.b $2F; AND.b #$04; BEQ .slope_reset; .not_dashing; JSR FlagMovingIntoSlopes_Horizontal; LDA.b $6B; AND.b #$0F; BEQ .slope_reset; RTS; .slope_reset; STZ.b $6B; LDA.w $02E8; AND.b #$07; BEQ .didnt_hit_spike; LDA.b $55; BNE .invulnerable; LDA.w $031F; BNE .invulnerable; LDA.b $22; LDY.b $66; CPY.b #$02; BNE .invert_logic; AND.b #$04; BEQ .take_damage; BRA .didnt_hit_spike; .invert_logic; AND.b #$04; BEQ .didnt_hit_spike; .take_damage; LDA.l $7EF35B; TAY; LDA.w SpikeDamageValues,Y; STA.w $0373; JSR CancelDash; BRL LinkApplyTileRebound; .invulnerable; LDA.w $02E8; AND.b #$07; STA.b $0E; .didnt_hit_spike; BRL HandlePushingBonkingSnaps_Horizontal. Return instructions in this body: RTS. The last instruction is BRL HandlePushingBonkingSnaps_Horizontal.
+; The source line is |07CA46| BEQ CheckLedgeTypes_Horizontal.
+; The source line is |07CA4B| BCC CheckLedgeTypes_Horizontal.
 CheckLedgeTypes_Horizontal:
 |07CA8A| LDA.w $036E
 |07CA8D| AND.b #$70
@@ -15593,6 +16799,11 @@ CheckLedgeTypes_Horizontal:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $22; AND.w #$0007; LDY.b $31; BPL .positive_x; SEC; SBC.w #$0008; .positive_x; EOR.w #$FFFF; INC A; CLC; ADC.b $22; STA.b $22; SEP #$20; RTS. Return instructions in this body: RTS.
+; The source line is |07C51A| JSR SnapOnX.
+; The source line is |07C55F| JSR SnapOnX.
+; The source line is |07C81B| JSR SnapOnX.
+; The source line is |07C829| JSR SnapOnX.
 SnapOnX:
 |07CB6D| REP #$20
 
@@ -15619,6 +16830,8 @@ SnapOnX:
 
 ;===================================================================================================
 
+; Code. LDA.b $0E; AND.b #$04; BEQ .invert_if_negative; .invert_if_positive; LDY.b #$01; LDA.b $31; BMI .negative_x; EOR.b #$FF; INC A; .negative_x; BPL .was_positive_a; LDY.b #$FF; .was_positive_a; STY.b $00; STZ.b $01; BRA AddAbsoluteScratchToYCoord; .invert_if_negative; LDY.b #$01; LDA.b $31; BPL .positive_x; EOR.b #$FF; INC A; .positive_x; BPL .was_positive_b; LDY.b #$FF; .was_positive_b; STY.b $00; STZ.b $01. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $01, so this path continues past the body window.
+; The source line is |07C562| JML CalculateSnapScratch_Horizontal.
 CalculateSnapScratch_Horizontal:
 |07CB88| LDA.b $0E
 |07CB8A| AND.b #$04
@@ -15664,6 +16877,9 @@ CalculateSnapScratch_Horizontal:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $00; CMP.w #$0080; BCC .positive; ORA.w #$FF00; .positive; CLC; ADC.b $20; STA.b $20; SEP #$20; RTS. Return instructions in this body: RTS.
+; The source line is |07C888| JSR AddAbsoluteScratchToYCoord.
+; The source line is |07CB9F| BRA AddAbsoluteScratchToYCoord.
 AddAbsoluteScratchToYCoord:
 |07CBB2| REP #$20
 
@@ -15684,6 +16900,8 @@ AddAbsoluteScratchToYCoord:
 
 ;===================================================================================================
 
+; Code. LDA.b #$02; TSB.b $50; LDA.b $0E; LSR A; LSR A; LSR A; LSR A; ORA.b $0E; AND.b #$0F; STA.b $00; AND.b #$07; BNE .dont_clear_doorway; STZ.b $6C; BRA .exit; .dont_clear_doorway; LDA.b $20; CMP.b #$80; BCC .y_low_positive; LDA.b $31; BMI .keep_negative_x; EOR.b #$FF; INC A; .keep_negative_x; STA.b $00; STZ.b $01; LDY.b #$00; BRA .continue; .y_low_positive; LDA.b $31; BPL .keep_positive_x; EOR.b #$FF; INC A; .keep_positive_x; STA.b $00; STZ.b $01; LDY.b #$02; .continue; LDA.b $50; AND.b #$01; BNE .cannot_turn; STY.b $2F; .cannot_turn; REP #$20; LDA.b $00; CMP.w #$0080; BCC .positive; ORA.w #$FF00; .positive; CLC; ADC.b $20; STA.b $20; SEP #$20; .exit; RTS. Return instructions in this body: RTS. The body window also contains pool HopInOrOutOfWater_Horizontal, which is named for a later label and is not this label's data.
+; The source line is |07C51D| JSR ChangeAxisOfPerpendicularDoorMovement_Horizontal.
 ChangeAxisOfPerpendicularDoorMovement_Horizontal:
 |07CBC6| LDA.b #$02
 |07CBC8| TSB.b $50
@@ -15784,6 +17002,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $1B; BNE .indoors; LDX.b #$02; BRA .index_decided; .indoors; LDX.b $1D; LDA.w $047A; BEQ .index_decided; LDX.b #$00; .index_decided; STX.b $00; LDA.w .speed_x,X; TAX; LDA.b $66; AND.b #$01; BNE .dont_invert; TXA; EOR.b #$FF; INC A; TAX; .dont_invert; STX.b $28; STZ.b $27; LDX.b $00; LDA.w .speed_z,X; STA.b $29; STA.w $02C7; LDA.w .timer,X; STA.b $46; LDA.b $4D; CMP.b #$02; BEQ .dont_set_recoil; LDA.b #$01; STA.b $4D; STZ.w $0360; .dont_set_recoil; LDA.b #$06 (LINKSTATE 06); STA.b $5D; RTS. Return instructions in this body: RTS. The body indexes .speed_x, defined at bank_07.asm line 16755, before this label: bank_07.asm line 16756: db 28, 24, 16. The body indexes .speed_z, defined at bank_07.asm line 16758, before this label: bank_07.asm line 16759: db 32, 24, 24. The body indexes .timer, defined at bank_07.asm line 16761, before this label: bank_07.asm line 16762: db 16, 16, 16.
+; The source line is |07C6C5| JSR HopInOrOutOfWater_Horizontal.
+; The source line is |07C703| JSR HopInOrOutOfWater_Horizontal.
+; The source line is |07C97C| JSR HopInOrOutOfWater_Horizontal.
+; The source line is |07C9CC| BRL HopInOrOutOfWater_Horizontal.
 HopInOrOutOfWater_Horizontal:
 |07CC25| LDA.b $1B
 |07CC27| BNE .indoors
@@ -15843,8 +17066,12 @@ HopInOrOutOfWater_Horizontal:
 |07CC6B| RTS
 
 ;===================================================================================================
-; TODO teleports happen here
+; Signed pixel offsets indexed by the absolute X or Y velocity. HandleLinkDiagonalKickback adds the X offset to POSX and the Y offset to POSY
 ;===================================================================================================
+; The source line is |07CD17| LDA.w DiagonalKickback.right,Y.
+; The source line is |07CD21| LDA.w DiagonalKickback.left,Y.
+; The source line is |07CD3C| LDA.w DiagonalKickback.down,Y.
+; The source line is |07CD46| LDA.w DiagonalKickback.up,Y.
 DiagonalKickback:
 
 .right
@@ -15869,6 +17096,8 @@ DiagonalKickback:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Signed pixel offsets indexed by the absolute X or Y velocity. HandleLinkDiagonalKickback adds the X offset to POSX and the Y offset to POSY
+; The source line is |07B7BA| JSR HandleLinkDiagonalKickback.
 HandleLinkDiagonalKickback:
 |07CC94| LDA.b $30
 |07CC96| BEQ .no_y_velocity
@@ -16040,9 +17269,16 @@ HandleLinkDiagonalKickback:
 
 ;===================================================================================================
 
+; Code. STZ.b $6D. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $6D, so this path continues past the body window.
+; The source line is |07CC9C| BRL ResetSlopeIntoFlagAndFailCache.
+; The source line is |07CCCD| BRL ResetSlopeIntoFlagAndFailCache.
+; The source line is |07CCF4| BEQ ResetSlopeIntoFlagAndFailCache.
+; The source line is |07CCFD| BEQ ResetSlopeIntoFlagAndFailCache.
 ResetSlopeIntoFlagAndFailCache:
 |07CD5F| STZ.b $6D
 
+; Clears $6B and returns. ResetSlopeIntoFlagAndFailCache falls through here after clearing $6D.
+; The source line is |07CD5D| BRA ResetSlopeIntoFlag.
 ResetSlopeIntoFlag:
 |07CD61| STZ.b $6B
 
@@ -16050,6 +17286,25 @@ ResetSlopeIntoFlag:
 
 ;===================================================================================================
 
+; Data. .offset_same_axis; dw $0008, $0018, $0000, $000F; .offset_perpendicular_axis_1; dw $0000, $0000; .offset_pit_y; dw $0008; .unused_a; dw $0008; .offset_perpendicular_axis_2; dw $0008, $0008, $0010, $0010; .offset_perpendicular_axis_3; dw $000F, $000F; .offset_pit_x; dw $0017; .unused_b; dw $0017, $0000, $0000, $001F, $001F; .offset_slope_same_axis; dw $0007, $0018, $FFFF, $0010; .offset_slope_perpendicular_axis_1; dw $0000, $0000, $0008, $0008; .offset_slope_perpendicular_axis_2; dw $000F, $000F, $0017, $0017; dw $0000, $0000, $0000, $000F; dw $0000, $0000, $0012, $0012.
+; The source line is |07CDBE| ADC.w TileDetectOnMovement.offset_same_axis,Y.
+; The source line is |07CDCA| ADC.w TileDetectOnMovement.offset_perpendicular_axis_1,Y.
+; The source line is |07CDD7| ADC.w TileDetectOnMovement.offset_perpendicular_axis_2,Y.
+; The source line is |07CDE4| ADC.w TileDetectOnMovement.offset_perpendicular_axis_3,Y.
+; The source line is |07CE1D| ADC.w TileDetectOnMovement.offset_same_axis,Y.
+; The source line is |07CE2A| ADC.w TileDetectOnMovement.offset_perpendicular_axis_1,Y.
+; The source line is |07CE34| ADC.w TileDetectOnMovement.offset_perpendicular_axis_2,Y.
+; The source line is |07CE40| ADC.w TileDetectOnMovement.offset_perpendicular_axis_3,Y.
+; The source line is |07CE78| ADC.w TileDetectOnMovement.offset_slope_same_axis,Y.
+; The source line is |07CE82| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_1,Y.
+; The source line is |07CE8F| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_2,Y.
+; The source line is |07CEBC| ADC.w TileDetectOnMovement.offset_slope_same_axis,Y.
+; The source line is |07CEC9| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_1,Y.
+; The source line is |07CED3| ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_2,Y.
+; The source line is |07CF05| ADC.w TileDetectOnMovement.offset_perpendicular_axis_1.
+; The source line is |07CF12| ADC.w TileDetectOnMovement.offset_perpendicular_axis_3.
+; The source line is |07CF1F| ADC.w TileDetectOnMovement.offset_pit_y.
+; The source line is |07CF2B| ADC.w TileDetectOnMovement.offset_pit_x.
 TileDetectOnMovement:
 
 .offset_same_axis
@@ -16089,6 +17344,13 @@ TileDetectOnMovement:
 
 ;===================================================================================================
 
+; Code. REP #$20; JSR ResetTileDetect; STZ.b $59; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_same_axis,Y; STA.b $51; AND.b $EC; STA.b $00; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_1,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_2,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $04; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_3,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $74; REP #$10; LDA.w #$0001; STA.b $0A; JSR ExecuteTileDetection; LDA.b $04; STA.b $02; LDA.w #$0002; STA.b $0A; JSR ExecuteTileDetection; LDA.b $74; STA.b $02; LDA.w #$0004; STA.b $0A; JSR ExecuteTileDetection; SEP #$30; RTS. Return instructions in this body: RTS.
+; The source line is |078AE8| JSR TileDetectOnMovement_Vertical.
+; The source line is |078BB2| JSR TileDetectOnMovement_Vertical.
+; The source line is |078EA6| JSR TileDetectOnMovement_Vertical.
+; The source line is |07BA14| JSR TileDetectOnMovement_Vertical.
+; The source line is |07C36F| JSR TileDetectOnMovement_Vertical.
+; The source line is |07CCED| JSR TileDetectOnMovement_Vertical.
 TileDetectOnMovement_Vertical:
 |07CDB4| REP #$20
 
@@ -16163,6 +17425,10 @@ TileDetectOnMovement_Vertical:
 
 ;===================================================================================================
 
+; Code. REP #$20; JSR ResetTileDetect; STZ.b $59; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_same_axis,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_1,Y; AND.b $EC; STA.b $00; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_2,Y; STA.b $51; AND.b $EC; STA.b $04; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_3,Y; STA.b $53; AND.b $EC; STA.b $08; REP #$10; LDA.w #$0001; STA.b $0A; JSR ExecuteTileDetection; LDA.b $04; STA.b $00; LDA.w #$0002; STA.b $0A; JSR ExecuteTileDetection; LDA.b $08; STA.b $00; LDA.w #$0004; STA.b $0A; JSR ExecuteTileDetection; SEP #$30; RTS. Return instructions in this body: RTS.
+; The source line is |078D41| JSR TileDetectOnMovement_Horizontal.
+; The source line is |07C4DE| JSR TileDetectOnMovement_Horizontal.
+; The source line is |07CCBB| JSR TileDetectOnMovement_Horizontal.
 TileDetectOnMovement_Horizontal:
 |07CE13| REP #$20
 
@@ -16231,6 +17497,8 @@ TileDetectOnMovement_Horizontal:
 
 ;===================================================================================================
 
+; Code. REP #$20; JSR ResetTileDetect; STZ.b $59; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_slope_same_axis,Y; AND.b $EC; STA.b $00; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_1,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_2,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $04; REP #$10; LDA.w #$0001; STA.b $0A; JSR ExecuteTileDetection; LDA.b $04; STA.b $02; LDA.w #$0002; STA.b $0A; JSR ExecuteTileDetection; SEP #$30; RTS. Return instructions in this body: RTS.
+; The source line is |07B668| JSR TileDetectOnMovement_VerticalSlopes.
 TileDetectOnMovement_VerticalSlopes:
 |07CE6E| REP #$20
 
@@ -16285,6 +17553,8 @@ TileDetectOnMovement_VerticalSlopes:
 
 ;===================================================================================================
 
+; Code. REP #$20; JSR ResetTileDetect; STZ.b $59; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_slope_same_axis,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_1,Y; AND.b $EC; STA.b $00; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_slope_perpendicular_axis_2,Y; AND.b $EC; STA.b $04; REP #$10; LDA.w #$0001; STA.b $0A; JSR ExecuteTileDetection; LDA.b $04; STA.b $00; LDA.w #$0002; STA.b $0A; JSR ExecuteTileDetection; SEP #$30; RTS. Return instructions in this body: RTS.
+; The source line is |07B701| JSR TileDetectOnMovement_HorizontalSlopes.
 TileDetectOnMovement_HorizontalSlopes:
 |07CEB2| REP #$20
 
@@ -16335,6 +17605,8 @@ TileDetectOnMovement_HorizontalSlopes:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; JSR TileDetect_BigArea; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |098DDE| JSL TileDetect_BigArea_long.
 TileDetect_BigArea_long:
 |07CEF3| PHB
 |07CEF4| PHK
@@ -16348,6 +17620,15 @@ TileDetect_BigArea_long:
 
 ;===================================================================================================
 
+; Code. STZ.b $59; REP #$20; JSR ResetTileDetect; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_1; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $22; CLC; ADC.w TileDetectOnMovement.offset_perpendicular_axis_3; AND.b $EC; LSR A; LSR A; LSR A; STA.b $04; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_pit_y; AND.b $EC; STA.b $00; STA.b $74; LDA.b $20; CLC; ADC.w TileDetectOnMovement.offset_pit_x; AND.b $EC; STA.b $08. This body has no RTS, RTL, or RTI. The last instruction is STA.b $08, so this path continues past the body window.
+; The source line is |078856| JSR TileDetect_BigArea.
+; The source line is |079355| JSR TileDetect_BigArea.
+; The source line is |0795BE| JSR TileDetect_BigArea.
+; The source line is |07ACB8| JSR TileDetect_BigArea.
+; The source line is |07B7DE| JSR TileDetect_BigArea.
+; The source line is |07B85F| JSR TileDetect_BigArea.
+; The source line is |07B878| JSR TileDetect_BigArea.
+; The source line is |07CEF6| JSR TileDetect_BigArea.
 TileDetect_BigArea:
 |07CEFB| STZ.b $59
 
@@ -16388,6 +17669,8 @@ TileDetect_BigArea:
 
 ;===================================================================================================
 
+; Code. REP #$10; LDA.w #$0008; STA.b $0A; JSR ExecuteTileDetection; LDA.b $08; STA.b $00; LDA.w #$0002; STA.b $0A; JSR ExecuteTileDetection; LDA.b $74; STA.b $00; LDA.b $04; STA.b $02; LDA.w #$0004; STA.b $0A; JSR ExecuteTileDetection; LDA.b $08; STA.b $00; LDA.w #$0001; STA.b $0A; JSR ExecuteTileDetection; SEP #$30; RTS. Return instructions in this body: RTS.
+; The source line is |07D714| BRL TileDetect_FromMirrorBonk.
 TileDetect_FromMirrorBonk:
 |07CF32| REP #$10
 
@@ -16429,6 +17712,8 @@ TileDetect_FromMirrorBonk:
 
 ;===================================================================================================
 
+; Code. STZ.b $59; REP #$20; JSR ResetTileDetect; LDA.b $22; CLC; ADC.w #$0000; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $22; CLC; ADC.w #$0008; AND.b $EC; LSR A; LSR A; LSR A; STA.b $04; LDA.b $24; AND.w #$00FF; CMP.w #$00FF; BNE .not_grounded; LDA.w #$0000; .not_grounded; CLC; ADC.b $20; AND.b $EC; STA.b $00; REP #$10; LDA.w #$0001; STA.b $0A; JSR ExecuteTileDetection; LDA.b $04; STA.b $02; LDA.w #$0002; STA.b $0A; JSR ExecuteTileDetection; SEP #$30; RTS. Return instructions in this body: RTS. The body window also contains pool TileDetect_MainHandler, which is named for a later label and is not this label's data.
+; The source line is |07887B| JSR TileDetect_UnusedIce.
 TileDetect_UnusedIce:
 |07CF67| STZ.b $59
 
@@ -16536,8 +17821,8 @@ pool TileDetect_MainHandler
 endpool
 
 ;---------------------------------------------------------------------------------------------------
-; uses an input in Y register - TODO finish identifying
-;   00 - 
+; uses an input in Y register
+;   00 - HandleRecoilAndTimer after landing
 ;   01 - sword/powder
 ;   02 - shovel
 ;   03 - Hammer
@@ -16547,6 +17832,22 @@ endpool
 ;   07 - dashing
 ;   08 - spin attack
 ;---------------------------------------------------------------------------------------------------
+; The source line is |0786D1| JSR TileDetect_MainHandler.
+; The source line is |07879A| JSR TileDetect_MainHandler.
+; The source line is |078905| JSR TileDetect_MainHandler.
+; The source line is |078A3F| JSR TileDetect_MainHandler.
+; The source line is |0790FB| JSR TileDetect_MainHandler.
+; The source line is |07930D| JSR TileDetect_MainHandler.
+; The source line is |0795AF| JSR TileDetect_MainHandler.
+; The source line is |079D42| JSR TileDetect_MainHandler.
+; The source line is |079DE6| JSR TileDetect_MainHandler.
+; The source line is |079FBB| JSR TileDetect_MainHandler.
+; The source line is |07A2F1| JSR TileDetect_MainHandler.
+; The source line is |07A366| JSR TileDetect_MainHandler.
+; The source line is |07A8D8| JSR TileDetect_MainHandler.
+; The source line is |07AA90| JSR TileDetect_MainHandler.
+; The source line is |07AD38| JSR TileDetect_MainHandler.
+; The source line is |07B8BE| JSR TileDetect_MainHandler.
 TileDetect_MainHandler:
 |07D060| STZ.b $59 ; clear pits
 
@@ -17004,6 +18305,11 @@ TileDetect_MainHandler:
 
 ;===================================================================================================
 
+; Code. LDA.b $67; AND.b #$0F; BEQ .fail; LDA.b $5D; CMP.b #$11 (LINKSTATE 11); BEQ .dashing; LDA.b $1A; AND.b #$0F; BEQ .succeed; BRA .fail; .dashing; LDA.b $1A; AND.b #$07; BNE .fail; .succeed; CLC; RTS; .fail; SEC; RTS. Return instructions in this body: RTS. The body window also contains pool AttemptToPushTheBlock, which is named for a later label and is not this label's data.
+; The source line is |07AD78| JSR GetPermissionForSloshSounds.
+; The source line is |07D154| JSR GetPermissionForSloshSounds.
+; The source line is |07D194| JSR GetPermissionForSloshSounds.
+; The source line is |07D1C7| JSR GetPermissionForSloshSounds.
 GetPermissionForSloshSounds:
 |07D2AF| LDA.b $67
 |07D2B1| AND.b #$0F
@@ -17066,6 +18372,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; special case for shallow water
+; special case for shallow water
+; The source line is |07ED81| JSR AttemptToPushTheBlock.
 AttemptToPushTheBlock:
 |07D2ED| REP #$20
 
@@ -17152,12 +18461,18 @@ AttemptToPushTheBlock:
 
 ;===================================================================================================
 
+; Data. dw  6; dw 24; dw 12; dw 12.
+; The source line is |07D379| ADC.w LiftableCheckOffset_Y,Y.
+; The source line is |1BBF6D| ADC.l LiftableCheckOffset_Y,X.
 LiftableCheckOffset_Y:
 |07D34E| dw  6
 |07D350| dw 24
 |07D352| dw 12
 |07D354| dw 12
 
+; HandleLiftables indexes by $2F, adds the word to $22, ANDs $EC, shifts right 3, and stores $02. GetLinkMap16Coords indexes by $2F AND $00FF, adds the word to $22, ANDs $FFF0, and stores $02.
+; The source line is |07D38D| ADC.w LiftableCheckOffset_X,Y.
+; The source line is |1BBF85| ADC.l LiftableCheckOffset_X,X.
 LiftableCheckOffset_X:
 |07D356| dw  7
 |07D358| dw  7
@@ -17166,6 +18481,8 @@ LiftableCheckOffset_X:
 
 ;===================================================================================================
 
+; Data. db $00 (sign); db $01 (small gray rock); db $00 (bush); db $00 (dark bush); db $02 (small black rock); db $01 (big gray rock); db $02 (big black rock).
+; The source line is |07D416| LDA.w LiftableGloveLevels,Y.
 LiftableGloveLevels:
 |07D35E| db $00 ; sign
 |07D35F| db $01 ; small gray rock
@@ -17175,6 +18492,8 @@ LiftableGloveLevels:
 |07D363| db $01 ; big gray rock
 |07D364| db $02 ; big black rock
 
+; Indexed by the low nibble returned by TestAndIDLiftableObject. The loaded byte is stored in $0368.
+; The source line is |07D3DC| LDA.w LiftableTypeID,Y.
 LiftableTypeID:
 |07D365| db $02 ; sign
 |07D366| db $03 ; small gray rock
@@ -17186,6 +18505,8 @@ LiftableTypeID:
 
 ;===================================================================================================
 
+; HandleLiftables indexes by $2F, adds the word to $22, ANDs $EC, shifts right 3, and stores $02. GetLinkMap16Coords indexes by $2F AND $00FF, adds the word to $22, ANDs $FFF0, and stores $02.
+; The source line is |079C1C| JSR HandleLiftables.
 HandleLiftables:
 |07D36C| STZ.b $59
 
@@ -17374,6 +18695,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $00; PHA; LDA.b $66; AND.b #$02; BNE .horizontal_last; LDX.b #$00; LDA.b $66; AND.b #$01; BEQ .not_down_last; LDX.b #$04; .not_down_last; LDY.b #$00; LDA.b $0E; AND.b #$04; BNE .not_down; LDY.b #$02; .not_down; STY.b $00; BRA .do_detection; .horizontal_last; LDX.b #$08; LDA.b $66; AND.b #$01; BEQ .was_not_down_last; LDX.b #$0C; .was_not_down_last; LDY.b #$00; LDA.b $0E; AND.b #$04; BNE .not_right; LDY.b #$02; .not_right; STY.b $00; .do_detection; TXA; CLC; ADC.b $00; TAY; STZ.b $59; REP #$20; JSR ResetTileDetect; LDA.b $20; CLC; ADC.w .offset_y_top,Y; AND.b $EC; STA.b $00; LDA.b $22; CLC; ADC.w .offset_x_top,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $20; CLC; ADC.w .offset_y_bottom,Y; AND.b $EC; STA.b $04; LDA.b $22; CLC; ADC.w .offset_x_bottom,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $08; LDA.w #$0001; STA.b $0A; REP #$10; JSR ExecuteTileDetection; LDA.b $04; STA.b $00; LDA.b $08; STA.b $02; LDA.w #$0002; STA.b $0A; JSR ExecuteTileDetection; SEP #$30; PLA; STA.b $00; LDA.b $0E; ORA.w $036E; AND.b #$03; BNE .horizontal_ledges_detected; LDA.w $036D; ORA.w $0370; AND.b #$33; BEQ .exit; .horizontal_ledges_detected; LDY.b #$00; LDA.b $00; EOR.b #$FF; INC A; STA.b $00; CMP.b #$80; BCC .positive_velocity; LDY.b #$FF; .positive_velocity; STY.b $01; LDA.b $66; AND.b #$02; BEQ .add_on_x; REP #$20; LDA.b $00; CLC; ADC.b $20; STA.b $20; BRA .exit; .add_on_x; REP #$20; LDA.b $00; CLC; ADC.b $22; STA.b $22; .exit; SEP #$20; RTS. Return instructions in this body: RTS. The body window also contains pool Hookshot_CheckTileCollision, which is named for a later label and is not this label's data. The body indexes .offset_y_top, defined at bank_07.asm line 18427, before this label: bank_07.asm line 18428: dw $0008, $0008, $0017, $0017; bank_07.asm line 18429: dw $0008, $0017, $0008, $0017. The body indexes .offset_x_top, defined at bank_07.asm line 18431, before this label: bank_07.asm line 18432: dw $0000, $000F, $0000, $000F; bank_07.asm line 18433: dw $0000, $0000, $000F, $000F. The body indexes .offset_y_bottom, defined at bank_07.asm line 18435, before this label: bank_07.asm line 18436: dw $0017, $0017, $0008, $0008; bank_07.asm line 18437: dw $0008, $0017, $0008, $0017. The body indexes .offset_x_bottom, defined at bank_07.asm line 18439, before this label: bank_07.asm line 18440: dw $0000, $000F, $0000, $000F; bank_07.asm line 18441: dw $000F, $000F, $0000, $0000.
+; The source line is |07BE51| JMP.w HandleNudging.
+; The source line is |07C88B| JMP.w HandleNudging.
 HandleNudging:
 |07D46E| LDA.b $00
 |07D470| PHA
@@ -17568,6 +18892,16 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; save room ID
+; save layer
+; Down a room if EG0
+; Otherwise, swap layers
+; Cache coordinates and direction
+; The source line is |07D5F8| ADC.w Hookshot_CheckTileCollision.offsets_a+0,Y.
+; The source line is |07D602| ADC.w Hookshot_CheckTileCollision.offsets_a+2,Y.
+; The source line is |07D60C| ADC.w Hookshot_CheckTileCollision.offsets_b+0,Y.
+; The source line is |07D619| ADC.w Hookshot_CheckTileCollision.offsets_b+2,Y.
+; The source line is |08BE21| JSL Hookshot_CheckTileCollision.
 Hookshot_CheckTileCollision:
 |07D55F| PHB
 |07D560| PHK
@@ -17712,6 +19046,11 @@ Hookshot_CheckTileCollision:
 
 ;===================================================================================================
 
+; add offsets for each direction
+; Detect to right
+; Detect to left
+; The source line is |07D5D3| JSR Hookshot_CheckSingleLayerTileCollision.
+; The source line is |07D5E4| JSR Hookshot_CheckSingleLayerTileCollision.
 Hookshot_CheckSingleLayerTileCollision:
 |07D5F0| REP #$20
 
@@ -17797,6 +19136,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $00; PHA; LDA.b $66; AND.b #$02; BEQ .not_horizontal_last; LDY.b #$02; LDA.b $20; CMP.b #$80; BCC .start_detect; LDY.b #$00; BRA .start_detect; .not_horizontal_last; LDY.b #$06; LDA.b $22; CMP.b #$80; BCC .start_detect; LDY.b #$04; .start_detect; STZ.b $59; REP #$20; JSR ResetTileDetect; LDA.b $20; CLC; ADC.w .offset_y,Y; AND.b $EC; STA.b $00; LDA.b $22; CLC; ADC.w .offset_x,Y; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.w #$0001; STA.b $0A; REP #$10; JSR ExecuteTileDetection; SEP #$30; PLA; STA.b $00; LDA.b $0E; ORA.w $036E; AND.b #$03; BNE .horizontal_ledge_detected; LDA.w $036D; ORA.w $0370; AND.b #$33; BEQ .exit; .horizontal_ledge_detected; LDY.b #$00; LDA.b $00; EOR.b #$FF; INC A; STA.b $00; CMP.b #$80; BCC .offset_positive; LDY.b #$FF; .offset_positive; STY.b $01; LDA.b $66; AND.b #$02; BEQ .add_on_x; REP #$20; LDA.b $00; CLC; ADC.b $20; STA.b $20; BRA .exit; .add_on_x; REP #$20; LDA.b $00; CLC; ADC.b $22; STA.b $22; .exit; SEP #$20; RTS. Return instructions in this body: RTS. The body indexes .offset_y, defined at bank_07.asm line 18877, before this label: bank_07.asm line 18878: dw $0008, $0017, $0010, $0010. The body indexes .offset_x, defined at bank_07.asm line 18880, before this label: bank_07.asm line 18881: dw $0008, $0008, $0000, $000F.
+; The source line is |07C520| BRL HandleNudgingInADoor.
 HandleNudgingInADoor:
 |07D650| LDA.b $00
 |07D652| PHA
@@ -17911,6 +19252,8 @@ HandleNudgingInADoor:
 
 ;===================================================================================================
 
+; Code. STZ.b $59; REP #$20; JSR ResetTileDetect; LDA.b $22; CLC; ADC.w #$0002; AND.b $EC; LSR A; LSR A; LSR A; STA.b $02; LDA.b $22; CLC; ADC.w #$000D; AND.b $EC; LSR A; LSR A; LSR A; STA.b $04; LDA.b $20; CLC; ADC.w #$000A; AND.b $EC; STA.b $00; STA.b $74; LDA.b $20; CLC; ADC.w #$0015; AND.b $EC; STA.b $08; BRL TileDetect_FromMirrorBonk. This body has no RTS, RTL, or RTI. The last instruction is BRL TileDetect_FromMirrorBonk. The body window also contains pool TileDetect_SwordSwingDeepInDoor, which is named for a later label and is not this label's data.
+; The source line is |07A99E| JSR TileCheckForMirrorBonk.
 TileCheckForMirrorBonk:
 |07D6DD| STZ.b $59
 
@@ -17965,6 +19308,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Detect to right
+; Detect to left
+; The source line is |079CDB| JSR TileDetect_SwordSwingDeepInDoor.
 TileDetect_SwordSwingDeepInDoor:
 |07D727| STZ.b $59
 
@@ -18043,6 +19389,19 @@ TileDetect_SwordSwingDeepInDoor:
 ;===================================================================================================
 ; Resets a bunch of properties related to collision detection
 ;===================================================================================================
+; The source line is |07CDB6| JSR ResetTileDetect.
+; The source line is |07CE15| JSR ResetTileDetect.
+; The source line is |07CE70| JSR ResetTileDetect.
+; The source line is |07CEB4| JSR ResetTileDetect.
+; The source line is |07CEFF| JSR ResetTileDetect.
+; The source line is |07CF6B| JSR ResetTileDetect.
+; The source line is |07D064| JSR ResetTileDetect.
+; The source line is |07D370| JSR ResetTileDetect.
+; The source line is |07D4AE| JSR ResetTileDetect.
+; The source line is |07D59F| JSR ResetTileDetect.
+; The source line is |07D673| JSR ResetTileDetect.
+; The source line is |07D6E1| JSR ResetTileDetect.
+; The source line is |07D72B| JSR ResetTileDetect.
 ResetTileDetect:
 |07D781| STZ.b $0C
 |07D783| STZ.b $0E
@@ -18347,7 +19706,7 @@ pool ExecuteTileDetection_underworld
 endpool
 
 ;===================================================================================================
-; TODO
+; Dispatches underworld or overworld tile detection from INDOORS ($1B)
 ; Enters with:
 ;   $0A - bit to set
 ;
@@ -18358,6 +19717,32 @@ endpool
 ;   $0C - bit field
 ;   $0E - bit field
 ;===================================================================================================
+; The source line is |07CDF5| JSR ExecuteTileDetection.
+; The source line is |07CE01| JSR ExecuteTileDetection.
+; The source line is |07CE0D| JSR ExecuteTileDetection.
+; The source line is |07CE50| JSR ExecuteTileDetection.
+; The source line is |07CE5C| JSR ExecuteTileDetection.
+; The source line is |07CE68| JSR ExecuteTileDetection.
+; The source line is |07CEA0| JSR ExecuteTileDetection.
+; The source line is |07CEAC| JSR ExecuteTileDetection.
+; The source line is |07CEE1| JSR ExecuteTileDetection.
+; The source line is |07CEED| JSR ExecuteTileDetection.
+; The source line is |07CF39| JSR ExecuteTileDetection.
+; The source line is |07CF45| JSR ExecuteTileDetection.
+; The source line is |07CF55| JSR ExecuteTileDetection.
+; The source line is |07CF61| JSR ExecuteTileDetection.
+; The source line is |07CFA3| JSR ExecuteTileDetection.
+; The source line is |07CFAF| JSR ExecuteTileDetection.
+; The source line is |07D0D7| JSR ExecuteTileDetection.
+; The source line is |07D3AB| JSR ExecuteTileDetection.
+; The source line is |07D3BB| JSR ExecuteTileDetection.
+; The source line is |07D4E6| JSR ExecuteTileDetection.
+; The source line is |07D4F6| JSR ExecuteTileDetection.
+; The source line is |07D62A| JSR ExecuteTileDetection.
+; The source line is |07D63A| JSR ExecuteTileDetection.
+; The source line is |07D694| JSR ExecuteTileDetection.
+; The source line is |07D76B| JSR ExecuteTileDetection.
+; The source line is |07D77B| JSR ExecuteTileDetection.
 ExecuteTileDetection:
 |07D9C1| SEP #$30
 
@@ -18368,6 +19753,8 @@ ExecuteTileDetection:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $49; AND.w #$00FF; STA.b $49; LDA.b $00; AND.w #$FFF8; ASL A; ASL A; ASL A; STA.b $06; LDA.b $02; AND.w #$003F; CLC; ADC.b $06; LDX.b $EE; BEQ .upper_layer; CLC; ADC.w #$1000; .upper_layer; REP #$10; TAX; LDA.l $7F2000,X; PHA; LDA.w $037F; AND.w #$00FF; BEQ .not_oob; PLA; LDA.w #$0000; BRA .oob_mode; .not_oob; PLA; .oob_mode; AND.w #$00FF; STA.b $06; STA.w $0114; STX.b $BD; ASL A; TAX; JMP.w (.vectors,X). This body has no RTS, RTL, or RTI. The last instruction is JMP.w (.vectors,X), so this path continues past the body window. The body window also contains pool ExecuteTileDetection_overworld, which is named for a later label and is not this label's data. The body indexes .vectors, defined at bank_07.asm line 19194, before this label: bank_07.asm line 19195: dw TileBehavior_Nothing (0x00 UW); bank_07.asm line 19196: dw TileBehavior_StandardCollision (0x01 UW); bank_07.asm line 19197: dw TileBehavior_StandardCollision (0x02 UW); bank_07.asm line 19198: dw TileBehavior_StandardCollision (0x03 UW); bank_07.asm line 19199: dw TileBehavior_StandardCollision (0x04 UW); bank_07.asm line 19200: dw TileBehavior_Nothing (0x05 UW); bank_07.asm line 19201: dw TileBehavior_Nothing (0x06 UW); bank_07.asm line 19202: dw TileBehavior_Nothing (0x07 UW); bank_07.asm line 19203: dw TileBehavior_DeepWater (0x08 UW); bank_07.asm line 19204: dw TileBehavior_ShallowWater (0x09 UW); bank_07.asm line 19205: dw TileBehavior_ShortWaterLadder (0x0A UW); bank_07.asm line 19206: dw TileBehavior_StandardCollision (0x0B UW); bank_07.asm line 19207: dw TileBehavior_OverlayMask_0C (0x0C UW); bank_07.asm line 19208: dw TileBehavior_SpikeFloor (0x0D UW); bank_07.asm line 19209: dw TileBehavior_GanonIce (0x0E UW); bank_07.asm line 19210: dw TileBehavior_PalaceIce (0x0F UW); bank_07.asm line 19211: dw TileBehavior_Slope (0x10 UW); bank_07.asm line 19212: dw TileBehavior_Slope (0x11 UW); bank_07.asm line 19213: dw TileBehavior_Slope (0x12 UW); bank_07.asm line 19214: dw TileBehavior_Slope (0x13 UW); bank_07.asm line 19215: dw TileBehavior_Nothing (0x14 UW); bank_07.asm line 19216: dw TileBehavior_Nothing (0x15 UW); bank_07.asm line 19217: dw TileBehavior_Nothing (0x16 UW); bank_07.asm line 19218: dw TileBehavior_Nothing (0x17 UW); bank_07.asm line 19219: dw TileBehavior_SlopeOuter (0x18 UW); bank_07.asm line 19220: dw TileBehavior_SlopeOuter (0x19 UW); bank_07.asm line 19221: dw TileBehavior_SlopeOuter (0x1A UW); bank_07.asm line 19222: dw TileBehavior_SlopeOuter (0x1B UW); bank_07.asm line 19223: dw TileBehavior_OverlayMask_1C (0x1C UW); bank_07.asm line 19224: dw TileBehavior_NorthSingleLayerStairs (0x1D UW); bank_07.asm line 19225: dw TileBehavior_NorthSwapLayerStairs (0x1E UW); bank_07.asm line 19226: dw TileBehavior_NorthSwapLayerStairs (0x1F UW); bank_07.asm line 19227: dw TileBehavior_Pit (0x20 UW); bank_07.asm line 19228: dw TileBehavior_Nothing (0x21 UW); bank_07.asm line 19229: dw TileBehavior_ManualStairs (0x22 UW); bank_07.asm line 19230: dw TileBehavior_Nothing (0x23 UW); bank_07.asm line 19231: dw TileBehavior_Nothing (0x24 UW); bank_07.asm line 19232: dw TileBehavior_Nothing (0x25 UW); bank_07.asm line 19233: dw TileBehavior_StandardCollision (0x26 UW); bank_07.asm line 19234: dw TileBehavior_Hookshottables (0x27 UW); bank_07.asm line 19235: dw TileBehavior_Ledge_North (0x28 UW); bank_07.asm line 19236: dw TileBehavior_Ledge_South (0x29 UW); bank_07.asm line 19237: dw TileBehavior_Ledge_EastWest (0x2A UW); bank_07.asm line 19238: dw TileBehavior_Ledge_EastWest (0x2B UW); bank_07.asm line 19239: dw TileBehavior_Ledge_NorthDiagonal (0x2C UW); bank_07.asm line 19240: dw TileBehavior_Ledge_SouthDiagonal (0x2D UW); bank_07.asm line 19241: dw TileBehavior_Ledge_NorthDiagonal (0x2E UW); bank_07.asm line 19242: dw TileBehavior_Ledge_SouthDiagonal (0x2F UW); bank_07.asm line 19243: dw TileBehavior_ManualStairs (0x30 UW); bank_07.asm line 19244: dw TileBehavior_ManualStairs (0x31 UW); bank_07.asm line 19245: dw TileBehavior_ManualStairs (0x32 UW); bank_07.asm line 19246: dw TileBehavior_ManualStairs (0x33 UW); bank_07.asm line 19247: dw TileBehavior_ManualStairs (0x34 UW); bank_07.asm line 19248: dw TileBehavior_ManualStairs (0x35 UW); bank_07.asm line 19249: dw TileBehavior_ManualStairs (0x36 UW); bank_07.asm line 19250: dw TileBehavior_ManualStairs (0x37 UW); bank_07.asm line 19251: dw TileBehavior_Nothing (0x38 UW); bank_07.asm line 19252: dw TileBehavior_Nothing (0x39 UW); bank_07.asm line 19253: dw TileBehavior_Nothing (0x3A UW); bank_07.asm line 19254: dw TileBehavior_Nothing (0x3B UW); bank_07.asm line 19255: dw TileBehavior_Nothing (0x3C UW); bank_07.asm line 19256: dw TileBehavior_SouthSingleLayerStairs (0x3D UW); bank_07.asm line 19257: dw TileBehavior_SouthSwapLayerStairs (0x3E UW); bank_07.asm line 19258: dw TileBehavior_SouthSwapLayerStairs (0x3F UW); bank_07.asm line 19259: dw TileBehavior_ThickGrass (0x40 UW); bank_07.asm line 19260: dw TileBehavior_Nothing (0x41 UW); bank_07.asm line 19261: dw TileBehavior_Nothing (0x42 UW); bank_07.asm line 19262: dw TileBehavior_StandardCollision (0x43 UW); bank_07.asm line 19263: dw TileBehavior_Spike (0x44 UW); bank_07.asm line 19264: dw TileBehavior_Nothing (0x45 UW); bank_07.asm line 19265: dw TileBehavior_HylianPlaque (0x46 UW); bank_07.asm line 19266: dw TileBehavior_Nothing (0x47 UW); bank_07.asm line 19267: dw TileBehavior_DiggableGround (0x48 UW); bank_07.asm line 19268: dw TileBehavior_Nothing (0x49 UW); bank_07.asm line 19269: dw TileBehavior_DiggableGround (0x4A UW); bank_07.asm line 19270: dw TileBehavior_Warp (0x4B UW); bank_07.asm line 19271: dw TileBehavior_Nothing (0x4C UW); bank_07.asm line 19272: dw TileBehavior_Nothing (0x4D UW); bank_07.asm line 19273: dw TileBehavior_Nothing (0x4E UW); bank_07.asm line 19274: dw TileBehavior_Nothing (0x4F UW); bank_07.asm line 19275: dw TileBehavior_Liftable (0x50 UW); bank_07.asm line 19276: dw TileBehavior_Liftable (0x51 UW); bank_07.asm line 19277: dw TileBehavior_Liftable (0x52 UW); bank_07.asm line 19278: dw TileBehavior_Liftable (0x53 UW); bank_07.asm line 19279: dw TileBehavior_Liftable (0x54 UW); bank_07.asm line 19280: dw TileBehavior_Liftable (0x55 UW); bank_07.asm line 19281: dw TileBehavior_Liftable (0x56 UW); bank_07.asm line 19282: dw TileBehavior_BonkRocks (0x57 UW); bank_07.asm line 19283: dw TileBehavior_Chest (0x58 UW); bank_07.asm line 19284: dw TileBehavior_Chest (0x59 UW); bank_07.asm line 19285: dw TileBehavior_Chest (0x5A UW); bank_07.asm line 19286: dw TileBehavior_Chest (0x5B UW); bank_07.asm line 19287: dw TileBehavior_Chest (0x5C UW); bank_07.asm line 19288: dw TileBehavior_Chest (0x5D UW); bank_07.asm line 19289: dw TileBehavior_Nothing (0x5E UW); bank_07.asm line 19290: dw TileBehavior_Nothing (0x5F UW); bank_07.asm line 19291: dw TileBehavior_RupeeTile (0x60 UW); bank_07.asm line 19292: dw TileBehavior_Nothing (0x61 UW); bank_07.asm line 19293: dw TileBehavior_Nothing (0x62 UW); bank_07.asm line 19294: dw TileBehavior_MinigameChest (0x63 UW); bank_07.asm line 19295: dw TileBehavior_Nothing (0x64 UW); bank_07.asm line 19296: dw TileBehavior_Nothing (0x65 UW); bank_07.asm line 19297: dw TileBehavior_Nothing (0x66 UW); bank_07.asm line 19298: dw TileBehavior_CrystalPeg_Up (0x67 UW); bank_07.asm line 19299: dw TileBehavior_Conveyor_Upwards (0x68 UW); bank_07.asm line 19300: dw TileBehavior_Conveyor_Downwards (0x69 UW); bank_07.asm line 19301: dw TileBehavior_Conveyor_Leftwards (0x6A UW); bank_07.asm line 19302: dw TileBehavior_Conveyor_Rightwards (0x6B UW); bank_07.asm line 19303: dw TileBehavior_StandardCollision (0x6C UW); bank_07.asm line 19304: dw TileBehavior_StandardCollision (0x6D UW); bank_07.asm line 19305: dw TileBehavior_StandardCollision (0x6E UW); bank_07.asm line 19306: dw TileBehavior_StandardCollision (0x6F UW); bank_07.asm line 19307: dw TileBehavior_ManipulablyReplaced (0x70 UW); bank_07.asm line 19308: dw TileBehavior_ManipulablyReplaced (0x71 UW); bank_07.asm line 19309: dw TileBehavior_ManipulablyReplaced (0x72 UW); bank_07.asm line 19310: dw TileBehavior_ManipulablyReplaced (0x73 UW); bank_07.asm line 19311: dw TileBehavior_ManipulablyReplaced (0x74 UW); bank_07.asm line 19312: dw TileBehavior_ManipulablyReplaced (0x75 UW); bank_07.asm line 19313: dw TileBehavior_ManipulablyReplaced (0x76 UW); bank_07.asm line 19314: dw TileBehavior_ManipulablyReplaced (0x77 UW); bank_07.asm line 19315: dw TileBehavior_ManipulablyReplaced (0x78 UW); bank_07.asm line 19316: dw TileBehavior_ManipulablyReplaced (0x79 UW); bank_07.asm line 19317: dw TileBehavior_ManipulablyReplaced (0x7A UW); bank_07.asm line 19318: dw TileBehavior_ManipulablyReplaced (0x7B UW); bank_07.asm line 19319: dw TileBehavior_ManipulablyReplaced (0x7C UW); bank_07.asm line 19320: dw TileBehavior_ManipulablyReplaced (0x7D UW); bank_07.asm line 19321: dw TileBehavior_ManipulablyReplaced (0x7E UW); bank_07.asm line 19322: dw TileBehavior_ManipulablyReplaced (0x7F UW); bank_07.asm line 19323: dw TileBehavior_Door (0x80 UW); bank_07.asm line 19324: dw TileBehavior_Door (0x81 UW); bank_07.asm line 19325: dw TileBehavior_ShutterDoor (0x82 UW); bank_07.asm line 19326: dw TileBehavior_ShutterDoor (0x83 UW); bank_07.asm line 19327: dw TileBehavior_Door (0x84 UW); bank_07.asm line 19328: dw TileBehavior_Door (0x85 UW); bank_07.asm line 19329: dw TileBehavior_Door (0x86 UW); bank_07.asm line 19330: dw TileBehavior_Door (0x87 UW); bank_07.asm line 19331: dw TileBehavior_Door (0x88 UW); bank_07.asm line 19332: dw TileBehavior_Door (0x89 UW); bank_07.asm line 19333: dw TileBehavior_Door (0x8A UW); bank_07.asm line 19334: dw TileBehavior_Door (0x8B UW); bank_07.asm line 19335: dw TileBehavior_Door (0x8C UW); bank_07.asm line 19336: dw TileBehavior_Door (0x8D UW); bank_07.asm line 19337: dw TileBehavior_Entrance (0x8E UW); bank_07.asm line 19338: dw TileBehavior_Entrance (0x8F UW); bank_07.asm line 19339: dw TileBehavior_LayerToggleShutterDoor (0x90 UW); bank_07.asm line 19340: dw TileBehavior_LayerToggleShutterDoor (0x91 UW); bank_07.asm line 19341: dw TileBehavior_LayerToggleShutterDoor (0x92 UW); bank_07.asm line 19342: dw TileBehavior_LayerToggleShutterDoor (0x93 UW); bank_07.asm line 19343: dw TileBehavior_LayerToggleShutterDoor (0x94 UW); bank_07.asm line 19344: dw TileBehavior_LayerToggleShutterDoor (0x95 UW); bank_07.asm line 19345: dw TileBehavior_LayerToggleShutterDoor (0x96 UW); bank_07.asm line 19346: dw TileBehavior_LayerToggleShutterDoor (0x97 UW); bank_07.asm line 19347: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x98 UW); bank_07.asm line 19348: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x99 UW); bank_07.asm line 19349: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9A UW); bank_07.asm line 19350: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9B UW); bank_07.asm line 19351: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9C UW); bank_07.asm line 19352: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9D UW); bank_07.asm line 19353: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9E UW); bank_07.asm line 19354: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9F UW); bank_07.asm line 19355: dw TileBehavior_DungeonToggleManualDoor (0xA0 UW); bank_07.asm line 19356: dw TileBehavior_DungeonToggleManualDoor (0xA1 UW); bank_07.asm line 19357: dw TileBehavior_DungeonToggleShutterDoor (0xA2 UW); bank_07.asm line 19358: dw TileBehavior_DungeonToggleShutterDoor (0xA3 UW); bank_07.asm line 19359: dw TileBehavior_DungeonToggleManualDoor (0xA4 UW); bank_07.asm line 19360: dw TileBehavior_DungeonToggleManualDoor (0xA5 UW); bank_07.asm line 19361: dw TileBehavior_Nothing (0xA6 UW); bank_07.asm line 19362: dw TileBehavior_Nothing (0xA7 UW); bank_07.asm line 19363: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xA8 UW); bank_07.asm line 19364: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xA9 UW); bank_07.asm line 19365: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAA UW); bank_07.asm line 19366: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAB UW); bank_07.asm line 19367: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAC UW); bank_07.asm line 19368: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAD UW); bank_07.asm line 19369: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAE UW); bank_07.asm line 19370: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAF UW); bank_07.asm line 19371: dw TileBehavior_Pit (0xB0 UW); bank_07.asm line 19372: dw TileBehavior_Pit (0xB1 UW); bank_07.asm line 19373: dw TileBehavior_Pit (0xB2 UW); bank_07.asm line 19374: dw TileBehavior_Pit (0xB3 UW); bank_07.asm line 19375: dw TileBehavior_Pit (0xB4 UW); bank_07.asm line 19376: dw TileBehavior_Pit (0xB5 UW); bank_07.asm line 19377: dw TileBehavior_Pit (0xB6 UW); bank_07.asm line 19378: dw TileBehavior_Pit (0xB7 UW); bank_07.asm line 19379: dw TileBehavior_Pit (0xB8 UW); bank_07.asm line 19380: dw TileBehavior_Pit (0xB9 UW); bank_07.asm line 19381: dw TileBehavior_Pit (0xBA UW); bank_07.asm line 19382: dw TileBehavior_Pit (0xBB UW); bank_07.asm line 19383: dw TileBehavior_Pit (0xBC UW); bank_07.asm line 19384: dw TileBehavior_Pit (0xBD UW); bank_07.asm line 19385: dw TileBehavior_Nothing (0xBE UW); bank_07.asm line 19386: dw TileBehavior_Nothing (0xBF UW); bank_07.asm line 19387: dw TileBehavior_LightableTorch (0xC0 UW); bank_07.asm line 19388: dw TileBehavior_LightableTorch (0xC1 UW); bank_07.asm line 19389: dw TileBehavior_LightableTorch (0xC2 UW); bank_07.asm line 19390: dw TileBehavior_LightableTorch (0xC3 UW); bank_07.asm line 19391: dw TileBehavior_LightableTorch (0xC4 UW); bank_07.asm line 19392: dw TileBehavior_LightableTorch (0xC5 UW); bank_07.asm line 19393: dw TileBehavior_LightableTorch (0xC6 UW); bank_07.asm line 19394: dw TileBehavior_LightableTorch (0xC7 UW); bank_07.asm line 19395: dw TileBehavior_LightableTorch (0xC8 UW); bank_07.asm line 19396: dw TileBehavior_LightableTorch (0xC9 UW); bank_07.asm line 19397: dw TileBehavior_LightableTorch (0xCA UW); bank_07.asm line 19398: dw TileBehavior_LightableTorch (0xCB UW); bank_07.asm line 19399: dw TileBehavior_LightableTorch (0xCC UW); bank_07.asm line 19400: dw TileBehavior_LightableTorch (0xCD UW); bank_07.asm line 19401: dw TileBehavior_LightableTorch (0xCE UW); bank_07.asm line 19402: dw TileBehavior_LightableTorch (0xCF UW); bank_07.asm line 19403: dw TileBehavior_Nothing (0xD0 UW); bank_07.asm line 19404: dw TileBehavior_Nothing (0xD1 UW); bank_07.asm line 19405: dw TileBehavior_Nothing (0xD2 UW); bank_07.asm line 19406: dw TileBehavior_Nothing (0xD3 UW); bank_07.asm line 19407: dw TileBehavior_Nothing (0xD4 UW); bank_07.asm line 19408: dw TileBehavior_Nothing (0xD5 UW); bank_07.asm line 19409: dw TileBehavior_Nothing (0xD6 UW); bank_07.asm line 19410: dw TileBehavior_Nothing (0xD7 UW); bank_07.asm line 19411: dw TileBehavior_Nothing (0xD8 UW); bank_07.asm line 19412: dw TileBehavior_Nothing (0xD9 UW); bank_07.asm line 19413: dw TileBehavior_Nothing (0xDA UW); bank_07.asm line 19414: dw TileBehavior_Nothing (0xDB UW); bank_07.asm line 19415: dw TileBehavior_Nothing (0xDC UW); bank_07.asm line 19416: dw TileBehavior_Nothing (0xDD UW); bank_07.asm line 19417: dw TileBehavior_Nothing (0xDE UW); bank_07.asm line 19418: dw TileBehavior_Nothing (0xDF UW); bank_07.asm line 19419: dw TileBehavior_Nothing (0xE0 UW); bank_07.asm line 19420: dw TileBehavior_Nothing (0xE1 UW); bank_07.asm line 19421: dw TileBehavior_Nothing (0xE2 UW); bank_07.asm line 19422: dw TileBehavior_Nothing (0xE3 UW); bank_07.asm line 19423: dw TileBehavior_Nothing (0xE4 UW); bank_07.asm line 19424: dw TileBehavior_Nothing (0xE5 UW); bank_07.asm line 19425: dw TileBehavior_Nothing (0xE6 UW); bank_07.asm line 19426: dw TileBehavior_Nothing (0xE7 UW); bank_07.asm line 19427: dw TileBehavior_Nothing (0xE8 UW); bank_07.asm line 19428: dw TileBehavior_Nothing (0xE9 UW); bank_07.asm line 19429: dw TileBehavior_Nothing (0xEA UW); bank_07.asm line 19430: dw TileBehavior_Nothing (0xEB UW); bank_07.asm line 19431: dw TileBehavior_Nothing (0xEC UW); bank_07.asm line 19432: dw TileBehavior_Nothing (0xED UW); bank_07.asm line 19433: dw TileBehavior_Nothing (0xEE UW); bank_07.asm line 19434: dw TileBehavior_Nothing (0xEF UW); bank_07.asm line 19435: dw TileBehavior_FlaggableDoor (0xF0 UW); bank_07.asm line 19436: dw TileBehavior_FlaggableDoor (0xF1 UW); bank_07.asm line 19437: dw TileBehavior_FlaggableDoor (0xF2 UW); bank_07.asm line 19438: dw TileBehavior_FlaggableDoor (0xF3 UW); bank_07.asm line 19439: dw TileBehavior_FlaggableDoor (0xF4 UW); bank_07.asm line 19440: dw TileBehavior_FlaggableDoor (0xF5 UW); bank_07.asm line 19441: dw TileBehavior_FlaggableDoor (0xF6 UW); bank_07.asm line 19442: dw TileBehavior_FlaggableDoor (0xF7 UW); bank_07.asm line 19443: dw TileBehavior_FlaggableDoor (0xF8 UW); bank_07.asm line 19444: dw TileBehavior_FlaggableDoor (0xF9 UW); bank_07.asm line 19445: dw TileBehavior_FlaggableDoor (0xFA UW); bank_07.asm line 19446: dw TileBehavior_FlaggableDoor (0xFB UW); bank_07.asm line 19447: dw TileBehavior_FlaggableDoor (0xFC UW); bank_07.asm line 19448: dw TileBehavior_FlaggableDoor (0xFD UW); bank_07.asm line 19449: dw TileBehavior_FlaggableDoor (0xFE UW); bank_07.asm line 19450: dw TileBehavior_FlaggableDoor (0xFF UW).
+; The source line is |07D9C5| BNE ExecuteTileDetection_underworld.
 ExecuteTileDetection_underworld:
 |07D9CA| REP #$20
 
@@ -18693,6 +20080,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. JSL GetOverworldTileType; .from_item; REP #$30; PHA; LDA.w $037F; AND.w #$00FF; BEQ .not_oob; PLA; LDA.w #$0000; BRA .oob_mode; .not_oob; PLA; .oob_mode; AND.w #$00FF; STA.b $06; ASL A; TAX; JMP.w (.vectors,X). This body has no RTS, RTL, or RTI. The last instruction is JMP.w (.vectors,X), so this path continues past the body window. The body indexes .vectors, defined at bank_07.asm line 19566, before this label: bank_07.asm line 19567: dw TileBehavior_NothingOW (0x00 OW); bank_07.asm line 19568: dw TileBehavior_StandardCollision (0x01 OW); bank_07.asm line 19569: dw TileBehavior_StandardCollision (0x02 OW); bank_07.asm line 19570: dw TileBehavior_StandardCollision (0x03 OW); bank_07.asm line 19571: dw TileBehavior_ThickGrass (0x04 OW); bank_07.asm line 19572: dw TileBehavior_NothingOW (0x05 OW); bank_07.asm line 19573: dw TileBehavior_NothingOW (0x06 OW); bank_07.asm line 19574: dw TileBehavior_NothingOW (0x07 OW); bank_07.asm line 19575: dw TileBehavior_DeepWater (0x08 OW); bank_07.asm line 19576: dw TileBehavior_ShallowWater (0x09 OW); bank_07.asm line 19577: dw TileBehavior_ShortWaterLadder (0x0A OW); bank_07.asm line 19578: dw TileBehavior_UnusedDeepWater (0x0B OW); bank_07.asm line 19579: dw TileBehavior_OverlayMask_0C (0x0C OW); bank_07.asm line 19580: dw TileBehavior_SpikeFloor (0x0D OW); bank_07.asm line 19581: dw TileBehavior_GanonIce (0x0E OW); bank_07.asm line 19582: dw TileBehavior_PalaceIce (0x0F OW); bank_07.asm line 19583: dw TileBehavior_Slope (0x10 OW); bank_07.asm line 19584: dw TileBehavior_Slope (0x11 OW); bank_07.asm line 19585: dw TileBehavior_Slope (0x12 OW); bank_07.asm line 19586: dw TileBehavior_Slope (0x13 OW); bank_07.asm line 19587: dw TileBehavior_NothingOW (0x14 OW); bank_07.asm line 19588: dw TileBehavior_NothingOW (0x15 OW); bank_07.asm line 19589: dw TileBehavior_NothingOW (0x16 OW); bank_07.asm line 19590: dw TileBehavior_NothingOW (0x17 OW); bank_07.asm line 19591: dw TileBehavior_SlopeOuter (0x18 OW); bank_07.asm line 19592: dw TileBehavior_SlopeOuter (0x19 OW); bank_07.asm line 19593: dw TileBehavior_SlopeOuter (0x1A OW); bank_07.asm line 19594: dw TileBehavior_SlopeOuter (0x1B OW); bank_07.asm line 19595: dw TileBehavior_OverlayMask_1C (0x1C OW); bank_07.asm line 19596: dw TileBehavior_NorthSingleLayerStairs (0x1D OW); bank_07.asm line 19597: dw TileBehavior_NorthSwapLayerStairs (0x1E OW); bank_07.asm line 19598: dw TileBehavior_NorthSwapLayerStairs (0x1F OW); bank_07.asm line 19599: dw TileBehavior_Pit (0x20 OW); bank_07.asm line 19600: dw TileBehavior_NothingOW (0x21 OW); bank_07.asm line 19601: dw TileBehavior_ManualStairs (0x22 OW); bank_07.asm line 19602: dw TileBehavior_NothingOW (0x23 OW); bank_07.asm line 19603: dw TileBehavior_NothingOW (0x24 OW); bank_07.asm line 19604: dw TileBehavior_NothingOW (0x25 OW); bank_07.asm line 19605: dw TileBehavior_StandardCollision (0x26 OW); bank_07.asm line 19606: dw TileBehavior_Hookshottables (0x27 OW); bank_07.asm line 19607: dw TileBehavior_Ledge_North (0x28 OW); bank_07.asm line 19608: dw TileBehavior_Ledge_South (0x29 OW); bank_07.asm line 19609: dw TileBehavior_Ledge_EastWest (0x2A OW); bank_07.asm line 19610: dw TileBehavior_Ledge_EastWest (0x2B OW); bank_07.asm line 19611: dw TileBehavior_Ledge_NorthDiagonal (0x2C OW); bank_07.asm line 19612: dw TileBehavior_Ledge_SouthDiagonal (0x2D OW); bank_07.asm line 19613: dw TileBehavior_Ledge_NorthDiagonal (0x2E OW); bank_07.asm line 19614: dw TileBehavior_Ledge_SouthDiagonal (0x2F OW); bank_07.asm line 19615: dw TileBehavior_ManualStairs (0x30 OW); bank_07.asm line 19616: dw TileBehavior_ManualStairs (0x31 OW); bank_07.asm line 19617: dw TileBehavior_ManualStairs (0x32 OW); bank_07.asm line 19618: dw TileBehavior_ManualStairs (0x33 OW); bank_07.asm line 19619: dw TileBehavior_ManualStairs (0x34 OW); bank_07.asm line 19620: dw TileBehavior_ManualStairs (0x35 OW); bank_07.asm line 19621: dw TileBehavior_ManualStairs (0x36 OW); bank_07.asm line 19622: dw TileBehavior_ManualStairs (0x37 OW); bank_07.asm line 19623: dw TileBehavior_NothingOW (0x38 OW); bank_07.asm line 19624: dw TileBehavior_NothingOW (0x39 OW); bank_07.asm line 19625: dw TileBehavior_NothingOW (0x3A OW); bank_07.asm line 19626: dw TileBehavior_NothingOW (0x3B OW); bank_07.asm line 19627: dw TileBehavior_NothingOW (0x3C OW); bank_07.asm line 19628: dw TileBehavior_SouthSingleLayerStairs (0x3D OW); bank_07.asm line 19629: dw TileBehavior_SouthSwapLayerStairs (0x3E OW); bank_07.asm line 19630: dw TileBehavior_SouthSwapLayerStairs (0x3F OW); bank_07.asm line 19631: dw TileBehavior_ThickGrass (0x40 OW); bank_07.asm line 19632: dw TileBehavior_NothingOW (0x41 OW); bank_07.asm line 19633: dw TileBehavior_GraveStone (0x42 OW); bank_07.asm line 19634: dw TileBehavior_StandardCollision (0x43 OW); bank_07.asm line 19635: dw TileBehavior_Spike (0x44 OW); bank_07.asm line 19636: dw TileBehavior_NothingOW (0x45 OW); bank_07.asm line 19637: dw TileBehavior_HylianPlaque (0x46 OW); bank_07.asm line 19638: dw TileBehavior_NothingOW (0x47 OW); bank_07.asm line 19639: dw TileBehavior_DiggableGround (0x48 OW); bank_07.asm line 19640: dw TileBehavior_NothingOW (0x49 OW); bank_07.asm line 19641: dw TileBehavior_DiggableGround (0x4A OW); bank_07.asm line 19642: dw TileBehavior_Warp (0x4B OW); bank_07.asm line 19643: dw TileBehavior_UnusedCornerType (0x4C OW); bank_07.asm line 19644: dw TileBehavior_UnusedCornerType (0x4D OW); bank_07.asm line 19645: dw TileBehavior_EasternRuinsCorner (0x4E OW); bank_07.asm line 19646: dw TileBehavior_EasternRuinsCorner (0x4F OW); bank_07.asm line 19647: dw TileBehavior_Liftable (0x50 OW); bank_07.asm line 19648: dw TileBehavior_Liftable (0x51 OW); bank_07.asm line 19649: dw TileBehavior_Liftable (0x52 OW); bank_07.asm line 19650: dw TileBehavior_Liftable (0x53 OW); bank_07.asm line 19651: dw TileBehavior_Liftable (0x54 OW); bank_07.asm line 19652: dw TileBehavior_Liftable (0x55 OW); bank_07.asm line 19653: dw TileBehavior_Liftable (0x56 OW); bank_07.asm line 19654: dw TileBehavior_BonkRocks (0x57 OW); bank_07.asm line 19655: dw TileBehavior_Chest (0x58 OW); bank_07.asm line 19656: dw TileBehavior_Chest (0x59 OW); bank_07.asm line 19657: dw TileBehavior_Chest (0x5A OW); bank_07.asm line 19658: dw TileBehavior_Chest (0x5B OW); bank_07.asm line 19659: dw TileBehavior_Chest (0x5C OW); bank_07.asm line 19660: dw TileBehavior_Chest (0x5D OW); bank_07.asm line 19661: dw TileBehavior_NothingOW (0x5E OW); bank_07.asm line 19662: dw TileBehavior_NothingOW (0x5F OW); bank_07.asm line 19663: dw TileBehavior_NothingOW (0x60 OW); bank_07.asm line 19664: dw TileBehavior_NothingOW (0x61 OW); bank_07.asm line 19665: dw TileBehavior_NothingOW (0x62 OW); bank_07.asm line 19666: dw TileBehavior_MinigameChest (0x63 OW); bank_07.asm line 19667: dw TileBehavior_NothingOW (0x64 OW); bank_07.asm line 19668: dw TileBehavior_NothingOW (0x65 OW); bank_07.asm line 19669: dw TileBehavior_NothingOW (0x66 OW); bank_07.asm line 19670: dw TileBehavior_CrystalPeg_Up (0x67 OW); bank_07.asm line 19671: dw TileBehavior_Conveyor_Upwards (0x68 OW); bank_07.asm line 19672: dw TileBehavior_Conveyor_Downwards (0x69 OW); bank_07.asm line 19673: dw TileBehavior_Conveyor_Leftwards (0x6A OW); bank_07.asm line 19674: dw TileBehavior_Conveyor_Rightwards (0x6B OW); bank_07.asm line 19675: dw TileBehavior_NothingOW (0x6C OW); bank_07.asm line 19676: dw TileBehavior_NothingOW (0x6D OW); bank_07.asm line 19677: dw TileBehavior_NothingOW (0x6E OW); bank_07.asm line 19678: dw TileBehavior_NothingOW (0x6F OW); bank_07.asm line 19679: dw TileBehavior_ManipulablyReplaced (0x70 OW); bank_07.asm line 19680: dw TileBehavior_ManipulablyReplaced (0x71 OW); bank_07.asm line 19681: dw TileBehavior_ManipulablyReplaced (0x72 OW); bank_07.asm line 19682: dw TileBehavior_ManipulablyReplaced (0x73 OW); bank_07.asm line 19683: dw TileBehavior_ManipulablyReplaced (0x74 OW); bank_07.asm line 19684: dw TileBehavior_ManipulablyReplaced (0x75 OW); bank_07.asm line 19685: dw TileBehavior_ManipulablyReplaced (0x76 OW); bank_07.asm line 19686: dw TileBehavior_ManipulablyReplaced (0x77 OW); bank_07.asm line 19687: dw TileBehavior_ManipulablyReplaced (0x78 OW); bank_07.asm line 19688: dw TileBehavior_ManipulablyReplaced (0x79 OW); bank_07.asm line 19689: dw TileBehavior_ManipulablyReplaced (0x7A OW); bank_07.asm line 19690: dw TileBehavior_ManipulablyReplaced (0x7B OW); bank_07.asm line 19691: dw TileBehavior_ManipulablyReplaced (0x7C OW); bank_07.asm line 19692: dw TileBehavior_ManipulablyReplaced (0x7D OW); bank_07.asm line 19693: dw TileBehavior_ManipulablyReplaced (0x7E OW); bank_07.asm line 19694: dw TileBehavior_ManipulablyReplaced (0x7F OW); bank_07.asm line 19695: dw TileBehavior_Door (0x80 OW); bank_07.asm line 19696: dw TileBehavior_Door (0x81 OW); bank_07.asm line 19697: dw TileBehavior_ShutterDoor (0x82 OW); bank_07.asm line 19698: dw TileBehavior_ShutterDoor (0x83 OW); bank_07.asm line 19699: dw TileBehavior_Door (0x84 OW); bank_07.asm line 19700: dw TileBehavior_Door (0x85 OW); bank_07.asm line 19701: dw TileBehavior_Door (0x86 OW); bank_07.asm line 19702: dw TileBehavior_Door (0x87 OW); bank_07.asm line 19703: dw TileBehavior_Door (0x88 OW); bank_07.asm line 19704: dw TileBehavior_Door (0x89 OW); bank_07.asm line 19705: dw TileBehavior_Door (0x8A OW); bank_07.asm line 19706: dw TileBehavior_Door (0x8B OW); bank_07.asm line 19707: dw TileBehavior_Door (0x8C OW); bank_07.asm line 19708: dw TileBehavior_Door (0x8D OW); bank_07.asm line 19709: dw TileBehavior_Entrance (0x8E OW); bank_07.asm line 19710: dw TileBehavior_Entrance (0x8F OW); bank_07.asm line 19711: dw TileBehavior_LayerToggleShutterDoor (0x90 OW); bank_07.asm line 19712: dw TileBehavior_LayerToggleShutterDoor (0x91 OW); bank_07.asm line 19713: dw TileBehavior_LayerToggleShutterDoor (0x92 OW); bank_07.asm line 19714: dw TileBehavior_LayerToggleShutterDoor (0x93 OW); bank_07.asm line 19715: dw TileBehavior_LayerToggleShutterDoor (0x94 OW); bank_07.asm line 19716: dw TileBehavior_LayerToggleShutterDoor (0x95 OW); bank_07.asm line 19717: dw TileBehavior_LayerToggleShutterDoor (0x96 OW); bank_07.asm line 19718: dw TileBehavior_LayerToggleShutterDoor (0x97 OW); bank_07.asm line 19719: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x98 OW); bank_07.asm line 19720: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x99 OW); bank_07.asm line 19721: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9A OW); bank_07.asm line 19722: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9B OW); bank_07.asm line 19723: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9C OW); bank_07.asm line 19724: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9D OW); bank_07.asm line 19725: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9E OW); bank_07.asm line 19726: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0x9F OW); bank_07.asm line 19727: dw TileBehavior_DungeonToggleManualDoor (0xA0 OW); bank_07.asm line 19728: dw TileBehavior_DungeonToggleManualDoor (0xA1 OW); bank_07.asm line 19729: dw TileBehavior_DungeonToggleShutterDoor (0xA2 OW); bank_07.asm line 19730: dw TileBehavior_DungeonToggleShutterDoor (0xA3 OW); bank_07.asm line 19731: dw TileBehavior_DungeonToggleManualDoor (0xA4 OW); bank_07.asm line 19732: dw TileBehavior_DungeonToggleManualDoor (0xA5 OW); bank_07.asm line 19733: dw TileBehavior_NothingOW (0xA6 OW); bank_07.asm line 19734: dw TileBehavior_NothingOW (0xA7 OW); bank_07.asm line 19735: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xA8 OW); bank_07.asm line 19736: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xA9 OW); bank_07.asm line 19737: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAA OW); bank_07.asm line 19738: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAB OW); bank_07.asm line 19739: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAC OW); bank_07.asm line 19740: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAD OW); bank_07.asm line 19741: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAE OW); bank_07.asm line 19742: dw TileBehavior_LayerAndDungeonToggleShutterDoor (0xAF OW); bank_07.asm line 19743: dw TileBehavior_Pit (0xB0 OW); bank_07.asm line 19744: dw TileBehavior_Pit (0xB1 OW); bank_07.asm line 19745: dw TileBehavior_Pit (0xB2 OW); bank_07.asm line 19746: dw TileBehavior_Pit (0xB3 OW); bank_07.asm line 19747: dw TileBehavior_Pit (0xB4 OW); bank_07.asm line 19748: dw TileBehavior_Pit (0xB5 OW); bank_07.asm line 19749: dw TileBehavior_Pit (0xB6 OW); bank_07.asm line 19750: dw TileBehavior_Pit (0xB7 OW); bank_07.asm line 19751: dw TileBehavior_Pit (0xB8 OW); bank_07.asm line 19752: dw TileBehavior_Pit (0xB9 OW); bank_07.asm line 19753: dw TileBehavior_Pit (0xBA OW); bank_07.asm line 19754: dw TileBehavior_Pit (0xBB OW); bank_07.asm line 19755: dw TileBehavior_Pit (0xBC OW); bank_07.asm line 19756: dw TileBehavior_Pit (0xBD OW); bank_07.asm line 19757: dw TileBehavior_NothingOW (0xBE OW); bank_07.asm line 19758: dw TileBehavior_NothingOW (0xBF OW); bank_07.asm line 19759: dw TileBehavior_LightableTorch (0xC0 OW); bank_07.asm line 19760: dw TileBehavior_LightableTorch (0xC1 OW); bank_07.asm line 19761: dw TileBehavior_LightableTorch (0xC2 OW); bank_07.asm line 19762: dw TileBehavior_LightableTorch (0xC3 OW); bank_07.asm line 19763: dw TileBehavior_LightableTorch (0xC4 OW); bank_07.asm line 19764: dw TileBehavior_LightableTorch (0xC5 OW); bank_07.asm line 19765: dw TileBehavior_LightableTorch (0xC6 OW); bank_07.asm line 19766: dw TileBehavior_LightableTorch (0xC7 OW); bank_07.asm line 19767: dw TileBehavior_LightableTorch (0xC8 OW); bank_07.asm line 19768: dw TileBehavior_LightableTorch (0xC9 OW); bank_07.asm line 19769: dw TileBehavior_LightableTorch (0xCA OW); bank_07.asm line 19770: dw TileBehavior_LightableTorch (0xCB OW); bank_07.asm line 19771: dw TileBehavior_LightableTorch (0xCC OW); bank_07.asm line 19772: dw TileBehavior_LightableTorch (0xCD OW); bank_07.asm line 19773: dw TileBehavior_LightableTorch (0xCE OW); bank_07.asm line 19774: dw TileBehavior_LightableTorch (0xCF OW); bank_07.asm line 19775: dw TileBehavior_NothingOW (0xD0 OW); bank_07.asm line 19776: dw TileBehavior_NothingOW (0xD1 OW); bank_07.asm line 19777: dw TileBehavior_NothingOW (0xD2 OW); bank_07.asm line 19778: dw TileBehavior_NothingOW (0xD3 OW); bank_07.asm line 19779: dw TileBehavior_NothingOW (0xD4 OW); bank_07.asm line 19780: dw TileBehavior_NothingOW (0xD5 OW); bank_07.asm line 19781: dw TileBehavior_NothingOW (0xD6 OW); bank_07.asm line 19782: dw TileBehavior_NothingOW (0xD7 OW); bank_07.asm line 19783: dw TileBehavior_NothingOW (0xD8 OW); bank_07.asm line 19784: dw TileBehavior_NothingOW (0xD9 OW); bank_07.asm line 19785: dw TileBehavior_NothingOW (0xDA OW); bank_07.asm line 19786: dw TileBehavior_NothingOW (0xDB OW); bank_07.asm line 19787: dw TileBehavior_NothingOW (0xDC OW); bank_07.asm line 19788: dw TileBehavior_NothingOW (0xDD OW); bank_07.asm line 19789: dw TileBehavior_NothingOW (0xDE OW); bank_07.asm line 19790: dw TileBehavior_NothingOW (0xDF OW); bank_07.asm line 19791: dw TileBehavior_NothingOW (0xE0 OW); bank_07.asm line 19792: dw TileBehavior_NothingOW (0xE1 OW); bank_07.asm line 19793: dw TileBehavior_NothingOW (0xE2 OW); bank_07.asm line 19794: dw TileBehavior_NothingOW (0xE3 OW); bank_07.asm line 19795: dw TileBehavior_NothingOW (0xE4 OW); bank_07.asm line 19796: dw TileBehavior_NothingOW (0xE5 OW); bank_07.asm line 19797: dw TileBehavior_NothingOW (0xE6 OW); bank_07.asm line 19798: dw TileBehavior_NothingOW (0xE7 OW); bank_07.asm line 19799: dw TileBehavior_NothingOW (0xE8 OW); bank_07.asm line 19800: dw TileBehavior_NothingOW (0xE9 OW); bank_07.asm line 19801: dw TileBehavior_NothingOW (0xEA OW); bank_07.asm line 19802: dw TileBehavior_NothingOW (0xEB OW); bank_07.asm line 19803: dw TileBehavior_NothingOW (0xEC OW); bank_07.asm line 19804: dw TileBehavior_NothingOW (0xED OW); bank_07.asm line 19805: dw TileBehavior_NothingOW (0xEE OW); bank_07.asm line 19806: dw TileBehavior_NothingOW (0xEF OW); bank_07.asm line 19807: dw TileBehavior_FlaggableDoor (0xF0 OW); bank_07.asm line 19808: dw TileBehavior_FlaggableDoor (0xF1 OW); bank_07.asm line 19809: dw TileBehavior_FlaggableDoor (0xF2 OW); bank_07.asm line 19810: dw TileBehavior_FlaggableDoor (0xF3 OW); bank_07.asm line 19811: dw TileBehavior_FlaggableDoor (0xF4 OW); bank_07.asm line 19812: dw TileBehavior_FlaggableDoor (0xF5 OW); bank_07.asm line 19813: dw TileBehavior_FlaggableDoor (0xF6 OW); bank_07.asm line 19814: dw TileBehavior_FlaggableDoor (0xF7 OW); bank_07.asm line 19815: dw TileBehavior_FlaggableDoor (0xF8 OW); bank_07.asm line 19816: dw TileBehavior_FlaggableDoor (0xF9 OW); bank_07.asm line 19817: dw TileBehavior_FlaggableDoor (0xFA OW); bank_07.asm line 19818: dw TileBehavior_FlaggableDoor (0xFB OW); bank_07.asm line 19819: dw TileBehavior_FlaggableDoor (0xFC OW); bank_07.asm line 19820: dw TileBehavior_FlaggableDoor (0xFD OW); bank_07.asm line 19821: dw TileBehavior_FlaggableDoor (0xFE OW); bank_07.asm line 19822: dw TileBehavior_FlaggableDoor (0xFF OW).
+; The source line is |07D9C7| BRL ExecuteTileDetection_overworld.
 ExecuteTileDetection_overworld:
 |07DC13| JSL GetOverworldTileType
 
@@ -18724,6 +20113,8 @@ ExecuteTileDetection_overworld:
 
 ;===================================================================================================
 
+; Code. JSL HandleItemTileAction; BRA .from_item. This body has no RTS, RTL, or RTI. The last instruction is BRA .from_item. These local targets are branched to but are not defined in this body window: .from_item.
+; The source line is |07D0DF| JSR TileBehavior_HandleItemAndExecute.
 #TileBehavior_HandleItemAndExecute:
 |07DC33| JSL HandleItemTileAction
 
@@ -18731,6 +20122,8 @@ ExecuteTileDetection_overworld:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $0E. This body has no RTS, RTL, or RTI. The last instruction is TSB.b $0E, so this path continues past the body window.
+; The pointer table entries are |07D7C3| dw TileBehavior_StandardCollision, |07D7C5| dw TileBehavior_StandardCollision, |07D7C7| dw TileBehavior_StandardCollision, |07D7C9| dw TileBehavior_StandardCollision, |07D7D7| dw TileBehavior_StandardCollision, |07D80D| dw TileBehavior_StandardCollision, |07D847| dw TileBehavior_StandardCollision, |07D899| dw TileBehavior_StandardCollision, |07D89B| dw TileBehavior_StandardCollision, |07D89D| dw TileBehavior_StandardCollision, |07D89F| dw TileBehavior_StandardCollision, |07DA15| dw TileBehavior_StandardCollision, |07DA17| dw TileBehavior_StandardCollision, |07DA19| dw TileBehavior_StandardCollision, |07DA5F| dw TileBehavior_StandardCollision, and |07DA99| dw TileBehavior_StandardCollision.
 TileBehavior_StandardCollision:
 |07DC39| LDA.b $0A
 |07DC3B| TSB.b $0E
@@ -18738,11 +20131,14 @@ TileBehavior_StandardCollision:
 ;===================================================================================================
 ; These do absolutely nothing.
 ;===================================================================================================
+; The pointer table entries are |07D7C1| dw TileBehavior_Nothing, |07D7CB| dw TileBehavior_Nothing, |07D7CD| dw TileBehavior_Nothing, |07D7CF| dw TileBehavior_Nothing, |07D7E9| dw TileBehavior_Nothing, |07D7EB| dw TileBehavior_Nothing, |07D7ED| dw TileBehavior_Nothing, |07D7EF| dw TileBehavior_Nothing, |07D803| dw TileBehavior_Nothing, |07D807| dw TileBehavior_Nothing, |07D809| dw TileBehavior_Nothing, |07D80B| dw TileBehavior_Nothing, |07D831| dw TileBehavior_Nothing, |07D833| dw TileBehavior_Nothing, |07D835| dw TileBehavior_Nothing, |07D837| dw TileBehavior_Nothing, |07D839| dw TileBehavior_Nothing, |07D843| dw TileBehavior_Nothing, |07D845| dw TileBehavior_Nothing, |07D84B| dw TileBehavior_Nothing, |07D84F| dw TileBehavior_Nothing, |07D853| dw TileBehavior_Nothing, |07D859| dw TileBehavior_Nothing, |07D85B| dw TileBehavior_Nothing, |07D85D| dw TileBehavior_Nothing, |07D85F| dw TileBehavior_Nothing, |07D87D| dw TileBehavior_Nothing, |07D87F| dw TileBehavior_Nothing, |07D883| dw TileBehavior_Nothing, |07D885| dw TileBehavior_Nothing, |07D889| dw TileBehavior_Nothing, |07D88B| dw TileBehavior_Nothing, |07D88D| dw TileBehavior_Nothing, |07D90D| dw TileBehavior_Nothing, |07D90F| dw TileBehavior_Nothing, |07D93D| dw TileBehavior_Nothing, |07D93F| dw TileBehavior_Nothing, |07D961| dw TileBehavior_Nothing, |07D963| dw TileBehavior_Nothing, |07D965| dw TileBehavior_Nothing, |07D967| dw TileBehavior_Nothing, |07D969| dw TileBehavior_Nothing, |07D96B| dw TileBehavior_Nothing, |07D96D| dw TileBehavior_Nothing, |07D96F| dw TileBehavior_Nothing, |07D971| dw TileBehavior_Nothing, |07D973| dw TileBehavior_Nothing, |07D975| dw TileBehavior_Nothing, |07D977| dw TileBehavior_Nothing, |07D979| dw TileBehavior_Nothing, |07D97B| dw TileBehavior_Nothing, |07D97D| dw TileBehavior_Nothing, |07D97F| dw TileBehavior_Nothing, |07D981| dw TileBehavior_Nothing, |07D983| dw TileBehavior_Nothing, |07D985| dw TileBehavior_Nothing, |07D987| dw TileBehavior_Nothing, |07D989| dw TileBehavior_Nothing, |07D98B| dw TileBehavior_Nothing, |07D98D| dw TileBehavior_Nothing, |07D98F| dw TileBehavior_Nothing, |07D991| dw TileBehavior_Nothing, |07D993| dw TileBehavior_Nothing, |07D995| dw TileBehavior_Nothing, |07D997| dw TileBehavior_Nothing, |07D999| dw TileBehavior_Nothing, |07D99B| dw TileBehavior_Nothing, |07D99D| dw TileBehavior_Nothing, and |07D99F| dw TileBehavior_Nothing.
 TileBehavior_Nothing:
 |07DC3D| RTS
 
 ;===================================================================================================
 
+; Data. dw $0004 (00000100); dw $0000 (00000000); dw $0006 (00000110); dw $0002 (00000010).
+; The source line is |07DC55| LDA.w TileBehavior_SlopeMasks,Y.
 TileBehavior_SlopeMasks:
 |07DC3E| dw $0004 ; 00000100
 |07DC40| dw $0000 ; 00000000
@@ -18751,12 +20147,16 @@ TileBehavior_SlopeMasks:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $38. This body has no RTS, RTL, or RTI. The last instruction is TSB.b $38, so this path continues past the body window.
+; The pointer table entries are |07D7F1| dw TileBehavior_SlopeOuter, |07D7F3| dw TileBehavior_SlopeOuter, |07D7F5| dw TileBehavior_SlopeOuter, |07D7F7| dw TileBehavior_SlopeOuter, |07DA43| dw TileBehavior_SlopeOuter, |07DA45| dw TileBehavior_SlopeOuter, |07DA47| dw TileBehavior_SlopeOuter, and |07DA49| dw TileBehavior_SlopeOuter.
 TileBehavior_SlopeOuter:
 |07DC46| LDA.b $0A
 |07DC48| TSB.b $38
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $0C; LDA.b $06; AND.w #$0003; ASL A; TAY; LDA.w TileBehavior_SlopeMasks,Y; STA.b $6E; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7E1| dw TileBehavior_Slope, |07D7E3| dw TileBehavior_Slope, |07D7E5| dw TileBehavior_Slope, |07D7E7| dw TileBehavior_Slope, |07DA33| dw TileBehavior_Slope, |07DA35| dw TileBehavior_Slope, |07DA37| dw TileBehavior_Slope, and |07DA39| dw TileBehavior_Slope.
 TileBehavior_Slope:
 |07DC4A| LDA.b $0A
 |07DC4C| TSB.b $0C
@@ -18773,6 +20173,8 @@ TileBehavior_Slope:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; TSB.w $02C0; BRA TileBehavior_ManualStairs. This body has no RTS, RTL, or RTI. The last instruction is BRA TileBehavior_ManualStairs.
+; The pointer table entries are |07D7FB| dw TileBehavior_NorthSingleLayerStairs and |07DA4D| dw TileBehavior_NorthSingleLayerStairs.
 TileBehavior_NorthSingleLayerStairs:
 |07DC5B| LDA.b $06
 |07DC5D| STA.b $76
@@ -18784,6 +20186,8 @@ TileBehavior_NorthSingleLayerStairs:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; TSB.w $02C0. This body has no RTS, RTL, or RTI. The last instruction is TSB.w $02C0, so this path continues past the body window.
+; The pointer table entries are |07D7FD| dw TileBehavior_NorthSwapLayerStairs, |07D7FF| dw TileBehavior_NorthSwapLayerStairs, |07DA4F| dw TileBehavior_NorthSwapLayerStairs, and |07DA51| dw TileBehavior_NorthSwapLayerStairs.
 TileBehavior_NorthSwapLayerStairs:
 |07DC66| LDA.b $06
 |07DC68| STA.b $76
@@ -18793,6 +20197,8 @@ TileBehavior_NorthSwapLayerStairs:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $58; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D805| dw TileBehavior_ManualStairs, |07D821| dw TileBehavior_ManualStairs, |07D823| dw TileBehavior_ManualStairs, |07D825| dw TileBehavior_ManualStairs, |07D827| dw TileBehavior_ManualStairs, |07D829| dw TileBehavior_ManualStairs, |07D82B| dw TileBehavior_ManualStairs, |07D82D| dw TileBehavior_ManualStairs, |07D82F| dw TileBehavior_ManualStairs, |07DA57| dw TileBehavior_ManualStairs, |07DA73| dw TileBehavior_ManualStairs, |07DA75| dw TileBehavior_ManualStairs, |07DA77| dw TileBehavior_ManualStairs, |07DA79| dw TileBehavior_ManualStairs, |07DA7B| dw TileBehavior_ManualStairs, |07DA7D| dw TileBehavior_ManualStairs, |07DA7F| dw TileBehavior_ManualStairs, and |07DA81| dw TileBehavior_ManualStairs.
 TileBehavior_ManualStairs:
 |07DC6F| LDA.b $0A
 |07DC71| TSB.b $58
@@ -18801,6 +20207,8 @@ TileBehavior_ManualStairs:
 
 ;===================================================================================================
 
+; Code. LDA.w $02F5; AND.w #$00FF; BNE .exit; LDA.b $0A; TSB.b $59; .exit; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D801| dw TileBehavior_Pit, |07D921| dw TileBehavior_Pit, |07D923| dw TileBehavior_Pit, |07D925| dw TileBehavior_Pit, |07D927| dw TileBehavior_Pit, |07D929| dw TileBehavior_Pit, |07D92B| dw TileBehavior_Pit, |07D92D| dw TileBehavior_Pit, |07D92F| dw TileBehavior_Pit, |07D931| dw TileBehavior_Pit, |07D933| dw TileBehavior_Pit, |07D935| dw TileBehavior_Pit, |07D937| dw TileBehavior_Pit, |07D939| dw TileBehavior_Pit, |07D93B| dw TileBehavior_Pit, |07DA53| dw TileBehavior_Pit, |07DB73| dw TileBehavior_Pit, |07DB75| dw TileBehavior_Pit, |07DB77| dw TileBehavior_Pit, |07DB79| dw TileBehavior_Pit, |07DB7B| dw TileBehavior_Pit, |07DB7D| dw TileBehavior_Pit, |07DB7F| dw TileBehavior_Pit, |07DB81| dw TileBehavior_Pit, |07DB83| dw TileBehavior_Pit, |07DB85| dw TileBehavior_Pit, |07DB87| dw TileBehavior_Pit, |07DB89| dw TileBehavior_Pit, |07DB8B| dw TileBehavior_Pit, and |07DB8D| dw TileBehavior_Pit.
 TileBehavior_Pit:
 |07DC74| LDA.w $02F5
 |07DC77| AND.w #$00FF
@@ -18814,6 +20222,8 @@ TileBehavior_Pit:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $0320; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7D9| dw TileBehavior_OverlayMask_0C and |07DA2B| dw TileBehavior_OverlayMask_0C.
 TileBehavior_OverlayMask_0C:
 |07DC81| LDA.b $0A
 |07DC83| TSB.w $0320
@@ -18822,6 +20232,8 @@ TileBehavior_OverlayMask_0C:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $0348; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7DD| dw TileBehavior_GanonIce and |07DA2F| dw TileBehavior_GanonIce.
 TileBehavior_GanonIce:
 |07DC87| LDA.b $0A
 |07DC89| TSB.w $0348
@@ -18830,6 +20242,8 @@ TileBehavior_GanonIce:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.w $0348; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7DF| dw TileBehavior_PalaceIce and |07DA31| dw TileBehavior_PalaceIce.
 TileBehavior_PalaceIce:
 |07DC8D| LDA.b $0A
 
@@ -18844,6 +20258,8 @@ TileBehavior_PalaceIce:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $0E; TSB.w $02F6; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D941| dw TileBehavior_LightableTorch, |07D943| dw TileBehavior_LightableTorch, |07D945| dw TileBehavior_LightableTorch, |07D947| dw TileBehavior_LightableTorch, |07D949| dw TileBehavior_LightableTorch, |07D94B| dw TileBehavior_LightableTorch, |07D94D| dw TileBehavior_LightableTorch, |07D94F| dw TileBehavior_LightableTorch, |07D951| dw TileBehavior_LightableTorch, |07D953| dw TileBehavior_LightableTorch, |07D955| dw TileBehavior_LightableTorch, |07D957| dw TileBehavior_LightableTorch, |07D959| dw TileBehavior_LightableTorch, |07D95B| dw TileBehavior_LightableTorch, |07D95D| dw TileBehavior_LightableTorch, |07D95F| dw TileBehavior_LightableTorch, |07DB93| dw TileBehavior_LightableTorch, |07DB95| dw TileBehavior_LightableTorch, |07DB97| dw TileBehavior_LightableTorch, |07DB99| dw TileBehavior_LightableTorch, |07DB9B| dw TileBehavior_LightableTorch, |07DB9D| dw TileBehavior_LightableTorch, |07DB9F| dw TileBehavior_LightableTorch, |07DBA1| dw TileBehavior_LightableTorch, |07DBA3| dw TileBehavior_LightableTorch, |07DBA5| dw TileBehavior_LightableTorch, |07DBA7| dw TileBehavior_LightableTorch, |07DBA9| dw TileBehavior_LightableTorch, |07DBAB| dw TileBehavior_LightableTorch, |07DBAD| dw TileBehavior_LightableTorch, |07DBAF| dw TileBehavior_LightableTorch, and |07DBB1| dw TileBehavior_LightableTorch.
 TileBehavior_LightableTorch:
 |07DC97| LDA.b $0A
 |07DC99| TSB.b $0E
@@ -18853,6 +20269,8 @@ TileBehavior_LightableTorch:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $0341; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7D1| dw TileBehavior_DeepWater and |07DA23| dw TileBehavior_DeepWater.
 TileBehavior_DeepWater:
 |07DC9F| LDA.b $0A
 |07DCA1| TSB.w $0341
@@ -18861,6 +20279,8 @@ TileBehavior_DeepWater:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $0343; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7D5| dw TileBehavior_ShortWaterLadder and |07DA27| dw TileBehavior_ShortWaterLadder.
 TileBehavior_ShortWaterLadder:
 |07DCA5| LDA.b $0A
 |07DCA7| TSB.w $0343
@@ -18869,6 +20289,8 @@ TileBehavior_ShortWaterLadder:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $034C; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7F9| dw TileBehavior_OverlayMask_1C and |07DA4B| dw TileBehavior_OverlayMask_1C.
 TileBehavior_OverlayMask_1C:
 |07DCAB| LDA.b $0A
 |07DCAD| TSB.w $034C
@@ -18877,6 +20299,8 @@ TileBehavior_OverlayMask_1C:
 
 ;===================================================================================================
 
+; Code. LDA.b $EF; AND.w #$FF00; ORA.w #$0001; STA.b $EF; BRA TileBehavior_ShutterDoor. This body has no RTS, RTL, or RTI. The last instruction is BRA TileBehavior_ShutterDoor.
+; The pointer table entries are |07D8E1| dw TileBehavior_LayerToggleShutterDoor, |07D8E3| dw TileBehavior_LayerToggleShutterDoor, |07D8E5| dw TileBehavior_LayerToggleShutterDoor, |07D8E7| dw TileBehavior_LayerToggleShutterDoor, |07D8E9| dw TileBehavior_LayerToggleShutterDoor, |07D8EB| dw TileBehavior_LayerToggleShutterDoor, |07D8ED| dw TileBehavior_LayerToggleShutterDoor, |07D8EF| dw TileBehavior_LayerToggleShutterDoor, |07DB33| dw TileBehavior_LayerToggleShutterDoor, |07DB35| dw TileBehavior_LayerToggleShutterDoor, |07DB37| dw TileBehavior_LayerToggleShutterDoor, |07DB39| dw TileBehavior_LayerToggleShutterDoor, |07DB3B| dw TileBehavior_LayerToggleShutterDoor, |07DB3D| dw TileBehavior_LayerToggleShutterDoor, |07DB3F| dw TileBehavior_LayerToggleShutterDoor, and |07DB41| dw TileBehavior_LayerToggleShutterDoor.
 TileBehavior_LayerToggleShutterDoor:
 |07DCB1| LDA.b $EF
 |07DCB3| AND.w #$FF00
@@ -18887,6 +20311,8 @@ TileBehavior_LayerToggleShutterDoor:
 
 ;===================================================================================================
 
+; Code. LDA.b $EF; AND.w #$FF00; ORA.w #$0003; STA.b $EF; BRA TileBehavior_ShutterDoor. This body has no RTS, RTL, or RTI. The last instruction is BRA TileBehavior_ShutterDoor.
+; The pointer table entries are |07D8F1| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F3| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F5| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F7| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8F9| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8FB| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8FD| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D8FF| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D911| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D913| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D915| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D917| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D919| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D91B| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D91D| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07D91F| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB43| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB45| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB47| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB49| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB4B| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB4D| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB4F| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB51| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB63| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB65| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB67| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB69| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB6B| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB6D| dw TileBehavior_LayerAndDungeonToggleShutterDoor, |07DB6F| dw TileBehavior_LayerAndDungeonToggleShutterDoor, and |07DB71| dw TileBehavior_LayerAndDungeonToggleShutterDoor.
 TileBehavior_LayerAndDungeonToggleShutterDoor:
 |07DCBD| LDA.b $EF
 |07DCBF| AND.w #$FF00
@@ -18897,6 +20323,8 @@ TileBehavior_LayerAndDungeonToggleShutterDoor:
 
 ;===================================================================================================
 
+; Code. LDA.b $EF; AND.w #$FF00; ORA.w #$0002; STA.b $EF. This body has no RTS, RTL, or RTI. The last instruction is STA.b $EF, so this path continues past the body window.
+; The pointer table entries are |07D905| dw TileBehavior_DungeonToggleShutterDoor, |07D907| dw TileBehavior_DungeonToggleShutterDoor, |07DB57| dw TileBehavior_DungeonToggleShutterDoor, and |07DB59| dw TileBehavior_DungeonToggleShutterDoor.
 TileBehavior_DungeonToggleShutterDoor:
 |07DCC9| LDA.b $EF
 |07DCCB| AND.w #$FF00
@@ -18905,6 +20333,8 @@ TileBehavior_DungeonToggleShutterDoor:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.b $0E; LDA.b $0A; XBA; TSB.b $0E; LDA.b $06; AND.w #$0001; ASL A; STA.b $62; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D8C5| dw TileBehavior_ShutterDoor, |07D8C7| dw TileBehavior_ShutterDoor, |07DB17| dw TileBehavior_ShutterDoor, and |07DB19| dw TileBehavior_ShutterDoor.
 TileBehavior_ShutterDoor:
 |07DCD3| LDA.b $0A
 |07DCD5| ASL A
@@ -18926,6 +20356,8 @@ TileBehavior_ShutterDoor:
 
 ;===================================================================================================
 
+; Code. LDA.b $EF; AND.w #$FF00; ORA.w #$0002; STA.b $EF. This body has no RTS, RTL, or RTI. The last instruction is STA.b $EF, so this path continues past the body window.
+; The pointer table entries are |07D901| dw TileBehavior_DungeonToggleManualDoor, |07D903| dw TileBehavior_DungeonToggleManualDoor, |07D909| dw TileBehavior_DungeonToggleManualDoor, |07D90B| dw TileBehavior_DungeonToggleManualDoor, |07DB53| dw TileBehavior_DungeonToggleManualDoor, |07DB55| dw TileBehavior_DungeonToggleManualDoor, |07DB5B| dw TileBehavior_DungeonToggleManualDoor, and |07DB5D| dw TileBehavior_DungeonToggleManualDoor.
 TileBehavior_DungeonToggleManualDoor:
 |07DCE9| LDA.b $EF
 |07DCEB| AND.w #$FF00
@@ -18934,6 +20366,8 @@ TileBehavior_DungeonToggleManualDoor:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.b $0E; LDA.b $06; AND.w #$0001; ASL A; STA.b $62; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D8C1| dw TileBehavior_Door, |07D8C3| dw TileBehavior_Door, |07D8C9| dw TileBehavior_Door, |07D8CB| dw TileBehavior_Door, |07D8CD| dw TileBehavior_Door, |07D8CF| dw TileBehavior_Door, |07D8D1| dw TileBehavior_Door, |07D8D3| dw TileBehavior_Door, |07D8D5| dw TileBehavior_Door, |07D8D7| dw TileBehavior_Door, |07D8D9| dw TileBehavior_Door, |07D8DB| dw TileBehavior_Door, |07DB13| dw TileBehavior_Door, |07DB15| dw TileBehavior_Door, |07DB1B| dw TileBehavior_Door, |07DB1D| dw TileBehavior_Door, |07DB1F| dw TileBehavior_Door, |07DB21| dw TileBehavior_Door, |07DB23| dw TileBehavior_Door, |07DB25| dw TileBehavior_Door, |07DB27| dw TileBehavior_Door, |07DB29| dw TileBehavior_Door, |07DB2B| dw TileBehavior_Door, and |07DB2D| dw TileBehavior_Door.
 TileBehavior_Door:
 |07DCF3| LDA.b $0A
 |07DCF5| ASL A
@@ -18951,6 +20385,8 @@ TileBehavior_Door:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $0359; RTS. Return instructions in this body: RTS. The body window also contains pool TileBehavior_ManipulablyReplaced, which is named for a later label and is not this label's data.
+; The pointer table entries are |07D7D3| dw TileBehavior_ShallowWater and |07DA25| dw TileBehavior_ShallowWater.
 TileBehavior_ShallowWater:
 |07DD04| LDA.b $0A
 |07DD06| TSB.w $0359
@@ -18984,6 +20420,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $0A; AND.w #$0002; BEQ .no_bitmask; LDA.b $06; AND.w #$000F; ASL A; TAY; LDA.w .bitmask,Y; TSB.b $5F; .no_bitmask; LDA.b $0A; TSB.b $0E; JSR TileBehavior_FlagManipulable; RTS. Return instructions in this body: RTS. The body indexes .bitmask, defined at bank_07.asm line 20122, before this label: bank_07.asm line 20123: dw $0001 (0000000000000001); bank_07.asm line 20124: dw $0002 (0000000000000010); bank_07.asm line 20125: dw $0004 (0000000000000100); bank_07.asm line 20126: dw $0008 (0000000000001000); bank_07.asm line 20127: dw $0010 (0000000000010000); bank_07.asm line 20128: dw $0020 (0000000000100000); bank_07.asm line 20129: dw $0040 (0000000001000000); bank_07.asm line 20130: dw $0080 (0000000010000000); bank_07.asm line 20131: dw $0100 (0000000100000000); bank_07.asm line 20132: dw $0200 (0000001000000000); bank_07.asm line 20133: dw $0400 (0000010000000000); bank_07.asm line 20134: dw $0800 (0000100000000000); bank_07.asm line 20135: dw $1000 (0001000000000000); bank_07.asm line 20136: dw $2000 (0010000000000000); bank_07.asm line 20137: dw $4000 (0100000000000000); bank_07.asm line 20138: dw $8000 (1000000000000000).
+; The pointer table entries are |07D8A1| dw TileBehavior_ManipulablyReplaced, |07D8A3| dw TileBehavior_ManipulablyReplaced, |07D8A5| dw TileBehavior_ManipulablyReplaced, |07D8A7| dw TileBehavior_ManipulablyReplaced, |07D8A9| dw TileBehavior_ManipulablyReplaced, |07D8AB| dw TileBehavior_ManipulablyReplaced, |07D8AD| dw TileBehavior_ManipulablyReplaced, |07D8AF| dw TileBehavior_ManipulablyReplaced, |07D8B1| dw TileBehavior_ManipulablyReplaced, |07D8B3| dw TileBehavior_ManipulablyReplaced, |07D8B5| dw TileBehavior_ManipulablyReplaced, |07D8B7| dw TileBehavior_ManipulablyReplaced, |07D8B9| dw TileBehavior_ManipulablyReplaced, |07D8BB| dw TileBehavior_ManipulablyReplaced, |07D8BD| dw TileBehavior_ManipulablyReplaced, |07D8BF| dw TileBehavior_ManipulablyReplaced, |07DAF3| dw TileBehavior_ManipulablyReplaced, |07DAF5| dw TileBehavior_ManipulablyReplaced, |07DAF7| dw TileBehavior_ManipulablyReplaced, |07DAF9| dw TileBehavior_ManipulablyReplaced, |07DAFB| dw TileBehavior_ManipulablyReplaced, |07DAFD| dw TileBehavior_ManipulablyReplaced, |07DAFF| dw TileBehavior_ManipulablyReplaced, |07DB01| dw TileBehavior_ManipulablyReplaced, |07DB03| dw TileBehavior_ManipulablyReplaced, |07DB05| dw TileBehavior_ManipulablyReplaced, |07DB07| dw TileBehavior_ManipulablyReplaced, |07DB09| dw TileBehavior_ManipulablyReplaced, |07DB0B| dw TileBehavior_ManipulablyReplaced, |07DB0D| dw TileBehavior_ManipulablyReplaced, |07DB0F| dw TileBehavior_ManipulablyReplaced, and |07DB11| dw TileBehavior_ManipulablyReplaced.
 TileBehavior_ManipulablyReplaced:
 |07DD2A| LDA.b $0A
 |07DD2C| AND.w #$0002
@@ -19007,6 +20445,8 @@ TileBehavior_ManipulablyReplaced:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.w $0341; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |07DA29| dw TileBehavior_UnusedDeepWater.
 TileBehavior_UnusedDeepWater:
 |07DD45| LDA.b $06
 |07DD47| STA.b $76
@@ -19022,6 +20462,8 @@ TileBehavior_UnusedDeepWater:
 
 ;===================================================================================================
 
+; Big chests
+; The pointer table entries are |07D871| dw TileBehavior_Chest, |07D873| dw TileBehavior_Chest, |07D875| dw TileBehavior_Chest, |07D877| dw TileBehavior_Chest, |07D879| dw TileBehavior_Chest, |07D87B| dw TileBehavior_Chest, |07DAC3| dw TileBehavior_Chest, |07DAC5| dw TileBehavior_Chest, |07DAC7| dw TileBehavior_Chest, |07DAC9| dw TileBehavior_Chest, |07DACB| dw TileBehavior_Chest, and |07DACD| dw TileBehavior_Chest.
 TileBehavior_Chest:
 |07DD53| JSR TileBehavior_FlagManipulable
 
@@ -19056,6 +20498,9 @@ TileBehavior_Chest:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $0A; TSB.w $02E5; TSB.b $0E; RTS. Return instructions in this body: RTS.
+; The source line is |07DD66| BCC TileBehavior_FinishChest.
+; The source line is |07DE35| BRL TileBehavior_FinishChest.
 TileBehavior_FinishChest:
 |07DD7E| LDA.b $0A
 |07DD80| TSB.w $02E5
@@ -19065,17 +20510,23 @@ TileBehavior_FinishChest:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; BRA TileBehavior_SouthAutoStairs. This body has no RTS, RTL, or RTI. The last instruction is BRA TileBehavior_SouthAutoStairs.
+; The pointer table entries are |07D83B| dw TileBehavior_SouthSingleLayerStairs and |07DA8D| dw TileBehavior_SouthSingleLayerStairs.
 TileBehavior_SouthSingleLayerStairs:
 |07DD86| LDA.b $06
 |07DD88| BRA TileBehavior_SouthAutoStairs
 
 ;===================================================================================================
 
+; Code. LDA.b $06. This body has no RTS, RTL, or RTI. The last instruction is LDA.b $06, so this path continues past the body window.
+; The pointer table entries are |07D83D| dw TileBehavior_SouthSwapLayerStairs, |07D83F| dw TileBehavior_SouthSwapLayerStairs, |07DA8F| dw TileBehavior_SouthSwapLayerStairs, and |07DA91| dw TileBehavior_SouthSwapLayerStairs.
 TileBehavior_SouthSwapLayerStairs:
 |07DD8A| LDA.b $06
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. STA.b $76; LDA.b $0A; TSB.b $58; ASL A; ASL A; ASL A; ASL A; TSB.w $02C0; RTS. Return instructions in this body: RTS.
+; The source line is |07DD88| BRA TileBehavior_SouthAutoStairs.
 TileBehavior_SouthAutoStairs:
 |07DD8C| STA.b $76
 
@@ -19092,6 +20543,7 @@ TileBehavior_SouthAutoStairs:
 
 ;===================================================================================================
 
+; The pointer table entries are |07D849| dw TileBehavior_Spike and |07DA9B| dw TileBehavior_Spike.
 TileBehavior_Spike:
 ; [BUG] technically, this makes spike damage impossible with boulders on death mountain
 |07DD9A| LDA.w $0FFC
@@ -19118,6 +20570,8 @@ TileBehavior_Spike:
 
 ;===================================================================================================
 
+; Code. LDA.w $0FFC; BNE .no_damage; LDA.w $0403; AND.w #$0080; BNE .no_damage; LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.w $02EE; .no_damage; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D7DB| dw TileBehavior_SpikeFloor and |07DA2D| dw TileBehavior_SpikeFloor.
 TileBehavior_SpikeFloor:
 |07DDB3| LDA.w $0FFC
 |07DDB6| BNE .no_damage
@@ -19138,12 +20592,18 @@ TileBehavior_SpikeFloor:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $0E. This body has no RTS, RTL, or RTI. The last instruction is TSB.b $0E, so this path continues past the body window.
+; The pointer table entries are |07D80F| dw TileBehavior_Hookshottables and |07DA61| dw TileBehavior_Hookshottables.
 TileBehavior_Hookshottables:
 |07DDCA| LDA.b $0A
 |07DDCC| TSB.b $0E
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $02F6; RTS. Return instructions in this body: RTS.
+; The source line is |07DD41| JSR TileBehavior_FlagManipulable.
+; The source line is |07DD53| JSR TileBehavior_FlagManipulable.
+; The source line is |07DE2E| JSR TileBehavior_FlagManipulable.
 TileBehavior_FlagManipulable:
 |07DDCE| LDA.b $0A
 |07DDD0| TSB.w $02F6
@@ -19152,6 +20612,8 @@ TileBehavior_FlagManipulable:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $0E; ASL A; ASL A; ASL A; ASL A; TSB.w $02F6; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D9A1| dw TileBehavior_FlaggableDoor, |07D9A3| dw TileBehavior_FlaggableDoor, |07D9A5| dw TileBehavior_FlaggableDoor, |07D9A7| dw TileBehavior_FlaggableDoor, |07D9A9| dw TileBehavior_FlaggableDoor, |07D9AB| dw TileBehavior_FlaggableDoor, |07D9AD| dw TileBehavior_FlaggableDoor, |07D9AF| dw TileBehavior_FlaggableDoor, |07D9B1| dw TileBehavior_FlaggableDoor, |07D9B3| dw TileBehavior_FlaggableDoor, |07D9B5| dw TileBehavior_FlaggableDoor, |07D9B7| dw TileBehavior_FlaggableDoor, |07D9B9| dw TileBehavior_FlaggableDoor, |07D9BB| dw TileBehavior_FlaggableDoor, |07D9BD| dw TileBehavior_FlaggableDoor, |07D9BF| dw TileBehavior_FlaggableDoor, |07DBF3| dw TileBehavior_FlaggableDoor, |07DBF5| dw TileBehavior_FlaggableDoor, |07DBF7| dw TileBehavior_FlaggableDoor, |07DBF9| dw TileBehavior_FlaggableDoor, |07DBFB| dw TileBehavior_FlaggableDoor, |07DBFD| dw TileBehavior_FlaggableDoor, |07DBFF| dw TileBehavior_FlaggableDoor, |07DC01| dw TileBehavior_FlaggableDoor, |07DC03| dw TileBehavior_FlaggableDoor, |07DC05| dw TileBehavior_FlaggableDoor, |07DC07| dw TileBehavior_FlaggableDoor, |07DC09| dw TileBehavior_FlaggableDoor, |07DC0B| dw TileBehavior_FlaggableDoor, |07DC0D| dw TileBehavior_FlaggableDoor, |07DC0F| dw TileBehavior_FlaggableDoor, and |07DC11| dw TileBehavior_FlaggableDoor.
 TileBehavior_FlaggableDoor:
 |07DDD4| LDA.b $0A
 |07DDD6| TSB.b $0E
@@ -19166,6 +20628,8 @@ TileBehavior_FlaggableDoor:
 
 ;===================================================================================================
 
+; makes sure the tile below it is also a rupee tile
+; The pointer table entry is |07D881| dw TileBehavior_RupeeTile.
 TileBehavior_RupeeTile:
 |07DDE0| LDX.b $BD
 
@@ -19197,6 +20661,8 @@ TileBehavior_RupeeTile:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $0E; TSB.w $02F6; LDA.b $0A; XBA; ASL A; ASL A; ASL A; ASL A; TSB.w $02E7; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D88F| dw TileBehavior_CrystalPeg_Up and |07DAE1| dw TileBehavior_CrystalPeg_Up.
 TileBehavior_CrystalPeg_Up:
 |07DE00| LDA.b $0A
 |07DE02| TSB.b $0E
@@ -19216,6 +20682,8 @@ TileBehavior_CrystalPeg_Up:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; BRA TileBehavior_Conveyor. This body has no RTS, RTL, or RTI. The last instruction is BRA TileBehavior_Conveyor.
+; The pointer table entries are |07D891| dw TileBehavior_Conveyor_Upwards and |07DAE3| dw TileBehavior_Conveyor_Upwards.
 TileBehavior_Conveyor_Upwards:
 |07DE12| LDA.b $0A
 
@@ -19223,6 +20691,8 @@ TileBehavior_Conveyor_Upwards:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; ASL A; ASL A; ASL A; ASL A; BRA TileBehavior_Conveyor. This body has no RTS, RTL, or RTI. The last instruction is BRA TileBehavior_Conveyor.
+; The pointer table entries are |07D893| dw TileBehavior_Conveyor_Downwards and |07DAE5| dw TileBehavior_Conveyor_Downwards.
 TileBehavior_Conveyor_Downwards:
 |07DE16| LDA.b $0A
 |07DE18| ASL A
@@ -19234,6 +20704,8 @@ TileBehavior_Conveyor_Downwards:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; XBA; BRA TileBehavior_Conveyor. This body has no RTS, RTL, or RTI. The last instruction is BRA TileBehavior_Conveyor.
+; The pointer table entries are |07D895| dw TileBehavior_Conveyor_Leftwards and |07DAE7| dw TileBehavior_Conveyor_Leftwards.
 TileBehavior_Conveyor_Leftwards:
 |07DE1E| LDA.b $0A
 |07DE20| XBA
@@ -19242,6 +20714,8 @@ TileBehavior_Conveyor_Leftwards:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; XBA; ASL A; ASL A; ASL A; ASL A. This body has no RTS, RTL, or RTI. The last instruction is ASL A, so this path continues past the body window.
+; The pointer table entries are |07D897| dw TileBehavior_Conveyor_Rightwards and |07DAE9| dw TileBehavior_Conveyor_Rightwards.
 TileBehavior_Conveyor_Rightwards:
 |07DE23| LDA.b $0A
 |07DE25| XBA
@@ -19253,6 +20727,10 @@ TileBehavior_Conveyor_Rightwards:
 
 ;===================================================================================================
 
+; Code. TSB.w $03F1; RTS. Return instructions in this body: RTS.
+; The source line is |07DE14| BRA TileBehavior_Conveyor.
+; The source line is |07DE1C| BRA TileBehavior_Conveyor.
+; The source line is |07DE21| BRA TileBehavior_Conveyor.
 TileBehavior_Conveyor:
 |07DE2A| TSB.w $03F1
 
@@ -19260,6 +20738,8 @@ TileBehavior_Conveyor:
 
 ;===================================================================================================
 
+; Code. JSR TileBehavior_FlagManipulable; LDA.b $06; STA.b $76; BRL TileBehavior_FinishChest. This body has no RTS, RTL, or RTI. The last instruction is BRL TileBehavior_FinishChest.
+; The pointer table entries are |07D887| dw TileBehavior_MinigameChest and |07DAD9| dw TileBehavior_MinigameChest.
 TileBehavior_MinigameChest:
 |07DE2E| JSR TileBehavior_FlagManipulable
 
@@ -19270,6 +20750,8 @@ TileBehavior_MinigameChest:
 
 ;===================================================================================================
 
+; Code. JSR TileBehavior_Door; LDA.b $0A; XBA; TSB.w $02EE; STZ.b $62; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D8DD| dw TileBehavior_Entrance, |07D8DF| dw TileBehavior_Entrance, |07DB2F| dw TileBehavior_Entrance, and |07DB31| dw TileBehavior_Entrance.
 TileBehavior_Entrance:
 |07DE38| JSR TileBehavior_Door
 
@@ -19283,6 +20765,8 @@ TileBehavior_Entrance:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $0343; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07DA13| dw TileBehavior_NothingOW, |07DA1D| dw TileBehavior_NothingOW, |07DA1F| dw TileBehavior_NothingOW, |07DA21| dw TileBehavior_NothingOW, |07DA3B| dw TileBehavior_NothingOW, |07DA3D| dw TileBehavior_NothingOW, |07DA3F| dw TileBehavior_NothingOW, |07DA41| dw TileBehavior_NothingOW, |07DA55| dw TileBehavior_NothingOW, |07DA59| dw TileBehavior_NothingOW, |07DA5B| dw TileBehavior_NothingOW, |07DA5D| dw TileBehavior_NothingOW, |07DA83| dw TileBehavior_NothingOW, |07DA85| dw TileBehavior_NothingOW, |07DA87| dw TileBehavior_NothingOW, |07DA89| dw TileBehavior_NothingOW, |07DA8B| dw TileBehavior_NothingOW, |07DA95| dw TileBehavior_NothingOW, |07DA9D| dw TileBehavior_NothingOW, |07DAA1| dw TileBehavior_NothingOW, |07DAA5| dw TileBehavior_NothingOW, |07DACF| dw TileBehavior_NothingOW, |07DAD1| dw TileBehavior_NothingOW, |07DAD3| dw TileBehavior_NothingOW, |07DAD5| dw TileBehavior_NothingOW, |07DAD7| dw TileBehavior_NothingOW, |07DADB| dw TileBehavior_NothingOW, |07DADD| dw TileBehavior_NothingOW, |07DADF| dw TileBehavior_NothingOW, |07DAEB| dw TileBehavior_NothingOW, |07DAED| dw TileBehavior_NothingOW, |07DAEF| dw TileBehavior_NothingOW, |07DAF1| dw TileBehavior_NothingOW, |07DB5F| dw TileBehavior_NothingOW, |07DB61| dw TileBehavior_NothingOW, |07DB8F| dw TileBehavior_NothingOW, |07DB91| dw TileBehavior_NothingOW, |07DBB3| dw TileBehavior_NothingOW, |07DBB5| dw TileBehavior_NothingOW, |07DBB7| dw TileBehavior_NothingOW, |07DBB9| dw TileBehavior_NothingOW, |07DBBB| dw TileBehavior_NothingOW, |07DBBD| dw TileBehavior_NothingOW, |07DBBF| dw TileBehavior_NothingOW, |07DBC1| dw TileBehavior_NothingOW, |07DBC3| dw TileBehavior_NothingOW, |07DBC5| dw TileBehavior_NothingOW, |07DBC7| dw TileBehavior_NothingOW, |07DBC9| dw TileBehavior_NothingOW, |07DBCB| dw TileBehavior_NothingOW, |07DBCD| dw TileBehavior_NothingOW, |07DBCF| dw TileBehavior_NothingOW, |07DBD1| dw TileBehavior_NothingOW, |07DBD3| dw TileBehavior_NothingOW, |07DBD5| dw TileBehavior_NothingOW, |07DBD7| dw TileBehavior_NothingOW, |07DBD9| dw TileBehavior_NothingOW, |07DBDB| dw TileBehavior_NothingOW, |07DBDD| dw TileBehavior_NothingOW, |07DBDF| dw TileBehavior_NothingOW, |07DBE1| dw TileBehavior_NothingOW, |07DBE3| dw TileBehavior_NothingOW, |07DBE5| dw TileBehavior_NothingOW, |07DBE7| dw TileBehavior_NothingOW, |07DBE9| dw TileBehavior_NothingOW, |07DBEB| dw TileBehavior_NothingOW, |07DBED| dw TileBehavior_NothingOW, |07DBEF| dw TileBehavior_NothingOW, and |07DBF1| dw TileBehavior_NothingOW.
 TileBehavior_NothingOW:
 |07DE44| LDA.b $0A
 |07DE46| TSB.w $0343
@@ -19291,6 +20775,8 @@ TileBehavior_NothingOW:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $0357; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D841| dw TileBehavior_ThickGrass, |07DA1B| dw TileBehavior_ThickGrass, and |07DA93| dw TileBehavior_ThickGrass.
 TileBehavior_ThickGrass:
 |07DE4A| LDA.b $0A
 |07DE4C| TSB.w $0357
@@ -19299,6 +20785,8 @@ TileBehavior_ThickGrass:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $035B; TSB.w $0343; RTS. Return instructions in this body: RTS. The body window also contains pool TileBehavior_Liftable, which is named for a later label and is not this label's data.
+; The pointer table entries are |07D851| dw TileBehavior_DiggableGround, |07D855| dw TileBehavior_DiggableGround, |07DAA3| dw TileBehavior_DiggableGround, and |07DAA7| dw TileBehavior_DiggableGround.
 TileBehavior_DiggableGround:
 |07DE50| LDA.b $0A
 |07DE52| TSB.w $035B
@@ -19307,7 +20795,7 @@ TileBehavior_DiggableGround:
 |07DE58| RTS
 
 ;===================================================================================================
-; TODO
+; Liftable TILETYPE IDs matched by TileBehavior_Liftable
 ;===================================================================================================
 pool TileBehavior_Liftable
 
@@ -19324,6 +20812,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDX.w #$000C; .check_next; LDA.b $06; CMP.w .id_matcher,X; BNE .not_match; CMP.w #$0050; BEQ .is_bush; CMP.w #$0051; BNE .is_not_bush; .is_bush; LDA.b $0A; XBA; ASL A; ASL A; ASL A; ASL A; TSB.w $02EE; .is_not_bush; LDA.b $0A; TSB.w $0366; STX.w $036A; JSR TileBehavior_Hookshottables; RTS; .not_match; DEX; DEX; BPL .check_next; RTS. Return instructions in this body: RTS. The body indexes .id_matcher, defined at bank_07.asm line 20502, before this label: bank_07.asm line 20503: dw $0054 (Hint tile/Sign); bank_07.asm line 20504: dw $0052 (Gray rock); bank_07.asm line 20505: dw $0050 (Green bush); bank_07.asm line 20506: dw $0051 (Dark bush); bank_07.asm line 20507: dw $0053 (Black rock); bank_07.asm line 20508: dw $0055 (Big gray rock); bank_07.asm line 20509: dw $0056 (Big black rock).
+; The pointer table entries are |07D861| dw TileBehavior_Liftable, |07D863| dw TileBehavior_Liftable, |07D865| dw TileBehavior_Liftable, |07D867| dw TileBehavior_Liftable, |07D869| dw TileBehavior_Liftable, |07D86B| dw TileBehavior_Liftable, |07D86D| dw TileBehavior_Liftable, |07DAB3| dw TileBehavior_Liftable, |07DAB5| dw TileBehavior_Liftable, |07DAB7| dw TileBehavior_Liftable, |07DAB9| dw TileBehavior_Liftable, |07DABB| dw TileBehavior_Liftable, |07DABD| dw TileBehavior_Liftable, and |07DABF| dw TileBehavior_Liftable.
 TileBehavior_Liftable:
 |07DE67| LDX.w #$000C
 
@@ -19367,6 +20857,8 @@ TileBehavior_Liftable:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.w $036D; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D813| dw TileBehavior_Ledge_South and |07DA65| dw TileBehavior_Ledge_South.
 TileBehavior_Ledge_South:
 |07DE96| LDA.b $06
 |07DE98| STA.b $76
@@ -19382,6 +20874,8 @@ TileBehavior_Ledge_South:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; TSB.w $036D; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D811| dw TileBehavior_Ledge_North and |07DA63| dw TileBehavior_Ledge_North.
 TileBehavior_Ledge_North:
 |07DEA4| LDA.b $06
 |07DEA6| STA.b $76
@@ -19393,6 +20887,8 @@ TileBehavior_Ledge_North:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; TSB.w $036E; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D815| dw TileBehavior_Ledge_EastWest, |07D817| dw TileBehavior_Ledge_EastWest, |07DA67| dw TileBehavior_Ledge_EastWest, and |07DA69| dw TileBehavior_Ledge_EastWest.
 TileBehavior_Ledge_EastWest:
 |07DEAE| LDA.b $06
 |07DEB0| STA.b $76
@@ -19404,6 +20900,8 @@ TileBehavior_Ledge_EastWest:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.w $036E; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D819| dw TileBehavior_Ledge_NorthDiagonal, |07D81D| dw TileBehavior_Ledge_NorthDiagonal, |07DA6B| dw TileBehavior_Ledge_NorthDiagonal, and |07DA6F| dw TileBehavior_Ledge_NorthDiagonal.
 TileBehavior_Ledge_NorthDiagonal:
 |07DEB8| LDA.b $06
 |07DEBA| STA.b $76
@@ -19419,6 +20917,8 @@ TileBehavior_Ledge_NorthDiagonal:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; TSB.w $036F; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D81B| dw TileBehavior_Ledge_SouthDiagonal, |07D81F| dw TileBehavior_Ledge_SouthDiagonal, |07DA6D| dw TileBehavior_Ledge_SouthDiagonal, and |07DA71| dw TileBehavior_Ledge_SouthDiagonal.
 TileBehavior_Ledge_SouthDiagonal:
 |07DEC6| LDA.b $06
 |07DEC8| STA.b $76
@@ -19430,6 +20930,8 @@ TileBehavior_Ledge_SouthDiagonal:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; TSB.w $0370; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07DAAB| dw TileBehavior_UnusedCornerType and |07DAAD| dw TileBehavior_UnusedCornerType.
 TileBehavior_UnusedCornerType:
 |07DED0| LDA.b $06
 |07DED2| STA.b $76
@@ -19441,6 +20943,8 @@ TileBehavior_UnusedCornerType:
 
 ;===================================================================================================
 
+; Code. LDA.b $06; STA.b $76; LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.w $0370; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07DAAF| dw TileBehavior_EasternRuinsCorner and |07DAB1| dw TileBehavior_EasternRuinsCorner.
 TileBehavior_EasternRuinsCorner:
 |07DEDA| LDA.b $06
 |07DEDC| STA.b $76
@@ -19456,6 +20960,8 @@ TileBehavior_EasternRuinsCorner:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; ASL A; ASL A; ASL A; ASL A; TSB.w $0357; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D857| dw TileBehavior_Warp and |07DAA9| dw TileBehavior_Warp.
 TileBehavior_Warp:
 |07DEE8| LDA.b $0A
 |07DEEA| ASL A
@@ -19468,6 +20974,8 @@ TileBehavior_Warp:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $02E7; TSB.b $0E; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |07DA97| dw TileBehavior_GraveStone.
 TileBehavior_GraveStone:
 |07DEF2| LDA.b $0A
 |07DEF4| TSB.w $02E7
@@ -19477,6 +20985,8 @@ TileBehavior_GraveStone:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.w $02EE; TSB.b $0E; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07D84D| dw TileBehavior_HylianPlaque and |07DA9F| dw TileBehavior_HylianPlaque.
 TileBehavior_HylianPlaque:
 |07DEFA| LDA.b $0A
 |07DEFC| TSB.w $02EE
@@ -19486,6 +20996,8 @@ TileBehavior_HylianPlaque:
 
 ;===================================================================================================
 
+; Code. LDA.b $0A; TSB.b $0E; XBA; ASL A; ASL A; ASL A; ASL A; TSB.w $02EE; RTS. Return instructions in this body: RTS. The body window also contains pool PushBlock_GetGeneralizedTileInteractionOfTarget, which is named for a later label and is not this label's data.
+; The pointer table entries are |07D86F| dw TileBehavior_BonkRocks and |07DAC1| dw TileBehavior_BonkRocks.
 TileBehavior_BonkRocks:
 |07DF02| LDA.b $0A
 |07DF04| TSB.b $0E
@@ -19541,6 +21053,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. LDA.b $00; AND.w #$FFF8; ASL A; ASL A; ASL A; STA.b $06; LDA.b $02; AND.w #$003F; CLC; ADC.b $06; LDX.b $EE; BEQ .upper_layer; CLC; ADC.w #$1000; .upper_layer; REP #$10; TAX; LDA.l $7F2000,X; AND.w #$00FF; TAX; LDA.w .generic_type,X; AND.w #$00FF; RTS. Return instructions in this body: RTS. The body indexes .generic_type, defined at bank_07.asm line 20706, before this label: bank_07.asm line 20707: db $00, $01, $02, $03, $02, $00, $00, $00; bank_07.asm line 20708: db $00, $01, $00, $01, $00, $00, $00, $00; bank_07.asm line 20709: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20710: db $01, $01, $01, $01, $00, $01, $01, $01; bank_07.asm line 20711: db $00, $01, $01, $00, $00, $00, $01, $01; bank_07.asm line 20712: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20713: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20714: db $01, $01, $00, $00, $01, $01, $01, $01; bank_07.asm line 20715: db $00, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20716: db $00, $01, $00, $01, $01, $01, $01, $01; bank_07.asm line 20717: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20718: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20719: db $00, $00, $00, $01, $00, $01, $01, $01; bank_07.asm line 20720: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20721: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20722: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20723: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20724: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20725: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20726: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20727: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20728: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20729: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20730: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20731: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20732: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20733: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20734: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20735: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20736: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20737: db $01, $01, $01, $01, $01, $01, $01, $01; bank_07.asm line 20738: db $01, $01, $01, $01, $01, $01, $01, $01.
+; The source line is |07D31B| JSR PushBlock_GetGeneralizedTileInteractionOfTarget.
+; The source line is |07D33C| JSR PushBlock_GetGeneralizedTileInteractionOfTarget.
 PushBlock_GetGeneralizedTileInteractionOfTarget:
 |07E00F| LDA.b $00
 |07E011| AND.w #$FFF8
@@ -19579,13 +21094,20 @@ PushBlock_GetGeneralizedTileInteractionOfTarget:
 |07E03A| RTS
 
 ;===================================================================================================
-; TODO analyze
+; Slope height table. FlagMovingIntoSlopes_Vertical loads a byte and subtracts the pixel offset into $00
+; The source line is |07E09B| LDA.w DifferenceFor6BLowNibble,X.
+; The source line is |07E0AE| LDA.w DifferenceFor6BLowNibble,X.
+; The source line is |07E147| LDA.w DifferenceFor6BLowNibble,X.
+; The source line is |07E15A| LDA.w DifferenceFor6BLowNibble,X.
 DifferenceFor6BLowNibble:
 |07E03B| db $00, $01, $02, $03, $04, $05, $06, $07 ; ◥
 |07E043| db $07, $06, $05, $04, $03, $02, $01, $00 ; ◤
 |07E04B| db $07, $06, $05, $04, $03, $02, $01, $00 ; ◢
 |07E053| db $00, $01, $02, $03, $04, $05, $06, $07 ; ◣
 
+; FlagMovingIntoSlopes_Vertical indexes Y as 2, or 3 when $0C AND $04 is zero, then ORs the byte with $10 and TSBs $6B. FlagMovingIntoSlopes_Horizontal indexes Y as 0, or 1 when $6E AND $02 is zero, then ORs the byte with $20 and TSBs $6B.
+; The source line is |07E0F3| LDA.w FlagFor6BLowNibble,Y.
+; The source line is |07E19F| LDA.w FlagFor6BLowNibble,Y.
 FlagFor6BLowNibble:
 |07E05B| db $08 ; ◥
 |07E05C| db $04 ; ◤
@@ -19594,6 +21116,11 @@ FlagFor6BLowNibble:
 
 ;===================================================================================================
 
+; Slope height table. FlagMovingIntoSlopes_Vertical loads a byte and subtracts the pixel offset into $00
+; FlagMovingIntoSlopes_Vertical indexes Y as 2, or 3 when $0C AND $04 is zero, then ORs the byte with $10 and TSBs $6B. FlagMovingIntoSlopes_Horizontal indexes Y as 0, or 1 when $6E AND $02 is zero, then ORs the byte with $20 and TSBs $6B.
+; The source line is |07BAEC| JSR FlagMovingIntoSlopes_Vertical.
+; The source line is |07C0E6| JSR FlagMovingIntoSlopes_Vertical.
+; The source line is |07CCF6| JSR FlagMovingIntoSlopes_Vertical.
 FlagMovingIntoSlopes_Vertical:
 |07E05F| LDA.b $51
 |07E061| AND.b #$07
@@ -19730,6 +21257,10 @@ FlagMovingIntoSlopes_Vertical:
 
 ;===================================================================================================
 
+; FlagMovingIntoSlopes_Vertical indexes Y as 2, or 3 when $0C AND $04 is zero, then ORs the byte with $10 and TSBs $6B. FlagMovingIntoSlopes_Horizontal indexes Y as 0, or 1 when $6E AND $02 is zero, then ORs the byte with $20 and TSBs $6B.
+; The source line is |07C596| JSR FlagMovingIntoSlopes_Horizontal.
+; The source line is |07CB24| JSR FlagMovingIntoSlopes_Horizontal.
+; The source line is |07CCC4| JSR FlagMovingIntoSlopes_Horizontal.
 FlagMovingIntoSlopes_Horizontal:
 |07E0FB| LDA.b $22
 
@@ -19882,6 +21413,8 @@ FlagMovingIntoSlopes_Horizontal:
 
 ;===================================================================================================
 
+; Code. STZ.b $67; LDY.b #$08; LDA.b $27; BEQ .no_vertical_recoil; BMI .negative_vertical_recoil; LDY.b #$04; .negative_vertical_recoil; JSR .handle_axis; .no_vertical_recoil; LDY.b #$02; LDA.b $28; BEQ .no_horizontal_recoil; BMI .handle_axis; LDY.b #$01; .handle_axis; TYA; ORA.b $67; STA.b $67; STA.b $26; .no_horizontal_recoil; LDA.b $6B; AND.b #$0C; BEQ .dont_invert; LDA.b $6B; AND.b #$03; BEQ .dont_invert; LDA.b $5D; CMP.b #$02 (LINKSTATE 02); BNE .dont_invert; LDA.b $28; EOR.b #$FF; INC A; STA.b $28; LDA.b $27; EOR.b #$FF; INC A; STA.b $27; .dont_invert; LDA.b $6C; CMP.b #$01; BNE .not_in_vertical_door; LDA.b $26; AND.b #$0C; STA.b $26; LDA.b $67; AND.b #$0C; STA.b $67; STZ.b $28; .not_in_vertical_door; LDA.b $6C; CMP.b #$02; BNE .exit; LDA.b $26; AND.b #$03; STA.b $26; LDA.b $67; AND.b #$03; STA.b $67; STZ.b $27; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |078711| JSR HandleLinkRecoiling.
 HandleLinkRecoiling:
 |07E1A7| STZ.b $67
 
@@ -19977,6 +21510,8 @@ HandleLinkRecoiling:
 
 ;===================================================================================================
 
+; Data. db $18 (0x00 - walking on ground); db $10 (0x01 - walking diagonally); db $0A (0x02 - walking on stairs); db $18 (0x03 - walking on stairs diagonally, but it's impossible to reach); db $10 (0x04 - slipping); db $08 (0x05 - slipping diagonally); db $08 (0x06 - tumbling / entering underworld); db $04 (0x07 - tumbling diagonally); db $0C (0x08 - pushing statue); db $10 (0x09 - pushing statue diagonally); db $09 (0x0A - intraroom stairs); db $19 (0x0B -); db $14 (0x0C - walking with sword out/carrying/sloshing); db $0D (0x0D - walking with sword out/carrying/sloshing diagonally); db $10 (0x0E - sword out/carry sloshing); db $08 (0x0F - sword out/carry sloshing diagonally); db $40 (0x10 - dashing); db $2A (0x11 - dashing diagonally); db $10 (0x12 - pushing block); db $08 (0x13 - pushing block diagonally); db $04 (0x14 - pulling statue/walking to triforce); db $02 (0x15 - pulling statue diagonally); db $30 (0x16 - slosh dashing); db $18 (0x17 - slosh dashing diagonally); db $20 (0x18 - dashing on ice); db $15 (0x19 - dashing on ice diagonally); db $F0 (0x1A -); db $00 (0x1B -); db $F0 (0x1C -); db $01 (0x1D -).
+; The source line is |07E319| LDA.w SubVelocityValues,X.
 SubVelocityValues:
 |07E210| db $18 ; 0x00 - walking on ground
 |07E211| db $10 ; 0x01 - walking diagonally
@@ -20011,6 +21546,24 @@ SubVelocityValues:
 
 ;===================================================================================================
 
+; this all appears to prevent Link from moving
+; by setting everything to his coordinates
+; dashing on ice
+; +1 if moving diagonally
+; The source line is |028B47| JSL HandleLinkVelocity.
+; The source line is |028E1E| JSL HandleLinkVelocity.
+; The source line is |028E9A| JSL HandleLinkVelocity.
+; The source line is |029289| JSL HandleLinkVelocity.
+; The source line is |02989B| JSL HandleLinkVelocity.
+; The source line is |029F0C| JSL HandleLinkVelocity.
+; The source line is |0782B8| JSL HandleLinkVelocity.
+; The source line is |078469| JSL HandleLinkVelocity.
+; The source line is |079146| JSL HandleLinkVelocity.
+; The source line is |079415| JSL HandleLinkVelocity.
+; The source line is |07954A| JSL HandleLinkVelocity.
+; The source line is |079763| JSL HandleLinkVelocity.
+; The source line is |07A86B| JSL HandleLinkVelocity.
+; The source line is |1EFCF8| JSL HandleLinkVelocity.
 HandleLinkVelocity:
 |07E22E| PHB
 |07E22F| PHK
@@ -20278,6 +21831,17 @@ HandleLinkVelocity:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; .cache_full_coords; LDA.b $20; STA.b $00; STA.b $3E; LDA.b $22; STA.b $01; STA.b $3F; LDA.b $21; STA.b $02; STA.b $40; LDA.b $23; STA.b $03; STA.b $41; LDA.b $5D; CMP.b #$0A (LINKSTATE 0A); BEQ .quaking; LDA.w $02F5; CMP.b #$02; BEQ HandleLinkVelocityAndSandDrag; .quaking; LDY.b #$02; LDX.b #$04; LDA.b $4D; BNE .next_direction; LDY.b #$01; LDX.b #$02; .next_direction; LDA.w $0027,Y; ASL A; ASL A; ASL A; ASL A; CLC; ADC.w $002A,Y; STA.w $002A,Y; PHY; PHP; LDA.w $0027,Y; LSR A; LSR A; LSR A; LSR A; CMP.b #$08; LDY.b #$00; BCC .positive_velocity; ORA.b #$F0; LDY.b #$FF; .positive_velocity; PLP; ADC.b $20,X; STA.b $20,X; TYA; ADC.b $21,X; STA.b $21,X; PLY; DEY; DEX; DEX; BPL .next_direction; JSR HandleLinkMovingFloor; JSR ApplyConveyorToLink; BRA HandleLinkVelocityAndSandDrag. This body has no RTS, RTL, or RTI. The last instruction is BRA HandleLinkVelocityAndSandDrag.
+; The source line is |07883B| JSL FinalizeMovement.
+; The source line is |07898A| JSL FinalizeMovement.
+; The source line is |078A16| JSL FinalizeMovement.
+; The source line is |078DCA| JSL FinalizeMovement.
+; The source line is |07A6ED| JSL FinalizeMovement.
+; The source line is |07AD32| JSL FinalizeMovement.
+; The source line is |07B4D0| JSL FinalizeMovement.
+; The source line is |07F2EA| JSL FinalizeMovement.
+; The source line is |07F3B6| JSL FinalizeMovement.
+; The source line is |07F3FF| JSL FinalizeMovement.
 #FinalizeMovement:
 |07E359| PHB
 |07E35A| PHK
@@ -20373,6 +21937,8 @@ HandleLinkVelocity:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB. This body has no RTS, RTL, or RTI. The last instruction is PLB, so this path continues past the body window.
+; The source line is |0790B4| JSL HandleLinkVelocityAndSandDrag_long.
 HandleLinkVelocityAndSandDrag_long:
 |07E3C6| PHB
 |07E3C7| PHK
@@ -20380,6 +21946,11 @@ HandleLinkVelocityAndSandDrag_long:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $20; CLC; ADC.w $0B7E; STA.b $20; LDA.b $22; CLC; ADC.w $0B7C; STA.b $22; SEP #$20; LDA.b $20; SEC; SBC.b $00; STA.b $30; LDA.b $22; SEC; SBC.b $01; STA.b $31. This body has no RTS, RTL, or RTI. The last instruction is STA.b $31, so this path continues past the body window.
+; The source line is |07E25A| BRL HandleLinkVelocityAndSandDrag.
+; The source line is |07E37F| BEQ HandleLinkVelocityAndSandDrag.
+; The source line is |07E3C4| BRA HandleLinkVelocityAndSandDrag.
+; The source line is |07E527| BRL HandleLinkVelocityAndSandDrag.
 HandleLinkVelocityAndSandDrag:
 |07E3C9| REP #$20
 
@@ -20407,6 +21978,8 @@ HandleLinkVelocityAndSandDrag:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. SEP #$20; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |07E291| BRL EXIT_07E3EB.
 #EXIT_07E3EB:
 |07E3EB| SEP #$20
 
@@ -20416,17 +21989,23 @@ HandleLinkVelocityAndSandDrag:
 
 ;===================================================================================================
 
+; Data. dw   8, -12,  -8, -16; dw   4,  -6, -12,  -6; dw  10, -16, -12,  -6.
+; The source line is |07E442| LDA.w SwimmingAccelAndThrustChange,Y.
 SwimmingAccelAndThrustChange:
 |07E3EF| dw   8, -12,  -8, -16
 |07E3F7| dw   4,  -6, -12,  -6
 |07E3FF| dw  10, -16, -12,  -6
 
+; Indexed by X when the thrust value is zero or not positive. The loaded byte is ANDed with $67, and the result is stored in $67 and $26.
+; The source line is |07E44D| LDA.w SwimmingThrustDirectionMask,X.
 SwimmingThrustDirectionMask:
 |07E407| db $F3
 |07E408| db $FF
 |07E409| db $FC
 |07E40A| db $FF
 
+; Indexed by X plus $0338,X, doubled, on the positive-thrust path. The loaded word is ORed with $67 and stored in $67.
+; The source line is |07E47F| LDA.w SwimmingThrustDirectionBit,Y.
 SwimmingThrustDirectionBit:
 |07E40B| dw $0008
 |07E40D| dw $0004
@@ -20435,6 +22014,9 @@ SwimmingThrustDirectionBit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. STZ.b $27; STZ.b $28; REP #$20; LDX.b #$02; .next_direction; STZ.b $08,X; DEC.w $0326,X; BPL .positive_momentum; LDA.w #$0001; STA.w $032B,X; STZ.w $0326,X; .positive_momentum; LDA.w $032B,X; ASL A; TAY; LDA.w $034A; AND.w #$00FF; BEQ .not_on_ice; ASL A; ASL A; ASL A; STA.b $00; TYA; CLC; ADC.b $00; TAY; .not_on_ice; LDA.w SwimmingAccelAndThrustChange,Y; CLC; ADC.w $033C,X; BEQ .zero_thrust; BPL .positive_thrust; .zero_thrust; LDA.w SwimmingThrustDirectionMask,X; AND.b $67; STA.b $67; STA.b $26; LDA.w $032B,X; CMP.w #$0002; BNE .not_maxed; STZ.w $032B,X; LDA.w MaxSwimAcceleration; STA.w $0334,X; LDA.w #$0002; BRA .set_accel_and_thrust; .not_maxed; LDA.w #$0000; STA.w $0334,X; STA.w $032B,X; BRA .set_accel_and_thrust; .positive_thrust; PHA; TXA; CLC; ADC.w $0338,X; ASL A; TAY; LDA.w SwimmingThrustDirectionBit,Y; ORA.b $67; STA.b $67; PLA; CMP.w $0334,X; BCC .set_accel_and_thrust; LDA.w $0334,X; .set_accel_and_thrust; STA.w $033C,X; STA.b $08,X; LDA.b $6A; BEQ .not_pressing_diagonally; LDA.b $08,X; LSR A; LSR A; STA.b $00; LDA.b $08,X; SEC; SBC.b $00; STA.b $08,X; .not_pressing_diagonally; LDA.w $0338,X; AND.w #$00FF; BNE .positive_subpixel_adjuster; LDA.b $08,X; EOR.w #$FFFF; INC A; STA.b $08,X; .positive_subpixel_adjuster; DEX; DEX; BMI .continue; BRL .next_direction; .continue; SEP #$20; LDA.b $20; STA.b $00; STA.b $3E; LDA.b $22; STA.b $01; STA.b $3F; LDA.b $21; STA.b $02; STA.b $40; LDA.b $23; STA.b $03; STA.b $41; LDY.b #$01; LDX.b #$02; .next_subpixel; LDA.b $08,X; CLC; ADC.w $002A,Y; STA.w $002A,Y; PHY; PHP; LDA.b $09,X; CMP.b #$08; LDY.b #$00; BCC .positive_y_subpixeling; ORA.b #$F0; LDY.b #$FF; .positive_y_subpixeling; PLP; ADC.b $20,X; STA.b $20,X; TYA; ADC.b $21,X; STA.b $21,X; PLY; LDA.b $08,X; LSR A (/16); LSR A; LSR A; LSR A; STA.b $08,X; LDA.b $09,X; BPL .positive_x_subpixeling; EOR.b #$FF; INC A; .positive_x_subpixeling; ASL A (x16); ASL A; ASL A; ASL A; ORA.b $08,X; STA.w $0027,Y; DEY; DEX; DEX; BPL .next_subpixel; LDA.w $046C; CMP.b #$04; BNE .no_moving_floor; JSR ApplyMovingFloorToLink; .no_moving_floor; STZ.b $68; STZ.b $69; BRL HandleLinkVelocityAndSandDrag. This body has no RTS, RTL, or RTI. The last instruction is BRL HandleLinkVelocityAndSandDrag.
+; The source line is |07E273| BRL HandleSwimStrokeAndSubpixels.
+; The source line is |07E57B| BRL HandleSwimStrokeAndSubpixels.continue.
 HandleSwimStrokeAndSubpixels:
 |07E413| STZ.b $27
 |07E415| STZ.b $28
@@ -20661,13 +22243,15 @@ HandleSwimStrokeAndSubpixels:
 
 ;===================================================================================================
 
+; No label references these two words.
 UNREACHABLE_07E52A:
 |07E52A| dw $0040, $0010
 
 ;===================================================================================================
-; Unreachable through normal gameplay.
+; Reads the d-pad, sets a speed from $0351, clears direction scratch values, and finds the pressed direction bit. Speed $80, or $50 when $0351 is nonzero, is stored only when the d-pad bits are nonzero.
 ; But interesting...
 ;===================================================================================================
+; The source line is |07E284| BRL DashInPlace.
 DashInPlace:
 |07E52E| STZ.b $00
 |07E530| STZ.b $01
@@ -20748,6 +22332,9 @@ DashInPlace:
 
 ;===================================================================================================
 
+; Code. LDA.w $046C; BEQ EXIT_07E5CC; LDA.b $24; BEQ .grounded; CMP.b #$FF; BNE EXIT_07E5CC; .grounded; LDA.w $0322; AND.b #$03; CMP.b #$03; BNE EXIT_07E5CC; LDA.b $5D; CMP.b #$13 (LINKSTATE 13); BEQ EXIT_07E5CC; LDY.b #$08; LDA.w $0310; BEQ .no_floor_y_velocity; BMI .negative_floor_y_velocity; LDY.b #$04; .negative_floor_y_velocity; TYA; TSB.b $67; .no_floor_y_velocity; LDY.b #$02; LDA.w $0312; BEQ ApplyMovingFloorToLink; BMI .negative_floor_x_velocity; LDY.b #$01; .negative_floor_x_velocity; TYA; TSB.b $67. This body has no RTS, RTL, or RTI. The last instruction is TSB.b $67, so this path continues past the body window.
+; The source line is |0790A9| JSR HandleLinkMovingFloor.
+; The source line is |07E3BE| JSR HandleLinkMovingFloor.
 HandleLinkMovingFloor:
 |07E57E| LDA.w $046C
 |07E581| BEQ EXIT_07E5CC
@@ -20795,6 +22382,9 @@ HandleLinkMovingFloor:
 
 ;===================================================================================================
 
+; Code. STZ.b $6A; REP #$20; LDA.b $20; CLC; ADC.w $0310; STA.b $20; LDA.b $22; CLC; ADC.w $0312; STA.b $22; SEP #$20. This body has no RTS, RTL, or RTI. The last instruction is SEP #$20, so this path continues past the body window.
+; The source line is |07E520| JSR ApplyMovingFloorToLink.
+; The source line is |07E5AD| BEQ ApplyMovingFloorToLink.
 ApplyMovingFloorToLink:
 |07E5B6| STZ.b $6A
 
@@ -20814,6 +22404,17 @@ ApplyMovingFloorToLink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. RTS. Return instructions in this body: RTS. The body window also contains pool ApplyConveyorToLink, which is named for a later label and is not this label's data.
+; The source line is |07E581| BEQ EXIT_07E5CC.
+; The source line is |07E589| BNE EXIT_07E5CC.
+; The source line is |07E592| BNE EXIT_07E5CC.
+; The source line is |07E598| BEQ EXIT_07E5CC.
+; The source line is |07E5DC| BEQ EXIT_07E5CC.
+; The source line is |07E5E4| BNE EXIT_07E5CC.
+; The source line is |07E5EB| BNE EXIT_07E5CC.
+; The source line is |07E5F1| BEQ EXIT_07E5CC.
+; The source line is |07E5F5| BNE EXIT_07E5CC.
+; The source line is |07E60C| BNE EXIT_07E5CC.
 #EXIT_07E5CC:
 |07E5CC| RTS
 
@@ -20844,6 +22445,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; When DASHSTOP ($02F1) is $20, skip the conveyor if its direction bit is set in WALKDIR ($67)
+; The source line is |0790AC| JSR ApplyConveyorToLink.
+; The source line is |07E3C1| JSR ApplyConveyorToLink.
 ApplyConveyorToLink:
 |07E5D9| LDA.w $03F3
 |07E5DC| BEQ EXIT_07E5CC
@@ -20871,8 +22475,8 @@ ApplyConveyorToLink:
 |07E5F7| LDA.w $0372
 |07E5FA| BEQ .run_conveyor
 
-; TODO what does this do???
-|07E5FC| LDA.w $02F1
+; When DASHSTOP ($02F1) is $20, skip the conveyor if its direction bit is set in WALKDIR ($67)
+|07E5FC| LDA.w $02F1 ; DASHSTOP
 |07E5FF| CMP.b #$20
 |07E601| BNE .run_conveyor
 
@@ -20955,12 +22559,19 @@ ApplyConveyorToLink:
 
 ;===================================================================================================
 
+; Data. db $08, $04, $02, $01.
+; The source line is |07E6C6| AND.w DominantDiagonalDirection,X.
+; The source line is |07E801| AND.w DominantDiagonalDirection,X.
 DominantDiagonalDirection:
 |07E65A| db $08, $04, $02, $01
 
 ;===================================================================================================
-; TODO are others reachable?
+; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny and stored in $00 as the animation timer.
+; Index is $2F>>1, plus 4 when $5E is $06 or when ICEFLOOR is nonzero and JOY1AALL low nibble is nonzero, or $0C for straight stair doors and grabbing. If ICEFLOOR is nonzero and JOY1AALL low nibble is zero, the add is skipped.
+; TODO: whether the unlabeled $02 entries are reachable
 ;===================================================================================================
+; The source line is |07E75B| LDA.w WalkAnimationTimer_other,X.
+; The source line is |07E7C4| LDA.w WalkAnimationTimer_other,X.
 WalkAnimationTimer_other:
 |07E65E| db $04 ; bunny/carry walk up
 |07E65F| db $04 ; bunny/carry walk down
@@ -20981,6 +22592,8 @@ WalkAnimationTimer_other:
 
 ;===================================================================================================
 
+; Data. db $01, $02, $03, $02, $02, $02, $03, $02 (walk); db $01 (used both by walk and on ice, but not for entering underworld); db $01, $02, $01, $01, $01, $02, $01, $02 (entering underworld/ice); db $02, $03, $02, $02, $02, $03, $02 (ice+underworld entrance - impossible?).
+; The source line is |07E798| LDA.w WalkAnimationTimer,X.
 WalkAnimationTimer:
 |07E66E| db $01, $02, $03, $02, $02, $02, $03, $02 ; walk
 |07E676| db $01 ; used both by walk and on ice, but not for entering underworld
@@ -20989,6 +22602,8 @@ WalkAnimationTimer:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.b #$04; STA.b $26; BRA HandleLinkAnimation_MainEntry. This body has no RTS, RTL, or RTI. The last instruction is BRA HandleLinkAnimation_MainEntry.
+; The source line is |02AB8E| JSL HandleLinkAnimation_SetFacingDown.
 HandleLinkAnimation_SetFacingDown:
 |07E686| PHB
 |07E687| PHK
@@ -21001,6 +22616,32 @@ HandleLinkAnimation_SetFacingDown:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB. This body has no RTS, RTL, or RTI. The last instruction is PLB, so this path continues past the body window.
+; The source line is |02888C| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028946| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028B4E| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028E29| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |028EA5| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |029226| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02928D| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |0298BD| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |029F10| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02AAD9| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02ABC1| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02C0A8| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02C17A| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |02C1DB| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |0782BF| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |078470| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |078549| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |0788FC| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07908D| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07914D| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07918A| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07940E| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |07976A| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |1EFCB9| JSL HandleLinkAnimation_FullLongEntry.
+; The source line is |1EFCFC| JSL HandleLinkAnimation_FullLongEntry.
 HandleLinkAnimation_FullLongEntry:
 |07E68F| PHB
 |07E690| PHK
@@ -21008,6 +22649,8 @@ HandleLinkAnimation_FullLongEntry:
 
 ;===================================================================================================
 
+; Code. LDA.b $5D; CMP.b #$04 (LINKSTATE 04); BNE .not_swimming; BRL HandleLinkAnimation_Swimming; .not_swimming; LDA.b $26; BNE .not_moving; BRL .exit; .not_moving; STA.b $00; LDA.w $034A; BEQ .not_on_ice_a; LDA.w $0340; STA.b $00; .not_on_ice_a; LDA.b $50; BNE .check_dashing; LDA.b $6A; BEQ .no_diagonal; LDA.b $6C; BEQ .not_in_door; ASL A; AND.b #$FC; TAY; BRA .door_or_not_pressing_vertical; .not_in_door; LDA.b $2F; LSR A; TAX; LDA.b $00; AND.w DominantDiagonalDirection,X; BNE .check_dashing; .no_diagonal; LDY.b #$04; LDA.b $00; AND.b #$0C; BEQ .door_or_not_pressing_vertical; LDY.b #$00; .door_or_not_pressing_vertical; CPY.b #$04; BEQ .was_pressing_a_vertical; LDA.b $00; AND.b #$04; BNE .opposite_on_axis; BRA .set_direction; .was_pressing_a_vertical; LDA.b $00; AND.b #$01; BEQ .set_direction; .opposite_on_axis; INY; INY; .set_direction; STY.b $2F; BRA .check_dashing. This body has no RTS, RTL, or RTI. The last instruction is BRA .check_dashing. These local targets are branched to but are not defined in this body window: .exit, .check_dashing.
+; The source line is |07E68D| BRA HandleLinkAnimation_MainEntry.
 HandleLinkAnimation_MainEntry:
 |07E692| LDA.b $5D
 |07E694| CMP.b #$04 ; LINKSTATE 04
@@ -21098,6 +22741,10 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; check if on ice
+; The source line is |07F2EE| JSL HandleLinkAnimation_StartWithDash.
+; The source line is |07F3BA| JSL HandleLinkAnimation_StartWithDash.
+; The source line is |07F403| JSL HandleLinkAnimation_StartWithDash.
 #HandleLinkAnimation_StartWithDash:
 |07E6ED| PHB
 |07E6EE| PHK
@@ -21197,6 +22844,13 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny and stored in $00 as the animation timer.
+; Index is $2F>>1, plus 4 when $5E is $06 or when ICEFLOOR is nonzero and JOY1AALL low nibble is nonzero, or $0C for straight stair doors and grabbing. If ICEFLOOR is nonzero and JOY1AALL low nibble is zero, the add is skipped.
+; The source line is |07E726| BEQ HandleLinkAnimation_General.
+; The source line is |07E732| BRA HandleLinkAnimation_General.
+; The source line is |07E739| BNE HandleLinkAnimation_General.
+; The source line is |07E743| BRA HandleLinkAnimation_General.
+; The source line is |07E748| BNE HandleLinkAnimation_General.
 #HandleLinkAnimation_General:
 |07E74E| LDA.b $2E
 |07E750| CMP.b #$06
@@ -21237,6 +22891,8 @@ HandleLinkAnimation_MainEntry:
 
 ;===================================================================================================
 
+; Code. LDX.b $2E; LDA.b $5E; CMP.b #$06; BNE .not_walking_into_dungeon; TXA; CLC; ADC.b #$08; TAX; .not_walking_into_dungeon; LDA.w $034A; BEQ .not_on_ice; TXA; CLC; ADC.b #$08; TAX; .not_on_ice; LDA.w $02F5; CMP.b #$02; BEQ EXIT_07E7E1 (why so far?); LDA.w WalkAnimationTimer,X; STA.b $00; LDA.b $2D; CLC; ADC.b #$01; STA.b $2D; CMP.b $00; BCC .exit; STZ.b $2D; LDA.b $2E; INC A; CMP.b #$09; BNE .dont_reset_step; LDA.b #$01; .dont_reset_step; STA.b $2E; .exit; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |07E74C| BEQ HandleLinkAnimation_SwordPrimed.
 HandleLinkAnimation_SwordPrimed:
 |07E77A| LDX.b $2E
 
@@ -21293,6 +22949,9 @@ HandleLinkAnimation_SwordPrimed:
 
 ;===================================================================================================
 
+; Loaded by HandleLinkAnimation_General and HandleLinkAnimation_Bunny and stored in $00 as the animation timer.
+; Index is $2F>>1, plus 4 when $5E is $06 or when ICEFLOOR is nonzero and JOY1AALL low nibble is nonzero, or $0C for straight stair doors and grabbing. If ICEFLOOR is nonzero and JOY1AALL low nibble is zero, the add is skipped.
+; The source line is |07E71F| BRL HandleLinkAnimation_Bunny.
 HandleLinkAnimation_Bunny:
 |07E7B7| LDA.b $2E
 |07E7B9| CMP.b #$04
@@ -21328,6 +22987,9 @@ HandleLinkAnimation_Bunny:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. PLB; RTL. Return instructions in this body: RTL.
+; The source line is |07E796| BEQ EXIT_07E7E1.
+; The source line is |07E7D2| BCC EXIT_07E7E1.
 #EXIT_07E7E1:
 |07E7E1| PLB
 
@@ -21335,6 +22997,8 @@ HandleLinkAnimation_Bunny:
 
 ;===================================================================================================
 
+; Code. LDA.w $0340; BEQ .exit; LDA.b $50; BNE .exit; LDA.b $6A; BEQ .not_moving; LDA.b $6C; BEQ .not_in_door; ASL A; AND.b #$FC; TAY; BRA .continue; .not_in_door; LDA.b $2F; LSR A; TAX; LDA.w $0340; AND.w DominantDiagonalDirection,X; BNE .exit; .not_moving; LDY.b #$04; LDA.w $0340; AND.b #$0C; BEQ .continue; LDY.b #$00; .continue; CPY.b #$04; BEQ .going_horizontally; LDA.w $0340; AND.b #$04; BNE .advance_direction; BRA .set_direction; .going_horizontally; LDA.w $0340; AND.b #$01; BEQ .set_direction; .advance_direction; INY; INY; .set_direction; STY.b $2F; .exit; PLB; RTL. Return instructions in this body: RTL. The body window also contains pool HandleLinkAnimation_Dash, which is named for a later label and is not this label's data.
+; The source line is |07E698| BRL HandleLinkAnimation_Swimming.
 HandleLinkAnimation_Swimming:
 |07E7E3| LDA.w $0340
 |07E7E6| BEQ .exit
@@ -21405,6 +23069,8 @@ HandleLinkAnimation_Swimming:
 
 pool HandleLinkAnimation_Dash
 
+; HandleLinkAnimation_Dash selects an index from $0374 against .thresholds, then loads
+; .timers_a_idk (index shifted left 3) or .timers_charge and compares that byte with the incremented $2D counter.
 ; TODO how to get most of these values?
 .timers_a_idk
 |07E82B| db $03, $03, $05, $03, $03, $03, $05, $03
@@ -21429,6 +23095,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; HandleLinkAnimation_Dash selects an index from $0374 against .thresholds, then loads
+; .timers_a_idk (index shifted left 3) or .timers_charge and compares that byte with the incremented $2D counter.
+; The source line is |07E6F5| BRL HandleLinkAnimation_Dash.
 HandleLinkAnimation_Dash:
 |07E878| LDX.b #$06
 
@@ -21520,6 +23189,19 @@ HandleLinkAnimation_Dash:
 
 ;===================================================================================================
 
+; Code. LDA.b $1B; BEQ .not_indoors; LDA.b $6C; BEQ .not_in_a_door; JML HandleDoorTransitions (tail jump; callers used JSR, and that routine returns with RTS); .not_in_a_door; JSL ApplyLinksMovementToCamera; .not_indoors; RTS. Return instructions in this body: RTS.
+; The source line is |0782CF| JSR HandleIndoorCameraAndDoors.
+; The source line is |078477| JSR HandleIndoorCameraAndDoors.
+; The source line is |078550| JSR HandleIndoorCameraAndDoors.
+; The source line is |07884B| JSR HandleIndoorCameraAndDoors.
+; The source line is |0790C9| JSR HandleIndoorCameraAndDoors.
+; The source line is |079154| JSR HandleIndoorCameraAndDoors.
+; The source line is |079771| JSR HandleIndoorCameraAndDoors.
+; The source line is |07A879| JSR HandleIndoorCameraAndDoors.
+; The source line is |07ADA3| JSR HandleIndoorCameraAndDoors.
+; The source line is |07B4D7| JSR HandleIndoorCameraAndDoors.
+; The source line is |07F090| JSR HandleIndoorCameraAndDoors.
+; The source line is |07F40D| JSR HandleIndoorCameraAndDoors.
 HandleIndoorCameraAndDoors:
 |07E8D9| LDA.b $1B
 |07E8DB| BEQ .not_indoors
@@ -21527,7 +23209,7 @@ HandleIndoorCameraAndDoors:
 |07E8DD| LDA.b $6C
 |07E8DF| BEQ .not_in_a_door
 
-|07E8E1| JML HandleDoorTransitions ; [WTF] it's right there wtf just BRA
+|07E8E1| JML HandleDoorTransitions ; tail jump; callers used JSR, and that routine returns with RTS
 
 .not_in_a_door
 |07E8E5| JSL ApplyLinksMovementToCamera
@@ -21537,6 +23219,8 @@ HandleIndoorCameraAndDoors:
 
 ;===================================================================================================
 
+; Code. STZ.b $68; STZ.b $69; LDA.b $26; AND.b #$0C; BEQ .not_vertical; LDX.b $6C; CPX.b #$01; BNE .not_vertical; AND.b #$04; BEQ .going_up; REP #$20; LDA.b $20; CLC; ADC.w #$001C; STA.b $00; AND.w #$00FC; BNE .not_vertical; SEP #$20; LDA.b $01; SEC; SBC.b $40; STA.b $68; BRA .not_vertical; .going_up; REP #$20; LDA.b $20; SEC; SBC.w #$0012; STA.b $00; SEP #$20; LDA.b $01; SEC; SBC.b $40; STA.b $68; .not_vertical; SEP #$20; LDA.b $26; AND.b #$03; BEQ .not_horizontal; LDX.b $6C; CPX.b #$02; BNE .not_horizontal; AND.b #$01; BEQ .going_left; REP #$20; LDA.b $22; CLC; ADC.w #$0015; STA.b $00; AND.w #$00FC; BNE .not_horizontal; SEP #$20; LDA.b $01; SEC; SBC.b $41; STA.b $69; BRA .not_horizontal; .going_left; REP #$20; LDA.b $22; SEC; SBC.w #$0008; STA.b $00; SEP #$20; LDA.b $01; SEC; SBC.b $41; STA.b $69; .not_horizontal; SEP #$20; LDA.b $69; BEQ .transitioning_vertically; BMI .transitioning_west; STZ.w $030B; STZ.w $0308; STZ.w $0309; STZ.w $0376; JSL HandleEdgeTransitionMovementEast_Right8; RTS; .transitioning_west; STZ.w $030B; STZ.w $0308; STZ.w $0309; STZ.w $0376; JSL HandleEdgeTransitionMovementWest_Left8; RTS; .transitioning_vertically; LDA.b $68; BEQ .exit; BPL .transitioning_south; STZ.w $030B; STZ.w $0308; STZ.w $0309; STZ.w $0376; JSL HandleEdgeTransitionMovementNorth; RTS; .transitioning_south; STZ.w $030B; STZ.w $0308; STZ.w $0309; STZ.w $0376; JSL HandleEdgeTransitionMovementSouth_Down16; .exit; RTS. Return instructions in this body: RTS.
+; The source line is |07E8E1| JML HandleDoorTransitions.
 HandleDoorTransitions:
 |07E8EA| STZ.b $68
 |07E8EC| STZ.b $69
@@ -21697,6 +23381,11 @@ HandleDoorTransitions:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.b $21; SEC; SBC.b $40; STA.b $68; LDA.b $23; SEC; SBC.b $41; STA.b $69; LDA.b $69 (you already have it, doofus); BEQ .check_y_movement; BMI .moved_left; .moved_right; JSL AdjustQuadrantAndCamera_right; BRA .check_y_movement; .moved_left; JSL AdjustQuadrantAndCamera_left; .check_y_movement; LDA.b $68; BEQ .done; BPL .moved_down; .moved_up; JSL AdjustQuadrantAndCamera_up; PLB; RTL; .moved_down; JSL AdjustQuadrantAndCamera_down; .done; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |028E22| JSL ApplyLinksMovementToCamera.
+; The source line is |028E9E| JSL ApplyLinksMovementToCamera.
+; The source line is |07941C| JSL ApplyLinksMovementToCamera.
+; The source line is |07E8E5| JSL ApplyLinksMovementToCamera.
 ApplyLinksMovementToCamera:
 |07E9BC| PHB
 |07E9BD| PHK
@@ -21750,6 +23439,8 @@ ApplyLinksMovementToCamera:
 
 ;===================================================================================================
 
+; Code. JSL CleanUpAndPrepDesertPrayerHDMA; PHB; PHK; PLB; REP #$20; LDA.w #$0026; STA.w $067C; SEP #$20; STZ.w $067E; JSL BuildPrayerHDMATable; INC.b $B0; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |00F8C6| JSL InitializePrayerIris.
 InitializePrayerIris:
 |07E9EF| JSL CleanUpAndPrepDesertPrayerHDMA
 
@@ -21776,12 +23467,16 @@ InitializePrayerIris:
 
 ;===================================================================================================
 
+; Data. db $16, $16, $16, $40, $01.
+; The source line is |07EBBC| LDA.w DesertPrayerAnimationTimer,X.
 DesertPrayerAnimationTimer:
 |07EA0B| db $16, $16, $16, $40, $01
 
 ;---------------------------------------------------------------------------------------------------
 ; $067C = tightness
 ; $0676 = location of Link on screen
+; The source line is |00F8E4| JSL BuildPrayerHDMATable.
+; The source line is |07EA03| JSL BuildPrayerHDMATable.
 BuildPrayerHDMATable:
 |07EA10| PHB
 |07EA11| PHK
@@ -21827,6 +23522,8 @@ BuildPrayerHDMATable:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0100; STA.b $00; STA.b $02; LDA.w $0674; BMI .link_too_high; LDA.b $04; CMP.w $0674; BCC .add_empty_table_entry; CMP.w $0676; BCS .add_empty_table_entry; .link_too_high; LDA.w $067C; CMP.w $067A; BCS .add_iris_table_entry; LDA.w #$0001; STA.w $067A; STZ.w $0674; LDA.w $0676; STA.b $04; CMP.w #$00E1; BCC .add_empty_table_entry; BRL DesertHDMATableFinished; .add_iris_table_entry; JSR DesertHDMACalculateIrisShapeLine; LDA.b $06; BNE .dont_turn_into_blank_line; STZ.w $0674; BRA .calculate_index; .dont_turn_into_blank_line; LDA.b $08; CLC; ADC.w $0670; STA.b $02; LDA.w $0670; SEC; SBC.b $08; STA.b $00; .calculate_index; LDA.w $067A; AND.w #$00FF; STA.b $0A; LDA.b $0E; SEC; SBC.b $0A; DEC A; ASL A; TAX; BRA .add_from_iris; .add_empty_table_entry; LDA.b $04; DEC A; ASL A; TAX; .add_from_iris; LDA.b $00; TAY; BMI .use_zero_a; AND.w #$FF00; BEQ .not_zero_a; CMP.w #$0100; BNE .use_zero_a; LDY.w #$00FF; BRA .not_zero_a; .use_zero_a; LDY.w #$0000; .not_zero_a; TYA; AND.w #$00FF; STA.b $06; LDA.b $02; TAY; AND.w #$FF00; BEQ .not_zero_b; AND.w #$FF00; BEQ .use_zero_b; LDY.w #$00FF; BRA .not_zero_b; .use_zero_b; LDY.w #$0000; .not_zero_b; TYA; AND.w #$00FF; XBA; ORA.b $06; STA.b $06; CPX.w #$01C0; BCS .dont_add_line_a; CMP.w #$FFFF; BNE .add_as_is_a; LDA.w #$00FF; .add_as_is_a; STA.w $1B00,X; .dont_add_line_a; LDA.w $0674; BMI .fine_to_try_to_draw; LDA.b $04; CMP.w $0674; BCC .to_next; CMP.w $0676; BCS .to_next; .fine_to_try_to_draw; LDA.w $067A; AND.w #$00FF; DEC A; CLC; ADC.b $0E; TAX; DEC A; ASL A; CMP.w #$01C0; BCS .dont_add_line_b; TAX; LDA.b $06; CMP.w #$FFFF; BNE .add_as_is_b; LDA.w #$00FF; .add_as_is_b; STA.w $1B00,X; .dont_add_line_b; INC.w $067A; .to_next; INC.b $04; LDA.b $04; BMI .more_to_go; CMP.w #$00E1; BCS DesertHDMATableFinished; .more_to_go; BRL NextDesertHDMALine. This body has no RTS, RTL, or RTI. The last instruction is BRL NextDesertHDMALine.
+; The source line is |07EB3D| BRL NextDesertHDMALine.
 NextDesertHDMALine:
 |07EA4A| LDA.w #$0100
 |07EA4D| STA.b $00
@@ -22015,6 +23712,9 @@ NextDesertHDMALine:
 
 ;===================================================================================================
 
+; check for ABXY
+; The source line is |07EA7D| BRL DesertHDMATableFinished.
+; The source line is |07EB3B| BCS DesertHDMATableFinished.
 DesertHDMATableFinished:
 |07EB40| SEP #$30
 
@@ -22154,6 +23854,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. SEP #$30; LDA.w $067A; STA.w WRDIVH; STZ.w WRDIVL; LDA.w $067C; STA.w WRDIVB; NOP; NOP; NOP; NOP; NOP; NOP; REP #$20; LDA.w RDDIV; LSR A; SEP #$20; TAX; LDY.w .multiplier_closed,X; LDA.w $067E; BEQ .not_opening; LDY.w .multiplier_opening,X; .not_opening; STY.b $06; STY.w WRMPYA; LDA.w $067C; STA.w WRMPYB; NOP; NOP; NOP; NOP; LDA.w RDMPYH; STA.b $08; STZ.b $09; STZ.b $07; REP #$30; LDA.w $067E; AND.w #$00FF; BEQ .exit; ASL.b $08; .exit; RTS. Return instructions in this body: RTS. The body indexes .multiplier_closed, defined at bank_07.asm line 23496, before this label: bank_07.asm line 23497: db $FF, $FF, $FF, $FF, $FF, $FF, $FE, $FE; bank_07.asm line 23498: db $FD, $FD, $FC, $FC, $FB, $FA, $F9, $F8; bank_07.asm line 23499: db $F7, $F6, $F5, $F4, $F3, $F1, $F0, $EE; bank_07.asm line 23500: db $ED, $EB, $E9, $E8, $E6, $E4, $E2, $DF; bank_07.asm line 23501: db $DD, $DB, $D8, $D6, $D3, $D0, $CD, $CA; bank_07.asm line 23502: db $C7, $C4, $C1, $BD, $B9, $B6, $B1, $AD; bank_07.asm line 23503: db $A9, $A4, $9F, $9A, $95, $8F, $89, $82; bank_07.asm line 23504: db $7B, $74, $6C, $63, $59, $4D, $3F, $2D; bank_07.asm line 23505: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23506: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23507: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23508: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23509: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23510: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23511: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23512: db $00, $00, $00, $00, $00, $00, $00, $00; bank_07.asm line 23513: db $00. The body indexes .multiplier_opening, defined at bank_07.asm line 23477, before this label: bank_07.asm line 23478: db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF; bank_07.asm line 23479: db $FF, $FF, $FF, $FF, $FE, $FE, $FE, $FE; bank_07.asm line 23480: db $FD, $FD, $FD, $FD, $FC, $FC, $FC, $FB; bank_07.asm line 23481: db $FB, $FB, $FA, $FA, $F9, $F9, $F8, $F8; bank_07.asm line 23482: db $F7, $F7, $F6, $F6, $F5, $F5, $F4, $F3; bank_07.asm line 23483: db $F3, $F2, $F1, $F1, $F0, $EF, $EE, $EE; bank_07.asm line 23484: db $ED, $EC, $EB, $EA, $E9, $E9, $E8, $E7; bank_07.asm line 23485: db $E6, $E5, $E4, $E3, $E2, $E1, $DF, $DE; bank_07.asm line 23486: db $DD, $DC, $DB, $DA, $D8, $D7, $D6, $D5; bank_07.asm line 23487: db $D3, $D2, $D0, $CF, $CD, $CC, $CA, $C9; bank_07.asm line 23488: db $C7, $C6, $C4, $C2, $C1, $BF, $BD, $BB; bank_07.asm line 23489: db $B9, $B7, $B6, $B4, $B1, $AF, $AD, $AB; bank_07.asm line 23490: db $A9, $A7, $A4, $A2, $9F, $9D, $9A, $97; bank_07.asm line 23491: db $95, $92, $8F, $8C, $89, $86, $82, $7F; bank_07.asm line 23492: db $7B, $78, $74, $70, $6C, $67, $63, $5E; bank_07.asm line 23493: db $59, $53, $4D, $46, $3F, $37, $2D, $1F; bank_07.asm line 23494: db $00.
+; The source line is |07EA80| JSR DesertHDMACalculateIrisShapeLine.
 DesertHDMACalculateIrisShapeLine:
 |07ECC5| SEP #$30
 
@@ -22218,6 +23920,9 @@ DesertHDMACalculateIrisShapeLine:
 
 ;===================================================================================================
 
+; Code. LDX.b #$01; .next; LDA.w $05FC,X; BNE .taken; TYA; INC A; STA.w $05FC,X; CLC; RTS; .taken; DEX; BPL .next; SEC; RTS. Return instructions in this body: RTS.
+; The source line is |07BD5F| JSR FindFreeMovingBlockSlot.
+; The source line is |07C79C| JSR FindFreeMovingBlockSlot.
 FindFreeMovingBlockSlot:
 |07ED15| LDX.b #$01
 
@@ -22243,6 +23948,9 @@ FindFreeMovingBlockSlot:
 
 ;===================================================================================================
 
+; Code. PHX; STX.b $72; LDA.b $0E; PHA; REP #$20; LDA.w $0540,X; AND.w #$007E; ASL A; ASL A; STA.b $00; LDA.w $0540,X; AND.w #$1F80; LSR A; LSR A; LSR A; LSR A; STA.b $02; SEP #$20; LDA.b $0E; ASL A; TAX; LDA.b $00; STA.w $05E4,X; LDA.b $01; CLC; ADC.w $062D; STA.w $05E0,X; STA.b $01; LDA.b $02; STA.w $05F0,X; LDA.b $03; CLC; ADC.w $062F; STA.w $05EC,X; STA.b $03; STZ.w $05E8,X; STZ.w $05F4,X; LDA.b $AE; CMP.b #$26 (ROOMTAG 26); BEQ .dont_push; LDX.b $72; LDA.w $0500,X; BNE .dont_push; LDY.b #$00; JSR AttemptToPushTheBlock; BCC .do_the_push; .dont_push; PLA; TAX; STZ.w $05FC,X; PLX; SEC; RTS; .do_the_push; LDA.b #$22 (SFX2.22); JSR PlayLinkSFX2Panned; PLA; STA.b $0E; PLX; LDA.b #$01; STA.w $0500,X; CLC; RTS. Return instructions in this body: RTS.
+; The source line is |07BD69| JSR InitializePushBlock.
+; The source line is |07C7A6| JSR InitializePushBlock.
 InitializePushBlock:
 |07ED28| PHX
 
@@ -22339,6 +24047,8 @@ InitializePushBlock:
 
 ;===================================================================================================
 
+; Code. SEP #$30; PHB; PHK; PLB; LDA.b $11; BNE .exit; STY.b $00; LDX.b #$01; LDA.w $05FC,X; DEC A; ASL A; CMP.b $00; BEQ .matched; LDX.b #$00; .matched; TXA; ASL A; TAY; LDA.b #$09; STA.w $02C4; STZ.w $02C3; JSR PushBlock_ApplyVelocity; LDA.w $05F0,Y; STA.b $72; LDA.w $05EC,Y; STA.b $73; LDA.w $05E4,Y; STA.b $74; LDA.w $05E0,Y; STA.b $75; JSR PushBlock_HandleCollision; .exit; PLB; RTL. Return instructions in this body: RTL. The body window also contains pool PushBlock_HandleFalling, which is named for a later label and is not this label's data.
+; The source line is |01D7EA| JSL PushBlock_Slide.
 PushBlock_Slide:
 |07ED9E| SEP #$30
 
@@ -22403,6 +24113,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. SEP #$30; PHB; PHK; PLB; PHY; STY.b $0E; DEC.w $02C4; BPL .exit; INC.w $02C3; LDX.w $02C3; LDA.w .fall_timer,X; STA.w $02C4; CPX.b #$04; BNE .exit; TYX; STZ.w $0500,X; STZ.w $02C3; LDX.b #$01; LDA.w $05FC,X; DEC A; ASL A; CMP.b $0E; BEQ .matched; LDX.b #$00; .matched; STZ.w $05FC,X; .exit; PLY; PLB; RTL. Return instructions in this body: RTL. The body window also contains pool PushBlock_ApplyVelocity, which is named for a later label and is not this label's data. The body indexes .fall_timer, defined at bank_07.asm line 23767, before this label: bank_07.asm line 23768: db $09, $09, $09, $09, $09.
+; The source line is |01D807| JSL PushBlock_HandleFalling.
 PushBlock_HandleFalling:
 |07EDE2| SEP #$30
 
@@ -22467,6 +24179,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. STZ.b $27; STZ.b $28; LDA.w .block_speed; STA.b $0A; STA.b $0B; LDA.b #$03; STA.b $0C; LDA.b #$02; STA.b $0D; LDA.w $05F8,Y; LSR A; TAX; LDA.w .direction_mask,X; STA.b $00; LDX.b #$01; .next_direction_check; LDA.b $00; AND.b $0C; BEQ .skip_direction; AND.b $0D; BEQ .direction_positive; LDA.b $0A,X; EOR.b #$FF; INC A; STA.b $0A,X; .direction_positive; LDA.b $0A,X; STA.b $27,X; BRA .direction_found; .skip_direction; ASL.b $0C; ASL.b $0C; ASL.b $0D; ASL.b $0D; DEX; BPL .next_direction_check; .direction_found; LDA.b $27,X; ASL A (x16); ASL A; ASL A; ASL A; CLC; ADC.w $05F4,Y; STA.w $05F4,Y; PHP; CPX.b #$01; BEQ .push_block_horizontally; LDX.b #$00; LDA.b $27; LSR A (/16); LSR A; LSR A; LSR A; CMP.b #$08; BCC .pushing_down; ORA.b #$F0; LDX.b #$FF; .pushing_down; PLP; ADC.w $05F0,Y; STA.w $05F0,Y; TXA; ADC.w $05EC,Y; STA.w $05EC,Y; LDA.w $05F0,Y; AND.b #$0F; BRA .compare_to_target; .push_block_horizontally; LDX.b #$00; LDA.b $28; LSR A (/16); LSR A; LSR A; LSR A; CMP.b #$08; BCC .pushing_right; ORA.b #$F0; LDX.b #$FF; .pushing_right; PLP; ADC.w $05E4,Y; STA.w $05E4,Y; TXA; ADC.w $05E0,Y; STA.w $05E0,Y; LDA.w $05E4,Y; AND.b #$0F; .compare_to_target; TYX; CMP.w $05E8,X; BNE .not_at_target; TXA; LSR A; TAX; LDA.w $05FC,X; DEC A; ASL A; TAX; INC.w $0500,X; LDA.b $50; AND.b #$FB; STA.b $50; LDA.b $48; AND.b #$FB; STA.b $48; .not_at_target; SEP #$20; LDA.w $05E4,Y; STA.b $00; LDA.w $05E0,Y; STA.b $01; LDA.w $05F0,Y; STA.b $02; LDA.w $05EC,Y; STA.b $03; PHX; LDX.b #$0F; .next_sprite; LDA.w $0DD0,X; CMP.b #$09 (SPRITE STATE 09, SPRITE STATE 0A, SPRITE STATE 0B); BCC .skip_sprite; LDA.w $0D10,X; STA.b $04; LDA.w $0D30,X; STA.b $05; LDA.w $0D00,X; STA.b $06; LDA.w $0D20,X; STA.b $07; REP #$20; LDA.b $00; SEC; SBC.b $04; CLC; ADC.w #$0010; CMP.w #$0020; BCS .skip_sprite; LDA.b $02; SEC; SBC.b $06; CLC; ADC.w #$0010; CMP.w #$0020; BCS .skip_sprite; SEP #$20; LDA.b #$08; STA.w $0EA0,X; PHY; LDA.w $05F8,Y; LSR A; TAY; LDA.w .recoil_x,Y; STA.w $0F40,X; LDA.w .recoil_y,Y; STA.w $0F30,X; PLY; .skip_sprite; SEP #$20; DEX; BPL .next_sprite; PLX; RTS; .recoil_x; db   0 (up); db   0 (down); db -32 (left); db  32 (right); .recoil_y; db -32 (up); db  32 (down); db   0 (left); db   0 (right). Return instructions in this body: RTS. The body window also contains pool PushBlock_HandleCollision, which is named for a later label and is not this label's data. The body indexes .block_speed, defined at bank_07.asm line 23829, before this label: bank_07.asm line 23830: db $0C. The body indexes .direction_mask, defined at bank_07.asm line 23832, before this label: bank_07.asm line 23833: db $08, $04, $02, $01.
+; The source line is |07EDC1| JSR PushBlock_ApplyVelocity.
 PushBlock_ApplyVelocity:
 |07EE1E| STZ.b $27
 |07EE20| STZ.b $28
@@ -22799,6 +24513,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. PHY; STY.b $0E; STZ.b $0F; LDA.b $21; STA.b $40; LDA.b $23; STA.b $41; REP #$20; LDA.b $67; AND.w #$000F; LDY.b #$06; .check_next_bit; LSR A; BCS .direction_match; DEY; DEY; BPL .check_next_bit; BRL .no_pushback; .direction_match; LDA.b $0E; PHA; LDA.w .link_coord_address_perpendicular,Y; STA.b $0C; LDA.w .block_coords_address_perpendicular,Y; STA.b $0E; LDA.b ($0C); CLC; ADC.w .link_offset_perpendicular_bottom,Y; STA.b $00; LDA.b ($0C); CLC; ADC.w .link_offset_perpendicular_top,Y; STA.b $02; LDA.b ($0E); CLC; ADC.w .block_offset_perpendicular_bottom,Y; STA.b $04; LDA.b ($0E); CLC; ADC.w .block_offset_perpendicular_top,Y; STA.b $06; LDA.w .link_coord_address_on_axis,Y; STA.b $0C; LDA.w .block_coords_address_on_axis,Y; STA.b $0E; LDA.b ($0C); CLC; ADC.w .link_offset_on_axis,Y; STA.b $08; LDA.b ($0E); CLC; ADC.w .block_offset_on_axis,Y; STA.b $0A; LDA.b $48; AND.w #$FFFB; STA.b $48; PLA; STA.b $0E; LDA.b $00; CMP.b $04; BCC .not_in_block_on_axis; CMP.b $06; BCC .in_block_on_axis; .not_in_block_on_axis; LDA.b $02; CMP.b $04; BCC .no_pushback; CMP.b $06; BCS .no_pushback; .in_block_on_axis; PHY; PHX; LDX.b $0E; LDA.b $2F; AND.w #$00FF; CMP.w $05F8,X; BNE .direction_mismatch; LDY.b #$01; TXA; LSR A; TAX; LDA.w $05FC,X; BEQ .dont_flag_pushing_block; LDY.b #$04; .dont_flag_pushing_block; TYA; AND.w #$00FF; TSB.b $48; .direction_mismatch; PLX; PLY; TYA; AND.w #$0002; BEQ .pushing_up_or_left; LDA.b $08; SEC; SBC.b $0A; BCC .no_pushback; CMP.w #$0008; BCS .no_pushback; EOR.w #$FFFF; INC A; STA.b $00; CLC; ADC.b ($0C); STA.b ($0C); BRA .set_axis; .pushing_up_or_left; LDA.b $08; SEC; SBC.b $0A; CMP.w #$FFF8; BCC .no_pushback; EOR.w #$FFFF; INC A; STA.b $00; CLC; ADC.b ($0C); STA.b ($0C); .set_axis; SEP #$20; LDX.b #$00; TYA; AND.b #$04; BEQ .vertical; INX; .vertical; LDA.b $30,X; CLC; ADC.b $00; STA.b $30,X; .no_pushback; SEP #$20; JSR HandleIndoorCameraAndDoors; PLY; RTS. Return instructions in this body: RTS. The body indexes .link_coord_address_perpendicular, defined at bank_07.asm line 24148, before this label: bank_07.asm line 24149: dw $0022 (up); bank_07.asm line 24150: dw $0022 (down); bank_07.asm line 24151: dw $0020 (left); bank_07.asm line 24152: dw $0020 (right). The body indexes .block_coords_address_perpendicular, defined at bank_07.asm line 24162, before this label: bank_07.asm line 24163: dw $0074 (up); bank_07.asm line 24164: dw $0074 (down); bank_07.asm line 24165: dw $0072 (left); bank_07.asm line 24166: dw $0072 (right). The body indexes .link_offset_perpendicular_bottom, defined at bank_07.asm line 24110, before this label: bank_07.asm line 24111: dw $0000 (up); bank_07.asm line 24112: dw $0000 (down); bank_07.asm line 24113: dw $0008 (left); bank_07.asm line 24114: dw $0008 (right). The body indexes .link_offset_perpendicular_top, defined at bank_07.asm line 24116, before this label: bank_07.asm line 24117: dw $000F (up); bank_07.asm line 24118: dw $000F (down); bank_07.asm line 24119: dw $0017 (left); bank_07.asm line 24120: dw $0017 (right). The body indexes .block_offset_perpendicular_bottom, defined at bank_07.asm line 24128, before this label: bank_07.asm line 24129: dw $0000 (up); bank_07.asm line 24130: dw $0000 (down); bank_07.asm line 24131: dw $0000 (left); bank_07.asm line 24132: dw $0000 (right). The body indexes .block_offset_perpendicular_top, defined at bank_07.asm line 24134, before this label: bank_07.asm line 24135: dw $000F (up); bank_07.asm line 24136: dw $000F (down); bank_07.asm line 24137: dw $000F (left); bank_07.asm line 24138: dw $000F (right). The body indexes .link_coord_address_on_axis, defined at bank_07.asm line 24142, before this label: bank_07.asm line 24143: dw $0020 (up); bank_07.asm line 24144: dw $0020 (down); bank_07.asm line 24145: dw $0022 (left); bank_07.asm line 24146: dw $0022 (right). The body indexes .block_coords_address_on_axis, defined at bank_07.asm line 24156, before this label: bank_07.asm line 24157: dw $0072 (up); bank_07.asm line 24158: dw $0072 (down); bank_07.asm line 24159: dw $0074 (left); bank_07.asm line 24160: dw $0074 (right). The body indexes .link_offset_on_axis, defined at bank_07.asm line 24104, before this label: bank_07.asm line 24105: dw $0008 (up); bank_07.asm line 24106: dw $0018 (down); bank_07.asm line 24107: dw $0000 (left); bank_07.asm line 24108: dw $0010 (right). The body indexes .block_offset_on_axis, defined at bank_07.asm line 24122, before this label: bank_07.asm line 24123: dw $000F (up); bank_07.asm line 24124: dw $0000 (down); bank_07.asm line 24125: dw $000F (left); bank_07.asm line 24126: dw $0000 (right).
+; The source line is |07EDD8| JSR PushBlock_HandleCollision.
 PushBlock_HandleCollision:
 |07EFA2| PHY
 
@@ -23008,6 +24724,8 @@ PushBlock_HandleCollision:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.w $05FC; ORA.w $05FD; BEQ .exit; LDX.b #$01; .next; LDA.w $05FC,X; BEQ .skip; TXA; ASL A; TAY; PHX; JSR DrawSinglePushBlock; PLX; .skip; DEX; BPL .next; .exit; PLB; RTL. Return instructions in this body: RTL. The body window also contains pool DrawSinglePushBlock, which is named for a later label and is not this label's data.
+; The source line is |02873C| JSL DrawAllPushBlocks.
 DrawAllPushBlocks:
 |07F095| PHB
 |07F096| PHK
@@ -23061,6 +24779,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. PHY; LDA.b #$04; JSL AllocateOAMInRegionB; PLY; LDA.w $05F0,Y; STA.b $00; LDA.w $05EC,Y; STA.b $01; LDA.w $05E4,Y; STA.b $02; LDA.w $05E0,Y; STA.b $03; REP #$20; LDA.b $00; SEC; SBC.b $E8; DEC A; STA.b $00; LDA.b $02; SEC; SBC.b $E2; STA.b $02; SEP #$20; PHY; LDY.w $02C3; LDA.w .index,Y; TAX; LDY.b #$00; LDA.w .step,X; CMP.b #$FF; BNE .draw; BRA .exit; .draw; XBA; LDA.b $02; STA.b ($90),Y; INY; LDA.b $00; STA.b ($90),Y; INY; XBA; STA.b ($90),Y; INY; LDA.b #$20; STA.b ($90),Y; INY; TYA; SEC; SBC.b #$04; LSR A; LSR A; TAY; LDA.b #$02; STA.b ($92),Y; .exit; PLY; RTS. Return instructions in this body: RTS. The body indexes .index, defined at bank_07.asm line 24427, before this label: bank_07.asm line 24428: db   0,   1,   2,   3; bank_07.asm line 24429: db   4,   0,   0,   0; bank_07.asm line 24430: db   0. The body indexes .step, defined at bank_07.asm line 24424, before this label: bank_07.asm line 24425: db  12,  12,  12, $FF.
+; The source line is |07BD72| JSR DrawSinglePushBlock.
+; The source line is |07C7AF| JSR DrawSinglePushBlock.
+; The source line is |07F0AB| JSR DrawSinglePushBlock.
 DrawSinglePushBlock:
 |07F0C2| PHY
 
@@ -23155,6 +24877,9 @@ DrawSinglePushBlock:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.b #$02; STA.b $2F; STZ.b $26; STZ.w $0301; STZ.w $037A; STZ.w $020B; STZ.w $0350; STZ.w $030D; STZ.w $030E; STZ.w $030A; STZ.w $02E1; STZ.b $3B; LDA.b $3A; AND.b #$BF; STA.b $3A; STZ.w $0308; STZ.w $0309; STZ.w $0376; JSL HaltAcceleration; LDA.b $50; AND.b #$FE; STA.b $50; STZ.b $25; STZ.b $4D; STZ.b $46; STZ.w $031F; STZ.w $0360; STZ.w $02DA; STZ.b $55; JSR ForciblyUnequipCape_quietly; JSR ResetSwordAndItemUsage; STZ.w $037B; STZ.w $0300; LDA.b $67; AND.b #$F0; STA.b $67; STZ.w $02F5; STZ.w $0079; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |02807C| JSL InitializeLink.
+; The source line is |1EAF0A| JSL InitializeLink.
 InitializeLink:
 |07F125| PHB
 |07F126| PHK
@@ -23224,6 +24949,14 @@ InitializeLink:
 ;===================================================================================================
 ; These reset property routines are so broad that I can't give them better names
 ;===================================================================================================
+; The source line is |029F18| JSL ResetLinkProperties_A.
+; The source line is |06C520| JSL ResetLinkProperties_A.
+; The source line is |06C7C4| JSL ResetLinkProperties_A.
+; The source line is |0782FB| JSL ResetLinkProperties_A.
+; The source line is |07B3D2| JSL ResetLinkProperties_A.
+; The source line is |08DEEE| JSL ResetLinkProperties_A.
+; The source line is |0BFFF2| JML ResetLinkProperties_A.
+; The source line is |1EFBCF| JSL ResetLinkProperties_A.
 ResetLinkProperties_A:
 |07F18C| STZ.b $26
 |07F18E| STZ.b $67
@@ -23260,6 +24993,8 @@ ResetLinkProperties_A:
 
 ;===================================================================================================
 
+; Code. STZ.w $02F5; STZ.w $0079; STZ.w $0302; STZ.w $02F4; STZ.b $48; STZ.b $5A; STZ.b $5B; STZ.b $5B. This body has no RTS, RTL, or RTI. The last instruction is STZ.b $5B, so this path continues past the body window.
+; The source line is |07A99A| JSL ResetLinkProperties_B.
 ResetLinkProperties_B:
 |07F1CF| STZ.w $02F5
 
@@ -23275,6 +25010,10 @@ ResetLinkProperties_B:
 
 ;===================================================================================================
 
+; Code. STZ.w $036C; STZ.w $031C; STZ.w $031D; STZ.w $0315; STZ.w $03EF; STZ.w $02E3; STZ.w $02F6; STZ.w $0301; STZ.w $037A; STZ.w $020B; STZ.w $0350; STZ.w $030D; STZ.w $030E; STZ.w $030A; STZ.b $3B; STZ.b $3A; STZ.b $3C; STZ.w $0308; STZ.w $0309; STZ.w $0376; STZ.b $50; STZ.b $4D; STZ.b $46; STZ.w $0360; STZ.w $02DA; STZ.b $55; JSR ResetSwordAndItemUsage; STZ.w $037B; STZ.w $0300; STZ.w $037E; STZ.w $02EC; STZ.w $0314; STZ.w $03F8; STZ.w $02FA; RTL. Return instructions in this body: RTL.
+; The source line is |07837D| JSL ResetLinkProperties_C.
+; The source line is |1CFA50| JSL ResetLinkProperties_C.
+; The source line is |1CFD49| JSL ResetLinkProperties_C.
 ResetLinkProperties_C:
 |07F1E3| STZ.w $036C
 
@@ -23333,6 +25072,8 @@ ResetLinkProperties_C:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.b $2E; CMP.b #$05; BCC .dont_reset_anim_step; STZ.b $2E; .dont_reset_anim_step; STZ.b $2A; STZ.b $2B; STZ.w $030A; LDA.b #$1C; STA.w $0371; LDA.b #$20; STA.w $0378; LDA.b #$01; STA.w $037B; LDA.w $0462; AND.b #$04; BEQ .upwards_sfx; LDA.b #$18 (SFX2.18); JSR PlayLinkSFX2Panned; BRA .sfx_set; .upwards_sfx; LDA.b #$16 (SFX2.16); JSR PlayLinkSFX2Panned; .sfx_set; STZ.b $01; LDX.b #$10; LDA.w $0462; AND.b #$04; BEQ .going_up; LDX.b #$F1; LDA.b #$FF; STA.b $01; .going_up; STX.b $00; REP #$20; LDA.b $22; CLC; ADC.b $00; STA.b $53; LDA.b $20; STA.b $51; SEP #$20; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |01C411| JSL AnimateStairClimbAndSFX.
 AnimateStairClimbAndSFX:
 |07F243| PHB
 |07F244| PHK
@@ -23411,6 +25152,8 @@ AnimateStairClimbAndSFX:
 
 ;===================================================================================================
 
+; Code. REP #$20; LDA.b $22; STA.w $0FC2; LDA.b $20; STA.w $0FC4; SEP #$20; LDA.w $030A; BEQ .please_continue; RTL; .please_continue; STZ.w $0373; STZ.b $46; STZ.b $4D; PHB; PHK; PLB; LDA.w $0462; AND.b #$04; BEQ .going_up_a; .going_down_a; LDA.b #$FE; STA.b $27; DEC.w $0371; BPL .down_dont_reset; STZ.w $0371; LDA.b #$00; STA.b $27; LDA.b #$FE; STA.b $28; .down_dont_reset; BRA .continue_a; .going_up_a; LDA.b #$FE; STA.b $27; DEC.w $0371; BPL .continue_a; STZ.w $0371; LDA.b #$FE; STA.b $27; LDA.b #$02; STA.b $28; .continue_a; JSL FinalizeMovement; JSL HandleLinkAnimation_StartWithDash; LDA.w $0371; BNE .dont_reset_direction; DEC.w $0378; BPL .dont_reset_direction; STZ.w $0378; LDX.b #$04; LDA.w $0462; AND.b #$04; BNE .not_going_down_a; LDX.b #$06; .not_going_down_a; STX.b $2F; .dont_reset_direction; LDA.b $22; SEC; SBC.b $53; BPL .positive_x; EOR.b #$FF; INC A; .positive_x; BNE .exit; REP #$20; JSL RepositionAfterSpiralStairs; SEP #$20; LDA.l $7EF3CC; BEQ .no_follower; JSL InitializeFollower; .no_follower; LDA.b #$F8; STA.b $00; LDA.b #$FF; STA.b $01; LDA.w $0462; AND.b #$04; BNE .not_going_down_b; LDA.b #$0C; STA.b $00; STZ.b $01; .not_going_down_b; REP #$20; LDA.b $22; CLC; ADC.b $00; STA.b $53; SEP #$20; LDA.b #$01; STA.w $030A; LDA.b #$06; STA.w $0378; LDA.w $0462; AND.b #$04; BNE .different_stair_sound; LDA.b #$17 (SFX2.17); JSR PlayLinkSFX2Panned; BRA .exit; .different_stair_sound; LDA.b #$19 (SFX2.19); JSR PlayLinkSFX2Panned; .exit; SEP #$20; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |028F64| JSL HandleLinkOnSpiralStairs.
 HandleLinkOnSpiralStairs:
 |07F29B| REP #$20
 
@@ -23589,6 +25332,9 @@ HandleLinkOnSpiralStairs:
 
 ;===================================================================================================
 
+; STRAIN ($030A) == 2 sets KNBY ($27) to $10 and clears $28
+; The source line is |02909D| JSL FindSpiralStairsLandingSpot.
+; The source line is |0290B7| JSL FindSpiralStairsLandingSpot.
 FindSpiralStairsLandingSpot:
 |07F36B| PHB
 |07F36C| PHK
@@ -23639,8 +25385,8 @@ FindSpiralStairsLandingSpot:
 ;---------------------------------------------------------------------------------------------------
 
 .going_up
-; TODO???
-|07F3A9| LDA.w $030A
+; STRAIN ($030A) == 2 sets KNBY ($27) to $10 and clears $28
+|07F3A9| LDA.w $030A ; STRAIN
 |07F3AC| CMP.b #$02
 |07F3AE| BNE .dont_recoil
 
@@ -23669,6 +25415,7 @@ FindSpiralStairsLandingSpot:
 ;===================================================================================================
 ; just why?
 ;===================================================================================================
+; The source line is |01C41C| JSL ResetPushTimer.
 ResetPushTimer:
 |07F3CD| PHB
 |07F3CE| PHK
@@ -23683,6 +25430,7 @@ ResetPushTimer:
 
 ;===================================================================================================
 
+; No label references this entry. It copies POSX and POSY to $0FC2 and $0FC4 and clears $28.
 UNREACHABLE_07F3D7:
 |07F3D7| PHB
 |07F3D8| PHK
@@ -23730,6 +25478,10 @@ UNREACHABLE_07F3D7:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; PHX; JSR HandleIndoorCameraAndDoors; PLX; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |1CF530| JSL HandleIndoorCameraAndDoors_long.
+; The source line is |1EFCBD| JSL HandleIndoorCameraAndDoors_long.
+; The source line is |1EFD00| JSL HandleIndoorCameraAndDoors_long.
 HandleIndoorCameraAndDoors_long:
 |07F409| PHB
 |07F40A| PHK
@@ -23745,6 +25497,11 @@ HandleIndoorCameraAndDoors_long:
 
 ;===================================================================================================
 
+; check for spin attack
+; check for medallion use
+; check for recoil
+; The source line is |0287A6| JSL CheckForEdgeScreenTransition.
+; The source line is |02A92C| JSL CheckForEdgeScreenTransition.
 CheckForEdgeScreenTransition:
 |07F413| PHB
 |07F414| PHK
@@ -23805,6 +25562,8 @@ CheckForEdgeScreenTransition:
 
 ;===================================================================================================
 
+; Code. LDA.b $5D; CMP.b #$00 (LINKSTATE 00); BEQ .do_check; CMP.b #$04 (LINKSTATE 04); BEQ .do_check; CMP.b #$11 (LINKSTATE 11); BNE .fail; .do_check; LDA.b $3A; AND.b #$80; ORA.w $0377; ORA.w $0301; ORA.w $037A; ORA.w $02EC; ORA.w $0314; ORA.w $0308; ORA.w $0376; BNE .fail; .succeed; SEC; RTL; .fail; CLC; RTL. Return instructions in this body: RTL.
+; The source line is |099FE6| JSL ValidateAbilityToNag.
 ValidateAbilityToNag:
 |07F449| LDA.b $5D
 
@@ -23842,6 +25601,8 @@ ValidateAbilityToNag:
 
 ;===================================================================================================
 
+; Code. PHB; PHK; PLB; LDA.b $20; CMP.b #$98; BCC .still_walking; CMP.b #$A9; BCS .keep_speed; LDA.b #$14; STA.b $5E; .keep_speed; LDA.b #$08; STA.b $67; STA.b $26; STZ.b $2F; LDA.b #$40; STA.b $3D; BRA .exit; .still_walking; STZ.b $2E; STZ.b $67; STZ.b $26; DEC.b $3D; LDA.b $3D; BNE .exit; LDA.b #$02; STA.w $02DA; INC.b $B0; .exit; PLB; RTL. Return instructions in this body: RTL.
+; The source line is |02A04C| JSL ApproachTheTriforce.
 ApproachTheTriforce:
 |07F476| PHB
 |07F477| PHK
@@ -23891,6 +25652,25 @@ ApproachTheTriforce:
 
 ;===================================================================================================
 
+; look for a duck
+; The source line is |058908| JSL CheckIfLinkIsBusy.
+; The source line is |05AFA8| JSL CheckIfLinkIsBusy.
+; The source line is |05E1B3| JSL CheckIfLinkIsBusy.
+; The source line is |05E25C| JSL CheckIfLinkIsBusy.
+; The source line is |05E29B| JSL CheckIfLinkIsBusy.
+; The source line is |05E441| JSL CheckIfLinkIsBusy.
+; The source line is |05EA8E| JSL CheckIfLinkIsBusy.
+; The source line is |05EE7C| JSL CheckIfLinkIsBusy.
+; The source line is |05EFB8| JSL CheckIfLinkIsBusy.
+; The source line is |05F037| JSL CheckIfLinkIsBusy.
+; The source line is |05F331| JSL CheckIfLinkIsBusy.
+; The source line is |05F89E| JSL CheckIfLinkIsBusy.
+; The source line is |06B96A| JSL CheckIfLinkIsBusy.
+; The source line is |06BD28| JSL CheckIfLinkIsBusy.
+; The source line is |06C50D| JSL CheckIfLinkIsBusy.
+; The source line is |06C7B1| JSL CheckIfLinkIsBusy.
+; The source line is |0DC534| JSL CheckIfLinkIsBusy.
+; The source line is |1EE04A| JSL CheckIfLinkIsBusy.
 CheckIfLinkIsBusy:
 |07F4AA| PHX
 
@@ -23935,6 +25715,8 @@ CheckIfLinkIsBusy:
 
 ;===================================================================================================
 
+; look for and delete byrna spark
+; The source line is |1EFBC0| JSL ValidatePipeEntry.
 ValidatePipeEntry:
 |07F4CB| LDX.b #$04
 
@@ -23976,6 +25758,13 @@ ValidatePipeEntry:
 ;===================================================================================================
 ; The tin
 ;===================================================================================================
+; The source line is |078109| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07839B| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |078F80| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |079158| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07995C| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07A7F4| JSR CacheCameraPropertiesIfOutdoors.
+; The source line is |07B3FF| JSR CacheCameraPropertiesIfOutdoors.
 CacheCameraPropertiesIfOutdoors:
 |07F4EE| LDA.b $1B
 |07F4F0| BNE .indoors
@@ -23988,6 +25777,7 @@ CacheCameraPropertiesIfOutdoors:
 ;===================================================================================================
 ; Yes
 ;===================================================================================================
+; The source line is |07B502| LDA.w SignTextOverworld,Y.
 SignTextOverworld:
 |07F4F7| dw $00A5, $00A5, $0046, $003E ; 00, 01, 02, 03
 |07F4FF| dw $003E, $00A5, $00A5, $00A5 ; 04, 05, 06, 07
@@ -24041,6 +25831,8 @@ SignTextOverworld:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. dw $00B2, $00B2, $00B2, $00C5 (0000, 0001, 0002, 0003); dw $00B2, $00B2, $00B2, $00B2 (0004, 0005, 0006, 0007); dw $00B2, $00B2, $00B2, $00B2 (0008, 0009, 000A, 000B); dw $00B2, $00B2, $00C2, $00B2 (000C, 000D, 000E, 000F); dw $00BC, $00B2, $00B2, $00B2 (0010, 0011, 0012, 0013); dw $00B2, $00B2, $00B2, $00B2 (0014, 0015, 0016, 0017); dw $00B2, $00B2, $00B2, $00B2 (0018, 0019, 001A, 001B); dw $00B2, $00B2, $00B2, $00B2 (001C, 001D, 001E, 001F); dw $00B2, $00B2, $00B2, $00B2 (0020, 0021, 0022, 0023); dw $00B2, $00B2, $00B2, $00B3 (0024, 0025, 0026, 0027); dw $00B7, $00B2, $00B2, $00B2 (0028, 0029, 002A, 002B); dw $00B2, $00B2, $00B2, $00B2 (002C, 002D, 002E, 002F); dw $00B2, $00B2, $00B2, $00B2 (0030, 0031, 0032, 0033); dw $00B2, $00B2, $00B2, $00B2 (0034, 0035, 0036, 0037); dw $00B2, $00B2, $00B2, $00B2 (0038, 0039, 003A, 003B); dw $00B2, $00B2, $00C3, $00B2 (003C, 003D, 003E, 003F); dw $00B2, $00B2, $00B2, $00B2 (0040, 0041, 0042, 0043); dw $00B2, $00B2, $00B2, $00B2 (0044, 0045, 0046, 0047); dw $00B2, $00B2, $00B2, $00BD (0048, 0049, 004A, 004B); dw $00B2, $00B2, $00B2, $00B2 (004C, 004D, 004E, 004F); dw $00B2, $00B2, $00B2, $00B2 (0050, 0051, 0052, 0053); dw $00B2, $00B2, $00B7, $00B2 (0054, 0055, 0056, 0057); dw $00B2, $00B2, $00B2, $00B2 (0058, 0059, 005A, 005B); dw $00B2, $00B2, $00B2, $00B2 (005C, 005D, 005E, 005F); dw $00B2, $00B2, $00B2, $00B2 (0060, 0061, 0062, 0063); dw $00B8, $00B2, $00B2, $00B2 (0064, 0065, 0066, 0067); dw $00B2, $00B2, $00BD, $00B2 (0068, 0069, 006A, 006B); dw $00B2, $00B2, $00B2, $00B2 (006C, 006D, 006E, 006F); dw $00B2, $00B2, $00B2, $00BE (0070, 0071, 0072, 0073); dw $00B2, $00B2, $00B2, $00C4 (0074, 0075, 0076, 0077); dw $00B2, $00B2, $00B2, $00B2 (0078, 0079, 007A, 007B); dw $00BE, $00B2, $00C0, $00B2 (007C, 007D, 007E, 007F); dw $00B2, $00B2, $00B2, $00B2 (0080, 0081, 0082, 0083); dw $00B2, $00B2, $00B2, $00B2 (0084, 0085, 0086, 0087); dw $00B2, $00B2, $00B2, $00B2 (0088, 0089, 008A, 008B); dw $00B2, $00B2, $00B2, $00B2 (008C, 008D, 008E, 008F); dw $00B2, $00B2, $00B2, $00B2 (0090, 0091, 0092, 0093); dw $00B2, $00B2, $00B2, $00B9 (0094, 0095, 0096, 0097); dw $00B2, $00B2, $00B2, $00B2 (0098, 0099, 009A, 009B); dw $00B2, $00B2, $00B2, $00B2 (009C, 009D, 009E, 009F); dw $00B2, $00B2, $00B2, $00B2 (00A0, 00A1, 00A2, 00A3); dw $00B2, $00B2, $00B2, $00B2 (00A4, 00A5, 00A6, 00A7); dw $00B2, $00B2, $00B2, $00B2 (00A8, 00A9, 00AA, 00AB); dw $00B2, $00B2, $00B2, $00B2 (00AC, 00AD, 00AE, 00AF); dw $00BF, $00B2, $00B2, $00B2 (00B0, 00B1, 00B2, 00B3); dw $00B2, $00B2, $00B2, $00B2 (00B4, 00B5, 00B6, 00B7); dw $00B2, $00B2, $00B2, $00B2 (00B8, 00B9, 00BA, 00BB); dw $00B2, $00B2, $00B2, $00B2 (00BC, 00BD, 00BE, 00BF); dw $00B2, $00B2, $00B2, $00B2 (00C0, 00C1, 00C2, 00C3); dw $00C1, $00B2, $00B2, $00B2 (00C4, 00C5, 00C6, 00C7); dw $00B2, $00B2, $00B2, $00B2 (00C8, 00C9, 00CA, 00CB); dw $00B2, $00B2, $00B2, $00B2 (00CC, 00CD, 00CE, 00CF); dw $00B2, $00B2, $00B2, $00B2 (00D0, 00D1, 00D2, 00D3); dw $00B2, $00B2, $00C1, $00B2 (00D4, 00D5, 00D6, 00D7); dw $00B2, $00B2, $00B2, $00B2 (00D8, 00D9, 00DA, 00DB); dw $00B2, $00B2, $00B2, $00B2 (00DC, 00DD, 00DE, 00DF); dw $00B2, $00B2, $00B2, $00B2 (00E0, 00E1, 00E2, 00E3); dw $00B2, $00B2, $00B2, $00B2 (00E4, 00E5, 00E6, 00E7); dw $00B2, $00B2, $00B6, $00B2 (00E8, 00E9, 00EA, 00EB); dw $00B2, $00B2, $00B2, $00B2 (00EC, 00ED, 00EE, 00EF); dw $00B2, $00B2, $00B2, $00B2 (00F0, 00F1, 00F2, 00F3); dw $00B2, $00B2, $00B2, $00B2 (00F4, 00F5, 00F6, 00F7); dw $00B2, $00B2, $00B2, $00B2 (00F8, 00F9, 00FA, 00FB); dw $00B2, $00B2, $00B2, $00B2 (00FC, 00FD, 00FE, 00FF); dw $00B2, $00B2, $00B2, $00B2 (0100, 0101, 0102, 0103); dw $00B2, $00B2, $00B2, $00B2 (0104, 0105, 0106, 0107); dw $00B2, $00B2, $00B2, $00B2 (0108, 0109, 010A, 010B); dw $00B2, $00B3, $00B2, $00B2 (010C, 010D, 010E, 010F); dw $00B2, $00B2, $00B2, $00B2 (0110, 0111, 0112, 0113); dw $00B2, $00B2, $00B2, $00B2 (0114, 0115, 0116, 0117); dw $00B2, $00B2, $00B2, $00B2 (0118, 0119, 011A, 011B); dw $00B2, $00B2, $00B2, $00B2 (011C, 011D, 011E, 011F); dw $00B2, $00B2, $00B2, $00B2 (0120, 0121, 0122, 0123); dw $00B2, $0177, $00B2, $00B2 (0124, 0125, 0126, 0127); dw $00B2, $00B2, $00B2, $00B2 (0128, 0129, 012A, 012B); dw $00B2, $00B2, $00B2, $00B2 (012C, 012D, 012E, 012F); dw $00B2, $00B2, $00B2, $00B2 (0130, 0131, 0132, 0133); dw $00B2, $00B2, $00B2, $00B2 (0134, 0135, 0136, 0137); dw $00B2, $00B2, $00B2, $00B2 (0138, 0139, 013A, 013B); dw $00B2, $00B2, $00B2, $00B2 (013C, 013D, 013E, 013F).
+; The source line is |07B4E8| LDA.w SignTextUnderworld,Y.
 SignTextUnderworld:
 |07F5F7| dw $00B2, $00B2, $00B2, $00C5 ; 0000, 0001, 0002, 0003
 |07F5FF| dw $00B2, $00B2, $00B2, $00B2 ; 0004, 0005, 0006, 0007
@@ -24147,6 +25939,7 @@ SignTextUnderworld:
 ;===================================================================================================
 ; FREE ROM: 0x19
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_07F877:
 |07F877| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |07F87F| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -24155,13 +25948,19 @@ NULL_07F877:
 
 ;===================================================================================================
 
-PaletteBlackAndWhiteSomething_Conditional:
-|07F890| LDA.b $B0
-|07F892| BNE PaletteBlackSomething
+; First SUBSUB step fills palettes white; later steps run the blinding-white filter,
+; then either restore the saved palettes or black the BG5 B row
+; The source line is |02B354| JSL SavePalettesAndFillWhite_Conditional.
+SavePalettesAndFillWhite_Conditional:
+|07F890| LDA.b $B0 ; SUBSUB
+|07F892| BNE RunBlindingWhiteThenRestoreOrBlack
 
 ;===================================================================================================
 
-PaletteBlackAndWhiteSomething:
+; Saves backup palettes $7EC300–$7EC4FF to $7FDD80, then fills them with $7FFF
+; The source line is |02A063| JSL SavePalettesAndFillWhite.
+; The source line is |04E845| JML SavePalettesAndFillWhite.
+SavePalettesAndFillWhite:
 |07F894| REP #$20
 
 |07F896| LDX.b #$00
@@ -24209,7 +26008,9 @@ PaletteBlackAndWhiteSomething:
 
 ;===================================================================================================
 
-PaletteBlackSomething:
+; Runs the white filter; when $7EC009 reaches $FF, blacks the $7EC3B0/$7EC5B0 row
+; The source line is |07F892| BNE RunBlindingWhiteThenRestoreOrBlack.
+RunBlindingWhiteThenRestoreOrBlack:
 |07F8EC| JSL PaletteFilter_BlindingWhite
 
 |07F8F0| REP #$30
@@ -24246,6 +26047,9 @@ PaletteBlackSomething:
 
 ;===================================================================================================
 
+; Code. CMP.w #$0000; BNE .exit; LDA.l $7EC007; CMP.w #$001F; BNE .exit; LDX.w #$0000; .next; LDA.l $7FDD80,X; STA.l $7EC300,X; LDA.l $7FDDC0,X; STA.l $7EC340,X; LDA.l $7FDE00,X; STA.l $7EC380,X; LDA.l $7FDE40,X; STA.l $7EC3C0,X; LDA.l $7FDE80,X; STA.l $7EC400,X; LDA.l $7FDEC0,X; STA.l $7EC440,X; LDA.l $7FDF00,X; STA.l $7EC480,X; LDA.l $7FDF40,X; STA.l $7EC4C0,X; INX; INX; CPX.w #$0040; BNE .next; SEP #$20; STZ.b $1D; .exit; SEP #$30; RTL. Return instructions in this body: RTL.
+; The source line is |04E865| JML RestorePalette.
+; The source line is |07F8F9| BNE RestorePalette.
 RestorePalette:
 |07F91C| CMP.w #$0000
 |07F91F| BNE .exit
@@ -24301,22 +26105,31 @@ RestorePalette:
 
 ;===================================================================================================
 
+; The source line is |07FA81| LDA.w Palettes_BlueThunder1,Y.
 Palettes_BlueThunder1:
 ; #RRGGBB :  202010, 383018, 504028, 685028, B0F8F8, 2050B0, 88B0F0
 |07F97B| dw  $0884,  $0CC7,  $150A,  $154D,  $7FF6,  $5944,  $7AD1
 
+; The caller copies words by Y into $7EC570,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA88| LDA.w Palettes_BlueThunder2,Y.
 Palettes_BlueThunder2:
 ; #RRGGBB :  202010, 383018, 504028, 685028, F8F8B0, 88B0F0, 786840
 |07F989| dw  $0884,  $0CC7,  $150A,  $154D,  $5BFF,  $7AD1,  $21AF
 
+; The caller copies words by Y into $7EC590,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA8F| LDA.w Palettes_BlueThunder3,Y.
 Palettes_BlueThunder3:
 ; #RRGGBB :  202020, 003090, 3060C0, 6898F8, 00F8F8, 2050B0, 0088F8
 |07F997| dw  $1084,  $48C0,  $6186,  $7E6D,  $7FE0,  $5944,  $7E20
 
+; The caller copies words by Y into $7EC5E0,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA96| LDA.w Palettes_BlueThunder4,Y.
 Palettes_BlueThunder4:
 ; #RRGGBB :  202020, 700000, C81020, F84050, 00F8F8, 2050B0, 0088F8
 |07F9A5| dw  $1084,  $000E,  $1059,  $291F,  $7FE0,  $5944,  $7E20
 
+; The caller copies words by Y into $7EC5F0,X, with Y stepping by 2. The loop writes while X is below $10.
+; The source line is |07FA9D| LDA.w Palettes_BlueThunder5,Y.
 Palettes_BlueThunder5:
 ; #RRGGBB :  202020, 404028, 605830, 786840, B0F8F8, 605038, 88B0F0
 |07F9B3| dw  $1084,  $1508,  $196C,  $21AF,  $7FF6,  $1D4C,  $7AD1
@@ -24324,6 +26137,7 @@ Palettes_BlueThunder5:
 ;---------------------------------------------------------------------------------------------------
 
 ; Each of these is a different step of the flash cycle.
+; The source line is |07FACD| LDA.w Palettes_GanonTowerFlash,Y.
 Palettes_GanonTowerFlash:
 ; #RRGGBB :  F8F8F8, 202010, 403038, 707038, A0A068, C0C088, 505038, 602830
 |07F9C1| dw  $7FFF,  $0884,  $1CC8,  $1DCE,  $3694,  $4718,  $1D4A,  $18AC
@@ -24342,11 +26156,17 @@ Palettes_GanonTowerFlash:
 
 ;===================================================================================================
 
+; Code. RTL. Return instructions in this body: RTL.
+; The source line is |07FA15| BNE EXIT_07FA11.
+; The source line is |07FA23| BNE EXIT_07FA11.
 #EXIT_07FA11:
 |07FA11| RTL
 
 ;===================================================================================================
 
+; Code. LDA.w $04C6; BNE EXIT_07FA11; LDA.b $8A; CMP.b #$43 (OW 43); BEQ .on_dark_dm; CMP.b #$45 (OW 45); BEQ .on_dark_dm; CMP.b #$47 (OW 47); BNE EXIT_07FA11; .on_dark_dm; PHB; PHK; PLB; LDA.b $1A; CMP.b #$03; BEQ .normal_color; CMP.b #$05; BEQ .pink; CMP.b #$24; BEQ .thunder; CMP.b #$2C; BEQ .pink; CMP.b #$58; BEQ .normal_color; CMP.b #$5A; BNE .bright_white; .pink; REP #$20; LDX.b #$02; .restore_next; LDA.l $7EC360,X; STA.l $7EC560,X; LDA.l $7EC370,X; STA.l $7EC570,X; LDA.l $7EC390,X; STA.l $7EC590,X; LDA.l $7EC3E0,X; STA.l $7EC5E0,X; LDA.l $7EC3F0,X; STA.l $7EC5F0,X; INX; INX; CPX.b #$10; BNE .restore_next; BRA .bright_white; .thunder; LDX.b #$36 (SFX2.36); STX.w $012E; .normal_color; REP #$20; LDX.b #$02; LDY.b #$00; .next_thunder; LDA.w Palettes_BlueThunder1,Y; STA.l $7EC560,X; LDA.w Palettes_BlueThunder2,Y; STA.l $7EC570,X; LDA.w Palettes_BlueThunder3,Y; STA.l $7EC590,X; LDA.w Palettes_BlueThunder4,Y; STA.l $7EC5E0,X; LDA.w Palettes_BlueThunder5,Y; STA.l $7EC5F0,X; INY; INY; INX; INX; CPX.b #$10; BNE .next_thunder; .bright_white; SEP #$20; LDX.b #$00; LDY.b #$40; LDA.b $8A; CMP.b #$43 (OW 43); BEQ .main_mountain; CMP.b #$45 (OW 45); BNE .next_gt; .main_mountain; LDA.l $7EF2C3; AND.b #$20; BNE .gt_opened; LDA.b $1A; AND.b #$0C; ASL A; ASL A; TAY; .next_gt; REP #$20; LDA.w Palettes_GanonTowerFlash,Y; STA.l $7EC5D0,X; INY; INY; INX; INX; CPX.b #$10; BNE .next_gt; .gt_opened; SEP #$20; PLB; INC.b $15; RTL. Return instructions in this body: RTL.
+; The source line is |00F9FE| JSL FlashGanonTowerPalette.
+; The source line is |02A4D4| JSL FlashGanonTowerPalette.
 FlashGanonTowerPalette:
 |07FA12| LDA.w $04C6
 |07FA15| BNE EXIT_07FA11
@@ -24512,6 +26332,8 @@ FlashGanonTowerPalette:
 
 ;===================================================================================================
 
+; ApplyOverworldOverlay indexes .vectors by OWSCR and calls the selected entry.
+; The source line is |02ECB4| JSL ApplyOverworldOverlay.
 ApplyOverworldOverlay:
 |07FAE2| PHB
 
@@ -24667,6 +26489,8 @@ ApplyOverworldOverlay:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E2C; STA.w $7E2816; STA.w $7E2818; STA.w $7E281A; STA.w $7E281C; STA.w $7E2896; STA.w $7E289C; INC A; STA.w $7E2898; INC A; STA.w $7E289A; INC A; STA.w $7E2916; INC A; STA.w $7E2918; INC A; STA.w $7E291A; INC A; STA.w $7E291C; INC A; STA.w $7E2996; INC A; STA.w $7E2998; INC A; STA.w $7E299A; INC A; STA.w $7E299C; INC A; STA.w $7E2A18; INC A; STA.w $7E2A1A; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FAF4| dw OverworldOverlay_LumberjackTree, |07FAF6| dw OverworldOverlay_LumberjackTree, and |07FAF8| dw OverworldOverlay_LumberjackTree.
 OverworldOverlay_LumberjackTree:
 |07FBF4| LDA.w #$0E2C
 |07FBF7| STA.w $7E2816
@@ -24716,6 +26540,8 @@ OverworldOverlay_LumberjackTree:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0212 (Portal); STA.w $7E2720; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FAFA| dw OverworldOverlay_TurtleRockPortal, |07FAFC| dw OverworldOverlay_TurtleRockPortal, |07FAFE| dw OverworldOverlay_TurtleRockPortal, |07FB00| dw OverworldOverlay_TurtleRockPortal, and |07FB02| dw OverworldOverlay_TurtleRockPortal.
 OverworldOverlay_TurtleRockPortal:
 |07FC3A| LDA.w #$0212 ; Portal
 |07FC3D| STA.w $7E2720
@@ -24724,11 +26550,20 @@ OverworldOverlay_TurtleRockPortal:
 
 ;===================================================================================================
 
+; Code. LDX.w #$0506. This body has no RTS, RTL, or RTI. The last instruction is LDX.w #$0506, so this path continues past the body window.
+; The pointer table entries are |07FB04| dw OverworldOverlay_BonkRocks, |07FB06| dw OverworldOverlay_BonkRocks, |07FB08| dw OverworldOverlay_BonkRocks, |07FB0A| dw OverworldOverlay_BonkRocks, |07FB0C| dw OverworldOverlay_BonkRocks, |07FB0E| dw OverworldOverlay_BonkRocks, |07FB10| dw OverworldOverlay_BonkRocks, |07FB12| dw OverworldOverlay_BonkRocks, |07FB14| dw OverworldOverlay_BonkRocks, |07FB16| dw OverworldOverlay_BonkRocks, |07FB18| dw OverworldOverlay_BonkRocks, and |07FB1A| dw OverworldOverlay_BonkRocks.
 OverworldOverlay_BonkRocks:
 |07FC41| LDX.w #$0506
 
 ;===================================================================================================
 
+; Code. LDA.w #$0912 (Entrance stairs top left); STA.w $7E2000,X; INC A; STA.w $7E2002,X; INC A; STA.w $7E2080,X; INC A; STA.w $7E2082,X; RTS. Return instructions in this body: RTS.
+; The source line is |07FCBA| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FCC0| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FCC6| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FCCC| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FEEE| JMP.w OverworldOverlay_DrawRevealedStairs.
+; The source line is |07FF9E| JMP.w OverworldOverlay_DrawRevealedStairs.
 OverworldOverlay_DrawRevealedStairs:
 |07FC44| LDA.w #$0912 ; Entrance stairs top left
 |07FC47| STA.w $7E2000,X
@@ -24746,6 +26581,8 @@ OverworldOverlay_DrawRevealedStairs:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0DCB (Grave on grass left); STA.w $7E2532; INC A; STA.w $7E2534; LDA.w #$0DD1 (King's Tomb stairs); STA.w $7E25B2; INC A; STA.w $7E25B4; INC A; STA.w $7E2632; INC A; STA.w $7E2634; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |07FB1C| dw OverworldOverlay_KingsTomb.
 OverworldOverlay_KingsTomb:
 |07FC57| LDA.w #$0DCB ; Grave on grass left
 |07FC5A| STA.w $7E2532
@@ -24769,6 +26606,8 @@ OverworldOverlay_KingsTomb:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E1B (Gray path stones); STA.w $7E2C3E; STA.w $7E2C42; INC A; STA.w $7E2C40; INC A; STA.w $7E2CBE; INC A; STA.w $7E2CC0; INC A; STA.w $7E2CC2; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FB1E| dw OverworldOverlay_WeatherVane, |07FB20| dw OverworldOverlay_WeatherVane, |07FB22| dw OverworldOverlay_WeatherVane, |07FB24| dw OverworldOverlay_WeatherVane, |07FB26| dw OverworldOverlay_WeatherVane, |07FB34| dw OverworldOverlay_WeatherVane, and |07FB36| dw OverworldOverlay_WeatherVane.
 OverworldOverlay_WeatherVane:
 |07FC74| LDA.w #$0E1B ; Gray path stones
 |07FC77| STA.w $7E2C3E
@@ -24790,6 +26629,8 @@ OverworldOverlay_WeatherVane:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0DBB; STA.w $7E33BC; INC A; STA.w $7E33BE; LDA.w #$0DB8; STA.w $7E343C; INC A; STA.w $7E343E; LDA.w #$0DBC; STA.w $7E33C0; INC A; STA.w $7E33C2; LDA.w #$0DB9; STA.w $7E3440; INC A; STA.w $7E3442; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FB28| dw OverworldOverlay_CastleGate, |07FB2A| dw OverworldOverlay_CastleGate, |07FB2C| dw OverworldOverlay_CastleGate, |07FB3A| dw OverworldOverlay_CastleGate, and |07FB3C| dw OverworldOverlay_CastleGate.
 OverworldOverlay_CastleGate:
 |07FC8E| LDA.w #$0DBB
 |07FC91| STA.w $7E33BC
@@ -24819,30 +26660,40 @@ OverworldOverlay_CastleGate:
 
 ;===================================================================================================
 
+; Code. LDX.w #$0330; JMP.w OverworldOverlay_DrawRevealedStairs. This body has no RTS, RTL, or RTI. The last instruction is JMP.w OverworldOverlay_DrawRevealedStairs, so this path continues past the body window.
+; The pointer table entries are |07FB2E| dw OverworldOverlay_LinksHouseBonkRocks, |07FB30| dw OverworldOverlay_LinksHouseBonkRocks, |07FB32| dw OverworldOverlay_LinksHouseBonkRocks, |07FB38| dw OverworldOverlay_LinksHouseBonkRocks, |07FB3E| dw OverworldOverlay_LinksHouseBonkRocks, |07FB40| dw OverworldOverlay_LinksHouseBonkRocks, |07FB42| dw OverworldOverlay_LinksHouseBonkRocks, |07FB44| dw OverworldOverlay_LinksHouseBonkRocks, |07FB46| dw OverworldOverlay_LinksHouseBonkRocks, |07FB48| dw OverworldOverlay_LinksHouseBonkRocks, |07FB4A| dw OverworldOverlay_LinksHouseBonkRocks, and |07FBCA| dw OverworldOverlay_LinksHouseBonkRocks.
 OverworldOverlay_LinksHouseBonkRocks:
 |07FCB7| LDX.w #$0330
 |07FCBA| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; Code. LDX.w #$0358; JMP.w OverworldOverlay_DrawRevealedStairs. This body has no RTS, RTL, or RTI. The last instruction is JMP.w OverworldOverlay_DrawRevealedStairs, so this path continues past the body window.
+; The pointer table entries are |07FB4C| dw OverworldOverlay_CheckerBoardCave, |07FB4E| dw OverworldOverlay_CheckerBoardCave, |07FB50| dw OverworldOverlay_CheckerBoardCave, |07FB52| dw OverworldOverlay_CheckerBoardCave, |07FB54| dw OverworldOverlay_CheckerBoardCave, |07FB56| dw OverworldOverlay_CheckerBoardCave, |07FB64| dw OverworldOverlay_CheckerBoardCave, and |07FB66| dw OverworldOverlay_CheckerBoardCave.
 OverworldOverlay_CheckerBoardCave:
 |07FCBD| LDX.w #$0358
 |07FCC0| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; Code. LDX.w #$040C; JMP.w OverworldOverlay_DrawRevealedStairs. This body has no RTS, RTL, or RTI. The last instruction is JMP.w OverworldOverlay_DrawRevealedStairs, so this path continues past the body window.
+; The pointer table entries are |07FB58| dw OverworldOverlay_IceRodThief, |07FB5A| dw OverworldOverlay_IceRodThief, |07FB5C| dw OverworldOverlay_IceRodThief, |07FB5E| dw OverworldOverlay_IceRodThief, |07FB60| dw OverworldOverlay_IceRodThief, |07FB62| dw OverworldOverlay_IceRodThief, and |07FBE2| dw OverworldOverlay_IceRodThief.
 OverworldOverlay_IceRodThief:
 |07FCC3| LDX.w #$040C
 |07FCC6| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; Code. LDX.w #$0A1E; JMP.w OverworldOverlay_DrawRevealedStairs. This body has no RTS, RTL, or RTI. The last instruction is JMP.w OverworldOverlay_DrawRevealedStairs, so this path continues past the body window.
+; The pointer table entry is |07FB68| dw OverworldOverlay_DesertThief.
 OverworldOverlay_DesertThief:
 |07FCC9| LDX.w #$0A1E
 |07FCCC| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; Code. LDA.w #$0DD9; STA.w $7E23AC; STA.w $7E2424; STA.w $7E24A0; STA.w $7E251E; STA.w $7E261C; STA.w $7E2734; INC A; STA.w $7E23AE; STA.w $7E24A2; INC A; STA.w $7E23B0; STA.w $7E2438; STA.w $7E24BA; STA.w $7E25AA; STA.w $7E273A; INC A; STA.w $7E2426; STA.w $7E2428; STA.w $7E242A; STA.w $7E2432; STA.w $7E2434; STA.w $7E2436; INC A; STA.w $7E242C; STA.w $7E24A4; STA.w $7E2520; STA.w $7E261E; INC A; STA.w $7E242E; STA.w $7E24A6; STA.w $7E24A8; STA.w $7E24B0; STA.w $7E24B6; STA.w $7E2522; STA.w $7E2524; STA.w $7E2526; STA.w $7E2538; STA.w $7E25A0; STA.w $7E25A2; STA.w $7E25A4; STA.w $7E25A6; STA.w $7E2620; STA.w $7E2622; STA.w $7E269E; STA.w $7E26A0; STA.w $7E271E; STA.w $7E2720; STA.w $7E2826; STA.w $7E28A6; STA.w $7E28A8; STA.w $7E2926; INC A; STA.w $7E2430; STA.w $7E24B8; STA.w $7E25A8; STA.w $7E262A; INC A; STA.w $7E24AA; STA.w $7E24B2; STA.w $7E2528; STA.w $7E25B8; STA.w $7E28AA; STA.w $7E2928; INC A; STA.w $7E24AC; STA.w $7E2530; STA.w $7E279E; STA.w $7E27A0; STA.w $7E29A6; STA.w $7E29B8; INC A; STA.w $7E24AE; STA.w $7E24B4; STA.w $7E2536; STA.w $7E27A2; STA.w $7E2824; INC A; STA.w $7E252E; STA.w $7E2534; STA.w $7E279C; STA.w $7E2822; STA.w $7E2934; STA.w $7E29B6; INC A; STA.w $7E253A; STA.w $7E2638; STA.w $7E26B8; STA.w $7E293A; INC A; STA.w $7E259E; STA.w $7E25B6; STA.w $7E2636; STA.w $7E269C; STA.w $7E26B6; STA.w $7E271C; STA.w $7E28A4; STA.w $7E2924; INC A; STA.w $7E2624; STA.w $7E26A2; INC A; STA.w $7E2626; INC A; STA.w $7E2628; INC A; STA.w $7E26A4; STA.w $7E27B6; INC A; STA.w $7E26A6; STA.w $7E2726; STA.w $7E2728; STA.w $7E272A; STA.w $7E27AA; STA.w $7E2836; STA.w $7E2838; INC A; STA.w $7E26A8; STA.w $7E27B8; INC A; STA.w $7E26AA; INC A; STA.w $7E2722; STA.w $7E27A4; STA.w $7E2828; INC A; STA.w $7E2724; INC A; STA.w $7E27A6; INC A; STA.w $7E27A8; STA.w $7E28B6; INC A; STA.w $7E27B4; INC A; STA.w $7E27BA; INC A; STA.w $7E282A; INC A; STA.w $7E2834; INC A; STA.w $7E283A; INC A; STA.w $7E28B4; INC A; STA.w $7E28B8; INC A; STA.w $7E28BA; INC A; STA.w $7E2936; INC A; STA.w $7E2938; INC A; STA.w $7E252A; STA.w $7E2532; STA.w $7E292A; INC A; STA.w $7E25BA; STA.w $7E29A8; STA.w $7E29BA; INC A; STA.w $7E29A4; INC A; STA.w $7E2736; INC A; STA.w $7E2738; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FB6A| dw OverworldOverlay_DrainedDam and |07FBEA| dw OverworldOverlay_DrainedDam.
 OverworldOverlay_DrainedDam:
 |07FCCF| LDA.w #$0DD9
 |07FCD2| STA.w $7E23AC
@@ -25055,6 +26906,8 @@ OverworldOverlay_DrainedDam:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E0D; STA.w $7E2590; INC A; STA.w $7E2596; INC A; STA.w $7E2610; INC A; STA.w $7E2612; INC A; STA.w $7E2614; INC A; STA.w $7E2616; INC A; STA.w $7E2692; INC A; STA.w $7E2694; LDA.w #$0E00; STA.w $7E2812; STA.w $7E2814; INC A; STA.w $7E2710; STA.w $7E2790; INC A; STA.w $7E2712; STA.w $7E2792; INC A; STA.w $7E2714; STA.w $7E2794; INC A; STA.w $7E2716; STA.w $7E2796; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FB6C| dw OverworldOverlay_SkullWoods, |07FB6E| dw OverworldOverlay_SkullWoods, |07FB70| dw OverworldOverlay_SkullWoods, |07FB72| dw OverworldOverlay_SkullWoods, |07FB74| dw OverworldOverlay_SkullWoods, |07FB76| dw OverworldOverlay_SkullWoods, |07FB84| dw OverworldOverlay_SkullWoods, and |07FB86| dw OverworldOverlay_SkullWoods.
 OverworldOverlay_SkullWoods:
 |07FE76| LDA.w #$0E0D
 |07FE79| STA.w $7E2590
@@ -25104,6 +26957,8 @@ OverworldOverlay_SkullWoods:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E90; STA.l $7E245E; INC A; STA.l $7E2460; LDA.w #$0E96; STA.l $7E24DE; STA.l $7E255E; INC A; STA.l $7E24E0; STA.l $7E2560; LDA.w #$0E94; STA.l $7E25DE; INC A; STA.l $7E25E0; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FB78| dw OverworldOverlay_GanonsTower, |07FB7A| dw OverworldOverlay_GanonsTower, |07FB7C| dw OverworldOverlay_GanonsTower, |07FB8A| dw OverworldOverlay_GanonsTower, and |07FB8C| dw OverworldOverlay_GanonsTower.
 OverworldOverlay_GanonsTower:
 |07FEBE| LDA.w #$0E90
 |07FEC1| STA.l $7E245E
@@ -25131,12 +26986,16 @@ OverworldOverlay_GanonsTower:
 
 ;===================================================================================================
 
+; Code. LDX.w #$0868; JMP.w OverworldOverlay_DrawRevealedStairs. This body has no RTS, RTL, or RTI. The last instruction is JMP.w OverworldOverlay_DrawRevealedStairs, so this path continues past the body window.
+; The pointer table entries are |07FB7E| dw OverworldOverlay_HookshotCave, |07FB80| dw OverworldOverlay_HookshotCave, |07FB8E| dw OverworldOverlay_HookshotCave, and |07FB90| dw OverworldOverlay_HookshotCave.
 OverworldOverlay_HookshotCave:
 |07FEEB| LDX.w #$0868
 |07FEEE| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E72; STA.l $7E299E; INC A; STA.l $7E29A0; INC A; STA.l $7E29A2; INC A; STA.l $7E29A4; INC A; STA.l $7E2A1E; INC A; STA.l $7E2A20; INC A; STA.l $7E2A22; INC A; STA.l $7E2A24; INC A; STA.l $7E2A9E; INC A; STA.l $7E2AA0; INC A; STA.l $7E2AA2; INC A; STA.l $7E2AA4; INC A; STA.l $7E2B1E; INC A; STA.l $7E2B20; INC A; STA.l $7E2B22; INC A; STA.l $7E2B24; RTS. Return instructions in this body: RTS.
+; The pointer table entry is |07FB82| dw OverworldOverlay_TurtleRock.
 OverworldOverlay_TurtleRock:
 |07FEF1| LDA.w #$0E72
 |07FEF4| STA.l $7E299E
@@ -25190,6 +27049,8 @@ OverworldOverlay_TurtleRock:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E15; STA.w $7E2D3E; INC A; STA.w $7E2D40; INC A; STA.w $7E2DBE; INC A; STA.w $7E2DC0; INC A; STA.w $7E2E3E; INC A; STA.w $7E2E40; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FB88| dw OverworldOverlay_GargoylesDomain, |07FB92| dw OverworldOverlay_GargoylesDomain, |07FB94| dw OverworldOverlay_GargoylesDomain, |07FB96| dw OverworldOverlay_GargoylesDomain, |07FB98| dw OverworldOverlay_GargoylesDomain, |07FB9A| dw OverworldOverlay_GargoylesDomain, |07FB9C| dw OverworldOverlay_GargoylesDomain, |07FB9E| dw OverworldOverlay_GargoylesDomain, |07FBA0| dw OverworldOverlay_GargoylesDomain, |07FBA2| dw OverworldOverlay_GargoylesDomain, |07FBA4| dw OverworldOverlay_GargoylesDomain, |07FBA6| dw OverworldOverlay_GargoylesDomain, |07FBB4| dw OverworldOverlay_GargoylesDomain, and |07FBB6| dw OverworldOverlay_GargoylesDomain.
 OverworldOverlay_GargoylesDomain:
 |07FF44| LDA.w #$0E15
 |07FF47| STA.w $7E2D3E
@@ -25213,6 +27074,8 @@ OverworldOverlay_GargoylesDomain:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E39; STA.w $7E23BC; INC A; STA.w $7E23BE; INC A; STA.w $7E23C0; INC A; STA.w $7E243C; INC A; STA.w $7E243E; INC A; STA.w $7E2440; INC A; STA.w $7E24BC; INC A; STA.w $7E24BE; INC A; STA.w $7E24C0; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FBA8| dw OverworldOverlay_PyramidHole, |07FBAA| dw OverworldOverlay_PyramidHole, |07FBAC| dw OverworldOverlay_PyramidHole, |07FBBA| dw OverworldOverlay_PyramidHole, and |07FBBC| dw OverworldOverlay_PyramidHole.
 OverworldOverlay_PyramidHole:
 |07FF5F| LDA.w #$0E39
 |07FF62| STA.w $7E23BC
@@ -25245,6 +27108,8 @@ OverworldOverlay_PyramidHole:
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E2B; STA.w $7E21E6; LDA.w #$0E27; STA.w $7E226A; INC A; STA.w $7E22EA; INC A; STA.w $7E236A; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FBAE| dw OverworldOverlay_POD, |07FBB0| dw OverworldOverlay_POD, |07FBB2| dw OverworldOverlay_POD, |07FBC0| dw OverworldOverlay_POD, and |07FBC2| dw OverworldOverlay_POD.
 OverworldOverlay_POD:
 |07FF86| LDA.w #$0E2B
 |07FF89| STA.w $7E21E6
@@ -25262,12 +27127,16 @@ OverworldOverlay_POD:
 
 ;===================================================================================================
 
+; Code. LDX.w #$0D20; JMP.w OverworldOverlay_DrawRevealedStairs. This body has no RTS, RTL, or RTI. The last instruction is JMP.w OverworldOverlay_DrawRevealedStairs, so this path continues past the body window.
+; The pointer table entry is |07FBB8| dw OverworldOverlay_PegPuzzle.
 OverworldOverlay_PegPuzzle:
 |07FF9B| LDX.w #$0D20
 |07FF9E| JMP.w OverworldOverlay_DrawRevealedStairs
 
 ;===================================================================================================
 
+; Code. LDA.w #$0E5E; STA.w $7E2522; INC A; STA.w $7E2524; INC A; STA.w $7E2526; INC A; STA.w $7E2528; INC A; STA.w $7E25A2; INC A; STA.w $7E25A4; INC A; STA.w $7E25A6; INC A; STA.w $7E25A8; INC A; STA.w $7E2622; INC A; STA.w $7E2624; INC A; STA.w $7E2626; INC A; STA.w $7E2628; INC A; STA.w $7E26A2; INC A; STA.w $7E26A4; INC A; STA.w $7E26A6; INC A; STA.w $7E26A8; INC A; STA.w $7E2722; INC A; STA.w $7E2724; INC A; STA.w $7E2726; INC A; STA.w $7E2728; RTS. Return instructions in this body: RTS.
+; The pointer table entries are |07FBBE| dw OverworldOverlay_MiseryMire, |07FBC4| dw OverworldOverlay_MiseryMire, |07FBC6| dw OverworldOverlay_MiseryMire, |07FBC8| dw OverworldOverlay_MiseryMire, |07FBCC| dw OverworldOverlay_MiseryMire, |07FBCE| dw OverworldOverlay_MiseryMire, |07FBD0| dw OverworldOverlay_MiseryMire, |07FBD2| dw OverworldOverlay_MiseryMire, |07FBD4| dw OverworldOverlay_MiseryMire, |07FBD6| dw OverworldOverlay_MiseryMire, |07FBE4| dw OverworldOverlay_MiseryMire, and |07FBE6| dw OverworldOverlay_MiseryMire.
 OverworldOverlay_MiseryMire:
 |07FFA1| LDA.w #$0E5E
 |07FFA4| STA.w $7E2522
@@ -25334,6 +27203,9 @@ OverworldOverlay_MiseryMire:
 ;===================================================================================================
 ; FREE ROM: 0x0C
 ;===================================================================================================
+; ApplyOverworldOverlay indexes .vectors by OWSCR and calls the selected entry.
+; Entries $72-$76, $7A, and $7C-$7F point here. These bytes are $FF.
+; The pointer table entries are |07FBD8| dw NULL_07FFF4, |07FBDA| dw NULL_07FFF4, |07FBDC| dw NULL_07FFF4, |07FBDE| dw NULL_07FFF4, |07FBE0| dw NULL_07FFF4, |07FBE8| dw NULL_07FFF4, |07FBEC| dw NULL_07FFF4, |07FBEE| dw NULL_07FFF4, |07FBF0| dw NULL_07FFF4, and |07FBF2| dw NULL_07FFF4.
 NULL_07FFF4:
 |07FFF4| db $FF, $FF, $FF, $FF
 |07FFF8| db $FF, $FF, $FF, $FF

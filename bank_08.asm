@@ -10,6 +10,11 @@ Ancilla_SFX1_Near:
 
 ;===================================================================================================
 
+; The source line is |0880D9| JSR Ancilla_SFX2_Near.
+; The source line is |08B04F| JSR Ancilla_SFX2_Near.
+; The source line is |08B77A| JSR Ancilla_SFX2_Near.
+; The source line is |08D0A2| JSR Ancilla_SFX2_Near.
+; The source line is |08ECDE| JSR Ancilla_SFX2_Near.
 Ancilla_SFX2_Near:
 |088007| JSR SetAncillaSFXPanNearLink
 |08800A| STA.w $012E
@@ -18,6 +23,11 @@ Ancilla_SFX2_Near:
 
 ;===================================================================================================
 
+; The source line is |08C4D0| JSR Ancilla_SFX3_Near.
+; The source line is |08C565| JSR Ancilla_SFX3_Near.
+; The source line is |08DC91| JSR Ancilla_SFX3_Near.
+; The source line is |08DD64| JSR Ancilla_SFX3_Near.
+; The source line is |08E0D0| JSR Ancilla_SFX3_Near.
 Ancilla_SFX3_Near:
 |08800E| JSR SetAncillaSFXPanNearLink
 |088011| STA.w $012F
@@ -26,6 +36,9 @@ Ancilla_SFX3_Near:
 
 ;===================================================================================================
 
+; The source line is |088000| JSR SetAncillaSFXPanNearLink.
+; The source line is |088007| JSR SetAncillaSFXPanNearLink.
+; The source line is |08800E| JSR SetAncillaSFXPanNearLink.
 SetAncillaSFXPanNearLink:
 |088015| STA.w $0CF8
 
@@ -44,6 +57,22 @@ Ancilla_SFX1_Pan:
 
 ;===================================================================================================
 
+; The source line is |088199| JSR Ancilla_SFX2_Pan.
+; The source line is |088729| JSR Ancilla_SFX2_Pan.
+; The source line is |089114| JSR Ancilla_SFX2_Pan.
+; The source line is |0891FA| JSR Ancilla_SFX2_Pan.
+; The source line is |089732| JSR Ancilla_SFX2_Pan.
+; The source line is |089A31| JSR Ancilla_SFX2_Pan.
+; The source line is |089B4B| JSR Ancilla_SFX2_Pan.
+; The source line is |08A233| JSR Ancilla_SFX2_Pan.
+; The source line is |08BDA8| JSR Ancilla_SFX2_Pan.
+; The source line is |08BEE4| JSR Ancilla_SFX2_Pan.
+; The source line is |08C8C7| JSR Ancilla_SFX2_Pan.
+; The source line is |08CA22| JSR Ancilla_SFX2_Pan.
+; The source line is |08E8F4| JSR Ancilla_SFX2_Pan.
+; The source line is |08E943| JSR Ancilla_SFX2_Pan.
+; The source line is |08F1B7| JSR Ancilla_SFX2_Pan.
+; The source line is |08F2EE| JSR Ancilla_SFX2_Pan.
 Ancilla_SFX2_Pan:
 |088027| JSR SetAncillaSFXPan
 |08802A| STA.w $012E
@@ -52,6 +81,10 @@ Ancilla_SFX2_Pan:
 
 ;===================================================================================================
 
+; The source line is |089ADA| JSR Ancilla_SFX3_Pan.
+; The source line is |08D204| JSR Ancilla_SFX3_Pan.
+; The source line is |08DE4D| JSR Ancilla_SFX3_Pan.
+; The source line is |08E883| JSR Ancilla_SFX3_Pan.
 Ancilla_SFX3_Pan:
 |08802E| JSR SetAncillaSFXPan
 |088031| STA.w $012F
@@ -60,6 +93,9 @@ Ancilla_SFX3_Pan:
 
 ;===================================================================================================
 
+; The source line is |088020| JSR SetAncillaSFXPan.
+; The source line is |088027| JSR SetAncillaSFXPan.
+; The source line is |08802E| JSR SetAncillaSFXPan.
 SetAncillaSFXPan:
 |088035| STA.w $0CF8
 
@@ -88,11 +124,16 @@ pool AncillaAdd_FireRodShot
 ;---------------------------------------------------------------------------------------------------
 ; Why do these have to be here?
 ;---------------------------------------------------------------------------------------------------
+; The source line is |088155| LDA.w SomariaBulletSpeedX,X.
+; The source line is |088224| LDA.w SomariaBulletSpeedX,X.
 #SomariaBulletSpeedX:
 |088050| db   0,   0, -40,  40
 |088054| db   0,   0, -48,  48
 |088058| db   0,   0, -64,  64
 
+; The Ancilla $01 path indexes by X plus ($7EF359 minus 2) shifted left twice, and stores the byte in $0C22,Y. The later spawn indexes by $0FB5 and stores the byte in $0C22,Y.
+; The source line is |08815B| LDA.w SomariaBulletSpeedY,X.
+; The source line is |08822A| LDA.w SomariaBulletSpeedY,X.
 #SomariaBulletSpeedY:
 |08805C| db -40,  40,   0,   0
 |088060| db -48,  48,   0,   0
@@ -110,6 +151,16 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |0880E3| LDA.w AncillaObjectAllocation,X.
+; The source line is |0881E6| LDA.w AncillaObjectAllocation,X.
+; The source line is |08A549| LDA.w AncillaObjectAllocation,Y.
+; The source line is |08F650| LDA.w AncillaObjectAllocation,Y.
+; The source line is |09809B| LDA.l AncillaObjectAllocation,X.
+; The source line is |0998D6| LDA.l AncillaObjectAllocation,X.
+; The source line is |099C61| LDA.l AncillaObjectAllocation,X.
+; The source line is |099CF4| LDA.l AncillaObjectAllocation,X.
+; The source line is |099D7F| LDA.l AncillaObjectAllocation,X.
+; The source line is |09AD26| LDA.l AncillaObjectAllocation,X.
 AncillaObjectAllocation:
 |08806F| db $00 ; 0x00 - NOTHING
 |088070| db $08 ; 0x01 - SOMARIA BULLET
@@ -182,6 +233,9 @@ AncillaObjectAllocation:
 
 ;===================================================================================================
 
+; Ancilla $01 uses the somaria bullet speeds; other ids use the flame speeds.
+; Somaria bullet speed index is SWORD minus 2. This path is AncillaAdd_FireRodShot.
+; The source line is |079F63| JSL AncillaAdd_FireRodShot.
 AncillaAdd_FireRodShot:
 |0880B3| LDY.b #$01
 
@@ -279,7 +333,7 @@ AncillaAdd_FireRodShot:
 |088131| STA.w $0C0E,Y
 
 ;---------------------------------------------------------------------------------------------------
-; [WTF]
+; Ancilla $01 uses the somaria bullet speeds; other ids use the flame speeds.
 |088134| LDA.w $0C4A,Y
 |088137| CMP.b #$01 ; ANCILLA 01
 |088139| BEQ .is_somaria_bullet
@@ -292,7 +346,7 @@ AncillaAdd_FireRodShot:
 |088144| BRA .speed_set
 
 ;---------------------------------------------------------------------------------------------------
-; [WTF]  somaria bullet speed depends on your sword, but only if it was created by the fire rod
+; Somaria bullet speed index is SWORD minus 2. This path is AncillaAdd_FireRodShot.
 .is_somaria_bullet
 |088146| LDA.l $7EF359
 |08814A| DEC A
@@ -383,6 +437,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08EB69| JSR SpawnSomariaBullets.
 SpawnSomariaBullets:
 |0881A7| LDA.b #$03
 |0881A9| STA.w $0FB5
@@ -485,6 +540,7 @@ SpawnSomariaBullets:
 
 ;===================================================================================================
 
+; The source line is |068394| JSL Ancilla_Main.
 Ancilla_Main:
 |088242| PHB
 |088243| PHK
@@ -499,6 +555,7 @@ Ancilla_Main:
 
 ;===================================================================================================
 
+; The source line is |08830F| JSR Ancilla_ProjectReflexiveSpeedOntoSprite.
 Ancilla_ProjectReflexiveSpeedOntoSprite:
 |08824D| LDA.w $0022 ; cache Link's coordinates
 |088250| PHA
@@ -543,6 +600,7 @@ Ancilla_ProjectReflexiveSpeedOntoSprite:
 
 ;===================================================================================================
 
+; The source line is |089817| JSR Bomb_CheckSpriteDamage.
 Bomb_CheckSpriteDamage:
 |088287| LDY.b #$0F
 
@@ -665,6 +723,7 @@ Bomb_CheckSpriteDamage:
 
 ;===================================================================================================
 
+; The source line is |088248| JSR HandleAllAncilla.
 HandleAllAncilla:
 |08832B| LDX.b #$09
 
@@ -684,6 +743,7 @@ HandleAllAncilla:
 
 ;===================================================================================================
 
+; The source line is |088335| JSR HandleSingleAncilla.
 HandleSingleAncilla:
 |08833C| PHA
 
@@ -835,6 +895,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; We're looking for an ice rod shot to steal OAM properties from
+; uses slot 255 if nothing is found, but that doesn't matter much
+; The pointer table entry is |0883A3| dw Ancilla13_IceRodSparkle.
 Ancilla13_IceRodSparkle:
 |088435| LDA.w $0C68,X ; timer for being alive
 |088438| BNE .active
@@ -967,6 +1030,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; copy some properties from parent
+; The source line is |08A557| BRL AncillaAdd_IceRodSparkle.
 AncillaAdd_IceRodSparkle:
 |0884C8| LDA.b $11
 |0884CA| BNE .return
@@ -1039,6 +1104,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |08837F| dw Ancilla01_SomariaBullet.
 Ancilla01_SomariaBullet:
 |08851B| LDA.b $11
 |08851D| BNE .draw
@@ -1215,6 +1281,8 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |08863D| BCS Ancilla_Killa.
+; The source line is |088649| BCS Ancilla_Killa.
 Ancilla_Killa:
 |088622| PLA
 |088623| PLA
@@ -1234,6 +1302,12 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088447| JSR Ancilla_KillOffscreen.
+; The source line is |088650| JSR Ancilla_KillOffscreen.
+; The source line is |08877C| JSR Ancilla_KillOffscreen.
+; The source line is |0887EF| JSR Ancilla_KillOffscreen.
+; The source line is |088D19| JSR Ancilla_KillOffscreen.
+; The source line is |08A530| JSR Ancilla_KillOffscreen.
 Ancilla_KillOffscreen:
 |08862A| LDY.w $0C7C,X
 
@@ -1271,6 +1345,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08855F| BRL SomariaBlast_Draw.
 SomariaBlast_Draw:
 |088650| JSR Ancilla_KillOffscreen
 
@@ -1367,6 +1442,7 @@ SomariaBlast_Draw:
 
 ;===================================================================================================
 
+; The pointer table entry is |088381| dw Ancilla02_FireRodShot.
 Ancilla02_FireRodShot:
 |0886D2| LDA.w $0C54,X
 |0886D5| BEQ FireRodShot_Moving
@@ -1375,6 +1451,7 @@ Ancilla02_FireRodShot:
 
 ;===================================================================================================
 
+; The source line is |0886D5| BEQ FireRodShot_Moving.
 FireRodShot_Moving:
 |0886DA| LDA.b $11
 |0886DC| BNE .draw
@@ -1488,6 +1565,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088755| JSR AncillaDraw_FireRodShot.
 AncillaDraw_FireRodShot:
 |08877C| JSR Ancilla_KillOffscreen
 
@@ -1560,11 +1638,13 @@ AncillaDraw_FireRodShot:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_0887CA:
 |0887CA| RTS
 
 ;===================================================================================================
 
+; The source line is |0887F7| BEQ FireRodShot_Dissipate.
 FireRodShot_Dissipate:
 |0887CB| LDA.w $0C4A,X
 
@@ -1601,6 +1681,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0886D7| JMP.w FireRodShot_Halted.
 FireRodShot_Halted:
 |0887EC| JSR Ancilla_CheckBasicSpriteCollision
 |0887EF| JSR Ancilla_KillOffscreen
@@ -1683,272 +1764,277 @@ FireRodShot_Halted:
 
 ;===================================================================================================
 
+; The pointer table entry is |088383| dw Ancilla03.
 Ancilla03:
 |088852| RTS
 
 ;===================================================================================================
-; TODO
-; Tile type ID -> 0, 1, 2, 3, 4 
+; Indexed by TILETYPE from values.asm
+; Class values used by the Class1 collision handler:
+; 0 no collision, 1 collision, 2 slope, 3 collision only if ANC0MISCJ ($03CA,X) is set, 4 high-priority toggle of $0280,X
 ;===================================================================================================
+; The source line is |088A0A| ADC.w Ancilla_TileCollisionBehaviorClass1.offset_y,Y.
+; The source line is |088A1A| ADC.w Ancilla_TileCollisionBehaviorClass1.offset_x,Y.
+; The source line is |088A61| LDA.w Ancilla_TileCollisionBehaviorClass1.interaction,Y.
 Ancilla_TileCollisionBehaviorClass1:
 
 .interaction
-|088853| db $00 ; 00
-|088854| db $01 ; 01
-|088855| db $00 ; 02
-|088856| db $03 ; 03
-|088857| db $00 ; 04
-|088858| db $00 ; 05
-|088859| db $00 ; 06
-|08885A| db $00 ; 07
-|08885B| db $00 ; 08
-|08885C| db $00 ; 09
-|08885D| db $03 ; 0A
-|08885E| db $00 ; 0B
-|08885F| db $00 ; 0C
-|088860| db $00 ; 0D
-|088861| db $00 ; 0E
-|088862| db $00 ; 0F
-|088863| db $01 ; 10
-|088864| db $01 ; 11
-|088865| db $01 ; 12
-|088866| db $01 ; 13
-|088867| db $00 ; 14
-|088868| db $00 ; 15
-|088869| db $00 ; 16
-|08886A| db $00 ; 17
-|08886B| db $02 ; 18
-|08886C| db $02 ; 19
-|08886D| db $02 ; 1A
-|08886E| db $02 ; 1B
-|08886F| db $00 ; 1C
-|088870| db $03 ; 1D
-|088871| db $03 ; 1E
-|088872| db $03 ; 1F
-|088873| db $00 ; 20
-|088874| db $00 ; 21
-|088875| db $00 ; 22
-|088876| db $00 ; 23
-|088877| db $00 ; 24
-|088878| db $00 ; 25
-|088879| db $01 ; 26
-|08887A| db $01 ; 27
-|08887B| db $04 ; 28
-|08887C| db $04 ; 29
-|08887D| db $04 ; 2A
-|08887E| db $04 ; 2B
-|08887F| db $04 ; 2C
-|088880| db $04 ; 2D
-|088881| db $04 ; 2E
-|088882| db $04 ; 2F
-|088883| db $01 ; 30
-|088884| db $01 ; 31
-|088885| db $01 ; 32
-|088886| db $01 ; 33
-|088887| db $01 ; 34
-|088888| db $01 ; 35
-|088889| db $01 ; 36
-|08888A| db $01 ; 37
-|08888B| db $00 ; 38
-|08888C| db $00 ; 39
-|08888D| db $00 ; 3A
-|08888E| db $00 ; 3B
-|08888F| db $00 ; 3C
-|088890| db $03 ; 3D
-|088891| db $03 ; 3E
-|088892| db $03 ; 3F
-|088893| db $00 ; 40
-|088894| db $00 ; 41
-|088895| db $00 ; 42
-|088896| db $01 ; 43
-|088897| db $00 ; 44
-|088898| db $00 ; 45
-|088899| db $00 ; 46
-|08889A| db $00 ; 47
-|08889B| db $00 ; 48
-|08889C| db $00 ; 49
-|08889D| db $00 ; 4A
-|08889E| db $00 ; 4B
-|08889F| db $04 ; 4C
-|0888A0| db $04 ; 4D
-|0888A1| db $04 ; 4E
-|0888A2| db $04 ; 4F
-|0888A3| db $00 ; 50
-|0888A4| db $00 ; 51
-|0888A5| db $00 ; 52
-|0888A6| db $00 ; 53
-|0888A7| db $00 ; 54
-|0888A8| db $00 ; 55
-|0888A9| db $00 ; 56
-|0888AA| db $00 ; 57
-|0888AB| db $01 ; 58
-|0888AC| db $01 ; 59
-|0888AD| db $01 ; 5A
-|0888AE| db $01 ; 5B
-|0888AF| db $01 ; 5C
-|0888B0| db $01 ; 5D
-|0888B1| db $00 ; 5E
-|0888B2| db $00 ; 5F
-|0888B3| db $00 ; 60
-|0888B4| db $00 ; 61
-|0888B5| db $00 ; 62
-|0888B6| db $01 ; 63
-|0888B7| db $00 ; 64
-|0888B8| db $00 ; 65
-|0888B9| db $00 ; 66
-|0888BA| db $00 ; 67
-|0888BB| db $00 ; 68
-|0888BC| db $00 ; 69
-|0888BD| db $00 ; 6A
-|0888BE| db $00 ; 6B
-|0888BF| db $01 ; 6C
-|0888C0| db $01 ; 6D
-|0888C1| db $01 ; 6E
-|0888C2| db $01 ; 6F
-|0888C3| db $01 ; 70
-|0888C4| db $01 ; 71
-|0888C5| db $01 ; 72
-|0888C6| db $01 ; 73
-|0888C7| db $01 ; 74
-|0888C8| db $01 ; 75
-|0888C9| db $01 ; 76
-|0888CA| db $01 ; 77
-|0888CB| db $01 ; 78
-|0888CC| db $01 ; 79
-|0888CD| db $01 ; 7A
-|0888CE| db $01 ; 7B
-|0888CF| db $01 ; 7C
-|0888D0| db $01 ; 7D
-|0888D1| db $01 ; 7E
-|0888D2| db $01 ; 7F
-|0888D3| db $00 ; 80
-|0888D4| db $00 ; 81
-|0888D5| db $00 ; 82
-|0888D6| db $00 ; 83
-|0888D7| db $00 ; 84
-|0888D8| db $00 ; 85
-|0888D9| db $00 ; 86
-|0888DA| db $00 ; 87
-|0888DB| db $01 ; 88
-|0888DC| db $01 ; 89
-|0888DD| db $01 ; 8A
-|0888DE| db $01 ; 8B
-|0888DF| db $01 ; 8C
-|0888E0| db $01 ; 8D
-|0888E1| db $00 ; 8E
-|0888E2| db $01 ; 8F
-|0888E3| db $00 ; 90
-|0888E4| db $00 ; 91
-|0888E5| db $00 ; 92
-|0888E6| db $00 ; 93
-|0888E7| db $00 ; 94
-|0888E8| db $00 ; 95
-|0888E9| db $00 ; 96
-|0888EA| db $00 ; 97
-|0888EB| db $00 ; 98
-|0888EC| db $00 ; 99
-|0888ED| db $00 ; 9A
-|0888EE| db $00 ; 9B
-|0888EF| db $00 ; 9C
-|0888F0| db $00 ; 9D
-|0888F1| db $00 ; 9E
-|0888F2| db $00 ; 9F
-|0888F3| db $00 ; A0
-|0888F4| db $00 ; A1
-|0888F5| db $00 ; A2
-|0888F6| db $00 ; A3
-|0888F7| db $00 ; A4
-|0888F8| db $00 ; A5
-|0888F9| db $00 ; A6
-|0888FA| db $00 ; A7
-|0888FB| db $00 ; A8
-|0888FC| db $00 ; A9
-|0888FD| db $00 ; AA
-|0888FE| db $00 ; AB
-|0888FF| db $00 ; AC
-|088900| db $00 ; AD
-|088901| db $00 ; AE
-|088902| db $00 ; AF
-|088903| db $00 ; B0
-|088904| db $00 ; B1
-|088905| db $00 ; B2
-|088906| db $00 ; B3
-|088907| db $00 ; B4
-|088908| db $00 ; B5
-|088909| db $00 ; B6
-|08890A| db $00 ; B7
-|08890B| db $00 ; B8
-|08890C| db $00 ; B9
-|08890D| db $00 ; BA
-|08890E| db $00 ; BB
-|08890F| db $00 ; BC
-|088910| db $00 ; BD
-|088911| db $00 ; BE
-|088912| db $00 ; BF
-|088913| db $01 ; C0
-|088914| db $01 ; C1
-|088915| db $01 ; C2
-|088916| db $01 ; C3
-|088917| db $01 ; C4
-|088918| db $01 ; C5
-|088919| db $01 ; C6
-|08891A| db $01 ; C7
-|08891B| db $01 ; C8
-|08891C| db $01 ; C9
-|08891D| db $01 ; CA
-|08891E| db $01 ; CB
-|08891F| db $01 ; CC
-|088920| db $01 ; CD
-|088921| db $01 ; CE
-|088922| db $01 ; CF
-|088923| db $00 ; D0
-|088924| db $00 ; D1
-|088925| db $00 ; D2
-|088926| db $00 ; D3
-|088927| db $00 ; D4
-|088928| db $00 ; D5
-|088929| db $00 ; D6
-|08892A| db $00 ; D7
-|08892B| db $00 ; D8
-|08892C| db $00 ; D9
-|08892D| db $00 ; DA
-|08892E| db $00 ; DB
-|08892F| db $00 ; DC
-|088930| db $00 ; DD
-|088931| db $00 ; DE
-|088932| db $00 ; DF
-|088933| db $00 ; E0
-|088934| db $00 ; E1
-|088935| db $00 ; E2
-|088936| db $00 ; E3
-|088937| db $00 ; E4
-|088938| db $00 ; E5
-|088939| db $00 ; E6
-|08893A| db $00 ; E7
-|08893B| db $00 ; E8
-|08893C| db $00 ; E9
-|08893D| db $00 ; EA
-|08893E| db $00 ; EB
-|08893F| db $00 ; EC
-|088940| db $00 ; ED
-|088941| db $00 ; EE
-|088942| db $00 ; EF
-|088943| db $01 ; F0
-|088944| db $01 ; F1
-|088945| db $01 ; F2
-|088946| db $01 ; F3
-|088947| db $01 ; F4
-|088948| db $01 ; F5
-|088949| db $01 ; F6
-|08894A| db $01 ; F7
-|08894B| db $01 ; F8
-|08894C| db $01 ; F9
-|08894D| db $01 ; FA
-|08894E| db $01 ; FB
-|08894F| db $01 ; FC
-|088950| db $01 ; FD
-|088951| db $01 ; FE
-|088952| db $01 ; FF
+|088853| db $00 ; 00 - Nothing (standard floor)
+|088854| db $01 ; 01 - Collision
+|088855| db $00 ; 02 - Collision (short)
+|088856| db $03 ; 03 - Collision
+|088857| db $00 ; 04 - Collision (short ledge)
+|088858| db $00 ; 05 - Nothing (unused)
+|088859| db $00 ; 06 - Nothing (unused)
+|08885A| db $00 ; 07 - Nothing (unused)
+|08885B| db $00 ; 08 - Deep water
+|08885C| db $00 ; 09 - Shallow water
+|08885D| db $03 ; 0A - Short water ladder
+|08885E| db $00 ; 0B - Collision (weird, unused deep water in overworld)
+|08885F| db $00 ; 0C - Overlay mask
+|088860| db $00 ; 0D - Spike floor
+|088861| db $00 ; 0E - GT ice
+|088862| db $00 ; 0F - Ice palace ice
+|088863| db $01 ; 10 - Slope ◤
+|088864| db $01 ; 11 - Slope ◥
+|088865| db $01 ; 12 - Slope ◣
+|088866| db $01 ; 13 - Slope ◢
+|088867| db $00 ; 14 - Nothing (unused)
+|088868| db $00 ; 15 - Nothing (unused)
+|088869| db $00 ; 16 - Nothing (unused)
+|08886A| db $00 ; 17 - Nothing (unused)
+|08886B| db $02 ; 18 - Slope ◤
+|08886C| db $02 ; 19 - Slope ◥
+|08886D| db $02 ; 1A - Slope ◣
+|08886E| db $02 ; 1B - Slope ◢
+|08886F| db $00 ; 1C - Layer 2 overlay
+|088870| db $03 ; 1D - North single-layer auto stairs
+|088871| db $03 ; 1E - North layer-swap auto stairs
+|088872| db $03 ; 1F - North layer-swap auto stairs
+|088873| db $00 ; 20 - Pit
+|088874| db $00 ; 21 - Nothing (unused)
+|088875| db $00 ; 22 - Manual stairs
+|088876| db $00 ; 23 - Pot switch
+|088877| db $00 ; 24 - Pressure switch
+|088878| db $00 ; 25 - Nothing (unused but referenced by somaria blocks)
+|088879| db $01 ; 26 - Collision (near stairs?)
+|08887A| db $01 ; 27 - General hookable object
+|08887B| db $04 ; 28 - North ledge
+|08887C| db $04 ; 29 - South ledge
+|08887D| db $04 ; 2A - East ledge
+|08887E| db $04 ; 2B - West ledge
+|08887F| db $04 ; 2C - ◤ ledge
+|088880| db $04 ; 2D - ◣ ledge
+|088881| db $04 ; 2E - ◥ ledge
+|088882| db $04 ; 2F - ◢ ledge
+|088883| db $01 ; 30 - Straight inter-room stairs south/up 0
+|088884| db $01 ; 31 - Straight inter-room stairs south/up 1
+|088885| db $01 ; 32 - Straight inter-room stairs south/up 2
+|088886| db $01 ; 33 - Straight inter-room stairs south/up 3
+|088887| db $01 ; 34 - Straight inter-room stairs north/down 0
+|088888| db $01 ; 35 - Straight inter-room stairs north/down 1
+|088889| db $01 ; 36 - Straight inter-room stairs north/down 2
+|08888A| db $01 ; 37 - Straight inter-room stairs north/down 3
+|08888B| db $00 ; 38 - Straight inter-room stairs north/down edge
+|08888C| db $00 ; 39 - Straight inter-room stairs south/up edge
+|08888D| db $00 ; 3A - Star tile (inactive on load)
+|08888E| db $00 ; 3B - Star tile (active on load)
+|08888F| db $00 ; 3C - Nothing (unused)
+|088890| db $03 ; 3D - South single-layer auto stairs
+|088891| db $03 ; 3E - South layer-swap auto stairs
+|088892| db $03 ; 3F - South layer-swap auto stairs
+|088893| db $00 ; 40 - Thick grass
+|088894| db $00 ; 41 - Nothing (unused)
+|088895| db $00 ; 42 - Gravestone / Tower of Hera ledge shadows
+|088896| db $01 ; 43 - Skull Woods entrance / Hera columns
+|088897| db $00 ; 44 - Spike
+|088898| db $00 ; 45 - Nothing (unused)
+|088899| db $00 ; 46 - Desert Tablet
+|08889A| db $00 ; 47 - Nothing (unused)
+|08889B| db $00 ; 48 - Diggable ground
+|08889C| db $00 ; 49 - Nothing (unused)
+|08889D| db $00 ; 4A - Diggable ground
+|08889E| db $00 ; 4B - Warp tile
+|08889F| db $04 ; 4C - Nothing / Unused square corner on overworld
+|0888A0| db $04 ; 4D - Nothing / Unused square corner on overworld
+|0888A1| db $04 ; 4E - Square corners in EP overworld
+|0888A2| db $04 ; 4F - Square corners in EP overworld
+|0888A3| db $00 ; 50 - Green bush
+|0888A4| db $00 ; 51 - Dark bush
+|0888A5| db $00 ; 52 - Gray rock
+|0888A6| db $00 ; 53 - Black rock
+|0888A7| db $00 ; 54 - Hint tile / Sign
+|0888A8| db $00 ; 55 - Big gray rock
+|0888A9| db $00 ; 56 - Big black rock
+|0888AA| db $00 ; 57 - Bonk rocks
+|0888AB| db $01 ; 58 - Chest 0
+|0888AC| db $01 ; 59 - Chest 1
+|0888AD| db $01 ; 5A - Chest 2
+|0888AE| db $01 ; 5B - Chest 3
+|0888AF| db $01 ; 5C - Chest 4
+|0888B0| db $01 ; 5D - Chest 5
+|0888B1| db $00 ; 5E - Spiral stairs
+|0888B2| db $00 ; 5F - Spiral stairs
+|0888B3| db $00 ; 60 - Rupee tile
+|0888B4| db $00 ; 61 - Nothing (unused)
+|0888B5| db $00 ; 62 - Bombable floor
+|0888B6| db $01 ; 63 - Minigame chest
+|0888B7| db $00 ; 64 - Nothing (unused)
+|0888B8| db $00 ; 65 - Nothing (unused)
+|0888B9| db $00 ; 66 - Crystal peg down
+|0888BA| db $00 ; 67 - Crystal peg up
+|0888BB| db $00 ; 68 - Upwards conveyor
+|0888BC| db $00 ; 69 - Downwards conveyor
+|0888BD| db $00 ; 6A - Leftwards conveyor
+|0888BE| db $00 ; 6B - Rightwards conveyor
+|0888BF| db $01 ; 6C - North vines
+|0888C0| db $01 ; 6D - South vines
+|0888C1| db $01 ; 6E - West vines
+|0888C2| db $01 ; 6F - East vines
+|0888C3| db $01 ; 70 - Pot/Hammer peg/Push block 00
+|0888C4| db $01 ; 71 - Pot/Hammer peg/Push block 01
+|0888C5| db $01 ; 72 - Pot/Hammer peg/Push block 02
+|0888C6| db $01 ; 73 - Pot/Hammer peg/Push block 03
+|0888C7| db $01 ; 74 - Pot/Hammer peg/Push block 04
+|0888C8| db $01 ; 75 - Pot/Hammer peg/Push block 05
+|0888C9| db $01 ; 76 - Pot/Hammer peg/Push block 06
+|0888CA| db $01 ; 77 - Pot/Hammer peg/Push block 07
+|0888CB| db $01 ; 78 - Pot/Hammer peg/Push block 08
+|0888CC| db $01 ; 79 - Pot/Hammer peg/Push block 09
+|0888CD| db $01 ; 7A - Pot/Hammer peg/Push block 0A
+|0888CE| db $01 ; 7B - Pot/Hammer peg/Push block 0B
+|0888CF| db $01 ; 7C - Pot/Hammer peg/Push block 0C
+|0888D0| db $01 ; 7D - Pot/Hammer peg/Push block 0D
+|0888D1| db $01 ; 7E - Pot/Hammer peg/Push block 0E
+|0888D2| db $01 ; 7F - Pot/Hammer peg/Push block 0F
+|0888D3| db $00 ; 80 - North/South door
+|0888D4| db $00 ; 81 - East/West door
+|0888D5| db $00 ; 82 - North/South shutter door
+|0888D6| db $00 ; 83 - East/West shutter door
+|0888D7| db $00 ; 84 - North/South layer 2 door
+|0888D8| db $00 ; 85 - East/West layer 2 door
+|0888D9| db $00 ; 86 - North/South layer 2 shutter door
+|0888DA| db $00 ; 87 - East/West layer 2 shutter door
+|0888DB| db $01 ; 88 - Some type of door (?)
+|0888DC| db $01 ; 89 - East/West transport door
+|0888DD| db $01 ; 8A - Some type of door (?)
+|0888DE| db $01 ; 8B - Some type of door (?)
+|0888DF| db $01 ; 8C - Some type of door (?)
+|0888E0| db $01 ; 8D - Some type of door (?)
+|0888E1| db $00 ; 8E - Entrance door
+|0888E2| db $01 ; 8F - Entrance door
+|0888E3| db $00 ; 90 - Layer toggle shutter door (?)
+|0888E4| db $00 ; 91 - Layer toggle shutter door (?)
+|0888E5| db $00 ; 92 - Layer toggle shutter door (?)
+|0888E6| db $00 ; 93 - Layer toggle shutter door (?)
+|0888E7| db $00 ; 94 - Layer toggle shutter door (?)
+|0888E8| db $00 ; 95 - Layer toggle shutter door (?)
+|0888E9| db $00 ; 96 - Layer toggle shutter door (?)
+|0888EA| db $00 ; 97 - Layer toggle shutter door (?)
+|0888EB| db $00 ; 98 - Layer+Dungeon toggle shutter door (?)
+|0888EC| db $00 ; 99 - Layer+Dungeon toggle shutter door (?)
+|0888ED| db $00 ; 9A - Layer+Dungeon toggle shutter door (?)
+|0888EE| db $00 ; 9B - Layer+Dungeon toggle shutter door (?)
+|0888EF| db $00 ; 9C - Layer+Dungeon toggle shutter door (?)
+|0888F0| db $00 ; 9D - Layer+Dungeon toggle shutter door (?)
+|0888F1| db $00 ; 9E - Layer+Dungeon toggle shutter door (?)
+|0888F2| db $00 ; 9F - Layer+Dungeon toggle shutter door (?)
+|0888F3| db $00 ; A0 - North/South Dungeon swap door
+|0888F4| db $00 ; A1 - Dungeon toggle door (?)
+|0888F5| db $00 ; A2 - Dungeon toggle door (?)
+|0888F6| db $00 ; A3 - Dungeon toggle door (?)
+|0888F7| db $00 ; A4 - Dungeon toggle door (?)
+|0888F8| db $00 ; A5 - Dungeon toggle door (?)
+|0888F9| db $00 ; A6 - Nothing (unused)
+|0888FA| db $00 ; A7 - Nothing (unused)
+|0888FB| db $00 ; A8 - Layer+Dungeon toggle shutter door (?)
+|0888FC| db $00 ; A9 - Layer+Dungeon toggle shutter door (?)
+|0888FD| db $00 ; AA - Layer+Dungeon toggle shutter door (?)
+|0888FE| db $00 ; AB - Layer+Dungeon toggle shutter door (?)
+|0888FF| db $00 ; AC - Layer+Dungeon toggle shutter door (?)
+|088900| db $00 ; AD - Layer+Dungeon toggle shutter door (?)
+|088901| db $00 ; AE - Layer+Dungeon toggle shutter door (?)
+|088902| db $00 ; AF - Layer+Dungeon toggle shutter door (?)
+|088903| db $00 ; B0 - Somaria ─
+|088904| db $00 ; B1 - Somaria │
+|088905| db $00 ; B2 - Somaria ┌
+|088906| db $00 ; B3 - Somaria └
+|088907| db $00 ; B4 - Somaria ┐
+|088908| db $00 ; B5 - Somaria ┘
+|088909| db $00 ; B6 - Somaria ⍰ 1 way
+|08890A| db $00 ; B7 - Somaria ┬
+|08890B| db $00 ; B8 - Somaria ┴
+|08890C| db $00 ; B9 - Somaria ├
+|08890D| db $00 ; BA - Somaria ┤
+|08890E| db $00 ; BB - Somaria ┼
+|08890F| db $00 ; BC - Somaria ⍰ 2 way
+|088910| db $00 ; BD - Somaria ┼ crossover
+|088911| db $00 ; BE - Pipe entrance
+|088912| db $00 ; BF - Nothing (unused)
+|088913| db $01 ; C0 - Torch 00
+|088914| db $01 ; C1 - Torch 01
+|088915| db $01 ; C2 - Torch 02
+|088916| db $01 ; C3 - Torch 03
+|088917| db $01 ; C4 - Torch 04
+|088918| db $01 ; C5 - Torch 05
+|088919| db $01 ; C6 - Torch 06
+|08891A| db $01 ; C7 - Torch 07
+|08891B| db $01 ; C8 - Torch 08
+|08891C| db $01 ; C9 - Torch 09
+|08891D| db $01 ; CA - Torch 0A
+|08891E| db $01 ; CB - Torch 0B
+|08891F| db $01 ; CC - Torch 0C
+|088920| db $01 ; CD - Torch 0D
+|088921| db $01 ; CE - Torch 0E
+|088922| db $01 ; CF - Torch 0F
+|088923| db $00 ; D0 - Nothing (unused)
+|088924| db $00 ; D1 - Nothing (unused)
+|088925| db $00 ; D2 - Nothing (unused)
+|088926| db $00 ; D3 - Nothing (unused)
+|088927| db $00 ; D4 - Nothing (unused)
+|088928| db $00 ; D5 - Nothing (unused)
+|088929| db $00 ; D6 - Nothing (unused)
+|08892A| db $00 ; D7 - Nothing (unused)
+|08892B| db $00 ; D8 - Nothing (unused)
+|08892C| db $00 ; D9 - Nothing (unused)
+|08892D| db $00 ; DA - Nothing (unused)
+|08892E| db $00 ; DB - Nothing (unused)
+|08892F| db $00 ; DC - Nothing (unused)
+|088930| db $00 ; DD - Nothing (unused)
+|088931| db $00 ; DE - Nothing (unused)
+|088932| db $00 ; DF - Nothing (unused)
+|088933| db $00 ; E0 - Nothing (unused)
+|088934| db $00 ; E1 - Nothing (unused)
+|088935| db $00 ; E2 - Nothing (unused)
+|088936| db $00 ; E3 - Nothing (unused)
+|088937| db $00 ; E4 - Nothing (unused)
+|088938| db $00 ; E5 - Nothing (unused)
+|088939| db $00 ; E6 - Nothing (unused)
+|08893A| db $00 ; E7 - Nothing (unused)
+|08893B| db $00 ; E8 - Nothing (unused)
+|08893C| db $00 ; E9 - Nothing (unused)
+|08893D| db $00 ; EA - Nothing (unused)
+|08893E| db $00 ; EB - Nothing (unused)
+|08893F| db $00 ; EC - Nothing (unused)
+|088940| db $00 ; ED - Nothing (unused)
+|088941| db $00 ; EE - Nothing (unused)
+|088942| db $00 ; EF - Nothing (unused)
+|088943| db $01 ; F0 - Door 0 bottom
+|088944| db $01 ; F1 - Door 1 bottom
+|088945| db $01 ; F2 - Door 2 bottom
+|088946| db $01 ; F3 - Door 3 bottom
+|088947| db $01 ; F4 - Door 4 bottom
+|088948| db $01 ; F5 - Door 5 bottom
+|088949| db $01 ; F6 - Door 6 bottom
+|08894A| db $01 ; F7 - Door 7 bottom
+|08894B| db $01 ; F8 - Door 0 top
+|08894C| db $01 ; F9 - Door 1 top
+|08894D| db $01 ; FA - Door 2 top
+|08894E| db $01 ; FB - Door 3 top
+|08894F| db $01 ; FC - Door 4 top
+|088950| db $01 ; FD - Door 5 top
+|088951| db $01 ; FE - Door 6 top
+|088952| db $01 ; FF - Door 7 top
 
 ;---------------------------------------------------------------------------------------------------
 
@@ -1968,6 +2054,7 @@ Ancilla_TileCollisionBehaviorClass1:
 
 ;===================================================================================================
 
+; The source line is |08854B| JSR Ancilla_CheckTileCollision_staggered.
 Ancilla_CheckTileCollision_staggered:
 |08897B| TXA
 |08897C| EOR.b $1A
@@ -1976,6 +2063,15 @@ Ancilla_CheckTileCollision_staggered:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0886F4| JSR Ancilla_CheckTileCollision.
+; The source line is |08870E| JSR Ancilla_CheckTileCollision.
+; The source line is |0891E3| JSR Ancilla_CheckTileCollision.
+; The source line is |08922A| JSR Ancilla_CheckTileCollision.
+; The source line is |08923E| JSR Ancilla_CheckTileCollision.
+; The source line is |089634| JSR Ancilla_CheckTileCollision.
+; The source line is |08A194| JSR Ancilla_CheckTileCollision.
+; The source line is |08A53E| JSR Ancilla_CheckTileCollision.
+; The source line is |08E509| JSR Ancilla_CheckTileCollision.
 #Ancilla_CheckTileCollision:
 |088981| LDA.b $1B
 |088983| BNE .indoors
@@ -2120,6 +2216,9 @@ Ancilla_CheckTileCollision_staggered:
 
 ;===================================================================================================
 
+; The source line is |08E1D9| JSR Ancilla_CheckTileCollision_targeted.
+; The source line is |08E413| JSR Ancilla_CheckTileCollision_targeted.
+; The source line is |08E7A5| JSR Ancilla_CheckTileCollision_targeted.
 Ancilla_CheckTileCollision_targeted:
 |088A26| REP #$20
 
@@ -2255,6 +2354,9 @@ Ancilla_CheckTileCollision_targeted:
 
 ;===================================================================================================
 
+; The source line is |088E6E| JSR AlertSprites.
+; The source line is |0893FF| JSR AlertSprites.
+; The source line is |08BC15| BRL AlertSprites.
 AlertSprites:
 |088AB9| LDA.b #$03
 |088ABB| STA.w $0FDC
@@ -2262,267 +2364,274 @@ AlertSprites:
 |088ABE| RTS
 
 ;===================================================================================================
-; TODO
+; Indexed by TILETYPE from values.asm
+; Class values used by the Class2 collision handler:
+; 0 no collision, 2 slope, 3 collision unless ANC0MISCJ ($03CA,X) is set, 4 ledge, other nonzero values collide
 ;===================================================================================================
+; The source line is |088C4A| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_y_low,Y.
+; The source line is |088C52| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_y_high,Y.
+; The source line is |088C5B| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_x_low,Y.
+; The source line is |088C63| ADC.w Ancilla_TileCollisionBehaviorClass2.offset_x_high,Y.
+; The source line is |088CAC| LDA.w Ancilla_TileCollisionBehaviorClass2.interaction,Y.
 Ancilla_TileCollisionBehaviorClass2:
 
 .interaction
-|088ABF| db $00 ; 00
-|088AC0| db $01 ; 01
-|088AC1| db $00 ; 02
-|088AC2| db $00 ; 03
-|088AC3| db $01 ; 04
-|088AC4| db $00 ; 05
-|088AC5| db $00 ; 06
-|088AC6| db $00 ; 07
-|088AC7| db $00 ; 08
-|088AC8| db $00 ; 09
-|088AC9| db $03 ; 0A
-|088ACA| db $00 ; 0B
-|088ACB| db $00 ; 0C
-|088ACC| db $00 ; 0D
-|088ACD| db $00 ; 0E
-|088ACE| db $00 ; 0F
-|088ACF| db $01 ; 10
-|088AD0| db $01 ; 11
-|088AD1| db $01 ; 12
-|088AD2| db $01 ; 13
-|088AD3| db $00 ; 14
-|088AD4| db $00 ; 15
-|088AD5| db $00 ; 16
-|088AD6| db $00 ; 17
-|088AD7| db $02 ; 18
-|088AD8| db $02 ; 19
-|088AD9| db $02 ; 1A
-|088ADA| db $02 ; 1B
-|088ADB| db $00 ; 1C
-|088ADC| db $03 ; 1D
-|088ADD| db $03 ; 1E
-|088ADE| db $03 ; 1F
-|088ADF| db $00 ; 20
-|088AE0| db $00 ; 21
-|088AE1| db $00 ; 22
-|088AE2| db $00 ; 23
-|088AE3| db $00 ; 24
-|088AE4| db $00 ; 25
-|088AE5| db $01 ; 26
-|088AE6| db $01 ; 27
-|088AE7| db $04 ; 28
-|088AE8| db $04 ; 29
-|088AE9| db $04 ; 2A
-|088AEA| db $04 ; 2B
-|088AEB| db $04 ; 2C
-|088AEC| db $04 ; 2D
-|088AED| db $04 ; 2E
-|088AEE| db $04 ; 2F
-|088AEF| db $01 ; 30
-|088AF0| db $01 ; 31
-|088AF1| db $01 ; 32
-|088AF2| db $01 ; 33
-|088AF3| db $01 ; 34
-|088AF4| db $01 ; 35
-|088AF5| db $01 ; 36
-|088AF6| db $01 ; 37
-|088AF7| db $00 ; 38
-|088AF8| db $00 ; 39
-|088AF9| db $00 ; 3A
-|088AFA| db $00 ; 3B
-|088AFB| db $00 ; 3C
-|088AFC| db $03 ; 3D
-|088AFD| db $03 ; 3E
-|088AFE| db $03 ; 3F
-|088AFF| db $00 ; 40
-|088B00| db $00 ; 41
-|088B01| db $00 ; 42
-|088B02| db $01 ; 43
-|088B03| db $00 ; 44
-|088B04| db $00 ; 45
-|088B05| db $00 ; 46
-|088B06| db $00 ; 47
-|088B07| db $00 ; 48
-|088B08| db $00 ; 49
-|088B09| db $00 ; 4A
-|088B0A| db $00 ; 4B
-|088B0B| db $04 ; 4C
-|088B0C| db $04 ; 4D
-|088B0D| db $04 ; 4E
-|088B0E| db $04 ; 4F
-|088B0F| db $00 ; 50
-|088B10| db $00 ; 51
-|088B11| db $00 ; 52
-|088B12| db $00 ; 53
-|088B13| db $00 ; 54
-|088B14| db $00 ; 55
-|088B15| db $00 ; 56
-|088B16| db $00 ; 57
-|088B17| db $00 ; 58
-|088B18| db $00 ; 59
-|088B19| db $00 ; 5A
-|088B1A| db $00 ; 5B
-|088B1B| db $00 ; 5C
-|088B1C| db $00 ; 5D
-|088B1D| db $00 ; 5E
-|088B1E| db $00 ; 5F
-|088B1F| db $00 ; 60
-|088B20| db $00 ; 61
-|088B21| db $00 ; 62
-|088B22| db $00 ; 63
-|088B23| db $00 ; 64
-|088B24| db $00 ; 65
-|088B25| db $00 ; 66
-|088B26| db $00 ; 67
-|088B27| db $00 ; 68
-|088B28| db $00 ; 69
-|088B29| db $00 ; 6A
-|088B2A| db $00 ; 6B
-|088B2B| db $01 ; 6C
-|088B2C| db $01 ; 6D
-|088B2D| db $01 ; 6E
-|088B2E| db $01 ; 6F
-|088B2F| db $00 ; 70
-|088B30| db $00 ; 71
-|088B31| db $00 ; 72
-|088B32| db $00 ; 73
-|088B33| db $00 ; 74
-|088B34| db $00 ; 75
-|088B35| db $00 ; 76
-|088B36| db $00 ; 77
-|088B37| db $00 ; 78
-|088B38| db $00 ; 79
-|088B39| db $00 ; 7A
-|088B3A| db $00 ; 7B
-|088B3B| db $00 ; 7C
-|088B3C| db $00 ; 7D
-|088B3D| db $00 ; 7E
-|088B3E| db $00 ; 7F
-|088B3F| db $01 ; 80
-|088B40| db $01 ; 81
-|088B41| db $01 ; 82
-|088B42| db $01 ; 83
-|088B43| db $01 ; 84
-|088B44| db $01 ; 85
-|088B45| db $01 ; 86
-|088B46| db $01 ; 87
-|088B47| db $01 ; 88
-|088B48| db $01 ; 89
-|088B49| db $01 ; 8A
-|088B4A| db $01 ; 8B
-|088B4B| db $01 ; 8C
-|088B4C| db $01 ; 8D
-|088B4D| db $00 ; 8E
-|088B4E| db $01 ; 8F
-|088B4F| db $01 ; 90
-|088B50| db $01 ; 91
-|088B51| db $01 ; 92
-|088B52| db $01 ; 93
-|088B53| db $01 ; 94
-|088B54| db $01 ; 95
-|088B55| db $01 ; 96
-|088B56| db $01 ; 97
-|088B57| db $01 ; 98
-|088B58| db $01 ; 99
-|088B59| db $01 ; 9A
-|088B5A| db $01 ; 9B
-|088B5B| db $01 ; 9C
-|088B5C| db $01 ; 9D
-|088B5D| db $01 ; 9E
-|088B5E| db $01 ; 9F
-|088B5F| db $01 ; A0
-|088B60| db $01 ; A1
-|088B61| db $01 ; A2
-|088B62| db $01 ; A3
-|088B63| db $01 ; A4
-|088B64| db $01 ; A5
-|088B65| db $01 ; A6
-|088B66| db $01 ; A7
-|088B67| db $01 ; A8
-|088B68| db $01 ; A9
-|088B69| db $01 ; AA
-|088B6A| db $01 ; AB
-|088B6B| db $01 ; AC
-|088B6C| db $01 ; AD
-|088B6D| db $01 ; AE
-|088B6E| db $01 ; AF
-|088B6F| db $00 ; B0
-|088B70| db $00 ; B1
-|088B71| db $00 ; B2
-|088B72| db $00 ; B3
-|088B73| db $00 ; B4
-|088B74| db $00 ; B5
-|088B75| db $00 ; B6
-|088B76| db $00 ; B7
-|088B77| db $00 ; B8
-|088B78| db $00 ; B9
-|088B79| db $00 ; BA
-|088B7A| db $00 ; BB
-|088B7B| db $00 ; BC
-|088B7C| db $00 ; BD
-|088B7D| db $00 ; BE
-|088B7E| db $00 ; BF
-|088B7F| db $00 ; C0
-|088B80| db $00 ; C1
-|088B81| db $00 ; C2
-|088B82| db $00 ; C3
-|088B83| db $00 ; C4
-|088B84| db $00 ; C5
-|088B85| db $00 ; C6
-|088B86| db $00 ; C7
-|088B87| db $00 ; C8
-|088B88| db $00 ; C9
-|088B89| db $00 ; CA
-|088B8A| db $00 ; CB
-|088B8B| db $00 ; CC
-|088B8C| db $00 ; CD
-|088B8D| db $00 ; CE
-|088B8E| db $00 ; CF
-|088B8F| db $00 ; D0
-|088B90| db $00 ; D1
-|088B91| db $00 ; D2
-|088B92| db $00 ; D3
-|088B93| db $00 ; D4
-|088B94| db $00 ; D5
-|088B95| db $00 ; D6
-|088B96| db $00 ; D7
-|088B97| db $00 ; D8
-|088B98| db $00 ; D9
-|088B99| db $00 ; DA
-|088B9A| db $00 ; DB
-|088B9B| db $00 ; DC
-|088B9C| db $00 ; DD
-|088B9D| db $00 ; DE
-|088B9E| db $00 ; DF
-|088B9F| db $00 ; E0
-|088BA0| db $00 ; E1
-|088BA1| db $00 ; E2
-|088BA2| db $00 ; E3
-|088BA3| db $00 ; E4
-|088BA4| db $00 ; E5
-|088BA5| db $00 ; E6
-|088BA6| db $00 ; E7
-|088BA7| db $00 ; E8
-|088BA8| db $00 ; E9
-|088BA9| db $00 ; EA
-|088BAA| db $00 ; EB
-|088BAB| db $00 ; EC
-|088BAC| db $00 ; ED
-|088BAD| db $00 ; EE
-|088BAE| db $00 ; EF
-|088BAF| db $01 ; F0
-|088BB0| db $01 ; F1
-|088BB1| db $01 ; F2
-|088BB2| db $01 ; F3
-|088BB3| db $01 ; F4
-|088BB4| db $01 ; F5
-|088BB5| db $01 ; F6
-|088BB6| db $01 ; F7
-|088BB7| db $01 ; F8
-|088BB8| db $01 ; F9
-|088BB9| db $01 ; FA
-|088BBA| db $01 ; FB
-|088BBB| db $01 ; FC
-|088BBC| db $01 ; FD
-|088BBD| db $01 ; FE
-|088BBE| db $01 ; FF
+|088ABF| db $00 ; 00 - Nothing (standard floor)
+|088AC0| db $01 ; 01 - Collision
+|088AC1| db $00 ; 02 - Collision (short)
+|088AC2| db $00 ; 03 - Collision
+|088AC3| db $01 ; 04 - Collision (short ledge)
+|088AC4| db $00 ; 05 - Nothing (unused)
+|088AC5| db $00 ; 06 - Nothing (unused)
+|088AC6| db $00 ; 07 - Nothing (unused)
+|088AC7| db $00 ; 08 - Deep water
+|088AC8| db $00 ; 09 - Shallow water
+|088AC9| db $03 ; 0A - Short water ladder
+|088ACA| db $00 ; 0B - Collision (weird, unused deep water in overworld)
+|088ACB| db $00 ; 0C - Overlay mask
+|088ACC| db $00 ; 0D - Spike floor
+|088ACD| db $00 ; 0E - GT ice
+|088ACE| db $00 ; 0F - Ice palace ice
+|088ACF| db $01 ; 10 - Slope ◤
+|088AD0| db $01 ; 11 - Slope ◥
+|088AD1| db $01 ; 12 - Slope ◣
+|088AD2| db $01 ; 13 - Slope ◢
+|088AD3| db $00 ; 14 - Nothing (unused)
+|088AD4| db $00 ; 15 - Nothing (unused)
+|088AD5| db $00 ; 16 - Nothing (unused)
+|088AD6| db $00 ; 17 - Nothing (unused)
+|088AD7| db $02 ; 18 - Slope ◤
+|088AD8| db $02 ; 19 - Slope ◥
+|088AD9| db $02 ; 1A - Slope ◣
+|088ADA| db $02 ; 1B - Slope ◢
+|088ADB| db $00 ; 1C - Layer 2 overlay
+|088ADC| db $03 ; 1D - North single-layer auto stairs
+|088ADD| db $03 ; 1E - North layer-swap auto stairs
+|088ADE| db $03 ; 1F - North layer-swap auto stairs
+|088ADF| db $00 ; 20 - Pit
+|088AE0| db $00 ; 21 - Nothing (unused)
+|088AE1| db $00 ; 22 - Manual stairs
+|088AE2| db $00 ; 23 - Pot switch
+|088AE3| db $00 ; 24 - Pressure switch
+|088AE4| db $00 ; 25 - Nothing (unused but referenced by somaria blocks)
+|088AE5| db $01 ; 26 - Collision (near stairs?)
+|088AE6| db $01 ; 27 - General hookable object
+|088AE7| db $04 ; 28 - North ledge
+|088AE8| db $04 ; 29 - South ledge
+|088AE9| db $04 ; 2A - East ledge
+|088AEA| db $04 ; 2B - West ledge
+|088AEB| db $04 ; 2C - ◤ ledge
+|088AEC| db $04 ; 2D - ◣ ledge
+|088AED| db $04 ; 2E - ◥ ledge
+|088AEE| db $04 ; 2F - ◢ ledge
+|088AEF| db $01 ; 30 - Straight inter-room stairs south/up 0
+|088AF0| db $01 ; 31 - Straight inter-room stairs south/up 1
+|088AF1| db $01 ; 32 - Straight inter-room stairs south/up 2
+|088AF2| db $01 ; 33 - Straight inter-room stairs south/up 3
+|088AF3| db $01 ; 34 - Straight inter-room stairs north/down 0
+|088AF4| db $01 ; 35 - Straight inter-room stairs north/down 1
+|088AF5| db $01 ; 36 - Straight inter-room stairs north/down 2
+|088AF6| db $01 ; 37 - Straight inter-room stairs north/down 3
+|088AF7| db $00 ; 38 - Straight inter-room stairs north/down edge
+|088AF8| db $00 ; 39 - Straight inter-room stairs south/up edge
+|088AF9| db $00 ; 3A - Star tile (inactive on load)
+|088AFA| db $00 ; 3B - Star tile (active on load)
+|088AFB| db $00 ; 3C - Nothing (unused)
+|088AFC| db $03 ; 3D - South single-layer auto stairs
+|088AFD| db $03 ; 3E - South layer-swap auto stairs
+|088AFE| db $03 ; 3F - South layer-swap auto stairs
+|088AFF| db $00 ; 40 - Thick grass
+|088B00| db $00 ; 41 - Nothing (unused)
+|088B01| db $00 ; 42 - Gravestone / Tower of Hera ledge shadows
+|088B02| db $01 ; 43 - Skull Woods entrance / Hera columns
+|088B03| db $00 ; 44 - Spike
+|088B04| db $00 ; 45 - Nothing (unused)
+|088B05| db $00 ; 46 - Desert Tablet
+|088B06| db $00 ; 47 - Nothing (unused)
+|088B07| db $00 ; 48 - Diggable ground
+|088B08| db $00 ; 49 - Nothing (unused)
+|088B09| db $00 ; 4A - Diggable ground
+|088B0A| db $00 ; 4B - Warp tile
+|088B0B| db $04 ; 4C - Nothing / Unused square corner on overworld
+|088B0C| db $04 ; 4D - Nothing / Unused square corner on overworld
+|088B0D| db $04 ; 4E - Square corners in EP overworld
+|088B0E| db $04 ; 4F - Square corners in EP overworld
+|088B0F| db $00 ; 50 - Green bush
+|088B10| db $00 ; 51 - Dark bush
+|088B11| db $00 ; 52 - Gray rock
+|088B12| db $00 ; 53 - Black rock
+|088B13| db $00 ; 54 - Hint tile / Sign
+|088B14| db $00 ; 55 - Big gray rock
+|088B15| db $00 ; 56 - Big black rock
+|088B16| db $00 ; 57 - Bonk rocks
+|088B17| db $00 ; 58 - Chest 0
+|088B18| db $00 ; 59 - Chest 1
+|088B19| db $00 ; 5A - Chest 2
+|088B1A| db $00 ; 5B - Chest 3
+|088B1B| db $00 ; 5C - Chest 4
+|088B1C| db $00 ; 5D - Chest 5
+|088B1D| db $00 ; 5E - Spiral stairs
+|088B1E| db $00 ; 5F - Spiral stairs
+|088B1F| db $00 ; 60 - Rupee tile
+|088B20| db $00 ; 61 - Nothing (unused)
+|088B21| db $00 ; 62 - Bombable floor
+|088B22| db $00 ; 63 - Minigame chest
+|088B23| db $00 ; 64 - Nothing (unused)
+|088B24| db $00 ; 65 - Nothing (unused)
+|088B25| db $00 ; 66 - Crystal peg down
+|088B26| db $00 ; 67 - Crystal peg up
+|088B27| db $00 ; 68 - Upwards conveyor
+|088B28| db $00 ; 69 - Downwards conveyor
+|088B29| db $00 ; 6A - Leftwards conveyor
+|088B2A| db $00 ; 6B - Rightwards conveyor
+|088B2B| db $01 ; 6C - North vines
+|088B2C| db $01 ; 6D - South vines
+|088B2D| db $01 ; 6E - West vines
+|088B2E| db $01 ; 6F - East vines
+|088B2F| db $00 ; 70 - Pot/Hammer peg/Push block 00
+|088B30| db $00 ; 71 - Pot/Hammer peg/Push block 01
+|088B31| db $00 ; 72 - Pot/Hammer peg/Push block 02
+|088B32| db $00 ; 73 - Pot/Hammer peg/Push block 03
+|088B33| db $00 ; 74 - Pot/Hammer peg/Push block 04
+|088B34| db $00 ; 75 - Pot/Hammer peg/Push block 05
+|088B35| db $00 ; 76 - Pot/Hammer peg/Push block 06
+|088B36| db $00 ; 77 - Pot/Hammer peg/Push block 07
+|088B37| db $00 ; 78 - Pot/Hammer peg/Push block 08
+|088B38| db $00 ; 79 - Pot/Hammer peg/Push block 09
+|088B39| db $00 ; 7A - Pot/Hammer peg/Push block 0A
+|088B3A| db $00 ; 7B - Pot/Hammer peg/Push block 0B
+|088B3B| db $00 ; 7C - Pot/Hammer peg/Push block 0C
+|088B3C| db $00 ; 7D - Pot/Hammer peg/Push block 0D
+|088B3D| db $00 ; 7E - Pot/Hammer peg/Push block 0E
+|088B3E| db $00 ; 7F - Pot/Hammer peg/Push block 0F
+|088B3F| db $01 ; 80 - North/South door
+|088B40| db $01 ; 81 - East/West door
+|088B41| db $01 ; 82 - North/South shutter door
+|088B42| db $01 ; 83 - East/West shutter door
+|088B43| db $01 ; 84 - North/South layer 2 door
+|088B44| db $01 ; 85 - East/West layer 2 door
+|088B45| db $01 ; 86 - North/South layer 2 shutter door
+|088B46| db $01 ; 87 - East/West layer 2 shutter door
+|088B47| db $01 ; 88 - Some type of door (?)
+|088B48| db $01 ; 89 - East/West transport door
+|088B49| db $01 ; 8A - Some type of door (?)
+|088B4A| db $01 ; 8B - Some type of door (?)
+|088B4B| db $01 ; 8C - Some type of door (?)
+|088B4C| db $01 ; 8D - Some type of door (?)
+|088B4D| db $00 ; 8E - Entrance door
+|088B4E| db $01 ; 8F - Entrance door
+|088B4F| db $01 ; 90 - Layer toggle shutter door (?)
+|088B50| db $01 ; 91 - Layer toggle shutter door (?)
+|088B51| db $01 ; 92 - Layer toggle shutter door (?)
+|088B52| db $01 ; 93 - Layer toggle shutter door (?)
+|088B53| db $01 ; 94 - Layer toggle shutter door (?)
+|088B54| db $01 ; 95 - Layer toggle shutter door (?)
+|088B55| db $01 ; 96 - Layer toggle shutter door (?)
+|088B56| db $01 ; 97 - Layer toggle shutter door (?)
+|088B57| db $01 ; 98 - Layer+Dungeon toggle shutter door (?)
+|088B58| db $01 ; 99 - Layer+Dungeon toggle shutter door (?)
+|088B59| db $01 ; 9A - Layer+Dungeon toggle shutter door (?)
+|088B5A| db $01 ; 9B - Layer+Dungeon toggle shutter door (?)
+|088B5B| db $01 ; 9C - Layer+Dungeon toggle shutter door (?)
+|088B5C| db $01 ; 9D - Layer+Dungeon toggle shutter door (?)
+|088B5D| db $01 ; 9E - Layer+Dungeon toggle shutter door (?)
+|088B5E| db $01 ; 9F - Layer+Dungeon toggle shutter door (?)
+|088B5F| db $01 ; A0 - North/South Dungeon swap door
+|088B60| db $01 ; A1 - Dungeon toggle door (?)
+|088B61| db $01 ; A2 - Dungeon toggle door (?)
+|088B62| db $01 ; A3 - Dungeon toggle door (?)
+|088B63| db $01 ; A4 - Dungeon toggle door (?)
+|088B64| db $01 ; A5 - Dungeon toggle door (?)
+|088B65| db $01 ; A6 - Nothing (unused)
+|088B66| db $01 ; A7 - Nothing (unused)
+|088B67| db $01 ; A8 - Layer+Dungeon toggle shutter door (?)
+|088B68| db $01 ; A9 - Layer+Dungeon toggle shutter door (?)
+|088B69| db $01 ; AA - Layer+Dungeon toggle shutter door (?)
+|088B6A| db $01 ; AB - Layer+Dungeon toggle shutter door (?)
+|088B6B| db $01 ; AC - Layer+Dungeon toggle shutter door (?)
+|088B6C| db $01 ; AD - Layer+Dungeon toggle shutter door (?)
+|088B6D| db $01 ; AE - Layer+Dungeon toggle shutter door (?)
+|088B6E| db $01 ; AF - Layer+Dungeon toggle shutter door (?)
+|088B6F| db $00 ; B0 - Somaria ─
+|088B70| db $00 ; B1 - Somaria │
+|088B71| db $00 ; B2 - Somaria ┌
+|088B72| db $00 ; B3 - Somaria └
+|088B73| db $00 ; B4 - Somaria ┐
+|088B74| db $00 ; B5 - Somaria ┘
+|088B75| db $00 ; B6 - Somaria ⍰ 1 way
+|088B76| db $00 ; B7 - Somaria ┬
+|088B77| db $00 ; B8 - Somaria ┴
+|088B78| db $00 ; B9 - Somaria ├
+|088B79| db $00 ; BA - Somaria ┤
+|088B7A| db $00 ; BB - Somaria ┼
+|088B7B| db $00 ; BC - Somaria ⍰ 2 way
+|088B7C| db $00 ; BD - Somaria ┼ crossover
+|088B7D| db $00 ; BE - Pipe entrance
+|088B7E| db $00 ; BF - Nothing (unused)
+|088B7F| db $00 ; C0 - Torch 00
+|088B80| db $00 ; C1 - Torch 01
+|088B81| db $00 ; C2 - Torch 02
+|088B82| db $00 ; C3 - Torch 03
+|088B83| db $00 ; C4 - Torch 04
+|088B84| db $00 ; C5 - Torch 05
+|088B85| db $00 ; C6 - Torch 06
+|088B86| db $00 ; C7 - Torch 07
+|088B87| db $00 ; C8 - Torch 08
+|088B88| db $00 ; C9 - Torch 09
+|088B89| db $00 ; CA - Torch 0A
+|088B8A| db $00 ; CB - Torch 0B
+|088B8B| db $00 ; CC - Torch 0C
+|088B8C| db $00 ; CD - Torch 0D
+|088B8D| db $00 ; CE - Torch 0E
+|088B8E| db $00 ; CF - Torch 0F
+|088B8F| db $00 ; D0 - Nothing (unused)
+|088B90| db $00 ; D1 - Nothing (unused)
+|088B91| db $00 ; D2 - Nothing (unused)
+|088B92| db $00 ; D3 - Nothing (unused)
+|088B93| db $00 ; D4 - Nothing (unused)
+|088B94| db $00 ; D5 - Nothing (unused)
+|088B95| db $00 ; D6 - Nothing (unused)
+|088B96| db $00 ; D7 - Nothing (unused)
+|088B97| db $00 ; D8 - Nothing (unused)
+|088B98| db $00 ; D9 - Nothing (unused)
+|088B99| db $00 ; DA - Nothing (unused)
+|088B9A| db $00 ; DB - Nothing (unused)
+|088B9B| db $00 ; DC - Nothing (unused)
+|088B9C| db $00 ; DD - Nothing (unused)
+|088B9D| db $00 ; DE - Nothing (unused)
+|088B9E| db $00 ; DF - Nothing (unused)
+|088B9F| db $00 ; E0 - Nothing (unused)
+|088BA0| db $00 ; E1 - Nothing (unused)
+|088BA1| db $00 ; E2 - Nothing (unused)
+|088BA2| db $00 ; E3 - Nothing (unused)
+|088BA3| db $00 ; E4 - Nothing (unused)
+|088BA4| db $00 ; E5 - Nothing (unused)
+|088BA5| db $00 ; E6 - Nothing (unused)
+|088BA6| db $00 ; E7 - Nothing (unused)
+|088BA7| db $00 ; E8 - Nothing (unused)
+|088BA8| db $00 ; E9 - Nothing (unused)
+|088BA9| db $00 ; EA - Nothing (unused)
+|088BAA| db $00 ; EB - Nothing (unused)
+|088BAB| db $00 ; EC - Nothing (unused)
+|088BAC| db $00 ; ED - Nothing (unused)
+|088BAD| db $00 ; EE - Nothing (unused)
+|088BAE| db $00 ; EF - Nothing (unused)
+|088BAF| db $01 ; F0 - Door 0 bottom
+|088BB0| db $01 ; F1 - Door 1 bottom
+|088BB1| db $01 ; F2 - Door 2 bottom
+|088BB2| db $01 ; F3 - Door 3 bottom
+|088BB3| db $01 ; F4 - Door 4 bottom
+|088BB4| db $01 ; F5 - Door 5 bottom
+|088BB5| db $01 ; F6 - Door 6 bottom
+|088BB6| db $01 ; F7 - Door 7 bottom
+|088BB7| db $01 ; F8 - Door 0 top
+|088BB8| db $01 ; F9 - Door 1 top
+|088BB9| db $01 ; FA - Door 2 top
+|088BBA| db $01 ; FB - Door 3 top
+|088BBB| db $01 ; FC - Door 4 top
+|088BBC| db $01 ; FD - Door 5 top
+|088BBD| db $01 ; FE - Door 6 top
+|088BBE| db $01 ; FF - Door 7 top
 
 ;---------------------------------------------------------------------------------------------------
 
@@ -2540,6 +2649,10 @@ Ancilla_TileCollisionBehaviorClass2:
 
 ;===================================================================================================
 
+; The source line is |089246| JSR Ancilla_CheckTileCollision_Class2.
+; The source line is |0895A1| JSR Ancilla_CheckTileCollision_Class2.
+; The source line is |08E475| JSR Ancilla_CheckTileCollision_Class2.
+; The source line is |08E8D6| JSR Ancilla_CheckTileCollision_Class2.
 Ancilla_CheckTileCollision_Class2:
 |088BCF| LDA.w $046C
 |088BD2| BEQ .check_basic
@@ -2804,6 +2917,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |088385| dw Ancilla04_BeamHit.
 Ancilla04_BeamHit:
 |088D19| JSR Ancilla_KillOffscreen
 
@@ -2868,6 +2982,14 @@ Ancilla04_BeamHit:
 
 ;===================================================================================================
 
+; The source line is |088546| JSR Ancilla_CheckSpriteCollision.
+; The source line is |0886E7| JSR Ancilla_CheckSpriteCollision.
+; The source line is |088DA5| JSR Ancilla_CheckSpriteCollision.
+; The source line is |0891D2| JSR Ancilla_CheckSpriteCollision.
+; The source line is |08A18F| JSR Ancilla_CheckSpriteCollision.
+; The source line is |08A539| JSR Ancilla_CheckSpriteCollision.
+; The source line is |08BDFB| JSR Ancilla_CheckSpriteCollision.
+; The source line is |08DDDF| JSR Ancilla_CheckSpriteCollision.
 Ancilla_CheckSpriteCollision:
 |088D68| LDY.b #$0F
 
@@ -2914,6 +3036,7 @@ Ancilla_CheckSpriteCollision:
 
 ;===================================================================================================
 
+; The source line is |1CF784| JSL Ancilla_CheckSpriteCollision_long.
 Ancilla_CheckSpriteCollision_long:
 |088DA2| PHB
 |088DA3| PHK
@@ -2936,6 +3059,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088D9A| JSR Ancilla_CheckSpriteCollision_Single.
 Ancilla_CheckSpriteCollision_Single:
 |088DAE| JSR Ancilla_SetupHitbox
 
@@ -3119,6 +3243,10 @@ Ancilla_CheckSpriteCollision_Single:
 
 ;===================================================================================================
 
+; The source line is |088EC4| ADC.w AncillaHitbox.offset_x,Y.
+; The source line is |088ED4| ADC.w AncillaHitbox.offset_y,Y.
+; The source line is |088EE0| LDA.w AncillaHitbox.width,Y.
+; The source line is |088EE5| LDA.w AncillaHitbox.height,Y.
 AncillaHitbox:
 
 .offset_x
@@ -3185,6 +3313,7 @@ AncillaHitbox:
 
 ;===================================================================================================
 
+; The source line is |088DAE| JSR Ancilla_SetupHitbox.
 Ancilla_SetupHitbox:
 |088EAD| STZ.b $09
 
@@ -3233,11 +3362,14 @@ Ancilla_SetupHitbox:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_088EEC:
 |088EEC| RTS
 
 ;===================================================================================================
 
+; The source line is |08919A| JSR ProjectAncillaSpeedTowardsLink.
+; The source line is |08F94E| JSR ProjectAncillaSpeedTowardsLink.
 ProjectAncillaSpeedTowardsLink:
 |088EED| STA.b $01
 
@@ -3351,6 +3483,7 @@ ProjectAncillaSpeedTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |088EFF| JSR GetAncillaXDisplacement.
 GetAncillaXDisplacement:
 |088F5C| LDY.b #$00
 
@@ -3370,6 +3503,7 @@ GetAncillaXDisplacement:
 
 ;===================================================================================================
 
+; The source line is |088EF1| JSR GetAncillaYDisplacement.
 GetAncillaYDisplacement:
 |088F6F| LDY.b #$00
 
@@ -3386,6 +3520,8 @@ GetAncillaYDisplacement:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088F7E| BPL EXIT_088F81.
+; The source line is |088F8C| BEQ EXIT_088F81.
 #EXIT_088F81:
 |088F81| RTS
 
@@ -3403,6 +3539,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088245| JSR WeaponTink.
 WeaponTink:
 |088F89| LDA.w $0FAC
 |088F8C| BEQ EXIT_088F81
@@ -3599,6 +3736,34 @@ WeaponTink:
 
 ;===================================================================================================
 
+; The source line is |088441| JSR AncillaMoveX.
+; The source line is |088529| JSR AncillaMoveX.
+; The source line is |0886E1| JSR AncillaMoveX.
+; The source line is |0891CF| JSR AncillaMoveX.
+; The source line is |0897CD| JSR AncillaMoveX.
+; The source line is |089AEF| JSR AncillaMoveX.
+; The source line is |08A173| JSR AncillaMoveX.
+; The source line is |08A536| JSR AncillaMoveX.
+; The source line is |08A876| JSR AncillaMoveX.
+; The source line is |08A93F| JSR AncillaMoveX.
+; The source line is |08AA70| JSR AncillaMoveX.
+; The source line is |08AC42| JSR AncillaMoveX.
+; The source line is |08BDB3| JSR AncillaMoveX.
+; The source line is |08C0EC| JSR AncillaMoveX.
+; The source line is |08C73E| JSR AncillaMoveX.
+; The source line is |08C887| JSR AncillaMoveX.
+; The source line is |08CD66| JSR AncillaMoveX.
+; The source line is |08CDD3| JSR AncillaMoveX.
+; The source line is |08CFE2| JSR AncillaMoveX.
+; The source line is |08D145| JSR AncillaMoveX.
+; The source line is |08D2EA| JSR AncillaMoveX.
+; The source line is |08DE69| JSR AncillaMoveX.
+; The source line is |08E8DE| JSR AncillaMoveX.
+; The source line is |08E932| JSR AncillaMoveX.
+; The source line is |08F358| JSR AncillaMoveX.
+; The source line is |08F51A| JSR AncillaMoveX.
+; The source line is |08F58A| JSR AncillaMoveX.
+; The source line is |08F95F| JSR AncillaMoveX.
 AncillaMoveX:
 |089080| TXA
 |089081| CLC
@@ -3611,6 +3776,31 @@ AncillaMoveX:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |088444| JSR AncillaMoveY.
+; The source line is |08852C| JSR AncillaMoveY.
+; The source line is |0886E4| JSR AncillaMoveY.
+; The source line is |089085| JSR AncillaMoveY.
+; The source line is |0891C0| JSR AncillaMoveY.
+; The source line is |0897CA| JSR AncillaMoveY.
+; The source line is |089AEC| JSR AncillaMoveY.
+; The source line is |08A170| JSR AncillaMoveY.
+; The source line is |08A533| JSR AncillaMoveY.
+; The source line is |08A873| JSR AncillaMoveY.
+; The source line is |08A93C| JSR AncillaMoveY.
+; The source line is |08AA6D| JSR AncillaMoveY.
+; The source line is |08AB87| JSR AncillaMoveY.
+; The source line is |08BDB0| JSR AncillaMoveY.
+; The source line is |08C0E9| JSR AncillaMoveY.
+; The source line is |08C618| JSR AncillaMoveY.
+; The source line is |08C73B| JSR AncillaMoveY.
+; The source line is |08C884| JSR AncillaMoveY.
+; The source line is |08CC2B| JSR AncillaMoveY.
+; The source line is |08CCD8| JSR AncillaMoveY.
+; The source line is |08D142| JSR AncillaMoveY.
+; The source line is |08E8DB| JSR AncillaMoveY.
+; The source line is |08E92F| JSR AncillaMoveY.
+; The source line is |08EDA7| JSR AncillaMoveY.
+; The source line is |08F95B| JSR AncillaMoveY.
 AncillaMoveY:
 |08908B| LDA.w $0C22,X
 
@@ -3651,6 +3841,21 @@ AncillaMoveY:
 
 ;===================================================================================================
 
+; The source line is |089AF7| JSR AncillaMoveZ.
+; The source line is |089C4C| JSR AncillaMoveZ.
+; The source line is |08C738| JSR AncillaMoveZ.
+; The source line is |08C88A| JSR AncillaMoveZ.
+; The source line is |08CB82| JSR AncillaMoveZ.
+; The source line is |08CFE5| JSR AncillaMoveZ.
+; The source line is |08D148| JSR AncillaMoveZ.
+; The source line is |08D2ED| JSR AncillaMoveZ.
+; The source line is |08DE66| JSR AncillaMoveZ.
+; The source line is |08E935| JSR AncillaMoveZ.
+; The source line is |08F2C3| JSR AncillaMoveZ.
+; The source line is |08F335| JSR AncillaMoveZ.
+; The source line is |08F35B| JSR AncillaMoveZ.
+; The source line is |08F4AC| JSR AncillaMoveZ.
+; The source line is |08F4D3| JSR AncillaMoveZ.
 AncillaMoveZ:
 |0890B7| LDA.w $0294,X
 
@@ -3701,6 +3906,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |088387| dw Ancilla05_Boomerang.
 Ancilla05_Boomerang:
 |0890FC| LDY.b #$04
 
@@ -3954,6 +4160,9 @@ Ancilla05_Boomerang:
 
 ;===================================================================================================
 
+; The source line is |099337| JSL Ancilla_CheckTileCollision_long.
+; The source line is |099DFB| JSL Ancilla_CheckTileCollision_long.
+; The source line is |1CF78A| JSL Ancilla_CheckTileCollision_long.
 Ancilla_CheckTileCollision_long:
 |08923B| PHB
 |08923C| PHK
@@ -3967,6 +4176,7 @@ Ancilla_CheckTileCollision_long:
 
 ;===================================================================================================
 
+; The source line is |099E67| JSL Ancilla_CheckTileCollision_Class2_long.
 Ancilla_CheckTileCollision_Class2_long:
 |089243| PHB
 |089244| PHK
@@ -3980,6 +4190,7 @@ Ancilla_CheckTileCollision_Class2_long:
 
 ;===================================================================================================
 
+; The source line is |0891FF| JSR Boomerang_ScreenEdge.
 Boomerang_ScreenEdge:
 |08924B| LDA.w $0BFA,X
 |08924E| STA.b $00
@@ -4064,6 +4275,7 @@ Boomerang_ScreenEdge:
 
 ;===================================================================================================
 
+; The source line is |089235| JSR Boomerang_StopOffScreen.
 Boomerang_StopOffScreen:
 |0892AB| LDA.w $0BFA,X
 |0892AE| STA.b $04
@@ -4117,6 +4329,7 @@ Boomerang_StopOffScreen:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089130| BRL Boom_Die.
 Boom_Die:
 |0892F5| SEP #$20
 
@@ -4143,6 +4356,12 @@ Boom_Die:
 
 ;===================================================================================================
 
+; The source line is |0892E5| BCC Boom_NoDie.
+; The source line is |0892E9| BCS Boom_NoDie.
+; The source line is |0892EF| BCC Boom_NoDie.
+; The source line is |0892F3| BCS Boom_NoDie.
+; The source line is |089302| BEQ Boom_NoDie.
+; The source line is |08930F| BNE Boom_NoDie.
 Boom_NoDie:
 |089317| SEP #$20
 
@@ -4175,6 +4394,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089238| BRL AncillaDraw_Boomerang.
 AncillaDraw_Boomerang:
 |089338| JSR Ancilla_PrepOAMCoord
 
@@ -4317,6 +4537,7 @@ AncillaDraw_Boomerang:
 
 ;===================================================================================================
 
+; The pointer table entry is |088389| dw Ancilla06_WallHit.
 Ancilla06_WallHit:
 |0893E8| DEC.w $039F,X
 |0893EB| BPL WallHit_JustDraw
@@ -4335,6 +4556,7 @@ Ancilla06_WallHit:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B3| dw Ancilla1B_SwordWallHit.
 Ancilla1B_SwordWallHit:
 |0893FF| JSR AlertSprites
 
@@ -4355,11 +4577,17 @@ Ancilla1B_SwordWallHit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0893F3| BEQ WallHit_JustDie.
+; The source line is |08940D| BEQ WallHit_JustDie.
 WallHit_JustDie:
 |089419| BRL Ancilla_DeleteSelf
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0893EB| BPL WallHit_JustDraw.
+; The source line is |0893FD| BRA WallHit_JustDraw.
+; The source line is |089405| BPL WallHit_JustDraw.
+; The source line is |089417| BRA WallHit_JustDraw.
 WallHit_JustDraw:
 |08941C| BRL AncillaDraw_WallHit
 
@@ -4411,6 +4639,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08941C| BRL AncillaDraw_WallHit.
 AncillaDraw_WallHit:
 |0894DF| JSR Ancilla_PrepOAMCoord
 
@@ -4508,11 +4737,19 @@ AncillaDraw_WallHit:
 
 ;===================================================================================================
 
+; The source line is |08975F| LDA.w BombTimers,Y.
+; The source line is |08F1C6| LDA.w BombTimers,Y.
+; The source line is |09814E| LDA.l BombTimers.
+; The source line is |098DFC| LDA.l BombTimers+1.
 BombTimers:
 |089543| db 160,   6,   4,   4
 |089547| db   4,   4,   4,   6
 |08954B| db   6,   6,   6
 
+; Two callers index by $0C5E,X. AncillaDraw_BlastWallBlast indexes by $7F0000,X. Each caller uses the loaded byte as the index for BombDraw.data_offset.
+; The source line is |089EDF| LDA.w BombAnimationSteps,Y.
+; The source line is |08A78C| LDA.w BombAnimationSteps,Y.
+; The source line is |08F1E5| LDA.w BombAnimationSteps,Y.
 BombAnimationSteps:
 |08954E| db $00, $01, $02, $03
 |089552| db $02, $03, $04, $05
@@ -4520,6 +4757,7 @@ BombAnimationSteps:
 
 ;===================================================================================================
 
+; The pointer table entry is |08838B| dw Ancilla07_Bomb.
 Ancilla07_Bomb:
 |08955A| LDA.b $11
 |08955C| BEQ .main
@@ -4815,6 +5053,7 @@ Ancilla07_Bomb:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089686| BRL Bomb_HandleTiles_0C_1C.
 Bomb_HandleTiles_0C_1C:
 |0896C6| LDA.w $046C
 |0896C9| CMP.b #$03
@@ -4859,11 +5098,20 @@ Bomb_HandleTiles_0C_1C:
 
 ;===================================================================================================
 
+; The source line is |089680| BRL Bomb_HandleConveyor.
 Bomb_HandleConveyor:
 |089708| JSR Ancilla_ApplyConveyor
 
 ;===================================================================================================
 
+; The source line is |08961A| BRL Bomb_HandleState.
+; The source line is |08967D| BRL Bomb_HandleState.
+; The source line is |0896AF| BMI Bomb_HandleState.
+; The source line is |0896D0| BNE Bomb_HandleState.
+; The source line is |0896D5| BEQ Bomb_HandleState.
+; The source line is |0896D9| BEQ Bomb_HandleState.
+; The source line is |0896E0| BRA Bomb_HandleState.
+; The source line is |089706| BRA Bomb_HandleState.
 Bomb_HandleState:
 |08970B| JSR Ancilla_SetYFrom_DP72
 
@@ -4990,11 +5238,17 @@ Bomb_HandleState:
 
 ;===================================================================================================
 
+; The source line is |08958B| BRL Bomb_DoDraw.
+; The source line is |08976A| BNE Bomb_DoDraw.
+; The source line is |089771| BNE Bomb_DoDraw.
 Bomb_DoDraw:
 |0897AB| JSR AncillaDraw_Bomb
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089824| BNE EXIT_0897AE.
+; The source line is |08982B| BEQ EXIT_0897AE.
+; The source line is |089837| BRL EXIT_0897AE.
 #EXIT_0897AE:
 |0897AE| RTS
 
@@ -5012,6 +5266,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089708| JSR Ancilla_ApplyConveyor.
+; The source line is |08E5C7| JSR Ancilla_ApplyConveyor.
 Ancilla_ApplyConveyor:
 |0897B7| LDA.w $03E4,X
 |0897BA| SEC
@@ -5066,6 +5322,9 @@ endpool
 
 ;===================================================================================================
 
+; No damage if boss heart is collecteed
+; use mail to get damage
+; The source line is |08971B| JSR Bomb_CheckSpriteAndPlayerDamage.
 Bomb_CheckSpriteAndPlayerDamage:
 |08980E| LDA.w $0C5E,X
 |089811| BEQ .no_damage
@@ -5295,6 +5554,9 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |089566| JSR Ancilla_HandleLiftLogic.
+; The source line is |08958E| JSR Ancilla_HandleLiftLogic.
+; The source line is |08E390| JSR Ancilla_HandleLiftLogic.
 Ancilla_HandleLiftLogic:
 |08996F| LDA.w $03EA,X
 |089972| BNE .not_liftable
@@ -5475,6 +5737,8 @@ Ancilla_HandleLiftLogic:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089580| JSR Ancilla_LatchAltitudeAboveLink.
+; The source line is |08E3AA| JSR Ancilla_LatchAltitudeAboveLink.
 Ancilla_LatchAltitudeAboveLink:
 |089A48| LDA.b #$11
 |089A4A| STA.w $029E,X
@@ -5494,6 +5758,10 @@ Ancilla_LatchAltitudeAboveLink:
 
 ;===================================================================================================
 
+; The source line is |08957D| JSR Ancilla_LatchLinkCoordinates.
+; The source line is |089A37| BPL Ancilla_LatchLinkCoordinates.
+; The source line is |089A46| BNE Ancilla_LatchLinkCoordinates.
+; The source line is |08E3A7| JSR Ancilla_LatchLinkCoordinates.
 Ancilla_LatchLinkCoordinates:
 |089A63| TYA
 |089A64| ASL A ; x8
@@ -5523,11 +5791,16 @@ Ancilla_LatchLinkCoordinates:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089A61| BRA EXIT_089A8D.
+; The source line is |089A93| BNE EXIT_089A8D.
 #EXIT_089A8D:
 |089A8D| RTS
 
 ;===================================================================================================
 
+; The source line is |089A16| BEQ Ancilla_HandleThrowLogic.
+; The source line is |089A1B| BEQ Ancilla_HandleThrowLogic.
+; The source line is |089A22| BEQ Ancilla_HandleThrowLogic.
 Ancilla_HandleThrowLogic:
 |089A8E| LDA.w $0380,X
 |089A91| CMP.b #$03
@@ -5550,6 +5823,9 @@ Ancilla_HandleThrowLogic:
 
 ;===================================================================================================
 
+; The source line is |089A9A| BEQ AncillaCarry_HandleThrow.
+; The source line is |089AA6| BNE AncillaCarry_HandleThrow.
+; The source line is |089BE5| BRL AncillaCarry_HandleThrow.
 AncillaCarry_HandleThrow:
 |089AAB| LDA.b $2F
 |089AAD| LSR A
@@ -5583,6 +5859,7 @@ AncillaCarry_HandleThrow:
 
 ;===================================================================================================
 
+; The source line is |089979| BRL AncillaCarry_Airborne.
 AncillaCarry_Airborne:
 |089ADD| LDA.w $0C5E,X
 |089AE0| BEQ .continue
@@ -5762,6 +6039,7 @@ AncillaCarry_Airborne:
 
 ;===================================================================================================
 
+; The source line is |089AA8| BRL AncillaCarry_HandleFalling.
 AncillaCarry_HandleFalling:
 |089BBF| LDA.w $0C5E,X
 |089BC2| BNE EXIT_089C36
@@ -5796,6 +6074,10 @@ AncillaCarry_HandleFalling:
 
 ;===================================================================================================
 
+; The source line is |089588| JSR Ancilla_LatchCarriedPosition.
+; The source line is |0899B5| BRL Ancilla_LatchCarriedPosition.handle_altitude.
+; The source line is |089BE0| BEQ Ancilla_LatchCarriedPosition.
+; The source line is |08E3B2| JSR Ancilla_LatchCarriedPosition.
 Ancilla_LatchCarriedPosition:
 |089BE8| LDA.b $2E
 |089BEA| ASL A
@@ -5855,6 +6137,8 @@ Ancilla_LatchCarriedPosition:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089BC2| BNE EXIT_089C36.
+; The source line is |089C3A| BNE EXIT_089C36.
 #EXIT_089C36:
 |089C36| RTS
 
@@ -5910,6 +6194,8 @@ Ancilla_LatchCarriedPosition:
 
 ;===================================================================================================
 
+; The source line is |089591| JSR Ancilla_LatchYCoordToZ.
+; The source line is |08E465| JSR Ancilla_LatchYCoordToZ.
 Ancilla_LatchYCoordToZ:
 |089C78| LDA.w $0BFA,X
 |089C7B| STA.b $72
@@ -5964,6 +6250,8 @@ Ancilla_LatchYCoordToZ:
 
 ;===================================================================================================
 
+; The source line is |08970B| JSR Ancilla_SetYFrom_DP72.
+; The source line is |08E62A| JSR Ancilla_SetYFrom_DP72.
 Ancilla_SetYFrom_DP72:
 |089CBC| LDA.b $73
 |089CBE| STA.w $0C0E,X
@@ -5975,6 +6263,8 @@ Ancilla_SetYFrom_DP72:
 
 ;===================================================================================================
 
+; The source line is |0898C0| JSR Bomb_GetDisplacementFromLink.
+; The source line is |0898E0| JSR Bomb_GetDisplacementFromLink.
 Bomb_GetDisplacementFromLink:
 |089CC7| LDA.w $0C04,X
 |089CCA| STA.b $06
@@ -6027,6 +6317,18 @@ Bomb_GetDisplacementFromLink:
 
 ;===================================================================================================
 
+; The source line is |089EE3| LDA.w BombDraw.data_offset,Y.
+; The source line is |089F81| LDA.w BombDraw.object_count,X.
+; The source line is |08A787| LDA.w BombDraw.object_count,Y.
+; The source line is |08A790| LDA.w BombDraw.data_offset,Y.
+; The source line is |08A7CF| LDA.w BombDraw.char_and_prop,X.
+; The source line is |08A7E4| LDA.w BombDraw.offset+0,X.
+; The source line is |08A7EC| LDA.w BombDraw.offset+2,X.
+; The source line is |08A7FB| LDA.w BombDraw.char_and_prop+0,X.
+; The source line is |08A801| LDA.w BombDraw.char_and_prop+1,X.
+; The source line is |08A81B| LDA.w BombDraw.oam_size,X.
+; The source line is |08F1E0| LDA.w BombDraw.object_count,Y.
+; The source line is |08F1E9| LDA.w BombDraw.data_offset,Y.
 BombDraw:
 
 .char_and_prop
@@ -6283,6 +6585,7 @@ BombDraw:
 
 ;===================================================================================================
 
+; The source line is |0897AB| JSR AncillaDraw_Bomb.
 AncillaDraw_Bomb:
 |089E97| JSR Ancilla_PrepOAMCoord.adjusted
 
@@ -6531,6 +6834,7 @@ AncillaDraw_Bomb:
 
 ;===================================================================================================
 
+; The pointer table entry is |08838D| dw Ancilla08_DoorDebris.
 Ancilla08_DoorDebris:
 |089FDA| JSR AncillaDraw_DoorDebris
 
@@ -6691,6 +6995,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089FDA| JSR AncillaDraw_DoorDebris.
 AncillaDraw_DoorDebris:
 |08A0B5| JSR Ancilla_PrepOAMCoord.adjusted
 
@@ -6833,6 +7138,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |08838F| dw Ancilla09_Arrow.
 Ancilla09_Arrow:
 |08A155| LDA.b $11
 |08A157| BEQ .good_submode
@@ -7237,6 +7543,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08A26F| BRL AncillaDraw_Arrow.
+; The source line is |08A4FA| JML AncillaDraw_Arrow.
 AncillaDraw_Arrow:
 |08A392| JSR Ancilla_PrepOAMCoord.adjusted
 
@@ -7452,6 +7760,7 @@ AncillaDraw_Arrow:
 
 ;===================================================================================================
 
+; The pointer table entry is |088391| dw Ancilla0A_LodgedArrow.
 Ancilla0A_LodgedArrow:
 |08A47F| LDY.w $03A9,X
 |08A482| BMI .not_sprite_collided
@@ -7548,11 +7857,18 @@ Ancilla0A_LodgedArrow:
 
 ;===================================================================================================
 
+; The source line is |08A47B| BRL Arrow_DeleteSelf.
+; The source line is |08A489| BCC Arrow_DeleteSelf.
+; The source line is |08A48E| BMI Arrow_DeleteSelf.
+; The source line is |08A493| BNE Arrow_DeleteSelf.
+; The source line is |08A49A| BNE Arrow_DeleteSelf.
+; The source line is |08A4EF| BEQ Arrow_DeleteSelf.
 Arrow_DeleteSelf:
 |08A4FE| BRL Ancilla_DeleteSelf
 
 ;===================================================================================================
 
+; The pointer table entry is |088393| dw Ancilla0B_IceRodShot.
 Ancilla0B_IceRodShot:
 |08A501| LDA.b $11
 |08A503| BEQ .continue
@@ -7620,6 +7936,7 @@ Ancilla0B_IceRodShot:
 
 ;===================================================================================================
 
+; The pointer table entry is |08839F| dw Ancilla11_IceRodWallHit.
 Ancilla11_IceRodWallHit:
 |08A55A| DEC.w $03B1,X
 |08A55D| BPL .delay
@@ -7674,6 +7991,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08A572| BRL AncillaDraw_IceRodWallHit.
 AncillaDraw_IceRodWallHit:
 |08A595| JSR Ancilla_PrepOAMCoord
 
@@ -7814,6 +8132,7 @@ AncillaDraw_IceRodWallHit:
 
 ;===================================================================================================
 
+; The pointer table entries are |088399| dw Ancilla33_BlastWallExplosion, |08839B| dw Ancilla33_BlastWallExplosion, |08839D| dw Ancilla33_BlastWallExplosion, |0883A1| dw Ancilla33_BlastWallExplosion, and |0883E3| dw Ancilla33_BlastWallExplosion.
 Ancilla33_BlastWallExplosion:
 |08A632| LDA.b $11
 |08A634| BNE .proceed_to_draw
@@ -7994,6 +8313,10 @@ Ancilla33_BlastWallExplosion:
 
 ;===================================================================================================
 
+; Look for an active component
+; Die if there are none
+; The source line is |08A680| BRL AncillaDraw_BlastWallExplosion.
+; The source line is |08A6A2| BRL AncillaDraw_BlastWallExplosion.
 AncillaDraw_BlastWallExplosion:
 |08A726| LDX.w $0380
 
@@ -8065,6 +8388,17 @@ AncillaDraw_BlastWallExplosion:
 ; Just gets the index back...
 ; This is 100% unnecessary and a waste of cycles and memory
 ;===================================================================================================
+; The source line is |0886CF| BRL Ancilla_RestoreIndex.
+; The source line is |088819| BRL Ancilla_RestoreIndex.
+; The source line is |089088| BRL Ancilla_RestoreIndex.
+; The source line is |08A760| BNE Ancilla_RestoreIndex.
+; The source line is |08A768| BNE Ancilla_RestoreIndex.
+; The source line is |08C83A| BRL Ancilla_RestoreIndex.
+; The source line is |08D5B7| BRL Ancilla_RestoreIndex.
+; The source line is |08EC86| BRL Ancilla_RestoreIndex.
+; The source line is |08ED98| BRL Ancilla_RestoreIndex.
+; The source line is |08F178| BRL Ancilla_RestoreIndex.
+; The source line is |08FBB5| BRL Ancilla_RestoreIndex.
 Ancilla_RestoreIndex:
 |08A776| LDX.w $0FA0
 
@@ -8072,6 +8406,8 @@ Ancilla_RestoreIndex:
 
 ;===================================================================================================
 
+; Two callers index by $0C5E,X. AncillaDraw_BlastWallBlast indexes by $7F0000,X. Each caller uses the loaded byte as the index for BombDraw.data_offset.
+; The source line is |08A74E| JSR AncillaDraw_BlastWallBlast.
 AncillaDraw_BlastWallBlast:
 |08A77A| PHX
 |08A77B| PHY
@@ -8144,6 +8480,9 @@ AncillaDraw_BlastWallBlast:
 
 ;===================================================================================================
 
+; The source line is |089F89| JSR AncillaDraw_Explosion.
+; The source line is |08A7C9| JSR AncillaDraw_Explosion.
+; The source line is |08F257| JSR AncillaDraw_Explosion.
 AncillaDraw_Explosion:
 .next_object
 |08A7CF| LDA.w BombDraw.char_and_prop,X
@@ -8236,11 +8575,13 @@ AncillaDraw_Explosion:
 ; 08A836: WDM #$DE
 ; 08A838: LDA.b ($03),Y
 ;===================================================================================================
+; The pointer table entry is |0883A5| dw JumpSplash_char.
 JumpSplash_char:
 |08A831| db $AC, $AE
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883A7| dw Ancilla15_JumpSplash.
 Ancilla15_JumpSplash:
 |08A833| LDA.b $11
 |08A835| BNE AncillaDraw_JumpSplash
@@ -8294,6 +8635,8 @@ Ancilla15_JumpSplash:
 
 ;===================================================================================================
 
+; The source line is |08A835| BNE AncillaDraw_JumpSplash.
+; The source line is |08A847| BEQ AncillaDraw_JumpSplash.
 AncillaDraw_JumpSplash:
 |08A879| JSR Ancilla_PrepOAMCoord
 
@@ -8432,11 +8775,13 @@ AncillaDraw_JumpSplash:
 ; 08A89C: ADC.b #$0C
 ; 08A89E: BRK #$38
 ;---------------------------------------------------------------------------------------------------
+; The pointer table entry is |0883C7| dw HitStar_char.
 HitStar_char:
 |08A907| db $90, $91
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883A9| dw Ancilla16_HitStars.
 Ancilla16_HitStars:
 |08A909| DEC.w $039F,X
 |08A90C| BMI .continue
@@ -8480,6 +8825,8 @@ Ancilla16_HitStars:
 
 ;===================================================================================================
 
+; The source line is |08A914| BNE AncillaDraw_HitStars.
+; The source line is |08A926| BEQ AncillaDraw_HitStars.
 AncillaDraw_HitStars:
 |08A942| JSR Ancilla_PrepOAMCoord
 
@@ -8602,6 +8949,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883AB| dw Ancilla17_ShovelDirt.
 Ancilla17_ShovelDirt:
 |08A9CD| JSR Ancilla_PrepOAMCoord
 
@@ -8734,6 +9082,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0883E1| dw Ancilla32_BlastWallFireball.
 Ancilla32_BlastWallFireball:
 |08AA59| LDA.b $11
 |08AA5B| BNE AncillaDraw_BlastWallFireball
@@ -8762,6 +9111,8 @@ Ancilla32_BlastWallFireball:
 
 ;===================================================================================================
 
+; The source line is |08AA5B| BNE AncillaDraw_BlastWallFireball.
+; The source line is |08AA7C| BPL AncillaDraw_BlastWallFireball.
 AncillaDraw_BlastWallFireball:
 |08AA82| LDA.b #$04
 
@@ -8816,6 +9167,7 @@ AncillaDraw_BlastWallFireball:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883AD| dw Ancilla18_EtherSpell.
 Ancilla18_EtherSpell:
 |08AAC4| LDA.b $11
 |08AAC6| BEQ .submode_fine
@@ -8979,12 +9331,14 @@ Ancilla18_EtherSpell:
 
 ;===================================================================================================
 
+; No label references these bytes.
 UNREACHABLE_08AB7F:
 |08AB7F| db $E0, $00, $E8, $E8
 |08AB83| db $00, $20, $18, $18
 
 ;===================================================================================================
 
+; The source line is |08AB66| BRA EtherSpell_HandleLightningStroke.
 EtherSpell_HandleLightningStroke:
 |08AB87| JSR AncillaMoveY
 
@@ -9031,6 +9385,7 @@ EtherSpell_HandleLightningStroke:
 
 ;===================================================================================================
 
+; The source line is |08AB68| BRL EtherSpell_HandleOrbPulse.
 EtherSpell_HandleOrbPulse:
 |08ABCB| LDA.w $03C2,X
 |08ABCE| BMI .continue
@@ -9084,6 +9439,8 @@ EtherSpell_HandleOrbPulse:
 
 ;===================================================================================================
 
+; The source line is |08AB30| BRL EtherSpell_HandleRadialSpin.
+; The source line is |08AB7B| BRL EtherSpell_HandleRadialSpin.
 EtherSpell_HandleRadialSpin:
 |08AC13| LDA.w $0C54,X
 |08AC16| CMP.b #$04
@@ -9293,6 +9650,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08AC8D| JSR AncillaDraw_EtherBlitzBall.
 AncillaDraw_EtherBlitzBall:
 |08AD11| REP #$20
 
@@ -9462,6 +9820,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08AC92| JSR AncillaDraw_EtherBlitzSegment.
 AncillaDraw_EtherBlitzSegment:
 |08ADED| REP #$20
 
@@ -9620,6 +9979,10 @@ AncillaDraw_EtherBlitzSegment:
 
 ;===================================================================================================
 
+; The source line is |08AEC7| LDA.w EtherBlitzDraw.char,X.
+; The source line is |08AECE| LDA.w EtherBlitzDraw.prop.
+; The source line is |08AF30| LDA.w EtherBlitzDraw.orb_char,X.
+; The source line is |08AF36| LDA.w EtherBlitzDraw.prop,X.
 EtherBlitzDraw:
 .char
 |08AE97| db $40, $42, $44, $46
@@ -9634,6 +9997,8 @@ EtherBlitzDraw:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08ABC8| BRL AncillaDraw_EtherBlitz.
+; The source line is |08ABE6| BRL AncillaDraw_EtherBlitz.
 AncillaDraw_EtherBlitz:
 |08AEAB| JSR Ancilla_PrepOAMCoord
 
@@ -9716,6 +10081,8 @@ AncillaDraw_EtherBlitz:
 
 ;===================================================================================================
 
+; The source line is |08AC10| BRL AncillaDraw_EtherOrb.
+; The source line is |08AEFE| BEQ AncillaDraw_EtherOrb.
 AncillaDraw_EtherOrb:
 |08AF01| REP #$20
 
@@ -9829,6 +10196,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Y is the frame counter. Bytes >= $E0 are masked with $7F, then stored to both buffers.
+; The source line is |078656| JSL AncillaAdd_BombosSpell.
+; The source line is |07A631| JSL AncillaAdd_BombosSpell.
 AncillaAdd_BombosSpell:
 |08AF8A| PHB
 |08AF8B| PHK
@@ -9923,7 +10293,7 @@ AncillaAdd_BombosSpell:
 |08B05B| LDA.b $23
 |08B05D| STA.l $7F59D6
 
-; [WTF] why?
+; Y is the frame counter. Bytes >= $E0 are masked with $7F, then stored to both buffers.
 |08B061| LDA.w Ancilla05_Boomerang,Y
 |08B064| CMP.b #$E0
 |08B066| BCC .excuse_me
@@ -10043,6 +10413,7 @@ AncillaAdd_BombosSpell:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883AF| dw Ancilla19_BombosSpell.
 Ancilla19_BombosSpell:
 |08B0F2| LDA.l $7F5934
 |08B0F6| BNE .no_new_columns
@@ -10108,6 +10479,7 @@ Ancilla19_BombosSpell:
 
 ;===================================================================================================
 
+; The source line is |08B0FC| JMP.w BombosSpell_ControlFireColumns.
 BombosSpell_ControlFireColumns:
 |08B12E| PHX
 
@@ -10364,6 +10736,7 @@ BombosSpell_ControlFireColumns:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08B116| JSR BombosSpell_FinishFireColumns.
 BombosSpell_FinishFireColumns:
 |08B25A| PHX
 
@@ -10508,6 +10881,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08B103| JSR AncillaDraw_BombosFireColumn.
+; The source line is |08B23A| JSR AncillaDraw_BombosFireColumn.
+; The source line is |08B285| JSR AncillaDraw_BombosFireColumn.
 AncillaDraw_BombosFireColumn:
 |08B397| TXA
 |08B398| CLC
@@ -10645,6 +11021,7 @@ AncillaDraw_BombosFireColumn:
 
 ;===================================================================================================
 
+; The source line is |08B12B| JMP.w BombosSpell_ControlBlasting.
 BombosSpell_ControlBlasting:
 |08B431| PHX
 
@@ -10921,6 +11298,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08B123| JSR AncillaDraw_BombosBlast.
+; The source line is |08B4DC| JSR AncillaDraw_BombosBlast.
 AncillaDraw_BombosBlast:
 |08B605| PHX
 
@@ -11050,6 +11429,7 @@ AncillaDraw_BombosBlast:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B5| dw Ancilla1C_QuakeSpell.
 Ancilla1C_QuakeSpell:
 |08B68E| LDA.b $11
 |08B690| BNE .only_draw
@@ -11090,6 +11470,7 @@ Ancilla1C_QuakeSpell:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08B6A2| BRA QuakeSpell_FinishingTouches.
 QuakeSpell_FinishingTouches:
 |08B6B8| PHX
 
@@ -11161,17 +11542,18 @@ QuakeSpell_FinishingTouches:
 |08B71A| RTS
 
 ;===================================================================================================
-; TODO analyze RAM
+; Copies ANC_7F581E into BG1SHAKEV ($011C), then stores the negated value back
 ;===================================================================================================
+; The source line is |08B699| JSR QuakeSpell_ShakeScreen.
 QuakeSpell_ShakeScreen:
 |08B71B| REP #$20
 
-|08B71D| LDA.l $7F581E
-|08B721| STA.w $011C
+|08B71D| LDA.l $7F581E ; ANC_7F581E
+|08B721| STA.w $011C ; BG1SHAKEV
 
 |08B724| EOR.w #$FFFF
 |08B727| INC A
-|08B728| STA.l $7F581E
+|08B728| STA.l $7F581E ; ANC_7F581E
 
 |08B72C| SEP #$20
 
@@ -11184,11 +11566,15 @@ QuakeSpell_ShakeScreen:
 
 ;===================================================================================================
 
+; The source line is |08B6AB| CMP.w QuakeSpellStates,X.
+; The source line is |08B74D| CMP.w QuakeSpellStates,X.
+; The source line is |08B76C| CMP.w QuakeSpellStates,X.
 QuakeSpellStates:
 |08B737| db $17, $16, $17, $16, $10
 
 ;===================================================================================================
 
+; The source line is |08B69C| JSR QuakeSpell_ControlBolts.
 QuakeSpell_ControlBolts:
 |08B73C| PHX
 
@@ -11295,6 +11681,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08B6B0| JSR AncillaDraw_QuakeInitialBolts.
+; The source line is |08B7A3| JSR AncillaDraw_QuakeInitialBolts.
 AncillaDraw_QuakeInitialBolts:
 |08B7B7| PHX
 
@@ -11458,6 +11846,7 @@ AncillaDraw_QuakeInitialBolts:
 
 ;===================================================================================================
 
+; The source line is |08B69F| BRL QuakeSpell_SpreadBolts.
 QuakeSpell_SpreadBolts:
 |08B873| LDA.w $0C54,X
 |08B876| CMP.b #$01
@@ -11489,6 +11878,8 @@ QuakeSpell_SpreadBolts:
 
 ;===================================================================================================
 
+; The source line is |08B84A| LDA.w QuakeBoltChar,X.
+; The source line is |08B8E8| LDA.w QuakeBoltChar,X.
 QuakeBoltChar:
 |08B897| db $40, $42, $44, $46
 |08B89B| db $48, $4A, $4C, $4E
@@ -11497,6 +11888,7 @@ QuakeBoltChar:
 
 ;===================================================================================================
 
+; The source line is |08B895| BRA AncillaDraw_QuakeSpreadBolts.
 AncillaDraw_QuakeSpreadBolts:
 |08B8A6| PHX
 
@@ -11611,6 +12003,18 @@ AncillaDraw_QuakeSpreadBolts:
 
 ;===================================================================================================
 
+; The source line is |08BAE8| LDA.w PowderDraw.group_offset,Y.
+; The source line is |08BB03| LDA.w PowderDraw.anim_step,Y.
+; The source line is |08BB3D| ADC.w PowderDraw.offset_y,X.
+; The source line is |08BB45| ADC.w PowderDraw.offset_x,X.
+; The source line is |08BB51| LDA.w PowderDraw.char,X.
+; The source line is |08BB59| LDA.w PowderDraw.prop,X.
+; The source line is |08F415| LDA.w PowderDraw.group_offset,Y.
+; The source line is |08F438| LDA.w PowderDraw.anim_step,Y.
+; The source line is |098E9B| LDA.l PowderDraw.group_offset,X.
+; The source line is |098EA3| LDA.l PowderDraw.anim_step,X.
+; The source line is |099300| LDA.l PowderDraw.group_offset,X.
+; The source line is |099305| LDA.l PowderDraw.anim_step,X.
 PowderDraw:
 
 .anim_step
@@ -11716,6 +12120,7 @@ PowderDraw:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B1| dw Ancilla1A_PowderDust.
 Ancilla1A_PowderDust:
 |08BAD4| LDA.b $11
 |08BAD6| BNE .just_draw
@@ -11763,6 +12168,7 @@ Ancilla1A_PowderDust:
 
 ;===================================================================================================
 
+; The source line is |08F43E| JSR AncillaDraw_Powder.
 AncillaDraw_Powder:
 |08BB0F| JSR Ancilla_PrepOAMCoord
 
@@ -11861,6 +12267,7 @@ AncillaDraw_Powder:
 
 ;===================================================================================================
 
+; The source line is |08BAD8| JSR Powder_CheckDamageToSprites.
 Powder_CheckDamageToSprites:
 |08BB7C| LDY.b #$0F
 
@@ -11953,6 +12360,7 @@ Powder_CheckDamageToSprites:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883B7| dw Ancilla1D_ScreenShake.
 Ancilla1D_ScreenShake:
 |08BBE0| LDA.b $11
 |08BBE2| BNE .alert
@@ -12043,6 +12451,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883B9| dw Ancilla1E_DashDust.
 Ancilla1E_DashDust:
 |08BCB6| LDA.w $0C54,X
 |08BCB9| BEQ .stationary
@@ -12240,6 +12649,13 @@ endpool
 
 ;===================================================================================================
 
+; Play the chain SFX every 8 frames
+; If it is, just draw.
+; This flags whether the hook is extending or retracting
+; Tick the growth level
+; Delete self when fully retracted
+; Effectively acts as a timer
+; The pointer table entry is |0883BB| dw Ancilla1F_Hookshot.
 Ancilla1F_Hookshot:
 |08BD98| LDA.b $11
 |08BD9A| BNE .just_draw
@@ -12280,6 +12696,8 @@ Ancilla1F_Hookshot:
 
 ;===================================================================================================
 
+; The source line is |08BDBE| BMI Hookshot_DeleteSelf.
+; The source line is |08BEF5| BRL Hookshot_DeleteSelf.
 Hookshot_DeleteSelf:
 |08BDC3| STZ.w $0C4A,X
 
@@ -12287,6 +12705,7 @@ Hookshot_DeleteSelf:
 
 ;===================================================================================================
 
+; The source line is |08BDB9| BEQ Hookshot_Extending.
 Hookshot_Extending:
 ; Extend self
 |08BDC7| LDA.w $0C5E,X
@@ -12358,6 +12777,7 @@ Hookshot_Extending:
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references this entry. It branches to Hookshot_ExtraCollisionLogic.branching_here_unreachable.
 #UNREACHABLE_08BE1E:
 |08BE1E| BRL Hookshot_ExtraCollisionLogic.branching_here_unreachable
 
@@ -12462,6 +12882,8 @@ Hookshot_Extending:
 
 ;===================================================================================================
 
+; The source line is |08BE1E| BRL Hookshot_ExtraCollisionLogic.branching_here_unreachable.
+; The source line is |08BE93| BMI Hookshot_ExtraCollisionLogic.
 Hookshot_ExtraCollisionLogic:
 |08BE9B| LDA.b $0E
 
@@ -12541,6 +12963,10 @@ Hookshot_ExtraCollisionLogic:
 
 ;===================================================================================================
 
+; The source line is |08BDC0| BRL AncillaDraw_Hookshot.
+; The source line is |08BDEE| BRL AncillaDraw_Hookshot.
+; The source line is |08BE98| BRL AncillaDraw_Hookshot.
+; The source line is |08BEEC| BEQ AncillaDraw_Hookshot.
 AncillaDraw_Hookshot:
 |08BF00| JSR Ancilla_PrepOAMCoord
 
@@ -12644,6 +13070,7 @@ AncillaDraw_Hookshot:
 
 ;===================================================================================================
 
+; The source line is |08BF61| BMI AncillaDraw_HookshotChain.
 AncillaDraw_HookshotChain:
 |08BF74| PLX
 |08BF75| PHX
@@ -12819,6 +13246,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883BD| dw Ancilla20_Blanket.
 Ancilla20_Blanket:
 |08C037| JSR Ancilla_PrepOAMCoord
 
@@ -12945,6 +13373,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883BF| dw Ancilla21_Snore.
 Ancilla21_Snore:
 |08C0B8| DEC.w $03B1,X
 |08C0BB| BPL .delay
@@ -13065,6 +13494,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883F3| dw Ancilla3B_SwordUpSparkle.
 Ancilla3B_SwordUpSparkle:
 |08C18B| LDA.w $03B1,X
 |08C18E| BNE .delay
@@ -13195,6 +13625,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883F5| dw Ancilla3C_SpinAttackChargeSparkle.
 Ancilla3C_SpinAttackChargeSparkle:
 |08C20E| LDA.b $11
 |08C210| BNE .continue
@@ -13275,6 +13706,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883E7| dw Ancilla35_MasterSwordCutscene.
 Ancilla35_MasterSwordCutscene:
 |08C283| LDA.w $0C68,X
 |08C286| BNE .stay_around
@@ -13403,7 +13835,7 @@ pool Ancilla22_ItemReceipt ItemReceipt
 |08C301| dw $FFFF ; FIGHTER SWORD
 |08C303| dw $006E ; MASTER SWORD              - MESSAGE 006E
 |08C305| dw $0075 ; TEMPERED SWORD            - MESSAGE 0075
-|08C307| dw $0050 ; BUTTER SWORD              - MESSAGE 0050 - [WTF] ??
+|08C307| dw $0050 ; BUTTER SWORD              - MESSAGE 0050 - same id as BOOMERANG
 |08C309| dw $FFFF ; FIGHTER SHIELD
 |08C30B| dw $0076 ; FIRE SHIELD               - MESSAGE 0076 - [BUG] WRONG MESSAGE
 |08C30D| dw $0076 ; MIRROR SHIELD             - MESSAGE 0076
@@ -13423,7 +13855,7 @@ pool Ancilla22_ItemReceipt ItemReceipt
 |08C329| dw $0065 ; FLUTE                     - MESSAGE 0065
 |08C32B| dw $0066 ; SOMARIA                   - MESSAGE 0066
 |08C32D| dw $0069 ; BOTTLE                    - MESSAGE 0069
-|08C32F| dw $0075 ; HEART PIECE               - MESSAGE 0075 - [WTF] NO
+|08C32F| dw $0075 ; HEART PIECE               - MESSAGE 0075 - same id as TEMPERED SWORD
 |08C331| dw $0077 ; BYRNA                     - MESSAGE 0077
 |08C333| dw $0053 ; CAPE                      - MESSAGE 0053
 |08C335| dw $006C ; MIRROR                    - MESSAGE 006C
@@ -13502,6 +13934,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C1| dw Ancilla22_ItemReceipt.
 Ancilla22_ItemReceipt:
 |08C3AE| LDA.w $02E4
 |08C3B1| CMP.b #$02
@@ -13981,6 +14414,13 @@ Ancilla22_ItemReceipt:
 
 ;===================================================================================================
 
+; The source line is |08C3CA| BRL ItemReceipt_Animate.
+; The source line is |08C42E| BRL ItemReceipt_Animate.
+; The source line is |08C5BE| BEQ ItemReceipt_Animate.
+; The source line is |08C5D5| BEQ ItemReceipt_Animate.
+; The source line is |08C5EB| BEQ ItemReceipt_Animate.
+; The source line is |08C602| BRA ItemReceipt_Animate.
+; The source line is |08C609| BCC ItemReceipt_Animate.
 ItemReceipt_Animate:
 |08C61B| SEP #$20
 
@@ -14098,6 +14538,9 @@ ItemReceipt_Animate:
 
 ;===================================================================================================
 
+; The source line is |08C7B9| JSR AncillaDraw_ItemReceipt.
+; The source line is |08CBAF| JSR AncillaDraw_ItemReceipt.
+; The source line is |08CCB3| JSR AncillaDraw_ItemReceipt.
 AncillaDraw_ItemReceipt:
 |08C6B4| PHX
 
@@ -14197,6 +14640,7 @@ AncillaDraw_ItemReceipt:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883CD| dw Ancilla28_WishPondItem.
 Ancilla28_WishPondItem:
 |08C716| LDA.b #$10
 |08C718| JSR AllocateOAMInRegionsADF
@@ -14269,6 +14713,11 @@ Ancilla28_WishPondItem:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08C71F| BRL AncillaDraw_WishPondItem.
+; The source line is |08C725| BNE AncillaDraw_WishPondItem.
+; The source line is |08C744| BPL AncillaDraw_WishPondItem.
+; The source line is |08C748| BCS AncillaDraw_WishPondItem.
+; The source line is |08C8D9| JSR AncillaDraw_WishPondItem.
 AncillaDraw_WishPondItem:
 |08C784| JSR Ancilla_PrepOAMCoord.adjusted
 
@@ -14374,6 +14823,7 @@ AncillaDraw_WishPondItem:
 
 ;===================================================================================================
 
+; The pointer table entry is |088401| dw Ancilla42_HappinessPondRupees.
 Ancilla42_HappinessPondRupees:
 |08C802| LDA.b #$02
 |08C804| STA.w $0309
@@ -14423,6 +14873,7 @@ Ancilla42_HappinessPondRupees:
 
 ;===================================================================================================
 
+; The source line is |08C813| JSR HapinessPondRupees_ExecuteRupee.
 HapinessPondRupees_ExecuteRupee:
 |08C83D| LDA.b #$10
 
@@ -14545,6 +14996,7 @@ HapinessPondRupees_ExecuteRupee:
 
 ;===================================================================================================
 
+; The source line is |08C846| JSR HapinessPondRupees_GetState.
 HapinessPondRupees_GetState:
 |08C8E2| LDA.l $7F5824,X
 |08C8E6| STA.w $0BFA,Y
@@ -14597,6 +15049,7 @@ HapinessPondRupees_GetState:
 
 ;===================================================================================================
 
+; The source line is |08C8DE| JSR HapinessPondRupees_SaveState.
 HapinessPondRupees_SaveState:
 |08C948| LDA.w $0BFA,Y
 |08C94B| STA.l $7F5824,X
@@ -14685,6 +15138,9 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |0896A9| BRL Ancilla_TransmuteToSplash.
+; The source line is |08C781| BRL Ancilla_TransmuteToSplash.
+; The source line is |08E581| BRL Ancilla_TransmuteToSplash.
 Ancilla_TransmuteToSplash:
 |08C9F1| LDA.b #$3D ; ANCILLA 3D
 |08C9F3| STA.w $0C4A,X
@@ -14717,6 +15173,7 @@ Ancilla_TransmuteToSplash:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883F7| dw Ancilla3D_ItemSplash.
 Ancilla3D_ItemSplash:
 |08CA25| LDA.b #$08
 |08CA27| JSR AllocateOAMInRegionsADF
@@ -14742,6 +15199,10 @@ Ancilla3D_ItemSplash:
 
 ;===================================================================================================
 
+; The source line is |08C86D| JSR AncillaDraw_ObjectSplash.
+; The source line is |08CA2C| BNE AncillaDraw_ObjectSplash.
+; The source line is |08CA31| BNE AncillaDraw_ObjectSplash.
+; The source line is |08CA40| BNE AncillaDraw_ObjectSplash.
 AncillaDraw_ObjectSplash:
 |08CA46| JSR Ancilla_PrepOAMCoord
 
@@ -14837,6 +15298,15 @@ AncillaDraw_ObjectSplash:
 
 ;===================================================================================================
 
+; The source line is |08C515| CPY.w MilestoneItemReceiptIDs.ether.
+; The source line is |08C51A| CPY.w MilestoneItemReceiptIDs.bombos.
+; The source line is |08C51F| CPY.w MilestoneItemReceiptIDs.heart_container.
+; The source line is |08C524| CPY.w MilestoneItemReceiptIDs.crystal.
+; The source line is |08CAB3| CMP.w MilestoneItemReceiptIDs.ether.
+; The source line is |08CAB8| CMP.w MilestoneItemReceiptIDs.bombos.
+; The source line is |08CAD9| CMP.w MilestoneItemReceiptIDs.crystal.
+; The source line is |08CB07| CMP.w MilestoneItemReceiptIDs.crystal.
+; The source line is |08CB26| CMP.w MilestoneItemReceiptIDs.crystal.
 MilestoneItemReceiptIDs:
 .ether
 |08CAA9| db $10 ; ITEMGET 10
@@ -14861,6 +15331,7 @@ MilestoneItemReceiptIDs:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883CF| dw Ancilla29_MilestoneItemReceipt.
 Ancilla29_MilestoneItemReceipt:
 |08CAB0| LDA.w $0C5E,X
 |08CAB3| CMP.w MilestoneItemReceiptIDs.ether
@@ -15136,6 +15607,7 @@ Ancilla29_MilestoneItemReceipt:
 
 ;===================================================================================================
 
+; The source line is |08C634| BRL ItemReceipt_TransmuteToRisingCrystal.
 ItemReceipt_TransmuteToRisingCrystal:
 |08CC08| LDA.b #$3E ; ANCILLA 3E
 |08CC0A| STA.w $0C4A,X
@@ -15146,6 +15618,7 @@ ItemReceipt_TransmuteToRisingCrystal:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883F9| dw Ancilla3E_RisingCrystal.
 Ancilla3E_RisingCrystal:
 |08CC16| STZ.w $029E,X
 
@@ -15258,6 +15731,10 @@ Ancilla3E_RisingCrystal:
 
 ;===================================================================================================
 
+; The source line is |08C627| JSR AncillaAdd_OccasionalSparkle.
+; The source line is |08CB2B| JSR AncillaAdd_OccasionalSparkle.
+; The source line is |08CC19| JSR AncillaAdd_OccasionalSparkle.
+; The source line is |08CEBE| JSR AncillaAdd_OccasionalSparkle.
 AncillaAdd_OccasionalSparkle:
 |08CCB7| LDA.b $1A
 |08CCB9| AND.b #$07
@@ -15274,6 +15751,7 @@ AncillaAdd_OccasionalSparkle:
 
 ;===================================================================================================
 
+; The pointer table entry is |088403| dw Ancilla43_GanonsTowerCutscene.
 Ancilla43_GanonsTowerCutscene:
 |08CCC4| LDA.w $0C54,X
 |08CCC7| BNE .not_first_state
@@ -15499,6 +15977,11 @@ Ancilla43_GanonsTowerCutscene:
 
 ;===================================================================================================
 
+; The source line is |08CD8D| BNE GTCutscene_AnimateCrystals.
+; The source line is |08CD9B| BEQ GTCutscene_AnimateCrystals.
+; The source line is |08CDAA| BNE GTCutscene_AnimateCrystals.
+; The source line is |08CDB8| BRA GTCutscene_AnimateCrystals.
+; The source line is |08CDED| BCC GTCutscene_AnimateCrystals.
 GTCutscene_AnimateCrystals:
 |08CE05| LDY.b #$00
 
@@ -15601,6 +16084,7 @@ GTCutscene_AnimateCrystals:
 
 ;===================================================================================================
 
+; The source line is |08CD96| BRL GTCutscene_DrawSingleCrystal.
 GTCutscene_DrawSingleCrystal:
 |08CE93| LDX.w $0FA0
 
@@ -15646,6 +16130,8 @@ GTCutscene_DrawSingleCrystal:
 
 ;===================================================================================================
 
+; The source line is |08CE8C| JSR AncillaDraw_GTCutsceneCrystal.
+; The source line is |08CEB3| JSR AncillaDraw_GTCutsceneCrystal.
 AncillaDraw_GTCutsceneCrystal:
 |08CECE| JSR Ancilla_SetOAM_XY_safe
 
@@ -15677,6 +16163,7 @@ AncillaDraw_GTCutsceneCrystal:
 
 ;===================================================================================================
 
+; The source line is |08CEC7| JSR GTCutscene_ActivateSparkle.
 GTCutscene_ActivateSparkle:
 |08CEEB| LDX.b #$17
 
@@ -15755,6 +16242,7 @@ GTCutscene_ActivateSparkle:
 
 ;===================================================================================================
 
+; The source line is |08CE0E| JSR GTCutscene_SparkleALot.
 GTCutscene_SparkleALot:
 |08CF59| LDX.b #$17
 
@@ -15839,6 +16327,8 @@ GTCutscene_SparkleALot:
 
 ;===================================================================================================
 
+; The source line is |08CFF7| LDA.w FluteBounce,Y.
+; The source line is |098C6D| LDA.l FluteBounce.
 FluteBounce:
 |08CFCA| db  24
 |08CFCB| db  16
@@ -15847,6 +16337,7 @@ FluteBounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883E9| dw Ancilla36_Flute.
 Ancilla36_Flute:
 |08CFCE| LDA.b $11
 |08CFD0| BNE .no_collision_check
@@ -15911,6 +16402,10 @@ Ancilla36_Flute:
 
 ;===================================================================================================
 
+; The source line is |08D000| BRA AncillaDraw_Flute.
+; The source line is |08D007| BCC AncillaDraw_Flute.
+; The source line is |08D00C| BNE AncillaDraw_Flute.
+; The source line is |08D010| BNE AncillaDraw_Flute.
 AncillaDraw_Flute:
 |08D021| JSR Ancilla_PrepOAMCoord.adjusted
 
@@ -15964,11 +16459,14 @@ AncillaDraw_Flute:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08D05B| BNE EXIT_08D060.
+; The source line is |08D089| BRA EXIT_08D060.
 #EXIT_08D060:
 |08D060| RTS
 
 ;===================================================================================================
 
+; The pointer table entry is |0883EB| dw Ancilla37_WeathervaneExplosion.
 Ancilla37_WeathervaneExplosion:
 |08D061| REP #$20
 
@@ -16199,6 +16697,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08D158| JSR AncillaDraw_WeathervaneExplosionWoodDebris.
 AncillaDraw_WeathervaneExplosionWoodDebris:
 |08D1AC| JSR Ancilla_PrepOAMCoord
 
@@ -16276,6 +16775,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883ED| dw Ancilla38_CutsceneDuck.
 Ancilla38_CutsceneDuck:
 |08D1FC| LDA.b $1A
 |08D1FE| AND.b #$1F
@@ -16456,6 +16956,8 @@ Ancilla38_CutsceneDuck:
 
 ;===================================================================================================
 
+; The source line is |08D221| BRL CutsceneDuck_Draw.
+; The source line is |08D255| BRL CutsceneDuck_Draw.
 CutsceneDuck_Draw:
 |08D2EA| JSR AncillaMoveX
 |08D2ED| JSR AncillaMoveZ
@@ -16632,6 +17134,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C3| dw Ancilla23_LinkPoof.
 Ancilla23_LinkPoof:
 |08D3E0| DEC.w $03B1,X
 |08D3E3| BPL AncillaDraw_LinkPoof
@@ -16685,6 +17188,9 @@ Ancilla23_LinkPoof:
 
 ;===================================================================================================
 
+; The source line is |08D3E3| BPL AncillaDraw_LinkPoof.
+; The source line is |08D3F3| BNE AncillaDraw_LinkPoof.
+; The source line is |08D4DA| BRL AncillaDraw_LinkPoof.
 AncillaDraw_LinkPoof:
 |08D421| LDA.w $0FB3
 |08D424| BEQ .use_default_oam_slots
@@ -16830,6 +17336,7 @@ AncillaDraw_LinkPoof:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883FD| dw Ancilla40_DwarfPoof.
 Ancilla40_DwarfPoof:
 |08D4BE| DEC.w $03B1,X
 |08D4C1| BPL .draw
@@ -16896,6 +17403,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883FB| dw Ancilla3F_BushPoof.
 Ancilla3F_BushPoof:
 |08D53D| LDA.w $0C68,X
 |08D540| BNE .draw
@@ -17101,6 +17609,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C9| dw Ancilla26_SwordSwingSparkle.
 Ancilla26_SwordSwingSparkle:
 |08D67E| DEC.w $03B1,X
 |08D681| BPL .draw
@@ -17294,6 +17803,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883D1| dw Ancilla2A_SpinAttackSparkleA.
 Ancilla2A_SpinAttackSparkleA:
 |08D7D6| LDA.b $11
 |08D7D8| BNE .just_draw
@@ -17359,6 +17869,7 @@ Ancilla2A_SpinAttackSparkleA:
 
 ;===================================================================================================
 
+; The source line is |08DAA5| BRL AncillaDraw_SpinningSpark.
 #AncillaDraw_SpinningSpark:
 .next
 |08D826| LDA.w .char,X
@@ -17460,6 +17971,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08D7FE| BRL SpinAttackSparkleA_TransmuteToNextSpark.
 SpinAttackSparkleA_TransmuteToNextSpark:
 |08D891| LDA.b #$2B ; ANCILLA 2B
 |08D893| STA.w $0C4A,X
@@ -17559,6 +18071,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883D3| dw Ancilla2B_SpinAttackSparkleB.
 Ancilla2B_SpinAttackSparkleB:
 |08D921| LDA.w $0385,X
 |08D924| BEQ .continue
@@ -17789,6 +18302,11 @@ Ancilla2B_SpinAttackSparkleB:
 
 ;===================================================================================================
 
+; The source line is |08D99E| JSL Sparkle_PrepOAMFromRadial.
+; The source line is |08DA07| JSL Sparkle_PrepOAMFromRadial.
+; The source line is |08DD91| JSL Sparkle_PrepOAMFromRadial.
+; The source line is |1CF805| JSL Sparkle_PrepOAMFromRadial.
+; The source line is |1CF870| JSL Sparkle_PrepOAMFromRadial.
 Sparkle_PrepOAMFromRadial:
 |08DA3B| REP #$20
 
@@ -17832,6 +18350,8 @@ Sparkle_PrepOAMFromRadial:
 
 ;===================================================================================================
 
+; The source line is |08D926| BRL SpinAttackSparkleB_Closer.
+; The source line is |08D94D| BRL SpinAttackSparkleB_Closer.
 SpinAttackSparkleB_Closer:
 |08DA70| DEC.w $03B1,X
 |08DA73| BPL .delay
@@ -17922,6 +18442,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883DD| dw Ancilla30_ByrnaWindupSpark.
 Ancilla30_ByrnaWindupSpark:
 |08DB48| LDA.b $11
 |08DB4A| BNE .delay
@@ -18136,11 +18657,13 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |08DCBE| LDA.w ByrnaMagicCost,Y.
 ByrnaMagicCost:
 |08DC42| db $04, $02, $01
 
 ;===================================================================================================
 
+; The source line is |08DB61| BRL ByrnaWindupSpark_TransmuteToNormal.
 ByrnaWindupSpark_TransmuteToNormal:
 |08DC45| LDA.b #$31 ; ANCILLA 31
 |08DC47| STA.w $0C4A,X
@@ -18187,6 +18710,8 @@ ByrnaWindupSpark_TransmuteToNormal:
 
 ;===================================================================================================
 
+; Ancilla31_ByrnaSpark decrements $03B1, and when it reaches 0 it reloads 1 and applies ByrnaMagicCost.
+; The pointer table entry is |0883DF| dw Ancilla31_ByrnaSpark.
 Ancilla31_ByrnaSpark:
 |08DC94| PHX
 
@@ -18302,6 +18827,8 @@ Ancilla31_ByrnaSpark:
 
 ;===================================================================================================
 
+; The source line is |08DC9D| BRL ByrnaSpark_Animate.
+; The source line is |08DD1B| BPL ByrnaSpark_Animate.
 ByrnaSpark_Animate:
 |08DD26| REP #$20
 
@@ -18454,6 +18981,7 @@ ByrnaSpark_Animate:
 
 ;===================================================================================================
 
+; The pointer table entry is |088395| dw Ancilla0C_SwordBeam_bounce.
 Ancilla0C_SwordBeam_bounce:
 |08DDE9| JSL Ancilla0C_SwordBeam
 
@@ -18461,6 +18989,7 @@ Ancilla0C_SwordBeam_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |088397| dw Ancilla0D_SpinAttackFullChargeSpark.
 Ancilla0D_SpinAttackFullChargeSpark:
 |08DDEE| LDA.b #$04
 |08DDF0| JSR AllocateOAMInRegionsADF
@@ -18495,6 +19024,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883CB| dw Ancilla27_Duck.
 Ancilla27_Duck:
 |08DE0C| LDA.b $11
 |08DE0E| BEQ .continue
@@ -18989,6 +19519,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Look for a somaria block
+; The source line is |07AED7| JSL AncillaAdd_SomariaBlock.
 AncillaAdd_SomariaBlock:
 |08E08A| PHB
 |08E08B| PHK
@@ -19182,6 +19714,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08E166| JSR SomariaBlock_CheckForTransitTile.
 SomariaBlock_CheckForTransitTile:
 |08E1A3| LDA.w $03F4
 |08E1A6| BEQ .exit
@@ -19258,6 +19791,9 @@ SomariaBlock_CheckForTransitTile:
 
 ;===================================================================================================
 
+; Crystal switch v Somaria block
+; The source line is |0887EC| JSR Ancilla_CheckBasicSpriteCollision.
+; The source line is |08E608| JSR Ancilla_CheckBasicSpriteCollision.
 Ancilla_CheckBasicSpriteCollision:
 |08E20B| LDY.b #$0F
 
@@ -19311,6 +19847,7 @@ Ancilla_CheckBasicSpriteCollision:
 
 ;===================================================================================================
 
+; The source line is |08E247| JSR Ancilla_CheckBasicSpriteCollision_Single.
 Ancilla_CheckBasicSpriteCollision_Single:
 |08E24F| JSR Ancilla_SetupBasicHitbox
 
@@ -19423,6 +19960,8 @@ Ancilla_CheckBasicSpriteCollision_Single:
 
 ;===================================================================================================
 
+; The source line is |08BB93| JSR Ancilla_SetupBasicHitbox.
+; The source line is |08E24F| JSR Ancilla_SetupBasicHitbox.
 Ancilla_SetupBasicHitbox:
 |08E2DC| LDA.w $0C04,X
 |08E2DF| SEC
@@ -19457,11 +19996,12 @@ Ancilla_SetupBasicHitbox:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08E37A| BPL EXIT_08E30A.
 #EXIT_08E30A:
 |08E30A| RTS
 
 ;===================================================================================================
-; TODO verify table size
+; Three groups of four OAM properties and X/Y offsets for the Somaria block draw
 pool AncillaDraw_SomariaBlock
 
 .prop
@@ -19499,6 +20039,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883D5| dw Ancilla2C_SomariaBlock.
 Ancilla2C_SomariaBlock:
 |08E377| DEC.w $0394,X
 |08E37A| BPL EXIT_08E30A
@@ -19961,6 +20502,7 @@ Ancilla2C_SomariaBlock:
 
 ;===================================================================================================
 
+; The source line is |08E54B| BRL SomariaBlock_HandleConveyor.
 SomariaBlock_HandleConveyor:
 |08E5C7| JSR Ancilla_ApplyConveyor
 
@@ -19968,6 +20510,7 @@ SomariaBlock_HandleConveyor:
 
 ;===================================================================================================
 
+; The source line is |08E545| BRL SomariaBlock_HandlePitLogic.
 SomariaBlock_HandlePitLogic:
 |08E5CC| LDA.w $0308
 |08E5CF| BMI SomariaBlock_HandleDamage
@@ -19992,6 +20535,11 @@ SomariaBlock_HandlePitLogic:
 
 ;===================================================================================================
 
+; The source line is |088D21| BRL Ancilla_DeleteSelf.
+; The source line is |089419| BRL Ancilla_DeleteSelf.
+; The source line is |0896C3| BRL Ancilla_DeleteSelf.
+; The source line is |08A4FE| BRL Ancilla_DeleteSelf.
+; The source line is |08E5E4| BNE Ancilla_DeleteSelf.
 Ancilla_DeleteSelf:
 |08E5EA| STZ.w $0C4A,X
 
@@ -19999,6 +20547,16 @@ Ancilla_DeleteSelf:
 
 ;===================================================================================================
 
+; The source line is |08E4EF| BRL SomariaBlock_HandleDamage.
+; The source line is |08E55E| BRL SomariaBlock_HandleDamage.
+; The source line is |08E58E| BNE SomariaBlock_HandleDamage.
+; The source line is |08E593| BEQ SomariaBlock_HandleDamage.
+; The source line is |08E597| BEQ SomariaBlock_HandleDamage.
+; The source line is |08E59E| BRL SomariaBlock_HandleDamage.
+; The source line is |08E5C5| BRA SomariaBlock_HandleDamage.
+; The source line is |08E5CA| BRA SomariaBlock_HandleDamage.
+; The source line is |08E5CF| BMI SomariaBlock_HandleDamage.
+; The source line is |08E5DE| BNE SomariaBlock_HandleDamage.
 SomariaBlock_HandleDamage:
 |08E5EE| LDA.b $75
 |08E5F0| ORA.w $0280,X
@@ -20042,6 +20600,7 @@ SomariaBlock_HandleDamage:
 
 ;===================================================================================================
 
+; The source line is |08EB4B| JSR AncillaDraw_SomariaBlock.
 AncillaDraw_SomariaBlock:
 |08E62D| TXY
 |08E62E| INY
@@ -20306,6 +20865,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; TILETYPE $3B, star tile active on load, also counts as a switch.
+; The source line is |08E454| JSR SomariaBlock_CheckForSwitch.
 SomariaBlock_CheckForSwitch:
 |08E76E| STZ.w $0646
 
@@ -20358,7 +20919,7 @@ SomariaBlock_CheckForSwitch:
 |08E7B8| CMP.b #$25 ; TILETYPE 25
 |08E7BA| BEQ .valid_switch
 
-; [WTF] star tiles that are active on load count too
+; TILETYPE $3B, star tile active on load, also counts as a switch.
 |08E7BC| CMP.b #$3B ; TILETYPE 3B
 |08E7BE| BNE .not_star_tile
 
@@ -20404,7 +20965,7 @@ pool SomariaBlock_HandlePlayerInteraction
 |08E7D6| db   0
 |08E7D7| db   0
 
-; TODO verify
+; No bank_*.asm reference to this label was found
 .unused_a
 |08E7D8| db -32
 |08E7D9| db  32
@@ -20457,6 +21018,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0786A5| JSL SomariaBlock_HandlePlayerInteraction.
 SomariaBlock_HandlePlayerInteraction:
 |08E7F8| PHB
 |08E7F9| PHK
@@ -20822,6 +21384,7 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |08E61D| BRL SomariaBlock_FizzleAway.
 SomariaBlock_FizzleAway:
 |08E9C4| LDA.b $5E
 |08E9C6| CMP.b #$12
@@ -20859,6 +21422,7 @@ SomariaBlock_FizzleAway:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883D7| dw Ancilla2D_SomariaBlockFizz.
 Ancilla2D_SomariaBlockFizz:
 |08E9FA| DEC.w $03B1,X
 |08E9FD| BPL .continue
@@ -21007,6 +21571,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883EF| dw Ancilla39_SomariaPlatformPoof.
 Ancilla39_SomariaPlatformPoof:
 |08EA95| DEC.w $03B1,X
 |08EA98| BMI .continue
@@ -21147,6 +21712,7 @@ Ancilla39_SomariaPlatformPoof:
 
 ;===================================================================================================
 
+; The pointer table entry is |0883D9| dw Ancilla2E_SomariaBlockFission.
 Ancilla2E_SomariaBlockFission:
 |08EB50| DEC.w $03B1,X
 |08EB53| BPL .delay_explosion
@@ -21324,6 +21890,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883DB| dw Ancilla2F_LampFlame.
 Ancilla2F_LampFlame:
 |08EC25| JSR Ancilla_PrepOAMCoord.adjusted
 
@@ -21461,6 +22028,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; ANIMSTEP values 6 and above are reduced by 6.
+; The pointer table entry is |0883FF| dw Ancilla41_WaterfallSplash.
 Ancilla41_WaterfallSplash:
 |08ECC1| LDY.b #$00
 
@@ -21494,7 +22063,7 @@ Ancilla41_WaterfallSplash:
 |08ECE1| LDA.b #$01
 |08ECE3| STA.w $0351
 
-; [WTF]
+; ANIMSTEP values 6 and above are reduced by 6.
 |08ECE6| LDA.b $2E
 |08ECE8| SEC
 |08ECE9| SBC.b #$06
@@ -21638,6 +22207,8 @@ Ancilla41_WaterfallSplash:
 
 ;===================================================================================================
 
+; UPDATE32ID ($0692) becomes $48 when REPLTMAP is $0532, $60 when it is $0488, otherwise $40
+; The source line is |078695| JSL Gravestone_Move.
 Gravestone_Move:
 |08ED9B| PHB
 |08ED9C| PHK
@@ -21694,7 +22265,7 @@ Gravestone_Move:
 |08EDE5| STA.w $0698
 
 ;---------------------------------------------------------------------------------------------------
-; TODO analyze
+; UPDATE32ID ($0692) becomes $48 when REPLTMAP is $0532, $60 when it is $0488, otherwise $40
 |08EDE8| LDY.b #$48
 
 |08EDEA| CMP.w #$0532
@@ -21740,6 +22311,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883C5| dw Ancilla24_Gravestone.
 Ancilla24_Gravestone:
 |08EE13| PHX
 
@@ -21821,6 +22393,7 @@ Ancilla24_Gravestone:
 
 ;===================================================================================================
 
+; The source line is |08EDAA| JSR Gravestone_ActAsBarrier.
 Gravestone_ActAsBarrier:
 |08EE69| LDA.w $0BFA,X
 |08EE6C| STA.b $00
@@ -22005,6 +22578,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |0883E5| dw Ancilla34_SkullWoodsFire.
 Ancilla34_SkullWoodsFire:
 |08EFAC| LDA.l $7F0010
 |08EFB0| BEQ .inactive
@@ -22027,6 +22601,7 @@ Ancilla34_SkullWoodsFire:
 
 ;===================================================================================================
 
+; The source line is |08F0FA| BRL SkullWoodsFlame_DoNext.
 SkullWoodsFlame_DoNext:
 |08EFCA| LDA.l $7F0008,X
 |08EFCE| DEC A
@@ -22132,6 +22707,8 @@ SkullWoodsFlame_DoNext:
 
 ;===================================================================================================
 
+; The source line is |08EFD5| BRL AncillaDraw_SkullWoodsFlame.
+; The source line is |08F05F| BNE AncillaDraw_SkullWoodsFlame.
 AncillaDraw_SkullWoodsFlame:
 |08F070| SEP #$20
 
@@ -22262,6 +22839,7 @@ AncillaDraw_SkullWoodsFlame:
 
 ;===================================================================================================
 
+; The source line is |08F0F8| BMI AncillaDraw_SkullWoodsBlast.
 AncillaDraw_SkullWoodsBlast:
 |08F0FD| LDX.b #$03
 
@@ -22386,6 +22964,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |0883F1| dw Ancilla3A_BigBombExplosion.
 Ancilla3A_BigBombExplosion:
 |08F19F| LDA.b $11
 |08F1A1| BNE .just_draw
@@ -22590,6 +23169,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F6B1| JSL RevivalFairy.
+; The source line is |09F711| JSL RevivalFairy.
 RevivalFairy:
 |08F295| PHB
 |08F296| PHK
@@ -22857,6 +23438,7 @@ RevivalFairy:
 
 ;===================================================================================================
 
+; The source line is |08F3D9| JSR RevivalFairy_Dust.
 RevivalFairy_Dust:
 |08F3E1| LDA.w $0C54,X
 |08F3E4| BNE .continue
@@ -22939,6 +23521,7 @@ RevivalFairy_Dust:
 
 ;===================================================================================================
 
+; The source line is |08F3DC| JSR RevivalFairy_MonitorHP.
 RevivalFairy_MonitorHP:
 |08F442| LDA.l $7EF36C
 |08F446| STA.b $00
@@ -23059,6 +23642,9 @@ RevivalFairy_MonitorHP:
 
 ;===================================================================================================
 
+; The source line is |09F483| JSL Animate_GAMEOVER_Letters.
+; The source line is |09F488| JSL Animate_GAMEOVER_Letters.
+; The source line is |09F4C9| JSL Animate_GAMEOVER_Letters.
 Animate_GAMEOVER_Letters:
 |08F4DC| PHB
 |08F4DD| PHK
@@ -23122,6 +23708,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08F4E4| db GAMEOVER_Sweep.
+; The source line is |08F4E7| db >GAMEOVER_Sweep.
 GAMEOVER_Sweep:
 |08F508| LDX.w $035F
 |08F50B| STX.w $0FA0
@@ -23226,6 +23814,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08F4E5| db GAMEOVER_Unfurl.
+; The source line is |08F4E8| db >GAMEOVER_Unfurl.
 GAMEOVER_Unfurl:
 |08F57F| LDX.w $035F
 |08F582| STX.w $0FA0
@@ -23295,6 +23885,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08F4E6| db GAMEOVER_Stay.
+; The source line is |08F4E9| db >GAMEOVER_Stay.
+; The source line is |08F574| BRL GAMEOVER_Stay.
+; The source line is |08F5C4| BRA GAMEOVER_Stay.
 GAMEOVER_Stay:
 |08F5D6| LDA.b #$00
 |08F5D8| STA.b $90
@@ -23385,6 +23979,9 @@ GAMEOVER_Stay:
 
 ;===================================================================================================
 
+; The source line is |08A717| JSR Ancilla_SetPanRelativeCoordinates.
+; The source line is |08F024| JSR Ancilla_SetPanRelativeCoordinates.
+; The source line is |08F068| JSR Ancilla_SetPanRelativeCoordinates.
 Ancilla_SetPanRelativeCoordinates:
 |08F636| PHX
 
@@ -23404,6 +24001,8 @@ Ancilla_SetPanRelativeCoordinates:
 
 ;===================================================================================================
 
+; The source line is |08AF8D| JSR AddAncilla_bank08.
+; The source line is |08E08D| JSR AddAncilla_bank08.
 AddAncilla_bank08:
 |08F643| PHA
 
@@ -23443,7 +24042,8 @@ AddAncilla_bank08:
 |08F670| RTS
 
 ;===================================================================================================
-; Seems like it looks for a matching ancilla
+; No label references this entry.
+; It searches ancilla slots 5 through 0 for an id equal to A, and returns carry set on a match.
 ;===================================================================================================
 UNREACHABLE_08F671:
 |08F671| LDX.b #$05
@@ -23466,11 +24066,58 @@ UNREACHABLE_08F671:
 
 ;===================================================================================================
 
+; The source line is |089346| LDA.w AncillaPriorities,Y.
+; The source line is |08F686| LDA.w AncillaPriorities,Y.
+; The source line is |08F6B9| LDA.w AncillaPriorities,Y.
+; The source line is |08F9BB| LDA.w AncillaPriorities,Y.
 AncillaPriorities:
 |08F67F| db $20, $10, $30, $20
 
 ;===================================================================================================
 
+; The source line is |089338| JSR Ancilla_PrepOAMCoord.
+; The source line is |0894DF| JSR Ancilla_PrepOAMCoord.
+; The source line is |089E97| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08A0B5| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08A392| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08A595| JSR Ancilla_PrepOAMCoord.
+; The source line is |08A879| JSR Ancilla_PrepOAMCoord.
+; The source line is |08A942| JSR Ancilla_PrepOAMCoord.
+; The source line is |08A9CD| JSR Ancilla_PrepOAMCoord.
+; The source line is |08AAAE| JSR Ancilla_PrepOAMCoord.
+; The source line is |08AEAB| JSR Ancilla_PrepOAMCoord.
+; The source line is |08BB0F| JSR Ancilla_PrepOAMCoord.
+; The source line is |08BCE5| JSR Ancilla_PrepOAMCoord.
+; The source line is |08BF00| JSR Ancilla_PrepOAMCoord.
+; The source line is |08C037| JSR Ancilla_PrepOAMCoord.
+; The source line is |08C115| JSR Ancilla_PrepOAMCoord.
+; The source line is |08C1AC| JSR Ancilla_PrepOAMCoord.
+; The source line is |08C234| JSR Ancilla_PrepOAMCoord.
+; The source line is |08C29E| JSR Ancilla_PrepOAMCoord.
+; The source line is |08C6A5| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08C784| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08CA46| JSR Ancilla_PrepOAMCoord.
+; The source line is |08CB97| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08CCA8| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08CE97| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08D021| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08D1AC| JSR Ancilla_PrepOAMCoord.
+; The source line is |08D2F9| JSR Ancilla_PrepOAMCoord.
+; The source line is |08D44D| JSR Ancilla_PrepOAMCoord.
+; The source line is |08D55B| JSR Ancilla_PrepOAMCoord.
+; The source line is |08D6AB| JSR Ancilla_PrepOAMCoord.
+; The source line is |08D80B| JSR Ancilla_PrepOAMCoord.
+; The source line is |08DA88| JSR Ancilla_PrepOAMCoord.
+; The source line is |08DBB5| JSR Ancilla_PrepOAMCoord.
+; The source line is |08DF97| JSR Ancilla_PrepOAMCoord.
+; The source line is |08E67D| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08EA13| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08EB6E| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08EC25| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08ED2C| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08EE14| JSR Ancilla_PrepOAMCoord.adjusted.
+; The source line is |08F364| JSR Ancilla_PrepOAMCoord.
+; The source line is |08F6EE| JSR Ancilla_PrepOAMCoord.
 Ancilla_PrepOAMCoord:
 |08F683| LDY.w $0C7C,X
 
@@ -23547,6 +24194,7 @@ Ancilla_PrepOAMCoord:
 
 ;===================================================================================================
 
+; The source line is |09AE08| JSL Ancilla_PrepOAMCoord_long.
 Ancilla_PrepOAMCoord_long:
 |08F6EB| PHB
 |08F6EC| PHK
@@ -23560,6 +24208,58 @@ Ancilla_PrepOAMCoord_long:
 
 ;===================================================================================================
 
+; The source line is |089519| JSR Ancilla_SetOAM_XY.
+; The source line is |08A115| JSR Ancilla_SetOAM_XY.
+; The source line is |08A43B| JSR Ancilla_SetOAM_XY.
+; The source line is |08A8B5| JSR Ancilla_SetOAM_XY.
+; The source line is |08A8E5| JSR Ancilla_SetOAM_XY.
+; The source line is |08A98B| JSR Ancilla_SetOAM_XY.
+; The source line is |08AA1F| JSR Ancilla_SetOAM_XY.
+; The source line is |08AAB3| JSR Ancilla_SetOAM_XY.
+; The source line is |08AD4B| JSR Ancilla_SetOAM_XY.
+; The source line is |08AE27| JSR Ancilla_SetOAM_XY.
+; The source line is |08AE76| JSR Ancilla_SetOAM_XY.
+; The source line is |08AEBC| JSR Ancilla_SetOAM_XY.
+; The source line is |08AF2B| JSR Ancilla_SetOAM_XY.
+; The source line is |08B3FA| JSR Ancilla_SetOAM_XY.
+; The source line is |08B668| JSR Ancilla_SetOAM_XY.
+; The source line is |08BB4C| JSR Ancilla_SetOAM_XY.
+; The source line is |08BD49| JSR Ancilla_SetOAM_XY.
+; The source line is |08BF34| JSR Ancilla_SetOAM_XY.
+; The source line is |08BFFB| JSR Ancilla_SetOAM_XY.
+; The source line is |08C06A| JSR Ancilla_SetOAM_XY.
+; The source line is |08C11A| JSR Ancilla_SetOAM_XY.
+; The source line is |08C1E1| JSR Ancilla_SetOAM_XY.
+; The source line is |08C23D| JSR Ancilla_SetOAM_XY.
+; The source line is |08C2D4| JSR Ancilla_SetOAM_XY.
+; The source line is |08C6C0| JSR Ancilla_SetOAM_XY.
+; The source line is |08C6F1| JSR Ancilla_SetOAM_XY.
+; The source line is |08CA7F| JSR Ancilla_SetOAM_XY.
+; The source line is |08CFA7| JSR Ancilla_SetOAM_XY.
+; The source line is |08D042| JSR Ancilla_SetOAM_XY.
+; The source line is |08D1D7| JSR Ancilla_SetOAM_XY.
+; The source line is |08D349| JSR Ancilla_SetOAM_XY.
+; The source line is |08D48E| JSR Ancilla_SetOAM_XY.
+; The source line is |08D58E| JSR Ancilla_SetOAM_XY.
+; The source line is |08D701| JSR Ancilla_SetOAM_XY.
+; The source line is |08D846| JSR Ancilla_SetOAM_XY.
+; The source line is |08D9A3| JSR Ancilla_SetOAM_XY.
+; The source line is |08DA0C| JSR Ancilla_SetOAM_XY.
+; The source line is |08DC07| JSR Ancilla_SetOAM_XY.
+; The source line is |08DD96| JSR Ancilla_SetOAM_XY.
+; The source line is |08DFEE| JSR Ancilla_SetOAM_XY.
+; The source line is |08EA66| JSR Ancilla_SetOAM_XY.
+; The source line is |08EBC8| JSR Ancilla_SetOAM_XY.
+; The source line is |08EC63| JSR Ancilla_SetOAM_XY.
+; The source line is |08ED73| JSR Ancilla_SetOAM_XY.
+; The source line is |08EE28| JSR Ancilla_SetOAM_XY.
+; The source line is |08F0B5| JSR Ancilla_SetOAM_XY.
+; The source line is |08F0DB| JSR Ancilla_SetOAM_XY.
+; The source line is |08F14E| JSR Ancilla_SetOAM_XY.
+; The source line is |08F399| JSR Ancilla_SetOAM_XY.
+; The source line is |08F5FC| JSR Ancilla_SetOAM_XY.
+; The source line is |08F613| JSR Ancilla_SetOAM_XY.
+; The source line is |08F710| JSR Ancilla_SetOAM_XY.
 Ancilla_SetOAM_XY:
 |08F6F3| PHX
 
@@ -23594,6 +24294,10 @@ Ancilla_SetOAM_XY:
 
 ;===================================================================================================
 
+; The source line is |09AE13| JSL Ancilla_SetOAM_XY_long.
+; The source line is |1CF80A| JSL Ancilla_SetOAM_XY_long.
+; The source line is |1CF875| JSL Ancilla_SetOAM_XY_long.
+; The source line is |1CF90C| JSL Ancilla_SetOAM_XY_long.
 Ancilla_SetOAM_XY_long:
 |08F710| JSR Ancilla_SetOAM_XY
 
@@ -23601,6 +24305,12 @@ Ancilla_SetOAM_XY_long:
 
 ;===================================================================================================
 
+; The source line is |0893CF| JSR Ancilla_SetOAM_XY_safe.
+; The source line is |08A7F8| JSR Ancilla_SetOAM_XY_safe.
+; The source line is |08CECE| JSR Ancilla_SetOAM_XY_safe.
+; The source line is |08E6F0| JSR Ancilla_SetOAM_XY_safe.
+; The source line is |08F8C0| JSR Ancilla_SetOAM_XY_safe.
+; The source line is |08F8F9| JSR Ancilla_SetOAM_XY_safe.
 Ancilla_SetOAM_XY_safe:
 |08F714| REP #$20
 
@@ -23687,6 +24397,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0899C7| JSR Ancilla_CheckLinkCollision.
+; The source line is |08CB3B| JSR Ancilla_CheckLinkCollision.
+; The source line is |08D004| JSR Ancilla_CheckLinkCollision.
+; The source line is |08DE79| JSR Ancilla_CheckLinkCollision.
+; The source line is |08E85B| JSR Ancilla_CheckLinkCollision.
 Ancilla_CheckLinkCollision:
 |08F77D| TYA
 |08F77E| ASL A
@@ -23786,6 +24501,7 @@ Ancilla_CheckLinkCollision:
 
 ;===================================================================================================
 
+; The source line is |08BFF6| JSR Hookshot_CheckProximityToLink.
 Hookshot_CheckProximityToLink:
 |08F7EE| REP #$20
 
@@ -23866,6 +24582,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08ACD8| JSR Ancilla_CheckForEntranceTrigger.
+; The source line is |08B6FA| JSR Ancilla_CheckForEntranceTrigger.
+; The source line is |08ECC9| JSR Ancilla_CheckForEntranceTrigger.
 Ancilla_CheckForEntranceTrigger:
 |08F856| TYA
 |08F857| ASL A
@@ -23941,6 +24660,12 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |089FD3| JSR AncillaDraw_Shadow.
+; The source line is |08C7FD| JSR AncillaDraw_Shadow.
+; The source line is |08CC03| JSR AncillaDraw_Shadow.
+; The source line is |08D37F| JSR AncillaDraw_Shadow.
+; The source line is |08E027| JSR AncillaDraw_Shadow.
+; The source line is |08E04C| JSR AncillaDraw_Shadow.
 AncillaDraw_Shadow:
 |08F8A9| CPX.b #$02
 |08F8AB| BNE .big_shadow
@@ -24041,6 +24766,10 @@ AncillaDraw_Shadow:
 
 ;===================================================================================================
 
+; The source line is |089F37| JSR AllocateOAMInRegionsBE.
+; The source line is |08A97B| JSR AllocateOAMInRegionsBE.
+; The source line is |08BB0C| JSR AllocateOAMInRegionsBE.
+; The source line is |08E647| JSR AllocateOAMInRegionsBE.
 AllocateOAMInRegionsBE:
 |08F91C| LDY.w $0FB3
 |08F91F| BNE .use_region_E
@@ -24057,6 +24786,7 @@ AllocateOAMInRegionsBE:
 
 ;===================================================================================================
 
+; The source line is |099F76| JSL StepTowardsLink.
 StepTowardsLink:
 |08F92C| PHB
 |08F92D| PHK
@@ -24177,6 +24907,17 @@ StepTowardsLink:
 
 ;===================================================================================================
 
+; The source line is |089539| JSR AllocateOAMInCustomRegion.
+; The source line is |08A135| JSR AllocateOAMInCustomRegion.
+; The source line is |08A60D| JSR AllocateOAMInCustomRegion.
+; The source line is |08A8D2| JSR AllocateOAMInCustomRegion.
+; The source line is |08AA41| JSR AllocateOAMInCustomRegion.
+; The source line is |08AD68| JSR AllocateOAMInCustomRegion.
+; The source line is |08AE93| JSR AllocateOAMInCustomRegion.
+; The source line is |08AF49| JSR AllocateOAMInCustomRegion.
+; The source line is |08B417| JSR AllocateOAMInCustomRegion.
+; The source line is |08B684| JSR AllocateOAMInCustomRegion.
+; The source line is |08B90E| JSR AllocateOAMInCustomRegion.
 AllocateOAMInCustomRegion:
 |08F9CC| PHA
 |08F9CD| PHX
@@ -24242,6 +24983,7 @@ AllocateOAMInCustomRegion:
 
 ;===================================================================================================
 
+; The source line is |08A9AA| JSR HitStars_UpdateOAMBufferPosition.
 HitStars_UpdateOAMBufferPosition:
 |08FA12| PHA
 |08FA13| PHX
@@ -24287,6 +25029,7 @@ HitStars_UpdateOAMBufferPosition:
 ; collision in later routines.
 ; Carry set when all should be ignored.
 ;===================================================================================================
+; The source line is |08BDE9| JSR Hookshot_ShouldIEvenBotherWithTiles.
 Hookshot_ShouldIEvenBotherWithTiles:
 |08FA3F| PHX
 |08FA40| PHY
@@ -24349,6 +25092,13 @@ Hookshot_CheckForTileAllowanceOverworld:
 
 ;===================================================================================================
 
+; The source line is |08FA70| BCC Hookshot_DisallowTileCollision.
+; The source line is |08FA75| BCS Hookshot_DisallowTileCollision.
+; The source line is |08FA86| BCC Hookshot_DisallowTileCollision.
+; The source line is |08FAAB| BCC Hookshot_DisallowTileCollision.
+; The source line is |08FAB0| BCS Hookshot_DisallowTileCollision.
+; The source line is |08FABC| BCC Hookshot_DisallowTileCollision.
+; The source line is |08FAC1| BCS Hookshot_DisallowTileCollision.
 Hookshot_DisallowTileCollision:
 |08FA8D| SEP #$20
 
@@ -24361,6 +25111,8 @@ Hookshot_DisallowTileCollision:
 
 ;===================================================================================================
 
+; The source line is |08FA77| BRA Hookshot_AllowTileCollision.
+; The source line is |08FA8B| BCC Hookshot_AllowTileCollision.
 Hookshot_AllowTileCollision:
 |08FA93| SEP #$20
 
@@ -24373,6 +25125,14 @@ Hookshot_AllowTileCollision:
 
 ;===================================================================================================
 
+; Check direction
+; This just checks if the hookshot is within the bounds of the super tile.
+; This also checks if the hookshot is within the bounds of the super tile.
+; They make sure the hookshot's 9th bit matches Link's.
+; This appears to be an extra sanity check for if the hookshot goes
+; offscreen at the edge of the room, since the above bitmasks only
+; check for 8 bits of precision.
+; The source line is |08FA57| BNE Hookshot_CheckForTileAllowanceUnderworld.
 Hookshot_CheckForTileAllowanceUnderworld:
 |08FA99| REP #$20
 
@@ -24477,8 +25237,17 @@ Hookshot_CheckForTileAllowanceUnderworld:
 |08FAEE| RTS
 
 ;===================================================================================================
-; TODO analyze
+; Incoming A indexes the Y/X multipliers and sign bytes; $08 scales both products.
+; Callers copy ANC_7F5808 into $08 before the call. Stores the signed Y/X results in $00 and $04
 ;===================================================================================================
+; The source line is |08AC83| JSR Ancilla_GetRadialProjection.
+; The source line is |08B09F| JSR Ancilla_GetRadialProjection.
+; The source line is |08B1C4| JSR Ancilla_GetRadialProjection.
+; The source line is |08CE38| JSR Ancilla_GetRadialProjection.
+; The source line is |08D99B| JSR Ancilla_GetRadialProjection.
+; The source line is |08DA04| JSR Ancilla_GetRadialProjection.
+; The source line is |08DD8E| JSR Ancilla_GetRadialProjection.
+; The source line is |08FB38| JSR Ancilla_GetRadialProjection.
 Ancilla_GetRadialProjection:
 |08FAEF| PHX
 
@@ -24528,6 +25297,8 @@ Ancilla_GetRadialProjection:
 
 ;===================================================================================================
 
+; The source line is |1CF801| JSL Ancilla_GetRadialProjection_long.
+; The source line is |1CF86C| JSL Ancilla_GetRadialProjection_long.
 Ancilla_GetRadialProjection_long:
 |08FB35| PHB
 |08FB36| PHK
@@ -24541,6 +25312,15 @@ Ancilla_GetRadialProjection_long:
 
 ;===================================================================================================
 
+; The source line is |08A59C| JSR AllocateOAMInRegionsADF.
+; The source line is |08B39F| JSR AllocateOAMInRegionsADF.
+; The source line is |08B631| JSR AllocateOAMInRegionsADF.
+; The source line is |08C22D| JSR AllocateOAMInRegionsADF.
+; The source line is |08C718| JSR AllocateOAMInRegionsADF.
+; The source line is |08C83F| JSR AllocateOAMInRegionsADF.
+; The source line is |08CA27| JSR AllocateOAMInRegionsADF.
+; The source line is |08DDF0| JSR AllocateOAMInRegionsADF.
+; The source line is |08F23E| JSR AllocateOAMInRegionsADF.
 AllocateOAMInRegionsADF:
 |08FB3D| LDY.w $0FB3
 |08FB40| BNE .consider_layer
@@ -24564,6 +25344,7 @@ AllocateOAMInRegionsADF:
 
 ;===================================================================================================
 
+; The source line is |088D65| BRL BeamHit_OAMAdjustments.
 BeamHit_OAMAdjustments:
 |08FB56| JSR BeamHit_GetCoords
 
@@ -24669,6 +25450,7 @@ BeamHit_OAMAdjustments:
 
 ;===================================================================================================
 
+; The source line is |08FB56| JSR BeamHit_GetCoords.
 BeamHit_GetCoords:
 |08FBB8| STY.b $0B
 
@@ -24698,6 +25480,7 @@ BeamHit_GetCoords:
 
 ;===================================================================================================
 
+; The source line is |08FB7F| JSR BeamHit_GetTopXBit.
 BeamHit_GetTopXBit:
 |08FBDB| REP #$20
 
@@ -24712,6 +25495,7 @@ BeamHit_GetTopXBit:
 
 ;===================================================================================================
 
+; The source line is |08FBA5| JSR BeamHit_CheckOffscreen_Y.
 BeamHit_CheckOffscreen_Y:
 |08FBE8| REP #$20
 
@@ -24735,6 +25519,7 @@ BeamHit_CheckOffscreen_Y:
 
 ;===================================================================================================
 
+; The pointer table entries are |08FEFC| dw QuakeChars.group00_a, QuakeChars.group00_b, |08FF00| dw QuakeChars.group01_a, QuakeChars.group01_b, |08FF04| dw QuakeChars.group02_a, QuakeChars.group02_b, |08FF08| dw QuakeChars.group03_a, QuakeChars.group03_b, |08FF0C| dw QuakeChars.group04_a, QuakeChars.group04_b, |08FF10| dw QuakeChars.group05_a, QuakeChars.group05_b, |08FF14| dw QuakeChars.group06_a, QuakeChars.group06_b, |08FF18| dw QuakeChars.group07_a, QuakeChars.group07_b, |08FF1C| dw QuakeChars.group08_a, QuakeChars.group08_b, |08FF20| dw QuakeChars.group09_a, QuakeChars.group09_b, |08FF24| dw QuakeChars.group0A_a, QuakeChars.group0A_b, |08FF28| dw QuakeChars.group0B_a, QuakeChars.group0B_b, |08FF2C| dw QuakeChars.group0C_a, QuakeChars.group0C_b, |08FF30| dw QuakeChars.group0D_a, QuakeChars.group0D_b, |08FF34| dw QuakeChars.group0E_a, QuakeChars.group0E_b, |08FF38| dw QuakeChars.group0F_a, QuakeChars.group0F_b, |08FF3C| dw QuakeChars.group10_a, QuakeChars.group10_b, |08FF40| dw QuakeChars.group11_a, QuakeChars.group11_b, |08FF44| dw QuakeChars.group12_a, QuakeChars.group12_b, |08FF48| dw QuakeChars.group13_a, QuakeChars.group13_b, |08FF4C| dw QuakeChars.group14_a, QuakeChars.group14_b, |08FF50| dw QuakeChars.group15_a, QuakeChars.group15_b, |08FF54| dw QuakeChars.group16_a, QuakeChars.group16_b, |08FF58| dw QuakeChars.group17_a, QuakeChars.group17_b, |08FF5C| dw QuakeChars.group18_a, QuakeChars.group18_b, |08FF60| dw QuakeChars.group19_a, QuakeChars.group19_b, |08FF64| dw QuakeChars.group1A_a, QuakeChars.group1A_b, |08FF68| dw QuakeChars.group1B_a, QuakeChars.group1B_b, |08FF6C| dw QuakeChars.group1C_a, QuakeChars.group1C_b, |08FF70| dw QuakeChars.group1D_a, QuakeChars.group1D_b, |08FF74| dw QuakeChars.group1E_a, QuakeChars.group1E_b, |08FF78| dw QuakeChars.group1F_a, QuakeChars.group20_a, |08FF7C| dw QuakeChars.group20_a, QuakeChars.group20_b, |08FF80| dw QuakeChars.group21_a, QuakeChars.group21_b, |08FF84| dw QuakeChars.group22_a, QuakeChars.group22_b, |08FF88| dw QuakeChars.group23_a, QuakeChars.group23_b, |08FF8C| dw QuakeChars.group24_a, QuakeChars.group24_b, |08FF90| dw QuakeChars.group25_a, QuakeChars.group25_b, |08FF94| dw QuakeChars.group26_a, QuakeChars.group26_b, |08FF98| dw QuakeChars.group27_a, QuakeChars.group27_b, |08FF9C| dw QuakeChars.group28_a, QuakeChars.group28_b, |08FFA0| dw QuakeChars.group29_a, QuakeChars.group29_b, |08FFA4| dw QuakeChars.group2A_a, QuakeChars.group2A_b, |08FFA8| dw QuakeChars.group2B_a, QuakeChars.group2B_b, |08FFAC| dw QuakeChars.group2C_a, QuakeChars.group2C_b, |08FFB0| dw QuakeChars.group2D_a, QuakeChars.group2D_b, |08FFB4| dw QuakeChars.group2E_a, QuakeChars.group2E_b, |08FFB8| dw QuakeChars.group2F_a, QuakeChars.group2F_b, |08FFBC| dw QuakeChars.group30_a, QuakeChars.group30_b, |08FFC0| dw QuakeChars.group31_a, QuakeChars.group31_b, |08FFC4| dw QuakeChars.group32_a, QuakeChars.group32_b, |08FFC8| dw QuakeChars.group33_a, QuakeChars.group33_b, |08FFCC| dw QuakeChars.group34_a, QuakeChars.group34_b, |08FFD0| dw QuakeChars.group35_a, QuakeChars.group35_b, |08FFD4| dw QuakeChars.group36_a, QuakeChars.group36_b, |08FFD8| dw QuakeChars.group37_a, QuakeChars.group37_b, |08FFDC| dw QuakeChars.group38_a, QuakeChars.group38_b, |08FFE0| dw QuakeChars.group39_a, QuakeChars.group39_b, |08FFE4| dw QuakeChars.group3A_a, QuakeChars.group3A_b, and |08FFE8| dw QuakeChars.group3B_a, QuakeChars.group3B_b.
 QuakeChars:
 
 .group00_a
@@ -25252,6 +26037,10 @@ QuakeChars:
 
 ;===================================================================================================
 
+; The source line is |08B7C2| LDA.w InitialQuakeBoltPointers+0,Y.
+; The source line is |08B7C7| LDA.w InitialQuakeBoltPointers+1,Y.
+; The source line is |08B7CC| LDA.w InitialQuakeBoltPointers+2,Y.
+; The source line is |08B7D1| LDA.w InitialQuakeBoltPointers+3,Y.
 InitialQuakeBoltPointers:
 |08FEFC| dw QuakeChars.group00_a, QuakeChars.group00_b
 |08FF00| dw QuakeChars.group01_a, QuakeChars.group01_b
@@ -25288,6 +26077,10 @@ InitialQuakeBoltPointers:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08B8AC| LDA.w SpreadQuakeBoltPointers+0,Y.
+; The source line is |08B8B1| LDA.w SpreadQuakeBoltPointers+1,Y.
+; The source line is |08B8B6| LDA.w SpreadQuakeBoltPointers+2,Y.
+; The source line is |08B8BB| LDA.w SpreadQuakeBoltPointers+3,Y.
 SpreadQuakeBoltPointers:
 |08FF7C| dw QuakeChars.group20_a, QuakeChars.group20_b
 |08FF80| dw QuakeChars.group21_a, QuakeChars.group21_b
@@ -25321,6 +26114,7 @@ SpreadQuakeBoltPointers:
 ;===================================================================================================
 ; FREE ROM: 0x14
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_08FFEC:
 |08FFEC| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |08FFF4| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF

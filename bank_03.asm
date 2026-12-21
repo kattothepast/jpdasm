@@ -2,6 +2,13 @@ org $038000
 
 ;===================================================================================================
 
+; Data. 2208 six-byte records. Each trailing comment lists four reconstructed values. The cited loads read bytes +0 through +5 of a record indexed by X. Bytes +0 through +3 are stored as the low bytes of four words, and bytes +4 and +5 are split into the high nibble and the low nibble of those words at $7F4400 through $7F4407.
+; The source line is |02F40F| LDA.l Map32_TopLeft+0,X.
+; The source line is |02F416| LDA.l Map32_TopLeft+1,X.
+; The source line is |02F41D| LDA.l Map32_TopLeft+2,X.
+; The source line is |02F424| LDA.l Map32_TopLeft+3,X.
+; The source line is |02F42B| LDA.l Map32_TopLeft+4,X.
+; The source line is |02F43D| LDA.l Map32_TopLeft+5,X.
 Map32_TopLeft:
 |038000| db $00, $02, $01, $02 : db $00, $00 ; 0x0000–0x0003: 0x000, 0x002, 0x001, 0x002
 |038006| db $03, $05, $07, $09 : db $00, $00 ; 0x0004–0x0007: 0x003, 0x005, 0x007, 0x009
@@ -2214,6 +2221,13 @@ Map32_TopLeft:
 
 ;===================================================================================================
 
+; Data. 2208 six-byte records. Each trailing comment lists four reconstructed values. The cited loads read bytes +0 through +5 of a record indexed by X. Bytes +0 through +3 are stored as the low bytes of four words, and bytes +4 and +5 are split into the high nibble and the low nibble of those words at $7F4410 through $7F4417.
+; The source line is |02F44F| LDA.l Map32_TopRight+0,X.
+; The source line is |02F456| LDA.l Map32_TopRight+1,X.
+; The source line is |02F45D| LDA.l Map32_TopRight+2,X.
+; The source line is |02F464| LDA.l Map32_TopRight+3,X.
+; The source line is |02F46B| LDA.l Map32_TopRight+4,X.
+; The source line is |02F47D| LDA.l Map32_TopRight+5,X.
 Map32_TopRight:
 |03B3C0| db $01, $00, $02, $00 : db $00, $00 ; 0x0000–0x0003: 0x001, 0x000, 0x002, 0x000
 |03B3C6| db $04, $06, $08, $07 : db $00, $00 ; 0x0004–0x0007: 0x004, 0x006, 0x008, 0x007
@@ -4426,6 +4440,21 @@ Map32_TopRight:
 
 ;===================================================================================================
 
+; Data. 256 words. The values start at 0, rise to 256, and fall to 3. Cited loads index the table with a doubled byte. Several consumers then load a second word 128 steps later and multiply by a loaded word.
+; The source line is |05B4BD| LDA.l TrigTable,X.
+; The source line is |05B4CA| LDA.l TrigTable,X.
+; The source line is |1D8DDC| LDA.l TrigTable,X.
+; The source line is |1D8DEF| LDA.l TrigTable,X.
+; The source line is |1DBBC6| LDA.l TrigTable,X.
+; The source line is |1DBBD9| LDA.l TrigTable,X.
+; The source line is |1DED10| LDA.l TrigTable,X.
+; The source line is |1DED23| LDA.l TrigTable,X.
+; The source line is |1E8985| LDA.l TrigTable,X.
+; The source line is |1E8998| LDA.l TrigTable,X.
+; The source line is |1EB76D| LDA.l TrigTable,X.
+; The source line is |1EB780| LDA.l TrigTable,X.
+; The source line is |1ED085| LDA.l TrigTable,X.
+; The source line is |1ED092| LDA.l TrigTable,X.
 TrigTable:
 |03E780| dw   0,   3,   6,   9,  12,  15,  18,  21
 |03E790| dw  25,  28,  31,  34,  37,  40,  40,  46
@@ -4461,6 +4490,8 @@ TrigTable:
 |03E970| dw  25,  21,  18,  15,  12,   9,   6,   3
 
 ;===================================================================================================
+; CODE: sprite draw, debug, and related helpers after the Map32 and TrigTable data
+;===================================================================================================
 
 pool SpriteDraw_Hobo
 
@@ -4487,6 +4518,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Sets the data bank, stores $04 in $06, clears $07, loads $0DC0,X, shifts that value left five times, adds the address of .oam_groups into $08 and $09, calls TabulatedSpriteDraw.player_deferred, restores the data bank, and returns with RTL.
+; The source line is |06BDD8| JSL SpriteDraw_Hobo.
 SpriteDraw_Hobo:
 |03E9E0| PHB
 |03E9E1| PHK
@@ -4517,6 +4550,8 @@ SpriteDraw_Hobo:
 
 ;===================================================================================================
 
+; Code. If bits $0A of $0301 are clear, or $44 is $80, clears carry and returns with RTL. Otherwise calls SetupActionHitbox_long, SetupSpriteHitbox_long, and CheckIfHitboxesOverlap_long, and returns with RTL.
+; The source line is |1D809F| JSL HammerLandmine.
 HammerLandmine:
 |03EA01| LDA.w $0301
 |03EA04| AND.b #$0A
@@ -4539,6 +4574,7 @@ HammerLandmine:
 
 ;===================================================================================================
 
+; The source line is |0683C2| JSL NRURURU.
 NRURURU:
 ; Check for R press from player1 joypad
 |03EA1D| LDA.b $F2
@@ -4624,6 +4660,13 @@ NRURURU:
 
 ;===================================================================================================
 
+; check for player 2 R button
+; get player 2 AXLR
+; The source line is |03EA23| JMP.w DebugHandleNonBAGE.
+; The source line is |03EA2F| BNE DebugHandleNonBAGE.
+; The source line is |03EA38| BNE DebugHandleNonBAGE.
+; The source line is |03EA41| BNE DebugHandleNonBAGE.
+; The source line is |03EA4A| BNE DebugHandleNonBAGE.
 DebugHandleNonBAGE:
 |03EAA7| SEP #$20
 
@@ -4637,6 +4680,7 @@ DebugHandleNonBAGE:
 
 ;===================================================================================================
 
+; The source line is |03EA54| JSL UpgradeEquipmentCheat.
 #UpgradeEquipmentCheat:
 ; Checks for A button presses.
 |03EAB1| BPL .exit
@@ -4677,6 +4721,7 @@ DebugHandleNonBAGE:
 ;===================================================================================================
 ; Forgets to cache altitude.
 ;===================================================================================================
+; The source line is |0898C7| JSL HijackSlot0ForBombRecoil.
 HijackSlot0ForBombRecoil:
 |03EAE1| LDX.b #$00
 
@@ -4724,6 +4769,7 @@ HijackSlot0ForBombRecoil:
 ;===================================================================================================
 ; This is pretty dumb
 ;===================================================================================================
+; The source line is |088272| JSL ProjectReflexiveSpeedOntoSprite_UsingLinkCoordinates.
 ProjectReflexiveSpeedOntoSprite_UsingLinkCoordinates:
 |03EB1D| PHB
 |03EB1E| PHK
@@ -4754,6 +4800,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Code. Saves $0F50,X, sets Y from bit 1 of $0E80,X after a right shift, stores .prop,Y in $0F50,X, masks $0B89,X with $F0, calls AllocateOAMInRegionC, draws 6 entries from .oam_groups with TabulatedSpriteDraw, restores $0F50,X, and returns with RTL.
+; The source line is |1EB8A9| JSL SpriteDraw_ArrghusWake.
 SpriteDraw_ArrghusWake:
 |03EB58| PHB
 |03EB59| PHK
@@ -4799,12 +4847,14 @@ SpriteDraw_ArrghusWake:
 ; How cute! He's all by himself.
 ; FREE ROM: 0x01
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_03EB8F:
 |03EB8F| db $FF
 
 ;===================================================================================================
 ; ROOM DATA
 ;===================================================================================================
+; The pointer table entry is |1F8300| dl RoomDataTiles_0100.
 RoomDataTiles_0100:
 |03EB90| db $E3, $00 ; Floors and Layout
 |03EB92| db $18, $90, $3E ; OBJ 03E - Supports (north) ↔ | { 06, 24 } | Size: 00
@@ -4834,6 +4884,8 @@ RoomDataTiles_0100:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86C0| dl RoomDataDoors_0100.
 RoomDataDoors_0100:
 |03EBD7| db $61, $00 ; DOORTYPE 00 | South 0C
 |03EBD9| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -4841,6 +4893,8 @@ RoomDataDoors_0100:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 38 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8303| dl RoomDataTiles_0101.
 RoomDataTiles_0101:
 |03EBDD| db $E3, $00 ; Floors and Layout
 |03EBDF| db $18, $91, $4F ; OBJ 04F - Shelf ↔ | { 06, 24 } | Size: 01
@@ -4887,6 +4941,8 @@ RoomDataTiles_0101:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 4 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C; DOORTYPE 00 | South 10; DOORTYPE 12 | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86C3| dl RoomDataDoors_0101.
 RoomDataDoors_0101:
 |03EC57| db $61, $00 ; DOORTYPE 00 | South 0C
 |03EC59| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -4896,6 +4952,8 @@ RoomDataDoors_0101:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 27 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8306| dl RoomDataTiles_0102.
 RoomDataTiles_0102:
 |03EC61| db $E3, $00 ; Floors and Layout
 |03EC63| db $20, $90, $3E ; OBJ 03E - Supports (north) ↔ | { 08, 24 } | Size: 00
@@ -4931,6 +4989,8 @@ RoomDataTiles_0102:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86C6| dl RoomDataDoors_0102.
 RoomDataDoors_0102:
 |03ECBA| db $61, $00 ; DOORTYPE 00 | South 0C
 |03ECBC| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -4938,6 +4998,8 @@ RoomDataDoors_0102:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $0C, commented as Floors and Layout. The following 74 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8309| dl RoomDataTiles_0103.
 RoomDataTiles_0103:
 |03ECC0| db $E3, $0C ; Floors and Layout
 |03ECC2| db $08, $39, $78 ; OBJ 078 - Supports (west) ↕ | { 02, 0E } | Size: 01
@@ -5020,6 +5082,8 @@ RoomDataTiles_0103:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 6 two-byte records, commented as DOORTYPE 00 | North 00; DOORTYPE 12 | North 00; DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C; DOORTYPE 00 | South 10; DOORTYPE 12 | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86C9| dl RoomDataDoors_0103.
 RoomDataDoors_0103:
 |03EDA6| db $00, $00 ; DOORTYPE 00 | North 00
 |03EDA8| db $00, $12 ; DOORTYPE 12 | North 00
@@ -5031,6 +5095,8 @@ RoomDataDoors_0103:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $00, commented as Floors and Layout. The following 32 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F830F| dl RoomDataTiles_0105.
 RoomDataTiles_0105:
 |03EDB4| db $E1, $00 ; Floors and Layout
 |03EDB6| db $FC, $84, $80 ; OBJ 100 - Corner (top, concave) ▛ | { 08, 12 }
@@ -5071,6 +5137,8 @@ RoomDataTiles_0105:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 28 | North 0C; DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86CF| dl RoomDataDoors_0105.
 RoomDataDoors_0105:
 |03EE1C| db $60, $28 ; DOORTYPE 28 | North 0C
 |03EE1E| db $61, $00 ; DOORTYPE 00 | South 0C
@@ -5079,6 +5147,8 @@ RoomDataDoors_0105:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 57 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8312| dl RoomDataTiles_0106.
 RoomDataTiles_0106:
 |03EE24| db $E3, $00 ; Floors and Layout
 |03EE26| db $08, $A5, $78 ; OBJ 078 - Supports (west) ↕ | { 02, 29 } | Size: 01
@@ -5144,6 +5214,8 @@ RoomDataTiles_0106:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 4 two-byte records, commented as DOORTYPE 2E | South 10; DOORTYPE 12 | South 10; DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86D2| dl RoomDataDoors_0106.
 RoomDataDoors_0106:
 |03EED7| db $81, $2E ; DOORTYPE 2E | South 10
 |03EED9| db $81, $12 ; DOORTYPE 12 | South 10
@@ -5153,6 +5225,8 @@ RoomDataDoors_0106:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 48 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8315| dl RoomDataTiles_0107.
 RoomDataTiles_0107:
 |03EEE1| db $E3, $00 ; Floors and Layout
 |03EEE3| db $20, $F1, $4B ; OBJ 04B - Support (south) ↔ | { 08, 3C } | Size: 01
@@ -5209,6 +5283,8 @@ RoomDataTiles_0107:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 4 two-byte records, commented as DOORTYPE 2E | South 10; DOORTYPE 12 | South 10; DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86D5| dl RoomDataDoors_0107.
 RoomDataDoors_0107:
 |03EF79| db $81, $2E ; DOORTYPE 2E | South 10
 |03EF7B| db $81, $12 ; DOORTYPE 12 | South 10
@@ -5218,6 +5294,8 @@ RoomDataDoors_0107:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 57 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8318| dl RoomDataTiles_0108.
 RoomDataTiles_0108:
 |03EF83| db $E3, $00 ; Floors and Layout
 |03EF85| db $FE, $2A, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 22, 28 }
@@ -5283,6 +5361,8 @@ RoomDataTiles_0108:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 2E | West 10; DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86D8| dl RoomDataDoors_0108.
 RoomDataDoors_0108:
 |03F036| db $82, $2E ; DOORTYPE 2E | West 10
 |03F038| db $61, $00 ; DOORTYPE 00 | South 0C
@@ -5291,6 +5371,8 @@ RoomDataDoors_0108:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E2, $00, commented as Floors and Layout. The following 28 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F831B| dl RoomDataTiles_0109.
 RoomDataTiles_0109:
 |03F03E| db $E2, $00 ; Floors and Layout
 |03F040| db $08, $AE, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 02, 2B } | Size: 02
@@ -5327,6 +5409,8 @@ RoomDataTiles_0109:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86DB| dl RoomDataDoors_0109.
 RoomDataDoors_0109:
 |03F09A| db $61, $00 ; DOORTYPE 00 | South 0C
 |03F09C| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -5334,6 +5418,8 @@ RoomDataDoors_0109:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $0C, commented as Floors and Layout. The following 68 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F831E| dl RoomDataTiles_010A.
 RoomDataTiles_010A:
 |03F0A0| db $E1, $0C ; Floors and Layout
 |03F0A2| db $34, $DE, $04 ; OBJ 004 - Wall (bottom, south) ↔ | { 0D, 37 } | Size: 02
@@ -5410,6 +5496,8 @@ RoomDataTiles_010A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 2E | North 10; DOORTYPE 10 | South 12; DOORTYPE 00 | West 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86DE| dl RoomDataDoors_010A.
 RoomDataDoors_010A:
 |03F174| db $80, $2E ; DOORTYPE 2E | North 10
 |03F176| db $91, $10 ; DOORTYPE 10 | South 12
@@ -5418,6 +5506,8 @@ RoomDataDoors_010A:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $F1, $10, commented as Floors and Layout. The following 69 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8321| dl RoomDataTiles_010B.
 RoomDataTiles_010B:
 |03F17C| db $F1, $10 ; Floors and Layout
 |03F17E| db $FC, $2C, $01 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 30 }
@@ -5495,6 +5585,8 @@ RoomDataTiles_010B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 00 | South 0E; DOORTYPE 12 | South 0E; DOORTYPE 00 | North 0E, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86E1| dl RoomDataDoors_010B.
 RoomDataDoors_010B:
 |03F253| db $71, $00 ; DOORTYPE 00 | South 0E
 |03F255| db $71, $12 ; DOORTYPE 12 | South 0E
@@ -5503,6 +5595,8 @@ RoomDataDoors_010B:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E0, $08, commented as Floors and Layout. The following 82 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8324| dl RoomDataTiles_010C.
 RoomDataTiles_010C:
 |03F25B| db $E0, $08 ; Floors and Layout
 |03F25D| db $FC, $62, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 06, 08 }
@@ -5593,6 +5687,8 @@ RoomDataTiles_010C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 36 | North 0C; DOORTYPE 0E | South 0C; DOORTYPE 0E | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86E4| dl RoomDataDoors_010C.
 RoomDataDoors_010C:
 |03F359| db $60, $36 ; DOORTYPE 36 | North 0C
 |03F35B| db $61, $0E ; DOORTYPE 0E | South 0C
@@ -5601,6 +5697,8 @@ RoomDataDoors_010C:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $51, $00, commented as Floors and Layout. The following 71 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8351| dl RoomDataTiles_011B.
 RoomDataTiles_011B:
 |03F361| db $51, $00 ; Floors and Layout
 |03F363| db $FC, $2C, $81 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 32 }
@@ -5680,6 +5778,8 @@ RoomDataTiles_011B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 2E | North 10; DOORTYPE 04 | South 12; DOORTYPE 0E | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8711| dl RoomDataDoors_011B.
 RoomDataDoors_011B:
 |03F43E| db $80, $2E ; DOORTYPE 2E | North 10
 |03F440| db $91, $04 ; DOORTYPE 04 | South 12
@@ -5688,6 +5788,8 @@ RoomDataDoors_011B:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 49 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8354| dl RoomDataTiles_011C.
 RoomDataTiles_011C:
 |03F446| db $E3, $00 ; Floors and Layout
 |03F448| db $FC, $4A, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 04, 28 }
@@ -5745,6 +5847,8 @@ RoomDataTiles_011C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 4 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C; DOORTYPE 00 | South 10; DOORTYPE 12 | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8714| dl RoomDataDoors_011C.
 RoomDataDoors_011C:
 |03F4E1| db $61, $00 ; DOORTYPE 00 | South 0C
 |03F4E3| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -5754,6 +5858,8 @@ RoomDataDoors_011C:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E5, $00, commented as Floors and Layout. The following 41 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8360| dl RoomDataTiles_0120.
 RoomDataTiles_0120:
 |03F4EB| db $E5, $00 ; Floors and Layout
 |03F4ED| db $20, $21, $DC ; OBJ 0DC - Chest platform (short) ⇲ | { 08, 08 } | Size: 01
@@ -5803,6 +5909,8 @@ RoomDataTiles_0120:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 5 two-byte records, commented as DOORTYPE 2E | North 10; DOORTYPE 0E | South 0C; DOORTYPE 0E | South 10; DOORTYPE 00 | North 0C; DOORTYPE 00 | West 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8720| dl RoomDataDoors_0120.
 RoomDataDoors_0120:
 |03F56E| db $80, $2E ; DOORTYPE 2E | North 10
 |03F570| db $61, $0E ; DOORTYPE 0E | South 0C
@@ -5813,6 +5921,8 @@ RoomDataDoors_0120:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 22 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8330| dl RoomDataTiles_0110.
 RoomDataTiles_0110:
 |03F57A| db $E3, $00 ; Floors and Layout
 |03F57C| db $08, $A5, $78 ; OBJ 078 - Supports (west) ↕ | { 02, 29 } | Size: 01
@@ -5843,6 +5953,8 @@ RoomDataTiles_0110:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86F0| dl RoomDataDoors_0110.
 RoomDataDoors_0110:
 |03F5C4| db $61, $00 ; DOORTYPE 00 | South 0C
 |03F5C6| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -5850,6 +5962,8 @@ RoomDataDoors_0110:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E2, $00, commented as Floors and Layout. The following 17 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8333| dl RoomDataTiles_0111.
 RoomDataTiles_0111:
 |03F5CA| db $E2, $00 ; Floors and Layout
 |03F5CC| db $FC, $29, $80 ; OBJ 100 - Corner (top, concave) ▛ | { 02, 26 }
@@ -5875,6 +5989,8 @@ RoomDataTiles_0111:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86F3| dl RoomDataDoors_0111.
 RoomDataDoors_0111:
 |03F605| db $61, $00 ; DOORTYPE 00 | South 0C
 |03F607| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -5882,6 +5998,8 @@ RoomDataDoors_0111:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $0C, commented as Floors and Layout. The following 45 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8336| dl RoomDataTiles_0112.
 RoomDataTiles_0112:
 |03F60B| db $E1, $0C ; Floors and Layout
 |03F60D| db $FC, $44, $40 ; OBJ 100 - Corner (top, concave) ▛ | { 04, 11 }
@@ -5935,6 +6053,8 @@ RoomDataTiles_0112:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 0E | South 0C; DOORTYPE 0E | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86F6| dl RoomDataDoors_0112.
 RoomDataDoors_0112:
 |03F69A| db $61, $0E ; DOORTYPE 0E | South 0C
 |03F69C| db $81, $0E ; DOORTYPE 0E | South 10
@@ -5942,6 +6062,8 @@ RoomDataDoors_0112:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E5, $04, commented as Floors and Layout. The following 34 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8339| dl RoomDataTiles_0113.
 RoomDataTiles_0113:
 |03F6A0| db $E5, $04 ; Floors and Layout
 |03F6A2| db $08, $5F, $0E ; OBJ 00E - Diagonal wall B ◣ (top) | { 02, 17 } | Size: 03
@@ -5984,6 +6106,8 @@ RoomDataTiles_0113:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86F9| dl RoomDataDoors_0113.
 RoomDataDoors_0113:
 |03F70E| db $61, $00 ; DOORTYPE 00 | South 0C
 |03F710| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -5991,6 +6115,8 @@ RoomDataDoors_0113:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $00, commented as Floors and Layout. The following 63 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F833C| dl RoomDataTiles_0114.
 RoomDataTiles_0114:
 |03F714| db $E1, $00 ; Floors and Layout
 |03F716| db $10, $AC, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 04, 2B } | Size: 00
@@ -6062,6 +6188,8 @@ RoomDataTiles_0114:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 2E | North 10; DOORTYPE 0E | South 0C; DOORTYPE 0E | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86FC| dl RoomDataDoors_0114.
 RoomDataDoors_0114:
 |03F7D9| db $80, $2E ; DOORTYPE 2E | North 10
 |03F7DB| db $61, $0E ; DOORTYPE 0E | South 0C
@@ -6070,6 +6198,8 @@ RoomDataDoors_0114:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $0C, commented as Floors and Layout. The following 80 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F833F| dl RoomDataTiles_0115.
 RoomDataTiles_0115:
 |03F7E1| db $E1, $0C ; Floors and Layout
 |03F7E3| db $1A, $1E, $01 ; OBJ 001 - Wall (top, north) ↔ | { 06, 07 } | Size: 0A
@@ -6158,6 +6288,8 @@ RoomDataTiles_0115:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 2E | West 0C; DOORTYPE 0E | South 10; DOORTYPE 0E | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86FF| dl RoomDataDoors_0115.
 RoomDataDoors_0115:
 |03F8D9| db $62, $2E ; DOORTYPE 2E | West 0C
 |03F8DB| db $81, $0E ; DOORTYPE 0E | South 10
@@ -6166,6 +6298,8 @@ RoomDataDoors_0115:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $00, commented as Floors and Layout. The following 30 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F834E| dl RoomDataTiles_011A.
 RoomDataTiles_011A:
 |03F8E1| db $E1, $00 ; Floors and Layout
 |03F8E3| db $FE, $2D, $01 ; OBJ 101 - Corner (top, concave) ▙ | { 22, 34 }
@@ -6204,6 +6338,8 @@ RoomDataTiles_011A:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 28 | North 10; DOORTYPE 00 | South 10; DOORTYPE 12 | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F870E| dl RoomDataDoors_011A.
 RoomDataDoors_011A:
 |03F943| db $80, $28 ; DOORTYPE 28 | North 10
 |03F945| db $81, $00 ; DOORTYPE 00 | South 10
@@ -6212,6 +6348,8 @@ RoomDataDoors_011A:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E2, $00, commented as Floors and Layout. The following 9 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8363| dl RoomDataTiles_0121.
 RoomDataTiles_0121:
 |03F94B| db $E2, $00 ; Floors and Layout
 |03F94D| db $1B, $A3, $C5 ; OBJ 0C5 - Floor 3 ⇲| { 06, 28 } | Size: 0F
@@ -6229,6 +6367,8 @@ RoomDataTiles_0121:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8723| dl RoomDataDoors_0121.
 RoomDataDoors_0121:
 |03F96E| db $61, $00 ; DOORTYPE 00 | South 0C
 |03F970| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -6236,6 +6376,8 @@ RoomDataDoors_0121:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E5, $00, commented as Floors and Layout. The following 34 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8366| dl RoomDataTiles_0122.
 RoomDataTiles_0122:
 |03F974| db $E5, $00 ; Floors and Layout
 |03F976| db $FC, $49, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 04, 24 }
@@ -6278,6 +6420,8 @@ RoomDataTiles_0122:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 4 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C; DOORTYPE 00 | South 10; DOORTYPE 12 | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8726| dl RoomDataDoors_0122.
 RoomDataDoors_0122:
 |03F9E2| db $61, $00 ; DOORTYPE 00 | South 0C
 |03F9E4| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -6287,6 +6431,8 @@ RoomDataDoors_0122:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E5, $04, commented as Floors and Layout. The following 95 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F832A| dl RoomDataTiles_010E.
 RoomDataTiles_010E:
 |03F9EC| db $E5, $04 ; Floors and Layout
 |03F9EE| db $FC, $27, $81 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 1E }
@@ -6390,6 +6536,8 @@ RoomDataTiles_010E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 10 | South 12; DOORTYPE 10 | South 16, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86EA| dl RoomDataDoors_010E.
 RoomDataDoors_010E:
 |03FB11| db $91, $10 ; DOORTYPE 10 | South 12
 |03FB13| db $B1, $10 ; DOORTYPE 10 | South 16
@@ -6397,6 +6545,8 @@ RoomDataDoors_010E:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $51, $04, commented as Floors and Layout. The following 41 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8327| dl RoomDataTiles_010D.
 RoomDataTiles_010D:
 |03FB17| db $51, $04 ; Floors and Layout
 |03FB19| db $FC, $27, $01 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 1C }
@@ -6446,6 +6596,8 @@ RoomDataTiles_010D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86E7| dl RoomDataDoors_010D.
 RoomDataDoors_010D:
 |03FB9A| db $61, $00 ; DOORTYPE 00 | South 0C
 |03FB9C| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -6453,6 +6605,8 @@ RoomDataDoors_010D:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 23 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F832D| dl RoomDataTiles_010F.
 RoomDataTiles_010F:
 |03FBA0| db $E3, $00 ; Floors and Layout
 |03FBA2| db $08, $A5, $78 ; OBJ 078 - Supports (west) ↕ | { 02, 29 } | Size: 01
@@ -6484,6 +6638,8 @@ RoomDataTiles_010F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F86ED| dl RoomDataDoors_010F.
 RoomDataDoors_010F:
 |03FBED| db $61, $00 ; DOORTYPE 00 | South 0C
 |03FBEF| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -6491,6 +6647,8 @@ RoomDataDoors_010F:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $18, commented as Floors and Layout. The following 18 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8342| dl RoomDataTiles_0116.
 RoomDataTiles_0116:
 |03FBF3| db $E1, $18 ; Floors and Layout
 |03FBF5| db $90, $AC, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 24, 2B } | Size: 00
@@ -6517,12 +6675,16 @@ RoomDataTiles_0116:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 1 two-byte records, commented as DOORTYPE 0A | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8702| dl RoomDataDoors_0116.
 RoomDataDoors_0116:
 |03FC31| db $81, $0A ; DOORTYPE 0A | South 10
 |03FC33| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $1C, commented as Floors and Layout. The following 104 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8345| dl RoomDataTiles_0117.
 RoomDataTiles_0117:
 |03FC35| db $E1, $1C ; Floors and Layout
 |03FC37| db $FC, $24, $81 ; OBJ 101 - Corner (top, concave) ▙ | { 02, 12 }
@@ -6635,12 +6797,16 @@ RoomDataTiles_0117:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 1 two-byte records, commented as DOORTYPE 0E | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8705| dl RoomDataDoors_0117.
 RoomDataDoors_0117:
 |03FD75| db $81, $0E ; DOORTYPE 0E | South 10
 |03FD77| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 25 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8348| dl RoomDataTiles_0118.
 RoomDataTiles_0118:
 |03FD79| db $E3, $00 ; Floors and Layout
 |03FD7B| db $A0, $91, $3E ; OBJ 03E - Supports (north) ↔ | { 28, 24 } | Size: 01
@@ -6674,6 +6840,8 @@ RoomDataTiles_0118:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 10; DOORTYPE 12 | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8708| dl RoomDataDoors_0118.
 RoomDataDoors_0118:
 |03FDCC| db $81, $00 ; DOORTYPE 00 | South 10
 |03FDCE| db $81, $12 ; DOORTYPE 12 | South 10
@@ -6681,6 +6849,8 @@ RoomDataDoors_0118:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $10, commented as Floors and Layout. The following 27 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F834B| dl RoomDataTiles_0119.
 RoomDataTiles_0119:
 |03FDD2| db $E1, $10 ; Floors and Layout
 |03FDD4| db $38, $A4, $0D ; OBJ 00D - Diagonal wall B ◤ (top) | { 0E, 29 } | Size: 00
@@ -6716,6 +6886,8 @@ RoomDataTiles_0119:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 2 two-byte records, commented as DOORTYPE 00 | South 0E; DOORTYPE 12 | South 0E, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F870B| dl RoomDataDoors_0119.
 RoomDataDoors_0119:
 |03FE2B| db $71, $00 ; DOORTYPE 00 | South 0E
 |03FE2D| db $71, $12 ; DOORTYPE 12 | South 0E
@@ -6723,6 +6895,8 @@ RoomDataDoors_0119:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E1, $10, commented as Floors and Layout. The following 38 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F8357| dl RoomDataTiles_011D.
 RoomDataTiles_011D:
 |03FE31| db $E1, $10 ; Floors and Layout
 |03FE33| db $FD, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 1A, 04 }
@@ -6769,12 +6943,16 @@ RoomDataTiles_011D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 1 two-byte records, commented as DOORTYPE 2E | North 0E, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F8717| dl RoomDataDoors_011D.
 RoomDataDoors_011D:
 |03FEAB| db $70, $2E ; DOORTYPE 2E | North 0E
 |03FEAD| db $FF, $FF ; End
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E0, $0C, commented as Floors and Layout. The following 44 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F835A| dl RoomDataTiles_011E.
 RoomDataTiles_011E:
 |03FEAF| db $E0, $0C ; Floors and Layout
 |03FEB1| db $FE, $A1, $00 ; OBJ 100 - Corner (top, concave) ▛ | { 2A, 04 }
@@ -6827,6 +7005,8 @@ RoomDataTiles_011E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 3 two-byte records, commented as DOORTYPE 2E | North 10; DOORTYPE 0E | South 10; DOORTYPE 0E | South 0C, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F871A| dl RoomDataDoors_011E.
 RoomDataDoors_011E:
 |03FF3B| db $80, $2E ; DOORTYPE 2E | North 10
 |03FF3D| db $81, $0E ; DOORTYPE 0E | South 10
@@ -6835,6 +7015,8 @@ RoomDataDoors_011E:
 
 ;===================================================================================================
 
+; Data. Room object stream. The first two bytes are $E3, $00, commented as Floors and Layout. The following 48 commented records are room objects. The stream then has Layer 1, Layer 2 and a $FFF0 doors marker. LoadAndBuildRoom indexes RoomData_ObjectDataPointers by room ID times 3 and loads this stream through $B7.
+; The pointer table entry is |1F835D| dl RoomDataTiles_011F.
 RoomDataTiles_011F:
 |03FF43| db $E3, $00 ; Floors and Layout
 |03FF45| db $08, $A5, $78 ; OBJ 078 - Supports (west) ↕ | { 02, 29 } | Size: 01
@@ -6891,6 +7073,8 @@ RoomDataTiles_011F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Data. Door list of 4 two-byte records, commented as DOORTYPE 00 | South 0C; DOORTYPE 12 | South 0C; DOORTYPE 00 | South 10; DOORTYPE 12 | South 10, and ends with $FFFF. LoadRoomHeader and LoadAdjacentRoomDoors load this list through RoomData_DoorDataPointers into $B7.
+; The pointer table entry is |1F871D| dl RoomDataDoors_011F.
 RoomDataDoors_011F:
 |03FFDB| db $61, $00 ; DOORTYPE 00 | South 0C
 |03FFDD| db $61, $12 ; DOORTYPE 12 | South 0C
@@ -6901,6 +7085,7 @@ RoomDataDoors_011F:
 ;===================================================================================================
 ; FREE ROM: 0x1B
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_03FFE5:
 |03FFE5| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |03FFED| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF

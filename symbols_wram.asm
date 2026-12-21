@@ -120,7 +120,7 @@ TMWQ            = $7E001E
 TSWQ            = $7E001F
 
 ; Link's absolute coordinates
-; TODO also used during attract (up through around $34)
+; Attract mode also writes restored coordinates into POSY/POSX ($20/$22), including $0CEF57
 POSY            = $7E0020
 POSYH           = $7E0021
 POSX            = $7E0022
@@ -980,7 +980,7 @@ JUNK_7E0223     = $7E0223
 UNUSED_7E0224   = $7E0224
 
 ; Forces ancilla priority higher during drawing and checks.
-; TODO also collision related
+; Ancilla tile collision also reads and writes this byte for layer/ledge handling.
 ; LENGTH: 0x0A
 ANC0FPRI        = $7E0280
 ANC1FPRI        = $7E0281
@@ -1095,7 +1095,8 @@ UNUSED_7E02C8   = $7E02C8
 PITANIMX        = $7E02C9
 
 ; Timer that counts up to 0x1F when pushing a wall into falling.
-; TODO unsure of what it accomplishes.
+; LinkState_Pits increments this while COLLIDE ($0302) is set and clamps it at $1F.
+; LinkState_Default and other Link states clear it. No other bank_*.asm readers were found.
 PUSHFALL        = $7E02CA
 
 ; Swim stroke timer?
@@ -1361,8 +1362,8 @@ FLOORVXH        = $7E0313
 ; When near a liftable sprite, this holds its slot +1.
 SPRLIFT         = $7E0314
 
-; TODO
-; Some type of flag set for collision checks
+; Link collision flag. Some push/door paths write 2, then test bit 1 before resetting door props.
+; Vertical obstruction handling copies bit 0 into $48.
 COLFLAG         = $7E0315
 
 ; Flags which axes moving walls should push or something.
@@ -1466,7 +1467,7 @@ SWIMDIR         = $7E0340
 ; High byte unused but written.
 ; bbbb dddd
 ;   d - deep water
-;   b - tile 0B TODO
+;   b - TILETYPE 0B (Collision, unused deep water in overworld)
 ; SEE TILE ACT NOTES
 TACTDEEPW       = $7E0341
 TACTDEEPWH      = $7E0342
@@ -1584,9 +1585,10 @@ HOPVZ2H         = $7E0363
 HOPZ            = $7E0364
 HOPZH           = $7E0365
 
-; Tile act bitfield used by liftables in some weird way?? TODO
+; Tile act bitfield used by liftables.
 ; High byte unused but written.
 ; .... llll
+; Lift checks test bit 0. TileBehavior_Liftable ORs the matched lift mask into this byte.
 ; SEE TILE ACT NOTES
 TACTLIFTC       = $7E0366
 TACTLIFTCH      = $7E0367
@@ -2613,8 +2615,8 @@ OWBG1SUBPXH     = $7E0621
 OWBG1SUBPY      = $7E0622
 OWBG1SUBPYH     = $7E0623
 
-; TODO analyze
-; Seems to track overworld camera stuff
+; Overworld camera scroll modifiers
+; OverworldCameraBoundaryCheck clears $0624. UnderworldExitData copies scroll_mod into the A words and the additive inverse into the B words
 ; The B variables are always the additive inverse of the A variables
 SCRMODYA        = $7E0624
 SCRMODYAH       = $7E0625
@@ -2694,7 +2696,8 @@ WCALCLEFTH      = $7E0671
 UNUSED_7E0672   = $7E0672
 UNUSED_7E0673   = $7E0673
 
-; Moving wall stuff TODO
+; Iris, lamp, and water HDMA window edges. Lamp/iris code writes Link Y minus IRISTOP here;
+; water HDMA writes the water-line window top.
 WCALCSIZEY      = $7E0674
 WCALCSIZEYH     = $7E0675
 WCALCSIZEX      = $7E0676
@@ -2767,14 +2770,14 @@ UNUSED_7E069B   = $7E069B
 OWTRANDIR       = $7E069C
 OWTRANDIRH      = $7E069D
 
-; TODO
-; Something with extra camera scroll values
+; Extra camera/scroll offsets. Overworld camera code writes Y or X into $069E,X
+; and later adds $069E to BG2 vertical scroll. Sprite activation reads the sign of $069E.
 SCROLLHUHY      = $7E069E
 SCROLLHUHX      = $7E069F
 
-; TODO
+; Underworld enabled star-tile map offsets, read by LoadComplexObjectAttributes
+; The same address is the mirror-warp index WARP_7E06A0. MirrorWarp_BuildWavingHDMATable XORs it with 2
 ; Mirror warp variables that can be figured out later
-; Star tile (enabled only) in underworld
 STARTILES       = $7E06A0
 
 WARP_7E06A0     = $7E06A0
@@ -2958,8 +2961,9 @@ GFXSTEAL        = $7E0AAA
 ; FREE RAM: 0x01
 UNUSED_7E0AAB   = $7E0AAB
 
-; TODO
-; Palette loading stuff
+; Sprite palette IDs. PALSPR0 is read by PaletteLoad_SpritePal0Left.
+; PALSPR1/PALSPR2 are read by PaletteLoad_SpriteAux1/PaletteLoad_SpriteAux2.
+; Underworld room load writes UnderworldPaletteSets bytes 1-3 into these three IDs.
 PALSPR0         = $7E0AAC
 PALSPR1         = $7E0AAD
 PALSPR2         = $7E0AAE
@@ -2970,7 +2974,7 @@ UNUSED_7E0AAF   = $7E0AAF
 ; Only referenced in an unreachable palette routine.
 PALUNU          = $7E0AB0
 
-; TODO
+; Underworld sprite-environment palette ID, read by PaletteLoad_SpriteEnvironment_Underworld
 PALAB1          = $7E0AB1
 
 ; Used for loading BG3 colors
@@ -2985,7 +2989,8 @@ PALBG           = $7E0AB6
 ; Read in one place but never used
 PALAB7          = $7E0AB7
 
-; TODO
+; Overworld animated BG palette ID, read by PaletteLoad_OWBG3.
+; Also copied to CACHE_AB8 by Overworld_CopyPalettesToCache_WithPrep.
 PALAB8          = $7E0AB8
 
 ; FREE RAM: 0x04
@@ -3001,7 +3006,7 @@ COLROOMH        = $7E0ABE
 
 ; Flagged during certain types of overworld transitions
 ; Used for events such as smithy and witch
-; TODO more
+; bank_02 stores $08 on the mirror song path and $01 after setting overworld camera boundaries. SpawnPowder returns when this is zero. Smithy, Witch_AcceptShroom, and RaceGameLady clear it
 OWTRAN          = $7E0ABF
 
 ; These are OAM addresses in various banks for DMA transfers
@@ -3171,7 +3176,7 @@ OL5TA           = $7E0B2D
 OL6TA           = $7E0B2E
 OL7TA           = $7E0B2F
 
-; TODO
+; Overlord countdown. Falling-tile and blob-spawn overlords decrement it, and several overlords reload it
 OL0TB           = $7E0B30
 OL1TB           = $7E0B31
 OL2TB           = $7E0B32
@@ -3181,7 +3186,7 @@ OL5TB           = $7E0B35
 OL6TB           = $7E0B36
 OL7TB           = $7E0B37
 
-; TODO
+; Falling bridge/tile overlords increment this when the camera matches the overlord coordinates. While it is nonzero, the handler decrements OL0TB
 OL0TC           = $7E0B38
 OL1TC           = $7E0B39
 OL2TC           = $7E0B3A
@@ -3201,7 +3206,7 @@ OL5LAYER        = $7E0B45
 OL6LAYER        = $7E0B46
 OL7LAYER        = $7E0B47
 
-; TODO
+; Word stored during overlord prep and later read, including a compare against $FFFF
 OL0SCRL         = $7E0B48
 OL0SCRH         = $7E0B49
 OL1SCRL         = $7E0B4A
@@ -3248,7 +3253,9 @@ BLINDDIR        = $7E0B69
 ; Also used for Blind's current phase
 LIMSPRCT        = $7E0B6A
 
-; TODO copy this and others from bank0D once all fully verified
+; Copied from SpriteData_TileInteraction during sprite prep
+; Guard prep keeps the low nibble and ORs $50. Bees skip a target when bit 1 is set, except Mothula
+; TODO copy the remaining sprite-specific uses from bank0D once all fully verified
 SPR0TILEDIE     = $7E0B6B
 SPR1TILEDIE     = $7E0B6C
 SPR2TILEDIE     = $7E0B6D
@@ -3447,7 +3454,7 @@ SPRFPRIZE       = $7E0BEF
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO
+; Per-ancilla scratch with no single global meaning. AncillaAdd writes 5; ice-rod sparkle decrements it and reloads 5; item receipt stores OAM props; carried ancillae use it as a tile-collision latch
 ANC0MISCM       = $7E0BF0
 ANC1MISCM       = $7E0BF1
 ANC2MISCM       = $7E0BF2
@@ -3571,7 +3578,7 @@ ANC7ID          = $7E0C51
 ANC8ID          = $7E0C52
 ANC9ID          = $7E0C53
 
-; TODO
+; TODO: no single global meaning. resources/memory_usage_ancilla.txt records per-ancilla uses, including Somaria bullet type and hookshot growth
 ANC0MISCN       = $7E0C54
 ANC1MISCN       = $7E0C55
 ANC2MISCN       = $7E0C56
@@ -3596,7 +3603,7 @@ ANC7GETL        = $7E0C65
 ANC8GETL        = $7E0C66
 ANC9GETL        = $7E0C67
 
-; General timer TODO
+; General ancilla timer. HandleSingleAncilla decrements it while SUBMODE is 0 and the timer is nonzero. Init values vary by ancilla
 ANC0TIMERA      = $7E0C68
 ANC1TIMERA      = $7E0C69
 ANC2TIMERA      = $7E0C6A
@@ -3718,7 +3725,7 @@ SPRDDROP        = $7E0CC7
 SPREDROP        = $7E0CC8
 SPRFDROP        = $7E0CC9
 
-; TODO
+; InitializeSpriteSlots compares this with OWSCR2 ($040A) and clears the overlord slot when they differ
 OL0_ROOM        = $7E0CCA
 OL1_ROOM        = $7E0CCB
 OL2_ROOM        = $7E0CCC
@@ -3730,7 +3737,7 @@ OL7_ROOM        = $7E0CD1
 
 ; Primarily deals with bump damage
 ; tzpd bbbb
-;   t - TODO
+;   t - set: skip sprite tile collision (BMI at $06FFC8)
 ;   z - High priority target for bees to give hints
 ;   p - Powder interaction (0: normal | 1: ignore)
 ;   d - Behavior when a boss spawns (0: die | 1: live)
@@ -4679,9 +4686,8 @@ POSX2H          = $7E0FC3
 POSY2L          = $7E0FC4
 POSY2H          = $7E0FC5
 
-; Mirrors $0AAA in some cases
-; Used by sprites to verify the graphics loaded
-; TODO verify
+; Copied from GFXSTEAL ($0AAA) when that byte is nonzero
+; Sprites and Garnish16_ThrownItemDebris read it. ResetSpriteBuffers clears it
 GFXHSLOT        = $7E0FC6
 
 ; Prize pack indices
@@ -4793,7 +4799,7 @@ ROOMSTRIPES     = $7E1100
 
 ;---------------------------------------------------------------------------------------------------
 
-; Door types TODO
+; Door type IDs; names are listed under DOORTYPE in values.asm
 DOOR0ATYPE      = $7E1980
 DOOR0ADIRT      = $7E1981
 DOOR1ATYPE      = $7E1982
@@ -5309,13 +5315,13 @@ POLYSCRAP5D     = $7E1F5D
 POLYSCRAP5E     = $7E1F5E
 POLYSCRAP5F     = $7E1F5F
 
-; TODO
+; Poly IRQ: POLYOFFH plus POLYSCRAP48 ($001F48)
 UNKNOWN_7E1F60  = $7E1F60
 
-; TODO
+; Poly IRQ: POLYOFFV minus POLYSCRAP4A ($001F4A)
 UNKNOWN_7E1F88  = $7E1F88
 
-; TODO
+; Poly IRQ scratch. Used as a face point count, and later as a shade value
 UNKNOWN_7E1FB0  = $7E1FB0
 UNKNOWN_7E1FB1  = $7E1FB1
 UNKNOWN_7E1FB2  = $7E1FB2
@@ -5324,7 +5330,7 @@ UNKNOWN_7E1FB3  = $7E1FB3
 ; FREE RAM: 0x01
 UNUSED_7E1FB4   = $7E1FB4
 
-; TODO
+; Poly IRQ: first word of the line-fill mask written by Polyhedral_SetColorMask. $001FB7 receives the second word
 UNKNOWN_7E1FB5  = $7E1FB5
 UNKNOWN_7E1FB6  = $7E1FB6
 UNKNOWN_7E1FB7  = $7E1FB7
@@ -5335,7 +5341,7 @@ UNKNOWN_7E1FBA  = $7E1FBA
 ; FREE RAM: 0x01
 UNUSED_7E1FBB   = $7E1FBB
 
-; TODO
+; Poly IRQ: masked Y tile row. A nonzero difference against the other endpoint selects Polyhedral_FillBigLine
 UNKNOWN_7E1FBC  = $7E1FBC
 
 ; FREE RAM: 0x03
@@ -5343,7 +5349,7 @@ UNUSED_7E1FBD   = $7E1FBD
 UNUSED_7E1FBE   = $7E1FBE
 UNUSED_7E1FBF   = $7E1FBF
 
-; TODO
+; Poly IRQ: first stored as twice the face point count, then filled with coordinates copied from $1F60/$1F88. The first byte is compared with 6 before the cross product
 UNKNOWN_7E1FC0  = $7E1FC0
 UNKNOWN_7E1FC1  = $7E1FC1
 UNKNOWN_7E1FC2  = $7E1FC2
@@ -5381,7 +5387,7 @@ UNUSED_7E1FF7   = $7E1FF7
 UNUSED_7E1FF8   = $7E1FF8
 UNUSED_7E1FF9   = $7E1FF9
 
-; TODO
+; Poly IRQ: line-fill step count, decremented while filling
 UNKNOWN_7E1FFA  = $7E1FFA
 UNKNOWN_7E1FFB  = $7E1FFB
 
@@ -5725,8 +5731,8 @@ CACHE_BGACT     = $7EC208
 ; FREE RAM: 0x01
 UNUSED_7EC209   = $7EC209
 
-; TODO update with names
-; Caches variables, but never used
+; Written by Overworld_CopyPalettesToCache_WithPrep from PALBG / PALAB8 / PALAB7
+; No bank_*.asm reader of these cache addresses was found
 CACHE_AB6       = $7EC20A
 CACHE_AB8       = $7EC20B
 CACHE_AB7       = $7EC20C
@@ -5881,8 +5887,8 @@ PAL_SPR7B       = $7EC6F0
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO MORE
 ; Tilemap buffer for the HUD
+; RebuildHUD copies HUDTemplate here. NMI DMAs $014A bytes from here when DOHUD is set
 HUD             = $7EC700
 
 ;---------------------------------------------------------------------------------------------------
@@ -5898,7 +5904,8 @@ UNUSED_7EC900   = $7EC900
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO
+; Polyhedral bitmap buffer, $0800 bytes. Cleared by Polyhedral_EmptyBitMapBuffer
+; and DMA'd to VRAM word $5800 by UpdateIRQGFX.
 POLYDRAW        = $7EE800
 
 ;---------------------------------------------------------------------------------------------------
@@ -6047,38 +6054,41 @@ ANC_7F58E4      = $7F58E4
 ; FREE RAM: 0x024
 UNUSED_7F5900   = $7F5900
 
-; TODO
+; Bombos fire-column Y: Link Y plus the setup offset
 BOMBOS_7F5924   = $7F5924
 BOMBOS_7F5925   = $7F5925
 
 ; FREE RAM: 0x06
 UNUSED_7F5926   = $7F5926
 
-; TODO
+; Bombos fire-column X: Link X plus the setup offset
 BOMBOS_7F592C   = $7F592C
 BOMBOS_7F592D   = $7F592D
 
 ; FREE RAM: 0x06
 UNUSED_7F592E   = $7F592E
 
-; TODO
+; Bombos phase. 0 draws columns, 1 is the wrap-up path, 2 is the blasting path
 BOMBOS_7F5934   = $7F5934
 BOMBOS_7F5935   = $7F5935
+; Per-blast timer. Decremented, then reloaded with 3
 BOMBOS_7F5945   = $7F5945
+; Written during Bombos setup from the boomerang table byte after a $E0 check
 BOMBOS_7F5955   = $7F5955
 
 ; BIG FREE RAM: 0x60
 UNUSED_7F5975   = $7F5975
 
-; TODO
+; Written with the same setup byte as $7F5955
 BOMBOS_7F59D5   = $7F59D5
 
 ; BIG FREE RAM: 0x60
 UNUSED_7F59F5   = $7F59F5
 
-; TODO
+; Countdown started at $80. Reaching 0 sets $7F5A56 and reloads this byte with 1
 BOMBOS_7F5A55   = $7F5A55
 BOMBOS_7F5A56   = $7F5A56
+; Starts at $10, then increases by 3 up to $CF
 BOMBOS_7F5A57   = $7F5A57
 
 ; BIG FREE RAM: 0xA8
@@ -6514,7 +6524,7 @@ UNUSED_7F74D8   = $7F74D8
 
 ;---------------------------------------------------------------------------------------------------
 
-; TODO
+; Palette backup. SavePalettesAndFillWhite writes $7EC300 here; RestorePalette reads it back. GameOver_InitializeAndFadeMusic also saves here, GameOver_RiseALittle restores it, Module0E map code saves $7EC500 here, and UnderworldMap_RecoverGFX restores that copy
 PALSAVE         = $7FDD80
 AUXPALSAVE      = $7FDE00
 
@@ -6826,7 +6836,7 @@ GRN1BSUBVX      = $7FF90B
 GRN1CSUBVX      = $7FF90C
 GRN1DSUBVX      = $7FF90D
 
-; TODO
+; Garnish lifetime. Spawn writes $1F. The garnish handler decrements it and clears the garnish at 0
 GRN00_TIMER     = $7FF90E
 GRN01_TIMER     = $7FF90F
 GRN02_TIMER     = $7FF910
@@ -6890,7 +6900,7 @@ GRN1B_MOM       = $7FF947
 GRN1C_MOM       = $7FF948
 GRN1D_MOM       = $7FF949
 
-; TODO
+; TODO: no instruction reference to $7FF94A was found in the bank sources
 GRN00_94A       = $7FF94A
 GRN01_94A       = $7FF94B
 GRN02_94A       = $7FF94C
@@ -6922,7 +6932,7 @@ GRN1B_94A       = $7FF965
 GRN1C_94A       = $7FF966
 GRN1D_94A       = $7FF967
 
-; TODO
+; Copied from sprite layer $0F20 at garnish spawn. When $0FB3 is nonzero, 0 selects OAM region D; otherwise region F
 GRN00_LAYER     = $7FF968
 GRN01_LAYER     = $7FF969
 GRN02_LAYER     = $7FF96A
@@ -6954,7 +6964,7 @@ GRN1B_LAYER     = $7FF983
 GRN1C_LAYER     = $7FF984
 GRN1D_LAYER     = $7FF985
 
-; TODO
+; TODO: no instruction reference to $7FF986 was found in the bank sources
 GRN00_986       = $7FF986
 GRN01_986       = $7FF987
 GRN02_986       = $7FF988
@@ -6986,7 +6996,7 @@ GRN1B_986       = $7FF9A1
 GRN1C_986       = $7FF9A2
 GRN1D_986       = $7FF9A3
 
-; TODO
+; TODO: no instruction reference to $7FF9A4 was found in the bank sources
 GRN00_9A4       = $7FF9A4
 GRN01_9A4       = $7FF9A5
 GRN02_9A4       = $7FF9A6
@@ -7039,7 +7049,7 @@ SPRFTILE        = $7FF9D1
 ; FREE RAM: 0x2C
 UNUSED_7FF9D2   = $7FF9D2
 
-; TODO
+; ThrowableScenery garnish spawn copies $05 here. Garnish0F_BlindLaserTrail indexes .char-7 and Garnish04 indexes .char with this byte; Garnish16_ThrownItemDebris copies it back to $05
 GRN00_9FE       = $7FF9FE
 GRN01_9FE       = $7FF9FF
 GRN02_9FE       = $7FFA00

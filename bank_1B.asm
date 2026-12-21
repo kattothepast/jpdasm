@@ -2,6 +2,9 @@ org $1B8000
 
 ;===================================================================================================
 
+; The source line is |008925| LDA.b #SongBank_Underworld_Main.
+; The source line is |008929| LDA.b #>SongBank_Underworld_Main.
+; The source line is |00892D| LDA.b #^SongBank_Underworld_Main.
 SongBank_Underworld_Main:
 |1B8000| dw $2CBF, SONG_POINTERS ; Transfer size, transfer address
 
@@ -45,10 +48,12 @@ site SONG_POINTERS
 
 ;===================================================================================================
 
+; The pointer table entry is |1B8022:D01E| dw Song10_HyruleCastle.
 Song10_HyruleCastle:
 |1B804A:D046| dw Song10_Segment0
 |1B804C:D048| dw Song10_Segment1
 
+; The pointer table entry is |1B8064:D060| dw $00FF, Song10_Loop.
 Song10_Loop:
 |1B804E:D04A| dw Song10_Segment2
 |1B8050:D04C| dw Song10_Segment2
@@ -64,6 +69,7 @@ Song10_Loop:
 |1B8064:D060| dw $00FF, Song10_Loop ; Loop point
 |1B8068:D064| dw $0000
 
+; The pointer table entry is |1B804C:D048| dw Song10_Segment1.
 Song10_Segment1:
 |1B806A:D066| dw Song10_Segment1_Track0
 |1B806C:D068| dw Song10_Segment1_Track1
@@ -74,6 +80,7 @@ Song10_Segment1:
 |1B8076:D072| dw $0000
 |1B8078:D074| dw Song10_Segment1_Track5
 
+; The pointer table entry is |1B804A:D046| dw Song10_Segment0.
 Song10_Segment0:
 |1B807A:D076| dw Song10_Segment0_Track0
 |1B807C:D078| dw Song10_Segment0_Track1
@@ -84,6 +91,7 @@ Song10_Segment0:
 |1B8086:D082| dw Song10_Segment0_Track6
 |1B8088:D084| dw Song10_Segment0_Track7
 
+; The pointer table entries are |1B804E:D04A| dw Song10_Segment2, |1B8050:D04C| dw Song10_Segment2, and |1B8054:D050| dw Song10_Segment2.
 Song10_Segment2:
 |1B808A:D086| dw Song10_Segment2_Track0
 |1B808C:D088| dw Song10_Segment2_Track1
@@ -94,6 +102,7 @@ Song10_Segment2:
 |1B8096:D092| dw Song10_Segment2_Track6
 |1B8098:D094| dw $0000
 
+; The pointer table entry is |1B8052:D04E| dw Song10_Segment3.
 Song10_Segment3:
 |1B809A:D096| dw Song10_Segment3_Track0
 |1B809C:D098| dw Song10_Segment3_Track1
@@ -104,6 +113,7 @@ Song10_Segment3:
 |1B80A6:D0A2| dw Song10_Segment3_Track6
 |1B80A8:D0A4| dw $0000
 
+; The pointer table entry is |1B8056:D052| dw Song10_Segment4.
 Song10_Segment4:
 |1B80AA:D0A6| dw Song10_Segment4_Track0
 |1B80AC:D0A8| dw Song10_Segment4_Track1
@@ -114,6 +124,7 @@ Song10_Segment4:
 |1B80B6:D0B2| dw Song10_Segment4_Track6
 |1B80B8:D0B4| dw $0000
 
+; The pointer table entry is |1B8058:D054| dw Song10_Segment5.
 Song10_Segment5:
 |1B80BA:D0B6| dw Song10_Segment5_Track0
 |1B80BC:D0B8| dw Song10_Segment5_Track1
@@ -124,6 +135,7 @@ Song10_Segment5:
 |1B80C6:D0C2| dw Song10_Segment5_Track6
 |1B80C8:D0C4| dw Song10_Segment5_Track7
 
+; The pointer table entry is |1B805E:D05A| dw Song10_Segment8.
 Song10_Segment8:
 |1B80CA:D0C6| dw Song10_Segment8_Track0
 |1B80CC:D0C8| dw Song10_Segment8_Track1
@@ -134,6 +146,7 @@ Song10_Segment8:
 |1B80D6:D0D2| dw Song10_Segment8_Track6
 |1B80D8:D0D4| dw $0000
 
+; The pointer table entry is |1B805A:D056| dw Song10_Segment6.
 Song10_Segment6:
 |1B80DA:D0D6| dw Song10_Segment6_Track0
 |1B80DC:D0D8| dw Song10_Segment6_Track1
@@ -144,6 +157,7 @@ Song10_Segment6:
 |1B80E6:D0E2| dw Song10_Segment6_Track6
 |1B80E8:D0E4| dw $0000
 
+; The pointer table entry is |1B805C:D058| dw Song10_Segment7.
 Song10_Segment7:
 |1B80EA:D0E6| dw Song10_Segment7_Track0
 |1B80EC:D0E8| dw Song10_Segment7_Track1
@@ -154,6 +168,7 @@ Song10_Segment7:
 |1B80F6:D0F2| dw Song10_Segment7_Track6
 |1B80F8:D0F4| dw $0000
 
+; The pointer table entry is |1B8060:D05C| dw Song10_Segment9.
 Song10_Segment9:
 |1B80FA:D0F6| dw Song10_Segment9_Track0
 |1B80FC:D0F8| dw Song10_Segment9_Track1
@@ -164,6 +179,7 @@ Song10_Segment9:
 |1B8106:D102| dw Song10_Segment9_Track6
 |1B8108:D104| dw $0000
 
+; The pointer table entry is |1B8062:D05E| dw Song10_SegmentA.
 Song10_SegmentA:
 |1B810A:D106| dw Song10_SegmentA_Track0
 |1B810C:D108| dw Song10_SegmentA_Track1
@@ -176,6 +192,7 @@ Song10_SegmentA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B806A:D066| dw Song10_Segment1_Track0.
 Song10_Segment1_Track0:
 |1B811A:D116| db $E7, $1B ; set song tempo
 |1B811C:D118| db $ED, $C8 ; set channel volume
@@ -189,17 +206,20 @@ Song10_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B806C:D068| dw Song10_Segment1_Track1.
 Song10_Segment1_Track1:
 |1B812C:D128| db $EF : dw Song10_Sub_D925 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B806E:D06A| dw Song10_Segment1_Track2.
 Song10_Segment1_Track2:
 |1B8130:D12C| db $EF : dw Song10_Sub_D93F : db $01 ; call segment subroutine
 |1B8134:D130| db $EF : dw Song10_Sub_D960 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8070:D06C| dw Song10_Segment1_Track3.
 Song10_Segment1_Track3:
 |1B8138:D134| db $ED, $C8 ; set channel volume
 |1B813A:D136| db $E0, $0A ; set instrument - strings B
@@ -213,11 +233,13 @@ Song10_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8072:D06E| dw Song10_Segment1_Track4.
 Song10_Segment1_Track4:
 |1B8147:D143| db $EF : dw Song10_Sub_D976 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8078:D074| dw Song10_Segment1_Track5.
 Song10_Segment1_Track5:
 |1B814B:D147| db $ED, $8C ; set channel volume
 |1B814D:D149| db $E0, $0A ; set instrument - strings B
@@ -230,6 +252,7 @@ Song10_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B807A:D076| dw Song10_Segment0_Track0.
 Song10_Segment0_Track0:
 |1B8158:D154| db $FA, $17 ; set base percussion sample
 |1B815A:D156| db $E5, $C8 ; set song volume
@@ -262,6 +285,7 @@ Song10_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B807C:D078| dw Song10_Segment0_Track1.
 Song10_Segment0_Track1:
 |1B8189:D185| db $ED, $C8 ; set channel volume
 |1B818B:D187| db $E0, $11 ; set instrument - trumpet
@@ -278,6 +302,7 @@ Song10_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B807E:D07A| dw Song10_Segment0_Track2.
 Song10_Segment0_Track2:
 |1B819D:D199| db $ED, $C8 ; set channel volume
 |1B819F:D19B| db $E0, $0B ; set instrument - trombone
@@ -304,6 +329,7 @@ Song10_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8080:D07C| dw Song10_Segment0_Track3.
 Song10_Segment0_Track3:
 |1B81BD:D1B9| db $ED, $C8 ; set channel volume
 |1B81BF:D1BB| db $E0, $0B ; set instrument - trombone
@@ -330,6 +356,7 @@ Song10_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8082:D07E| dw Song10_Segment0_Track4.
 Song10_Segment0_Track4:
 |1B81DD:D1D9| db $ED, $FA ; set channel volume
 |1B81DF:D1DB| db $E0, $02 ; set instrument - timpani
@@ -378,6 +405,7 @@ Song10_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8084:D080| dw Song10_Segment0_Track5.
 Song10_Segment0_Track5:
 |1B821D:D219| db $ED, $FA ; set channel volume
 |1B821F:D21B| db $E0, $02 ; set instrument - timpani
@@ -425,6 +453,7 @@ Song10_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8086:D082| dw Song10_Segment0_Track6.
 Song10_Segment0_Track6:
 |1B825C:D258| db $ED, $8C ; set channel volume
 |1B825E:D25A| db $E0, $16 ; set instrument - flute
@@ -451,6 +480,7 @@ Song10_Segment0_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8088:D084| dw Song10_Segment0_Track7.
 Song10_Segment0_Track7:
 |1B827C:D278| db $ED, $A0 ; set channel volume
 |1B827E:D27A| db $E0, $0B ; set instrument - trombone
@@ -476,6 +506,7 @@ Song10_Segment0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B808A:D086| dw Song10_Segment2_Track0.
 Song10_Segment2_Track0:
 |1B829B:D297| db $ED, $C8 ; set channel volume
 |1B829D:D299| db $E0, $0B ; set instrument - trombone
@@ -504,6 +535,7 @@ Song10_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B808C:D088| dw Song10_Segment2_Track1.
 Song10_Segment2_Track1:
 |1B82BD:D2B9| db $ED, $8C ; set channel volume
 |1B82BF:D2BB| db $E0, $0A ; set instrument - strings B
@@ -512,6 +544,7 @@ Song10_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B808E:D08A| dw Song10_Segment2_Track2.
 Song10_Segment2_Track2:
 |1B82C9:D2C5| db $EF : dw Song10_Sub_D93F : db $01 ; call segment subroutine
 |1B82CD:D2C9| db $C9 ; rest
@@ -536,6 +569,7 @@ Song10_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8090:D08C| dw Song10_Segment2_Track3.
 Song10_Segment2_Track3:
 |1B82E0:D2DC| db $ED, $C8 ; set channel volume
 |1B82E2:D2DE| db $E0, $0A ; set instrument - strings B
@@ -562,6 +596,7 @@ Song10_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8092:D08E| dw Song10_Segment2_Track4.
 Song10_Segment2_Track4:
 |1B8305:D301| db $ED, $C8 ; set channel volume
 |1B8307:D303| db $E0, $02 ; set instrument - timpani
@@ -569,6 +604,7 @@ Song10_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8094:D090| dw Song10_Segment2_Track5.
 Song10_Segment2_Track5:
 |1B830D:D309| db $ED, $C8 ; set channel volume
 |1B830F:D30B| db $E0, $0B ; set instrument - trombone
@@ -609,6 +645,7 @@ Song10_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8096:D092| dw Song10_Segment2_Track6.
 Song10_Segment2_Track6:
 |1B833F:D33B| db $ED, $8C ; set channel volume
 |1B8341:D33D| db $E0, $0A ; set instrument - strings B
@@ -637,6 +674,7 @@ Song10_Segment2_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B809A:D096| dw Song10_Segment3_Track0.
 Song10_Segment3_Track0:
 |1B835D:D359| db $ED, $C8 ; set channel volume
 |1B835F:D35B| db $E0, $0B ; set instrument - trombone
@@ -685,6 +723,7 @@ Song10_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B809C:D098| dw Song10_Segment3_Track1.
 Song10_Segment3_Track1:
 |1B8393:D38F| db $ED, $8C ; set channel volume
 |1B8395:D391| db $E0, $0A ; set instrument - strings B
@@ -706,6 +745,7 @@ Song10_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B809E:D09A| dw Song10_Segment3_Track2.
 Song10_Segment3_Track2:
 |1B83AA:D3A6| db $ED, $C8 ; set channel volume
 |1B83AC:D3A8| db $E0, $0B ; set instrument - trombone
@@ -733,6 +773,7 @@ Song10_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80A0:D09C| dw Song10_Segment3_Track3.
 Song10_Segment3_Track3:
 |1B83C9:D3C5| db $ED, $C8 ; set channel volume
 |1B83CB:D3C7| db $E0, $0A ; set instrument - strings B
@@ -760,6 +801,7 @@ Song10_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80A2:D09E| dw Song10_Segment3_Track4.
 Song10_Segment3_Track4:
 |1B83EF:D3EB| db $ED, $C8 ; set channel volume
 |1B83F1:D3ED| db $E0, $02 ; set instrument - timpani
@@ -767,6 +809,7 @@ Song10_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80A4:D0A0| dw Song10_Segment3_Track5.
 Song10_Segment3_Track5:
 |1B83F7:D3F3| db $ED, $C8 ; set channel volume
 |1B83F9:D3F5| db $E0, $0B ; set instrument - trombone
@@ -807,6 +850,7 @@ Song10_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80A6:D0A2| dw Song10_Segment3_Track6.
 Song10_Segment3_Track6:
 |1B842B:D427| db $ED, $8C ; set channel volume
 |1B842D:D429| db $E0, $0A ; set instrument - strings B
@@ -836,6 +880,7 @@ Song10_Segment3_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80AA:D0A6| dw Song10_Segment4_Track0.
 Song10_Segment4_Track0:
 |1B844A:D446| db $ED, $C8 ; set channel volume
 |1B844C:D448| db $E0, $0B ; set instrument - trombone
@@ -879,6 +924,7 @@ Song10_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80AC:D0A8| dw Song10_Segment4_Track1.
 Song10_Segment4_Track1:
 |1B8478:D474| db $ED, $C8 ; set channel volume
 |1B847A:D476| db $E0, $0A ; set instrument - strings B
@@ -914,6 +960,7 @@ Song10_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80AE:D0AA| dw Song10_Segment4_Track2.
 Song10_Segment4_Track2:
 |1B849D:D499| db $ED, $C8 ; set channel volume
 |1B849F:D49B| db $E0, $0B ; set instrument - trombone
@@ -956,6 +1003,7 @@ Song10_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80B0:D0AC| dw Song10_Segment4_Track3.
 Song10_Segment4_Track3:
 |1B84CA:D4C6| db $ED, $C8 ; set channel volume
 |1B84CC:D4C8| db $E0, $0A ; set instrument - strings B
@@ -979,6 +1027,7 @@ Song10_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80B2:D0AE| dw Song10_Segment4_Track4.
 Song10_Segment4_Track4:
 |1B84EA:D4E6| db $ED, $C8 ; set channel volume
 |1B84EC:D4E8| db $E0, $02 ; set instrument - timpani
@@ -986,6 +1035,7 @@ Song10_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80B4:D0B0| dw Song10_Segment4_Track5.
 Song10_Segment4_Track5:
 |1B84F2:D4EE| db $ED, $C8 ; set channel volume
 |1B84F4:D4F0| db $E0, $02 ; set instrument - timpani
@@ -1033,6 +1083,7 @@ Song10_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80B6:D0B2| dw Song10_Segment4_Track6.
 Song10_Segment4_Track6:
 |1B852F:D52B| db $08 ; duration
 |1B8530:D52C| db $C9 ; rest
@@ -1054,6 +1105,7 @@ Song10_Segment4_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80BA:D0B6| dw Song10_Segment5_Track0.
 Song10_Segment5_Track0:
 |1B8547:D543| db $E0, $0A ; set instrument - strings B
 |1B8549:D545| db $ED, $C8 ; set channel volume
@@ -1091,6 +1143,7 @@ Song10_Segment5_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80BC:D0B8| dw Song10_Segment5_Track1.
 Song10_Segment5_Track1:
 |1B8572:D56E| db $ED, $C8 ; set channel volume
 |1B8574:D570| db $E0, $0A ; set instrument - strings B
@@ -1122,6 +1175,7 @@ Song10_Segment5_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80BE:D0BA| dw Song10_Segment5_Track2.
 Song10_Segment5_Track2:
 |1B859A:D596| db $E0, $0B ; set instrument - trombone
 |1B859C:D598| db $ED, $C8 ; set channel volume
@@ -1142,6 +1196,7 @@ Song10_Segment5_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80C0:D0BC| dw Song10_Segment5_Track3.
 Song10_Segment5_Track3:
 |1B85B3:D5AF| db $ED, $C8 ; set channel volume
 |1B85B5:D5B1| db $E0, $0A ; set instrument - strings B
@@ -1163,6 +1218,7 @@ Song10_Segment5_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80C2:D0BE| dw Song10_Segment5_Track4.
 Song10_Segment5_Track4:
 |1B85CD:D5C9| db $ED, $C8 ; set channel volume
 |1B85CF:D5CB| db $E0, $02 ; set instrument - timpani
@@ -1237,6 +1293,7 @@ Song10_Segment5_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80C4:D0C0| dw Song10_Segment5_Track5.
 Song10_Segment5_Track5:
 |1B8629:D625| db $ED, $C8 ; set channel volume
 |1B862B:D627| db $E0, $02 ; set instrument - timpani
@@ -1284,6 +1341,7 @@ Song10_Segment5_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80C6:D0C2| dw Song10_Segment5_Track6.
 Song10_Segment5_Track6:
 |1B8666:D662| db $08 ; duration
 |1B8667:D663| db $C9 ; rest
@@ -1305,6 +1363,7 @@ Song10_Segment5_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80C8:D0C4| dw Song10_Segment5_Track7.
 Song10_Segment5_Track7:
 |1B867E:D67A| db $E0, $0B ; set instrument - trombone
 |1B8680:D67C| db $ED, $C8 ; set channel volume
@@ -1325,6 +1384,7 @@ Song10_Segment5_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80CA:D0C6| dw Song10_Segment8_Track0.
 Song10_Segment8_Track0:
 |1B8697:D693| db $EF : dw Song10_Sub_DA5E : db $01 ; call segment subroutine
 |1B869B:D697| db $EF : dw Song10_Sub_DA73 : db $01 ; call segment subroutine
@@ -1334,6 +1394,7 @@ Song10_Segment8_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80CC:D0C8| dw Song10_Segment8_Track1.
 Song10_Segment8_Track1:
 |1B86A3:D69F| db $EF : dw Song10_Sub_DA82 : db $01 ; call segment subroutine
 |1B86A7:D6A3| db $0C ; duration
@@ -1350,6 +1411,7 @@ Song10_Segment8_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80CE:D0CA| dw Song10_Segment8_Track2.
 Song10_Segment8_Track2:
 |1B86B2:D6AE| db $E0, $0A ; set instrument - strings B
 |1B86B4:D6B0| db $E1, $0F ; set panning - leaning left
@@ -1370,12 +1432,14 @@ Song10_Segment8_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80D0:D0CC| dw Song10_Segment8_Track3.
 Song10_Segment8_Track3:
 |1B86CB:D6C7| db $E1, $0C ; set panning - leaning left
 |1B86CD:D6C9| db $EF : dw Song10_Sub_DAB9 : db $02 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80D2:D0CE| dw Song10_Segment8_Track4.
 Song10_Segment8_Track4:
 |1B86D1:D6CD| db $18, $6F ; duration, params
 |1B86D3:D6CF| db $8C ; play note C2
@@ -1424,6 +1488,7 @@ Song10_Segment8_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80D6:D0D2| dw Song10_Segment8_Track6.
 Song10_Segment8_Track6:
 |1B8705:D701| db $EF : dw Song10_Sub_DAE8 : db $01 ; call segment subroutine
 |1B8709:D705| db $EF : dw Song10_Sub_DA73 : db $01 ; call segment subroutine
@@ -1432,6 +1497,7 @@ Song10_Segment8_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80DA:D0D6| dw Song10_Segment6_Track0.
 Song10_Segment6_Track0:
 |1B8710:D70C| db $EF : dw Song10_Sub_DAFF : db $01 ; call segment subroutine
 |1B8714:D710| db $30 ; duration
@@ -1448,11 +1514,13 @@ Song10_Segment6_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80DC:D0D8| dw Song10_Segment6_Track1.
 Song10_Segment6_Track1:
 |1B871F:D71B| db $EF : dw Song10_Sub_DB0B : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80DE:D0DA| dw Song10_Segment6_Track2.
 Song10_Segment6_Track2:
 |1B8723:D71F| db $ED, $B4 ; set channel volume
 |1B8725:D721| db $E0, $0A ; set instrument - strings B
@@ -1462,6 +1530,7 @@ Song10_Segment6_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80E0:D0DC| dw Song10_Segment6_Track3.
 Song10_Segment6_Track3:
 |1B8731:D72D| db $ED, $B4 ; set channel volume
 |1B8733:D72F| db $E1, $0C ; set panning - leaning left
@@ -1469,6 +1538,7 @@ Song10_Segment6_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80E2:D0DE| dw Song10_Segment6_Track4.
 Song10_Segment6_Track4:
 |1B8739:D735| db $EF : dw Song10_Sub_DBC3 : db $01 ; call segment subroutine
 |1B873D:D739| db $54, $6F ; duration, params
@@ -1479,6 +1549,7 @@ Song10_Segment6_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80E6:D0E2| dw Song10_Segment6_Track6.
 Song10_Segment6_Track6:
 |1B8744:D740| db $E0, $0A ; set instrument - strings B
 |1B8746:D742| db $08 ; duration
@@ -1502,6 +1573,7 @@ Song10_Segment6_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80EA:D0E6| dw Song10_Segment7_Track0.
 Song10_Segment7_Track0:
 |1B8759:D755| db $EF : dw Song10_Sub_DAFF : db $01 ; call segment subroutine
 |1B875D:D759| db $30 ; duration
@@ -1525,11 +1597,13 @@ Song10_Segment7_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80EC:D0E8| dw Song10_Segment7_Track1.
 Song10_Segment7_Track1:
 |1B8770:D76C| db $EF : dw Song10_Sub_DB0B : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80EE:D0EA| dw Song10_Segment7_Track2.
 Song10_Segment7_Track2:
 |1B8774:D770| db $E0, $0A ; set instrument - strings B
 |1B8776:D772| db $E1, $0F ; set panning - leaning left
@@ -1538,12 +1612,14 @@ Song10_Segment7_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80F0:D0EC| dw Song10_Segment7_Track3.
 Song10_Segment7_Track3:
 |1B8780:D77C| db $E1, $0C ; set panning - leaning left
 |1B8782:D77E| db $EF : dw Song10_Sub_DB5E : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80F2:D0EE| dw Song10_Segment7_Track4.
 Song10_Segment7_Track4:
 |1B8786:D782| db $EF : dw Song10_Sub_DBC3 : db $01 ; call segment subroutine
 |1B878A:D786| db $54, $6F ; duration, params
@@ -1554,6 +1630,7 @@ Song10_Segment7_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80F4:D0F0| dw Song10_Segment7_Track5.
 Song10_Segment7_Track5:
 |1B8791:D78D| db $E0, $16 ; set instrument - flute
 |1B8793:D78F| db $E1, $0B ; set panning - leaning left
@@ -1578,6 +1655,7 @@ Song10_Segment7_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80F6:D0F2| dw Song10_Segment7_Track6.
 Song10_Segment7_Track6:
 |1B87AC:D7A8| db $E0, $0A ; set instrument - strings B
 |1B87AE:D7AA| db $08 ; duration
@@ -1601,6 +1679,7 @@ Song10_Segment7_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80FA:D0F6| dw Song10_Segment9_Track0.
 Song10_Segment9_Track0:
 |1B87C1:D7BD| db $EF : dw Song10_Sub_DA5E : db $01 ; call segment subroutine
 |1B87C5:D7C1| db $24, $6D ; duration, params
@@ -1627,11 +1706,13 @@ Song10_Segment9_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80FC:D0F8| dw Song10_Segment9_Track1.
 Song10_Segment9_Track1:
 |1B87DE:D7DA| db $EF : dw Song10_Sub_DA82 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B80FE:D0FA| dw Song10_Segment9_Track2.
 Song10_Segment9_Track2:
 |1B87E2:D7DE| db $ED, $C8 ; set channel volume
 |1B87E4:D7E0| db $E0, $0A ; set instrument - strings B
@@ -1654,6 +1735,7 @@ Song10_Segment9_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8100:D0FC| dw Song10_Segment9_Track3.
 Song10_Segment9_Track3:
 |1B87FE:D7FA| db $ED, $C8 ; set channel volume
 |1B8800:D7FC| db $E1, $0C ; set panning - leaning left
@@ -1711,6 +1793,7 @@ Song10_Segment9_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8102:D0FE| dw Song10_Segment9_Track4.
 Song10_Segment9_Track4:
 |1B884A:D846| db $20, $6F ; duration, params
 |1B884C:D848| db $8C ; play note C2
@@ -1751,6 +1834,7 @@ Song10_Segment9_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8104:D100| dw Song10_Segment9_Track5.
 Song10_Segment9_Track5:
 |1B8878:D874| db $E0, $0B ; set instrument - trombone
 |1B887A:D876| db $ED, $C8 ; set channel volume
@@ -1789,6 +1873,7 @@ Song10_Segment9_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8106:D102| dw Song10_Segment9_Track6.
 Song10_Segment9_Track6:
 |1B88A6:D8A2| db $EF : dw Song10_Sub_DAE8 : db $01 ; call segment subroutine
 |1B88AA:D8A6| db $24, $6D ; duration, params
@@ -1815,6 +1900,7 @@ Song10_Segment9_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B810A:D106| dw Song10_SegmentA_Track0.
 Song10_SegmentA_Track0:
 |1B88C3:D8BF| db $E7, $1B ; set song tempo
 |1B88C5:D8C1| db $ED, $C8 ; set channel volume
@@ -1828,17 +1914,20 @@ Song10_SegmentA_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B810C:D108| dw Song10_SegmentA_Track1.
 Song10_SegmentA_Track1:
 |1B88D6:D8D2| db $EF : dw Song10_Sub_D925 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B810E:D10A| dw Song10_SegmentA_Track2.
 Song10_SegmentA_Track2:
 |1B88DA:D8D6| db $EF : dw Song10_Sub_D93F : db $01 ; call segment subroutine
 |1B88DE:D8DA| db $EF : dw Song10_Sub_D960 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8110:D10C| dw Song10_SegmentA_Track3.
 Song10_SegmentA_Track3:
 |1B88E2:D8DE| db $ED, $C8 ; set channel volume
 |1B88E4:D8E0| db $E0, $0B ; set instrument - trombone
@@ -1853,11 +1942,13 @@ Song10_SegmentA_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8112:D10E| dw Song10_SegmentA_Track4.
 Song10_SegmentA_Track4:
 |1B88F4:D8F0| db $EF : dw Song10_Sub_D976 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8116:D112| dw Song10_SegmentA_Track6.
 Song10_SegmentA_Track6:
 |1B88F8:D8F4| db $06 ; duration
 |1B88F9:D8F5| db $C9 ; rest
@@ -1871,6 +1962,7 @@ Song10_SegmentA_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8118:D114| dw Song10_SegmentA_Track7.
 Song10_SegmentA_Track7:
 |1B8902:D8FE| db $ED, $8C ; set channel volume
 |1B8904:D900| db $E0, $0A ; set instrument - strings B
@@ -1884,6 +1976,10 @@ Song10_SegmentA_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8127:D123| db $EF : dw Song10_Sub_D90C : db $01.
+; The source line is |1B82A3:D29F| db $EF : dw Song10_Sub_D90C : db $01.
+; The source line is |1B83B2:D3AE| db $EF : dw Song10_Sub_D90C : db $01.
+; The source line is |1B88D1:D8CD| db $EF : dw Song10_Sub_D90C : db $01.
 Song10_Sub_D90C:
 |1B8910:D90C| db $0C ; duration
 |1B8911:D90D| db $C9 ; rest
@@ -1910,6 +2006,8 @@ Song10_Sub_D90C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B812C:D128| db $EF : dw Song10_Sub_D925 : db $01.
+; The source line is |1B88D6:D8D2| db $EF : dw Song10_Sub_D925 : db $01.
 Song10_Sub_D925:
 |1B8929:D925| db $ED, $8C ; set channel volume
 |1B892B:D927| db $E0, $0A ; set instrument - strings B
@@ -1933,6 +2031,9 @@ Song10_Sub_D925:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8130:D12C| db $EF : dw Song10_Sub_D93F : db $01.
+; The source line is |1B82C9:D2C5| db $EF : dw Song10_Sub_D93F : db $01.
+; The source line is |1B88DA:D8D6| db $EF : dw Song10_Sub_D93F : db $01.
 Song10_Sub_D93F:
 |1B8943:D93F| db $ED, $C8 ; set channel volume
 |1B8945:D941| db $E0, $0B ; set instrument - trombone
@@ -1962,6 +2063,8 @@ Song10_Sub_D93F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8134:D130| db $EF : dw Song10_Sub_D960 : db $01.
+; The source line is |1B88DE:D8DA| db $EF : dw Song10_Sub_D960 : db $01.
 Song10_Sub_D960:
 |1B8964:D960| db $C9 ; rest
 |1B8965:D961| db $A6 ; play note D4
@@ -1986,6 +2089,8 @@ Song10_Sub_D960:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8147:D143| db $EF : dw Song10_Sub_D976 : db $01.
+; The source line is |1B88F4:D8F0| db $EF : dw Song10_Sub_D976 : db $01.
 Song10_Sub_D976:
 |1B897A:D976| db $ED, $C8 ; set channel volume
 |1B897C:D978| db $E0, $02 ; set instrument - timpani
@@ -2034,6 +2139,7 @@ Song10_Sub_D976:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B82C5:D2C1| db $EF : dw Song10_Sub_D9A7 : db $01.
 Song10_Sub_D9A7:
 |1B89AB:D9A7| db $30, $7D ; duration, params
 |1B89AD:D9A9| db $9F ; play note G3
@@ -2053,6 +2159,7 @@ Song10_Sub_D9A7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8309:D305| db $EF : dw Song10_Sub_D9B7 : db $02.
 Song10_Sub_D9B7:
 |1B89BB:D9B7| db $0C, $3D ; duration, params
 |1B89BD:D9B9| db $87 ; play note G1
@@ -2079,6 +2186,7 @@ Song10_Sub_D9B7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B83F3:D3EF| db $EF : dw Song10_Sub_D9CF : db $02.
 Song10_Sub_D9CF:
 |1B89D3:D9CF| db $0C, $3D ; duration, params
 |1B89D5:D9D1| db $8C ; play note C2
@@ -2105,6 +2213,8 @@ Song10_Sub_D9CF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B84E3:D4DF| db $EF : dw Song10_Sub_D9E7 : db $01.
+; The source line is |1B8540:D53C| db $EF : dw Song10_Sub_D9E7 : db $01.
 Song10_Sub_D9E7:
 |1B89EB:D9E7| db $60, $5D ; duration, params
 |1B89ED:D9E9| db $AB ; play note G4
@@ -2124,6 +2234,7 @@ Song10_Sub_D9E7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B84EE:D4EA| db $EF : dw Song10_Sub_D9FA : db $02.
 Song10_Sub_D9FA:
 |1B89FE:D9FA| db $06, $6D ; duration, params
 |1B8A00:D9FC| db $88 ; play note G#1
@@ -2163,6 +2274,7 @@ Song10_Sub_D9FA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B85AC:D5A8| db $EF : dw Song10_Sub_DA27 : db $02.
 Song10_Sub_DA27:
 |1B8A2B:DA27| db $40, $5D ; duration, params
 |1B8A2D:DA29| db $B7 ; play note G5
@@ -2177,6 +2289,8 @@ Song10_Sub_DA27:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B85C6:D5C2| db $EF : dw Song10_Sub_DA33 : db $01.
+; The source line is |1B8677:D673| db $EF : dw Song10_Sub_DA33 : db $01.
 Song10_Sub_DA33:
 |1B8A37:DA33| db $20, $6D ; duration, params
 |1B8A39:DA35| db $AE ; play note A#4
@@ -2206,6 +2320,7 @@ Song10_Sub_DA33:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8690:D68C| db $EF : dw Song10_Sub_DA52 : db $02.
 Song10_Sub_DA52:
 |1B8A56:DA52| db $40, $5D ; duration, params
 |1B8A58:DA54| db $B0 ; play note C5
@@ -2220,6 +2335,8 @@ Song10_Sub_DA52:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8697:D693| db $EF : dw Song10_Sub_DA5E : db $01.
+; The source line is |1B87C1:D7BD| db $EF : dw Song10_Sub_DA5E : db $01.
 Song10_Sub_DA5E:
 |1B8A62:DA5E| db $E0, $0B ; set instrument - trombone
 |1B8A64:DA60| db $E1, $07 ; set panning - leaning right
@@ -2238,6 +2355,8 @@ Song10_Sub_DA5E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B869B:D697| db $EF : dw Song10_Sub_DA73 : db $01.
+; The source line is |1B8709:D705| db $EF : dw Song10_Sub_DA73 : db $01.
 Song10_Sub_DA73:
 |1B8A77:DA73| db $60, $6D ; duration, params
 |1B8A79:DA75| db $B2 ; play note D5
@@ -2255,6 +2374,8 @@ Song10_Sub_DA73:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B86A3:D69F| db $EF : dw Song10_Sub_DA82 : db $01.
+; The source line is |1B87DE:D7DA| db $EF : dw Song10_Sub_DA82 : db $01.
 Song10_Sub_DA82:
 |1B8A86:DA82| db $E0, $0A ; set instrument - strings B
 |1B8A88:DA84| db $0C, $6D ; duration, params
@@ -2294,6 +2415,9 @@ Song10_Sub_DA82:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B86B6:D6B2| db $EF : dw Song10_Sub_DAA7 : db $03.
+; The source line is |1B8729:D725| db $EF : dw Song10_Sub_DAA7 : db $02.
+; The source line is |1B8778:D774| db $EF : dw Song10_Sub_DAA7 : db $02.
 Song10_Sub_DAA7:
 |1B8AAB:DAA7| db $0C, $59 ; duration, params
 |1B8AAD:DAA9| db $AB ; play note G4
@@ -2312,6 +2436,7 @@ Song10_Sub_DAA7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B86CD:D6C9| db $EF : dw Song10_Sub_DAB9 : db $02.
 Song10_Sub_DAB9:
 |1B8ABD:DAB9| db $0C, $5D ; duration, params
 |1B8ABF:DABB| db $B0 ; play note C5
@@ -2349,6 +2474,8 @@ Song10_Sub_DAB9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8705:D701| db $EF : dw Song10_Sub_DAE8 : db $01.
+; The source line is |1B88A6:D8A2| db $EF : dw Song10_Sub_DAE8 : db $01.
 Song10_Sub_DAE8:
 |1B8AEC:DAE8| db $E0, $0B ; set instrument - trombone
 |1B8AEE:DAEA| db $E1, $0E ; set panning - leaning left
@@ -2369,6 +2496,8 @@ Song10_Sub_DAE8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8710:D70C| db $EF : dw Song10_Sub_DAFF : db $01.
+; The source line is |1B8759:D755| db $EF : dw Song10_Sub_DAFF : db $01.
 Song10_Sub_DAFF:
 |1B8B03:DAFF| db $E0, $0A ; set instrument - strings B
 |1B8B05:DB01| db $E1, $07 ; set panning - leaning right
@@ -2382,6 +2511,8 @@ Song10_Sub_DAFF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B871F:D71B| db $EF : dw Song10_Sub_DB0B : db $01.
+; The source line is |1B8770:D76C| db $EF : dw Song10_Sub_DB0B : db $01.
 Song10_Sub_DB0B:
 |1B8B0F:DB0B| db $E0, $0A ; set instrument - strings B
 |1B8B11:DB0D| db $0C, $6D ; duration, params
@@ -2432,6 +2563,8 @@ Song10_Sub_DB0B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B872D:D729| db $EF : dw Song10_Sub_DB3B : db $01.
+; The source line is |1B877C:D778| db $EF : dw Song10_Sub_DB3B : db $01.
 Song10_Sub_DB3B:
 |1B8B3F:DB3B| db $0C, $59 ; duration, params
 |1B8B41:DB3D| db $AD ; play note A4
@@ -2463,6 +2596,8 @@ Song10_Sub_DB3B:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8735:D731| db $EF : dw Song10_Sub_DB5E : db $01.
+; The source line is |1B8782:D77E| db $EF : dw Song10_Sub_DB5E : db $01.
 Song10_Sub_DB5E:
 |1B8B62:DB5E| db $0C, $5D ; duration, params
 |1B8B64:DB60| db $AE ; play note A#4
@@ -2536,6 +2671,8 @@ Song10_Sub_DB5E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8739:D735| db $EF : dw Song10_Sub_DBC3 : db $01.
+; The source line is |1B8786:D782| db $EF : dw Song10_Sub_DBC3 : db $01.
 Song10_Sub_DBC3:
 |1B8BC7:DBC3| db $54, $6F ; duration, params
 |1B8BC9:DBC5| db $87 ; play note G1
@@ -2556,6 +2693,7 @@ Song10_Sub_DBC3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B87E8:D7E4| db $EF : dw Song10_Sub_DBD9 : db $02.
 Song10_Sub_DBD9:
 |1B8BDD:DBD9| db $0C, $59 ; duration, params
 |1B8BDF:DBDB| db $AB ; play note G4
@@ -2575,11 +2713,13 @@ Song10_Sub_DBD9:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B8024:D020| dw Song11_PendantDungeon.
 Song11_PendantDungeon:
 |1B8BF0:DBEC| dw Song11_Segment0
 |1B8BF2:DBEE| dw Song11_Segment1
 |1B8BF4:DBF0| dw Song11_Segment2
 
+; The pointer table entry is |1B8BFC:DBF8| dw $00FF, Song11_Loop.
 Song11_Loop:
 |1B8BF6:DBF2| dw Song11_Segment3
 |1B8BF8:DBF4| dw Song11_Segment4
@@ -2587,6 +2727,7 @@ Song11_Loop:
 |1B8BFC:DBF8| dw $00FF, Song11_Loop ; Loop point
 |1B8C00:DBFC| dw $0000
 
+; The pointer table entry is |1B8BF0:DBEC| dw Song11_Segment0.
 Song11_Segment0:
 |1B8C02:DBFE| dw Song11_Segment0_Track0
 |1B8C04:DC00| dw Song11_Segment0_Track1
@@ -2597,6 +2738,7 @@ Song11_Segment0:
 |1B8C0E:DC0A| dw $0000
 |1B8C10:DC0C| dw $0000
 
+; The pointer table entry is |1B8BF2:DBEE| dw Song11_Segment1.
 Song11_Segment1:
 |1B8C12:DC0E| dw Song11_Segment1_Track0
 |1B8C14:DC10| dw Song11_Segment1_Track1
@@ -2607,6 +2749,7 @@ Song11_Segment1:
 |1B8C1E:DC1A| dw $0000
 |1B8C20:DC1C| dw $0000
 
+; The pointer table entry is |1B8BF4:DBF0| dw Song11_Segment2.
 Song11_Segment2:
 |1B8C22:DC1E| dw Song11_Segment2_Track0
 |1B8C24:DC20| dw Song11_Segment2_Track1
@@ -2617,6 +2760,7 @@ Song11_Segment2:
 |1B8C2E:DC2A| dw $0000
 |1B8C30:DC2C| dw $0000
 
+; The pointer table entry is |1B8BF6:DBF2| dw Song11_Segment3.
 Song11_Segment3:
 |1B8C32:DC2E| dw Song11_Segment3_Track0
 |1B8C34:DC30| dw Song11_Segment3_Track1
@@ -2627,6 +2771,7 @@ Song11_Segment3:
 |1B8C3E:DC3A| dw $0000
 |1B8C40:DC3C| dw $0000
 
+; The pointer table entry is |1B8BF8:DBF4| dw Song11_Segment4.
 Song11_Segment4:
 |1B8C42:DC3E| dw Song11_Segment4_Track0
 |1B8C44:DC40| dw Song11_Segment4_Track1
@@ -2637,6 +2782,7 @@ Song11_Segment4:
 |1B8C4E:DC4A| dw $0000
 |1B8C50:DC4C| dw $0000
 
+; The pointer table entry is |1B8BFA:DBF6| dw Song11_Segment5.
 Song11_Segment5:
 |1B8C52:DC4E| dw Song11_Segment5_Track0
 |1B8C54:DC50| dw Song11_Segment5_Track1
@@ -2669,6 +2815,7 @@ Song11_Unused1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C02:DBFE| dw Song11_Segment0_Track0.
 Song11_Segment0_Track0:
 |1B8C82:DC7E| db $FA, $17 ; set base percussion sample
 |1B8C84:DC80| db $E5, $C8 ; set song volume
@@ -2686,6 +2833,7 @@ Song11_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C04:DC00| dw Song11_Segment0_Track1.
 Song11_Segment0_Track1:
 |1B8CA1:DC9D| db $E0, $0A ; set instrument - strings B
 |1B8CA3:DC9F| db $ED, $C8 ; set channel volume
@@ -2699,6 +2847,7 @@ Song11_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C06:DC02| dw Song11_Segment0_Track2.
 Song11_Segment0_Track2:
 |1B8CB0:DCAC| db $E0, $0A ; set instrument - strings B
 |1B8CB2:DCAE| db $ED, $C8 ; set channel volume
@@ -2712,6 +2861,7 @@ Song11_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C08:DC04| dw Song11_Segment0_Track3.
 Song11_Segment0_Track3:
 |1B8CBF:DCBB| db $E0, $0A ; set instrument - strings B
 |1B8CC1:DCBD| db $ED, $C8 ; set channel volume
@@ -2725,6 +2875,7 @@ Song11_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C0A:DC06| dw Song11_Segment0_Track4.
 Song11_Segment0_Track4:
 |1B8CCE:DCCA| db $E0, $0A ; set instrument - strings B
 |1B8CD0:DCCC| db $ED, $C8 ; set channel volume
@@ -2738,6 +2889,7 @@ Song11_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C12:DC0E| dw Song11_Segment1_Track0.
 Song11_Segment1_Track0:
 |1B8CDD:DCD9| db $60, $7D ; duration, params
 |1B8CDF:DCDB| db $99 ; play note C#3
@@ -2746,6 +2898,7 @@ Song11_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C14:DC10| dw Song11_Segment1_Track1.
 Song11_Segment1_Track1:
 |1B8CE2:DCDE| db $0C ; duration
 |1B8CE3:DCDF| db $C9 ; rest
@@ -2756,6 +2909,7 @@ Song11_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C16:DC12| dw Song11_Segment1_Track2.
 Song11_Segment1_Track2:
 |1B8CE9:DCE5| db $18 ; duration
 |1B8CEA:DCE6| db $C9 ; rest
@@ -2766,6 +2920,7 @@ Song11_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C18:DC14| dw Song11_Segment1_Track3.
 Song11_Segment1_Track3:
 |1B8CF0:DCEC| db $24 ; duration
 |1B8CF1:DCED| db $C9 ; rest
@@ -2776,6 +2931,7 @@ Song11_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C1A:DC16| dw Song11_Segment1_Track4.
 Song11_Segment1_Track4:
 |1B8CF7:DCF3| db $30 ; duration
 |1B8CF8:DCF4| db $C9 ; rest
@@ -2786,6 +2942,7 @@ Song11_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C1C:DC18| dw Song11_Segment1_Track5.
 Song11_Segment1_Track5:
 |1B8CFE:DCFA| db $E0, $0A ; set instrument - strings B
 |1B8D00:DCFC| db $ED, $C8 ; set channel volume
@@ -2799,6 +2956,7 @@ Song11_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C22:DC1E| dw Song11_Segment2_Track0.
 Song11_Segment2_Track0:
 |1B8D0D:DD09| db $48, $7D ; duration, params
 |1B8D0F:DD0B| db $9B ; play note D#3
@@ -2827,6 +2985,7 @@ Song11_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C24:DC20| dw Song11_Segment2_Track1.
 Song11_Segment2_Track1:
 |1B8D29:DD25| db $0C ; duration
 |1B8D2A:DD26| db $C9 ; rest
@@ -2855,6 +3014,7 @@ Song11_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C26:DC22| dw Song11_Segment2_Track2.
 Song11_Segment2_Track2:
 |1B8D43:DD3F| db $18 ; duration
 |1B8D44:DD40| db $C9 ; rest
@@ -2877,6 +3037,7 @@ Song11_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C28:DC24| dw Song11_Segment2_Track3.
 Song11_Segment2_Track3:
 |1B8D57:DD53| db $24 ; duration
 |1B8D58:DD54| db $C9 ; rest
@@ -2912,6 +3073,7 @@ Song11_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C2A:DC26| dw Song11_Segment2_Track4.
 Song11_Segment2_Track4:
 |1B8D7C:DD78| db $30 ; duration
 |1B8D7D:DD79| db $C9 ; rest
@@ -2934,6 +3096,7 @@ Song11_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C2C:DC28| dw Song11_Segment2_Track5.
 Song11_Segment2_Track5:
 |1B8D90:DD8C| db $3C ; duration
 |1B8D91:DD8D| db $C9 ; rest
@@ -2955,6 +3118,7 @@ Song11_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C32:DC2E| dw Song11_Segment3_Track0.
 Song11_Segment3_Track0:
 |1B8DA3:DD9F| db $EF : dw Song11_Sub_E015 : db $01 ; call segment subroutine
 |1B8DA7:DDA3| db $EF : dw Song11_Sub_E021 : db $01 ; call segment subroutine
@@ -2964,6 +3128,7 @@ Song11_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C34:DC30| dw Song11_Segment3_Track1.
 Song11_Segment3_Track1:
 |1B8DB4:DDB0| db $EF : dw Song11_Sub_E037 : db $01 ; call segment subroutine
 |1B8DB8:DDB4| db $EF : dw Song11_Sub_E042 : db $01 ; call segment subroutine
@@ -2972,6 +3137,7 @@ Song11_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C36:DC32| dw Song11_Segment3_Track2.
 Song11_Segment3_Track2:
 |1B8DC4:DDC0| db $EF : dw Song11_Sub_E056 : db $01 ; call segment subroutine
 |1B8DC8:DDC4| db $EF : dw Song11_Sub_E062 : db $01 ; call segment subroutine
@@ -2980,6 +3146,7 @@ Song11_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C38:DC34| dw Song11_Segment3_Track3.
 Song11_Segment3_Track3:
 |1B8DD4:DDD0| db $EF : dw Song11_Sub_E078 : db $02 ; call segment subroutine
 |1B8DD8:DDD4| db $EF : dw Song11_Sub_E085 : db $02 ; call segment subroutine
@@ -2988,6 +3155,7 @@ Song11_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C42:DC3E| dw Song11_Segment4_Track0.
 Song11_Segment4_Track0:
 |1B8DE4:DDE0| db $EF : dw Song11_Sub_E015 : db $01 ; call segment subroutine
 |1B8DE8:DDE4| db $EF : dw Song11_Sub_E021 : db $01 ; call segment subroutine
@@ -2997,6 +3165,7 @@ Song11_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C44:DC40| dw Song11_Segment4_Track1.
 Song11_Segment4_Track1:
 |1B8DF5:DDF1| db $EF : dw Song11_Sub_E037 : db $01 ; call segment subroutine
 |1B8DF9:DDF5| db $EF : dw Song11_Sub_E042 : db $01 ; call segment subroutine
@@ -3013,6 +3182,7 @@ Song11_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C46:DC42| dw Song11_Segment4_Track2.
 Song11_Segment4_Track2:
 |1B8E0A:DE06| db $EF : dw Song11_Sub_E056 : db $01 ; call segment subroutine
 |1B8E0E:DE0A| db $EF : dw Song11_Sub_E062 : db $01 ; call segment subroutine
@@ -3021,6 +3191,7 @@ Song11_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C48:DC44| dw Song11_Segment4_Track3.
 Song11_Segment4_Track3:
 |1B8E1A:DE16| db $EF : dw Song11_Sub_E078 : db $02 ; call segment subroutine
 |1B8E1E:DE1A| db $EF : dw Song11_Sub_E085 : db $02 ; call segment subroutine
@@ -3029,6 +3200,7 @@ Song11_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C4A:DC46| dw Song11_Segment4_Track4.
 Song11_Segment4_Track4:
 |1B8E2A:DE26| db $E0, $11 ; set instrument - trumpet
 |1B8E2C:DE28| db $ED, $DC ; set channel volume
@@ -3073,6 +3245,7 @@ Song11_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C52:DC4E| dw Song11_Segment5_Track0.
 Song11_Segment5_Track0:
 |1B8E58:DE54| db $0C ; duration
 |1B8E59:DE55| db $C9 ; rest
@@ -3118,6 +3291,7 @@ Song11_Segment5_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C54:DC50| dw Song11_Segment5_Track1.
 Song11_Segment5_Track1:
 |1B8E8A:DE86| db $18 ; duration
 |1B8E8B:DE87| db $C9 ; rest
@@ -3162,6 +3336,7 @@ Song11_Segment5_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C56:DC52| dw Song11_Segment5_Track2.
 Song11_Segment5_Track2:
 |1B8EBB:DEB7| db $24 ; duration
 |1B8EBC:DEB8| db $C9 ; rest
@@ -3206,6 +3381,7 @@ Song11_Segment5_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C58:DC54| dw Song11_Segment5_Track3.
 Song11_Segment5_Track3:
 |1B8EEC:DEE8| db $EF : dw Song11_Sub_E0C2 : db $02 ; call segment subroutine
 |1B8EF0:DEEC| db $EF : dw Song11_Sub_E0CF : db $02 ; call segment subroutine
@@ -3231,6 +3407,7 @@ Song11_Segment5_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C5A:DC56| dw Song11_Segment5_Track4.
 Song11_Segment5_Track4:
 |1B8F0C:DF08| db $ED, $DC ; set channel volume
 |1B8F0E:DF0A| db $EF : dw Song11_Sub_E0E5 : db $01 ; call segment subroutine
@@ -3259,11 +3436,13 @@ Song11_Segment5_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C5C:DC58| dw Song11_Segment5_Track5.
 Song11_Segment5_Track5:
 |1B8F28:DF24| db $EF : dw Song11_Sub_E0F1 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C62:DC5E| dw Song11_Unused0_Track0.
 Song11_Unused0_Track0:
 |1B8F2C:DF28| db $0C ; duration
 |1B8F2D:DF29| db $C9 ; rest
@@ -3309,6 +3488,7 @@ Song11_Unused0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C64:DC60| dw Song11_Unused0_Track1.
 Song11_Unused0_Track1:
 |1B8F56:DF52| db $18 ; duration
 |1B8F57:DF53| db $C9 ; rest
@@ -3349,6 +3529,7 @@ Song11_Unused0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C66:DC62| dw Song11_Unused0_Track2.
 Song11_Unused0_Track2:
 |1B8F7B:DF77| db $24 ; duration
 |1B8F7C:DF78| db $C9 ; rest
@@ -3393,6 +3574,7 @@ Song11_Unused0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C68:DC64| dw Song11_Unused0_Track3.
 Song11_Unused0_Track3:
 |1B8FA4:DFA0| db $EF : dw Song11_Sub_E0C2 : db $02 ; call segment subroutine
 |1B8FA8:DFA4| db $EF : dw Song11_Sub_E0CF : db $02 ; call segment subroutine
@@ -3401,6 +3583,7 @@ Song11_Unused0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C6A:DC66| dw Song11_Unused0_Track4.
 Song11_Unused0_Track4:
 |1B8FB4:DFB0| db $EF : dw Song11_Sub_E0E5 : db $01 ; call segment subroutine
 |1B8FB8:DFB4| db $0C ; duration
@@ -3428,11 +3611,13 @@ Song11_Unused0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C6C:DC68| dw Song11_Unused0_Track5.
 Song11_Unused0_Track5:
 |1B8FCE:DFCA| db $EF : dw Song11_Sub_E0F1 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C72:DC6E| dw Song11_Unused1_Track0.
 Song11_Unused1_Track0:
 |1B8FD2:DFCE| db $EF : dw Song11_Sub_E015 : db $01 ; call segment subroutine
 |1B8FD6:DFD2| db $EF : dw Song11_Sub_E021 : db $01 ; call segment subroutine
@@ -3442,6 +3627,7 @@ Song11_Unused1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C74:DC70| dw Song11_Unused1_Track1.
 Song11_Unused1_Track1:
 |1B8FE3:DFDF| db $EF : dw Song11_Sub_E037 : db $01 ; call segment subroutine
 |1B8FE7:DFE3| db $EF : dw Song11_Sub_E042 : db $01 ; call segment subroutine
@@ -3458,6 +3644,7 @@ Song11_Unused1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C76:DC72| dw Song11_Unused1_Track2.
 Song11_Unused1_Track2:
 |1B8FF8:DFF4| db $EF : dw Song11_Sub_E056 : db $01 ; call segment subroutine
 |1B8FFC:DFF8| db $EF : dw Song11_Sub_E062 : db $01 ; call segment subroutine
@@ -3466,6 +3653,7 @@ Song11_Unused1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B8C78:DC74| dw Song11_Unused1_Track3.
 Song11_Unused1_Track3:
 |1B9008:E004| db $EF : dw Song11_Sub_E078 : db $02 ; call segment subroutine
 |1B900C:E008| db $EF : dw Song11_Sub_E085 : db $02 ; call segment subroutine
@@ -3475,6 +3663,9 @@ Song11_Unused1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DA3:DD9F| db $EF : dw Song11_Sub_E015 : db $01.
+; The source line is |1B8DE4:DDE0| db $EF : dw Song11_Sub_E015 : db $01.
+; The source line is |1B8FD2:DFCE| db $EF : dw Song11_Sub_E015 : db $01.
 Song11_Sub_E015:
 |1B9019:E015| db $0C ; duration
 |1B901A:E016| db $C9 ; rest
@@ -3490,6 +3681,10 @@ Song11_Sub_E015:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DA7:DDA3| db $EF : dw Song11_Sub_E021 : db $01.
+; The source line is |1B8DAF:DDAB| db $EF : dw Song11_Sub_E021 : db $01.
+; The source line is |1B8DE8:DDE4| db $EF : dw Song11_Sub_E021 : db $01.
+; The source line is |1B8FD6:DFD2| db $EF : dw Song11_Sub_E021 : db $01.
 Song11_Sub_E021:
 |1B9025:E021| db $0C ; duration
 |1B9026:E022| db $C9 ; rest
@@ -3505,6 +3700,9 @@ Song11_Sub_E021:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DAB:DDA7| db $EF : dw Song11_Sub_E02C : db $01.
+; The source line is |1B8DEC:DDE8| db $EF : dw Song11_Sub_E02C : db $01.
+; The source line is |1B8FDA:DFD6| db $EF : dw Song11_Sub_E02C : db $01.
 Song11_Sub_E02C:
 |1B9030:E02C| db $0C ; duration
 |1B9031:E02D| db $C9 ; rest
@@ -3520,6 +3718,9 @@ Song11_Sub_E02C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DB4:DDB0| db $EF : dw Song11_Sub_E037 : db $01.
+; The source line is |1B8DF5:DDF1| db $EF : dw Song11_Sub_E037 : db $01.
+; The source line is |1B8FE3:DFDF| db $EF : dw Song11_Sub_E037 : db $01.
 Song11_Sub_E037:
 |1B903B:E037| db $18 ; duration
 |1B903C:E038| db $C9 ; rest
@@ -3534,6 +3735,10 @@ Song11_Sub_E037:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DB8:DDB4| db $EF : dw Song11_Sub_E042 : db $01.
+; The source line is |1B8DC0:DDBC| db $EF : dw Song11_Sub_E042 : db $01.
+; The source line is |1B8DF9:DDF5| db $EF : dw Song11_Sub_E042 : db $01.
+; The source line is |1B8FE7:DFE3| db $EF : dw Song11_Sub_E042 : db $01.
 Song11_Sub_E042:
 |1B9046:E042| db $18 ; duration
 |1B9047:E043| db $C9 ; rest
@@ -3548,6 +3753,9 @@ Song11_Sub_E042:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DBC:DDB8| db $EF : dw Song11_Sub_E04C : db $01.
+; The source line is |1B8DFD:DDF9| db $EF : dw Song11_Sub_E04C : db $01.
+; The source line is |1B8FEB:DFE7| db $EF : dw Song11_Sub_E04C : db $01.
 Song11_Sub_E04C:
 |1B9050:E04C| db $18 ; duration
 |1B9051:E04D| db $C9 ; rest
@@ -3562,6 +3770,9 @@ Song11_Sub_E04C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DC4:DDC0| db $EF : dw Song11_Sub_E056 : db $01.
+; The source line is |1B8E0A:DE06| db $EF : dw Song11_Sub_E056 : db $01.
+; The source line is |1B8FF8:DFF4| db $EF : dw Song11_Sub_E056 : db $01.
 Song11_Sub_E056:
 |1B905A:E056| db $24 ; duration
 |1B905B:E057| db $C9 ; rest
@@ -3577,6 +3788,10 @@ Song11_Sub_E056:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DC8:DDC4| db $EF : dw Song11_Sub_E062 : db $01.
+; The source line is |1B8DD0:DDCC| db $EF : dw Song11_Sub_E062 : db $01.
+; The source line is |1B8E0E:DE0A| db $EF : dw Song11_Sub_E062 : db $01.
+; The source line is |1B8FFC:DFF8| db $EF : dw Song11_Sub_E062 : db $01.
 Song11_Sub_E062:
 |1B9066:E062| db $24 ; duration
 |1B9067:E063| db $C9 ; rest
@@ -3592,6 +3807,9 @@ Song11_Sub_E062:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DCC:DDC8| db $EF : dw Song11_Sub_E06D : db $01.
+; The source line is |1B8E12:DE0E| db $EF : dw Song11_Sub_E06D : db $01.
+; The source line is |1B9000:DFFC| db $EF : dw Song11_Sub_E06D : db $01.
 Song11_Sub_E06D:
 |1B9071:E06D| db $24 ; duration
 |1B9072:E06E| db $C9 ; rest
@@ -3607,6 +3825,9 @@ Song11_Sub_E06D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DD4:DDD0| db $EF : dw Song11_Sub_E078 : db $02.
+; The source line is |1B8E1A:DE16| db $EF : dw Song11_Sub_E078 : db $02.
+; The source line is |1B9008:E004| db $EF : dw Song11_Sub_E078 : db $02.
 Song11_Sub_E078:
 |1B907C:E078| db $0C, $5F ; duration, params
 |1B907E:E07A| db $97 ; play note B2
@@ -3622,6 +3843,10 @@ Song11_Sub_E078:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DD8:DDD4| db $EF : dw Song11_Sub_E085 : db $02.
+; The source line is |1B8DE0:DDDC| db $EF : dw Song11_Sub_E085 : db $02.
+; The source line is |1B8E1E:DE1A| db $EF : dw Song11_Sub_E085 : db $02.
+; The source line is |1B900C:E008| db $EF : dw Song11_Sub_E085 : db $02.
 Song11_Sub_E085:
 |1B9089:E085| db $0C, $5F ; duration, params
 |1B908B:E087| db $96 ; play note A#2
@@ -3637,6 +3862,9 @@ Song11_Sub_E085:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DDC:DDD8| db $EF : dw Song11_Sub_E092 : db $02.
+; The source line is |1B8E22:DE1E| db $EF : dw Song11_Sub_E092 : db $02.
+; The source line is |1B9010:E00C| db $EF : dw Song11_Sub_E092 : db $02.
 Song11_Sub_E092:
 |1B9096:E092| db $0C, $5F ; duration, params
 |1B9098:E094| db $95 ; play note A2
@@ -3652,6 +3880,8 @@ Song11_Sub_E092:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8DF0:DDEC| db $EF : dw Song11_Sub_E09F : db $01.
+; The source line is |1B8FDE:DFDA| db $EF : dw Song11_Sub_E09F : db $01.
 Song11_Sub_E09F:
 |1B90A3:E09F| db $0C ; duration
 |1B90A4:E0A0| db $C9 ; rest
@@ -3667,6 +3897,8 @@ Song11_Sub_E09F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8E16:DE12| db $EF : dw Song11_Sub_E0AA : db $01.
+; The source line is |1B9004:E000| db $EF : dw Song11_Sub_E0AA : db $01.
 Song11_Sub_E0AA:
 |1B90AE:E0AA| db $24 ; duration
 |1B90AF:E0AB| db $C9 ; rest
@@ -3682,6 +3914,8 @@ Song11_Sub_E0AA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8E26:DE22| db $EF : dw Song11_Sub_E0B5 : db $02.
+; The source line is |1B9014:E010| db $EF : dw Song11_Sub_E0B5 : db $02.
 Song11_Sub_E0B5:
 |1B90B9:E0B5| db $0C, $5F ; duration, params
 |1B90BB:E0B7| db $94 ; play note G#2
@@ -3697,6 +3931,8 @@ Song11_Sub_E0B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8EEC:DEE8| db $EF : dw Song11_Sub_E0C2 : db $02.
+; The source line is |1B8FA4:DFA0| db $EF : dw Song11_Sub_E0C2 : db $02.
 Song11_Sub_E0C2:
 |1B90C6:E0C2| db $0C, $5F ; duration, params
 |1B90C8:E0C4| db $9B ; play note D#3
@@ -3712,6 +3948,8 @@ Song11_Sub_E0C2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8EF0:DEEC| db $EF : dw Song11_Sub_E0CF : db $02.
+; The source line is |1B8FA8:DFA4| db $EF : dw Song11_Sub_E0CF : db $02.
 Song11_Sub_E0CF:
 |1B90D3:E0CF| db $0C, $5F ; duration, params
 |1B90D5:E0D1| db $9A ; play note D3
@@ -3727,6 +3965,7 @@ Song11_Sub_E0CF:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8F08:DF04| db $EF : dw Song11_Sub_E0DC : db $02.
 Song11_Sub_E0DC:
 |1B90E0:E0DC| db $9E ; play note F#3
 |1B90E1:E0DD| db $9E ; play note F#3
@@ -3740,6 +3979,8 @@ Song11_Sub_E0DC:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8F0E:DF0A| db $EF : dw Song11_Sub_E0E5 : db $01.
+; The source line is |1B8FB4:DFB0| db $EF : dw Song11_Sub_E0E5 : db $01.
 Song11_Sub_E0E5:
 |1B90E9:E0E5| db $3C, $7D ; duration, params
 |1B90EB:E0E7| db $A2 ; play note A#3
@@ -3755,6 +3996,8 @@ Song11_Sub_E0E5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8F28:DF24| db $EF : dw Song11_Sub_E0F1 : db $01.
+; The source line is |1B8FCE:DFCA| db $EF : dw Song11_Sub_E0F1 : db $01.
 Song11_Sub_E0F1:
 |1B90F5:E0F1| db $E0, $11 ; set instrument - trumpet
 |1B90F7:E0F3| db $ED, $00 ; set channel volume
@@ -3800,6 +4043,7 @@ Song11_Sub_E0F1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8FAC:DFA8| db $EF : dw Song11_Sub_E120 : db $02.
 Song11_Sub_E120:
 |1B9124:E120| db $0C, $5F ; duration, params
 |1B9126:E122| db $99 ; play note C#3
@@ -3815,6 +4059,7 @@ Song11_Sub_E120:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B8FB0:DFAC| db $EF : dw Song11_Sub_E12D : db $02.
 Song11_Sub_E12D:
 |1B9131:E12D| db $0C, $5F ; duration, params
 |1B9133:E12F| db $98 ; play note C3
@@ -3830,15 +4075,18 @@ Song11_Sub_E12D:
 
 ;===================================================================================================
 
+; The pointer table entries are |1B8026:D022| dw Song12_Cave and |1B8032:D02E| dw Song12_Cave.
 Song12_Cave:
 |1B913E:E13A| dw Song12_Segment0
 
+; The pointer table entry is |1B9144:E140| dw $00FF, Song12_Loop.
 Song12_Loop:
 |1B9140:E13C| dw Song12_Segment1
 |1B9142:E13E| dw Song12_Segment2
 |1B9144:E140| dw $00FF, Song12_Loop ; Loop point
 |1B9148:E144| dw $0000
 
+; The pointer table entry is |1B9140:E13C| dw Song12_Segment1.
 Song12_Segment1:
 |1B914A:E146| dw Song12_Segment1_Track0
 |1B914C:E148| dw Song12_Segment1_Track1
@@ -3849,6 +4097,7 @@ Song12_Segment1:
 |1B9156:E152| dw Song12_Segment1_Track6
 |1B9158:E154| dw $0000
 
+; The pointer table entry is |1B913E:E13A| dw Song12_Segment0.
 Song12_Segment0:
 |1B915A:E156| dw Song12_Segment0_Track0
 |1B915C:E158| dw Song12_Segment0_Track1
@@ -3859,6 +4108,7 @@ Song12_Segment0:
 |1B9166:E162| dw $0000
 |1B9168:E164| dw $0000
 
+; The pointer table entry is |1B9142:E13E| dw Song12_Segment2.
 Song12_Segment2:
 |1B916A:E166| dw Song12_Segment2_Track0
 |1B916C:E168| dw Song12_Segment2_Track1
@@ -3871,6 +4121,7 @@ Song12_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B914A:E146| dw Song12_Segment1_Track0.
 Song12_Segment1_Track0:
 |1B917A:E176| db $ED, $C8 ; set channel volume
 |1B917C:E178| db $E0, $0A ; set instrument - strings B
@@ -3881,6 +4132,7 @@ Song12_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B914C:E148| dw Song12_Segment1_Track1.
 Song12_Segment1_Track1:
 |1B9189:E185| db $E0, $0A ; set instrument - strings B
 |1B918B:E187| db $ED, $C8 ; set channel volume
@@ -3890,6 +4142,7 @@ Song12_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B914E:E14A| dw Song12_Segment1_Track2.
 Song12_Segment1_Track2:
 |1B9197:E193| db $E0, $11 ; set instrument - trumpet
 |1B9199:E195| db $ED, $C8 ; set channel volume
@@ -3914,6 +4167,7 @@ Song12_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9150:E14C| dw Song12_Segment1_Track3.
 Song12_Segment1_Track3:
 |1B91B2:E1AE| db $E0, $11 ; set instrument - trumpet
 |1B91B4:E1B0| db $ED, $C8 ; set channel volume
@@ -3938,6 +4192,7 @@ Song12_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9152:E14E| dw Song12_Segment1_Track4.
 Song12_Segment1_Track4:
 |1B91CD:E1C9| db $E0, $02 ; set instrument - timpani
 |1B91CF:E1CB| db $ED, $C8 ; set channel volume
@@ -3949,6 +4204,7 @@ Song12_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9154:E150| dw Song12_Segment1_Track5.
 Song12_Segment1_Track5:
 |1B91DA:E1D6| db $E0, $10 ; set instrument - splash
 |1B91DC:E1D8| db $ED, $C8 ; set channel volume
@@ -4000,6 +4256,7 @@ Song12_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9156:E152| dw Song12_Segment1_Track6.
 Song12_Segment1_Track6:
 |1B921D:E219| db $E0, $10 ; set instrument - splash
 |1B921F:E21B| db $ED, $C8 ; set channel volume
@@ -4051,6 +4308,7 @@ Song12_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B915A:E156| dw Song12_Segment0_Track0.
 Song12_Segment0_Track0:
 |1B9260:E25C| db $FA, $19 ; set base percussion sample
 |1B9262:E25E| db $E5, $C8 ; set song volume
@@ -4067,6 +4325,7 @@ Song12_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B915C:E158| dw Song12_Segment0_Track1.
 Song12_Segment0_Track1:
 |1B9281:E27D| db $E0, $0A ; set instrument - strings B
 |1B9283:E27F| db $ED, $C8 ; set channel volume
@@ -4076,6 +4335,7 @@ Song12_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B915E:E15A| dw Song12_Segment0_Track2.
 Song12_Segment0_Track2:
 |1B928F:E28B| db $E0, $11 ; set instrument - trumpet
 |1B9291:E28D| db $ED, $C8 ; set channel volume
@@ -4100,6 +4360,7 @@ Song12_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9160:E15C| dw Song12_Segment0_Track3.
 Song12_Segment0_Track3:
 |1B92AA:E2A6| db $E0, $11 ; set instrument - trumpet
 |1B92AC:E2A8| db $ED, $C8 ; set channel volume
@@ -4124,6 +4385,7 @@ Song12_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9162:E15E| dw Song12_Segment0_Track4.
 Song12_Segment0_Track4:
 |1B92C5:E2C1| db $E0, $02 ; set instrument - timpani
 |1B92C7:E2C3| db $ED, $C8 ; set channel volume
@@ -4135,6 +4397,7 @@ Song12_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9164:E160| dw Song12_Segment0_Track5.
 Song12_Segment0_Track5:
 |1B92D2:E2CE| db $E0, $10 ; set instrument - splash
 |1B92D4:E2D0| db $ED, $C8 ; set channel volume
@@ -4183,6 +4446,7 @@ Song12_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B916A:E166| dw Song12_Segment2_Track0.
 Song12_Segment2_Track0:
 |1B9310:E30C| db $ED, $C8 ; set channel volume
 |1B9312:E30E| db $E0, $0A ; set instrument - strings B
@@ -4193,6 +4457,7 @@ Song12_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B916C:E168| dw Song12_Segment2_Track1.
 Song12_Segment2_Track1:
 |1B931F:E31B| db $E0, $0A ; set instrument - strings B
 |1B9321:E31D| db $ED, $C8 ; set channel volume
@@ -4202,6 +4467,7 @@ Song12_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B916E:E16A| dw Song12_Segment2_Track2.
 Song12_Segment2_Track2:
 |1B932D:E329| db $E0, $11 ; set instrument - trumpet
 |1B932F:E32B| db $ED, $C8 ; set channel volume
@@ -4226,6 +4492,7 @@ Song12_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9170:E16C| dw Song12_Segment2_Track3.
 Song12_Segment2_Track3:
 |1B9348:E344| db $E0, $11 ; set instrument - trumpet
 |1B934A:E346| db $ED, $C8 ; set channel volume
@@ -4250,6 +4517,7 @@ Song12_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9172:E16E| dw Song12_Segment2_Track4.
 Song12_Segment2_Track4:
 |1B9363:E35F| db $E0, $02 ; set instrument - timpani
 |1B9365:E361| db $ED, $C8 ; set channel volume
@@ -4261,6 +4529,7 @@ Song12_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9174:E170| dw Song12_Segment2_Track5.
 Song12_Segment2_Track5:
 |1B9370:E36C| db $E0, $10 ; set instrument - splash
 |1B9372:E36E| db $ED, $C8 ; set channel volume
@@ -4312,6 +4581,7 @@ Song12_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9176:E172| dw Song12_Segment2_Track6.
 Song12_Segment2_Track6:
 |1B93B3:E3AF| db $E0, $10 ; set instrument - splash
 |1B93B5:E3B1| db $ED, $C8 ; set channel volume
@@ -4364,6 +4634,8 @@ Song12_Segment2_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9184:E180| db $EF : dw Song12_Sub_E3F3 : db $04.
+; The source line is |1B927C:E278| db $EF : dw Song12_Sub_E3F3 : db $04.
 Song12_Sub_E3F3:
 |1B93F7:E3F3| db $18, $1D ; duration, params
 |1B93F9:E3F5| db $98 ; play note C3
@@ -4377,6 +4649,8 @@ Song12_Sub_E3F3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9193:E18F| db $EF : dw Song12_Sub_E400 : db $04.
+; The source line is |1B928B:E287| db $EF : dw Song12_Sub_E400 : db $04.
 Song12_Sub_E400:
 |1B9404:E400| db $18, $1D ; duration, params
 |1B9406:E402| db $91 ; play note F2
@@ -4390,6 +4664,8 @@ Song12_Sub_E400:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B91D6:E1D2| db $EF : dw Song12_Sub_E40D : db $03.
+; The source line is |1B92CE:E2CA| db $EF : dw Song12_Sub_E40D : db $03.
 Song12_Sub_E40D:
 |1B9411:E40D| db $54 ; duration
 |1B9412:E40E| db $85 ; play note F1
@@ -4399,6 +4675,7 @@ Song12_Sub_E40D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B931A:E316| db $EF : dw Song12_Sub_E412 : db $04.
 Song12_Sub_E412:
 |1B9416:E412| db $18, $1D ; duration, params
 |1B9418:E414| db $99 ; play note C#3
@@ -4412,6 +4689,7 @@ Song12_Sub_E412:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9329:E325| db $EF : dw Song12_Sub_E41F : db $04.
 Song12_Sub_E41F:
 |1B9423:E41F| db $18, $1D ; duration, params
 |1B9425:E421| db $92 ; play note F#2
@@ -4425,6 +4703,7 @@ Song12_Sub_E41F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B936C:E368| db $EF : dw Song12_Sub_E42C : db $03.
 Song12_Sub_E42C:
 |1B9430:E42C| db $54 ; duration
 |1B9431:E42D| db $86 ; play note F#1
@@ -4434,10 +4713,12 @@ Song12_Sub_E42C:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B8028:D024| dw Song13_Fanfare.
 Song13_Fanfare:
 |1B9435:E431| dw Song13_Segment0
 |1B9437:E433| dw $0000 ; Song end
 
+; The pointer table entry is |1B9435:E431| dw Song13_Segment0.
 Song13_Segment0:
 |1B9439:E435| dw Song13_Segment0_Track0
 |1B943B:E437| dw Song13_Segment0_Track1
@@ -4450,6 +4731,7 @@ Song13_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9439:E435| dw Song13_Segment0_Track0.
 Song13_Segment0_Track0:
 |1B9449:E445| db $FA, $15 ; set base percussion sample
 |1B944B:E447| db $E5, $B4 ; set song volume
@@ -4512,6 +4794,7 @@ Song13_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B943B:E437| dw Song13_Segment0_Track1.
 Song13_Segment0_Track1:
 |1B94A3:E49F| db $E0, $11 ; set instrument - trumpet
 |1B94A5:E4A1| db $E3, $1E, $1E, $1E ; enable vibrato
@@ -4556,6 +4839,7 @@ Song13_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B943D:E439| dw Song13_Segment0_Track2.
 Song13_Segment0_Track2:
 |1B94D9:E4D5| db $E0, $0B ; set instrument - trombone
 |1B94DB:E4D7| db $E3, $22, $30, $0A ; enable vibrato
@@ -4633,6 +4917,7 @@ Song13_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B943F:E43B| dw Song13_Segment0_Track3.
 Song13_Segment0_Track3:
 |1B953D:E539| db $E0, $0B ; set instrument - trombone
 |1B953F:E53B| db $E3, $14, $2C, $0A ; enable vibrato
@@ -4710,6 +4995,7 @@ Song13_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9441:E43D| dw Song13_Segment0_Track4.
 Song13_Segment0_Track4:
 |1B95A1:E59D| db $E0, $0B ; set instrument - trombone
 |1B95A3:E59F| db $E3, $19, $32, $0E ; enable vibrato
@@ -4787,6 +5073,7 @@ Song13_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9443:E43F| dw Song13_Segment0_Track5.
 Song13_Segment0_Track5:
 |1B9605:E601| db $E0, $0B ; set instrument - trombone
 |1B9607:E603| db $E3, $1B, $1E, $1C ; enable vibrato
@@ -4843,6 +5130,7 @@ Song13_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9445:E441| dw Song13_Segment0_Track6.
 Song13_Segment0_Track6:
 |1B964F:E64B| db $E0, $0F ; set instrument - harp
 |1B9651:E64D| db $ED, $B4 ; set channel volume
@@ -4894,6 +5182,7 @@ Song13_Segment0_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9447:E443| dw Song13_Segment0_Track7.
 Song13_Segment0_Track7:
 |1B9695:E691| db $E0, $0F ; set instrument - harp
 |1B9697:E693| db $ED, $B4 ; set channel volume
@@ -4950,6 +5239,8 @@ Song13_Segment0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9478:E474| db $EF : dw Song13_Sub_E6DC : db $01.
+; The source line is |1B9628:E624| db $EF : dw Song13_Sub_E6DC : db $01.
 Song13_Sub_E6DC:
 |1B96E0:E6DC| db $48, $48 ; duration, params
 |1B96E2:E6DE| db $C8 ; sustain current note
@@ -4976,17 +5267,20 @@ Song13_Sub_E6DC:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B802A:D026| dw Song14_Sanctuary.
 Song14_Sanctuary:
 |1B96FD:E6F9| dw Song14_Segment0
 |1B96FF:E6FB| dw Song14_Segment1
 |1B9701:E6FD| dw Song14_Segment2
 
+; The pointer table entry is |1B9707:E703| dw $00FF, Song14_Loop.
 Song14_Loop:
 |1B9703:E6FF| dw Song14_Segment3
 |1B9705:E701| dw Song14_Segment4
 |1B9707:E703| dw $00FF, Song14_Loop ; Loop point
 |1B970B:E707| dw $0000
 
+; The pointer table entry is |1B9703:E6FF| dw Song14_Segment3.
 Song14_Segment3:
 |1B970D:E709| dw Song14_Segment3_Track0
 |1B970F:E70B| dw Song14_Segment3_Track1
@@ -4997,6 +5291,7 @@ Song14_Segment3:
 |1B9719:E715| dw $0000
 |1B971B:E717| dw $0000
 
+; The pointer table entry is |1B96FF:E6FB| dw Song14_Segment1.
 Song14_Segment1:
 |1B971D:E719| dw Song14_Segment1_Track0
 |1B971F:E71B| dw Song14_Segment1_Track1
@@ -5007,6 +5302,7 @@ Song14_Segment1:
 |1B9729:E725| dw $0000
 |1B972B:E727| dw $0000
 
+; The pointer table entry is |1B9705:E701| dw Song14_Segment4.
 Song14_Segment4:
 |1B972D:E729| dw Song14_Segment4_Track0
 |1B972F:E72B| dw Song14_Segment4_Track1
@@ -5017,6 +5313,7 @@ Song14_Segment4:
 |1B9739:E735| dw $0000
 |1B973B:E737| dw $0000
 
+; The pointer table entry is |1B9701:E6FD| dw Song14_Segment2.
 Song14_Segment2:
 |1B973D:E739| dw Song14_Segment2_Track0
 |1B973F:E73B| dw Song14_Segment2_Track1
@@ -5027,6 +5324,7 @@ Song14_Segment2:
 |1B9749:E745| dw $0000
 |1B974B:E747| dw $0000
 
+; The pointer table entry is |1B96FD:E6F9| dw Song14_Segment0.
 Song14_Segment0:
 |1B974D:E749| dw Song14_Segment0_Track0
 |1B974F:E74B| dw $0000
@@ -5039,6 +5337,7 @@ Song14_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B970D:E709| dw Song14_Segment3_Track0.
 Song14_Segment3_Track0:
 |1B975D:E759| db $30, $7D ; duration, params
 |1B975F:E75B| db $AB ; play note G4
@@ -5053,6 +5352,7 @@ Song14_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B970F:E70B| dw Song14_Segment3_Track1.
 Song14_Segment3_Track1:
 |1B9768:E764| db $EF : dw Song14_Sub_E906 : db $01 ; call segment subroutine
 |1B976C:E768| db $C9 ; rest
@@ -5068,6 +5368,7 @@ Song14_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9711:E70D| dw Song14_Segment3_Track2.
 Song14_Segment3_Track2:
 |1B9776:E772| db $60, $6D ; duration, params
 |1B9778:E774| db $8C ; play note C2
@@ -5077,6 +5378,7 @@ Song14_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9713:E70F| dw Song14_Segment3_Track3.
 Song14_Segment3_Track3:
 |1B977C:E778| db $60 ; duration
 |1B977D:E779| db $C9 ; rest
@@ -5094,6 +5396,7 @@ Song14_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9715:E711| dw Song14_Segment3_Track4.
 Song14_Segment3_Track4:
 |1B978A:E786| db $60, $6D ; duration, params
 |1B978C:E788| db $98 ; play note C3
@@ -5103,6 +5406,7 @@ Song14_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9717:E713| dw Song14_Segment3_Track5.
 Song14_Segment3_Track5:
 |1B9790:E78C| db $08 ; duration
 |1B9791:E78D| db $C9 ; rest
@@ -5127,6 +5431,7 @@ Song14_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B971D:E719| dw Song14_Segment1_Track0.
 Song14_Segment1_Track0:
 |1B97A5:E7A1| db $ED, $C8 ; set channel volume
 |1B97A7:E7A3| db $E0, $15 ; set instrument - choir
@@ -5148,6 +5453,7 @@ Song14_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B971F:E71B| dw Song14_Segment1_Track1.
 Song14_Segment1_Track1:
 |1B97C1:E7BD| db $ED, $C8 ; set channel volume
 |1B97C3:E7BF| db $E0, $15 ; set instrument - choir
@@ -5169,6 +5475,7 @@ Song14_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9721:E71D| dw Song14_Segment1_Track2.
 Song14_Segment1_Track2:
 |1B97DB:E7D7| db $ED, $C8 ; set channel volume
 |1B97DD:E7D9| db $E0, $15 ; set instrument - choir
@@ -5190,6 +5497,7 @@ Song14_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9723:E71F| dw Song14_Segment1_Track3.
 Song14_Segment1_Track3:
 |1B97FA:E7F6| db $ED, $C8 ; set channel volume
 |1B97FC:E7F8| db $E0, $15 ; set instrument - choir
@@ -5209,6 +5517,7 @@ Song14_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9725:E721| dw Song14_Segment1_Track4.
 Song14_Segment1_Track4:
 |1B9810:E80C| db $ED, $C8 ; set channel volume
 |1B9812:E80E| db $E0, $15 ; set instrument - choir
@@ -5226,6 +5535,7 @@ Song14_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9727:E723| dw Song14_Segment1_Track5.
 Song14_Segment1_Track5:
 |1B9827:E823| db $ED, $A0 ; set channel volume
 |1B9829:E825| db $E0, $15 ; set instrument - choir
@@ -5247,6 +5557,7 @@ Song14_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B972D:E729| dw Song14_Segment4_Track0.
 Song14_Segment4_Track0:
 |1B9846:E842| db $30, $7D ; duration, params
 |1B9848:E844| db $B0 ; play note C5
@@ -5268,6 +5579,7 @@ Song14_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B972F:E72B| dw Song14_Segment4_Track1.
 Song14_Segment4_Track1:
 |1B9858:E854| db $18 ; duration
 |1B9859:E855| db $C9 ; rest
@@ -5306,6 +5618,7 @@ Song14_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9731:E72D| dw Song14_Segment4_Track2.
 Song14_Segment4_Track2:
 |1B987B:E877| db $60, $6D ; duration, params
 |1B987D:E879| db $88 ; play note G#1
@@ -5319,6 +5632,7 @@ Song14_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9733:E72F| dw Song14_Segment4_Track3.
 Song14_Segment4_Track3:
 |1B9885:E881| db $30 ; duration
 |1B9886:E882| db $C9 ; rest
@@ -5357,6 +5671,7 @@ Song14_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9735:E731| dw Song14_Segment4_Track4.
 Song14_Segment4_Track4:
 |1B98A8:E8A4| db $60, $6D ; duration, params
 |1B98AA:E8A6| db $94 ; play note G#2
@@ -5370,6 +5685,7 @@ Song14_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9737:E733| dw Song14_Segment4_Track5.
 Song14_Segment4_Track5:
 |1B98B2:E8AE| db $08 ; duration
 |1B98B3:E8AF| db $C9 ; rest
@@ -5405,6 +5721,7 @@ Song14_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B973D:E739| dw Song14_Segment2_Track0.
 Song14_Segment2_Track0:
 |1B98D2:E8CE| db $30, $7D ; duration, params
 |1B98D4:E8D0| db $AB ; play note G4
@@ -5415,11 +5732,13 @@ Song14_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B973F:E73B| dw Song14_Segment2_Track1.
 Song14_Segment2_Track1:
 |1B98D9:E8D5| db $EF : dw Song14_Sub_E906 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9741:E73D| dw Song14_Segment2_Track2.
 Song14_Segment2_Track2:
 |1B98DD:E8D9| db $60 ; duration
 |1B98DE:E8DA| db $C9 ; rest
@@ -5427,6 +5746,7 @@ Song14_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9743:E73F| dw Song14_Segment2_Track3.
 Song14_Segment2_Track3:
 |1B98E0:E8DC| db $60 ; duration
 |1B98E1:E8DD| db $C9 ; rest
@@ -5434,6 +5754,7 @@ Song14_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9747:E743| dw Song14_Segment2_Track5.
 Song14_Segment2_Track5:
 |1B98E3:E8DF| db $08 ; duration
 |1B98E4:E8E0| db $C9 ; rest
@@ -5450,6 +5771,7 @@ Song14_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B974D:E749| dw Song14_Segment0_Track0.
 Song14_Segment0_Track0:
 |1B98F0:E8EC| db $FA, $18 ; set base percussion sample
 |1B98F2:E8EE| db $E5, $C8 ; set song volume
@@ -5466,6 +5788,8 @@ Song14_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9768:E764| db $EF : dw Song14_Sub_E906 : db $01.
+; The source line is |1B98D9:E8D5| db $EF : dw Song14_Sub_E906 : db $01.
 Song14_Sub_E906:
 |1B990A:E906| db $18 ; duration
 |1B990B:E907| db $C9 ; rest
@@ -5482,6 +5806,8 @@ Song14_Sub_E906:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B97B3:E7AF| db $EF : dw Song14_Sub_E913 : db $01.
+; The source line is |1B9839:E835| db $EF : dw Song14_Sub_E913 : db $01.
 Song14_Sub_E913:
 |1B9917:E913| db $30, $5D ; duration, params
 |1B9919:E915| db $C8 ; sustain current note
@@ -5494,15 +5820,18 @@ Song14_Sub_E913:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B802C:D028| dw Song15_Boss.
 Song15_Boss:
 |1B9922:E91E| dw Song15_Segment0
 
+; The pointer table entry is |1B9928:E924| dw $00FF, Song15_Loop.
 Song15_Loop:
 |1B9924:E920| dw Song15_Segment1
 |1B9926:E922| dw Song15_Segment2
 |1B9928:E924| dw $00FF, Song15_Loop ; Loop point
 |1B992C:E928| dw $0000
 
+; The pointer table entry is |1B9924:E920| dw Song15_Segment1.
 Song15_Segment1:
 |1B992E:E92A| dw Song15_Segment1_Track0
 |1B9930:E92C| dw Song15_Segment1_Track1
@@ -5513,6 +5842,7 @@ Song15_Segment1:
 |1B993A:E936| dw $0000
 |1B993C:E938| dw $0000
 
+; The pointer table entry is |1B9922:E91E| dw Song15_Segment0.
 Song15_Segment0:
 |1B993E:E93A| dw Song15_Segment0_Track0
 |1B9940:E93C| dw Song15_Segment0_Track1
@@ -5533,6 +5863,7 @@ Song15_Unused0:
 |1B995A:E956| dw $0000
 |1B995C:E958| dw $0000
 
+; The pointer table entry is |1B9926:E922| dw Song15_Segment2.
 Song15_Segment2:
 |1B995E:E95A| dw Song15_Segment2_Track0
 |1B9960:E95C| dw Song15_Segment2_Track1
@@ -5545,6 +5876,7 @@ Song15_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B992E:E92A| dw Song15_Segment1_Track0.
 Song15_Segment1_Track0:
 |1B996E:E96A| db $ED, $C8 ; set channel volume
 |1B9970:E96C| db $E0, $02 ; set instrument - timpani
@@ -5562,6 +5894,7 @@ Song15_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9930:E92C| dw Song15_Segment1_Track1.
 Song15_Segment1_Track1:
 |1B9981:E97D| db $ED, $DC ; set channel volume
 |1B9983:E97F| db $E0, $0B ; set instrument - trombone
@@ -5601,6 +5934,7 @@ Song15_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9932:E92E| dw Song15_Segment1_Track2.
 Song15_Segment1_Track2:
 |1B99A7:E9A3| db $ED, $C8 ; set channel volume
 |1B99A9:E9A5| db $E0, $0B ; set instrument - trombone
@@ -5647,6 +5981,7 @@ Song15_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9934:E930| dw Song15_Segment1_Track3.
 Song15_Segment1_Track3:
 |1B99D4:E9D0| db $ED, $C8 ; set channel volume
 |1B99D6:E9D2| db $E0, $0B ; set instrument - trombone
@@ -5693,6 +6028,7 @@ Song15_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9936:E932| dw Song15_Segment1_Track4.
 Song15_Segment1_Track4:
 |1B9A01:E9FD| db $ED, $AA ; set channel volume
 |1B9A03:E9FF| db $E0, $14 ; set instrument - snare B
@@ -5719,6 +6055,7 @@ Song15_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B993E:E93A| dw Song15_Segment0_Track0.
 Song15_Segment0_Track0:
 |1B9A1D:EA19| db $FA, $17 ; set base percussion sample
 |1B9A1F:EA1B| db $E5, $C8 ; set song volume
@@ -5753,6 +6090,7 @@ Song15_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9940:E93C| dw Song15_Segment0_Track1.
 Song15_Segment0_Track1:
 |1B9A4D:EA49| db $ED, $C8 ; set channel volume
 |1B9A4F:EA4B| db $E0, $0B ; set instrument - trombone
@@ -5780,6 +6118,7 @@ Song15_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9942:E93E| dw Song15_Segment0_Track2.
 Song15_Segment0_Track2:
 |1B9A6A:EA66| db $ED, $C8 ; set channel volume
 |1B9A6C:EA68| db $E0, $0B ; set instrument - trombone
@@ -5807,6 +6146,7 @@ Song15_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9944:E940| dw Song15_Segment0_Track3.
 Song15_Segment0_Track3:
 |1B9A87:EA83| db $ED, $C8 ; set channel volume
 |1B9A89:EA85| db $E0, $0B ; set instrument - trombone
@@ -5827,6 +6167,7 @@ Song15_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9946:E942| dw Song15_Segment0_Track4.
 Song15_Segment0_Track4:
 |1B9A9D:EA99| db $ED, $FA ; set channel volume
 |1B9A9F:EA9B| db $E0, $02 ; set instrument - timpani
@@ -5883,6 +6224,7 @@ Song15_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B994E:E94A| dw Song15_Unused0_Track0.
 Song15_Unused0_Track0:
 |1B9ADF:EADB| db $E5, $C8 ; set song volume
 |1B9AE1:EADD| db $E7, $19 ; set song tempo
@@ -5902,6 +6244,7 @@ Song15_Unused0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9950:E94C| dw Song15_Unused0_Track1.
 Song15_Unused0_Track1:
 |1B9AF6:EAF2| db $ED, $C8 ; set channel volume
 |1B9AF8:EAF4| db $E0, $0B ; set instrument - trombone
@@ -5941,6 +6284,7 @@ Song15_Unused0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9952:E94E| dw Song15_Unused0_Track2.
 Song15_Unused0_Track2:
 |1B9B1C:EB18| db $ED, $C8 ; set channel volume
 |1B9B1E:EB1A| db $E0, $0B ; set instrument - trombone
@@ -5980,6 +6324,7 @@ Song15_Unused0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B995E:E95A| dw Song15_Segment2_Track0.
 Song15_Segment2_Track0:
 |1B9B42:EB3E| db $ED, $C8 ; set channel volume
 |1B9B44:EB40| db $E0, $02 ; set instrument - timpani
@@ -5997,6 +6342,7 @@ Song15_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9960:E95C| dw Song15_Segment2_Track1.
 Song15_Segment2_Track1:
 |1B9B55:EB51| db $ED, $DC ; set channel volume
 |1B9B57:EB53| db $E0, $0B ; set instrument - trombone
@@ -6036,6 +6382,7 @@ Song15_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9962:E95E| dw Song15_Segment2_Track2.
 Song15_Segment2_Track2:
 |1B9B7B:EB77| db $ED, $C8 ; set channel volume
 |1B9B7D:EB79| db $E0, $0B ; set instrument - trombone
@@ -6082,6 +6429,7 @@ Song15_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9964:E960| dw Song15_Segment2_Track3.
 Song15_Segment2_Track3:
 |1B9BA8:EBA4| db $ED, $C8 ; set channel volume
 |1B9BAA:EBA6| db $E0, $0B ; set instrument - trombone
@@ -6128,6 +6476,7 @@ Song15_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9966:E962| dw Song15_Segment2_Track4.
 Song15_Segment2_Track4:
 |1B9BD5:EBD1| db $ED, $AA ; set channel volume
 |1B9BD7:EBD3| db $E0, $14 ; set instrument - snare B
@@ -6155,6 +6504,9 @@ Song15_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B997C:E978| db $EF : dw Song15_Sub_EBEE : db $03.
+; The source line is |1B9AF1:EAED| db $EF : dw Song15_Sub_EBEE : db $03.
+; The source line is |1B9B50:EB4C| db $EF : dw Song15_Sub_EBEE : db $03.
 Song15_Sub_EBEE:
 |1B9BF2:EBEE| db $8E ; play note D2
 |1B9BF3:EBEF| db $89 ; play note A1
@@ -6168,6 +6520,8 @@ Song15_Sub_EBEE:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9A19:EA15| db $EF : dw Song15_Sub_EBF7 : db $03.
+; The source line is |1B9BED:EBE9| db $EF : dw Song15_Sub_EBF7 : db $03.
 Song15_Sub_EBF7:
 |1B9BFB:EBF7| db $04 ; duration
 |1B9BFC:EBF8| db $A8 ; play note E4
@@ -6192,9 +6546,11 @@ Song15_Sub_EBF7:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B802E:D02A| dw Song16_CrystalDungeon.
 Song16_CrystalDungeon:
 |1B9C0F:EC0B| dw Song16_Segment0
 
+; The pointer table entry is |1B9C1B:EC17| dw $00FF, Song16_Loop.
 Song16_Loop:
 |1B9C11:EC0D| dw Song16_Segment1
 |1B9C13:EC0F| dw Song16_Segment2
@@ -6204,6 +6560,7 @@ Song16_Loop:
 |1B9C1B:EC17| dw $00FF, Song16_Loop ; Loop point
 |1B9C1F:EC1B| dw $0000
 
+; The pointer table entry is |1B9C11:EC0D| dw Song16_Segment1.
 Song16_Segment1:
 |1B9C21:EC1D| dw Song16_Segment1_Track0
 |1B9C23:EC1F| dw Song16_Segment1_Track1
@@ -6214,6 +6571,7 @@ Song16_Segment1:
 |1B9C2D:EC29| dw $0000
 |1B9C2F:EC2B| dw $0000
 
+; The pointer table entry is |1B9C0F:EC0B| dw Song16_Segment0.
 Song16_Segment0:
 |1B9C31:EC2D| dw Song16_Segment0_Track0
 |1B9C33:EC2F| dw Song16_Segment0_Track1
@@ -6224,6 +6582,7 @@ Song16_Segment0:
 |1B9C3D:EC39| dw $0000
 |1B9C3F:EC3B| dw $0000
 
+; The pointer table entry is |1B9C13:EC0F| dw Song16_Segment2.
 Song16_Segment2:
 |1B9C41:EC3D| dw Song16_Segment2_Track0
 |1B9C43:EC3F| dw Song16_Segment2_Track1
@@ -6234,6 +6593,7 @@ Song16_Segment2:
 |1B9C4D:EC49| dw $0000
 |1B9C4F:EC4B| dw $0000
 
+; The pointer table entry is |1B9C15:EC11| dw Song16_Segment3.
 Song16_Segment3:
 |1B9C51:EC4D| dw Song16_Segment3_Track0
 |1B9C53:EC4F| dw Song16_Segment3_Track1
@@ -6244,6 +6604,7 @@ Song16_Segment3:
 |1B9C5D:EC59| dw $0000
 |1B9C5F:EC5B| dw $0000
 
+; The pointer table entry is |1B9C17:EC13| dw Song16_Segment4.
 Song16_Segment4:
 |1B9C61:EC5D| dw Song16_Segment4_Track0
 |1B9C63:EC5F| dw Song16_Segment4_Track1
@@ -6254,6 +6615,7 @@ Song16_Segment4:
 |1B9C6D:EC69| dw $0000
 |1B9C6F:EC6B| dw $0000
 
+; The pointer table entry is |1B9C19:EC15| dw Song16_Segment5.
 Song16_Segment5:
 |1B9C71:EC6D| dw Song16_Segment5_Track0
 |1B9C73:EC6F| dw Song16_Segment5_Track1
@@ -6266,6 +6628,7 @@ Song16_Segment5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C21:EC1D| dw Song16_Segment1_Track0.
 Song16_Segment1_Track0:
 |1B9C81:EC7D| db $E0, $09 ; set instrument - strings A
 |1B9C83:EC7F| db $ED, $C8 ; set channel volume
@@ -6274,6 +6637,7 @@ Song16_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C23:EC1F| dw Song16_Segment1_Track1.
 Song16_Segment1_Track1:
 |1B9C8A:EC86| db $E0, $09 ; set instrument - strings A
 |1B9C8C:EC88| db $ED, $C8 ; set channel volume
@@ -6281,6 +6645,7 @@ Song16_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C25:EC21| dw Song16_Segment1_Track2.
 Song16_Segment1_Track2:
 |1B9C92:EC8E| db $E0, $09 ; set instrument - strings A
 |1B9C94:EC90| db $ED, $F0 ; set channel volume
@@ -6298,6 +6663,7 @@ Song16_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C27:EC23| dw Song16_Segment1_Track3.
 Song16_Segment1_Track3:
 |1B9CA9:ECA5| db $E0, $09 ; set instrument - strings A
 |1B9CAB:ECA7| db $ED, $C8 ; set channel volume
@@ -6309,6 +6675,7 @@ Song16_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C29:EC25| dw Song16_Segment1_Track4.
 Song16_Segment1_Track4:
 |1B9CB9:ECB5| db $E0, $09 ; set instrument - strings A
 |1B9CBB:ECB7| db $ED, $B4 ; set channel volume
@@ -6326,6 +6693,7 @@ Song16_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C31:EC2D| dw Song16_Segment0_Track0.
 Song16_Segment0_Track0:
 |1B9CD0:ECCC| db $FA, $19 ; set base percussion sample
 |1B9CD2:ECCE| db $E5, $50 ; set song volume
@@ -6342,6 +6710,7 @@ Song16_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C33:EC2F| dw Song16_Segment0_Track1.
 Song16_Segment0_Track1:
 |1B9CF0:ECEC| db $E0, $09 ; set instrument - strings A
 |1B9CF2:ECEE| db $ED, $C8 ; set channel volume
@@ -6350,6 +6719,7 @@ Song16_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C41:EC3D| dw Song16_Segment2_Track0.
 Song16_Segment2_Track0:
 |1B9CFA:ECF6| db $E0, $09 ; set instrument - strings A
 |1B9CFC:ECF8| db $ED, $C8 ; set channel volume
@@ -6406,6 +6776,7 @@ Song16_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C43:EC3F| dw Song16_Segment2_Track1.
 Song16_Segment2_Track1:
 |1B9D43:ED3F| db $E0, $09 ; set instrument - strings A
 |1B9D45:ED41| db $ED, $C8 ; set channel volume
@@ -6461,6 +6832,7 @@ Song16_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C45:EC41| dw Song16_Segment2_Track2.
 Song16_Segment2_Track2:
 |1B9D8B:ED87| db $30 ; duration
 |1B9D8C:ED88| db $C9 ; rest
@@ -6475,6 +6847,7 @@ Song16_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C47:EC43| dw Song16_Segment2_Track3.
 Song16_Segment2_Track3:
 |1B9D9C:ED98| db $EF : dw Song16_Sub_F0B5 : db $01 ; call segment subroutine
 |1B9DA0:ED9C| db $48 ; duration
@@ -6492,6 +6865,7 @@ Song16_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C49:EC45| dw Song16_Segment2_Track4.
 Song16_Segment2_Track4:
 |1B9DAC:EDA8| db $38 ; duration
 |1B9DAD:EDA9| db $C9 ; rest
@@ -6506,6 +6880,7 @@ Song16_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C51:EC4D| dw Song16_Segment3_Track0.
 Song16_Segment3_Track0:
 |1B9DBD:EDB9| db $E0, $09 ; set instrument - strings A
 |1B9DBF:EDBB| db $ED, $B4 ; set channel volume
@@ -6610,6 +6985,7 @@ Song16_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C53:EC4F| dw Song16_Segment3_Track1.
 Song16_Segment3_Track1:
 |1B9E46:EE42| db $E0, $09 ; set instrument - strings A
 |1B9E48:EE44| db $ED, $B4 ; set channel volume
@@ -6664,6 +7040,7 @@ Song16_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C55:EC51| dw Song16_Segment3_Track2.
 Song16_Segment3_Track2:
 |1B9E8E:EE8A| db $30 ; duration
 |1B9E8F:EE8B| db $C9 ; rest
@@ -6686,6 +7063,7 @@ Song16_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C57:EC53| dw Song16_Segment3_Track3.
 Song16_Segment3_Track3:
 |1B9EA4:EEA0| db $30 ; duration
 |1B9EA5:EEA1| db $C9 ; rest
@@ -6730,6 +7108,7 @@ Song16_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C59:EC55| dw Song16_Segment3_Track4.
 Song16_Segment3_Track4:
 |1B9ECD:EEC9| db $38 ; duration
 |1B9ECE:EECA| db $C9 ; rest
@@ -6752,6 +7131,7 @@ Song16_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C5B:EC57| dw Song16_Segment3_Track5.
 Song16_Segment3_Track5:
 |1B9EE3:EEDF| db $E0, $09 ; set instrument - strings A
 |1B9EE5:EEE1| db $ED, $F0 ; set channel volume
@@ -6774,6 +7154,7 @@ Song16_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C61:EC5D| dw Song16_Segment4_Track0.
 Song16_Segment4_Track0:
 |1B9EFC:EEF8| db $06, $69 ; duration, params
 |1B9EFE:EEFA| db $AE ; play note A#4
@@ -6797,6 +7178,7 @@ Song16_Segment4_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C63:EC5F| dw Song16_Segment4_Track1.
 Song16_Segment4_Track1:
 |1B9F13:EF0F| db $06, $69 ; duration, params
 |1B9F15:EF11| db $A8 ; play note E4
@@ -6819,6 +7201,7 @@ Song16_Segment4_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C65:EC61| dw Song16_Segment4_Track2.
 Song16_Segment4_Track2:
 |1B9F29:EF25| db $30, $6D ; duration, params
 |1B9F2B:EF27| db $C8 ; sustain current note
@@ -6838,6 +7221,7 @@ Song16_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C67:EC63| dw Song16_Segment4_Track3.
 Song16_Segment4_Track3:
 |1B9F39:EF35| db $60, $68 ; duration, params
 |1B9F3B:EF37| db $C8 ; sustain current note
@@ -6858,6 +7242,7 @@ Song16_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C69:EC65| dw Song16_Segment4_Track4.
 Song16_Segment4_Track4:
 |1B9F4B:EF47| db $38, $6D ; duration, params
 |1B9F4D:EF49| db $C8 ; sustain current note
@@ -6878,6 +7263,7 @@ Song16_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C6B:EC67| dw Song16_Segment4_Track5.
 Song16_Segment4_Track5:
 |1B9F5C:EF58| db $60, $68 ; duration, params
 |1B9F5E:EF5A| db $C8 ; sustain current note
@@ -6894,6 +7280,7 @@ Song16_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C71:EC6D| dw Song16_Segment5_Track0.
 Song16_Segment5_Track0:
 |1B9F6A:EF66| db $06, $6B ; duration, params
 |1B9F6C:EF68| db $AF ; play note B4
@@ -6922,11 +7309,13 @@ Song16_Segment5_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C73:EC6F| dw Song16_Segment5_Track1.
 Song16_Segment5_Track1:
 |1B9F8B:EF87| db $EF : dw Song16_Sub_F028 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C75:EC71| dw Song16_Segment5_Track2.
 Song16_Segment5_Track2:
 |1B9F8F:EF8B| db $60, $7D ; duration, params
 |1B9F91:EF8D| db $A8 ; play note E4
@@ -6936,6 +7325,7 @@ Song16_Segment5_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C77:EC73| dw Song16_Segment5_Track3.
 Song16_Segment5_Track3:
 |1B9F95:EF91| db $60, $6D ; duration, params
 |1B9F97:EF93| db $99 ; play note C#3
@@ -6945,6 +7335,7 @@ Song16_Segment5_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C79:EC75| dw Song16_Segment5_Track4.
 Song16_Segment5_Track4:
 |1B9F9B:EF97| db $08 ; duration
 |1B9F9C:EF98| db $C9 ; rest
@@ -6957,6 +7348,7 @@ Song16_Segment5_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1B9C7B:EC77| dw Song16_Segment5_Track5.
 Song16_Segment5_Track5:
 |1B9FA4:EFA0| db $60, $6D ; duration, params
 |1B9FA6:EFA2| db $9F ; play note G3
@@ -6967,6 +7359,9 @@ Song16_Segment5_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9C85:EC81| db $EF : dw Song16_Sub_EFA7 : db $01.
+; The source line is |1B9CEB:ECE7| db $EF : dw Song16_Sub_EFA7 : db $01.
+; The source line is |1B9CFE:ECFA| db $EF : dw Song16_Sub_EFA7 : db $01.
 Song16_Sub_EFA7:
 |1B9FAB:EFA7| db $06, $6D ; duration, params
 |1B9FAD:EFA9| db $AF ; play note B4
@@ -7068,6 +7463,10 @@ Song16_Sub_EFA7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9C8E:EC8A| db $EF : dw Song16_Sub_F028 : db $01.
+; The source line is |1B9CF6:ECF2| db $EF : dw Song16_Sub_F028 : db $01.
+; The source line is |1B9D47:ED43| db $EF : dw Song16_Sub_F028 : db $01.
+; The source line is |1B9F8B:EF87| db $EF : dw Song16_Sub_F028 : db $01.
 Song16_Sub_F028:
 |1BA02C:F028| db $06, $6D ; duration, params
 |1BA02E:F02A| db $A9 ; play note F4
@@ -7169,6 +7568,10 @@ Song16_Sub_F028:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9CA3:EC9F| db $EF : dw Song16_Sub_F0A9 : db $01.
+; The source line is |1B9CCA:ECC6| db $EF : dw Song16_Sub_F0A9 : db $01.
+; The source line is |1B9D92:ED8E| db $EF : dw Song16_Sub_F0A9 : db $01.
+; The source line is |1B9DB3:EDAF| db $EF : dw Song16_Sub_F0A9 : db $01.
 Song16_Sub_F0A9:
 |1BA0AD:F0A9| db $30 ; duration
 |1BA0AE:F0AA| db $9F ; play note G3
@@ -7185,6 +7588,8 @@ Song16_Sub_F0A9:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9CB3:ECAF| db $EF : dw Song16_Sub_F0B5 : db $01.
+; The source line is |1B9D9C:ED98| db $EF : dw Song16_Sub_F0B5 : db $01.
 Song16_Sub_F0B5:
 |1BA0B9:F0B5| db $30 ; duration
 |1BA0BA:F0B6| db $C9 ; rest
@@ -7207,6 +7612,8 @@ Song16_Sub_F0B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9D96:ED92| db $EF : dw Song16_Sub_F0C8 : db $01.
+; The source line is |1B9DB7:EDB3| db $EF : dw Song16_Sub_F0C8 : db $01.
 Song16_Sub_F0C8:
 |1BA0CC:F0C8| db $48 ; duration
 |1BA0CD:F0C9| db $C8 ; sustain current note
@@ -7222,6 +7629,7 @@ Song16_Sub_F0C8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9E41:EE3D| db $EF : dw Song16_Sub_F0D3 : db $04.
 Song16_Sub_F0D3:
 |1BA0D7:F0D3| db $AF ; play note B4
 |1BA0D8:F0D4| db $AF ; play note B4
@@ -7243,6 +7651,7 @@ Song16_Sub_F0D3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9E6A:EE66| db $EF : dw Song16_Sub_F0E4 : db $01.
 Song16_Sub_F0E4:
 |1BA0E8:F0E4| db $06, $6D ; duration, params
 |1BA0EA:F0E6| db $AC ; play note G#4
@@ -7296,6 +7705,7 @@ Song16_Sub_F0E4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9E8A:EE86| db $EF : dw Song16_Sub_F125 : db $04.
 Song16_Sub_F125:
 |1BA129:F125| db $A9 ; play note F4
 |1BA12A:F126| db $A9 ; play note F4
@@ -7317,6 +7727,8 @@ Song16_Sub_F125:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9E95:EE91| db $EF : dw Song16_Sub_F136 : db $01.
+; The source line is |1B9ED4:EED0| db $EF : dw Song16_Sub_F136 : db $01.
 Song16_Sub_F136:
 |1BA13A:F136| db $30 ; duration
 |1BA13B:F137| db $A3 ; play note B3
@@ -7345,6 +7757,7 @@ Song16_Sub_F136:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9F0E:EF0A| db $EF : dw Song16_Sub_F14E : db $03.
 Song16_Sub_F14E:
 |1BA152:F14E| db $AE ; play note A#4
 |1BA153:F14F| db $AE ; play note A#4
@@ -7366,6 +7779,7 @@ Song16_Sub_F14E:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9F25:EF21| db $EF : dw Song16_Sub_F15F : db $03.
 Song16_Sub_F15F:
 |1BA163:F15F| db $A8 ; play note E4
 |1BA164:F160| db $A8 ; play note E4
@@ -7387,6 +7801,7 @@ Song16_Sub_F15F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1B9F86:EF82| db $EF : dw Song16_Sub_F170 : db $01.
 Song16_Sub_F170:
 |1BA174:F170| db $06, $6D ; duration, params
 |1BA176:F172| db $AE ; play note A#4
@@ -7464,12 +7879,14 @@ Song16_Sub_F170:
 
 ;===================================================================================================
 
+; The pointer table entries are |1B8030:D02C| dw Song17_Shop and |1BA1D9:F1D5| dw $00FF, Song17_Shop.
 Song17_Shop:
 |1BA1D5:F1D1| dw Song17_Segment0
 |1BA1D7:F1D3| dw Song17_Segment1
 |1BA1D9:F1D5| dw $00FF, Song17_Shop ; Loop point
 |1BA1DD:F1D9| dw $0000
 
+; The pointer table entry is |1BA1D7:F1D3| dw Song17_Segment1.
 Song17_Segment1:
 |1BA1DF:F1DB| dw Song17_Segment1_Track0
 |1BA1E1:F1DD| dw Song17_Segment1_Track1
@@ -7480,6 +7897,7 @@ Song17_Segment1:
 |1BA1EB:F1E7| dw $0000
 |1BA1ED:F1E9| dw $0000
 
+; The pointer table entry is |1BA1D5:F1D1| dw Song17_Segment0.
 Song17_Segment0:
 |1BA1EF:F1EB| dw Song17_Segment0_Track0
 |1BA1F1:F1ED| dw $0000
@@ -7492,6 +7910,7 @@ Song17_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA1DF:F1DB| dw Song17_Segment1_Track0.
 Song17_Segment1_Track0:
 |1BA1FF:F1FB| db $EF : dw Song17_Sub_F272 : db $01 ; call segment subroutine
 |1BA203:F1FF| db $C8 ; sustain current note
@@ -7505,6 +7924,7 @@ Song17_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA1E1:F1DD| dw Song17_Segment1_Track1.
 Song17_Segment1_Track1:
 |1BA20E:F20A| db $E0, $0E ; set instrument - chimes
 |1BA210:F20C| db $ED, $64 ; set channel volume
@@ -7537,6 +7957,7 @@ Song17_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA1E3:F1DF| dw Song17_Segment1_Track2.
 Song17_Segment1_Track2:
 |1BA230:F22C| db $E0, $0F ; set instrument - harp
 |1BA232:F22E| db $ED, $A0 ; set channel volume
@@ -7562,6 +7983,7 @@ Song17_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA1E5:F1E1| dw Song17_Segment1_Track3.
 Song17_Segment1_Track3:
 |1BA24E:F24A| db $E0, $0E ; set instrument - chimes
 |1BA250:F24C| db $ED, $E6 ; set channel volume
@@ -7570,6 +7992,7 @@ Song17_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA1EF:F1EB| dw Song17_Segment0_Track0.
 Song17_Segment0_Track0:
 |1BA25A:F256| db $FA, $19 ; set base percussion sample
 |1BA25C:F258| db $EF : dw Song17_Sub_F272 : db $01 ; call segment subroutine
@@ -7579,6 +8002,7 @@ Song17_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA1F5:F1F1| dw Song17_Segment0_Track3.
 Song17_Segment0_Track3:
 |1BA269:F265| db $E0, $0E ; set instrument - chimes
 |1BA26B:F267| db $ED, $E6 ; set channel volume
@@ -7588,6 +8012,8 @@ Song17_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA1FF:F1FB| db $EF : dw Song17_Sub_F272 : db $01.
+; The source line is |1BA25C:F258| db $EF : dw Song17_Sub_F272 : db $01.
 Song17_Sub_F272:
 |1BA276:F272| db $E5, $B4 ; set song volume
 |1BA278:F274| db $E7, $1F ; set song tempo
@@ -7607,6 +8033,8 @@ Song17_Sub_F272:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA209:F205| db $EF : dw Song17_Sub_F28F : db $02.
+; The source line is |1BA264:F260| db $EF : dw Song17_Sub_F28F : db $01.
 Song17_Sub_F28F:
 |1BA293:F28F| db $86 ; play note F#1
 |1BA294:F290| db $8A ; play note A#1
@@ -7624,6 +8052,7 @@ Song17_Sub_F28F:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA22C:F228| db $EF : dw Song17_Sub_F29C : db $02.
 Song17_Sub_F29C:
 |1BA2A0:F29C| db $AC ; play note G#4
 |1BA2A1:F29D| db $AC ; play note G#4
@@ -7653,6 +8082,8 @@ Song17_Sub_F29C:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA23E:F23A| db $EF : dw Song17_Sub_F2B5 : db $01.
+; The source line is |1BA24A:F246| db $EF : dw Song17_Sub_F2B5 : db $01.
 Song17_Sub_F2B5:
 |1BA2B9:F2B5| db $B4 ; play note E5
 |1BA2BA:F2B6| db $B8 ; play note G#5
@@ -7674,6 +8105,8 @@ Song17_Sub_F2B5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA252:F24E| db $EF : dw Song17_Sub_F2C6 : db $01.
+; The source line is |1BA26D:F269| db $EF : dw Song17_Sub_F2C6 : db $01.
 Song17_Sub_F2C6:
 |1BA2CA:F2C6| db $06 ; duration
 |1BA2CB:F2C7| db $C9 ; rest
@@ -7706,6 +8139,8 @@ Song17_Sub_F2C6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA256:F252| db $EF : dw Song17_Sub_F2E3 : db $01.
+; The source line is |1BA271:F26D| db $EF : dw Song17_Sub_F2E3 : db $01.
 Song17_Sub_F2E3:
 |1BA2E7:F2E3| db $86 ; play note F#1
 |1BA2E8:F2E4| db $8A ; play note A#1
@@ -7724,6 +8159,7 @@ Song17_Sub_F2E3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA260:F25C| db $EF : dw Song17_Sub_F2F1 : db $01.
 Song17_Sub_F2F1:
 |1BA2F5:F2F1| db $C8 ; sustain current note
 |1BA2F6:F2F2| db $86 ; play note F#1
@@ -7747,9 +8183,11 @@ Song17_Sub_F2F1:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B8034:D030| dw Song19_ZeldaRescue.
 Song19_ZeldaRescue:
 |1BA308:F304| dw Song19_Segment0
 
+; The pointer table entry is |1BA310:F30C| dw $00FF, Song19_Loop.
 Song19_Loop:
 |1BA30A:F306| dw Song19_Segment1
 |1BA30C:F308| dw Song19_Segment2
@@ -7757,6 +8195,7 @@ Song19_Loop:
 |1BA310:F30C| dw $00FF, Song19_Loop ; Loop point
 |1BA314:F310| dw $0000
 
+; The pointer table entry is |1BA30A:F306| dw Song19_Segment1.
 Song19_Segment1:
 |1BA316:F312| dw Song19_Segment1_Track0
 |1BA318:F314| dw Song19_Segment1_Track1
@@ -7767,6 +8206,7 @@ Song19_Segment1:
 |1BA322:F31E| dw $0000
 |1BA324:F320| dw $0000
 
+; The pointer table entry is |1BA30C:F308| dw Song19_Segment2.
 Song19_Segment2:
 |1BA326:F322| dw Song19_Segment2_Track0
 |1BA328:F324| dw Song19_Segment2_Track1
@@ -7777,6 +8217,7 @@ Song19_Segment2:
 |1BA332:F32E| dw $0000
 |1BA334:F330| dw $0000
 
+; The pointer table entry is |1BA30E:F30A| dw Song19_Segment3.
 Song19_Segment3:
 |1BA336:F332| dw Song19_Segment3_Track0
 |1BA338:F334| dw Song19_Segment3_Track1
@@ -7787,6 +8228,7 @@ Song19_Segment3:
 |1BA342:F33E| dw $0000
 |1BA344:F340| dw $0000
 
+; The pointer table entry is |1BA308:F304| dw Song19_Segment0.
 Song19_Segment0:
 |1BA346:F342| dw Song19_Segment0_Track0
 |1BA348:F344| dw Song19_Segment0_Track1
@@ -7799,6 +8241,7 @@ Song19_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA316:F312| dw Song19_Segment1_Track0.
 Song19_Segment1_Track0:
 |1BA356:F352| db $E0, $0A ; set instrument - strings B
 |1BA358:F354| db $E7, $15 ; set song tempo
@@ -7823,6 +8266,7 @@ Song19_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA318:F314| dw Song19_Segment1_Track1.
 Song19_Segment1_Track1:
 |1BA378:F374| db $E0, $0A ; set instrument - strings B
 |1BA37A:F376| db $ED, $64 ; set channel volume
@@ -7840,6 +8284,7 @@ Song19_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA31C:F318| dw Song19_Segment1_Track3.
 Song19_Segment1_Track3:
 |1BA38B:F387| db $E0, $0A ; set instrument - strings B
 |1BA38D:F389| db $ED, $64 ; set channel volume
@@ -7850,6 +8295,7 @@ Song19_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA31E:F31A| dw Song19_Segment1_Track4.
 Song19_Segment1_Track4:
 |1BA39C:F398| db $E0, $0A ; set instrument - strings B
 |1BA39E:F39A| db $ED, $64 ; set channel volume
@@ -7873,6 +8319,7 @@ Song19_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA326:F322| dw Song19_Segment2_Track0.
 Song19_Segment2_Track0:
 |1BA3BB:F3B7| db $30, $7D ; duration, params
 |1BA3BD:F3B9| db $AF ; play note B4
@@ -7886,6 +8333,7 @@ Song19_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA328:F324| dw Song19_Segment2_Track1.
 Song19_Segment2_Track1:
 |1BA3C8:F3C4| db $48, $6D ; duration, params
 |1BA3CA:F3C6| db $98 ; play note C3
@@ -7897,6 +8345,7 @@ Song19_Segment2_Track1:
 |1BA3D0:F3CC| db $95 ; play note A2
 |1BA3D1:F3CD| db $9A ; play note D3
 
+; The pointer table entry is |1BA32A:F326| dw Song19_Segment2_Track2.
 Song19_Segment2_Track2:
 |1BA3D2:F3CE| db $E0, $15 ; set instrument - choir
 |1BA3D4:F3D0| db $ED, $82 ; set channel volume
@@ -7913,11 +8362,13 @@ Song19_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA32C:F328| dw Song19_Segment2_Track3.
 Song19_Segment2_Track3:
 |1BA3E4:F3E0| db $EF : dw Song19_Sub_F537 : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA32E:F32A| dw Song19_Segment2_Track4.
 Song19_Segment2_Track4:
 |1BA3E8:F3E4| db $08 ; duration
 |1BA3E9:F3E5| db $C9 ; rest
@@ -7933,6 +8384,7 @@ Song19_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA336:F332| dw Song19_Segment3_Track0.
 Song19_Segment3_Track0:
 |1BA3F7:F3F3| db $E0, $16 ; set instrument - flute
 |1BA3F9:F3F5| db $EF : dw Song19_Sub_F562 : db $01 ; call segment subroutine
@@ -7941,6 +8393,7 @@ Song19_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA338:F334| dw Song19_Segment3_Track1.
 Song19_Segment3_Track1:
 |1BA3FF:F3FB| db $48, $6D ; duration, params
 |1BA401:F3FD| db $9D ; play note F3
@@ -7957,6 +8410,7 @@ Song19_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA33A:F336| dw Song19_Segment3_Track2.
 Song19_Segment3_Track2:
 |1BA40C:F408| db $E0, $0A ; set instrument - strings B
 |1BA40E:F40A| db $E3, $1C, $1C, $1C ; enable vibrato
@@ -7995,6 +8449,7 @@ Song19_Segment3_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA33C:F338| dw Song19_Segment3_Track3.
 Song19_Segment3_Track3:
 |1BA433:F42F| db $0C ; duration
 |1BA434:F430| db $C9 ; rest
@@ -8041,12 +8496,14 @@ Song19_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA33E:F33A| dw Song19_Segment3_Track4.
 Song19_Segment3_Track4:
 |1BA45E:F45A| db $EF : dw Song19_Sub_F562 : db $01 ; call segment subroutine
 |1BA462:F45E| db $C8 ; sustain current note
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA346:F342| dw Song19_Segment0_Track0.
 Song19_Segment0_Track0:
 |1BA463:F45F| db $FA, $18 ; set base percussion sample
 |1BA465:F461| db $E5, $B4 ; set song volume
@@ -8087,6 +8544,7 @@ Song19_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA348:F344| dw Song19_Segment0_Track1.
 Song19_Segment0_Track1:
 |1BA49B:F497| db $E0, $0A ; set instrument - strings B
 |1BA49D:F499| db $ED, $A0 ; set channel volume
@@ -8120,6 +8578,7 @@ Song19_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA34A:F346| dw Song19_Segment0_Track2.
 Song19_Segment0_Track2:
 |1BA4C0:F4BC| db $E0, $0A ; set instrument - strings B
 |1BA4C2:F4BE| db $ED, $C8 ; set channel volume
@@ -8137,6 +8596,7 @@ Song19_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA34C:F348| dw Song19_Segment0_Track3.
 Song19_Segment0_Track3:
 |1BA4D4:F4D0| db $E0, $0A ; set instrument - strings B
 |1BA4D6:F4D2| db $ED, $C8 ; set channel volume
@@ -8164,6 +8624,7 @@ Song19_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA34E:F34A| dw Song19_Segment0_Track4.
 Song19_Segment0_Track4:
 |1BA4F3:F4EF| db $E0, $0A ; set instrument - strings B
 |1BA4F5:F4F1| db $ED, $C8 ; set channel volume
@@ -8191,6 +8652,7 @@ Song19_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA350:F34C| dw Song19_Segment0_Track5.
 Song19_Segment0_Track5:
 |1BA512:F50E| db $E0, $0A ; set instrument - strings B
 |1BA514:F510| db $ED, $C8 ; set channel volume
@@ -8209,6 +8671,10 @@ Song19_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA36C:F368| db $EF : dw Song19_Sub_F523 : db $01.
+; The source line is |1BA3B0:F3AC| db $EF : dw Song19_Sub_F523 : db $01.
+; The source line is |1BA3C0:F3BC| db $EF : dw Song19_Sub_F523 : db $01.
+; The source line is |1BA3EF:F3EB| db $EF : dw Song19_Sub_F523 : db $01.
 Song19_Sub_F523:
 |1BA527:F523| db $30 ; duration
 |1BA528:F524| db $AD ; play note A4
@@ -8233,6 +8699,8 @@ Song19_Sub_F523:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA398:F394| db $EF : dw Song19_Sub_F537 : db $01.
+; The source line is |1BA3E4:F3E0| db $EF : dw Song19_Sub_F537 : db $01.
 Song19_Sub_F537:
 |1BA53B:F537| db $0C ; duration
 |1BA53C:F538| db $C9 ; rest
@@ -8279,6 +8747,8 @@ Song19_Sub_F537:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA3F9:F3F5| db $EF : dw Song19_Sub_F562 : db $01.
+; The source line is |1BA45E:F45A| db $EF : dw Song19_Sub_F562 : db $01.
 Song19_Sub_F562:
 |1BA566:F562| db $30, $7D ; duration, params
 |1BA568:F564| db $B2 ; play note D5
@@ -8312,15 +8782,18 @@ Song19_Sub_F562:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B8036:D032| dw Song1A_CrystalMaiden.
 Song1A_CrystalMaiden:
 |1BA584:F580| dw Song1A_Segment0
 
+; The pointer table entry is |1BA58A:F586| dw $00FF, Song1A_Loop.
 Song1A_Loop:
 |1BA586:F582| dw Song1A_Segment1
 |1BA588:F584| dw Song1A_Segment2
 |1BA58A:F586| dw $00FF, Song1A_Loop ; Loop point
 |1BA58E:F58A| dw $0000
 
+; The pointer table entry is |1BA586:F582| dw Song1A_Segment1.
 Song1A_Segment1:
 |1BA590:F58C| dw Song1A_Segment1_Track0
 |1BA592:F58E| dw Song1A_Segment1_Track1
@@ -8331,6 +8804,7 @@ Song1A_Segment1:
 |1BA59C:F598| dw Song1A_Segment1_Track6
 |1BA59E:F59A| dw Song1A_Segment1_Track7
 
+; The pointer table entry is |1BA584:F580| dw Song1A_Segment0.
 Song1A_Segment0:
 |1BA5A0:F59C| dw Song1A_Segment0_Track0
 |1BA5A2:F59E| dw Song1A_Segment0_Track1
@@ -8341,6 +8815,7 @@ Song1A_Segment0:
 |1BA5AC:F5A8| dw Song1A_Segment0_Track6
 |1BA5AE:F5AA| dw Song1A_Segment0_Track7
 
+; The pointer table entry is |1BA588:F584| dw Song1A_Segment2.
 Song1A_Segment2:
 |1BA5B0:F5AC| dw Song1A_Segment2_Track0
 |1BA5B2:F5AE| dw Song1A_Segment2_Track1
@@ -8353,6 +8828,7 @@ Song1A_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA590:F58C| dw Song1A_Segment1_Track0.
 Song1A_Segment1_Track0:
 |1BA5C0:F5BC| db $E0, $0A ; set instrument - strings B
 |1BA5C2:F5BE| db $ED, $64 ; set channel volume
@@ -8372,6 +8848,7 @@ Song1A_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA592:F58E| dw Song1A_Segment1_Track1.
 Song1A_Segment1_Track1:
 |1BA5DD:F5D9| db $ED, $78 ; set channel volume
 |1BA5DF:F5DB| db $E1, $14 ; set panning - leaning left
@@ -8407,6 +8884,7 @@ Song1A_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA594:F590| dw Song1A_Segment1_Track2.
 Song1A_Segment1_Track2:
 |1BA607:F603| db $ED, $78 ; set channel volume
 |1BA609:F605| db $E1, $14 ; set panning - leaning left
@@ -8445,6 +8923,7 @@ Song1A_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA596:F592| dw Song1A_Segment1_Track3.
 Song1A_Segment1_Track3:
 |1BA634:F630| db $ED, $78 ; set channel volume
 |1BA636:F632| db $E1, $00 ; set panning - leaning right
@@ -8483,6 +8962,7 @@ Song1A_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA598:F594| dw Song1A_Segment1_Track4.
 Song1A_Segment1_Track4:
 |1BA661:F65D| db $ED, $78 ; set channel volume
 |1BA663:F65F| db $E1, $00 ; set panning - leaning right
@@ -8521,6 +9001,7 @@ Song1A_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA59A:F596| dw Song1A_Segment1_Track5.
 Song1A_Segment1_Track5:
 |1BA68E:F68A| db $E0, $0A ; set instrument - strings B
 |1BA690:F68C| db $ED, $64 ; set channel volume
@@ -8537,6 +9018,7 @@ Song1A_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA59C:F598| dw Song1A_Segment1_Track6.
 Song1A_Segment1_Track6:
 |1BA6A5:F6A1| db $E0, $0A ; set instrument - strings B
 |1BA6A7:F6A3| db $ED, $64 ; set channel volume
@@ -8587,6 +9069,7 @@ Song1A_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA59E:F59A| dw Song1A_Segment1_Track7.
 Song1A_Segment1_Track7:
 |1BA6DC:F6D8| db $E0, $0A ; set instrument - strings B
 |1BA6DE:F6DA| db $ED, $64 ; set channel volume
@@ -8605,6 +9088,7 @@ Song1A_Segment1_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5A0:F59C| dw Song1A_Segment0_Track0.
 Song1A_Segment0_Track0:
 |1BA6F8:F6F4| db $FA, $18 ; set base percussion sample
 |1BA6FA:F6F6| db $E5, $B4 ; set song volume
@@ -8632,6 +9116,7 @@ Song1A_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5A2:F59E| dw Song1A_Segment0_Track1.
 Song1A_Segment0_Track1:
 |1BA728:F724| db $E0, $0E ; set instrument - chimes
 |1BA72A:F726| db $ED, $A0 ; set channel volume
@@ -8656,6 +9141,7 @@ Song1A_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5A4:F5A0| dw Song1A_Segment0_Track2.
 Song1A_Segment0_Track2:
 |1BA742:F73E| db $E0, $0E ; set instrument - chimes
 |1BA744:F740| db $ED, $A0 ; set channel volume
@@ -8686,6 +9172,7 @@ Song1A_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5A6:F5A2| dw Song1A_Segment0_Track3.
 Song1A_Segment0_Track3:
 |1BA762:F75E| db $E0, $0E ; set instrument - chimes
 |1BA764:F760| db $ED, $A0 ; set channel volume
@@ -8716,6 +9203,7 @@ Song1A_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5A8:F5A4| dw Song1A_Segment0_Track4.
 Song1A_Segment0_Track4:
 |1BA782:F77E| db $E0, $0E ; set instrument - chimes
 |1BA784:F780| db $ED, $A0 ; set channel volume
@@ -8745,6 +9233,7 @@ Song1A_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5AA:F5A6| dw Song1A_Segment0_Track5.
 Song1A_Segment0_Track5:
 |1BA7A1:F79D| db $E0, $0E ; set instrument - chimes
 |1BA7A3:F79F| db $ED, $14 ; set channel volume
@@ -8763,6 +9252,7 @@ Song1A_Segment0_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5AC:F5A8| dw Song1A_Segment0_Track6.
 Song1A_Segment0_Track6:
 |1BA7B8:F7B4| db $E0, $0E ; set instrument - chimes
 |1BA7BA:F7B6| db $ED, $14 ; set channel volume
@@ -8781,6 +9271,7 @@ Song1A_Segment0_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5AE:F5AA| dw Song1A_Segment0_Track7.
 Song1A_Segment0_Track7:
 |1BA7CF:F7CB| db $E0, $0E ; set instrument - chimes
 |1BA7D1:F7CD| db $ED, $14 ; set channel volume
@@ -8799,6 +9290,7 @@ Song1A_Segment0_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5B0:F5AC| dw Song1A_Segment2_Track0.
 Song1A_Segment2_Track0:
 |1BA7E6:F7E2| db $EF : dw Song1A_Sub_F8D8 : db $01 ; call segment subroutine
 |1BA7EA:F7E6| db $EF : dw Song1A_Sub_F8E4 : db $01 ; call segment subroutine
@@ -8809,6 +9301,7 @@ Song1A_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5B2:F5AE| dw Song1A_Segment2_Track1.
 Song1A_Segment2_Track1:
 |1BA7F2:F7EE| db $E1, $14 ; set panning - leaning left
 |1BA7F4:F7F0| db $E2, $90, $00 ; initiate gradual panning change
@@ -8843,6 +9336,7 @@ Song1A_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5B4:F5B0| dw Song1A_Segment2_Track2.
 Song1A_Segment2_Track2:
 |1BA81A:F816| db $E1, $14 ; set panning - leaning left
 |1BA81C:F818| db $E2, $90, $00 ; initiate gradual panning change
@@ -8880,6 +9374,7 @@ Song1A_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5B6:F5B2| dw Song1A_Segment2_Track3.
 Song1A_Segment2_Track3:
 |1BA845:F841| db $E1, $00 ; set panning - leaning right
 |1BA847:F843| db $E2, $90, $14 ; initiate gradual panning change
@@ -8917,6 +9412,7 @@ Song1A_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5B8:F5B4| dw Song1A_Segment2_Track4.
 Song1A_Segment2_Track4:
 |1BA870:F86C| db $E1, $00 ; set panning - leaning right
 |1BA872:F86E| db $E2, $90, $14 ; initiate gradual panning change
@@ -8954,6 +9450,7 @@ Song1A_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5BA:F5B6| dw Song1A_Segment2_Track5.
 Song1A_Segment2_Track5:
 |1BA89B:F897| db $EF : dw Song1A_Sub_F8F3 : db $01 ; call segment subroutine
 |1BA89F:F89B| db $A4 ; play note C4
@@ -8965,6 +9462,7 @@ Song1A_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5BC:F5B8| dw Song1A_Segment2_Track6.
 Song1A_Segment2_Track6:
 |1BA8A5:F8A1| db $0C ; duration
 |1BA8A6:F8A2| db $C9 ; rest
@@ -9010,6 +9508,7 @@ Song1A_Segment2_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA5BE:F5BA| dw Song1A_Segment2_Track7.
 Song1A_Segment2_Track7:
 |1BA8CF:F8CB| db $EF : dw Song1A_Sub_F8F8 : db $01 ; call segment subroutine
 |1BA8D3:F8CF| db $EF : dw Song1A_Sub_F8E4 : db $01 ; call segment subroutine
@@ -9021,6 +9520,8 @@ Song1A_Segment2_Track7:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA5CD:F5C9| db $EF : dw Song1A_Sub_F8D8 : db $01.
+; The source line is |1BA7E6:F7E2| db $EF : dw Song1A_Sub_F8D8 : db $01.
 Song1A_Sub_F8D8:
 |1BA8DC:F8D8| db $30, $6D ; duration, params
 |1BA8DE:F8DA| db $AF ; play note B4
@@ -9035,6 +9536,10 @@ Song1A_Sub_F8D8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA5D1:F5CD| db $EF : dw Song1A_Sub_F8E4 : db $01.
+; The source line is |1BA6ED:F6E9| db $EF : dw Song1A_Sub_F8E4 : db $01.
+; The source line is |1BA7EA:F7E6| db $EF : dw Song1A_Sub_F8E4 : db $01.
+; The source line is |1BA8D3:F8CF| db $EF : dw Song1A_Sub_F8E4 : db $01.
 Song1A_Sub_F8E4:
 |1BA8E8:F8E4| db $30 ; duration
 |1BA8E9:F8E5| db $AF ; play note B4
@@ -9054,6 +9559,8 @@ Song1A_Sub_F8E4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA69B:F697| db $EF : dw Song1A_Sub_F8F3 : db $01.
+; The source line is |1BA89B:F897| db $EF : dw Song1A_Sub_F8F3 : db $01.
 Song1A_Sub_F8F3:
 |1BA8F7:F8F3| db $48, $6D ; duration, params
 |1BA8F9:F8F5| db $A4 ; play note C4
@@ -9062,6 +9569,8 @@ Song1A_Sub_F8F3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA6E9:F6E5| db $EF : dw Song1A_Sub_F8F8 : db $01.
+; The source line is |1BA8CF:F8CB| db $EF : dw Song1A_Sub_F8F8 : db $01.
 Song1A_Sub_F8F8:
 |1BA8FC:F8F8| db $08 ; duration
 |1BA8FD:F8F9| db $C9 ; rest
@@ -9078,6 +9587,10 @@ Song1A_Sub_F8F8:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BA711:F70D| db $EF : dw Song1A_Sub_F905 : db $01.
+; The source line is |1BA7A7:F7A3| db $EF : dw Song1A_Sub_F905 : db $01.
+; The source line is |1BA7BE:F7BA| db $EF : dw Song1A_Sub_F905 : db $01.
+; The source line is |1BA7D5:F7D1| db $EF : dw Song1A_Sub_F905 : db $01.
 Song1A_Sub_F905:
 |1BA909:F905| db $60 ; duration
 |1BA90A:F906| db $C9 ; rest
@@ -9086,15 +9599,18 @@ Song1A_Sub_F905:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B8038:D034| dw Song1B_BigFairy.
 Song1B_BigFairy:
 |1BA90D:F909| dw Song1B_Segment0
 
+; The pointer table entry is |1BA913:F90F| dw $00FF, Song1B_Loop.
 Song1B_Loop:
 |1BA90F:F90B| dw Song1B_Segment1
 |1BA911:F90D| dw Song1B_Segment2
 |1BA913:F90F| dw $00FF, Song1B_Loop ; Loop point
 |1BA917:F913| dw $0000
 
+; The pointer table entry is |1BA90F:F90B| dw Song1B_Segment1.
 Song1B_Segment1:
 |1BA919:F915| dw Song1B_Segment1_Track0
 |1BA91B:F917| dw Song1B_Segment1_Track1
@@ -9105,6 +9621,7 @@ Song1B_Segment1:
 |1BA925:F921| dw Song1B_Segment1_Track6
 |1BA927:F923| dw $0000
 
+; The pointer table entry is |1BA90D:F909| dw Song1B_Segment0.
 Song1B_Segment0:
 |1BA929:F925| dw Song1B_Segment0_Track0
 |1BA92B:F927| dw Song1B_Segment0_Track1
@@ -9115,6 +9632,7 @@ Song1B_Segment0:
 |1BA935:F931| dw $0000
 |1BA937:F933| dw $0000
 
+; The pointer table entry is |1BA911:F90D| dw Song1B_Segment2.
 Song1B_Segment2:
 |1BA939:F935| dw Song1B_Segment2_Track0
 |1BA93B:F937| dw Song1B_Segment2_Track1
@@ -9127,6 +9645,7 @@ Song1B_Segment2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA919:F915| dw Song1B_Segment1_Track0.
 Song1B_Segment1_Track0:
 |1BA949:F945| db $E5, $A0 ; set song volume
 |1BA94B:F947| db $F5, $FF, $28, $28 ; configure EON, EVOLL, EVOLR
@@ -9156,6 +9675,7 @@ Song1B_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA91B:F917| dw Song1B_Segment1_Track1.
 Song1B_Segment1_Track1:
 |1BA96E:F96A| db $E0, $0F ; set instrument - harp
 |1BA970:F96C| db $ED, $8C ; set channel volume
@@ -9183,6 +9703,7 @@ Song1B_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA91D:F919| dw Song1B_Segment1_Track2.
 Song1B_Segment1_Track2:
 |1BA989:F985| db $E0, $0F ; set instrument - harp
 |1BA98B:F987| db $ED, $8C ; set channel volume
@@ -9210,6 +9731,7 @@ Song1B_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA91F:F91B| dw Song1B_Segment1_Track3.
 Song1B_Segment1_Track3:
 |1BA9A4:F9A0| db $E0, $0F ; set instrument - harp
 |1BA9A6:F9A2| db $ED, $8C ; set channel volume
@@ -9237,6 +9759,7 @@ Song1B_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA921:F91D| dw Song1B_Segment1_Track4.
 Song1B_Segment1_Track4:
 |1BA9BF:F9BB| db $E0, $0F ; set instrument - harp
 |1BA9C1:F9BD| db $ED, $C8 ; set channel volume
@@ -9280,6 +9803,7 @@ Song1B_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA923:F91F| dw Song1B_Segment1_Track5.
 Song1B_Segment1_Track5:
 |1BA9EA:F9E6| db $E0, $0F ; set instrument - harp
 |1BA9EC:F9E8| db $ED, $C8 ; set channel volume
@@ -9326,6 +9850,7 @@ Song1B_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA925:F921| dw Song1B_Segment1_Track6.
 Song1B_Segment1_Track6:
 |1BAA18:FA14| db $E0, $0F ; set instrument - harp
 |1BAA1A:FA16| db $ED, $C8 ; set channel volume
@@ -9369,6 +9894,7 @@ Song1B_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA929:F925| dw Song1B_Segment0_Track0.
 Song1B_Segment0_Track0:
 |1BAA43:FA3F| db $FA, $19 ; set base percussion sample
 |1BAA45:FA41| db $E5, $B4 ; set song volume
@@ -9392,6 +9918,7 @@ Song1B_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA92B:F927| dw Song1B_Segment0_Track1.
 Song1B_Segment0_Track1:
 |1BAA65:FA61| db $E0, $0F ; set instrument - harp
 |1BAA67:FA63| db $ED, $B4 ; set channel volume
@@ -9407,6 +9934,7 @@ Song1B_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA92D:F929| dw Song1B_Segment0_Track2.
 Song1B_Segment0_Track2:
 |1BAA74:FA70| db $E0, $0F ; set instrument - harp
 |1BAA76:FA72| db $ED, $B4 ; set channel volume
@@ -9424,6 +9952,7 @@ Song1B_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA92F:F92B| dw Song1B_Segment0_Track3.
 Song1B_Segment0_Track3:
 |1BAA85:FA81| db $E0, $0F ; set instrument - harp
 |1BAA87:FA83| db $ED, $B4 ; set channel volume
@@ -9441,6 +9970,7 @@ Song1B_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA931:F92D| dw Song1B_Segment0_Track4.
 Song1B_Segment0_Track4:
 |1BAA96:FA92| db $E0, $0F ; set instrument - harp
 |1BAA98:FA94| db $ED, $B4 ; set channel volume
@@ -9458,6 +9988,7 @@ Song1B_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA939:F935| dw Song1B_Segment2_Track0.
 Song1B_Segment2_Track0:
 |1BAAA7:FAA3| db $30, $7D ; duration, params
 |1BAAA9:FAA5| db $BA ; play note A#5
@@ -9480,6 +10011,7 @@ Song1B_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA93B:F937| dw Song1B_Segment2_Track1.
 Song1B_Segment2_Track1:
 |1BAABA:FAB6| db $0C ; duration
 |1BAABB:FAB7| db $C9 ; rest
@@ -9504,6 +10036,7 @@ Song1B_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA93D:F939| dw Song1B_Segment2_Track2.
 Song1B_Segment2_Track2:
 |1BAACF:FACB| db $18 ; duration
 |1BAAD0:FACC| db $C9 ; rest
@@ -9528,6 +10061,7 @@ Song1B_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA93F:F93B| dw Song1B_Segment2_Track3.
 Song1B_Segment2_Track3:
 |1BAAE4:FAE0| db $24 ; duration
 |1BAAE5:FAE1| db $C9 ; rest
@@ -9552,6 +10086,7 @@ Song1B_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA941:F93D| dw Song1B_Segment2_Track4.
 Song1B_Segment2_Track4:
 |1BAAF9:FAF5| db $24, $7D ; duration, params
 |1BAAFB:FAF7| db $8B ; play note B1
@@ -9592,6 +10127,7 @@ Song1B_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA943:F93F| dw Song1B_Segment2_Track5.
 Song1B_Segment2_Track5:
 |1BAB1E:FB1A| db $0C ; duration
 |1BAB1F:FB1B| db $C9 ; rest
@@ -9637,6 +10173,7 @@ Song1B_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BA945:F941| dw Song1B_Segment2_Track6.
 Song1B_Segment2_Track6:
 |1BAB48:FB44| db $18 ; duration
 |1BAB49:FB45| db $C9 ; rest
@@ -9678,9 +10215,11 @@ Song1B_Segment2_Track6:
 
 ;===================================================================================================
 
+; The pointer table entry is |1B803A:D036| dw Song1C_Suspense.
 Song1C_Suspense:
 |1BAB6E:FB6A| dw Song1C_Segment0
 
+; The pointer table entry is |1BAB76:FB72| dw $00FF, Song1C_Loop.
 Song1C_Loop:
 |1BAB70:FB6C| dw Song1C_Segment1
 |1BAB72:FB6E| dw Song1C_Segment1
@@ -9688,6 +10227,7 @@ Song1C_Loop:
 |1BAB76:FB72| dw $00FF, Song1C_Loop ; Loop point
 |1BAB7A:FB76| dw $0000
 
+; The pointer table entries are |1BAB70:FB6C| dw Song1C_Segment1, |1BAB72:FB6E| dw Song1C_Segment1, |1BB122:2F5B| dw Song1C_Segment1, and |1BB124:2F5D| dw Song1C_Segment1.
 Song1C_Segment1:
 |1BAB7C:FB78| dw Song1C_Segment1_Track0
 |1BAB7E:FB7A| dw Song1C_Segment1_Track1
@@ -9698,6 +10238,7 @@ Song1C_Segment1:
 |1BAB88:FB84| dw $0000
 |1BAB8A:FB86| dw $0000
 
+; The pointer table entries are |1BAB74:FB70| dw Song1C_Segment2 and |1BB126:2F5F| dw Song1C_Segment2.
 Song1C_Segment2:
 |1BAB8C:FB88| dw Song1C_Segment2_Track0
 |1BAB8E:FB8A| dw Song1C_Segment2_Track1
@@ -9708,6 +10249,7 @@ Song1C_Segment2:
 |1BAB98:FB94| dw $0000
 |1BAB9A:FB96| dw $0000
 
+; The pointer table entry is |1BAB6E:FB6A| dw Song1C_Segment0.
 Song1C_Segment0:
 |1BAB9C:FB98| dw Song1C_Segment0_Track0
 |1BAB9E:FB9A| dw $0000
@@ -9720,6 +10262,7 @@ Song1C_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB7C:FB78| dw Song1C_Segment1_Track0.
 Song1C_Segment1_Track0:
 |1BABAC:FBA8| db $E0, $09 ; set instrument - strings A
 |1BABAE:FBAA| db $ED, $C8 ; set channel volume
@@ -9743,6 +10286,7 @@ Song1C_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB7E:FB7A| dw Song1C_Segment1_Track1.
 Song1C_Segment1_Track1:
 |1BABC6:FBC2| db $E0, $09 ; set instrument - strings A
 |1BABC8:FBC4| db $ED, $C8 ; set channel volume
@@ -9765,6 +10309,7 @@ Song1C_Segment1_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB80:FB7C| dw Song1C_Segment1_Track2.
 Song1C_Segment1_Track2:
 |1BABDF:FBDB| db $E0, $09 ; set instrument - strings A
 |1BABE1:FBDD| db $ED, $C8 ; set channel volume
@@ -9782,6 +10327,7 @@ Song1C_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB82:FB7E| dw Song1C_Segment1_Track3.
 Song1C_Segment1_Track3:
 |1BABF3:FBEF| db $E0, $09 ; set instrument - strings A
 |1BABF5:FBF1| db $ED, $A0 ; set channel volume
@@ -9802,6 +10348,7 @@ Song1C_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB84:FB80| dw Song1C_Segment1_Track4.
 Song1C_Segment1_Track4:
 |1BAC0A:FC06| db $E0, $09 ; set instrument - strings A
 |1BAC0C:FC08| db $ED, $A0 ; set channel volume
@@ -9826,6 +10373,7 @@ Song1C_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB8C:FB88| dw Song1C_Segment2_Track0.
 Song1C_Segment2_Track0:
 |1BAC25:FC21| db $E0, $09 ; set instrument - strings A
 |1BAC27:FC23| db $ED, $C8 ; set channel volume
@@ -9853,6 +10401,7 @@ Song1C_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB8E:FB8A| dw Song1C_Segment2_Track1.
 Song1C_Segment2_Track1:
 |1BAC43:FC3F| db $E0, $09 ; set instrument - strings A
 |1BAC45:FC41| db $ED, $C8 ; set channel volume
@@ -9879,6 +10428,7 @@ Song1C_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB90:FB8C| dw Song1C_Segment2_Track2.
 Song1C_Segment2_Track2:
 |1BAC60:FC5C| db $E0, $09 ; set instrument - strings A
 |1BAC62:FC5E| db $ED, $C8 ; set channel volume
@@ -9905,6 +10455,7 @@ Song1C_Segment2_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB92:FB8E| dw Song1C_Segment2_Track3.
 Song1C_Segment2_Track3:
 |1BAC7D:FC79| db $08 ; duration
 |1BAC7E:FC7A| db $C9 ; rest
@@ -9929,6 +10480,7 @@ Song1C_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB94:FB90| dw Song1C_Segment2_Track4.
 Song1C_Segment2_Track4:
 |1BAC92:FC8E| db $08 ; duration
 |1BAC93:FC8F| db $C9 ; rest
@@ -9953,6 +10505,7 @@ Song1C_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAB9C:FB98| dw Song1C_Segment0_Track0.
 Song1C_Segment0_Track0:
 |1BACA7:FCA3| db $FA, $19 ; set base percussion sample
 |1BACA9:FCA5| db $E5, $B4 ; set song volume
@@ -9979,10 +10532,12 @@ site SONG_POINTERS_AUX
 
 ;===================================================================================================
 
+; The pointer table entries are |1B803C:D038| dw Song1D_AgahnimEscapes and |1B8044:D040| dw Song1D_AgahnimEscapes.
 Song1D_AgahnimEscapes:
 |1BACC7:2B00| dw Song1D_Segment0
 |1BACC9:2B02| dw $0000 ; Song end
 
+; The pointer table entry is |1BACC7:2B00| dw Song1D_Segment0.
 Song1D_Segment0:
 |1BACCB:2B04| dw Song1D_Segment0_Track0
 |1BACCD:2B06| dw Song1D_Segment0_Track1
@@ -9995,6 +10550,7 @@ Song1D_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BACCB:2B04| dw Song1D_Segment0_Track0.
 Song1D_Segment0_Track0:
 |1BACDB:2B14| db $FA, $19 ; set base percussion sample
 |1BACDD:2B16| db $E5, $C8 ; set song volume
@@ -10028,6 +10584,7 @@ Song1D_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BACCD:2B06| dw Song1D_Segment0_Track1.
 Song1D_Segment0_Track1:
 |1BAD05:2B3E| db $E0, $0B ; set instrument - trombone
 |1BAD07:2B40| db $ED, $C8 ; set channel volume
@@ -10057,6 +10614,7 @@ Song1D_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BACCF:2B08| dw Song1D_Segment0_Track2.
 Song1D_Segment0_Track2:
 |1BAD22:2B5B| db $E0, $0B ; set instrument - trombone
 |1BAD24:2B5D| db $ED, $C8 ; set channel volume
@@ -10086,6 +10644,7 @@ Song1D_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BACD1:2B0A| dw Song1D_Segment0_Track3.
 Song1D_Segment0_Track3:
 |1BAD3F:2B78| db $E0, $0B ; set instrument - trombone
 |1BAD41:2B7A| db $ED, $C8 ; set channel volume
@@ -10115,6 +10674,7 @@ Song1D_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BACD3:2B0C| dw Song1D_Segment0_Track4.
 Song1D_Segment0_Track4:
 |1BAD5C:2B95| db $E0, $0B ; set instrument - trombone
 |1BAD5E:2B97| db $ED, $C8 ; set channel volume
@@ -10145,9 +10705,11 @@ Song1D_Segment0_Track4:
 
 ;===================================================================================================
 
+; The pointer table entries are |1B8040:D03C| dw Song1F_KingOfThieves and |1B8048:D044| dw Song1F_KingOfThieves.
 Song1F_KingOfThieves:
 |1BAD7A:2BB3| dw Song1F_Segment0
 
+; The pointer table entry is |1BAD84:2BBD| dw $00FF, Song1F_Loop.
 Song1F_Loop:
 |1BAD7C:2BB5| dw Song1F_Segment1
 |1BAD7E:2BB7| dw Song1F_Segment2
@@ -10156,6 +10718,7 @@ Song1F_Loop:
 |1BAD84:2BBD| dw $00FF, Song1F_Loop ; Loop point
 |1BAD88:2BC1| dw $0000
 
+; The pointer table entry is |1BAD7C:2BB5| dw Song1F_Segment1.
 Song1F_Segment1:
 |1BAD8A:2BC3| dw Song1F_Segment1_Track0
 |1BAD8C:2BC5| dw $0000
@@ -10166,6 +10729,7 @@ Song1F_Segment1:
 |1BAD96:2BCF| dw Song1F_Segment1_Track6
 |1BAD98:2BD1| dw $0000
 
+; The pointer table entry is |1BAD7A:2BB3| dw Song1F_Segment0.
 Song1F_Segment0:
 |1BAD9A:2BD3| dw Song1F_Segment0_Track0
 |1BAD9C:2BD5| dw $0000
@@ -10176,6 +10740,7 @@ Song1F_Segment0:
 |1BADA6:2BDF| dw Song1F_Segment0_Track6
 |1BADA8:2BE1| dw $0000
 
+; The pointer table entry is |1BAD7E:2BB7| dw Song1F_Segment2.
 Song1F_Segment2:
 |1BADAA:2BE3| dw Song1F_Segment2_Track0
 |1BADAC:2BE5| dw Song1F_Segment2_Track1
@@ -10186,6 +10751,7 @@ Song1F_Segment2:
 |1BADB6:2BEF| dw Song1F_Segment2_Track6
 |1BADB8:2BF1| dw $0000
 
+; The pointer table entry is |1BAD82:2BBB| dw Song1F_Segment4.
 Song1F_Segment4:
 |1BADBA:2BF3| dw Song1F_Segment4_Track0
 |1BADBC:2BF5| dw Song1F_Segment4_Track1
@@ -10196,6 +10762,7 @@ Song1F_Segment4:
 |1BADC6:2BFF| dw $0000
 |1BADC8:2C01| dw $0000
 
+; The pointer table entry is |1BAD80:2BB9| dw Song1F_Segment3.
 Song1F_Segment3:
 |1BADCA:2C03| dw Song1F_Segment3_Track0
 |1BADCC:2C05| dw Song1F_Segment3_Track1
@@ -10208,6 +10775,7 @@ Song1F_Segment3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD8A:2BC3| dw Song1F_Segment1_Track0.
 Song1F_Segment1_Track0:
 |1BADDA:2C13| db $0C, $6D ; duration, params
 |1BADDC:2C15| db $8C ; play note C2
@@ -10229,6 +10797,7 @@ Song1F_Segment1_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD8E:2BC7| dw Song1F_Segment1_Track2.
 Song1F_Segment1_Track2:
 |1BADEF:2C28| db $EF : dw Song1F_Sub_2EEA : db $06 ; call segment subroutine
 |1BADF3:2C2C| db $0C, $6D ; duration, params
@@ -10260,6 +10829,7 @@ Song1F_Segment1_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD90:2BC9| dw Song1F_Segment1_Track3.
 Song1F_Segment1_Track3:
 |1BAE14:2C4D| db $E0, $11 ; set instrument - trumpet
 |1BAE16:2C4F| db $ED, $C8 ; set channel volume
@@ -10290,6 +10860,7 @@ Song1F_Segment1_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD92:2BCB| dw Song1F_Segment1_Track4.
 Song1F_Segment1_Track4:
 |1BAE31:2C6A| db $E0, $11 ; set instrument - trumpet
 |1BAE33:2C6C| db $ED, $C8 ; set channel volume
@@ -10320,6 +10891,7 @@ Song1F_Segment1_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD94:2BCD| dw Song1F_Segment1_Track5.
 Song1F_Segment1_Track5:
 |1BAE4E:2C87| db $E0, $11 ; set instrument - trumpet
 |1BAE50:2C89| db $ED, $C8 ; set channel volume
@@ -10350,6 +10922,7 @@ Song1F_Segment1_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD96:2BCF| dw Song1F_Segment1_Track6.
 Song1F_Segment1_Track6:
 |1BAE6B:2CA4| db $24, $7D ; duration, params
 |1BAE6D:2CA6| db $8C ; play note C2
@@ -10362,6 +10935,7 @@ Song1F_Segment1_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD9A:2BD3| dw Song1F_Segment0_Track0.
 Song1F_Segment0_Track0:
 |1BAE77:2CB0| db $FA, $19 ; set base percussion sample
 |1BAE79:2CB2| db $E5, $C8 ; set song volume
@@ -10421,6 +10995,7 @@ Song1F_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BAD9E:2BD7| dw Song1F_Segment0_Track2.
 Song1F_Segment0_Track2:
 |1BAEBB:2CF4| db $E0, $13 ; set instrument - snare A
 |1BAEBD:2CF6| db $ED, $A0 ; set channel volume
@@ -10430,6 +11005,7 @@ Song1F_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADA0:2BD9| dw Song1F_Segment0_Track3.
 Song1F_Segment0_Track3:
 |1BAEC5:2CFE| db $E0, $0B ; set instrument - trombone
 |1BAEC7:2D00| db $ED, $DC ; set channel volume
@@ -10461,6 +11037,7 @@ Song1F_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADA2:2BDB| dw Song1F_Segment0_Track4.
 Song1F_Segment0_Track4:
 |1BAEE3:2D1C| db $E0, $0B ; set instrument - trombone
 |1BAEE5:2D1E| db $ED, $DC ; set channel volume
@@ -10492,6 +11069,7 @@ Song1F_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADA6:2BDF| dw Song1F_Segment0_Track6.
 Song1F_Segment0_Track6:
 |1BAF01:2D3A| db $E0, $02 ; set instrument - timpani
 |1BAF03:2D3C| db $ED, $B4 ; set channel volume
@@ -10514,6 +11092,7 @@ Song1F_Segment0_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADAA:2BE3| dw Song1F_Segment2_Track0.
 Song1F_Segment2_Track0:
 |1BAF16:2D4F| db $0C, $6D ; duration, params
 |1BAF18:2D51| db $92 ; play note F#2
@@ -10535,6 +11114,7 @@ Song1F_Segment2_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADAC:2BE5| dw Song1F_Segment2_Track1.
 Song1F_Segment2_Track1:
 |1BAF2B:2D64| db $E0, $0B ; set instrument - trombone
 |1BAF2D:2D66| db $ED, $C8 ; set channel volume
@@ -10571,11 +11151,13 @@ Song1F_Segment2_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADAE:2BE7| dw Song1F_Segment2_Track2.
 Song1F_Segment2_Track2:
 |1BAF4E:2D87| db $EF : dw Song1F_Sub_2EEA : db $05 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADB0:2BE9| dw Song1F_Segment2_Track3.
 Song1F_Segment2_Track3:
 |1BAF52:2D8B| db $E0, $11 ; set instrument - trumpet
 |1BAF54:2D8D| db $ED, $C8 ; set channel volume
@@ -10599,6 +11181,7 @@ Song1F_Segment2_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADB2:2BEB| dw Song1F_Segment2_Track4.
 Song1F_Segment2_Track4:
 |1BAF68:2DA1| db $E0, $11 ; set instrument - trumpet
 |1BAF6A:2DA3| db $ED, $C8 ; set channel volume
@@ -10622,6 +11205,7 @@ Song1F_Segment2_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADB4:2BED| dw Song1F_Segment2_Track5.
 Song1F_Segment2_Track5:
 |1BAF7E:2DB7| db $E0, $11 ; set instrument - trumpet
 |1BAF80:2DB9| db $ED, $C8 ; set channel volume
@@ -10645,6 +11229,7 @@ Song1F_Segment2_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADB6:2BEF| dw Song1F_Segment2_Track6.
 Song1F_Segment2_Track6:
 |1BAF94:2DCD| db $24, $7D ; duration, params
 |1BAF96:2DCF| db $92 ; play note F#2
@@ -10657,17 +11242,20 @@ Song1F_Segment2_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADBA:2BF3| dw Song1F_Segment4_Track0.
 Song1F_Segment4_Track0:
 |1BAFA0:2DD9| db $EF : dw Song1F_Sub_2F2C : db $01 ; call segment subroutine
 |1BAFA4:2DDD| db $00 ; End
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADBC:2BF5| dw Song1F_Segment4_Track1.
 Song1F_Segment4_Track1:
 |1BAFA5:2DDE| db $EF : dw Song1F_Sub_2F2C : db $01 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADBE:2BF7| dw Song1F_Segment4_Track2.
 Song1F_Segment4_Track2:
 |1BAFA9:2DE2| db $E0, $13 ; set instrument - snare A
 |1BAFAB:2DE4| db $ED, $A0 ; set channel volume
@@ -10675,6 +11263,7 @@ Song1F_Segment4_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADC0:2BF9| dw Song1F_Segment4_Track3.
 Song1F_Segment4_Track3:
 |1BAFB1:2DEA| db $0C, $4D ; duration, params
 |1BAFB3:2DEC| db $AF ; play note B4
@@ -10728,6 +11317,7 @@ Song1F_Segment4_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADC2:2BFB| dw Song1F_Segment4_Track4.
 Song1F_Segment4_Track4:
 |1BAFE3:2E1C| db $0C, $4D ; duration, params
 |1BAFE5:2E1E| db $AA ; play note F#4
@@ -10781,6 +11371,7 @@ Song1F_Segment4_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADC4:2BFD| dw Song1F_Segment4_Track5.
 Song1F_Segment4_Track5:
 |1BB015:2E4E| db $0C, $4D ; duration, params
 |1BB017:2E50| db $A4 ; play note C4
@@ -10834,6 +11425,7 @@ Song1F_Segment4_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADCA:2C03| dw Song1F_Segment3_Track0.
 Song1F_Segment3_Track0:
 |1BB047:2E80| db $0C, $6D ; duration, params
 |1BB049:2E82| db $91 ; play note F2
@@ -10868,6 +11460,7 @@ Song1F_Segment3_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADCC:2C05| dw Song1F_Segment3_Track1.
 Song1F_Segment3_Track1:
 |1BB066:2E9F| db $0C, $6D ; duration, params
 |1BB068:2EA1| db $AA ; play note F#4
@@ -10884,11 +11477,13 @@ Song1F_Segment3_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADCE:2C07| dw Song1F_Segment3_Track2.
 Song1F_Segment3_Track2:
 |1BB073:2EAC| db $EF : dw Song1F_Sub_2EEA : db $02 ; call segment subroutine
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADD0:2C09| dw Song1F_Segment3_Track3.
 Song1F_Segment3_Track3:
 |1BB077:2EB0| db $60, $6D ; duration, params
 |1BB079:2EB2| db $A9 ; play note F4
@@ -10901,6 +11496,7 @@ Song1F_Segment3_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADD2:2C0B| dw Song1F_Segment3_Track4.
 Song1F_Segment3_Track4:
 |1BB080:2EB9| db $60, $6D ; duration, params
 |1BB082:2EBB| db $A4 ; play note C4
@@ -10913,6 +11509,7 @@ Song1F_Segment3_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADD4:2C0D| dw Song1F_Segment3_Track5.
 Song1F_Segment3_Track5:
 |1BB089:2EC2| db $60, $6D ; duration, params
 |1BB08B:2EC4| db $9F ; play note G3
@@ -10925,6 +11522,7 @@ Song1F_Segment3_Track5:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BADD6:2C0F| dw Song1F_Segment3_Track6.
 Song1F_Segment3_Track6:
 |1BB092:2ECB| db $24, $7D ; duration, params
 |1BB094:2ECD| db $91 ; play note F2
@@ -10944,6 +11542,7 @@ Song1F_Segment3_Track6:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BADEA:2C23| db $EF : dw Song1F_Sub_2EDB : db $06.
 Song1F_Sub_2EDB:
 |1BB0A2:2EDB| db $8C ; play note C2
 |1BB0A3:2EDC| db $93 ; play note G2
@@ -10963,6 +11562,11 @@ Song1F_Sub_2EDB:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BADEF:2C28| db $EF : dw Song1F_Sub_2EEA : db $06.
+; The source line is |1BAEC1:2CFA| db $EF : dw Song1F_Sub_2EEA : db $02.
+; The source line is |1BAF4E:2D87| db $EF : dw Song1F_Sub_2EEA : db $05.
+; The source line is |1BAFAD:2DE6| db $EF : dw Song1F_Sub_2EEA : db $03.
+; The source line is |1BB073:2EAC| db $EF : dw Song1F_Sub_2EEA : db $02.
 Song1F_Sub_2EEA:
 |1BB0B1:2EEA| db $0C, $6D ; duration, params
 |1BB0B3:2EEC| db $A9 ; play note F4
@@ -10992,6 +11596,7 @@ Song1F_Sub_2EEA:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BAE73:2CAC| db $EF : dw Song1F_Sub_2F0D : db $06.
 Song1F_Sub_2F0D:
 |1BB0D4:2F0D| db $24 ; duration
 |1BB0D5:2F0E| db $8C ; play note C2
@@ -11004,6 +11609,7 @@ Song1F_Sub_2F0D:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BAF26:2D5F| db $EF : dw Song1F_Sub_2F15 : db $04.
 Song1F_Sub_2F15:
 |1BB0DC:2F15| db $92 ; play note F#2
 |1BB0DD:2F16| db $99 ; play note C#3
@@ -11023,6 +11629,7 @@ Song1F_Sub_2F15:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BAF9C:2DD5| db $EF : dw Song1F_Sub_2F24 : db $04.
 Song1F_Sub_2F24:
 |1BB0EB:2F24| db $24 ; duration
 |1BB0EC:2F25| db $92 ; play note F#2
@@ -11035,6 +11642,8 @@ Song1F_Sub_2F24:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BAFA0:2DD9| db $EF : dw Song1F_Sub_2F2C : db $01.
+; The source line is |1BAFA5:2DDE| db $EF : dw Song1F_Sub_2F2C : db $01.
 Song1F_Sub_2F2C:
 |1BB0F3:2F2C| db $0C, $6D ; duration, params
 |1BB0F5:2F2E| db $8F ; play note D#2
@@ -11083,9 +11692,11 @@ Song1F_Sub_2F2C:
 
 ;===================================================================================================
 
+; The pointer table entries are |1B803E:D03A| dw Song1E_MeetingGanon and |1B8046:D042| dw Song1E_MeetingGanon.
 Song1E_MeetingGanon:
 |1BB120:2F59| dw Song1E_Segment0
 
+; The pointer table entry is |1BB128:2F61| dw $00FF, Song1E_Loop.
 Song1E_Loop:
 |1BB122:2F5B| dw Song1C_Segment1
 |1BB124:2F5D| dw Song1C_Segment1
@@ -11093,6 +11704,7 @@ Song1E_Loop:
 |1BB128:2F61| dw $00FF, Song1E_Loop ; Loop point
 |1BB12C:2F65| dw $0000
 
+; The pointer table entry is |1BB120:2F59| dw Song1E_Segment0.
 Song1E_Segment0:
 |1BB12E:2F67| dw Song1E_Segment0_Track0
 |1BB130:2F69| dw Song1E_Segment0_Track1
@@ -11105,6 +11717,7 @@ Song1E_Segment0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BB12E:2F67| dw Song1E_Segment0_Track0.
 Song1E_Segment0_Track0:
 |1BB13E:2F77| db $FA, $19 ; set base percussion sample
 |1BB140:2F79| db $E5, $C8 ; set song volume
@@ -11135,6 +11748,7 @@ Song1E_Segment0_Track0:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BB130:2F69| dw Song1E_Segment0_Track1.
 Song1E_Segment0_Track1:
 |1BB168:2FA1| db $E0, $09 ; set instrument - strings A
 |1BB16A:2FA3| db $ED, $C8 ; set channel volume
@@ -11157,6 +11771,7 @@ Song1E_Segment0_Track1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BB132:2F6B| dw Song1E_Segment0_Track2.
 Song1E_Segment0_Track2:
 |1BB17D:2FB6| db $E0, $09 ; set instrument - strings A
 |1BB17F:2FB8| db $ED, $C8 ; set channel volume
@@ -11179,6 +11794,7 @@ Song1E_Segment0_Track2:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BB134:2F6D| dw Song1E_Segment0_Track3.
 Song1E_Segment0_Track3:
 |1BB192:2FCB| db $E0, $09 ; set instrument - strings A
 |1BB194:2FCD| db $ED, $C8 ; set channel volume
@@ -11201,6 +11817,7 @@ Song1E_Segment0_Track3:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BB136:2F6F| dw Song1E_Segment0_Track4.
 Song1E_Segment0_Track4:
 |1BB1A7:2FE0| db $E0, $09 ; set instrument - strings A
 |1BB1A9:2FE2| db $ED, $C8 ; set channel volume
@@ -11223,6 +11840,7 @@ Song1E_Segment0_Track4:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BB138:2F71| dw Song1E_Segment0_Track5.
 Song1E_Segment0_Track5:
 |1BB1BC:2FF5| db $E0, $02 ; set instrument - timpani
 |1BB1BE:2FF7| db $ED, $DC ; set channel volume
@@ -11254,11 +11872,14 @@ site *
 ; FREE ROM: 0x629
 ; including garbage
 ;===================================================================================================
+; No label references these bytes. They follow the SPC end-of-transfer marker.
+; Bytes: $C0, $00, $00, $00, $00, $01, $FF, $00, $00
 GARBAGE_1BB1D7:
 |1BB1D7| db $C0, $00, $00, $00, $00, $01, $FF, $00, $00
 
 ;---------------------------------------------------------------------------------------------------
 
+; No label references these $FF bytes.
 NULL_1BB1E0:
 |1BB1E0| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |1BB1E8| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -11529,6 +12150,14 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Calculate map16 offset
+; Y portion
+; X portion
+; Loop each entrance
+; Check map16 and screen for a match
+; Default to Houlihan entrance
+; Set to light world
+; The source line is |0794DB| JSL GetPitEntranceDestination.
 GetPitEntranceDestination:
 |1BB860| PHB
 |1BB861| PHK
@@ -11615,6 +12244,7 @@ GetPitEntranceDestination:
 
 ;===================================================================================================
 
+; The source line is |1BBCD8| CMP.l ValidEntranceTiles_left,X.
 ValidEntranceTiles_left:
 |1BB8BF| dw $00FE, $00C5, $00FE, $0114
 |1BB8C7| dw $0115, $0175, $0156, $00F5
@@ -11630,6 +12260,7 @@ ValidEntranceTiles_left:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBCE0| CMP.l ValidEntranceTiles_right,X.
 ValidEntranceTiles_right:
 |1BB917| dw $014A, $00C4, $014F, $0115
 |1BB91F| dw $0114, $0174, $0155, $00F5
@@ -11645,6 +12276,7 @@ ValidEntranceTiles_right:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBD19| CMP.l OverworldEntranceScreens,X.
 OverworldEntranceScreens:
 |1BB96F| dw $002C ; 0x00 - OW 2C  - Link's house
 |1BB971| dw $0013 ; 0x01 - OW 13  - Sanctuary
@@ -11778,6 +12410,7 @@ OverworldEntranceScreens:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBD10| CMP.l OverworldEntranceTileIndex,X.
 OverworldEntranceTileIndex:
 |1BBA71| dw $0796 ; 0x00 - Link's house
 |1BBA73| dw $01AA ; 0x01 - Sanctuary
@@ -11911,6 +12544,7 @@ OverworldEntranceTileIndex:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBD5F| LDA.l OverworldEntranceID,X.
 OverworldEntranceID:
 |1BBB73| db $01 ; 0x00 - ENTRANCE 01 - Link's house
 |1BBB74| db $02 ; 0x01 - ENTRANCE 02 - Sanctuary
@@ -12044,6 +12678,7 @@ OverworldEntranceID:
 
 ;===================================================================================================
 
+; The source line is |02A4D0| JSL UseOverworldEntrance.
 UseOverworldEntrance:
 ; Get map16 coordinate
 |1BBBF4| REP #$31
@@ -12225,6 +12860,9 @@ UseOverworldEntrance:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBD31| BEQ ForbidEntry.
+; The source line is |1BBD53| BNE ForbidEntry.
+; The source line is |1BBD58| BCC ForbidEntry.
 #ForbidEntry:
 |1BBCF0| LDA.w $04B8
 |1BBCF3| BNE .message_received
@@ -12241,6 +12879,7 @@ UseOverworldEntrance:
 ;===================================================================================================
 
 ; Check for a valid entrance now
+; The source line is |1BBCE4| BEQ FindEntrance.
 FindEntrance:
 |1BBD04| TYA
 |1BBD05| STA.b $00
@@ -12335,6 +12974,7 @@ FindEntrance:
 
 ;===================================================================================================
 
+; The source line is |07DC33| JSL HandleItemTileAction.
 HandleItemTileAction:
 |1BBD7A| LDA.b $1B
 |1BBD7C| BEQ HandleItemTileAction_Overworld
@@ -12343,6 +12983,7 @@ HandleItemTileAction:
 
 ;===================================================================================================
 
+; The source line is |1BBD7C| BEQ HandleItemTileAction_Overworld.
 HandleItemTileAction_Overworld:
 |1BBD82| REP #$30
 
@@ -12466,6 +13107,16 @@ HandleItemTileAction_Overworld:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBDF7| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBDFC| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE01| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE06| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE0B| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE10| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE15| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE1A| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE1F| BEQ OverworldTileAction_Diggable.
+; The source line is |1BBE24| BEQ OverworldTileAction_Diggable.
 #OverworldTileAction_Diggable:
 |1BBE3E| LDA.w $037A
 |1BBE41| AND.w #$00FF
@@ -12487,7 +13138,7 @@ HandleItemTileAction_Overworld:
 |1BBE58| LDY.w #$0DC3 ; MAP16.0DC3 : Shovel hole
 |1BBE5B| BRA OverworldTileAction_RevealSecret
 
-.tall_grass ; TODO verify
+.tall_grass ; USEY2 ($037A) == 1 exits without the dig secret
 |1BBE5D| LDA.w $037A
 |1BBE60| AND.w #$00FF
 |1BBE63| CMP.w #$0001
@@ -12522,6 +13173,10 @@ HandleItemTileAction_Overworld:
 
 ;===================================================================================================
 
+; The source line is |1BBDC9| JMP.w OverworldTileAction_Bush.
+; The source line is |1BBDE6| JMP.w OverworldTileAction_Bush.no_secret.
+; The source line is |1BBE31| BEQ OverworldTileAction_Bush.
+; The source line is |1BBE39| BEQ OverworldTileAction_Bush.
 OverworldTileAction_Bush:
 |1BBE8D| LDA.w $037A
 |1BBE90| AND.w #$00FF
@@ -12556,6 +13211,9 @@ OverworldTileAction_Bush:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBE5B| BRA OverworldTileAction_RevealSecret.
+; The source line is |1BBE8B| BRA OverworldTileAction_RevealSecret.
+; The source line is |1BBEB5| BNE OverworldTileAction_RevealSecret.
 #OverworldTileAction_RevealSecret:
 |1BBEBA| STY.b $0E
 
@@ -12630,6 +13288,9 @@ OverworldTileAction_Bush:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBDEC| JMP.w EXIT_1BBF1A.
+; The source line is |1BBE3B| JMP.w EXIT_1BBF1A.
+; The source line is |1BBE68| JMP.w EXIT_1BBF1A.
 #EXIT_1BBF1A:
 |1BBF1A| PLA
 
@@ -12640,6 +13301,7 @@ OverworldTileAction_Bush:
 ;===================================================================================================
 ; Picks from a selection of hammer SFX to use.
 ;===================================================================================================
+; The source line is |1BBDE9| JSR PickHammerSFX.
 PickHammerSFX:
 |1BBF1E| ASL A
 |1BBF1F| ASL A
@@ -12679,6 +13341,9 @@ PickHammerSFX:
 
 ;===================================================================================================
 
+; The source line is |1BC0A8| ADC.l RockSmashReplaceOffset.tile1,X.
+; The source line is |1BC0E2| ADC.l RockSmashReplaceOffset.tile2,X.
+; The source line is |1BC0EB| ADC.l RockSmashReplaceOffset.tile3,X.
 RockSmashReplaceOffset:
 .tile1
 |1BBF4C| dw    0 ; from top left
@@ -12700,6 +13365,10 @@ RockSmashReplaceOffset:
 
 ;===================================================================================================
 
+; GetLinkMap16Coords indexes by $2F AND $00FF, adds the word to $22, ANDs $FFF0, and stores $02.
+; The source line is |1BBF9F| JSR GetLinkMap16Coords.
+; The source line is |1BC06E| JSR GetLinkMap16Coords.
+; The source line is |1BC078| JSR GetLinkMap16Coords.
 GetLinkMap16Coords:
 |1BBF64| LDA.b $2F
 |1BBF66| AND.w #$00FF
@@ -12740,6 +13409,8 @@ GetLinkMap16Coords:
 
 ;===================================================================================================
 
+; The source line is |07B13A| JSL HandleOverworldLiftables.
+; The source line is |07B233| JSL HandleOverworldLiftables.
 HandleOverworldLiftables:
 |1BBF9D| REP #$30
 
@@ -12835,6 +13506,7 @@ HandleOverworldLiftables:
 
 ;===================================================================================================
 
+; The source line is |1BC0F5| JMP.w Overworld_GetLiftableTileType.
 #Overworld_GetLiftableTileType:
 |1BC024| REP #$30
 
@@ -12851,7 +13523,7 @@ HandleOverworldLiftables:
 |1BC02D| AND.w #$0008
 |1BC030| LSR A
 |1BC031| LSR A
-|1BC032| TSB.b $06 ; TODO figure out what these TSBs are for
+|1BC032| TSB.b $06 ; bit 3 of $02, shifted down, is set into $06
 
 |1BC034| LDA.b $00
 |1BC036| LSR A
@@ -12881,6 +13553,7 @@ HandleOverworldLiftables:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BC09C| BNE SmashRockPile.
 #SmashRockPile:
 |1BC055| LDY.w #$0DC1 ; MAP16.0DC1 : Bush stump
 |1BC058| CMP.w #$0036 ; MAP16.0036 : Bush
@@ -12896,6 +13569,7 @@ HandleOverworldLiftables:
 
 ;===================================================================================================
 
+; The source line is |07C1A6| JSL SmashRockPileFromAbove.
 SmashRockPileFromAbove:
 |1BC063| REP #$30
 
@@ -12915,6 +13589,7 @@ SmashRockPileFromAbove:
 
 ;===================================================================================================
 
+; The source line is |07C19D| JSL SmashRockPileFromHere.
 #SmashRockPileFromHere:
 |1BC076| REP #$30
 
@@ -12952,6 +13627,7 @@ SmashRockPileFromAbove:
 
 ;===================================================================================================
 
+; The source line is |1BBFE0| JMP.w SmashRockPile_from_lift.
 #SmashRockPile_from_lift:
 |1BC09F| STY.b $0C
 
@@ -13018,6 +13694,7 @@ SmashRockPileFromAbove:
 
 ;===================================================================================================
 
+; The source line is |01D1F8| JML FindBombableOverworldThings.
 FindBombableOverworldThings:
 |1BC0F8| REP #$30
 
@@ -13080,6 +13757,9 @@ FindBombableOverworldThings:
 
 ;===================================================================================================
 
+; The source line is |1BC12D| JSR BombOverworldTiles.
+; The source line is |1BC137| JSR BombOverworldTiles.
+; The source line is |1BC141| JSR BombOverworldTiles.
 BombOverworldTiles:
 |1BC155| PHA
 
@@ -13219,6 +13899,8 @@ BombOverworldTiles:
 
 ;===================================================================================================
 
+; Kakariko overlay
+; The source line is |08D0B5| JSL AlterWeathervane.
 AlterWeathervane:
 |1BC21D| REP #$30
 
@@ -13260,6 +13942,8 @@ AlterWeathervane:
 
 ;===================================================================================================
 
+; Village of Outcast overlay
+; The source line is |05E2C6| JSL OpenGargoylesDomain.
 OpenGargoylesDomain:
 |1BC264| REP #$30
 
@@ -13299,6 +13983,7 @@ OpenGargoylesDomain:
 
 ;===================================================================================================
 
+; The source line is |1AF6E3| JSL CreatePyramidHole.
 CreatePyramidHole:
 |1BC2A7| REP #$30
 
@@ -13343,6 +14028,8 @@ CreatePyramidHole:
 
 ;===================================================================================================
 
+; The source line is |1BC8B8| LDA.l OverworldData_HiddenItems,X.
+; The source line is |1BC8BE| LDA.w #^OverworldData_HiddenItems.
 OverworldData_HiddenItems:
 
 ;---------------------------------------------------------------------------------------------------
@@ -13484,6 +14171,7 @@ OverworldData_HiddenItems:
 ;===================================================================================================
 
 ; Lost Woods
+; The pointer table entries are |1BC2F9| dw OverworldData_HiddenItems_Screen_00, |1BC2FB| dw OverworldData_HiddenItems_Screen_00, |1BC309| dw OverworldData_HiddenItems_Screen_00, and |1BC30B| dw OverworldData_HiddenItems_Screen_00.
 OverworldData_HiddenItems_Screen_00:
 |1BC3F9| dw $036A : db $04 ; Random pack  xy:{ 0x350, 0x060 }
 |1BC3FC| dw $1914 : db $04 ; Random pack  xy:{ 0x0A0, 0x320 }
@@ -13494,6 +14182,7 @@ OverworldData_HiddenItems_Screen_00:
 ;===================================================================================================
 
 ; Lumberjacks
+; The pointer table entry is |1BC2FD| dw OverworldData_HiddenItems_Screen_02.
 OverworldData_HiddenItems_Screen_02:
 |1BC407| dw $04AE : db $01 ; Green rupee  xy:{ 0x170, 0x080 }
 |1BC40A| dw $0D16 : db $03 ; Bee          xy:{ 0x0B0, 0x1A0 }
@@ -13504,6 +14193,7 @@ OverworldData_HiddenItems_Screen_02:
 ;===================================================================================================
 
 ; West Death Mountain
+; The pointer table entries are |1BC2FF| dw OverworldData_HiddenItems_Screen_03, |1BC301| dw OverworldData_HiddenItems_Screen_03, |1BC30F| dw OverworldData_HiddenItems_Screen_03, and |1BC311| dw OverworldData_HiddenItems_Screen_03.
 OverworldData_HiddenItems_Screen_03:
 |1BC415| dw $186A : db $05 ; Bomb         xy:{ 0x350, 0x300 }
 |1BC418| dw $1872 : db $05 ; Bomb         xy:{ 0x390, 0x300 }
@@ -13515,18 +14205,21 @@ OverworldData_HiddenItems_Screen_03:
 ;===================================================================================================
 
 ; East Death Mountain
+; The pointer table entries are |1BC303| dw OverworldData_HiddenItems_Screen_05, |1BC305| dw OverworldData_HiddenItems_Screen_05, |1BC313| dw OverworldData_HiddenItems_Screen_05, and |1BC315| dw OverworldData_HiddenItems_Screen_05.
 OverworldData_HiddenItems_Screen_05:
 |1BC426| dw $1D4A : db $82 ; Warp         xy:{ 0x250, 0x3A0 }
 
 ;===================================================================================================
 
 ; Death Mountain peg puzzle
+; The pointer table entry is |1BC307| dw OverworldData_HiddenItems_Screen_07.
 OverworldData_HiddenItems_Screen_07:
 |1BC429| dw $FFFF
 
 ;===================================================================================================
 
 ; Death Mountain foot
+; The pointer table entry is |1BC30D| dw OverworldData_HiddenItems_Screen_0A.
 OverworldData_HiddenItems_Screen_0A:
 |1BC42B| dw $0730 : db $02 ; Hoarder      xy:{ 0x180, 0x0E0 }
 |1BC42E| dw $FFFF
@@ -13534,6 +14227,7 @@ OverworldData_HiddenItems_Screen_0A:
 ;===================================================================================================
 
 ; Waterfall of Wishing
+; The pointer table entry is |1BC317| dw OverworldData_HiddenItems_Screen_0F.
 OverworldData_HiddenItems_Screen_0F:
 |1BC430| dw $0618 : db $06 ; Heart        xy:{ 0x0C0, 0x0C0 }
 |1BC433| dw $FFFF
@@ -13541,6 +14235,7 @@ OverworldData_HiddenItems_Screen_0F:
 ;===================================================================================================
 
 ; Lost Woods grotto
+; The pointer table entry is |1BC319| dw OverworldData_HiddenItems_Screen_10.
 OverworldData_HiddenItems_Screen_10:
 |1BC435| dw $0B28 : db $04 ; Random pack  xy:{ 0x140, 0x160 }
 |1BC438| dw $0B2E : db $82 ; Warp         xy:{ 0x170, 0x160 }
@@ -13549,6 +14244,7 @@ OverworldData_HiddenItems_Screen_10:
 ;===================================================================================================
 
 ; Kakariko fortune teller
+; The pointer table entry is |1BC31B| dw OverworldData_HiddenItems_Screen_11.
 OverworldData_HiddenItems_Screen_11:
 |1BC43D| dw $0A34 : db $05 ; Bomb         xy:{ 0x1A0, 0x140 }
 |1BC440| dw $0D8E : db $06 ; Heart        xy:{ 0x070, 0x1A0 }
@@ -13557,6 +14253,7 @@ OverworldData_HiddenItems_Screen_11:
 ;===================================================================================================
 
 ; Northwest Pond
+; The pointer table entry is |1BC31D| dw OverworldData_HiddenItems_Screen_12.
 OverworldData_HiddenItems_Screen_12:
 |1BC445| dw $0530 : db $06 ; Heart        xy:{ 0x180, 0x0A0 }
 |1BC448| dw $0808 : db $04 ; Random pack  xy:{ 0x040, 0x100 }
@@ -13566,6 +14263,7 @@ OverworldData_HiddenItems_Screen_12:
 ;===================================================================================================
 
 ; Sanctuary
+; The pointer table entry is |1BC31F| dw OverworldData_HiddenItems_Screen_13.
 OverworldData_HiddenItems_Screen_13:
 |1BC450| dw $0506 : db $84 ; Staircase    xy:{ 0x030, 0x0A0 }
 |1BC453| dw $07A0 : db $03 ; Bee          xy:{ 0x100, 0x0E0 }
@@ -13578,6 +14276,7 @@ OverworldData_HiddenItems_Screen_13:
 ;===================================================================================================
 
 ; Graveyard
+; The pointer table entry is |1BC321| dw OverworldData_HiddenItems_Screen_14.
 OverworldData_HiddenItems_Screen_14:
 |1BC464| dw $0490 : db $01 ; Green rupee  xy:{ 0x080, 0x080 }
 |1BC467| dw $0492 : db $01 ; Green rupee  xy:{ 0x090, 0x080 }
@@ -13590,6 +14289,7 @@ OverworldData_HiddenItems_Screen_14:
 ;===================================================================================================
 
 ; Hylia River Bend
+; The pointer table entry is |1BC323| dw OverworldData_HiddenItems_Screen_15.
 OverworldData_HiddenItems_Screen_15:
 |1BC478| dw $0390 : db $05 ; Bomb         xy:{ 0x080, 0x060 }
 |1BC47B| dw $0788 : db $80 ; Hole         xy:{ 0x040, 0x0E0 }
@@ -13598,6 +14298,7 @@ OverworldData_HiddenItems_Screen_15:
 ;===================================================================================================
 
 ; Potion Shop
+; The pointer table entry is |1BC325| dw OverworldData_HiddenItems_Screen_16.
 OverworldData_HiddenItems_Screen_16:
 |1BC480| dw $079C : db $01 ; Green rupee  xy:{ 0x0E0, 0x0E0 }
 |1BC483| dw $0826 : db $03 ; Bee          xy:{ 0x130, 0x100 }
@@ -13608,6 +14309,7 @@ OverworldData_HiddenItems_Screen_16:
 ;===================================================================================================
 
 ; Octorok Pit
+; The pointer table entry is |1BC327| dw OverworldData_HiddenItems_Screen_17.
 OverworldData_HiddenItems_Screen_17:
 |1BC48E| dw $0E1C : db $06 ; Heart        xy:{ 0x0E0, 0x1C0 }
 |1BC491| dw $FFFF
@@ -13615,6 +14317,7 @@ OverworldData_HiddenItems_Screen_17:
 ;===================================================================================================
 
 ; Kakariko Village
+; The pointer table entries are |1BC329| dw OverworldData_HiddenItems_Screen_18, |1BC32B| dw OverworldData_HiddenItems_Screen_18, |1BC339| dw OverworldData_HiddenItems_Screen_18, and |1BC33B| dw OverworldData_HiddenItems_Screen_18.
 OverworldData_HiddenItems_Screen_18:
 |1BC493| dw $0AF8 : db $04 ; Random pack  xy:{ 0x3C0, 0x140 }
 |1BC496| dw $0AFA : db $05 ; Bomb         xy:{ 0x3D0, 0x140 }
@@ -13639,6 +14342,7 @@ OverworldData_HiddenItems_Screen_18:
 ;===================================================================================================
 
 ; Kakariko Orchard
+; The pointer table entry is |1BC32D| dw OverworldData_HiddenItems_Screen_1A.
 OverworldData_HiddenItems_Screen_1A:
 |1BC4CB| dw $04AA : db $03 ; Bee          xy:{ 0x150, 0x080 }
 |1BC4CE| dw $0A98 : db $05 ; Bomb         xy:{ 0x0C0, 0x140 }
@@ -13648,6 +14352,7 @@ OverworldData_HiddenItems_Screen_1A:
 ;===================================================================================================
 
 ; Hyrule Castle
+; The pointer table entries are |1BC32F| dw OverworldData_HiddenItems_Screen_1B, |1BC331| dw OverworldData_HiddenItems_Screen_1B, |1BC33F| dw OverworldData_HiddenItems_Screen_1B, and |1BC341| dw OverworldData_HiddenItems_Screen_1B.
 OverworldData_HiddenItems_Screen_1B:
 |1BC4D6| dw $028C : db $01 ; Green rupee  xy:{ 0x060, 0x040 }
 |1BC4D9| dw $040C : db $04 ; Random pack  xy:{ 0x060, 0x080 }
@@ -13682,6 +14387,7 @@ OverworldData_HiddenItems_Screen_1B:
 ;===================================================================================================
 
 ; Hylia River Wooden Bridge
+; The pointer table entry is |1BC333| dw OverworldData_HiddenItems_Screen_1D.
 OverworldData_HiddenItems_Screen_1D:
 |1BC52C| dw $0230 : db $01 ; Green rupee  xy:{ 0x180, 0x040 }
 |1BC52F| dw $0234 : db $05 ; Bomb         xy:{ 0x1A0, 0x040 }
@@ -13689,12 +14395,14 @@ OverworldData_HiddenItems_Screen_1D:
 ;===================================================================================================
 
 ; Eastern Ruins
+; The pointer table entries are |1BC335| dw OverworldData_HiddenItems_Screen_1E, |1BC337| dw OverworldData_HiddenItems_Screen_1E, |1BC345| dw OverworldData_HiddenItems_Screen_1E, and |1BC347| dw OverworldData_HiddenItems_Screen_1E.
 OverworldData_HiddenItems_Screen_1E:
 |1BC532| dw $FFFF
 
 ;===================================================================================================
 
 ; Smith's House
+; The pointer table entry is |1BC33D| dw OverworldData_HiddenItems_Screen_22.
 OverworldData_HiddenItems_Screen_22:
 |1BC534| dw $0428 : db $05 ; Bomb         xy:{ 0x140, 0x080 }
 |1BC537| dw $0B0E : db $01 ; Green rupee  xy:{ 0x070, 0x160 }
@@ -13706,6 +14414,7 @@ OverworldData_HiddenItems_Screen_22:
 ;===================================================================================================
 
 ; Boulder Field
+; The pointer table entry is |1BC343| dw OverworldData_HiddenItems_Screen_25.
 OverworldData_HiddenItems_Screen_25:
 |1BC545| dw $0908 : db $06 ; Heart        xy:{ 0x040, 0x120 }
 |1BC548| dw $FFFF
@@ -13713,6 +14422,7 @@ OverworldData_HiddenItems_Screen_25:
 ;===================================================================================================
 
 ; Racing Game
+; The pointer table entry is |1BC349| dw OverworldData_HiddenItems_Screen_28.
 OverworldData_HiddenItems_Screen_28:
 |1BC54A| dw $072A : db $04 ; Random pack  xy:{ 0x150, 0x0E0 }
 |1BC54D| dw $FFFF
@@ -13720,6 +14430,7 @@ OverworldData_HiddenItems_Screen_28:
 ;===================================================================================================
 
 ; South of Kakariko
+; The pointer table entry is |1BC34B| dw OverworldData_HiddenItems_Screen_29.
 OverworldData_HiddenItems_Screen_29:
 |1BC54F| dw $0308 : db $01 ; Green rupee  xy:{ 0x040, 0x060 }
 |1BC552| dw $0728 : db $03 ; Bee          xy:{ 0x140, 0x0E0 }
@@ -13729,12 +14440,14 @@ OverworldData_HiddenItems_Screen_29:
 ;===================================================================================================
 
 ; Haunted Grove
+; The pointer table entry is |1BC34D| dw OverworldData_HiddenItems_Screen_2A.
 OverworldData_HiddenItems_Screen_2A:
 |1BC55B| dw $FFFF
 
 ;===================================================================================================
 
 ; West of Link's House
+; The pointer table entry is |1BC34F| dw OverworldData_HiddenItems_Screen_2B.
 OverworldData_HiddenItems_Screen_2B:
 |1BC55D| dw $031E : db $01 ; Green rupee  xy:{ 0x0F0, 0x060 }
 |1BC560| dw $0330 : db $84 ; Staircase    xy:{ 0x180, 0x060 }
@@ -13748,6 +14461,7 @@ OverworldData_HiddenItems_Screen_2B:
 ;===================================================================================================
 
 ; Link's House
+; The pointer table entry is |1BC351| dw OverworldData_HiddenItems_Screen_2C.
 OverworldData_HiddenItems_Screen_2C:
 |1BC574| dw $0214 : db $01 ; Green rupee  xy:{ 0x0A0, 0x040 }
 |1BC577| dw $089E : db $01 ; Green rupee  xy:{ 0x0F0, 0x100 }
@@ -13762,13 +14476,16 @@ OverworldData_HiddenItems_Screen_2C:
 
 ; Eastern Bridge
 ; Lake Hylia River Bend
+; The pointer table entry is |1BC353| dw OverworldData_HiddenItems_Screen_2D.
 OverworldData_HiddenItems_Screen_2D:
+; The pointer table entries are |1BC353| dw OverworldData_HiddenItems_Screen_2D ; 0x2D - Eastern Bridge and |1BC355| dw OverworldData_HiddenItems_Screen_2E ; 0x2E - Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_2E:
 |1BC58C| dw $FFFF
 
 ;===================================================================================================
 
 ; Eastern Portalway
+; The pointer table entry is |1BC357| dw OverworldData_HiddenItems_Screen_2F.
 OverworldData_HiddenItems_Screen_2F:
 |1BC58E| dw $0BB2 : db $82 ; Warp         xy:{ 0x190, 0x160 }
 |1BC591| dw $0D12 : db $05 ; Bomb         xy:{ 0x090, 0x1A0 }
@@ -13777,6 +14494,7 @@ OverworldData_HiddenItems_Screen_2F:
 ;===================================================================================================
 
 ; Desert
+; The pointer table entries are |1BC359| dw OverworldData_HiddenItems_Screen_30, |1BC35B| dw OverworldData_HiddenItems_Screen_30, |1BC369| dw OverworldData_HiddenItems_Screen_30, and |1BC36B| dw OverworldData_HiddenItems_Screen_30.
 OverworldData_HiddenItems_Screen_30:
 |1BC596| dw $0358 : db $84 ; Staircase    xy:{ 0x2C0, 0x060 }
 |1BC599| dw $0A50 : db $04 ; Random pack  xy:{ 0x280, 0x140 }
@@ -13787,6 +14505,7 @@ OverworldData_HiddenItems_Screen_30:
 ;===================================================================================================
 
 ; Haunted Grove Entrance
+; The pointer table entry is |1BC35D| dw OverworldData_HiddenItems_Screen_32.
 OverworldData_HiddenItems_Screen_32:
 |1BC5A4| dw $051E : db $05 ; Bomb         xy:{ 0x0F0, 0x0A0 }
 |1BC5A7| dw $052A : db $04 ; Random pack  xy:{ 0x150, 0x0A0 }
@@ -13796,6 +14515,7 @@ OverworldData_HiddenItems_Screen_32:
 ;===================================================================================================
 
 ; Marshlands Portalway
+; The pointer table entry is |1BC35F| dw OverworldData_HiddenItems_Screen_33.
 OverworldData_HiddenItems_Screen_33:
 |1BC5AF| dw $02A8 : db $82 ; Warp         xy:{ 0x140, 0x040 }
 |1BC5B2| dw $0B14 : db $02 ; Hoarder      xy:{ 0x0A0, 0x160 }
@@ -13804,6 +14524,7 @@ OverworldData_HiddenItems_Screen_33:
 ;===================================================================================================
 
 ; Marshlands Totems
+; The pointer table entry is |1BC361| dw OverworldData_HiddenItems_Screen_34.
 OverworldData_HiddenItems_Screen_34:
 |1BC5B7| dw $03B0 : db $86 ; Bomb door    xy:{ 0x180, 0x060 }
 |1BC5BA| dw $048C : db $04 ; Random pack  xy:{ 0x060, 0x080 }
@@ -13812,6 +14533,7 @@ OverworldData_HiddenItems_Screen_34:
 ;===================================================================================================
 
 ; Lake Hylia
+; The pointer table entries are |1BC363| dw OverworldData_HiddenItems_Screen_35, |1BC365| dw OverworldData_HiddenItems_Screen_35, |1BC373| dw OverworldData_HiddenItems_Screen_35, and |1BC375| dw OverworldData_HiddenItems_Screen_35.
 OverworldData_HiddenItems_Screen_35:
 |1BC5BF| dw $0A30 : db $04 ; Random pack  xy:{ 0x180, 0x140 }
 |1BC5C2| dw $0C10 : db $06 ; Heart        xy:{ 0x080, 0x180 }
@@ -13823,6 +14545,7 @@ OverworldData_HiddenItems_Screen_35:
 ;===================================================================================================
 
 ; Lake Hylia River End
+; The pointer table entry is |1BC367| dw OverworldData_HiddenItems_Screen_37.
 OverworldData_HiddenItems_Screen_37:
 |1BC5D0| dw $0288 : db $86 ; Bomb door    xy:{ 0x040, 0x040 }
 |1BC5D3| dw $03AA : db $05 ; Bomb         xy:{ 0x150, 0x060 }
@@ -13832,6 +14555,7 @@ OverworldData_HiddenItems_Screen_37:
 ;===================================================================================================
 
 ; Desert Pass
+; The pointer table entry is |1BC36D| dw OverworldData_HiddenItems_Screen_3A.
 OverworldData_HiddenItems_Screen_3A:
 |1BC5DB| dw $081E : db $02 ; Hoarder      xy:{ 0x0F0, 0x100 }
 |1BC5DE| dw $09AC : db $06 ; Heart        xy:{ 0x160, 0x120 }
@@ -13841,6 +14565,7 @@ OverworldData_HiddenItems_Screen_3A:
 ;===================================================================================================
 
 ; Marshlands Dam Entrance
+; The pointer table entry is |1BC36F| dw OverworldData_HiddenItems_Screen_3B.
 OverworldData_HiddenItems_Screen_3B:
 |1BC5E6| dw $061A : db $03 ; Bee          xy:{ 0x0D0, 0x0C0 }
 |1BC5E9| dw $FFFF
@@ -13848,6 +14573,7 @@ OverworldData_HiddenItems_Screen_3B:
 ;===================================================================================================
 
 ; Marshlands Ravine
+; The pointer table entry is |1BC371| dw OverworldData_HiddenItems_Screen_3C.
 OverworldData_HiddenItems_Screen_3C:
 |1BC5EB| dw $0696 : db $03 ; Bee          xy:{ 0x0B0, 0x0C0 }
 |1BC5EE| dw $0710 : db $04 ; Random pack  xy:{ 0x080, 0x0E0 }
@@ -13856,6 +14582,7 @@ OverworldData_HiddenItems_Screen_3C:
 ;===================================================================================================
 
 ; Lake Hylia Waterfall
+; The pointer table entry is |1BC377| dw OverworldData_HiddenItems_Screen_3F.
 OverworldData_HiddenItems_Screen_3F:
 |1BC5F3| dw $0C28 : db $04 ; Random pack  xy:{ 0x140, 0x180 }
 |1BC5F6| dw $FFFF
@@ -13863,6 +14590,7 @@ OverworldData_HiddenItems_Screen_3F:
 ;---------------------------------------------------------------------------------------------------
 
 ; Skull Woods
+; The pointer table entries are |1BC379| dw OverworldData_HiddenItems_Screen_40, |1BC37B| dw OverworldData_HiddenItems_Screen_40, |1BC389| dw OverworldData_HiddenItems_Screen_40, and |1BC38B| dw OverworldData_HiddenItems_Screen_40.
 OverworldData_HiddenItems_Screen_40:
 |1BC5F8| dw $0338 : db $04 ; Random pack  xy:{ 0x1C0, 0x060 }
 |1BC5FB| dw $036A : db $01 ; Green rupee  xy:{ 0x350, 0x060 }
@@ -13879,6 +14607,7 @@ OverworldData_HiddenItems_Screen_40:
 ;===================================================================================================
 
 ; Dark Lumberjacks
+; The pointer table entry is |1BC37D| dw OverworldData_HiddenItems_Screen_42.
 OverworldData_HiddenItems_Screen_42:
 |1BC618| dw $04AC : db $01 ; Green rupee  xy:{ 0x160, 0x080 }
 |1BC61B| dw $05B4 : db $01 ; Green rupee  xy:{ 0x1A0, 0x0A0 }
@@ -13892,6 +14621,7 @@ OverworldData_HiddenItems_Screen_42:
 ;===================================================================================================
 
 ; West Dark Death Mountain
+; The pointer table entries are |1BC37F| dw OverworldData_HiddenItems_Screen_43, |1BC381| dw OverworldData_HiddenItems_Screen_43, |1BC38F| dw OverworldData_HiddenItems_Screen_43, and |1BC391| dw OverworldData_HiddenItems_Screen_43.
 OverworldData_HiddenItems_Screen_43:
 |1BC62F| dw $0A60 : db $04 ; Random pack  xy:{ 0x300, 0x140 }
 |1BC632| dw $0BDA : db $04 ; Random pack  xy:{ 0x2D0, 0x160 }
@@ -13908,6 +14638,7 @@ OverworldData_HiddenItems_Screen_43:
 ;===================================================================================================
 
 ; East Dark Death Mountain
+; The pointer table entries are |1BC383| dw OverworldData_HiddenItems_Screen_45, |1BC385| dw OverworldData_HiddenItems_Screen_45, |1BC393| dw OverworldData_HiddenItems_Screen_45, and |1BC395| dw OverworldData_HiddenItems_Screen_45.
 OverworldData_HiddenItems_Screen_45:
 |1BC64F| dw $0868 : db $84 ; Staircase    xy:{ 0x340, 0x100 }
 |1BC652| dw $13D8 : db $05 ; Bomb         xy:{ 0x2C0, 0x260 }
@@ -13917,13 +14648,16 @@ OverworldData_HiddenItems_Screen_45:
 
 ; Turtle Rock
 ; Bumper Ledge
+; The pointer table entry is |1BC387| dw OverworldData_HiddenItems_Screen_47.
 OverworldData_HiddenItems_Screen_47:
+; The pointer table entries are |1BC387| dw OverworldData_HiddenItems_Screen_47 ; 0x47 - Turtle Rock and |1BC38D| dw OverworldData_HiddenItems_Screen_4A ; 0x4A - Bumper Ledge
 OverworldData_HiddenItems_Screen_4A:
 |1BC658| dw $FFFF
 
 ;===================================================================================================
 
 ; Lake of Ill Omen
+; The pointer table entry is |1BC397| dw OverworldData_HiddenItems_Screen_4F.
 OverworldData_HiddenItems_Screen_4F:
 |1BC65A| dw $06AE : db $05 ; Bomb         xy:{ 0x170, 0x0C0 }
 |1BC65D| dw $06B4 : db $05 ; Bomb         xy:{ 0x1A0, 0x0C0 }
@@ -13935,6 +14669,7 @@ OverworldData_HiddenItems_Screen_4F:
 ;===================================================================================================
 
 ; Skull Woods Alcove
+; The pointer table entry is |1BC399| dw OverworldData_HiddenItems_Screen_50.
 OverworldData_HiddenItems_Screen_50:
 |1BC66B| dw $040C : db $01 ; Green rupee  xy:{ 0x060, 0x080 }
 |1BC66E| dw $0792 : db $01 ; Green rupee  xy:{ 0x090, 0x0E0 }
@@ -13947,6 +14682,7 @@ OverworldData_HiddenItems_Screen_50:
 ;===================================================================================================
 
 ; North of Outcasts
+; The pointer table entry is |1BC39B| dw OverworldData_HiddenItems_Screen_51.
 OverworldData_HiddenItems_Screen_51:
 |1BC67F| dw $0716 : db $03 ; Bee          xy:{ 0x0B0, 0x0E0 }
 |1BC682| dw $092A : db $01 ; Green rupee  xy:{ 0x150, 0x120 }
@@ -13961,6 +14697,7 @@ OverworldData_HiddenItems_Screen_51:
 ;===================================================================================================
 
 ; Dark Northwest Pond
+; The pointer table entry is |1BC39D| dw OverworldData_HiddenItems_Screen_52.
 OverworldData_HiddenItems_Screen_52:
 |1BC699| dw $04B2 : db $06 ; Heart        xy:{ 0x190, 0x080 }
 |1BC69C| dw $0530 : db $06 ; Heart        xy:{ 0x180, 0x0A0 }
@@ -13974,6 +14711,7 @@ OverworldData_HiddenItems_Screen_52:
 ;===================================================================================================
 
 ; Dark Sanctuary
+; The pointer table entry is |1BC39F| dw OverworldData_HiddenItems_Screen_53.
 OverworldData_HiddenItems_Screen_53:
 |1BC6B0| dw $0584 : db $05 ; Bomb         xy:{ 0x020, 0x0A0 }
 |1BC6B3| dw $05B8 : db $04 ; Random pack  xy:{ 0x1C0, 0x0A0 }
@@ -13996,6 +14734,7 @@ OverworldData_HiddenItems_Screen_53:
 ;===================================================================================================
 
 ; Dark Graveyard
+; The pointer table entry is |1BC3A1| dw OverworldData_HiddenItems_Screen_54.
 OverworldData_HiddenItems_Screen_54:
 |1BC6E2| dw $0490 : db $04 ; Random pack  xy:{ 0x080, 0x080 }
 |1BC6E5| dw $0492 : db $04 ; Random pack  xy:{ 0x090, 0x080 }
@@ -14006,12 +14745,14 @@ OverworldData_HiddenItems_Screen_54:
 ;===================================================================================================
 
 ; Dark Hylia River Bend
+; The pointer table entry is |1BC3A3| dw OverworldData_HiddenItems_Screen_55.
 OverworldData_HiddenItems_Screen_55:
 |1BC6F0| dw $038A : db $05 ; Bomb         xy:{ 0x050, 0x060 }
 |1BC6F3| dw $0788 : db $04 ; Random pack  xy:{ 0x040, 0x0E0 }
 |1BC6F6| dw $FFFF
 
 ; Dark Northeast Shop
+; The pointer table entry is |1BC3A5| dw OverworldData_HiddenItems_Screen_56.
 OverworldData_HiddenItems_Screen_56:
 |1BC6F8| dw $079C : db $04 ; Random pack  xy:{ 0x0E0, 0x0E0 }
 |1BC6FB| dw $08A6 : db $01 ; Green rupee  xy:{ 0x130, 0x100 }
@@ -14025,6 +14766,7 @@ OverworldData_HiddenItems_Screen_56:
 ;===================================================================================================
 
 ; Dark Octorok Pit
+; The pointer table entry is |1BC3A7| dw OverworldData_HiddenItems_Screen_57.
 OverworldData_HiddenItems_Screen_57:
 |1BC70F| dw $0E1C : db $06 ; Heart        xy:{ 0x0E0, 0x1C0 }
 |1BC712| dw $0E20 : db $06 ; Heart        xy:{ 0x100, 0x1C0 }
@@ -14033,6 +14775,7 @@ OverworldData_HiddenItems_Screen_57:
 ;===================================================================================================
 
 ; Village of Outcasts
+; The pointer table entries are |1BC3A9| dw OverworldData_HiddenItems_Screen_58, |1BC3AB| dw OverworldData_HiddenItems_Screen_58, |1BC3B9| dw OverworldData_HiddenItems_Screen_58, and |1BC3BB| dw OverworldData_HiddenItems_Screen_58.
 OverworldData_HiddenItems_Screen_58:
 |1BC717| dw $049A : db $04 ; Random pack  xy:{ 0x0D0, 0x080 }
 |1BC71A| dw $0C96 : db $03 ; Bee          xy:{ 0x0B0, 0x180 }
@@ -14065,6 +14808,7 @@ OverworldData_HiddenItems_Screen_58:
 ;===================================================================================================
 
 ; Outcasts Orchard
+; The pointer table entry is |1BC3AD| dw OverworldData_HiddenItems_Screen_5A.
 OverworldData_HiddenItems_Screen_5A:
 |1BC767| dw $041A : db $06 ; Heart        xy:{ 0x0D0, 0x080 }
 |1BC76A| dw $08B4 : db $01 ; Green rupee  xy:{ 0x1A0, 0x100 }
@@ -14081,6 +14825,7 @@ OverworldData_HiddenItems_Screen_5A:
 ;===================================================================================================
 
 ; Pyramid of Power
+; The pointer table entries are |1BC3AF| dw OverworldData_HiddenItems_Screen_5B, |1BC3B1| dw OverworldData_HiddenItems_Screen_5B, |1BC3BF| dw OverworldData_HiddenItems_Screen_5B, and |1BC3C1| dw OverworldData_HiddenItems_Screen_5B.
 OverworldData_HiddenItems_Screen_5B:
 |1BC787| dw $0E2E : db $86 ; Bomb door    xy:{ 0x170, 0x1C0 }
 |1BC78A| dw $1C88 : db $04 ; Random pack  xy:{ 0x040, 0x380 }
@@ -14094,13 +14839,16 @@ OverworldData_HiddenItems_Screen_5B:
 
 ; Dark Hylia River Broken Bridge
 ; Garden Maze
+; The pointer table entry is |1BC3B3| dw OverworldData_HiddenItems_Screen_5D.
 OverworldData_HiddenItems_Screen_5D:
+; The pointer table entries are |1BC3B3| dw OverworldData_HiddenItems_Screen_5D ; 0x5D - Dark Hylia River Broken Bridge, |1BC3B5| dw OverworldData_HiddenItems_Screen_5E ; 0x5E - Garden Maze, |1BC3B7| dw OverworldData_HiddenItems_Screen_5E ; 0x5F - Garden Maze, |1BC3C5| dw OverworldData_HiddenItems_Screen_5E ; 0x66 - Garden Maze, and |1BC3C7| dw OverworldData_HiddenItems_Screen_5E ; 0x67 - Garden Maze.
 OverworldData_HiddenItems_Screen_5E:
 |1BC79C| dw $FFFF
 
 ;===================================================================================================
 
 ; Stake Garden
+; The pointer table entry is |1BC3BD| dw OverworldData_HiddenItems_Screen_62.
 OverworldData_HiddenItems_Screen_62:
 |1BC79E| dw $0428 : db $04 ; Random pack  xy:{ 0x140, 0x080 }
 |1BC7A1| dw $0B92 : db $01 ; Green rupee  xy:{ 0x090, 0x160 }
@@ -14113,6 +14861,7 @@ OverworldData_HiddenItems_Screen_62:
 ;===================================================================================================
 
 ; Dark Boulder Field
+; The pointer table entry is |1BC3C3| dw OverworldData_HiddenItems_Screen_65.
 OverworldData_HiddenItems_Screen_65:
 |1BC7B2| dw $0908 : db $06 ; Heart        xy:{ 0x040, 0x120 }
 |1BC7B5| dw $FFFF
@@ -14120,6 +14869,7 @@ OverworldData_HiddenItems_Screen_65:
 ;===================================================================================================
 
 ; Digging Game
+; The pointer table entry is |1BC3C9| dw OverworldData_HiddenItems_Screen_68.
 OverworldData_HiddenItems_Screen_68:
 |1BC7B7| dw $0420 : db $01 ; Green rupee  xy:{ 0x100, 0x080 }
 |1BC7BA| dw $0428 : db $01 ; Green rupee  xy:{ 0x140, 0x080 }
@@ -14130,6 +14880,7 @@ OverworldData_HiddenItems_Screen_68:
 ;===================================================================================================
 
 ; South of Outcasts
+; The pointer table entry is |1BC3CB| dw OverworldData_HiddenItems_Screen_69.
 OverworldData_HiddenItems_Screen_69:
 |1BC7C5| dw $0408 : db $01 ; Green rupee  xy:{ 0x040, 0x080 }
 |1BC7C8| dw $040C : db $01 ; Green rupee  xy:{ 0x060, 0x080 }
@@ -14141,12 +14892,14 @@ OverworldData_HiddenItems_Screen_69:
 ;===================================================================================================
 
 ; Stumpy Grove
+; The pointer table entry is |1BC3CD| dw OverworldData_HiddenItems_Screen_6A.
 OverworldData_HiddenItems_Screen_6A:
 |1BC7D7| dw $FFFF
 
 ;===================================================================================================
 
 ; West of Bomb Shop
+; The pointer table entry is |1BC3CF| dw OverworldData_HiddenItems_Screen_6B.
 OverworldData_HiddenItems_Screen_6B:
 |1BC7D9| dw $0320 : db $04 ; Random pack  xy:{ 0x100, 0x060 }
 |1BC7DC| dw $0330 : db $84 ; Staircase    xy:{ 0x180, 0x060 }
@@ -14159,6 +14912,7 @@ OverworldData_HiddenItems_Screen_6B:
 ;===================================================================================================
 
 ; Bomb Shop
+; The pointer table entry is |1BC3D1| dw OverworldData_HiddenItems_Screen_6C.
 OverworldData_HiddenItems_Screen_6C:
 |1BC7ED| dw $0226 : db $01 ; Green rupee  xy:{ 0x130, 0x040 }
 |1BC7F0| dw $0890 : db $01 ; Green rupee  xy:{ 0x080, 0x100 }
@@ -14175,13 +14929,16 @@ OverworldData_HiddenItems_Screen_6C:
 
 ; Hammer Bridge
 ; Dark Lake Hylia River Bend
+; The pointer table entry is |1BC3D3| dw OverworldData_HiddenItems_Screen_6D.
 OverworldData_HiddenItems_Screen_6D:
+; The pointer table entries are |1BC3D3| dw OverworldData_HiddenItems_Screen_6D ; 0x6D - Hammer Bridge and |1BC3D5| dw OverworldData_HiddenItems_Screen_6E ; 0x6E - Dark Lake Hylia River Bend
 OverworldData_HiddenItems_Screen_6E:
 |1BC80B| dw $FFFF
 
 ;===================================================================================================
 
 ; East Dark World Portalway
+; The pointer table entry is |1BC3D7| dw OverworldData_HiddenItems_Screen_6F.
 OverworldData_HiddenItems_Screen_6F:
 |1BC80D| dw $0B24 : db $05 ; Bomb         xy:{ 0x120, 0x160 }
 |1BC810| dw $0B8C : db $05 ; Bomb         xy:{ 0x060, 0x160 }
@@ -14192,6 +14949,7 @@ OverworldData_HiddenItems_Screen_6F:
 ;===================================================================================================
 
 ; Misery Mire
+; The pointer table entries are |1BC3D9| dw OverworldData_HiddenItems_Screen_70, |1BC3DB| dw OverworldData_HiddenItems_Screen_70, |1BC3E9| dw OverworldData_HiddenItems_Screen_70, and |1BC3EB| dw OverworldData_HiddenItems_Screen_70.
 OverworldData_HiddenItems_Screen_70:
 |1BC81B| dw $1406 : db $06 ; Heart        xy:{ 0x030, 0x280 }
 |1BC81E| dw $1486 : db $06 ; Heart        xy:{ 0x030, 0x280 }
@@ -14200,6 +14958,7 @@ OverworldData_HiddenItems_Screen_70:
 ;===================================================================================================
 
 ; Stumpy Grove Entrance
+; The pointer table entry is |1BC3DD| dw OverworldData_HiddenItems_Screen_72.
 OverworldData_HiddenItems_Screen_72:
 |1BC823| dw $051C : db $04 ; Random pack  xy:{ 0x0E0, 0x0A0 }
 |1BC826| dw $051E : db $04 ; Random pack  xy:{ 0x0F0, 0x0A0 }
@@ -14214,12 +14973,14 @@ OverworldData_HiddenItems_Screen_72:
 ;===================================================================================================
 
 ; Swamplands Portalway
+; The pointer table entry is |1BC3DF| dw OverworldData_HiddenItems_Screen_73.
 OverworldData_HiddenItems_Screen_73:
 |1BC83E| dw $FFFF
 
 ;===================================================================================================
 
 ; Swamplands Totems
+; The pointer table entry is |1BC3E1| dw OverworldData_HiddenItems_Screen_74.
 OverworldData_HiddenItems_Screen_74:
 |1BC840| dw $03B0 : db $86 ; Bomb door    xy:{ 0x180, 0x060 }
 |1BC843| dw $040C : db $01 ; Green rupee  xy:{ 0x060, 0x080 }
@@ -14233,6 +14994,7 @@ OverworldData_HiddenItems_Screen_74:
 ;===================================================================================================
 
 ; Dark Lake Hylia
+; The pointer table entries are |1BC3E3| dw OverworldData_HiddenItems_Screen_75, |1BC3E5| dw OverworldData_HiddenItems_Screen_75, |1BC3F3| dw OverworldData_HiddenItems_Screen_75, and |1BC3F5| dw OverworldData_HiddenItems_Screen_75.
 OverworldData_HiddenItems_Screen_75:
 |1BC857| dw $0298 : db $06 ; Heart        xy:{ 0x0C0, 0x040 }
 |1BC85A| dw $0C10 : db $04 ; Random pack  xy:{ 0x080, 0x180 }
@@ -14241,6 +15003,7 @@ OverworldData_HiddenItems_Screen_75:
 ;===================================================================================================
 
 ; Dark Lake Hylia River End
+; The pointer table entry is |1BC3E7| dw OverworldData_HiddenItems_Screen_77.
 OverworldData_HiddenItems_Screen_77:
 |1BC85F| dw $0288 : db $86 ; Bomb door    xy:{ 0x040, 0x040 }
 |1BC862| dw $03AA : db $06 ; Heart        xy:{ 0x150, 0x060 }
@@ -14251,6 +15014,7 @@ OverworldData_HiddenItems_Screen_77:
 ;===================================================================================================
 
 ; West of Swamplands
+; The pointer table entry is |1BC3ED| dw OverworldData_HiddenItems_Screen_7A.
 OverworldData_HiddenItems_Screen_7A:
 |1BC86D| dw $0526 : db $05 ; Bomb         xy:{ 0x130, 0x0A0 }
 |1BC870| dw $052A : db $05 ; Bomb         xy:{ 0x150, 0x0A0 }
@@ -14261,6 +15025,7 @@ OverworldData_HiddenItems_Screen_7A:
 ;===================================================================================================
 
 ; Swamplands Palace Entrance
+; The pointer table entry is |1BC3EF| dw OverworldData_HiddenItems_Screen_7B.
 OverworldData_HiddenItems_Screen_7B:
 |1BC87B| dw $0420 : db $06 ; Heart        xy:{ 0x100, 0x080 }
 |1BC87E| dw $061A : db $04 ; Random pack  xy:{ 0x0D0, 0x0C0 }
@@ -14270,6 +15035,7 @@ OverworldData_HiddenItems_Screen_7B:
 ;===================================================================================================
 
 ; Swamplands Ravine
+; The pointer table entry is |1BC3F1| dw OverworldData_HiddenItems_Screen_7C.
 OverworldData_HiddenItems_Screen_7C:
 |1BC886| dw $02A8 : db $05 ; Bomb         xy:{ 0x140, 0x040 }
 |1BC889| dw $0316 : db $06 ; Heart        xy:{ 0x0B0, 0x060 }
@@ -14280,6 +15046,7 @@ OverworldData_HiddenItems_Screen_7C:
 ;===================================================================================================
 
 ; Dark Lake Hylia Waterfall
+; The pointer table entry is |1BC3F7| dw OverworldData_HiddenItems_Screen_7F.
 OverworldData_HiddenItems_Screen_7F:
 |1BC894| dw $02AE : db $04 ; Random pack  xy:{ 0x170, 0x040 }
 |1BC897| dw $0C28 : db $04 ; Random pack  xy:{ 0x140, 0x180 }
@@ -14287,6 +15054,7 @@ OverworldData_HiddenItems_Screen_7F:
 
 ;===================================================================================================
 
+; The source line is |1BC92D| LDA.l SecretObjectTypes,X.
 SecretObjectTypes:
 |1BC89C| dw $0DC6 ; MAP16.0DC6 : hole
 |1BC89E| dw $0212 ; MAP16.0212 : portal
@@ -14296,6 +15064,11 @@ SecretObjectTypes:
 ;===================================================================================================
 ; Exits with carry to indicate success
 ;===================================================================================================
+; The source line is |1BBEBC| JSR RevealOverworldSecret.
+; The source line is |1BC00B| JSR RevealOverworldSecret.
+; The source line is |1BC0B8| JSR RevealOverworldSecret.
+; The source line is |1BC19D| JSR RevealOverworldSecret.
+; The source line is |1BC1D8| JSR RevealOverworldSecret.
 RevealOverworldSecret:
 |1BC8A4| STX.b $04
 
@@ -14418,6 +15191,8 @@ RevealOverworldSecret:
 ; [BUG] All it checks for is the powder bit.
 ; It doesn't care or check whether powder is what actually revealed the secret.
 ;===================================================================================================
+; The source line is |1BC933| JSR AdjustSecretForPowder.
+; The source line is |1BC93A| JSR AdjustSecretForPowder.
 AdjustSecretForPowder:
 |1BC943| LDA.w $0301
 |1BC946| AND.w #$0040
@@ -14431,6 +15206,8 @@ AdjustSecretForPowder:
 
 ;===================================================================================================
 
+; The source line is |05E7EB| JSL DrawWoodenDoor.
+; The source line is |05E87B| JSL DrawWoodenDoor.
 DrawWoodenDoor:
 |1BC952| BCS .closed
 
@@ -14461,16 +15238,58 @@ DrawWoodenDoor:
 
 ;===================================================================================================
 
+; The source line is |1BBC67| JSL DrawPersistentMap16.
+; The source line is |1BC26C| JSL DrawPersistentMap16.
+; The source line is |1BC2AF| JSL DrawPersistentMap16.
+; The source line is |1BC957| JSL DrawPersistentMap16.
+; The source line is |1BC963| JSL DrawPersistentMap16.
+; The source line is |1BCB02| JSL DrawPersistentMap16.
+; The source line is |1BCB3E| JSL DrawPersistentMap16.
+; The source line is |1BCB5A| JSL DrawPersistentMap16.
+; The source line is |1BCB7F| JSL DrawPersistentMap16.
+; The source line is |1BCBC1| JSL DrawPersistentMap16.
+; The source line is |1BCC02| JSL DrawPersistentMap16.
+; The source line is |1BCC3B| JSL DrawPersistentMap16.
+; The source line is |1BCC61| JSL DrawPersistentMap16.
+; The source line is |1BCCA0| JSL DrawPersistentMap16.
+; The source line is |1BCD6B| JSL DrawPersistentMap16.
+; The source line is |1BCDBC| JSL DrawPersistentMap16.
+; The source line is |1BCDEA| JSL DrawPersistentMap16.
+; The source line is |1BCF68| JSL DrawPersistentMap16.
+; The source line is |1BD030| JSL DrawPersistentMap16.
+; The source line is |1BD075| JSL DrawPersistentMap16.
+; The source line is |1BD0A6| JSL DrawPersistentMap16.
+; The source line is |1BD0F1| JSL DrawPersistentMap16.
+; The source line is |1BD11A| JSL DrawPersistentMap16.
+; The source line is |1BD13A| JSL DrawPersistentMap16.
+; The source line is |1BD160| JSL DrawPersistentMap16.
+; The source line is |1BD180| JSL DrawPersistentMap16.
+; The source line is |1BD1B7| JSL DrawPersistentMap16.
 DrawPersistentMap16:
 |1BC97C| STA.l $7E2000,X
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BBECB| JSL DrawMap16.
+; The source line is |1BC01A| JSL DrawMap16.
+; The source line is |1BCAAF| JSL DrawMap16.
 DrawMap16:
 |1BC980| LDY.w #$0000
 
 ;---------------------------------------------------------------------------------------------------
 
+; builds stripes
+; The source line is |02ACAB| JSL DrawMap16Anywhere.
+; The source line is |02ACD5| JSL DrawMap16Anywhere.
+; The source line is |02AD01| JSL DrawMap16Anywhere.
+; The source line is |02AD2D| JSL DrawMap16Anywhere.
+; The source line is |1BBC75| JSL DrawMap16Anywhere.
+; The source line is |1BC1AF| JSL DrawMap16Anywhere.
+; The source line is |1BC1EF| JSL DrawMap16Anywhere.
+; The source line is |1BC201| JSL DrawMap16Anywhere.
+; The source line is |1BC23E| JSL DrawMap16Anywhere.
+; The source line is |1BC24F| JSL DrawMap16Anywhere.
+; The source line is |1BC971| JSL DrawMap16Anywhere.
 DrawMap16Anywhere:
 |1BC983| PHX
 
@@ -14536,6 +15355,93 @@ DrawMap16Anywhere:
 ; X = Index of tile - exits +2
 ; A = New tile - exits +1
 ;===================================================================================================
+; The source line is |1BC276| JSR UpdateMapWithStripes.
+; The source line is |1BC27C| JSR UpdateMapWithStripes.
+; The source line is |1BC27F| JSR UpdateMapWithStripes.
+; The source line is |1BC285| JSR UpdateMapWithStripes.
+; The source line is |1BC288| JSR UpdateMapWithStripes.
+; The source line is |1BC2B9| JSR UpdateMapWithStripes.
+; The source line is |1BC2BC| JSR UpdateMapWithStripes.
+; The source line is |1BC2C2| JSR UpdateMapWithStripes.
+; The source line is |1BC2C5| JSR UpdateMapWithStripes.
+; The source line is |1BC2C8| JSR UpdateMapWithStripes.
+; The source line is |1BC2CE| JSR UpdateMapWithStripes.
+; The source line is |1BC2D1| JSR UpdateMapWithStripes.
+; The source line is |1BC2D4| JSR UpdateMapWithStripes.
+; The source line is |1BCB0C| JSR UpdateMapWithStripes.
+; The source line is |1BCB15| JSR UpdateMapWithStripes.
+; The source line is |1BCB1B| JSR UpdateMapWithStripes.
+; The source line is |1BCB64| JSR UpdateMapWithStripes.
+; The source line is |1BCB89| JSR UpdateMapWithStripes.
+; The source line is |1BCBCB| JSR UpdateMapWithStripes.
+; The source line is |1BCC0C| JSR UpdateMapWithStripes.
+; The source line is |1BCC0F| JSR UpdateMapWithStripes.
+; The source line is |1BCC12| JSR UpdateMapWithStripes.
+; The source line is |1BCC45| JSR UpdateMapWithStripes.
+; The source line is |1BCC48| JSR UpdateMapWithStripes.
+; The source line is |1BCC6B| JSR UpdateMapWithStripes.
+; The source line is |1BCC74| JSR UpdateMapWithStripes.
+; The source line is |1BCC77| JSR UpdateMapWithStripes.
+; The source line is |1BCC7A| JSR UpdateMapWithStripes.
+; The source line is |1BCC7D| JSR UpdateMapWithStripes.
+; The source line is |1BCC86| JSR UpdateMapWithStripes.
+; The source line is |1BCCAA| JSR UpdateMapWithStripes.
+; The source line is |1BCCB0| JSR UpdateMapWithStripes.
+; The source line is |1BCCB3| JSR UpdateMapWithStripes.
+; The source line is |1BCCB6| JSR UpdateMapWithStripes.
+; The source line is |1BCCB9| JSR UpdateMapWithStripes.
+; The source line is |1BCCBF| JSR UpdateMapWithStripes.
+; The source line is |1BCD75| JSR UpdateMapWithStripes.
+; The source line is |1BCD78| JSR UpdateMapWithStripes.
+; The source line is |1BCD7B| JSR UpdateMapWithStripes.
+; The source line is |1BCD81| JSR UpdateMapWithStripes.
+; The source line is |1BCD84| JSR UpdateMapWithStripes.
+; The source line is |1BCD87| JSR UpdateMapWithStripes.
+; The source line is |1BCD8A| JSR UpdateMapWithStripes.
+; The source line is |1BCD90| JSR UpdateMapWithStripes.
+; The source line is |1BCD93| JSR UpdateMapWithStripes.
+; The source line is |1BCD96| JSR UpdateMapWithStripes.
+; The source line is |1BCD99| JSR UpdateMapWithStripes.
+; The source line is |1BCDC6| JSR UpdateMapWithStripes.
+; The source line is |1BCDC9| JSR UpdateMapWithStripes.
+; The source line is |1BCDCC| JSR UpdateMapWithStripes.
+; The source line is |1BCDD2| JSR UpdateMapWithStripes.
+; The source line is |1BCDF4| JSR UpdateMapWithStripes.
+; The source line is |1BCDF7| JSR UpdateMapWithStripes.
+; The source line is |1BCDFA| JSR UpdateMapWithStripes.
+; The source line is |1BCE00| JSR UpdateMapWithStripes.
+; The source line is |1BCF72| JSR UpdateMapWithStripes.
+; The source line is |1BCF75| JSR UpdateMapWithStripes.
+; The source line is |1BCF78| JSR UpdateMapWithStripes.
+; The source line is |1BCF7E| JSR UpdateMapWithStripes.
+; The source line is |1BCF81| JSR UpdateMapWithStripes.
+; The source line is |1BCF84| JSR UpdateMapWithStripes.
+; The source line is |1BCF87| JSR UpdateMapWithStripes.
+; The source line is |1BCF8D| JSR UpdateMapWithStripes.
+; The source line is |1BCF90| JSR UpdateMapWithStripes.
+; The source line is |1BCF93| JSR UpdateMapWithStripes.
+; The source line is |1BCF96| JSR UpdateMapWithStripes.
+; The source line is |1BCF9C| JSR UpdateMapWithStripes.
+; The source line is |1BCF9F| JSR UpdateMapWithStripes.
+; The source line is |1BCFA2| JSR UpdateMapWithStripes.
+; The source line is |1BCFA5| JSR UpdateMapWithStripes.
+; The source line is |1BD03A| JSR UpdateMapWithStripes.
+; The source line is |1BD043| JSR UpdateMapWithStripes.
+; The source line is |1BD046| JSR UpdateMapWithStripes.
+; The source line is |1BD04F| JSR UpdateMapWithStripes.
+; The source line is |1BD052| JSR UpdateMapWithStripes.
+; The source line is |1BD07F| JSR UpdateMapWithStripes.
+; The source line is |1BD088| JSR UpdateMapWithStripes.
+; The source line is |1BD08B| JSR UpdateMapWithStripes.
+; The source line is |1BD0B0| JSR UpdateMapWithStripes.
+; The source line is |1BD0B9| JSR UpdateMapWithStripes.
+; The source line is |1BD0BF| JSR UpdateMapWithStripes.
+; The source line is |1BD0C8| JSR UpdateMapWithStripes.
+; The source line is |1BD0CE| JSR UpdateMapWithStripes.
+; The source line is |1BD0FB| JSR UpdateMapWithStripes.
+; The source line is |1BD144| JSR UpdateMapWithStripes.
+; The source line is |1BD18A| JSR UpdateMapWithStripes.
+; The source line is |1BD193| JSR UpdateMapWithStripes.
 UpdateMapWithStripes:
 |1BC9DE| PHA
 
@@ -14633,6 +15539,7 @@ UpdateMapWithStripes:
 
 ;===================================================================================================
 
+; The source line is |1BC991| JSR FindMap16VRAMAddress.
 FindMap16VRAMAddress:
 |1BCA69| STZ.b $02
 
@@ -14670,6 +15577,7 @@ FindMap16VRAMAddress:
 
 ;===================================================================================================
 
+; The source line is |02B459| JSL CreateTurtleRockPortal.
 CreateTurtleRockPortal:
 |1BCA9F| REP #$30
 
@@ -14702,6 +15610,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02A493| JSL EntranceCutscene.
 EntranceCutscene:
 |1BCAC4| STA.w $02E4
 |1BCAC7| STA.w $0FC1
@@ -14730,6 +15639,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCABA| dw EntranceCutscene_PoD.
 EntranceCutscene_PoD:
 |1BCADE| LDA.b $B0
 |1BCAE0| ASL A
@@ -14739,6 +15649,8 @@ EntranceCutscene_PoD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; PoD overlay
+; The pointer table entry is |1BCAD4| dw AnimateEntrance_PoD_step1.
 #AnimateEntrance_PoD_step1:
 |1BCAE5| INC.b $C8
 
@@ -14786,6 +15698,7 @@ EntranceCutscene_PoD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCAD6| dw AnimateEntrance_PoD_step2.
 #AnimateEntrance_PoD_step2:
 |1BCB2B| INC.b $C8
 
@@ -14806,6 +15719,7 @@ EntranceCutscene_PoD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCAD8| dw AnimateEntrance_PoD_step3.
 #AnimateEntrance_PoD_step3:
 |1BCB47| INC.b $C8
 
@@ -14830,6 +15744,7 @@ EntranceCutscene_PoD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCADA| dw AnimateEntrance_PoD_step4.
 #AnimateEntrance_PoD_step4:
 |1BCB6C| INC.b $C8
 
@@ -14854,6 +15769,7 @@ EntranceCutscene_PoD:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCADC| dw AnimateEntrance_PoD_step5.
 #AnimateEntrance_PoD_step5:
 |1BCB91| INC.b $C8
 
@@ -14878,6 +15794,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCABC| dw EntranceCutscene_Skull.
 EntranceCutscene_Skull:
 |1BCBA6| LDA.b $B0
 |1BCBA8| ASL A
@@ -14887,6 +15804,7 @@ EntranceCutscene_Skull:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCB9C| dw AnimateEntrance_Skull_step1.
 #AnimateEntrance_Skull_step1:
 |1BCBAD| INC.b $C8
 
@@ -14934,6 +15852,7 @@ EntranceCutscene_Skull:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCB9E| dw AnimateEntrance_Skull_step2.
 #AnimateEntrance_Skull_step2:
 |1BCBEE| INC.b $C8
 
@@ -14959,6 +15878,9 @@ EntranceCutscene_Skull:
 ;===================================================================================================
 
 ; Alters the tile, finishes, and plays a THUD
+; The source line is |1BCC4B| BRA OverworldEntrance_FinishAndThud.
+; The source line is |1BCC89| JMP.w OverworldEntrance_FinishAndThud.
+; The source line is |1BCCC2| JSR OverworldEntrance_FinishAndThud.
 #OverworldEntrance_FinishAndThud:
 |1BCC12| JSR UpdateMapWithStripes
 
@@ -14978,6 +15900,7 @@ EntranceCutscene_Skull:
 
 ;===================================================================================================
 
+; The pointer table entry is |1BCBA0| dw AnimateEntrance_Skull_step3.
 #AnimateEntrance_Skull_step3:
 |1BCC27| INC.b $C8
 
@@ -15004,6 +15927,7 @@ EntranceCutscene_Skull:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCBA2| dw AnimateEntrance_Skull_step4.
 #AnimateEntrance_Skull_step4:
 |1BCC4D| INC.b $C8
 
@@ -15040,6 +15964,7 @@ EntranceCutscene_Skull:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCBA4| dw AnimateEntrance_Skull_step5.
 #AnimateEntrance_Skull_step5:
 |1BCC8C| INC.b $C8
 
@@ -15089,6 +16014,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCABE| dw EntranceCutscene_Mire.
 EntranceCutscene_Mire:
 |1BCCD4| LDA.b $B0
 |1BCCD6| CMP.b #$02
@@ -15130,6 +16056,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCCC8| dw AnimateEntrance_Mire_step1.
 AnimateEntrance_Mire_step1:
 |1BCD14| INC.b $C8
 
@@ -15174,6 +16101,7 @@ AnimateEntrance_Mire_step1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |1BCCCA| dw AnimateEntrance_Mire_step2 and |1BCCCC| dw AnimateEntrance_Mire_step2.
 #AnimateEntrance_Mire_step2:
 |1BCD41| INC.b $C8
 
@@ -15237,6 +16165,7 @@ AnimateEntrance_Mire_step1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCCCE| dw AnimateEntrance_Mire_step3.
 #AnimateEntrance_Mire_step3:
 |1BCDA9| INC.b $C8
 
@@ -15266,6 +16195,7 @@ AnimateEntrance_Mire_step1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCCD0| dw AnimateEntrance_Mire_step4.
 #AnimateEntrance_Mire_step4:
 |1BCDD7| INC.b $C8
 
@@ -15294,6 +16224,7 @@ AnimateEntrance_Mire_step1:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCCD2| dw AnimateEntrance_Mire_step5.
 #AnimateEntrance_Mire_step5:
 |1BCE05| INC.b $C8
 
@@ -15328,6 +16259,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Shake on a frame rule
+; The pointer table entry is |1BCAC0| dw EntranceCutscene_TurtleRock.
 EntranceCutscene_TurtleRock:
 |1BCE28| REP #$20
 
@@ -15353,6 +16286,7 @@ EntranceCutscene_TurtleRock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCE16| dw AnimateEntrance_TurtleRock_step1.
 #AnimateEntrance_TurtleRock_step1:
 |1BCE48| LDX.b $8A
 
@@ -15368,18 +16302,21 @@ EntranceCutscene_TurtleRock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCE18| dw AnimateEntrance_TurtleRock_step2.
 #AnimateEntrance_TurtleRock_step2:
 |1BCE5E| LDA.b #$14
 |1BCE60| BRA .step_parameterized
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCE1A| dw AnimateEntrance_TurtleRock_step3.
 #AnimateEntrance_TurtleRock_step3:
 |1BCE62| LDA.b #$18
 |1BCE64| BRA .step_parameterized
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCE1C| dw AnimateEntrance_TurtleRock_step4.
 #AnimateEntrance_TurtleRock_step4:
 |1BCE66| LDA.b #$1C
 
@@ -15411,6 +16348,7 @@ EntranceCutscene_TurtleRock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCE1E| dw AnimateEntrance_TurtleRock_step5.
 #AnimateEntrance_TurtleRock_step5:
 |1BCE8A| REP #$20
 
@@ -15440,6 +16378,10 @@ EntranceCutscene_TurtleRock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; BG1 on subscreen
+; Use subscreen for color math
+; Enable color math on BG2 and CGRAM0
+; The pointer table entry is |1BCE20| dw AnimateEntrance_TurtleRock_step6.
 #AnimateEntrance_TurtleRock_step6:
 |1BCEAC| JSR OverworldEntrance_DrawManyTR
 
@@ -15501,6 +16443,7 @@ EntranceCutscene_TurtleRock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCE22| dw AnimateEntrance_TurtleRock_step7.
 #AnimateEntrance_TurtleRock_step7:
 |1BCEF8| LDA.b $1A
 |1BCEFA| LSR A
@@ -15529,6 +16472,7 @@ EntranceCutscene_TurtleRock:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCE24| dw AnimateEntrance_TurtleRock_step8.
 #AnimateEntrance_TurtleRock_step8:
 |1BCF17| LDA.b $1A
 |1BCF19| LSR A
@@ -15564,6 +16508,7 @@ EntranceCutscene_TurtleRock:
 
 ;===================================================================================================
 
+; The pointer table entry is |1BCE26| dw OverworldEntrance_PlayJingle.
 OverworldEntrance_PlayJingle:
 |1BCF40| LDA.b #$1B ; SFX3.1B
 |1BCF42| STA.w $012F
@@ -15585,6 +16530,8 @@ OverworldEntrance_PlayJingle:
 
 ;===================================================================================================
 
+; The source line is |1BCEAC| JSR OverworldEntrance_DrawManyTR.
+; The source line is |1BCF2B| JSR OverworldEntrance_DrawManyTR.
 OverworldEntrance_DrawManyTR:
 |1BCF60| REP #$30
 
@@ -15655,6 +16602,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCAC2| dw EntranceCutscene_GanonsTower.
 EntranceCutscene_GanonsTower:
 |1BCFD9| LDA.b $B0
 |1BCFDB| ASL A
@@ -15664,6 +16612,7 @@ EntranceCutscene_GanonsTower:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |1BCFBF| dw AnimateEntrance_GanonsTower_step01 and |1BCFC1| dw AnimateEntrance_GanonsTower_step01.
 AnimateEntrance_GanonsTower_step01:
 |1BCFE0| LDX.b $8A
 
@@ -15677,6 +16626,7 @@ AnimateEntrance_GanonsTower_step01:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFC3| dw AnimateEntrance_GanonsTower_step02.
 AnimateEntrance_GanonsTower_step02:
 |1BCFF1| JSL FlashTowerAfterCrystals
 
@@ -15708,6 +16658,22 @@ AnimateEntrance_GanonsTower_step02:
 ;===================================================================================================
 ; Advances the step and does the explosion SFX
 ;===================================================================================================
+; The source line is |1BCAED| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCB33| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCB4F| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCB74| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCD54| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCDB1| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BCDDF| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD025| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD06A| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD09B| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD0E6| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD10F| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD12F| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD155| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD175| JSR OverworldEntrance_AdvanceAndBoom.
+; The source line is |1BD1AC| JSR OverworldEntrance_AdvanceAndBoom.
 OverworldEntrance_AdvanceAndBoom:
 |1BD00E| INC.b $B0
 |1BD010| STZ.b $C8
@@ -15722,6 +16688,8 @@ OverworldEntrance_AdvanceAndBoom:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Tilemap offset $055E
+; The pointer table entry is |1BCFC5| dw AnimateEntrance_GanonsTower_step03.
 AnimateEntrance_GanonsTower_step03:
 |1BD01D| INC.b $C8
 
@@ -15748,7 +16716,7 @@ AnimateEntrance_GanonsTower_step03:
 
 |1BD049| LDA.w #$0E84 ; MAP16.0E84
 
-; TODO where is this
+; Tilemap offset $055E
 .draw_at_055E
 |1BD04C| LDX.w #$055E
 
@@ -15771,6 +16739,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFC7| dw AnimateEntrance_GanonsTower_step04.
 #AnimateEntrance_GanonsTower_step04:
 |1BD062| INC.b $C8
 |1BD064| LDA.b $C8
@@ -15799,6 +16768,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFC9| dw AnimateEntrance_GanonsTower_step05.
 #AnimateEntrance_GanonsTower_step05:
 |1BD093| INC.b $C8
 
@@ -15845,6 +16815,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFCB| dw AnimateEntrance_GanonsTower_step06.
 #AnimateEntrance_GanonsTower_step06:
 |1BD0DE| INC.b $C8
 
@@ -15870,6 +16841,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFCD| dw AnimateEntrance_GanonsTower_step07.
 #AnimateEntrance_GanonsTower_step07:
 |1BD107| INC.b $C8
 
@@ -15891,6 +16863,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFCF| dw AnimateEntrance_GanonsTower_step08.
 #AnimateEntrance_GanonsTower_step08:
 |1BD127| INC.b $C8
 
@@ -15915,6 +16888,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFD1| dw AnimateEntrance_GanonsTower_step09.
 #AnimateEntrance_GanonsTower_step09:
 |1BD14D| INC.b $C8
 
@@ -15936,6 +16910,8 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Tilemap offset $05E0
+; The pointer table entry is |1BCFD3| dw AnimateEntrance_GanonsTower_step10.
 #AnimateEntrance_GanonsTower_step10:
 |1BD16D| INC.b $C8
 
@@ -15961,7 +16937,7 @@ AnimateEntrance_GanonsTower_step03:
 
 |1BD196| LDA.w #$0E9B ; MAP16.0E9B
 
-; TODO where is this
+; Tilemap offset $05E0
 .draw1_at_05E0_advance
 |1BD199| LDX.w #$05E0
 
@@ -15969,6 +16945,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFD5| dw AnimateEntrance_GanonsTower_step11.
 #AnimateEntrance_GanonsTower_step11:
 |1BD19F| INC.b $C8
 
@@ -15992,6 +16969,7 @@ AnimateEntrance_GanonsTower_step03:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |1BCFD7| dw AnimateEntrance_GanonsTower_step12.
 #AnimateEntrance_GanonsTower_step12:
 |1BD1C0| INC.b $C8
 
@@ -16015,6 +16993,7 @@ AnimateEntrance_GanonsTower_step03:
 ;===================================================================================================
 ; FREE ROM: 0x40
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_1BD1D8:
 |1BD1D8| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |1BD1E0| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -16027,6 +17006,56 @@ NULL_1BD1D8:
 
 ;===================================================================================================
 
+; The source line is |02FD97| LDA.w #^PaletteData.
+; The source line is |02FDA6| ADC.w #PaletteData.sword_00.
+; The source line is |02FDC0| ADC.w #PaletteData.shield_00.
+; The source line is |02FDDB| ADC.w #PaletteData.link_00.
+; The source line is |1BEBB4| db (PaletteData.sword_00-PaletteData.sword).
+; The source line is |1BEBB5| db (PaletteData.sword_00-PaletteData.sword).
+; The source line is |1BEBB6| db (PaletteData.sword_01-PaletteData.sword).
+; The source line is |1BEBB7| db (PaletteData.sword_02-PaletteData.sword).
+; The source line is |1BEBB8| db (PaletteData.sword_03-PaletteData.sword).
+; The source line is |1BEBC1| db (PaletteData.shield_00-PaletteData.shield).
+; The source line is |1BEBC2| db (PaletteData.shield_00-PaletteData.shield).
+; The source line is |1BEBC3| db (PaletteData.shield_01-PaletteData.shield).
+; The source line is |1BEBC4| db (PaletteData.shield_02-PaletteData.shield).
+; The source line is |1BEC06| db (Palettes_GreenMail-PaletteData.Link)/2.
+; The source line is |1BEC07| db (Palettes_BlueMail-PaletteData.Link)/2.
+; The source line is |1BEC08| db (Palettes_RedMail-PaletteData.Link)/2.
+; The source line is |1BEC09| db (Palettes_Bunny-PaletteData.Link)/2.
+; The source line is |1BEC0A| db (Palettes_Zap-PaletteData.Link)/2.
+; The source line is |1BEC83| ADC.w #PaletteData.spritepal0_00.
+; The source line is |1BECAF| ADC.w #PaletteData.sprite_00.
+; The source line is |1BECD3| ADC.w #PaletteData.spriteaux_00.
+; The source line is |1BECF2| ADC.w #PaletteData.spriteaux_00.
+; The source line is |1BED14| ADC.w #PaletteData.sword_00.
+; The source line is |1BED3A| ADC.w #PaletteData.shield_00.
+; The source line is |1BED5B| ADC.w #PaletteData.environment_00.
+; The source line is |1BED7E| ADC.w #PaletteData.environment_00.
+; The source line is |1BEDA6| ADC.w #PaletteData.environment_00.
+; The source line is |1BEDCA| ADC.w #PaletteData.environment_00.
+; The source line is |1BEDDF| LDA.w #PaletteData.dungeonmap_sprites_00.
+; The source line is |1BEE0B| ADC.w #PaletteData.link_00.
+; The source line is |1BEE3C| LDA.w #PaletteData.dungeonmap_bg_00.
+; The source line is |1BEE5E| ADC.w #PaletteData.hud_00.
+; The source line is |1BEE7D| ADC.w #PaletteData.dungeon_00.
+; The source line is |1BEEB4| ADC.w #PaletteData.owanim_00.
+; The source line is |1BEED2| ADC.w #PaletteData.owmain_00.
+; The source line is |1BEEF6| ADC.w #PaletteData.owaux_00.
+; The source line is |1BEF1A| ADC.w #PaletteData.owaux_00.
+; The source line is |1BEF36| LDA.w #^PaletteData.
+; The source line is |1BEF51| LDA.w #^PaletteData.
+; The source line is |1BEF7D| LDA.w #^PaletteData.
+; The source line is |1BEF97| LDA.b #^PaletteData.
+; The source line is |1BF00F| LDA.w PaletteData.sprite_00_right,Y.
+; The source line is |1BF01A| LDA.w PaletteData.sprite_01_right,Y.
+; The source line is |1BF048| LDA.w PaletteData.sprite_00,Y.
+; The source line is |1BF07D| ADC.w #PaletteData.sword-PaletteData.
+; The source line is |1BF086| LDA.w PaletteData.sprite_00,Y.
+; The source line is |1BF0A5| ADC.w #PaletteData.shield-PaletteData.
+; The source line is |1BF0AE| LDA.w PaletteData.sprite_00,Y.
+; The source line is |1BF0C8| ADC.w #PaletteData.spriteaux_00.
+; The source line is |1BF0F5| ADC.w #PaletteData.spriteaux_00.
 PaletteData:
 .sprite_00
 #Palettes_RedMelon:
@@ -16088,6 +17117,7 @@ PaletteData:
 
 .Link
 .link_00
+; The source line is |1BEC06| db (Palettes_GreenMail-PaletteData.Link)/2.
 #Palettes_GreenMail:
 ; #RRGGBB :          F8F8F8, F0D840, B86820, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  E860B0, 389068, 40D870, 509010, 78B820, E09050, 885828, C080F0
@@ -16095,6 +17125,7 @@ PaletteData:
 |1BD316| dw  $599D,  $3647,  $3B68,  $0A4A,  $12EF,  $2A5C,  $1571,  $7A18
 
 .link_01
+; The source line is |1BEC07| db (Palettes_BlueMail-PaletteData.Link)/2.
 #Palettes_BlueMail:
 ; #RRGGBB :          F8F8F8, F0D840, B86820, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  E860B0, 0060D0, 88A0E8, C0A848, F8D880, E09050, C86020, C080F0
@@ -16102,6 +17133,7 @@ PaletteData:
 |1BD334| dw  $599D,  $6980,  $7691,  $26B8,  $437F,  $2A5C,  $1199,  $7A18
 
 .link_02
+; The source line is |1BEC08| db (Palettes_RedMail-PaletteData.Link)/2.
 #Palettes_RedMail:
 ; #RRGGBB :          F8F8F8, F0D840, B86820, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  E860B0, B81020, F05888, 9878D8, C8A8F8, E09050, 388840, C080F0
@@ -16109,6 +17141,7 @@ PaletteData:
 |1BD352| dw  $599D,  $1057,  $457E,  $6DF3,  $7EB9,  $2A5C,  $2227,  $7A18
 
 .link_03
+; The source line is |1BEC09| db (Palettes_Bunny-PaletteData.Link)/2.
 #Palettes_Bunny:
 ; #RRGGBB :          F8F8F8, F0D840, D07020, F0A068, 282828, F87800, C01820
 ; #RRGGBB :  B86078, 389068, 40D870, 509010, 78B820, F098A8, 901830, C080F0
@@ -16116,6 +17149,7 @@ PaletteData:
 |1BD370| dw  $3D97,  $3647,  $3B68,  $0A4A,  $12EF,  $567E,  $1872,  $7A18
 
 .link_04
+; The source line is |1BEC0A| db (Palettes_Zap-PaletteData.Link)/2.
 #Palettes_Zap:
 ; #RRGGBB :          000000, D0B818, 8870F8, 000000, D0C0F8, 000000, D0C0F8
 ; #RRGGBB :  7058E0, 8870F8, 382880, 8870F8, 382880, 483890, 7830A0, F8F8F8
@@ -17395,6 +18429,9 @@ PaletteData:
 
 ;===================================================================================================
 
+; The source line is |02FD9E| LDA.l SwordPaletteOffsets,X.
+; The source line is |1BED0D| LDA.l SwordPaletteOffsets,X.
+; The source line is |1BF076| LDA.w SwordPaletteOffsets,Y.
 SwordPaletteOffsets:
 |1BEBB4| db (PaletteData.sword_00-PaletteData.sword) ; $00
 |1BEBB5| db (PaletteData.sword_00-PaletteData.sword) ; $00
@@ -17406,6 +18443,10 @@ SwordPaletteOffsets:
 ; were more swords planned?
 |1BEBB9| db $18, $1E, $24, $2A, $30, $36, $3C, $42
 
+; PaletteLoad_Shield indexes by $7EF35A AND $00FF after REP #$21, masks the byte with $00FF, adds PaletteData.shield_00, and stores $00. PaletteLoadForFileSelect_Shield indexes by the incoming value AND $00FF, masks the byte with $00FF, and adds PaletteData.shield-PaletteData. The bank_02 caller indexes by $0D, masks the byte with $00FF, and adds PaletteData.shield_00.
+; The source line is |02FDB8| LDA.l ShieldPaletteOffsets,X.
+; The source line is |1BED33| LDA.l ShieldPaletteOffsets,X.
+; The source line is |1BF09E| LDA.w ShieldPaletteOffsets,Y.
 ShieldPaletteOffsets:
 |1BEBC1| db (PaletteData.shield_00-PaletteData.shield) ; $00
 |1BEBC2| db (PaletteData.shield_00-PaletteData.shield) ; $00
@@ -17415,6 +18456,12 @@ ShieldPaletteOffsets:
 
 ;===================================================================================================
 
+; The source line is |1BEC7C| LDA.l PaletteIDtoOffset,X.
+; The source line is |1BED54| LDA.l PaletteIDtoOffset,X.
+; The source line is |1BED77| LDA.l PaletteIDtoOffset,X.
+; The source line is |1BED9F| LDA.l PaletteIDtoOffset,X.
+; The source line is |1BEDC2| LDA.l PaletteIDtoOffset,X.
+; The source line is |1BEEAD| LDA.l PaletteIDtoOffset,X.
 PaletteIDtoOffset:
 |1BEBC6| db $00 ; 0x00*14
 |1BEBC7| db $0E ; 0x01*14
@@ -17435,6 +18482,10 @@ PaletteIDtoOffset:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BECCF| LDA.l PaletteIDtoOffset_16bit,X.
+; The source line is |1BECEE| LDA.l PaletteIDtoOffset_16bit,X.
+; The source line is |1BF0C4| LDA.l PaletteIDtoOffset_16bit+($0E*2).
+; The source line is |1BF0F0| LDA.l PaletteIDtoOffset_16bit+($15*2).
 PaletteIDtoOffset_16bit:
 |1BEBD6| dw $0000 ; 0x00*14
 |1BEBD8| dw $000E ; 0x01*14
@@ -17463,6 +18514,9 @@ PaletteIDtoOffset_16bit:
 
 ;===================================================================================================
 
+; The source line is |02FDD2| LDA.l LinkMailPalettesOffsets,X.
+; The source line is |1BEE03| LDA.l LinkMailPalettesOffsets,X.
+; The source line is |1BF038| LDA.w LinkMailPalettesOffsets,Y.
 LinkMailPalettesOffsets:
 |1BEC06| db (Palettes_GreenMail-PaletteData.Link)/2 ; $00
 |1BEC07| db (Palettes_BlueMail-PaletteData.Link)/2  ; $0F
@@ -17472,6 +18526,7 @@ LinkMailPalettesOffsets:
 
 ;===================================================================================================
 
+; No label references these eight bytes. They step by $1C from $00 through $C4.
 UnusedPaletteOffsets:
 |1BEC0B| db $00
 |1BEC0C| db $1C
@@ -17484,6 +18539,8 @@ UnusedPaletteOffsets:
 
 ;===================================================================================================
 
+; The source line is |1BEEF2| LDA.l PaletteIDtoOffset_OW,X.
+; The source line is |1BEF16| LDA.l PaletteIDtoOffset_OW,X.
 PaletteIDtoOffset_OW:
 |1BEC13| dw $0000 ; 0x00*42
 |1BEC15| dw $002A ; 0x01*42
@@ -17508,6 +18565,7 @@ PaletteIDtoOffset_OW:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |1BEECE| LDA.l PaletteIDtoOffset_OW2,X.
 PaletteIDtoOffset_OW2:
 |1BEC3B| dw $0000 ; 0x00*70
 |1BEC3D| dw $0046 ; 0x01*70
@@ -17518,6 +18576,7 @@ PaletteIDtoOffset_OW2:
 
 ;===================================================================================================
 
+; The source line is |1BEE57| LDA.l PaletteIDtoOffset_HUD,X.
 PaletteIDtoOffset_HUD:
 |1BEC47| db $00
 |1BEC48| db $40
@@ -17526,6 +18585,7 @@ PaletteIDtoOffset_HUD:
 
 ;===================================================================================================
 
+; The source line is |1BEE79| LDA.l PaletteIDtoOffset_UW,X.
 PaletteIDtoOffset_UW:
 |1BEC4B| dw $0000 ; $00*180
 |1BEC4D| dw $00B4 ; $01*180
@@ -17550,15 +18610,21 @@ PaletteIDtoOffset_UW:
 
 ;===================================================================================================
 
+; The source line is |1BECAB| LDA.l PaletteWorldIDtoOffset,X.
 PaletteWorldIDtoOffset:
 |1BEC73| dw $0000 ; Light World
 |1BEC75| dw $0078 ; Dark World
 
 ;===================================================================================================
 
-; TODO more descriptiveness in all of these
+; Sprite palette loaders. PALSPR0/PALSPR1/PALSPR2 and PALAB1 select the palette IDs.
 
 ; this is palette 0
+; The source line is |02A169| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02B3FE| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02C2CE| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02C39B| JSL PaletteLoad_SpritePal0Left.
+; The source line is |02C442| JSL PaletteLoad_SpritePal0Left.
 PaletteLoad_SpritePal0Left:
 |1BEC77| REP #$21
 
@@ -17587,6 +18653,11 @@ PaletteLoad_SpritePal0Left:
 
 ;===================================================================================================
 
+; The source line is |02B3F6| JSL PaletteLoad_SpriteMain.
+; The source line is |02C2D2| JSL PaletteLoad_SpriteMain.
+; The source line is |02C363| JSL PaletteLoad_SpriteMain.
+; The source line is |02C39F| JSL PaletteLoad_SpriteMain.
+; The source line is |02C417| JSL PaletteLoad_SpriteMain.
 PaletteLoad_SpriteMain:
 |1BEC9E| REP #$21
 
@@ -17618,6 +18689,11 @@ PaletteLoad_SpriteMain:
 ;===================================================================================================
 
 ; this is palette 5
+; The source line is |02A16D| JSL PaletteLoad_SpriteAux1.
+; The source line is |02C2D6| JSL PaletteLoad_SpriteAux1.
+; The source line is |02C3A3| JSL PaletteLoad_SpriteAux1.
+; The source line is |02C41F| JSL PaletteLoad_SpriteAux1.
+; The source line is |0CFF5B| JSL PaletteLoad_SpriteAux1.
 PaletteLoad_SpriteAux1:
 |1BECC5| REP #$31
 
@@ -17641,6 +18717,11 @@ PaletteLoad_SpriteAux1:
 ;===================================================================================================
 
 ; this is palette 6
+; The source line is |02A171| JSL PaletteLoad_SpriteAux2.
+; The source line is |02C2DA| JSL PaletteLoad_SpriteAux2.
+; The source line is |02C3A7| JSL PaletteLoad_SpriteAux2.
+; The source line is |02C423| JSL PaletteLoad_SpriteAux2.
+; The source line is |0CFF5F| JSL PaletteLoad_SpriteAux2.
 PaletteLoad_SpriteAux2:
 |1BECE4| REP #$31
 
@@ -17663,6 +18744,9 @@ PaletteLoad_SpriteAux2:
 
 ;===================================================================================================
 
+; The source line is |02C3AB| JSL PaletteLoad_Sword.
+; The source line is |02C427| JSL PaletteLoad_Sword.
+; The source line is |0987A3| JSL PaletteLoad_Sword.
 PaletteLoad_Sword:
 |1BED03| REP #$21
 
@@ -17689,6 +18773,10 @@ PaletteLoad_Sword:
 
 ;===================================================================================================
 
+; PaletteLoad_Shield indexes by $7EF35A AND $00FF after REP #$21, masks the byte with $00FF, adds PaletteData.shield_00, and stores $00.
+; The source line is |02C3AF| JSL PaletteLoad_Shield.
+; The source line is |02C42B| JSL PaletteLoad_Shield.
+; The source line is |098782| JSL PaletteLoad_Shield.
 PaletteLoad_Shield:
 |1BED29| REP #$21
 
@@ -17714,7 +18802,8 @@ PaletteLoad_Shield:
 |1BED4E| RTL
 
 ;===================================================================================================
-; Unused sprite palette routine
+; No label references this entry.
+; $0AB0 indexes PaletteIDtoOffset, the offset is added to PaletteData.environment_00, and PaletteLoadSingle loads $01C2 with X = $0006.
 ;===================================================================================================
 UNREACHABLE_1BED4F:
 |1BED4F| REP #$21
@@ -17738,10 +18827,23 @@ UNREACHABLE_1BED4F:
 
 ;===================================================================================================
 
+; Indoor path after PaletteLoad_SpriteEnvironment finds $1B nonzero. Indexes PaletteIDtoOffset by $0AB1 and stores PaletteData.environment_00 plus that offset in $00.
+; The source line is |00E458| JSL PaletteLoad_SpriteEnvironment.
+; The source line is |02B3FA| JSL PaletteLoad_SpriteEnvironment.
+; The source line is |02C3B3| JSL PaletteLoad_SpriteEnvironment.
+; The source line is |02C41B| JSL PaletteLoad_SpriteEnvironment.
 PaletteLoad_SpriteEnvironment:
 |1BED6E| LDA.b $1B
 |1BED70| BEQ .outdoors
 
+; Indoor path after PaletteLoad_SpriteEnvironment finds $1B nonzero. Indexes PaletteIDtoOffset by $0AB1 and stores PaletteData.environment_00 plus that offset in $00.
+; The source line is |00E465| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |02C2DE| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |02C377| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |08CB1C| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |08CDFA| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |099BCC| JSL PaletteLoad_SpriteEnvironment_Underworld.
+; The source line is |09F476| JSL PaletteLoad_SpriteEnvironment_Underworld.
 #PaletteLoad_SpriteEnvironment_Underworld:
 |1BED72| REP #$21
 
@@ -17821,6 +18923,7 @@ PaletteLoad_SpriteEnvironment:
 
 ;===================================================================================================
 
+; The source line is |0AE149| JSL PaletteLoad_DungeonMapSprite.
 PaletteLoad_DungeonMapSprite:
 |1BEDDD| REP #$21
 
@@ -17841,12 +18944,18 @@ PaletteLoad_DungeonMapSprite:
 ;===================================================================================================
 ; Reloads armor from whatever
 ;===================================================================================================
+; The source line is |1BEE29| LDA.l Palettes_LinkGloveColors,X.
+; The source line is |1BF066| LDA.w Palettes_LinkGloveColors,Y.
 Palettes_LinkGloveColors:
 ; #RRGGBB :  B0B8A0, B0D800
 |1BEDF5| dw  $52F6,  $0376
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |02C3B7| JSL PaletteLoad_LinkArmorAndGloves.
+; The source line is |02C42F| JSL PaletteLoad_LinkArmorAndGloves.
+; The source line is |08C500| JSL PaletteLoad_LinkArmorAndGloves.
+; The source line is |0CED97| JSL PaletteLoad_LinkArmorAndGloves.
 PaletteLoad_LinkArmorAndGloves:
 |1BEDF9| REP #$21
 
@@ -17868,6 +18977,7 @@ PaletteLoad_LinkArmorAndGloves:
 
 ;===================================================================================================
 
+; The source line is |09865E| JSL PaletteLoad_LinkGloves.
 PaletteLoad_LinkGloves:
 |1BEE1B| REP #$30
 
@@ -17892,6 +19002,7 @@ PaletteLoad_LinkGloves:
 
 ;===================================================================================================
 
+; The source line is |0AE145| JSL PaletteLoad_DungeonMapBG.
 PaletteLoad_DungeonMapBG:
 |1BEE3A| REP #$21
 
@@ -17911,6 +19022,17 @@ PaletteLoad_DungeonMapBG:
 
 ;===================================================================================================
 
+; The source line is |028571| JSL PaletteLoad_HUD.
+; The source line is |02B402| JSL PaletteLoad_HUD.
+; The source line is |02C2E2| JSL PaletteLoad_HUD.
+; The source line is |02C37B| JSL PaletteLoad_HUD.
+; The source line is |02C3BB| JSL PaletteLoad_HUD.
+; The source line is |02C446| JSL PaletteLoad_HUD.
+; The source line is |0AE152| JSL PaletteLoad_HUD.
+; The source line is |0CCCAF| JSL PaletteLoad_HUD.
+; The source line is |0CED8A| JSL PaletteLoad_HUD.
+; The source line is |0CED93| JSL PaletteLoad_HUD.
+; The source line is |0EE667| JSL PaletteLoad_HUD.
 PaletteLoad_HUD:
 |1BEE52| REP #$21
 
@@ -17934,6 +19056,10 @@ PaletteLoad_HUD:
 
 ;===================================================================================================
 
+; The source line is |02A165| JSL PaletteLoad_UnderworldSet.
+; The source line is |02C2E6| JSL PaletteLoad_UnderworldSet.
+; The source line is |02C3BF| JSL PaletteLoad_UnderworldSet.
+; The source line is |0CCCA2| JSL PaletteLoad_UnderworldSet.
 PaletteLoad_UnderworldSet:
 |1BEE74| REP #$21
 
@@ -17971,6 +19097,9 @@ PaletteLoad_UnderworldSet:
 
 ;===================================================================================================
 
+; The source line is |02C373| JSL PaletteLoad_OWBG3.
+; The source line is |0CCCA6| JSL PaletteLoad_OWBG3.
+; The source line is |0CFF57| JSL PaletteLoad_OWBG3.
 PaletteLoad_OWBG3:
 |1BEEA8| REP #$21
 
@@ -17993,6 +19122,9 @@ PaletteLoad_OWBG3:
 
 ;===================================================================================================
 
+; The source line is |02B406| JSL PaletteLoad_OWBGMain.
+; The source line is |02C367| JSL PaletteLoad_OWBGMain.
+; The source line is |02C44A| JSL PaletteLoad_OWBGMain.
 PaletteLoad_OWBGMain:
 |1BEEC7| REP #$21
 
@@ -18017,6 +19149,8 @@ PaletteLoad_OWBGMain:
 
 ;===================================================================================================
 
+; The source line is |02C36B| JSL PaletteLoad_OWBG1.
+; The source line is |0CFF4F| JSL PaletteLoad_OWBG1.
 PaletteLoad_OWBG1:
 |1BEEE8| REP #$21
 
@@ -18042,6 +19176,9 @@ PaletteLoad_OWBG1:
 
 ;===================================================================================================
 
+; The source line is |0285EA| JSL PaletteLoad_OWBG2.
+; The source line is |02C36F| JSL PaletteLoad_OWBG2.
+; The source line is |0CFF53| JSL PaletteLoad_OWBG2.
 PaletteLoad_OWBG2:
 |1BEF0C| REP #$21
 
@@ -18068,6 +19205,15 @@ PaletteLoad_OWBG2:
 ;===================================================================================================
 ; Enters with:
 ; A = Palette offset
+; The source line is |1BEC98| JSR PaletteLoadSingle.
+; The source line is |1BECDE| JSR PaletteLoadSingle.
+; The source line is |1BECFD| JSR PaletteLoadSingle.
+; The source line is |1BED68| JSR PaletteLoadSingle.
+; The source line is |1BED8B| JSR PaletteLoadSingle.
+; The source line is |1BEDBB| JSR PaletteLoadSingle.
+; The source line is |1BEDD7| JSR PaletteLoadSingle.
+; The source line is |1BEEA2| JSR PaletteLoadSingle.
+; The source line is |1BEEC1| JSR PaletteLoadSingle.
 PaletteLoadSingle:
 |1BEF30| TXY
 |1BEF31| CLC
@@ -18098,6 +19244,14 @@ PaletteLoadSingle:
 ; X = Number of colors per palette
 ; Y = Number of palettes
 ;===================================================================================================
+; The source line is |1BECBF| JSR PaletteLoadMultiple.
+; The source line is |1BEDEF| JSR PaletteLoadMultiple.
+; The source line is |1BEE4C| JSR PaletteLoadMultiple.
+; The source line is |1BEE6E| JSR PaletteLoadMultiple.
+; The source line is |1BEE8E| JSR PaletteLoadMultiple.
+; The source line is |1BEEE2| JSR PaletteLoadMultiple.
+; The source line is |1BEF06| JSR PaletteLoadMultiple.
+; The source line is |1BEF2A| JSR PaletteLoadMultiple.
 PaletteLoadMultiple:
 |1BEF4B| STA.b $04
 |1BEF4D| STX.b $06
@@ -18109,7 +19263,7 @@ PaletteLoadMultiple:
 ;---------------------------------------------------------------------------------------------------
 
 .next_palette
-|1BEF56| LDA.w $0AA8 ; get an offset for X start TODO
+|1BEF56| LDA.w $0AA8 ; PALBUFNL
 |1BEF59| CLC
 |1BEF5A| ADC.b $04
 |1BEF5C| TAX
@@ -18146,6 +19300,13 @@ PaletteLoadMultiple:
 ; X   = Number of colors minus 1
 ; $00 = 16-bit address in bank1B
 ;===================================================================================================
+; The source line is |1BED21| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BED47| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BEE18| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF0D4| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF0E1| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF0ED| JSR PaletteLoadMultiple_Arbitrary.
+; The source line is |1BF100| JSR PaletteLoadMultiple_Arbitrary.
 PaletteLoadMultiple_Arbitrary:
 |1BEF7B| TXY
 |1BEF7C| TAX
@@ -18172,6 +19333,11 @@ PaletteLoadMultiple_Arbitrary:
 
 ;===================================================================================================
 
+; File 1
+; File 2
+; File 3
+; Loads the low colors shared by every mail
+; The source line is |0CCDA5| JSL PaletteLoadForFileSelect.
 PaletteLoadForFileSelect:
 |1BEF96| PHB
 
@@ -18264,6 +19430,9 @@ PaletteLoadForFileSelect:
 
 ;===================================================================================================
 
+; The source line is |1BEFAA| JSR PaletteLoadForFileSelect_Armor.
+; The source line is |1BEFCE| JSR PaletteLoadForFileSelect_Armor.
+; The source line is |1BEFF2| JSR PaletteLoadForFileSelect_Armor.
 PaletteLoadForFileSelect_Armor:
 |1BF032| PHX
 
@@ -18318,6 +19487,9 @@ PaletteLoadForFileSelect_Armor:
 ;===================================================================================================
 
 ; Sword $FF only just happens to read sword palette 0!
+; The source line is |1BEFB4| JSR PaletteLoadForFileSelect_Sword.
+; The source line is |1BEFD8| JSR PaletteLoadForFileSelect_Sword.
+; The source line is |1BEFFC| JSR PaletteLoadForFileSelect_Sword.
 PaletteLoadForFileSelect_Sword:
 |1BF072| AND.w #$00FF
 |1BF075| TAY
@@ -18351,6 +19523,10 @@ PaletteLoadForFileSelect_Sword:
 
 ;===================================================================================================
 
+; PaletteLoad_Shield indexes by $7EF35A AND $00FF after REP #$21, masks the byte with $00FF, adds PaletteData.shield_00, and stores $00. PaletteLoadForFileSelect_Shield indexes by the incoming value AND $00FF, masks the byte with $00FF, and adds PaletteData.shield-PaletteData. The bank_02 caller indexes by $0D, masks the byte with $00FF, and adds PaletteData.shield_00.
+; The source line is |1BEFBE| JSR PaletteLoadForFileSelect_Shield.
+; The source line is |1BEFE2| JSR PaletteLoadForFileSelect_Shield.
+; The source line is |1BF006| JSR PaletteLoadForFileSelect_Shield.
 PaletteLoadForFileSelect_Shield:
 |1BF09A| AND.w #$00FF
 |1BF09D| TAY
@@ -18384,6 +19560,7 @@ PaletteLoadForFileSelect_Shield:
 
 ;===================================================================================================
 
+; The source line is |02A140| JSL PaletteLoadAgahnim.
 PaletteLoadAgahnim:
 |1BF0C2| REP #$31
 
@@ -18438,6 +19615,7 @@ PaletteLoadAgahnim:
 ;===================================================================================================
 ; FREE ROM: 0x08
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_1BF108:
 |1BF108| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 
@@ -18455,6 +19633,7 @@ NULL_1BF108:
 ; TILETYPE 53, TILETYPE 54, TILETYPE 55, TILETYPE 56
 ; TILETYPE 57, TILETYPE 5C
 ;---------------------------------------------------------------------------------------------------
+; The source line is |05FAC3| LDA.l OverworldTileTypeTable,X.
 OverworldTileTypeTable:
 |1BF110| db $01, $27, $01, $02, $02, $02, $01, $01
 |1BF118| db $01, $01, $01, $01, $01, $01, $01, $02
@@ -18928,6 +20107,7 @@ OverworldTileTypeTable:
 ;===================================================================================================
 ; FREE ROM: 0x50
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_1BFFB0:
 |1BFFB0| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |1BFFB8| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF

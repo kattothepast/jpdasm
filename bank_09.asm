@@ -21,6 +21,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079FC2| JSL Ancilla_AddHitStars.
+; The source line is |07A38D| JSL Ancilla_AddHitStars.
 Ancilla_AddHitStars:
 |098024| PHB
 |098025| PHK
@@ -114,6 +116,7 @@ Ancilla_AddHitStars:
 
 ;===================================================================================================
 
+; The source line is |079A3E| JSL AncillaAdd_Blanket.
 AncillaAdd_Blanket:
 |098091| PHB
 |098092| PHK
@@ -156,6 +159,41 @@ AncillaAdd_Blanket:
 
 ;===================================================================================================
 
+; The source line is |09808C| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0980FA| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0981A8| BRL SetAncillaCoordinatesAndExit.
+; The source line is |09833A| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098919| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098AA1| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C26| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C40| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C5A| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098C98| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098DB9| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098E35| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098EC9| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098F63| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098F91| BRL SetAncillaCoordinatesAndExit.
+; The source line is |098FE1| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |098FF8| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |09906F| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099146| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0991AA| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0991E3| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |099293| BRL SetAncillaCoordinatesAndExit.
+; The source line is |09936C| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |0993A9| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0993D0| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0994AD| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0994E4| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099570| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099641| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0997B5| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099832| BRL SetAncillaCoordinatesAndExit.
+; The source line is |0998CA| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099ADF| BRL SetAncillaCoordinatesAndExit.
+; The source line is |099B4F| JMP.w SetAncillaCoordinatesAndExit.
+; The source line is |099C1F| BRL SetAncillaCoordinatesAndExit.
 SetAncillaCoordinatesAndExit:
 |0980C3| JSR SetAncillaCoordinates
 
@@ -165,6 +203,7 @@ SetAncillaCoordinatesAndExit:
 
 ;===================================================================================================
 
+; The source line is |079A5C| JSL AncillaAdd_Snoring.
 AncillaAdd_Snoring:
 |0980C8| PHB
 |0980C9| PHK
@@ -207,6 +246,8 @@ AncillaAdd_Snoring:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0980CE| BCS EXIT_0980FD.
+; The source line is |098125| BCS EXIT_0980FD.
 #EXIT_0980FD:
 |0980FD| PLB
 
@@ -246,6 +287,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A143| JSL AncillaAdd_Bomb.
 AncillaAdd_Bomb:
 |09811F| PHB
 |098120| PHK
@@ -454,6 +496,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A0D4| JSL AncillaAdd_Boomerang.
 AncillaAdd_Boomerang:
 |098209| PHB
 |09820A| PHK
@@ -717,6 +760,7 @@ AncillaAdd_Boomerang:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |098300| BCS AncillaAdd_BoomerangAsClink.
 AncillaAdd_BoomerangAsClink:
 |09833F| STZ.w $0C4A,X
 |098342| STZ.w $035F
@@ -1332,6 +1376,32 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; add in fighter shield too
+; reset to human graphics
+; set dash or swim ability, for boots and flippers respectively
+; Load new palettes for glove upgrades
+; check for every pendant being obtained
+; update world map icons
+; delete bombs and somaria
+; 1 small key
+; Don't add extra for items from sprites
+; 1 bomb
+; 3 bombs
+; 10 bombs
+; don't go over 99
+; testing item gfx, not itemget ID
+; testing item gfx, not itemget ID
+; The source line is |06C4DE| LDA.l AncillaAdd_ItemReceipt.prop,X.
+; The source line is |06C4EE| LDA.l AncillaAdd_ItemReceipt.width,X.
+; The source line is |0799F7| JSL AncillaAdd_ItemReceipt.
+; The source line is |07B589| LDA.l AncillaAdd_ItemReceipt.sram_write+0,X.
+; The source line is |07B58F| LDA.l AncillaAdd_ItemReceipt.sram_write+1,X.
+; The source line is |08C6C8| LDA.l AncillaAdd_ItemReceipt.prop,X.
+; The source line is |08C6DE| LDA.l AncillaAdd_ItemReceipt.width,X.
+; The source line is |08C6F9| LDA.l AncillaAdd_ItemReceipt.prop,X.
+; The source line is |098A36| LDA.w AncillaAdd_ItemReceipt.item_gfx_index,Y.
+; The source line is |098AE9| LDA.w AncillaAdd_ItemReceipt.item_gfx_index,Y.
+; The source line is |098BCD| LDA.w AncillaAdd_ItemReceipt.item_gfx_index,Y.
 AncillaAdd_ItemReceipt:
 |0985E2| PHB
 |0985E3| PHK
@@ -2101,6 +2171,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Look for an empty bottle to refill
+; The source line is |098763| JSR ItemReceipt_GiveBottledItem.
 ItemReceipt_GiveBottledItem:
 |09892A| STY.b $0C
 
@@ -2221,6 +2293,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; check if fire shield
+; The source line is |06C82A| JSL AncillaAdd_TossedPondItem.
 AncillaAdd_TossedPondItem:
 |098A1E| PHB
 |098A1F| PHK
@@ -2316,6 +2390,8 @@ AncillaAdd_TossedPondItem:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |098A27| BCS EXIT_098AA4.
+; The source line is |098ADC| BRA EXIT_098AA4.
 #EXIT_098AA4:
 |098AA4| PLB
 
@@ -2357,6 +2433,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |06C5D1| JSL AddHappinessPondRupees.
 AddHappinessPondRupees:
 |098ACC| PHB
 |098ACD| PHK
@@ -2478,6 +2555,7 @@ AddHappinessPondRupees:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |098BB6| BCS EXIT_098B7A.
 #EXIT_098B7A:
 |098B7A| PLB
 
@@ -2552,6 +2630,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05A523| JSL AncillaAdd_FallingPrize.
+; The source line is |07859F| JSL AncillaAdd_FallingPrize.
+; The source line is |07862A| JSL AncillaAdd_FallingPrize.
 AncillaAdd_FallingPrize:
 |098BAD| PHB
 |098BAE| PHK
@@ -2688,6 +2769,7 @@ AncillaAdd_FallingPrize:
 
 ;===================================================================================================
 
+; No label references this entry. It restores the data bank and returns long.
 UNREACHABLE_098C5D:
 |098C5D| PLB
 
@@ -2695,6 +2777,7 @@ UNREACHABLE_098C5D:
 
 ;===================================================================================================
 
+; The source line is |07A379| JSL AncillaAdd_DugUpFlute.
 AncillaAdd_DugUpFlute:
 |098C5F| PHB
 |098C60| PHK
@@ -2748,6 +2831,7 @@ AncillaAdd_DugUpFlute:
 
 ;===================================================================================================
 
+; The source line is |079E49| JSL AncillaAdd_ChargedSpinAttackSparkle.
 AncillaAdd_ChargedSpinAttackSparkle:
 |098C9D| PHB
 |098C9E| PHK
@@ -2819,6 +2903,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A43B| JSL AncillaAdd_ExplodingWeatherVane.
 AncillaAdd_ExplodingWeatherVane:
 |098CFD| PHB
 |098CFE| PHK
@@ -2902,6 +2987,7 @@ AncillaAdd_ExplodingWeatherVane:
 
 ;===================================================================================================
 
+; The source line is |08D0BD| JSL AncillaAdd_CutsceneDuck.
 AncillaAdd_CutsceneDuck:
 |098D7C| PHB
 |098D7D| PHK
@@ -2952,6 +3038,8 @@ AncillaAdd_CutsceneDuck:
 
 ;===================================================================================================
 
+; The source line is |08E206| JSL AncillaAdd_SomariaPlatformPoof.
+; The source line is |08E445| JSL AncillaAdd_SomariaPlatformPoof.
 AncillaAdd_SomariaPlatformPoof:
 |098DBE| LDA.b #$39 ; ANCILLA 39
 |098DC0| STA.w $0C4A,X
@@ -2987,6 +3075,7 @@ AncillaAdd_SomariaPlatformPoof:
 
 ;===================================================================================================
 
+; The source line is |09A2E8| JSL AncillaAdd_SuperBombExplosion.
 AncillaAdd_SuperBombExplosion:
 |098DE5| PHB
 |098DE6| PHK
@@ -3051,6 +3140,7 @@ AncillaAdd_SuperBombExplosion:
 
 ;===================================================================================================
 
+; The source line is |09F6A1| JSL ConfigureRevivalAncillae.
 ConfigureRevivalAncillae:
 |098E3A| PHB
 |098E3B| PHK
@@ -3159,6 +3249,8 @@ ConfigureRevivalAncillae:
 
 ;===================================================================================================
 
+; AncillaAdd_CaneOfByrnaInitSpark writes 9 to ANC0MISCH ($03B1,X).
+; The source line is |07AF44| JSL AncillaAdd_CaneOfByrnaInitSpark.
 AncillaAdd_CaneOfByrnaInitSpark:
 |098ECC| PHB
 |098ECD| PHK
@@ -3189,9 +3281,9 @@ AncillaAdd_CaneOfByrnaInitSpark:
 
 |098EE5| STZ.w $0C5E,X
 
-; TODO analyze
+; AncillaAdd_CaneOfByrnaInitSpark writes 9 to ANC0MISCH ($03B1,X). Ancilla31_ByrnaSpark decrements $03B1, and when it reaches 0 it reloads 1 and applies ByrnaMagicCost.
 |098EE8| LDA.b #$09
-|098EEA| STA.w $03B1,X
+|098EEA| STA.w $03B1,X ; ANC0MISCH
 
 |098EED| LDA.b #$01
 |098EEF| STA.w $037B
@@ -3224,6 +3316,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A263| JSL AncillaAdd_LampFlame.
 AncillaAdd_LampFlame:
 |098F08| PHB
 |098F09| PHK
@@ -3275,6 +3368,7 @@ AncillaAdd_LampFlame:
 
 ;===================================================================================================
 
+; The source line is |07A39E| JSL AncillaAdd_ShovelDirt.
 AncillaAdd_ShovelDirt:
 |098F47| PHB
 |098F48| PHK
@@ -3307,6 +3401,7 @@ AncillaAdd_ShovelDirt:
 
 ;===================================================================================================
 
+; The source line is |0987D7| JSL AncillaAdd_MasterSwordCutscene.
 AncillaAdd_MasterSwordCutscene:
 |098F68| PHB
 |098F69| PHK
@@ -3364,6 +3459,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0790EA| JSL AncillaAdd_DashDust.
 AncillaAdd_DashDust:
 |098FA6| PHB
 |098FA7| PHK
@@ -3374,6 +3470,8 @@ AncillaAdd_DashDust:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07905C| JSL AncillaAdd_DashDust_charging.
+; The source line is |07B48E| JSL AncillaAdd_DashDust_charging.
 #AncillaAdd_DashDust_charging:
 |098FAD| PHB
 |098FAE| PHK
@@ -3472,6 +3570,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08A660| JSL AncillaAdd_BlastWallFireball.
 AncillaAdd_BlastWallFireball:
 |09901D| PHB
 |09901E| PHK
@@ -3579,6 +3678,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A04F| JSL AncillaAdd_Arrow.
 AncillaAdd_Arrow:
 |099090| PHB
 |099091| PHK
@@ -3659,6 +3759,7 @@ AncillaAdd_Arrow:
 
 ;===================================================================================================
 
+; The source line is |07AAF6| JSL AncillaAdd_BunnyPoof.
 AncillaAdd_BunnyPoof:
 |0990EE| PHB
 |0990EF| PHK
@@ -3691,6 +3792,11 @@ AncillaAdd_BunnyPoof:
 
 ;===================================================================================================
 
+; The source line is |07831D| JSL AncillaAdd_CapePoof.
+; The source line is |07836B| JSL AncillaAdd_CapePoof.
+; The source line is |07ADEE| JSL AncillaAdd_CapePoof.
+; The source line is |07AE34| JSL AncillaAdd_CapePoof.
+; The source line is |0986FA| JSL AncillaAdd_CapePoof.
 AncillaAdd_CapePoof:
 |099118| PHB
 |099119| PHK
@@ -3710,6 +3816,7 @@ AncillaAdd_CapePoof:
 
 ;===================================================================================================
 
+; The source line is |099116| BRA AncillaAdd_ArbitraryPoof.
 AncillaAdd_ArbitraryPoof:
 |09912E| STZ.w $0C5E,X
 
@@ -3732,6 +3839,8 @@ AncillaAdd_ArbitraryPoof:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0990F4| BCS EXIT_099149.
+; The source line is |09911E| BCS EXIT_099149.
 #EXIT_099149:
 |099149| PLB
 
@@ -3739,6 +3848,7 @@ AncillaAdd_ArbitraryPoof:
 
 ;===================================================================================================
 
+; The source line is |07AAE8| JSL AncillaAdd_DwarfPoof.
 AncillaAdd_DwarfPoof:
 |09914B| PHB
 |09914C| PHK
@@ -3813,6 +3923,8 @@ AncillaAdd_DwarfPoof:
 
 ;===================================================================================================
 
+; The source line is |01DB3B| JML AncillaAdd_BushPoof.
+; The source line is |1BBF14| JSL AncillaAdd_BushPoof.
 AncillaAdd_BushPoof:
 |0991AF| PHB
 |0991B0| PHK
@@ -3857,6 +3969,8 @@ AncillaAdd_BushPoof:
 
 ;===================================================================================================
 
+; The source line is |0785CE| JSL AncillaAdd_EtherSpell.
+; The source line is |07A54F| JSL AncillaAdd_EtherSpell.
 AncillaAdd_EtherSpell:
 |0991E8| PHB
 |0991E9| PHK
@@ -3970,6 +4084,7 @@ AncillaAdd_EtherSpell:
 
 ;===================================================================================================
 
+; The source line is |029BA1| JSL AncillaAdd_SwordUpSparkle.
 AncillaAdd_SwordUpSparkle:
 |099298| PHB
 |099299| PHK
@@ -4030,6 +4145,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A257| JSL AncillaAdd_MagicPowder.
+; The source line is |07A2E3| JSL AncillaAdd_MagicPowder.
+; The source line is |098EB2| ADC.w AncillaAdd_MagicPowder.offset_y,Y.
+; The source line is |098EC2| ADC.w AncillaAdd_MagicPowder.offset_x,Y.
 AncillaAdd_MagicPowder:
 |0992DC| PHB
 |0992DD| PHK
@@ -4168,6 +4287,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079DCE| JSL AncillaAdd_WallTapSpark.
 AncillaAdd_WallTapSpark:
 |099381| PHB
 |099382| PHK
@@ -4207,6 +4327,7 @@ AncillaAdd_WallTapSpark:
 
 ;===================================================================================================
 
+; The source line is |079D2C| JSL AncillaAdd_SwordSwingSparkle.
 AncillaAdd_SwordSwingSparkle:
 |0993AE| PHB
 |0993AF| PHK
@@ -4263,6 +4384,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079202| JSL AncillaAdd_DashTremor.
 AncillaAdd_DashTremor:
 |0993DF| PHB
 |0993E0| PHK
@@ -4357,6 +4479,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0891E9| JSL AncillaAdd_BoomerangWallClink.
+; The source line is |098360| JSL AncillaAdd_BoomerangWallClink.
 AncillaAdd_BoomerangWallClink:
 |099464| PHB
 |099465| PHK
@@ -4409,6 +4533,8 @@ AncillaAdd_BoomerangWallClink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099486| BCS EXIT_0994B0.
+; The source line is |0994BA| BCS EXIT_0994B0.
 #EXIT_0994B0:
 |0994B0| PLB
 
@@ -4416,6 +4542,7 @@ AncillaAdd_BoomerangWallClink:
 
 ;===================================================================================================
 
+; The source line is |08BED3| JSL AncillaAdd_HookshotWallClink.
 AncillaAdd_HookshotWallClink:
 |0994B2| PHB
 |0994B3| PHK
@@ -4462,11 +4589,15 @@ AncillaAdd_HookshotWallClink:
 
 ;===================================================================================================
 
+; The source line is |0994F0| BCS EXIT_099573_bounce.
+; The source line is |0994F5| BCS EXIT_099573_bounce.
 #EXIT_099573_bounce:
 |0994E7| BRL EXIT_099573
 
 ;===================================================================================================
 
+; The source line is |07A447| JSL AncillaAdd_Duck_take_off.
+; The source line is |07A45B| JSL AncillaAdd_Duck_take_off.
 AncillaAdd_Duck_take_off:
 |0994EA| PHB
 |0994EB| PHK
@@ -4493,6 +4624,7 @@ AncillaAdd_Duck_take_off:
 
 ;===================================================================================================
 
+; The source line is |0AB9A6| JSL AncillaAdd_Duck_drop_off.
 AncillaAdd_Duck_drop_off:
 |099509| PHB
 |09950A| PHK
@@ -4533,6 +4665,7 @@ AncillaAdd_Duck_drop_off:
 
 ;===================================================================================================
 
+; The source line is |099507| BRA AncillaAdd_ArbitraryDuck.
 AncillaAdd_ArbitraryDuck:
 |09953D| TYA
 |09953E| STA.w $0C54,X
@@ -4570,6 +4703,9 @@ AncillaAdd_ArbitraryDuck:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0994E7| BRL EXIT_099573.
+; The source line is |09950F| BCS EXIT_099573.
+; The source line is |099514| BCS EXIT_099573.
 #EXIT_099573:
 |099573| PLB
 
@@ -4577,6 +4713,7 @@ AncillaAdd_ArbitraryDuck:
 
 ;===================================================================================================
 
+; The source line is |07A760| JSL AncillaAdd_QuakeSpell.
 AncillaAdd_QuakeSpell:
 |099575| PHB
 |099576| PHK
@@ -4659,6 +4796,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07A76F| JSL AncillaAdd_SpinAttackInitSpark.
+; The source line is |07A8E2| JSL AncillaAdd_SpinAttackInitSpark.
 AncillaAdd_SpinAttackInitSpark:
 |0995F7| PHB
 |0995F8| PHK
@@ -4734,7 +4873,7 @@ AncillaAdd_SpinAttackInitSpark:
 ;===================================================================================================
 
 pool AncillaAdd_BlastWall
-; TODO verify
+; Direction pairs already labeled up/down/left/right
 .offset_xy
 |099646| dw  -8,   0 ; up
 |09964A| dw  -8,  16 ; down
@@ -4762,6 +4901,10 @@ endpool
 
 ;===================================================================================================
 
+; The source line is |08B230| LDA.l AncillaPanValues,X.
+; The source line is |08B4D1| LDA.l AncillaPanValues,X.
+; The source line is |08F63D| LDA.l AncillaPanValues,X.
+; The source line is |09972F| LDA.w AncillaPanValues,X.
 AncillaPanValues:
 |099676| db $80, $80, $80 ; left
 |099679| db $00, $00      ; middle
@@ -4769,6 +4912,7 @@ AncillaPanValues:
 
 ;===================================================================================================
 
+; The source line is |01C6F5| JSL AncillaAdd_BlastWall.
 AncillaAdd_BlastWall:
 |09967E| PHB
 |09967F| PHK
@@ -4901,6 +5045,11 @@ AncillaAdd_BlastWall:
 
 ;===================================================================================================
 
+; $00 = ($0A) * -1 + ($00) - 4 + ($04)
+; $02 = ($02) + ($06) + 2
+; The source line is |089175| JSL AncillaAdd_SwordChargeSparkle.
+; The source line is |08CCBE| JSL AncillaAdd_SwordChargeSparkle.
+; The source line is |1CFD87| JSL AncillaAdd_SwordChargeSparkle.
 AncillaAdd_SwordChargeSparkle:
 |099743| PHB
 |099744| PHK
@@ -5022,6 +5171,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08A185| JSL AncillaAdd_SilverArrowSparkle.
 AncillaAdd_SilverArrowSparkle:
 |0997CA| PHB
 |0997CB| PHK
@@ -5108,6 +5258,8 @@ AncillaAdd_SilverArrowSparkle:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |0997D9| BRL EXIT_099835.
+; The source line is |09985D| BRA EXIT_099835.
 #EXIT_099835:
 |099835| PLB
 
@@ -5145,6 +5297,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |079F5A| JSL AncillaAdd_IceRodShot.
 AncillaAdd_IceRodShot:
 |09984F| PHB
 |099850| PHK
@@ -5276,6 +5429,18 @@ AncillaAdd_IceRodShot:
 
 ;===================================================================================================
 
+; The source line is |0786E9| JSL AncillaAdd_Splash.
+; The source line is |078794| JSL AncillaAdd_Splash.
+; The source line is |0787D1| JSL AncillaAdd_Splash.
+; The source line is |078A57| JSL AncillaAdd_Splash.
+; The source line is |078F27| JSL AncillaAdd_Splash.
+; The source line is |078F4D| JSL AncillaAdd_Splash.
+; The source line is |079600| JSL AncillaAdd_Splash.
+; The source line is |07ACD9| JSL AncillaAdd_Splash.
+; The source line is |07BC5B| JSL AncillaAdd_Splash.
+; The source line is |07BF87| JSL AncillaAdd_Splash.
+; The source line is |07C6FA| JSL AncillaAdd_Splash.
+; The source line is |07C9C3| JSL AncillaAdd_Splash.
 AncillaAdd_Splash:
 |0998E8| PHB
 |0998E9| PHK
@@ -5451,6 +5616,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07C10D| JSL AncillaAdd_GraveStone.
 AncillaAdd_GraveStone:
 |0999D5| PHB
 |0999D6| PHK
@@ -5695,6 +5861,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |07AB50| JSL AncillaAdd_Hookshot.
 AncillaAdd_Hookshot:
 |099AFC| PHB
 |099AFD| PHK
@@ -5760,6 +5927,7 @@ AncillaAdd_Hookshot:
 
 ;===================================================================================================
 
+; The source line is |1AF5C8| JSL AncillaAdd_WaterfallSplash.
 AncillaAdd_WaterfallSplash:
 |099B54| PHB
 |099B55| PHK
@@ -5780,6 +5948,13 @@ AncillaAdd_WaterfallSplash:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099B5E| BCS EXIT_099B6D.
+; The source line is |099B63| BCS EXIT_099B6D.
+; The source line is |099B79| BNE EXIT_099B6D.
+; The source line is |099B83| BNE EXIT_099B6D.
+; The source line is |099B8B| BNE EXIT_099B6D.
+; The source line is |099B98| BCS EXIT_099B6D.
+; The source line is |099B9D| BCS EXIT_099B6D.
 #EXIT_099B6D:
 |099B6D| PLB
 
@@ -5787,6 +5962,7 @@ AncillaAdd_WaterfallSplash:
 
 ;===================================================================================================
 
+; The source line is |1AF5CF| JSL AncillaAdd_GTCutscene.
 AncillaAdd_GTCutscene:
 |099B6F| PHB
 |099B70| PHK
@@ -5907,6 +6083,7 @@ AncillaAdd_GTCutscene:
 
 ;===================================================================================================
 
+; No label references this entry. It restores the data bank and returns long.
 UNREACHABLE_099C22:
 |099C22| PLB
 
@@ -5914,6 +6091,7 @@ UNREACHABLE_099C22:
 
 ;===================================================================================================
 
+; The source line is |01CFA5| JSL AncillaAdd_DoorDebris.
 AncillaAdd_DoorDebris:
 |099C24| PHB
 |099C25| PHK
@@ -5933,6 +6111,9 @@ AncillaAdd_DoorDebris:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |099C2E| BCS EXIT_099C39.
+; The source line is |099C40| BNE EXIT_099C39.
+; The source line is |099C46| BEQ EXIT_099C39.
 #EXIT_099C39:
 |099C39| PLB
 
@@ -5940,6 +6121,7 @@ AncillaAdd_DoorDebris:
 
 ;===================================================================================================
 
+; The source line is |0887E3| JSL BecomeSkullWoodsFire.
 BecomeSkullWoodsFire:
 |099C3B| PHB
 |099C3C| PHK
@@ -6027,6 +6209,47 @@ BecomeSkullWoodsFire:
 
 ;===================================================================================================
 
+; The source line is |098027| JSR AddAncilla.
+; The source line is |0980CB| JSR AddAncilla.
+; The source line is |098122| JSR AddAncilla.
+; The source line is |09820C| JSR AddAncilla.
+; The source line is |0985E5| JSR AddAncilla.
+; The source line is |098A24| JSR AddAncilla.
+; The source line is |098AD5| JSR AddAncilla.
+; The source line is |098BB3| JSR AddAncilla.
+; The source line is |098C62| JSR AddAncilla.
+; The source line is |098D00| JSR AddAncilla.
+; The source line is |098D84| JSR AddAncilla.
+; The source line is |098DE8| JSR AddAncilla.
+; The source line is |098EE0| JSR AddAncilla.
+; The source line is |098F0B| JSR AddAncilla.
+; The source line is |098F4A| JSR AddAncilla.
+; The source line is |098F6B| JSR AddAncilla.
+; The source line is |098FB4| JSR AddAncilla.
+; The source line is |0990F1| JSR AddAncilla.
+; The source line is |09911B| JSR AddAncilla.
+; The source line is |09914E| JSR AddAncilla.
+; The source line is |0991BD| JSR AddAncilla.
+; The source line is |0991EB| JSR AddAncilla.
+; The source line is |0992A8| JSR AddAncilla.
+; The source line is |0992DF| JSR AddAncilla.
+; The source line is |099384| JSR AddAncilla.
+; The source line is |0993B1| JSR AddAncilla.
+; The source line is |0993E7| JSR AddAncilla.
+; The source line is |099483| JSR AddAncilla.
+; The source line is |0994B7| JSR AddAncilla.
+; The source line is |0994F2| JSR AddAncilla.
+; The source line is |099511| JSR AddAncilla.
+; The source line is |099578| JSR AddAncilla.
+; The source line is |0995FC| JSR AddAncilla.
+; The source line is |099852| JSR AddAncilla.
+; The source line is |0998EB| JSR AddAncilla.
+; The source line is |0999D8| JSR AddAncilla.
+; The source line is |099AFF| JSR AddAncilla.
+; The source line is |099B60| JSR AddAncilla.
+; The source line is |099B9A| JSR AddAncilla.
+; The source line is |099C2B| JSR AddAncilla.
+; The source line is |099D07| JSR AddAncilla.
 AddAncilla:
 |099CCE| PHA
 
@@ -6075,6 +6298,7 @@ AddAncilla:
 
 ;===================================================================================================
 
+; The source line is |1CF640| JSL AddAncilla_bank09.
 AddAncilla_bank09:
 |099D04| PHB
 |099D05| PHK
@@ -6088,6 +6312,14 @@ AddAncilla_bank09:
 
 ;===================================================================================================
 
+; The source line is |098D7F| JSR CheckAncillaPresence.
+; The source line is |099095| JSR CheckAncillaPresence.
+; The source line is |0993E2| JSR CheckAncillaPresence.
+; The source line is |0994ED| JSR CheckAncillaPresence.
+; The source line is |09950C| JSR CheckAncillaPresence.
+; The source line is |099B5B| JSR CheckAncillaPresence.
+; The source line is |099B95| JSR CheckAncillaPresence.
+; The source line is |099D1D| JSR CheckAncillaPresence.
 CheckAncillaPresence:
 |099D0C| LDX.b #$05
 
@@ -6122,6 +6354,7 @@ CheckAncillaPresence_long:
 
 ;===================================================================================================
 
+; The source line is |09909D| JSR FindArrowAncillaSlot.
 FindArrowAncillaSlot:
 |099D22| PHA
 
@@ -6251,6 +6484,11 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Y = 2*(A*2+A)+A = 7*A
+; The source line is |088106| JSL Ancilla_CheckInitialTile_A.
+; The source line is |0982FC| JSL Ancilla_CheckInitialTile_A.
+; The source line is |099897| JSL Ancilla_CheckInitialTile_A.
+; The source line is |1CF6BE| JSL Ancilla_CheckInitialTile_A.
 Ancilla_CheckInitialTile_A:
 |099DBF| PHB
 |099DC0| PHK
@@ -6351,6 +6589,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08E112| JSL Ancilla_CheckInitialTileCollision_Class2.
+; The source line is |09816B| JSL Ancilla_CheckInitialTileCollision_Class2.
 Ancilla_CheckInitialTileCollision_Class2:
 |099E30| PHB
 |099E31| PHK
@@ -6430,6 +6670,7 @@ Ancilla_CheckInitialTileCollision_Class2:
 
 ;===================================================================================================
 
+; The source line is |09A1EC| JSL CheckBlindMaidenTrigger.
 CheckBlindMaidenTrigger:
 |099E7C| PHB
 |099E7D| PHK
@@ -6525,11 +6766,31 @@ CheckBlindMaidenTrigger:
 
 ;===================================================================================================
 
+; The source line is |099F06| LDA.w FollowerPriority,Y.
+; The source line is |099F50| LDA.w FollowerPriority,Y.
+; The source line is |09A13E| LDA.w FollowerPriority,Y.
+; The source line is |09A447| LDA.w FollowerPriority,X.
+; The source line is |09A913| LDA.w FollowerPriority,Y.
 FollowerPriority:
 |099EE4| db $20, $10, $30, $20
 
 ;===================================================================================================
 
+; The source line is |02824E| JSL InitializeFollower.
+; The source line is |0283C3| JSL InitializeFollower.
+; The source line is |028BFC| JSL InitializeFollower.
+; The source line is |029181| JSL InitializeFollower.
+; The source line is |0291AC| JSL InitializeFollower.
+; The source line is |02931D| JSL InitializeFollower.
+; The source line is |02953B| JSL InitializeFollower.
+; The source line is |0689BD| JSL InitializeFollower.
+; The source line is |06BD17| JSL InitializeFollower.
+; The source line is |0795A9| JSL InitializeFollower.
+; The source line is |07F326| JSL InitializeFollower.
+; The source line is |08DF5F| JSL InitializeFollower.
+; The source line is |09A2B0| JSL InitializeFollower.
+; The source line is |09A42B| JSL InitializeFollower.
+; The source line is |1EE4BD| JSL InitializeFollower.
 InitializeFollower:
 |099EE8| PHB
 |099EE9| PHK
@@ -6575,6 +6836,12 @@ InitializeFollower:
 
 ;===================================================================================================
 
+; The source line is |05ED5B| JSL BecomeFollower.
+; The source line is |06B2BF| JSL BecomeFollower.
+; The source line is |1EE106| JSL BecomeFollower.
+; The source line is |1EE1FD| JSL BecomeFollower.
+; The source line is |1EE8E6| JSL BecomeFollower.
+; The source line is |1EE9D2| JSL BecomeFollower.
 BecomeFollower:
 |099F25| PHB
 |099F26| PHK
@@ -6637,6 +6904,7 @@ BecomeFollower:
 
 ;===================================================================================================
 
+; The source line is |068365| JSL HandleFollower.
 HandleFollower:
 |099F7D| PHB
 |099F7E| PHK
@@ -6650,6 +6918,7 @@ HandleFollower:
 
 ;===================================================================================================
 
+; The source line is |09A17F| JMP.w (FollowerVectors,X).
 #FollowerVectors:
 |099F85| dw Follower_BasicMover   ; 0x01 - Zelda
 |099F87| dw Follower_OldMan       ; 0x02 - Old man that stops following you
@@ -6769,6 +7038,7 @@ HandleFollower:
 
 ;===================================================================================================
 
+; The pointer table entries are |099F8D| dw Follower_Telepathy and |099F9F| dw Follower_Telepathy.
 #Follower_Telepathy:
 .continue_a
 |09A010| SEP #$20
@@ -6781,6 +7051,10 @@ HandleFollower:
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check for jumping states
+; Bomb timer
+; The source line is |099FCC| BRL Follower_NoTimedMessage.
+; The source line is |09A014| BNE Follower_NoTimedMessage.
 Follower_NoTimedMessage:
 |09A017| SEP #$20
 
@@ -6915,35 +7189,45 @@ Follower_NoTimedMessage:
 |09A0CA| BRL NotLiterallyFollowing
 
 ;===================================================================================================
-; TODO name modes
+; Skips follower AI during flute, overworld mirror warp, item menu, and text
+; The source line is |09A038| BRL FollowerGameModeTest.
+; The source line is |09A04F| BEQ FollowerGameModeTest.
+; The source line is |09A054| BMI FollowerGameModeTest.
+; The source line is |09A059| BNE FollowerGameModeTest.
+; The source line is |09A05E| BNE FollowerGameModeTest.
+; The source line is |09A068| BPL FollowerGameModeTest.
+; The source line is |09A06E| BEQ FollowerGameModeTest.
+; The source line is |09A080| BEQ FollowerGameModeTest.
+; The source line is |09A084| BEQ FollowerGameModeTest.
+; The source line is |09A088| BEQ FollowerGameModeTest.
 FollowerGameModeTest:
 |09A0CD| SEP #$20
 
-|09A0CF| LDA.w $02E4
+|09A0CF| LDA.w $02E4 ; CUTSCENE
 |09A0D2| BNE .dont_do_anything
 
-|09A0D4| LDX.b $10
-|09A0D6| LDY.b $11
+|09A0D4| LDX.b $10 ; MODE
+|09A0D6| LDY.b $11 ; SUBMODE
 
-|09A0D8| CPY.b #$0A
+|09A0D8| CPY.b #$0A ; Module0E_0A_FluteMenu
 |09A0DA| BEQ .dont_do_anything
 
-|09A0DC| CPX.b #$09
+|09A0DC| CPX.b #$09 ; Module09_Overworld
 |09A0DE| BNE .not_overworld
 
-|09A0E0| CPY.b #$23
+|09A0E0| CPY.b #$23 ; Module09_MirrorWarp
 |09A0E2| BEQ .dont_do_anything
 
 ;---------------------------------------------------------------------------------------------------
 
 .not_overworld
-|09A0E4| CPX.b #$0E
+|09A0E4| CPX.b #$0E ; Module0E_Interface
 |09A0E6| BNE .not_text_mode
 
-|09A0E8| CPY.b #$01
+|09A0E8| CPY.b #$01 ; Module0E_01_ItemMenu
 |09A0EA| BEQ .dont_do_anything
 
-|09A0EC| CPY.b #$02
+|09A0EC| CPY.b #$02 ; Module0E_02_RenderText
 |09A0EE| BNE .not_text_mode
 
 .dont_do_anything
@@ -7061,6 +7345,9 @@ FollowerGameModeTest:
 
 ;===================================================================================================
 
+; The source line is |09A0F0| BRL RunFollower.
+; The source line is |09A0F7| BEQ RunFollower.
+; The source line is |09A169| BEQ RunFollower.
 RunFollower:
 |09A178| LDA.l $7EF3CC
 |09A17C| DEC A
@@ -7071,11 +7358,18 @@ RunFollower:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_09A182:
 |09A182| RTS
 
 ;===================================================================================================
 
+; Recoiling
+; Check room ID
+; Hole not opened
+; Check coordinates
+; FLWHOOK ($02D0) skips the hookshot-drag check
+; The pointer table entries are |099F85| dw Follower_BasicMover, |099F8F| dw Follower_BasicMover, |099F91| dw Follower_BasicMover, |099F93| dw Follower_BasicMover, |099F95| dw Follower_BasicMover, |099F97| dw Follower_BasicMover, |099F9B| dw Follower_BasicMover, and |099F9D| dw Follower_BasicMover.
 Follower_BasicMover:
 |09A183| LDA.w $02E4
 |09A186| BNE .not_in_cutscene
@@ -7206,8 +7500,8 @@ Follower_BasicMover:
 
 |09A228| LDY.b $5D
 
-; TODO ?
-|09A22A| LDA.w $02D0
+; FLWHOOK ($02D0) skips the hookshot-drag check
+|09A22A| LDA.w $02D0 ; FLWHOOK
 |09A22D| BNE .ignore_hook
 
 |09A22F| CPY.b #$13 ; LINKSTATE 13
@@ -7300,11 +7594,13 @@ Follower_BasicMover:
 
 ;===================================================================================================
 
+; The source line is |09A2A4| BNE EXIT_09A29D.
 #EXIT_09A29D:
 |09A29D| RTS
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09A0CA| BRL NotLiterallyFollowing.
 NotLiterallyFollowing:
 |09A29E| LDA.l $7EF3D1
 |09A2A2| CMP.b $1B
@@ -7360,7 +7656,7 @@ NotLiterallyFollowing:
 
 ;===================================================================================================
 
-; TODO WTF IS THIS?
+; Indexed by FOLLOWER ID in $7EF3CC; replaces the current follower ID
 pool Follower_OldMan
 
 .replacement_follower
@@ -7384,6 +7680,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |099F87| dw Follower_OldMan and |099F8B| dw Follower_OldMan.
 Follower_OldMan:
 |09A304| LDA.w $02E4
 |09A307| BNE .proceed_to_just_draw
@@ -7576,6 +7873,7 @@ Follower_OldMan:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_09A3FB:
 |09A3FB| RTS
 
@@ -7604,6 +7902,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entries are |099F89| dw Follower_OldManUnused and |099F99| dw Follower_OldManUnused.
 Follower_OldManUnused:
 |09A40B| LDA.b #$10
 |09A40D| STA.b $5E
@@ -7643,6 +7942,13 @@ Follower_OldManUnused:
 
 ;===================================================================================================
 
+; If it doesn't match, continue
+; The source line is |09A2F2| BRL DoFollowerLayers.
+; The source line is |09A412| BNE DoFollowerLayers.
+; The source line is |09A416| BNE DoFollowerLayers.
+; The source line is |09A41C| BEQ DoFollowerLayers.
+; The source line is |09A424| BEQ DoFollowerLayers.
+; The source line is |09A429| BCS DoFollowerLayers.
 DoFollowerLayers:
 |09A43C| LDA.l $7EF3D2
 |09A440| TAX
@@ -7689,6 +7995,8 @@ DoFollowerLayers:
 
 ;===================================================================================================
 
+; The source line is |09A2AB| JSR CheckFollowerProximityToLink.
+; The source line is |09A426| JSR CheckFollowerProximityToLink.
 CheckFollowerProximityToLink:
 |09A47A| DEC.w $02D2
 |09A47D| BPL .too_far
@@ -7800,6 +8108,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; MS Telepathy
+; The source line is |099FBB| BRL HandleFollowerMessageTrigger.
+; The source line is |09A1A7| JSR HandleFollowerMessageTrigger.
+; The source line is |09A332| JSR HandleFollowerMessageTrigger.
 HandleFollowerMessageTrigger:
 |09A58A| LDA.b $11
 |09A58C| BNE .fail_fast
@@ -8202,6 +8514,10 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; SUBMODE ($11) $0E copies follower priority from LAYER ($EE)
+; The source line is |09A29A| BRL AnimateAndDrawFollower.
+; The source line is |09A2D0| BRL AnimateAndDrawFollower.
+; The source line is |09A3F8| BRL AnimateAndDrawFollower.
 AnimateAndDrawFollower:
 |09A8F3| LDA.w $02F9
 |09A8F6| BEQ .do_indeed_draw
@@ -8225,9 +8541,9 @@ AnimateAndDrawFollower:
 |09A907| LDA.b #$20
 |09A909| BRA .continue
 
-; TODO what module is expected here?
+; SUBMODE ($11) $0E copies follower priority from LAYER ($EE)
 .not_floating_outdoors
-|09A90B| LDA.b $11
+|09A90B| LDA.b $11 ; SUBMODE
 |09A90D| CMP.b #$0E
 |09A90F| BNE .dont_copy_priority
 
@@ -8272,12 +8588,14 @@ AnimateAndDrawFollower:
 
 ;===================================================================================================
 
+; The source line is |09A477| BRL AnimateFollower_preserved.
 AnimateFollower_preserved:
 |09A943| PHX
 |09A944| PHY
 
 ;===================================================================================================
 
+; The source line is |09A941| BRA AnimateFollower.
 AnimateFollower:
 |09A945| STA.b $05
 
@@ -8415,6 +8733,10 @@ AnimateFollower:
 
 ;===================================================================================================
 
+; The source line is |09A97B| BRA ActuallyDrawFollower.
+; The source line is |09A983| BRA ActuallyDrawFollower.
+; The source line is |09A9DA| BRA ActuallyDrawFollower.
+; The source line is |09A9E5| BRA ActuallyDrawFollower.
 ActuallyDrawFollower:
 |09A9EC| CLC
 |09A9ED| ADC.b $04
@@ -8850,6 +9172,10 @@ ActuallyDrawFollower:
 
 ;===================================================================================================
 
+; The source line is |09AA9C| JSR CalculateFollowerOAMCoords.
+; The source line is |09AAC8| JSR CalculateFollowerOAMCoords.
+; The source line is |09AB4E| JSR CalculateFollowerOAMCoords.
+; The source line is |09ABB0| JSR CalculateFollowerOAMCoords.
 CalculateFollowerOAMCoords:
 |09ABE5| REP #$20
 
@@ -8888,6 +9214,8 @@ CalculateFollowerOAMCoords:
 
 ;===================================================================================================
 
+; The source line is |09A5EB| JSR CheckForMessageTrigger.
+; The source line is |09A62F| JSR CheckForMessageTrigger.
 CheckForMessageTrigger:
 |09AC12| REP #$20
 
@@ -8947,6 +9275,12 @@ CheckForMessageTrigger:
 
 ;===================================================================================================
 
+; The source line is |00F98C| JSL TerminateSelectInteractives.
+; The source line is |028A0E| JSL TerminateSelectInteractives.
+; The source line is |029B9D| JSL TerminateSelectInteractives.
+; The source line is |029D65| JSL TerminateSelectInteractives.
+; The source line is |0BFFEE| JSL TerminateSelectInteractives.
+; The source line is |1ECD79| JSL TerminateSelectInteractives.
 TerminateSelectInteractives:
 |09AC57| PHB
 |09AC58| PHK
@@ -9056,6 +9390,7 @@ TerminateSelectInteractives:
 
 ;===================================================================================================
 
+; The source line is |02AB89| JSL RemoveKikiAndLocksmith.
 RemoveKikiAndLocksmith:
 |09ACDF| LDA.l $7EF3CC
 |09ACE3| CMP.b #$0A ; FOLLOWER 0A
@@ -9073,6 +9408,11 @@ RemoveKikiAndLocksmith:
 
 ;===================================================================================================
 
+; The source line is |0980C3| JSR SetAncillaCoordinates.
+; The source line is |098E6B| JSR SetAncillaCoordinates.
+; The source line is |098F37| JSR SetAncillaCoordinates.
+; The source line is |0990E5| JSR SetAncillaCoordinates.
+; The source line is |099920| JSR SetAncillaCoordinates.
 SetAncillaCoordinates:
 |09ACF2| LDA.b $00
 |09ACF4| STA.w $0BFA,X
@@ -9090,6 +9430,9 @@ SetAncillaCoordinates:
 
 ;===================================================================================================
 
+; The source line is |0994C7| JSR CopyAncillaCoordinates.
+; The source line is |099770| JSR CopyAncillaCoordinates.
+; The source line is |0997F7| JSR CopyAncillaCoordinates.
 CopyAncillaCoordinates:
 |09AD07| LDA.w $0BFA,X
 |09AD0A| STA.b $00
@@ -9107,6 +9450,7 @@ CopyAncillaCoordinates:
 
 ;===================================================================================================
 
+; The source line is |08E0B2| JSL AncillaAdd_ExplodingSomariaBlock.
 AncillaAdd_ExplodingSomariaBlock:
 |09AD1C| PHB
 |09AD1D| PHK
@@ -9162,6 +9506,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08C45B| JSL Ancilla_AddRupees.
+; The source line is |08C553| JSL Ancilla_AddRupees.
 Ancilla_AddRupees:
 |09AD58| PHB
 |09AD59| PHK
@@ -9260,6 +9606,8 @@ Ancilla_AddRupees:
 
 ;===================================================================================================
 
+; The source line is |06C524| JSL TerminateSparkles.
+; The source line is |099B8D| JSL TerminateSparkles.
 TerminateSparkles:
 |09ADB3| PHX
 
@@ -9313,6 +9661,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |08BCBB| JSL DashDust_Motive.
 DashDust_Motive:
 |09ADE0| PHB
 |09ADE1| PHK
@@ -9376,6 +9725,7 @@ DashDust_Motive:
 ;===================================================================================================
 ; FREE ROM: 0x16
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_09AE2A:
 |09AE2A| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |09AE32| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -9383,6 +9733,8 @@ NULL_09AE2A:
 
 ;===================================================================================================
 
+; The source line is |05FB1A| JSL SpawnSuperficialExplosion.
+; The source line is |1EF6D6| JSL SpawnSuperficialExplosion.
 SpawnSuperficialExplosion:
 |09AE40| LDA.b #$4A ; SPRITE 4A
 |09AE42| JSL SpawnSpriteDynamically
@@ -9407,6 +9759,72 @@ SpawnSuperficialExplosion:
 ;===================================================================================================
 ; Sets the coordinates of a spawned sprite in slot Y
 ;===================================================================================================
+; The source line is |058ABC| JSL SetSpawnedSpriteCoordinates.
+; The source line is |058AD6| JSL SetSpawnedSpriteCoordinates.
+; The source line is |059239| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05A07E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05A53D| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05D25A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05F302| JSL SetSpawnedSpriteCoordinates.
+; The source line is |05FF59| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06806E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |068B5C| JSL SetSpawnedSpriteCoordinates.
+; The source line is |069684| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06A362| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06A90B| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06A9D2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06BEAD| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06BEFD| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06BFBF| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06D828| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06E0DB| JSL SetSpawnedSpriteCoordinates.
+; The source line is |06E294| JSL SetSpawnedSpriteCoordinates.
+; The source line is |09AE86| JSL SetSpawnedSpriteCoordinates.
+; The source line is |09AEC2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |09EE57| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1AF99E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1AFE9E| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D82D3| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D85B1| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D88A7| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D8E86| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D9175| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D958F| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1D9EB2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DA1F5| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DA776| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DBB00| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DBB1D| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DC536| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DC6EB| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DCD8A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DD21D| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DD3A2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE14C| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE174| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE1B2| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE1F5| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE224| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DE622| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DEEF0| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DEF53| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DF42C| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DFA5A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1DFC06| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E851F| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E92F5| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E9386| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E966B| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1E97EA| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EA82A| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EBFEC| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EC582| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1ED4C1| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EDB2B| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EDC91| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EDE92| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EEDCB| JSL SetSpawnedSpriteCoordinates.
+; The source line is |1EF531| JSL SetSpawnedSpriteCoordinates.
 #SetSpawnedSpriteCoordinates:
 |09AE64| LDA.b $00
 |09AE66| STA.w $0D10,Y
@@ -9428,6 +9846,7 @@ SpawnSuperficialExplosion:
 
 ;===================================================================================================
 
+; The source line is |05FBE4| JSL SpawnDummyDeathAnimation.
 SpawnDummyDeathAnimation:
 |09AE7E| LDA.b #$0B ; SPRITE 0B
 |09AE80| JSL SpawnSpriteDynamically
@@ -9464,6 +9883,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05FBB4| JSL SpawnCursedLightning.
 SpawnCursedLightning:
 |09AEA8| JSL .spawn_bolt
 |09AEAC| JSL .spawn_bolt
@@ -9560,6 +9980,16 @@ SpawnCursedLightning:
 
 ;===================================================================================================
 
+; The source line is |01C46D| JSL CheckIfScreenIsClear.
+; The source line is |01C498| JSL CheckIfScreenIsClear.
+; The source line is |01C7AF| JSL CheckIfScreenIsClear.
+; The source line is |028AF9| JSL CheckIfScreenIsClear.
+; The source line is |05A072| JSL CheckIfScreenIsClear.
+; The source line is |05A531| JSL CheckIfScreenIsClear.
+; The source line is |06FA32| JSL CheckIfScreenIsClear.
+; The source line is |09EDC5| JSL CheckIfScreenIsClear.
+; The source line is |09EE2A| JSL CheckIfScreenIsClear.
+; The source line is |1EB5CA| JSL CheckIfScreenIsClear.
 CheckIfScreenIsClear:
 |09AF32| PHX
 |09AF33| LDX.b #$0F
@@ -9603,6 +10033,10 @@ CheckIfScreenIsClear:
 
 ;===================================================================================================
 
+; The source line is |01C4C7| JSL CheckIfRoomIsClear.
+; The source line is |01C4D3| JSL CheckIfRoomIsClear.
+; The source line is |01C4DB| JSL CheckIfRoomIsClear.
+; The source line is |1ECBD5| JSL CheckIfRoomIsClear.
 CheckIfRoomIsClear:
 |09AF61| PHX
 |09AF62| LDX.b #$0F
@@ -9617,6 +10051,8 @@ CheckIfRoomIsClear:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09AF7D| BEQ FailBecauseOverlordsNotClear.
+; The source line is |09AF81| BEQ FailBecauseOverlordsNotClear.
 #FailBecauseOverlordsNotClear:
 |09AF70| PLX
 |09AF71| CLC
@@ -9629,6 +10065,7 @@ CheckIfRoomIsClear:
 
 ;===================================================================================================
 
+; The source line is |09AF5F| BRA CheckIfOverlordsClear.
 CheckIfOverlordsClear:
 |09AF76| LDX.b #$07
 
@@ -9653,6 +10090,8 @@ CheckIfOverlordsClear:
 
 ;===================================================================================================
 
+; The source line is |0283E2| JSL InitializeMirrorPortal.
+; The source line is |02B34F| JSL InitializeMirrorPortal.
 InitializeMirrorPortal:
 |09AF89| PHB
 |09AF8A| PHK
@@ -9710,6 +10149,8 @@ InitializeMirrorPortal:
 
 ;===================================================================================================
 
+; The source line is |02AE2D| JSL InitializeSpriteSlots.
+; The source line is |02BFF4| JSL InitializeSpriteSlots.
 InitializeSpriteSlots:
 |09AFD6| PHB
 |09AFD7| PHK
@@ -9777,6 +10218,7 @@ InitializeSpriteSlots:
 
 ;===================================================================================================
 
+; The source line is |059698| JSL SpawnFireballTail.
 SpawnFireballTail:
 |09B020| TXA
 |09B021| EOR.b $1A
@@ -9833,6 +10275,7 @@ SpawnFireballTail:
 
 ;===================================================================================================
 
+; The source line is |068361| JSL HandleUpperGarnishSlots_long.
 HandleUpperGarnishSlots_long:
 |09B06E| JSL HandleScreenFlash
 
@@ -9852,6 +10295,7 @@ HandleUpperGarnishSlots_long:
 
 ;===================================================================================================
 
+; The source line is |0683AA| JSL HandleLowerGarnishSlots_long.
 HandleLowerGarnishSlots_long:
 |09B07F| LDA.w $0FB4
 |09B082| BEQ .exit
@@ -9869,6 +10313,7 @@ HandleLowerGarnishSlots_long:
 
 ;===================================================================================================
 
+; The source line is |09B07A| JSR HandleUpperGarnishSlots.
 HandleUpperGarnishSlots:
 |09B08C| LDX.b #$1D
 
@@ -9883,6 +10328,7 @@ HandleUpperGarnishSlots:
 
 ;===================================================================================================
 
+; The source line is |09B087| JSR HandleLowerGarnishSlots.
 HandleLowerGarnishSlots:
 |09B097| LDX.b #$0E
 
@@ -9926,6 +10372,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09B08E| JSR HandleSingleGarnish.
+; The source line is |09B099| JSR HandleSingleGarnish.
 HandleSingleGarnish:
 |09B0B6| STX.w $0FA0
 
@@ -10075,6 +10523,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B14C| dw Garnish15_ArrghusSplash.
 Garnish15_ArrghusSplash:
 |09B178| JSR Garnish_PrepOAMCoord
 
@@ -10139,6 +10588,7 @@ Garnish15_ArrghusSplash:
 ;===================================================================================================
 ; Why does this constantly play SFX?
 ;===================================================================================================
+; The source line is |1AF7FC| JSL GarnishSpawn_PyramidDebris.
 GarnishSpawn_PyramidDebris:
 |09B1BD| LDA.b #$03 ; SFX3.03
 |09B1BF| STA.w $012F
@@ -10197,6 +10647,8 @@ GarnishSpawn_PyramidDebris:
 
 ;===================================================================================================
 
+; The source line is |09B22F| BCS PyramidDebris_DeleteSelf.
+; The source line is |09B23C| BCS PyramidDebris_DeleteSelf.
 PyramidDebris_DeleteSelf:
 |09B20F| LDA.b #$00
 |09B211| STA.l $7FF800,X
@@ -10205,6 +10657,7 @@ PyramidDebris_DeleteSelf:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B148| dw Garnish13_PyramidDebris.
 Garnish13_PyramidDebris:
 |09B216| JSR Garnish_MoveXY
 
@@ -10251,6 +10704,7 @@ Garnish13_PyramidDebris:
 
 ;===================================================================================================
 
+; The source line is |09B216| JSR Garnish_MoveXY.
 Garnish_MoveXY:
 |09B252| PHX
 
@@ -10265,6 +10719,7 @@ Garnish_MoveXY:
 
 ;===================================================================================================
 
+; The source line is |09B258| JSR Garnish_MoveY.
 Garnish_MoveY:
 |09B25C| LDA.l $7FF896,X
 
@@ -10320,6 +10775,7 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |09B144| dw Garnish11_WitheringGanonBatFlame.
 Garnish11_WitheringGanonBatFlame:
 |09B2B2| LDA.b $11
 |09B2B4| ORA.w $0FC1
@@ -10374,6 +10830,7 @@ Garnish11_WitheringGanonBatFlame:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B142| dw Garnish10_GanonBatFlame.
 Garnish10_GanonBatFlame:
 |09B306| LDA.l $7FF90E,X
 |09B30A| CMP.b #$08
@@ -10433,6 +10890,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B13A| dw Garnish0C_TrinexxIceBreath.
 Garnish0C_TrinexxIceBreath:
 |09B34F| LDA.l $7FF90E,X
 |09B353| CMP.b #$50
@@ -10512,7 +10970,7 @@ Garnish0C_TrinexxIceBreath:
 |09B3B3| JMP.w Garnish_FinalizeBigOAMObject
 
 ;===================================================================================================
-; Looks like Trinexx ice was going to damage Link
+; No label references this entry. It jumps to Garnish_CheckDamageToLink.
 ;===================================================================================================
 UNREACHABLE_09B3B6:
 |09B3B6| JMP.w Garnish_CheckDamageToLink
@@ -10528,6 +10986,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B14A| dw Garnish14_KakKidDashDust.
 Garnish14_KakKidDashDust:
 |09B3BC| LDA.l $7FF90E,X
 
@@ -10535,6 +10994,7 @@ Garnish14_KakKidDashDust:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B138| dw Garnish0B_WaterTrail.
 #Garnish0B_WaterTrail:
 |09B3C2| LDA.l $7FF90E,X
 |09B3C6| LSR A
@@ -10583,6 +11043,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B136| dw Garnish0A_CannonSmoke.
 Garnish0A_CannonSmoke:
 |09B3EE| JSR Garnish_PrepOAMCoord
 
@@ -10635,6 +11096,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B134| dw Garnish09_LightningTrail.
 Garnish09_LightningTrail:
 |09B429| JSR Garnish_PrepOAMCoord
 
@@ -10679,6 +11141,8 @@ Garnish09_LightningTrail:
 
 ;===================================================================================================
 
+; The source line is |09B33C| JMP.w Garnish_CheckDamageToLink.
+; The source line is |09B3B6| JMP.w Garnish_CheckDamageToLink.
 Garnish_CheckDamageToLink:
 |09B459| TXA
 |09B45A| EOR.b $1A
@@ -10735,6 +11199,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B130| dw Garnish07_BabasuFlash.
 Garnish07_BabasuFlash:
 |09B49E| JSR Garnish_PrepOAMCoord
 
@@ -10778,6 +11243,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B132| dw Garnish08_KholdstareTrail.
 Garnish08_KholdstareTrail:
 |09B4C6| JSR Garnish_PrepOAMCoord
 
@@ -10822,6 +11288,7 @@ Garnish08_KholdstareTrail:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B12E| dw Garnish06_ZoroTrail.
 Garnish06_ZoroTrail:
 |09B4FB| JSR Garnish_PrepOAMCoord
 
@@ -10859,18 +11326,21 @@ endpool
 
 ;===================================================================================================
 
+; The pointer table entry is |09B146| dw Garnish12_Sparkle.
 Garnish12_Sparkle:
 |09B520| LDA.l $7FF90E,X
 |09B524| BRA GarnishSparkle
 
 ;===================================================================================================
 
+; The pointer table entry is |09B12C| dw Garnish05_SimpleSparkle.
 Garnish05_SimpleSparkle:
 |09B526| LDA.l $7FF90E,X
 |09B52A| LSR A
 
 ;===================================================================================================
 
+; The source line is |09B524| BRA GarnishSparkle.
 GarnishSparkle:
 |09B52B| LSR A
 |09B52C| LSR A
@@ -10920,6 +11390,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B13E| dw Garnish0E_TrinexxFireBreath.
 Garnish0E_TrinexxFireBreath:
 |09B55D| JSR Garnish_PrepOAMCoord
 
@@ -10971,6 +11442,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B140| dw Garnish0F_BlindLaserTrail.
 Garnish0F_BlindLaserTrail:
 |09B591| JSR Garnish_PrepOAMCoord
 
@@ -11016,6 +11488,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B12A| dw Garnish04_LaserTrail.
 Garnish04_LaserTrail:
 |09B5BB| JSR Garnish_PrepOAMCoord
 
@@ -11042,6 +11515,13 @@ Garnish04_LaserTrail:
 
 ;===================================================================================================
 
+; The source line is |09B24F| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B3E5| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B4F8| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B519| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B556| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B58A| JMP.w Garnish_FinalizeSmallOAMObject.
+; The source line is |09B5B7| BRA Garnish_FinalizeSmallOAMObject.
 Garnish_FinalizeSmallOAMObject:
 |09B5D6| INY
 
@@ -11054,6 +11534,22 @@ Garnish_FinalizeSmallOAMObject:
 
 ;===================================================================================================
 
+; The source line is |09B178| JSR Garnish_PrepOAMCoord.
+; The source line is |09B2CE| JSR Garnish_PrepOAMCoord.
+; The source line is |09B314| JSR Garnish_PrepOAMCoord.
+; The source line is |09B391| JSR Garnish_PrepOAMCoord.
+; The source line is |09B3CC| JSR Garnish_PrepOAMCoord.
+; The source line is |09B3EE| JSR Garnish_PrepOAMCoord.
+; The source line is |09B429| JSR Garnish_PrepOAMCoord.
+; The source line is |09B49E| JSR Garnish_PrepOAMCoord.
+; The source line is |09B4C6| JSR Garnish_PrepOAMCoord.
+; The source line is |09B4FB| JSR Garnish_PrepOAMCoord.
+; The source line is |09B52F| JSR Garnish_PrepOAMCoord.
+; The source line is |09B55D| JSR Garnish_PrepOAMCoord.
+; The source line is |09B591| JSR Garnish_PrepOAMCoord.
+; The source line is |09B5BB| JSR Garnish_PrepOAMCoord.
+; The source line is |09B6C0| JSR Garnish_PrepOAMCoord.
+; The source line is |09F0CB| JSR Garnish_PrepOAMCoord.
 Garnish_PrepOAMCoord:
 |09B5DE| LDA.l $7FF83C,X
 |09B5E2| SEC
@@ -11119,6 +11615,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B128| dw Garnish03_FallingTile.
 Garnish03_FallingTile:
 |09B627| LDA.l $7FF90E,X
 |09B62B| CMP.b #$1E
@@ -11241,6 +11738,7 @@ Garnish03_FallingTile:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B124| dw Garnish01_FireSnakeTail.
 Garnish01_FireSnakeTail:
 |09B6C0| JSR Garnish_PrepOAMCoord
 
@@ -11271,6 +11769,7 @@ Garnish01_FireSnakeTail:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B126| dw Garnish02_MothulaBeamTrail.
 Garnish02_MothulaBeamTrail:
 |09B6E1| LDY.b #$00
 
@@ -11305,6 +11804,12 @@ Garnish02_MothulaBeamTrail:
 
 ;===================================================================================================
 
+; The source line is |09B339| JSR Garnish_FinalizeBigOAMObject.
+; The source line is |09B3B3| JMP.w Garnish_FinalizeBigOAMObject.
+; The source line is |09B416| JMP.w Garnish_FinalizeBigOAMObject.
+; The source line is |09B456| JSR Garnish_FinalizeBigOAMObject.
+; The source line is |09B4BD| JMP.w Garnish_FinalizeBigOAMObject.
+; The source line is |09B6DE| JMP.w Garnish_FinalizeBigOAMObject.
 Garnish_FinalizeBigOAMObject:
 |09B70C| INY
 
@@ -11317,6 +11822,7 @@ Garnish_FinalizeBigOAMObject:
 
 ;===================================================================================================
 
+; The source line is |09B779| JSR SpawnBoulder.
 SpawnBoulder:
 |09B714| LDA.b $1B
 |09B716| BNE .exit
@@ -11380,6 +11886,7 @@ SpawnBoulder:
 
 ;===================================================================================================
 
+; The source line is |068398| JSL HandleAllOverlords.
 HandleAllOverlords:
 |09B773| PHB
 |09B774| PHK
@@ -11416,6 +11923,7 @@ HandleAllOverlords:
 
 ;===================================================================================================
 
+; The source line is |09B78C| JSR Overlord_ExecuteSingle.
 Overlord_ExecuteSingle:
 |09B793| PHA
 
@@ -11471,6 +11979,7 @@ Overlord_ExecuteSingle:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7D8| dw Overlord19_ArmosCoordinator_bounce.
 Overlord19_ArmosCoordinator_bounce:
 |09B7DC| JSL Overlord19_ArmosCoordinator
 
@@ -11499,6 +12008,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7D6| dw Overlord18_InvisibleStalfos.
 Overlord18_InvisibleStalfos:
 |09B7F5| LDA.w $0B08,X
 |09B7F8| STA.b $00
@@ -11597,6 +12107,7 @@ Overlord18_InvisibleStalfos:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7D4| dw Overlord17_PotTrap.
 Overlord17_PotTrap:
 |09B884| LDA.w $0B08,X
 |09B887| STA.b $00
@@ -11657,6 +12168,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Check if door
+; The pointer table entry is |09B7D2| dw Overlord16_ZoroSpawner.
 Overlord16_ZoroSpawner:
 |09B8D1| DEC.w $0B30,X
 
@@ -11782,6 +12295,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7D0| dw Overlord15_WizzrobeSpawner.
 Overlord15_WizzrobeSpawner:
 |09B986| LDA.w $0B30,X
 |09B989| CMP.b #$80
@@ -11852,6 +12366,7 @@ Overlord15_WizzrobeSpawner:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7CE| dw Overlord14_TileRoom.
 Overlord14_TileRoom:
 |09B9E8| LDA.w $0B08,X
 |09B9EB| CMP.b $E2
@@ -11930,6 +12445,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09BA11| JSR SpawnFlyingTile.
 SpawnFlyingTile:
 |09BA56| LDA.b #$94 ; SPRITE 94
 |09BA58| JSL SpawnSpriteDynamically
@@ -11986,9 +12502,12 @@ SpawnFlyingTile:
 
 ;===================================================================================================
 
+; Shared entry for Pirogusu spawners $10-$13. Stores overlord ID minus $10 in $0FB5. Timer $80 takes the spawn path; otherwise the timer decrements and returns.
+; The pointer table entry is |09B7C6| dw Overlord10_PirogusuSpawner_left.
 Overlord10_PirogusuSpawner_left:
 Overlord11_PirogusuSpawner_right:
 Overlord12_PirogusuSpawner_top:
+; The pointer table entries are |09B7C6| dw Overlord10_PirogusuSpawner_left, |09B7C8| dw Overlord11_PirogusuSpawner_right, |09B7CA| dw Overlord12_PirogusuSpawner_top, and |09B7CC| dw Overlord13_PirogusuSpawner_bottom.
 Overlord13_PirogusuSpawner_bottom:
 |09BAAC| LDA.w $0B00,X
 |09BAAF| SEC
@@ -12089,6 +12608,13 @@ Overlord13_PirogusuSpawner_bottom:
 ; 0x02 - Down
 ; 0x03 - Up
 ;===================================================================================================
+; The source line is |09BBEE| LDA.w FallingTilesPattern.pointers_low,Y.
+; The source line is |09BBF3| LDA.w FallingTilesPattern.pointers_high,Y.
+; The source line is |09BBF8| LDA.w FallingTilesPattern.tile_count,Y.
+; The source line is |09BC0E| ADC.w FallingTilesPattern.move_x_low,Y.
+; The source line is |09BC17| ADC.w FallingTilesPattern.move_x_high,Y.
+; The source line is |09BC21| ADC.w FallingTilesPattern.move_y_low,Y.
+; The source line is |09BC2A| ADC.w FallingTilesPattern.move_y_high,Y.
 FallingTilesPattern:
 
 .rectangle
@@ -12181,11 +12707,14 @@ FallingTilesPattern:
 
 ;===================================================================================================
 
+; Shared entry for falling-tile overlords $0A-$0F. Timer zero drops a tile. Otherwise a zero $0B38 checks activeness; a nonzero $0B38 decrements the timer and returns.
+; The pointer table entry is |09B7BA| dw Overlord0A_FallingSquare.
 Overlord0A_FallingSquare:
 Overlord0B_FallingBridge:
 Overlord0C_FallingTiles_WestToEast:
 Overlord0D_FallingTiles_NorthToSouth:
 Overlord0E_FallingTiles_EastToWest:
+; The pointer table entries are |09B7BA| dw Overlord0A_FallingSquare, |09B7BC| dw Overlord0B_FallingBridge, |09B7BE| dw Overlord0C_FallingTiles_WestToEast, |09B7C0| dw Overlord0D_FallingTiles_NorthToSouth, |09B7C2| dw Overlord0E_FallingTiles_EastToWest, and |09B7C4| dw Overlord0F_FallingTiles_SouthToNorth.
 Overlord0F_FallingTiles_SouthToNorth:
 |09BBB2| LDA.w $0B30,X
 |09BBB5| BEQ .drop_tile
@@ -12277,6 +12806,7 @@ Overlord0F_FallingTiles_SouthToNorth:
 
 ;===================================================================================================
 
+; The source line is |09BBE1| JSR SpawnFallingTile.
 SpawnFallingTile:
 |09BC31| TXY
 |09BC32| PHX
@@ -12329,6 +12859,7 @@ SpawnFallingTile:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7B8| dw Overlord09_WallmasterSpawner.
 Overlord09_WallmasterSpawner:
 |09BC7B| LDA.w $0B30,X
 |09BC7E| CMP.b #$80
@@ -12386,6 +12917,7 @@ Overlord09_WallmasterSpawner:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7B6| dw Overlord08_BlobSpawner.
 Overlord08_BlobSpawner:
 |09BCC3| LDA.w $0B30,X
 |09BCC6| BEQ .spawn_blob
@@ -12474,6 +13006,7 @@ Overlord08_BlobSpawner:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7B4| dw Overlord07_MovingFloor.
 Overlord07_MovingFloor:
 |09BD3F| LDA.w $0DD0 ; [HARDCODED] slot check
 |09BD42| CMP.b #$04 ; SPRITE STATE 04
@@ -12536,11 +13069,20 @@ Overlord07_MovingFloor:
 
 ;===================================================================================================
 
+; No label references this RTS.
 UNREACHABLE_09BD8C:
 |09BD8C| RTS
 
 ;===================================================================================================
 
+; The source line is |09BCFE| ADC.w BlobSpawner.offset_x_low,X.
+; The source line is |09BD06| ADC.w BlobSpawner.offset_x_high,X.
+; The source line is |09BD0F| ADC.w BlobSpawner.offset_y_low,X.
+; The source line is |09BD17| ADC.w BlobSpawner.offset_y_high,X.
+; The source line is |09BDD2| ADC.w BlobSpawner.offset_x_low,X.
+; The source line is |09BDDA| ADC.w BlobSpawner.offset_x_high,X.
+; The source line is |09BDE3| ADC.w BlobSpawner.offset_y_low,X.
+; The source line is |09BDEB| ADC.w BlobSpawner.offset_y_high,X.
 BlobSpawner:
 
 .offset_x_low
@@ -12557,6 +13099,8 @@ BlobSpawner:
 
 ;===================================================================================================
 
+; OL0TA ($0B28,X) counts spawns. On step 4 it resets and writes $D0 to OL0TB ($0B30,X); otherwise OL0TB is $30. Spawn coordinates come from Link plus BlobSpawner offsets
+; The pointer table entry is |09B7AE| dw Overlord04_Unused.
 Overlord04_Unused:
 |09BD9D| LDA.w $0B30,X
 |09BDA0| BEQ .spawn
@@ -12576,7 +13120,7 @@ Overlord04_Unused:
 |09BDAC| LDA.b #$30
 |09BDAE| INC.w $0B28,X
 
-; TODO ? probably need to force one to spawn to see what's up
+; OL0TA ($0B28,X) counts spawns. On step 4 it resets and writes $D0 to OL0TB ($0B30,X); otherwise OL0TB is $30. Spawn coordinates come from Link plus BlobSpawner offsets
 |09BDB1| LDY.w $0B28,X
 |09BDB4| CPY.b #$04
 |09BDB6| BNE .not_max_y_position
@@ -12629,6 +13173,8 @@ Overlord04_Unused:
 
 ;===================================================================================================
 
+; The source line is |09BE69| JSR Overlord_PlayFallingSFX.
+; The source line is |09BEBD| JSR Overlord_PlayFallingSFX.
 #Overlord_PlayFallingSFX:
 |09BDFD| PHX
 |09BDFE| TYX
@@ -12653,6 +13199,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7B0| dw Overlord05_FallingStalfos.
 Overlord05_FallingStalfos:
 |09BE0F| LDA.w $0B08,X
 |09BE12| CMP.b $E2
@@ -12719,13 +13266,17 @@ Overlord05_FallingStalfos:
 
 ;===================================================================================================
 
+; The source line is |09BE86| CMP.w OverlordAmbushTimers,X.
 OverlordAmbushTimers:
 |09BE6D| db  32,  48,  64,  80
 |09BE71| db  96, 112, 128, 144
 
 ;===================================================================================================
 
+; Shared entry for BadSwitch snake and bomb. If $0B28 is zero and $0CF4 is nonzero, increments $0B28. Returns while waiting.
+; The pointer table entry is |09B7B2| dw Overlord06_BadSwitchSnake.
 Overlord06_BadSwitchSnake:
+; The pointer table entries are |09B7B2| dw Overlord06_BadSwitchSnake and |09B7DA| dw Overlord1A_BadSwitchBomb.
 Overlord1A_BadSwitchBomb:
 |09BE75| LDA.w $0B28,X
 |09BE78| BNE .active
@@ -12817,6 +13368,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B7AA| dw Overlord02_FullRoomCannons.
 Overlord02_FullRoomCannons:
 |09BF09| LDA.w $0B08,X
 |09BF0C| CMP.b $E2
@@ -12869,6 +13421,7 @@ Overlord02_FullRoomCannons:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7AC| dw Overlord03_VerticalCannon.
 Overlord03_VerticalCannon:
 |09BF5B| LDA.w $0B08,X
 |09BF5E| CMP.b $E2
@@ -12938,6 +13491,8 @@ Overlord03_VerticalCannon:
 
 ;===================================================================================================
 
+; The source line is |09BF57| JSR Overlord_SpawnCannonBall.
+; The source line is |09BFA5| JSR Overlord_SpawnCannonBall.
 Overlord_SpawnCannonBall:
 |09BFAF| LDA.b #$50 ; SPRITE 50
 |09BFB1| JSL SpawnSpriteDynamically
@@ -13022,6 +13577,7 @@ Overlord_SpawnCannonBall:
 
 ;===================================================================================================
 
+; The pointer table entry is |09B7A8| dw Overlord01_PositionTarget.
 Overlord01_PositionTarget:
 |09C01E| TXA
 |09C01F| STA.w $0FDE
@@ -13048,6 +13604,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |05E785| JSL CallThePolice.
 CallThePolice:
 |09C02F| PHB
 |09C030| PHK
@@ -13129,11 +13686,13 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C08F| BNE EXIT_09C08C.
 #EXIT_09C08C:
 |09C08C| RTS
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09B794| JSR Overlord_CheckIfActive.
 Overlord_CheckIfActive:
 |09C08D| LDA.b $1B
 |09C08F| BNE EXIT_09C08C
@@ -13243,6 +13802,10 @@ Overlord_CheckIfActive:
 
 ;===================================================================================================
 
+; The source line is |028256| JSL Underworld_ResetSprites.
+; The source line is |028979| JSL Underworld_ResetSprites.
+; The source line is |028C16| JSL Underworld_ResetSprites.
+; The source line is |029338| JSL Underworld_ResetSprites.
 Underworld_ResetSprites:
 |09C114| PHB
 |09C115| PHK
@@ -13317,11 +13880,13 @@ Underworld_ResetSprites:
 
 ;===================================================================================================
 
+; The source line is |09C178| BEQ EXIT_09C175.
 #EXIT_09C175:
 |09C175| RTS
 
 ;===================================================================================================
 
+; The source line is |09C117| JSR Underworld_CacheTransSprites.
 Underworld_CacheTransSprites:
 |09C176| LDA.b $1B
 |09C178| BEQ EXIT_09C175
@@ -13429,6 +13994,11 @@ Underworld_CacheTransSprites:
 
 ;===================================================================================================
 
+; delete when indoors regardless
+; don't delete mirror portal
+; The source line is |09C120| JSL DisableAllEntities.
+; The source line is |09C44E| JSL DisableAllEntities.
+; The source line is |09C499| JSL DisableAllEntities.
 DisableAllEntities:
 |09C22F| LDX.b #$0F
 
@@ -13520,6 +14090,7 @@ DisableAllEntities:
 ; But nothing programmatically stops data from being read after all slots fill
 ; Instead, they will continue writing data until $FF happens to be hit
 ;===================================================================================================
+; The source line is |09C170| JSR LoadUnderworldSprites.
 LoadUnderworldSprites:
 |09C290| REP #$30
 
@@ -13580,6 +14151,8 @@ LoadUnderworldSprites:
 ; This table takes a sprite's slot and converts it to a single bit
 ; Used to look at the table in $7FDF80 to know if a sprite should respawn
 ;===================================================================================================
+; The source line is |09C31B| ORA.w SpriteSlotToDeathBit,Y.
+; The source line is |09C376| AND.w SpriteSlotToDeathBit,Y.
 SpriteSlotToDeathBit:
 |09C2D5| dw $0001, $0002, $0004, $0008
 |09C2DD| dw $0010, $0020, $0040, $0080
@@ -13588,6 +14161,12 @@ SpriteSlotToDeathBit:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068536| JSL ManuallySetDeathFlagUW.
+; The source line is |06D1A8| JSL ManuallySetDeathFlagUW.
+; The source line is |06FA3E| JSL ManuallySetDeathFlagUW.
+; The source line is |06FBF8| JSL ManuallySetDeathFlagUW.
+; The source line is |1DD3C4| JSL ManuallySetDeathFlagUW.
+; The source line is |1E9948| JSL ManuallySetDeathFlagUW.
 ManuallySetDeathFlagUW:
 |09C2F5| PHB
 |09C2F6| PHK
@@ -13634,6 +14213,7 @@ ManuallySetDeathFlagUW:
 ;===================================================================================================
 ; After the initial byte for OAM layering
 ;===================================================================================================
+; The source line is |09C2C7| JSR LoadSingleUnderworldSprite.
 LoadSingleUnderworldSprite:
 |09C327| INY ; Get sprite ID
 |09C328| INY
@@ -13803,6 +14383,7 @@ LoadSingleUnderworldSprite:
 
 ;===================================================================================================
 
+; The source line is |09C357| JSR LoadSingleUnderworldOverlord.
 LoadSingleUnderworldOverlord:
 |09C3E8| LDX.b #$07
 
@@ -13890,11 +14471,20 @@ LoadSingleUnderworldOverlord:
 
 ;===================================================================================================
 
+; The source line is |00F420| JSL ResetAllSprites.
+; The source line is |028252| JSL ResetAllSprites.
+; The source line is |02B336| JSL ResetAllSprites.
+; The source line is |02EA33| JSL ResetAllSprites.
+; The source line is |09F588| JSL ResetAllSprites.
+; The source line is |0BFFB0| JSL ResetAllSprites.
 ResetAllSprites:
 |09C44E| JSL DisableAllEntities
 
 ;===================================================================================================
 
+; Resets death flag of every sprite
+; Forget our previous 4 rooms
+; The source line is |09C49D| JSL ResetSpriteBuffers.
 ResetSpriteBuffers:
 |09C452| STZ.w $0FDD
 |09C455| STZ.w $0FDC
@@ -13960,11 +14550,16 @@ ResetSpriteBuffers:
 
 ;===================================================================================================
 
+; The source line is |0283D8| JSL ResetAndReloadOverworldSprites.
+; The source line is |02AE31| JSL ResetAndReloadOverworldSprites.
+; The source line is |02B33A| JSL ResetAndReloadOverworldSprites.
+; The source line is |02EA37| JSL ResetAndReloadOverworldSprites.
 ResetAndReloadOverworldSprites:
 |09C499| JSL DisableAllEntities
 
 ;===================================================================================================
 
+; The source line is |02AB07| JSL ReloadOverworldSprites.
 ReloadOverworldSprites:
 |09C49D| JSL ResetSpriteBuffers
 
@@ -13981,6 +14576,7 @@ ReloadOverworldSprites:
 
 ;===================================================================================================
 
+; The source line is |09C4A4| JSR LoadOverworldSprites.
 LoadOverworldSprites:
 |09C4AC| LDA.w $040A
 |09C4AF| AND.b #$07
@@ -14141,6 +14737,7 @@ LoadOverworldSprites:
 
 ;===================================================================================================
 
+; The source line is |09C4A7| JSR ActivateAllNearbySprites.
 ActivateAllNearbySprites:
 |09C55E| LDA.b $E2
 |09C560| PHA
@@ -14192,6 +14789,7 @@ ActivateAllNearbySprites:
 
 ;===================================================================================================
 
+; The source line is |06833B| JSL ProximalSpriteActivation.
 ProximalSpriteActivation:
 |09C58F| PHB
 |09C590| PHK
@@ -14244,6 +14842,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C570| JSR ActivateSpriteWhenProximal_Horizontal.
+; The source line is |09C596| JSR ActivateSpriteWhenProximal_Horizontal.
+; The source line is |09C5A5| JSR ActivateSpriteWhenProximal_Horizontal.
 ActivateSpriteWhenProximal_Horizontal:
 |09C5BB| LDY.b #$00
 
@@ -14308,6 +14909,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C599| JSR ActivateSpriteWhenProximal_Vertical.
+; The source line is |09C5AF| JSR ActivateSpriteWhenProximal_Vertical.
 ActivateSpriteWhenProximal_Vertical:
 |09C5FA| LDY.b #$00
 
@@ -14361,6 +14964,7 @@ ActivateSpriteWhenProximal_Vertical:
 
 ;===================================================================================================
 
+; The source line is |09C4CB| LDX.w OverworldScreenSizeForLoading,Y.
 OverworldScreenSizeForLoading:
 |09C635| db $04, $04, $02, $04, $04, $04, $04, $02
 |09C63D| db $04, $04, $04, $04, $04, $04, $04, $04
@@ -14391,6 +14995,8 @@ OverworldScreenSizeForLoading:
 
 ;===================================================================================================
 
+; The source line is |09C5E3| JSR ProximityMotivatedLoad.
+; The source line is |09C622| JSR ProximityMotivatedLoad.
 ProximityMotivatedLoad:
 |09C6F5| REP #$20
 
@@ -14444,11 +15050,15 @@ ProximityMotivatedLoad:
 
 ;===================================================================================================
 
+; The source line is |09C767| AND.w OverworldAlivenessMasks,Y.
+; The source line is |09C7B1| ORA.w OverworldAlivenessMasks,Y.
+; The source line is |09C818| ORA.w OverworldAlivenessMasks,Y.
 OverworldAlivenessMasks:
 |09C731| db $80, $40, $20, $10, $08, $04, $02, $01
 
 ;===================================================================================================
 
+; The source line is |09C72A| JSR LoadProximaSpriteIfAlive.
 LoadProximaSpriteIfAlive:
 |09C739| REP #$20
 
@@ -14495,6 +15105,13 @@ LoadProximaSpriteIfAlive:
 
 ;===================================================================================================
 
+; Different sprites are allowed to spawn in different slots
+; Sprite IDs are -1 of value
+; Heart containers
+; King Zora
+; Medallion tablets
+; if it's a probe, we can replace it
+; The source line is |09C76C| JSR LoadSingleOverworldSprite.
 LoadSingleOverworldSprite:
 |09C770| LDA.b [$05]
 |09C772| CMP.b #$F4
@@ -14625,6 +15242,7 @@ LoadSingleOverworldSprite:
 
 ;===================================================================================================
 
+; The source line is |09C776| JSR LoadSingleOverworldOverlord.
 LoadSingleOverworldOverlord:
 |09C80B| LDX.b #$07
 
@@ -14710,6 +15328,7 @@ LoadSingleOverworldOverlord:
 
 ;===================================================================================================
 
+; The source line is |09C427| JSR InitSpawnedOverlord.
 InitSpawnedOverlord:
 |09C871| LDA.w $040A
 |09C874| STA.w $0CCA,X
@@ -14731,6 +15350,12 @@ InitSpawnedOverlord:
 ;   I is the sprite ID
 ;   IDs of 0xF3 or greater correspond to an overlord with of ID-0xF3
 ;===================================================================================================
+; The source line is |09C4EF| LDA.w Overworld_SpritePointers.state_0+0,Y.
+; The source line is |09C4F4| LDA.w Overworld_SpritePointers.state_0+1,Y.
+; The source line is |09C4F9| LDA.w Overworld_SpritePointers.state_2+0,Y.
+; The source line is |09C4FE| LDA.w Overworld_SpritePointers.state_2+1,Y.
+; The source line is |09C503| LDA.w Overworld_SpritePointers.state_1+0,Y.
+; The source line is |09C508| LDA.w Overworld_SpritePointers.state_1+1,Y.
 Overworld_SpritePointers:
 .state_0
 |09C881| dw Overworld_Sprites_EMPTY        ; 00 - Lost Woods
@@ -15096,11 +15721,13 @@ Overworld_SpritePointers:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C881| dw Overworld_Sprites_EMPTY, |09C883| dw Overworld_Sprites_EMPTY, |09C885| dw Overworld_Sprites_EMPTY, |09C887| dw Overworld_Sprites_EMPTY, |09C889| dw Overworld_Sprites_EMPTY, |09C88B| dw Overworld_Sprites_EMPTY, |09C88D| dw Overworld_Sprites_EMPTY, |09C88F| dw Overworld_Sprites_EMPTY, |09C891| dw Overworld_Sprites_EMPTY, |09C893| dw Overworld_Sprites_EMPTY, |09C895| dw Overworld_Sprites_EMPTY, |09C897| dw Overworld_Sprites_EMPTY, |09C899| dw Overworld_Sprites_EMPTY, |09C89B| dw Overworld_Sprites_EMPTY, |09C89D| dw Overworld_Sprites_EMPTY, |09C89F| dw Overworld_Sprites_EMPTY, |09C8A1| dw Overworld_Sprites_EMPTY, |09C8A3| dw Overworld_Sprites_EMPTY, |09C8A5| dw Overworld_Sprites_EMPTY, |09C8A7| dw Overworld_Sprites_EMPTY, |09C8A9| dw Overworld_Sprites_EMPTY, |09C8AB| dw Overworld_Sprites_EMPTY, |09C8AD| dw Overworld_Sprites_EMPTY, |09C8AF| dw Overworld_Sprites_EMPTY, |09C8B1| dw Overworld_Sprites_EMPTY, |09C8B3| dw Overworld_Sprites_EMPTY, |09C8B5| dw Overworld_Sprites_EMPTY, |09C8B9| dw Overworld_Sprites_EMPTY, |09C8BD| dw Overworld_Sprites_EMPTY, |09C8BF| dw Overworld_Sprites_EMPTY, |09C8C1| dw Overworld_Sprites_EMPTY, |09C8C3| dw Overworld_Sprites_EMPTY, |09C8C5| dw Overworld_Sprites_EMPTY, |09C8C7| dw Overworld_Sprites_EMPTY, |09C8C9| dw Overworld_Sprites_EMPTY, |09C8CB| dw Overworld_Sprites_EMPTY, |09C8CD| dw Overworld_Sprites_EMPTY, |09C8CF| dw Overworld_Sprites_EMPTY, |09C8D1| dw Overworld_Sprites_EMPTY, |09C8D3| dw Overworld_Sprites_EMPTY, |09C8D5| dw Overworld_Sprites_EMPTY, |09C8DB| dw Overworld_Sprites_EMPTY, |09C8DD| dw Overworld_Sprites_EMPTY, |09C8DF| dw Overworld_Sprites_EMPTY, |09C8E1| dw Overworld_Sprites_EMPTY, |09C8E3| dw Overworld_Sprites_EMPTY, |09C8E7| dw Overworld_Sprites_EMPTY, |09C8E9| dw Overworld_Sprites_EMPTY, |09C8EB| dw Overworld_Sprites_EMPTY, |09C8ED| dw Overworld_Sprites_EMPTY, |09C8EF| dw Overworld_Sprites_EMPTY, |09C8F1| dw Overworld_Sprites_EMPTY, |09C8F3| dw Overworld_Sprites_EMPTY, |09C8F5| dw Overworld_Sprites_EMPTY, |09C8F7| dw Overworld_Sprites_EMPTY, |09C8F9| dw Overworld_Sprites_EMPTY, |09C8FB| dw Overworld_Sprites_EMPTY, |09C8FD| dw Overworld_Sprites_EMPTY, |09C8FF| dw Overworld_Sprites_EMPTY, |09C903| dw Overworld_Sprites_EMPTY, |09C909| dw Overworld_Sprites_EMPTY, |09C90D| dw Overworld_Sprites_EMPTY, |09C911| dw Overworld_Sprites_EMPTY, |09C913| dw Overworld_Sprites_EMPTY, |09C917| dw Overworld_Sprites_EMPTY, |09C919| dw Overworld_Sprites_EMPTY, |09C91B| dw Overworld_Sprites_EMPTY, |09C91D| dw Overworld_Sprites_EMPTY, |09C933| dw Overworld_Sprites_EMPTY, |09C939| dw Overworld_Sprites_EMPTY, |09C93F| dw Overworld_Sprites_EMPTY, |09C941| dw Overworld_Sprites_EMPTY, |09C943| dw Overworld_Sprites_EMPTY, |09C947| dw Overworld_Sprites_EMPTY, |09C949| dw Overworld_Sprites_EMPTY, |09C94D| dw Overworld_Sprites_EMPTY, |09C94F| dw Overworld_Sprites_EMPTY, |09C953| dw Overworld_Sprites_EMPTY, |09C963| dw Overworld_Sprites_EMPTY, |09C96D| dw Overworld_Sprites_EMPTY, |09C971| dw Overworld_Sprites_EMPTY, |09C973| dw Overworld_Sprites_EMPTY, |09C97B| dw Overworld_Sprites_EMPTY, |09C97D| dw Overworld_Sprites_EMPTY, |09C98D| dw Overworld_Sprites_EMPTY, |09C991| dw Overworld_Sprites_EMPTY, |09C993| dw Overworld_Sprites_EMPTY, |09C997| dw Overworld_Sprites_EMPTY, |09C999| dw Overworld_Sprites_EMPTY, |09C99B| dw Overworld_Sprites_EMPTY, |09C99D| dw Overworld_Sprites_EMPTY, |09C9B3| dw Overworld_Sprites_EMPTY, |09C9B9| dw Overworld_Sprites_EMPTY, |09C9BF| dw Overworld_Sprites_EMPTY, |09C9C1| dw Overworld_Sprites_EMPTY, |09C9C3| dw Overworld_Sprites_EMPTY, |09C9C7| dw Overworld_Sprites_EMPTY, |09C9C9| dw Overworld_Sprites_EMPTY, |09C9CD| dw Overworld_Sprites_EMPTY, |09C9CF| dw Overworld_Sprites_EMPTY, |09C9F1| dw Overworld_Sprites_EMPTY, |09C9F3| dw Overworld_Sprites_EMPTY, |09C9FB| dw Overworld_Sprites_EMPTY, |09C9FD| dw Overworld_Sprites_EMPTY, |09CA05| dw Overworld_Sprites_EMPTY, |09CA07| dw Overworld_Sprites_EMPTY, |09CA09| dw Overworld_Sprites_EMPTY, |09CA0B| dw Overworld_Sprites_EMPTY, |09CA0D| dw Overworld_Sprites_EMPTY, |09CA0F| dw Overworld_Sprites_EMPTY, |09CA11| dw Overworld_Sprites_EMPTY, |09CA13| dw Overworld_Sprites_EMPTY, |09CA15| dw Overworld_Sprites_EMPTY, |09CA17| dw Overworld_Sprites_EMPTY, |09CA19| dw Overworld_Sprites_EMPTY, |09CA1B| dw Overworld_Sprites_EMPTY, |09CA1D| dw Overworld_Sprites_EMPTY, |09CA1F| dw Overworld_Sprites_EMPTY, |09CA23| dw Overworld_Sprites_EMPTY, |09CA29| dw Overworld_Sprites_EMPTY, |09CA2D| dw Overworld_Sprites_EMPTY, |09CA31| dw Overworld_Sprites_EMPTY, |09CA33| dw Overworld_Sprites_EMPTY, |09CA37| dw Overworld_Sprites_EMPTY, |09CA39| dw Overworld_Sprites_EMPTY, |09CA3B| dw Overworld_Sprites_EMPTY, |09CA3D| dw Overworld_Sprites_EMPTY, |09CA53| dw Overworld_Sprites_EMPTY, |09CA59| dw Overworld_Sprites_EMPTY, |09CA5F| dw Overworld_Sprites_EMPTY, |09CA61| dw Overworld_Sprites_EMPTY, |09CA63| dw Overworld_Sprites_EMPTY, |09CA67| dw Overworld_Sprites_EMPTY, |09CA69| dw Overworld_Sprites_EMPTY, |09CA6D| dw Overworld_Sprites_EMPTY, |09CA6F| dw Overworld_Sprites_EMPTY, |09CA83| dw Overworld_Sprites_EMPTY, |09CAAD| dw Overworld_Sprites_EMPTY, |09CAB1| dw Overworld_Sprites_EMPTY, |09CAB3| dw Overworld_Sprites_EMPTY, |09CAB7| dw Overworld_Sprites_EMPTY, |09CAB9| dw Overworld_Sprites_EMPTY, |09CABB| dw Overworld_Sprites_EMPTY, |09CABD| dw Overworld_Sprites_EMPTY, |09CAD3| dw Overworld_Sprites_EMPTY, |09CAD9| dw Overworld_Sprites_EMPTY, |09CADF| dw Overworld_Sprites_EMPTY, |09CAE1| dw Overworld_Sprites_EMPTY, |09CAE3| dw Overworld_Sprites_EMPTY, |09CAE7| dw Overworld_Sprites_EMPTY, |09CAE9| dw Overworld_Sprites_EMPTY, |09CAED| dw Overworld_Sprites_EMPTY, |09CAEF| dw Overworld_Sprites_EMPTY, |09CB11| dw Overworld_Sprites_EMPTY, |09CB13| dw Overworld_Sprites_EMPTY, |09CB1B| dw Overworld_Sprites_EMPTY, |09CB1D| dw Overworld_Sprites_EMPTY, |09CB25| dw Overworld_Sprites_EMPTY, |09CB27| dw Overworld_Sprites_EMPTY, |09CB29| dw Overworld_Sprites_EMPTY, |09CB2B| dw Overworld_Sprites_EMPTY, |09CB2D| dw Overworld_Sprites_EMPTY, |09CB2F| dw Overworld_Sprites_EMPTY, |09CB31| dw Overworld_Sprites_EMPTY, |09CB33| dw Overworld_Sprites_EMPTY, |09CB35| dw Overworld_Sprites_EMPTY, |09CB37| dw Overworld_Sprites_EMPTY, |09CB39| dw Overworld_Sprites_EMPTY, |09CB3B| dw Overworld_Sprites_EMPTY, |09CB3D| dw Overworld_Sprites_EMPTY, and |09CB3F| dw Overworld_Sprites_EMPTY.
 Overworld_Sprites_EMPTY:
 |09CB41| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8B7| dw Overworld_Sprites_Screen1B_0.
 Overworld_Sprites_Screen1B_0:
 |09CB42| db $06, $1F, $40 ; SPRITE 40   | xy: { 0x1F0, 0x060 }
 |09CB45| db $12, $01, $3F ; SPRITE 3F   | xy: { 0x010, 0x120 }
@@ -15114,12 +15741,14 @@ Overworld_Sprites_Screen1B_0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8BB| dw Overworld_Sprites_Screen1D_0.
 Overworld_Sprites_Screen1D_0:
 |09CB5B| db $06, $0B, $AC ; SPRITE AC   | xy: { 0x0B0, 0x060 }
 |09CB5E| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8D7| dw Overworld_Sprites_Screen2B_0.
 Overworld_Sprites_Screen2B_0:
 |09CB5F| db $1E, $09, $3F ; SPRITE 3F   | xy: { 0x090, 0x1E0 }
 |09CB62| db $1E, $0B, $3F ; SPRITE 3F   | xy: { 0x0B0, 0x1E0 }
@@ -15127,6 +15756,7 @@ Overworld_Sprites_Screen2B_0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8D9| dw Overworld_Sprites_Screen2C_0.
 Overworld_Sprites_Screen2C_0:
 |09CB66| db $18, $1E, $3F ; SPRITE 3F   | xy: { 0x1E0, 0x180 }
 |09CB69| db $1A, $1E, $3F ; SPRITE 3F   | xy: { 0x1E0, 0x1A0 }
@@ -15136,6 +15766,7 @@ Overworld_Sprites_Screen2C_0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C8E5| dw Overworld_Sprites_Screen32_0.
 Overworld_Sprites_Screen32_0:
 |09CB73| db $09, $1A, $DC ; SPRITE DC   | xy: { 0x1A0, 0x090 }
 |09CB76| db $12, $18, $D8 ; SPRITE D8   | xy: { 0x180, 0x120 }
@@ -15143,6 +15774,7 @@ Overworld_Sprites_Screen32_0:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C981| dw Overworld_Sprites_Screen40 and |09CAA1| dw Overworld_Sprites_Screen40.
 Overworld_Sprites_Screen40:
 |09CB7A| db $07, $1A, $22 ; SPRITE 22   | xy: { 0x1A0, 0x070 }
 |09CB7D| db $11, $12, $22 ; SPRITE 22   | xy: { 0x120, 0x110 }
@@ -15168,6 +15800,7 @@ Overworld_Sprites_Screen40:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C983| dw Overworld_Sprites_Screen42, |09C985| dw Overworld_Sprites_Screen42, |09CAA3| dw Overworld_Sprites_Screen42, and |09CAA5| dw Overworld_Sprites_Screen42.
 Overworld_Sprites_Screen42:
 |09CBB7| db $11, $0C, $0E ; SPRITE 0E   | xy: { 0x0C0, 0x110 }
 |09CBBA| db $13, $0C, $0E ; SPRITE 0E   | xy: { 0x0C0, 0x130 }
@@ -15177,6 +15810,7 @@ Overworld_Sprites_Screen42:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C987| dw Overworld_Sprites_Screen43 and |09CAA7| dw Overworld_Sprites_Screen43.
 Overworld_Sprites_Screen43:
 |09CBC4| db $0C, $2F, $37 ; SPRITE 37   | xy: { 0x2F0, 0x0C0 }
 |09CBC7| db $18, $20, $B9 ; SPRITE B9   | xy: { 0x200, 0x180 }
@@ -15184,6 +15818,7 @@ Overworld_Sprites_Screen43:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C989| dw Overworld_Sprites_Screen45, |09C98B| dw Overworld_Sprites_Screen45, |09CAA9| dw Overworld_Sprites_Screen45, and |09CAAB| dw Overworld_Sprites_Screen45.
 Overworld_Sprites_Screen45:
 |09CBCB| db $0C, $06, $D0 ; SPRITE D0   | xy: { 0x060, 0x0C0 }
 |09CBCE| db $0E, $1D, $D0 ; SPRITE D0   | xy: { 0x1D0, 0x0E0 }
@@ -15192,12 +15827,14 @@ Overworld_Sprites_Screen45:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C98F| dw Overworld_Sprites_Screen47 and |09CAAF| dw Overworld_Sprites_Screen47.
 Overworld_Sprites_Screen47:
 |09CBD5| db $14, $16, $33 ; SPRITE 33   | xy: { 0x160, 0x140 }
 |09CBD8| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C995| dw Overworld_Sprites_Screen4A and |09CAB5| dw Overworld_Sprites_Screen4A.
 Overworld_Sprites_Screen4A:
 |09CBD9| db $06, $0E, $33 ; SPRITE 33   | xy: { 0x0E0, 0x060 }
 |09CBDC| db $08, $18, $EB ; SPRITE EB   | xy: { 0x180, 0x080 }
@@ -15212,6 +15849,7 @@ Overworld_Sprites_Screen4A:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C99F| dw Overworld_Sprites_Screen4F and |09CABF| dw Overworld_Sprites_Screen4F.
 Overworld_Sprites_Screen4F:
 |09CBF5| db $08, $19, $55 ; SPRITE 55   | xy: { 0x190, 0x080 }
 |09CBF8| db $0B, $04, $C0 ; SPRITE C0   | xy: { 0x040, 0x0B0 }
@@ -15221,6 +15859,7 @@ Overworld_Sprites_Screen4F:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A1| dw Overworld_Sprites_Screen50 and |09CAC1| dw Overworld_Sprites_Screen50.
 Overworld_Sprites_Screen50:
 |09CC02| db $0B, $16, $19 ; SPRITE 19   | xy: { 0x160, 0x0B0 }
 |09CC05| db $0C, $05, $12 ; SPRITE 12   | xy: { 0x050, 0x0C0 }
@@ -15231,6 +15870,7 @@ Overworld_Sprites_Screen50:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A3| dw Overworld_Sprites_Screen51 and |09CAC3| dw Overworld_Sprites_Screen51.
 Overworld_Sprites_Screen51:
 |09CC12| db $0E, $17, $45 ; SPRITE 45   | xy: { 0x170, 0x0E0 }
 |09CC15| db $10, $08, $E3 ; SPRITE E3   | xy: { 0x080, 0x100 }
@@ -15242,6 +15882,7 @@ Overworld_Sprites_Screen51:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A5| dw Overworld_Sprites_Screen52 and |09CAC5| dw Overworld_Sprites_Screen52.
 Overworld_Sprites_Screen52:
 |09CC25| db $09, $12, $D3 ; SPRITE D3   | xy: { 0x120, 0x090 }
 |09CC28| db $0D, $15, $12 ; SPRITE 12   | xy: { 0x150, 0x0D0 }
@@ -15252,6 +15893,7 @@ Overworld_Sprites_Screen52:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A7| dw Overworld_Sprites_Screen53 and |09CAC7| dw Overworld_Sprites_Screen53.
 Overworld_Sprites_Screen53:
 |09CC35| db $0B, $06, $D3 ; SPRITE D3   | xy: { 0x060, 0x0B0 }
 |09CC38| db $0C, $15, $11 ; SPRITE 11   | xy: { 0x150, 0x0C0 }
@@ -15262,6 +15904,7 @@ Overworld_Sprites_Screen53:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9A9| dw Overworld_Sprites_Screen54 and |09CAC9| dw Overworld_Sprites_Screen54.
 Overworld_Sprites_Screen54:
 |09CC45| db $0D, $14, $22 ; SPRITE 22   | xy: { 0x140, 0x0D0 }
 |09CC48| db $0B, $05, $DC ; SPRITE DC   | xy: { 0x050, 0x0B0 }
@@ -15275,6 +15918,7 @@ Overworld_Sprites_Screen54:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9AB| dw Overworld_Sprites_Screen55 and |09CACB| dw Overworld_Sprites_Screen55.
 Overworld_Sprites_Screen55:
 |09CC5E| db $09, $11, $BA ; SPRITE BA   | xy: { 0x110, 0x090 }
 |09CC61| db $0E, $16, $11 ; SPRITE 11   | xy: { 0x160, 0x0E0 }
@@ -15287,6 +15931,7 @@ Overworld_Sprites_Screen55:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9AD| dw Overworld_Sprites_Screen56 and |09CACD| dw Overworld_Sprites_Screen56.
 Overworld_Sprites_Screen56:
 |09CC74| db $06, $0A, $55 ; SPRITE 55   | xy: { 0x0A0, 0x060 }
 |09CC77| db $0A, $13, $55 ; SPRITE 55   | xy: { 0x130, 0x0A0 }
@@ -15297,6 +15942,7 @@ Overworld_Sprites_Screen56:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9AF| dw Overworld_Sprites_Screen57 and |09CACF| dw Overworld_Sprites_Screen57.
 Overworld_Sprites_Screen57:
 |09CC84| db $04, $0C, $55 ; SPRITE 55   | xy: { 0x0C0, 0x040 }
 |09CC87| db $08, $16, $08 ; SPRITE 08   | xy: { 0x160, 0x080 }
@@ -15309,6 +15955,7 @@ Overworld_Sprites_Screen57:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9B1| dw Overworld_Sprites_Screen58 and |09CAD1| dw Overworld_Sprites_Screen58.
 Overworld_Sprites_Screen58:
 |09CC9A| db $06, $13, $12 ; SPRITE 12   | xy: { 0x130, 0x060 }
 |09CC9D| db $0C, $18, $25 ; SPRITE 25   | xy: { 0x180, 0x0C0 }
@@ -15331,6 +15978,7 @@ Overworld_Sprites_Screen58:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9B5| dw Overworld_Sprites_Screen5A and |09CAD5| dw Overworld_Sprites_Screen5A.
 Overworld_Sprites_Screen5A:
 |09CCCE| db $08, $0F, $12 ; SPRITE 12   | xy: { 0x0F0, 0x080 }
 |09CCD1| db $08, $12, $25 ; SPRITE 25   | xy: { 0x120, 0x080 }
@@ -15342,6 +15990,7 @@ Overworld_Sprites_Screen5A:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9B7| dw Overworld_Sprites_Screen5B and |09CAD7| dw Overworld_Sprites_Screen5B.
 Overworld_Sprites_Screen5B:
 |09CCE1| db $17, $15, $22 ; SPRITE 22   | xy: { 0x150, 0x170 }
 |09CCE4| db $12, $34, $EB ; SPRITE EB   | xy: { 0x340, 0x120 }
@@ -15358,6 +16007,7 @@ Overworld_Sprites_Screen5B:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9BB| dw Overworld_Sprites_Screen5D and |09CADB| dw Overworld_Sprites_Screen5D.
 Overworld_Sprites_Screen5D:
 |09CD03| db $08, $0B, $25 ; SPRITE 25   | xy: { 0x0B0, 0x080 }
 |09CD06| db $09, $07, $11 ; SPRITE 11   | xy: { 0x070, 0x090 }
@@ -15370,6 +16020,7 @@ Overworld_Sprites_Screen5D:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9BD| dw Overworld_Sprites_Screen5E and |09CADD| dw Overworld_Sprites_Screen5E.
 Overworld_Sprites_Screen5E:
 |09CD19| db $04, $0D, $22 ; SPRITE 22   | xy: { 0x0D0, 0x040 }
 |09CD1C| db $11, $03, $22 ; SPRITE 22   | xy: { 0x030, 0x110 }
@@ -15396,6 +16047,7 @@ Overworld_Sprites_Screen5E:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9C5| dw Overworld_Sprites_Screen62 and |09CAE5| dw Overworld_Sprites_Screen62.
 Overworld_Sprites_Screen62:
 |09CD59| db $05, $0D, $B4 ; SPRITE B4   | xy: { 0x0D0, 0x050 }
 |09CD5C| db $11, $13, $0B ; SPRITE 0B   | xy: { 0x130, 0x110 }
@@ -15407,6 +16059,7 @@ Overworld_Sprites_Screen62:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9CB| dw Overworld_Sprites_Screen65 and |09CAEB| dw Overworld_Sprites_Screen65.
 Overworld_Sprites_Screen65:
 |09CD6C| db $07, $13, $12 ; SPRITE 12   | xy: { 0x130, 0x070 }
 |09CD6F| db $0A, $0F, $D3 ; SPRITE D3   | xy: { 0x0F0, 0x0A0 }
@@ -15418,24 +16071,28 @@ Overworld_Sprites_Screen65:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D1| dw Overworld_Sprites_Screen68 and |09CAF1| dw Overworld_Sprites_Screen68.
 Overworld_Sprites_Screen68:
 |09CD7F| db $11, $0E, $D5 ; SPRITE D5   | xy: { 0x0E0, 0x110 }
 |09CD82| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D3| dw Overworld_Sprites_Screen69 and |09CAF3| dw Overworld_Sprites_Screen69.
 Overworld_Sprites_Screen69:
 |09CD83| db $09, $06, $1A ; SPRITE 1A   | xy: { 0x060, 0x090 }
 |09CD86| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D5| dw Overworld_Sprites_Screen6A and |09CAF5| dw Overworld_Sprites_Screen6A.
 Overworld_Sprites_Screen6A:
 |09CD87| db $0F, $0E, $2E ; SPRITE 2E   | xy: { 0x0E0, 0x0F0 }
 |09CD8A| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D7| dw Overworld_Sprites_Screen6B and |09CAF7| dw Overworld_Sprites_Screen6B.
 Overworld_Sprites_Screen6B:
 |09CD8B| db $08, $16, $25 ; SPRITE 25   | xy: { 0x160, 0x080 }
 |09CD8E| db $09, $08, $22 ; SPRITE 22   | xy: { 0x080, 0x090 }
@@ -15446,6 +16103,7 @@ Overworld_Sprites_Screen6B:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9D9| dw Overworld_Sprites_Screen6C and |09CAF9| dw Overworld_Sprites_Screen6C.
 Overworld_Sprites_Screen6C:
 |09CD9B| db $06, $15, $0E ; SPRITE 0E   | xy: { 0x150, 0x060 }
 |09CD9E| db $0A, $15, $12 ; SPRITE 12   | xy: { 0x150, 0x0A0 }
@@ -15456,6 +16114,7 @@ Overworld_Sprites_Screen6C:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9DB| dw Overworld_Sprites_Screen6D and |09CAFB| dw Overworld_Sprites_Screen6D.
 Overworld_Sprites_Screen6D:
 |09CDAB| db $05, $0F, $22 ; SPRITE 22   | xy: { 0x0F0, 0x050 }
 |09CDAE| db $07, $0D, $11 ; SPRITE 11   | xy: { 0x0D0, 0x070 }
@@ -15467,6 +16126,7 @@ Overworld_Sprites_Screen6D:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9DD| dw Overworld_Sprites_Screen6E and |09CAFD| dw Overworld_Sprites_Screen6E.
 Overworld_Sprites_Screen6E:
 |09CDBE| db $08, $0C, $DA ; SPRITE DA   | xy: { 0x0C0, 0x080 }
 |09CDC1| db $09, $10, $79 ; SPRITE 79   | xy: { 0x100, 0x090 }
@@ -15478,6 +16138,7 @@ Overworld_Sprites_Screen6E:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9DF| dw Overworld_Sprites_Screen6F and |09CAFF| dw Overworld_Sprites_Screen6F.
 Overworld_Sprites_Screen6F:
 |09CDD1| db $08, $0D, $0E ; SPRITE 0E   | xy: { 0x0D0, 0x080 }
 |09CDD4| db $08, $0F, $0E ; SPRITE 0E   | xy: { 0x0F0, 0x080 }
@@ -15488,6 +16149,7 @@ Overworld_Sprites_Screen6F:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E1| dw Overworld_Sprites_Screen70 and |09CB01| dw Overworld_Sprites_Screen70.
 Overworld_Sprites_Screen70:
 |09CDE1| db $1B, $21, $00 ; SPRITE 00   | xy: { 0x210, 0x1B0 }
 |09CDE4| db $1C, $2B, $55 ; SPRITE 55   | xy: { 0x2B0, 0x1C0 }
@@ -15505,6 +16167,7 @@ Overworld_Sprites_Screen70:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E3| dw Overworld_Sprites_Screen72, |09C9E5| dw Overworld_Sprites_Screen72, |09CB03| dw Overworld_Sprites_Screen72, and |09CB05| dw Overworld_Sprites_Screen72.
 Overworld_Sprites_Screen72:
 |09CE06| db $0B, $1B, $25 ; SPRITE 25   | xy: { 0x1B0, 0x0B0 }
 |09CE09| db $0D, $10, $41 ; SPRITE 41   | xy: { 0x100, 0x0D0 }
@@ -15515,6 +16178,7 @@ Overworld_Sprites_Screen72:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E7| dw Overworld_Sprites_Screen73 and |09CB07| dw Overworld_Sprites_Screen73.
 Overworld_Sprites_Screen73:
 |09CE16| db $0C, $17, $AA ; SPRITE AA   | xy: { 0x170, 0x0C0 }
 |09CE19| db $0D, $09, $12 ; SPRITE 12   | xy: { 0x090, 0x0D0 }
@@ -15525,6 +16189,7 @@ Overworld_Sprites_Screen73:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9E9| dw Overworld_Sprites_Screen74 and |09CB09| dw Overworld_Sprites_Screen74.
 Overworld_Sprites_Screen74:
 |09CE26| db $0D, $0B, $12 ; SPRITE 12   | xy: { 0x0B0, 0x0D0 }
 |09CE29| db $0E, $17, $33 ; SPRITE 33   | xy: { 0x170, 0x0E0 }
@@ -15537,6 +16202,7 @@ Overworld_Sprites_Screen74:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9EB| dw Overworld_Sprites_Screen75 and |09CB0B| dw Overworld_Sprites_Screen75.
 Overworld_Sprites_Screen75:
 |09CE3C| db $05, $0A, $D3 ; SPRITE D3   | xy: { 0x0A0, 0x050 }
 |09CE3F| db $07, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x070 }
@@ -15564,6 +16230,7 @@ Overworld_Sprites_Screen75:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9ED| dw Overworld_Sprites_Screen77, |09C9EF| dw Overworld_Sprites_Screen77, |09CB0D| dw Overworld_Sprites_Screen77, and |09CB0F| dw Overworld_Sprites_Screen77.
 Overworld_Sprites_Screen77:
 |09CE7F| db $08, $11, $08 ; SPRITE 08   | xy: { 0x110, 0x080 }
 |09CE82| db $0A, $09, $D3 ; SPRITE D3   | xy: { 0x090, 0x0A0 }
@@ -15575,6 +16242,7 @@ Overworld_Sprites_Screen77:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9F5| dw Overworld_Sprites_Screen7A and |09CB15| dw Overworld_Sprites_Screen7A.
 Overworld_Sprites_Screen7A:
 |09CE92| db $07, $06, $11 ; SPRITE 11   | xy: { 0x060, 0x070 }
 |09CE95| db $09, $16, $22 ; SPRITE 22   | xy: { 0x160, 0x090 }
@@ -15584,6 +16252,7 @@ Overworld_Sprites_Screen7A:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9F7| dw Overworld_Sprites_Screen7B and |09CB17| dw Overworld_Sprites_Screen7B.
 Overworld_Sprites_Screen7B:
 |09CE9F| db $06, $12, $A9 ; SPRITE A9   | xy: { 0x120, 0x060 }
 |09CEA2| db $0A, $16, $AA ; SPRITE AA   | xy: { 0x160, 0x0A0 }
@@ -15595,6 +16264,7 @@ Overworld_Sprites_Screen7B:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9F9| dw Overworld_Sprites_Screen7C and |09CB19| dw Overworld_Sprites_Screen7C.
 Overworld_Sprites_Screen7C:
 |09CEB2| db $05, $03, $D3 ; SPRITE D3   | xy: { 0x030, 0x050 }
 |09CEB5| db $06, $07, $41 ; SPRITE 41   | xy: { 0x070, 0x060 }
@@ -15606,6 +16276,7 @@ Overworld_Sprites_Screen7C:
 
 ;===================================================================================================
 
+; The pointer table entries are |09C9FF| dw Overworld_Sprites_Screen7F and |09CB1F| dw Overworld_Sprites_Screen7F.
 Overworld_Sprites_Screen7F:
 |09CEC5| db $06, $10, $A8 ; SPRITE A8   | xy: { 0x100, 0x060 }
 |09CEC8| db $06, $16, $08 ; SPRITE 08   | xy: { 0x160, 0x060 }
@@ -15618,6 +16289,7 @@ Overworld_Sprites_Screen7F:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA01| dw Overworld_Sprites_Screen80 and |09CB21| dw Overworld_Sprites_Screen80.
 Overworld_Sprites_Screen80:
 |09CEDB| db $08, $07, $62 ; SPRITE 62   | xy: { 0x070, 0x080 }
 |09CEDE| db $0A, $07, $B3 ; SPRITE B3   | xy: { 0x070, 0x0A0 }
@@ -15631,6 +16303,7 @@ Overworld_Sprites_Screen80:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA03| dw Overworld_Sprites_Screen81 and |09CB23| dw Overworld_Sprites_Screen81.
 Overworld_Sprites_Screen81:
 |09CEF4| db $26, $1B, $EB ; SPRITE EB   | xy: { 0x1B0, 0x260 }
 |09CEF7| db $06, $0A, $56 ; SPRITE 56   | xy: { 0x0A0, 0x060 }
@@ -15665,6 +16338,7 @@ Overworld_Sprites_Screen81:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C901| dw Overworld_Sprites_Screen00_1.
 Overworld_Sprites_Screen00_1:
 |09CF4C| db $12, $07, $E8 ; SPRITE E8   | xy: { 0x070, 0x120 }
 |09CF4F| db $0B, $12, $00 ; SPRITE 00   | xy: { 0x120, 0x0B0 }
@@ -15685,6 +16359,7 @@ Overworld_Sprites_Screen00_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C905| dw Overworld_Sprites_Screen02_1.
 Overworld_Sprites_Screen02_1:
 |09CF7A| db $13, $04, $0D ; SPRITE 0D   | xy: { 0x040, 0x130 }
 |09CF7D| db $13, $0C, $2C ; SPRITE 2C   | xy: { 0x0C0, 0x130 }
@@ -15693,6 +16368,7 @@ Overworld_Sprites_Screen02_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C907| dw Overworld_Sprites_Screen03_1.
 Overworld_Sprites_Screen03_1:
 |09CF84| db $00, $00, $F4 ; OVERLORD 02 | xy: { 0x000, 0x000 }
 |09CF87| db $04, $0B, $F2 ; SPRITE F2   | xy: { 0x0B0, 0x040 }
@@ -15709,6 +16385,7 @@ Overworld_Sprites_Screen03_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C90B| dw Overworld_Sprites_Screen05_1.
 Overworld_Sprites_Screen05_1:
 |09CFA6| db $0E, $1E, $27 ; SPRITE 27   | xy: { 0x1E0, 0x0E0 }
 |09CFA9| db $0F, $1F, $C9 ; SPRITE C9   | xy: { 0x1F0, 0x0F0 }
@@ -15727,6 +16404,7 @@ Overworld_Sprites_Screen05_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C90F| dw Overworld_Sprites_Screen07_1.
 Overworld_Sprites_Screen07_1:
 |09CFCE| db $07, $0E, $27 ; SPRITE 27   | xy: { 0x0E0, 0x070 }
 |09CFD1| db $0D, $0A, $27 ; SPRITE 27   | xy: { 0x0A0, 0x0D0 }
@@ -15737,6 +16415,7 @@ Overworld_Sprites_Screen07_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C915| dw Overworld_Sprites_Screen0A_1.
 Overworld_Sprites_Screen0A_1:
 |09CFDE| db $04, $0E, $79 ; SPRITE 79   | xy: { 0x0E0, 0x040 }
 |09CFE1| db $06, $0E, $33 ; SPRITE 33   | xy: { 0x0E0, 0x060 }
@@ -15752,6 +16431,7 @@ Overworld_Sprites_Screen0A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C91F| dw Overworld_Sprites_Screen0F_1.
 Overworld_Sprites_Screen0F_1:
 |09CFFD| db $02, $06, $37 ; SPRITE 37   | xy: { 0x060, 0x020 }
 |09D000| db $0D, $0D, $58 ; SPRITE 58   | xy: { 0x0D0, 0x0D0 }
@@ -15764,6 +16444,7 @@ Overworld_Sprites_Screen0F_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C921| dw Overworld_Sprites_Screen10_1.
 Overworld_Sprites_Screen10_1:
 |09D013| db $0C, $05, $42 ; SPRITE 42   | xy: { 0x050, 0x0C0 }
 |09D016| db $0C, $07, $AC ; SPRITE AC   | xy: { 0x070, 0x0C0 }
@@ -15773,6 +16454,7 @@ Overworld_Sprites_Screen10_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C923| dw Overworld_Sprites_Screen11_1.
 Overworld_Sprites_Screen11_1:
 |09D020| db $0C, $17, $42 ; SPRITE 42   | xy: { 0x170, 0x0C0 }
 |09D023| db $0D, $1A, $42 ; SPRITE 42   | xy: { 0x1A0, 0x0D0 }
@@ -15782,6 +16464,7 @@ Overworld_Sprites_Screen11_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C925| dw Overworld_Sprites_Screen12_1.
 Overworld_Sprites_Screen12_1:
 |09D02D| db $0E, $15, $42 ; SPRITE 42   | xy: { 0x150, 0x0E0 }
 |09D030| db $10, $07, $42 ; SPRITE 42   | xy: { 0x070, 0x100 }
@@ -15791,6 +16474,7 @@ Overworld_Sprites_Screen12_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C927| dw Overworld_Sprites_Screen13_1.
 Overworld_Sprites_Screen13_1:
 |09D03A| db $09, $18, $AC ; SPRITE AC   | xy: { 0x180, 0x090 }
 |09D03D| db $17, $11, $42 ; SPRITE 42   | xy: { 0x110, 0x170 }
@@ -15798,6 +16482,7 @@ Overworld_Sprites_Screen13_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C929| dw Overworld_Sprites_Screen14_1.
 Overworld_Sprites_Screen14_1:
 |09D041| db $11, $15, $48 ; SPRITE 48   | xy: { 0x150, 0x110 }
 |09D044| db $19, $11, $42 ; SPRITE 42   | xy: { 0x110, 0x190 }
@@ -15808,6 +16493,7 @@ Overworld_Sprites_Screen14_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C92B| dw Overworld_Sprites_Screen15_1.
 Overworld_Sprites_Screen15_1:
 |09D051| db $09, $11, $BA ; SPRITE BA   | xy: { 0x110, 0x090 }
 |09D054| db $0E, $16, $41 ; SPRITE 41   | xy: { 0x160, 0x0E0 }
@@ -15817,6 +16503,7 @@ Overworld_Sprites_Screen15_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C92D| dw Overworld_Sprites_Screen16_1.
 Overworld_Sprites_Screen16_1:
 |09D05E| db $0A, $0D, $0D ; SPRITE 0D   | xy: { 0x0D0, 0x0A0 }
 |09D061| db $15, $0F, $36 ; SPRITE 36   | xy: { 0x0F0, 0x150 }
@@ -15825,6 +16512,7 @@ Overworld_Sprites_Screen16_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C92F| dw Overworld_Sprites_Screen17_1.
 Overworld_Sprites_Screen17_1:
 |09D068| db $08, $18, $0D ; SPRITE 0D   | xy: { 0x180, 0x080 }
 |09D06B| db $0A, $17, $0D ; SPRITE 0D   | xy: { 0x170, 0x0A0 }
@@ -15835,6 +16523,7 @@ Overworld_Sprites_Screen17_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C931| dw Overworld_Sprites_Screen18_1.
 Overworld_Sprites_Screen18_1:
 |09D078| db $0A, $18, $E3 ; SPRITE E3   | xy: { 0x180, 0x0A0 }
 |09D07B| db $17, $0C, $F3 ; OVERLORD 01 | xy: { 0x0C0, 0x170 }
@@ -15853,6 +16542,7 @@ Overworld_Sprites_Screen18_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C935| dw Overworld_Sprites_Screen1A_1.
 Overworld_Sprites_Screen1A_1:
 |09D0A0| db $0C, $14, $41 ; SPRITE 41   | xy: { 0x140, 0x0C0 }
 |09D0A3| db $0E, $0C, $42 ; SPRITE 42   | xy: { 0x0C0, 0x0E0 }
@@ -15864,6 +16554,7 @@ Overworld_Sprites_Screen1A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C937| dw Overworld_Sprites_Screen1B_1.
 Overworld_Sprites_Screen1B_1:
 |09D0B3| db $06, $1F, $40 ; SPRITE 40   | xy: { 0x1F0, 0x060 }
 |09D0B6| db $11, $09, $49 ; SPRITE 49   | xy: { 0x090, 0x110 }
@@ -15882,6 +16573,7 @@ Overworld_Sprites_Screen1B_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C93B| dw Overworld_Sprites_Screen1D_1.
 Overworld_Sprites_Screen1D_1:
 |09D0DB| db $06, $0B, $AC ; SPRITE AC   | xy: { 0x0B0, 0x060 }
 |09D0DE| db $0C, $1B, $46 ; SPRITE 46   | xy: { 0x1B0, 0x0C0 }
@@ -15892,6 +16584,7 @@ Overworld_Sprites_Screen1D_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C93D| dw Overworld_Sprites_Screen1E_1.
 Overworld_Sprites_Screen1E_1:
 |09D0EB| db $08, $13, $51 ; SPRITE 51   | xy: { 0x130, 0x080 }
 |09D0EE| db $0E, $0E, $51 ; SPRITE 51   | xy: { 0x0E0, 0x0E0 }
@@ -15916,6 +16609,7 @@ Overworld_Sprites_Screen1E_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C945| dw Overworld_Sprites_Screen22_1.
 Overworld_Sprites_Screen22_1:
 |09D125| db $04, $0C, $D1 ; SPRITE D1   | xy: { 0x0C0, 0x040 }
 |09D128| db $12, $17, $42 ; SPRITE 42   | xy: { 0x170, 0x120 }
@@ -15924,6 +16618,7 @@ Overworld_Sprites_Screen22_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C94B| dw Overworld_Sprites_Screen25_1.
 Overworld_Sprites_Screen25_1:
 |09D12F| db $08, $0F, $08 ; SPRITE 08   | xy: { 0x0F0, 0x080 }
 |09D132| db $0C, $05, $08 ; SPRITE 08   | xy: { 0x050, 0x0C0 }
@@ -15937,6 +16632,7 @@ Overworld_Sprites_Screen25_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C951| dw Overworld_Sprites_Screen28_1.
 Overworld_Sprites_Screen28_1:
 |09D148| db $13, $07, $EB ; SPRITE EB   | xy: { 0x070, 0x130 }
 |09D14B| db $12, $08, $30 ; SPRITE 30   | xy: { 0x080, 0x120 }
@@ -15945,6 +16641,7 @@ Overworld_Sprites_Screen28_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C955| dw Overworld_Sprites_Screen2A_1.
 Overworld_Sprites_Screen2A_1:
 |09D152| db $09, $09, $1D ; SPRITE 1D   | xy: { 0x090, 0x090 }
 |09D155| db $0C, $0E, $9E ; SPRITE 9E   | xy: { 0x0E0, 0x0C0 }
@@ -15957,6 +16654,7 @@ Overworld_Sprites_Screen2A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C957| dw Overworld_Sprites_Screen2B_1.
 Overworld_Sprites_Screen2B_1:
 |09D168| db $0D, $16, $E3 ; SPRITE E3   | xy: { 0x160, 0x0D0 }
 |09D16B| db $11, $14, $42 ; SPRITE 42   | xy: { 0x140, 0x110 }
@@ -15966,6 +16664,7 @@ Overworld_Sprites_Screen2B_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C959| dw Overworld_Sprites_Screen2C_1.
 Overworld_Sprites_Screen2C_1:
 |09D175| db $14, $18, $42 ; SPRITE 42   | xy: { 0x180, 0x140 }
 |09D178| db $19, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x190 }
@@ -15973,6 +16672,7 @@ Overworld_Sprites_Screen2C_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C95B| dw Overworld_Sprites_Screen2D_1.
 Overworld_Sprites_Screen2D_1:
 |09D17C| db $0B, $13, $42 ; SPRITE 42   | xy: { 0x130, 0x0B0 }
 |09D17F| db $10, $10, $46 ; SPRITE 46   | xy: { 0x100, 0x100 }
@@ -15981,6 +16681,7 @@ Overworld_Sprites_Screen2D_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C95D| dw Overworld_Sprites_Screen2E_1.
 Overworld_Sprites_Screen2E_1:
 |09D186| db $0C, $0E, $41 ; SPRITE 41   | xy: { 0x0E0, 0x0C0 }
 |09D189| db $0E, $17, $41 ; SPRITE 41   | xy: { 0x170, 0x0E0 }
@@ -15990,6 +16691,7 @@ Overworld_Sprites_Screen2E_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C95F| dw Overworld_Sprites_Screen2F_1.
 Overworld_Sprites_Screen2F_1:
 |09D193| db $0C, $0F, $41 ; SPRITE 41   | xy: { 0x0F0, 0x0C0 }
 |09D196| db $17, $07, $51 ; SPRITE 51   | xy: { 0x070, 0x170 }
@@ -15998,6 +16700,7 @@ Overworld_Sprites_Screen2F_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C961| dw Overworld_Sprites_Screen30_1.
 Overworld_Sprites_Screen30_1:
 |09D19D| db $14, $12, $57 ; SPRITE 57   | xy: { 0x120, 0x140 }
 |09D1A0| db $19, $12, $B3 ; SPRITE B3   | xy: { 0x120, 0x190 }
@@ -16026,6 +16729,7 @@ Overworld_Sprites_Screen30_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C965| dw Overworld_Sprites_Screen32_1.
 Overworld_Sprites_Screen32_1:
 |09D1E3| db $09, $1A, $D8 ; SPRITE D8   | xy: { 0x1A0, 0x090 }
 |09D1E6| db $0B, $0B, $41 ; SPRITE 41   | xy: { 0x0B0, 0x0B0 }
@@ -16035,6 +16739,7 @@ Overworld_Sprites_Screen32_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C967| dw Overworld_Sprites_Screen33_1.
 Overworld_Sprites_Screen33_1:
 |09D1F0| db $0B, $15, $47 ; SPRITE 47   | xy: { 0x150, 0x0B0 }
 |09D1F3| db $0E, $09, $46 ; SPRITE 46   | xy: { 0x090, 0x0E0 }
@@ -16044,6 +16749,7 @@ Overworld_Sprites_Screen33_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C969| dw Overworld_Sprites_Screen34_1.
 Overworld_Sprites_Screen34_1:
 |09D1FD| db $0D, $0B, $46 ; SPRITE 46   | xy: { 0x0B0, 0x0D0 }
 |09D200| db $11, $15, $4D ; SPRITE 4D   | xy: { 0x150, 0x110 }
@@ -16056,6 +16762,7 @@ Overworld_Sprites_Screen34_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C96B| dw Overworld_Sprites_Screen35_1.
 Overworld_Sprites_Screen35_1:
 |09D213| db $07, $0E, $00 ; SPRITE 00   | xy: { 0x0E0, 0x070 }
 |09D216| db $09, $0D, $08 ; SPRITE 08   | xy: { 0x0D0, 0x090 }
@@ -16084,6 +16791,7 @@ Overworld_Sprites_Screen35_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C96F| dw Overworld_Sprites_Screen37_1.
 Overworld_Sprites_Screen37_1:
 |09D259| db $08, $08, $58 ; SPRITE 58   | xy: { 0x080, 0x080 }
 |09D25C| db $08, $10, $58 ; SPRITE 58   | xy: { 0x100, 0x080 }
@@ -16095,6 +16803,7 @@ Overworld_Sprites_Screen37_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C975| dw Overworld_Sprites_Screen3A_1.
 Overworld_Sprites_Screen3A_1:
 |09D26C| db $05, $17, $39 ; SPRITE 39   | xy: { 0x170, 0x050 }
 |09D26F| db $09, $0E, $00 ; SPRITE 00   | xy: { 0x0E0, 0x090 }
@@ -16104,6 +16813,7 @@ Overworld_Sprites_Screen3A_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C977| dw Overworld_Sprites_Screen3B_1.
 Overworld_Sprites_Screen3B_1:
 |09D279| db $06, $13, $47 ; SPRITE 47   | xy: { 0x130, 0x060 }
 |09D27C| db $0A, $0C, $46 ; SPRITE 46   | xy: { 0x0C0, 0x0A0 }
@@ -16117,6 +16827,7 @@ Overworld_Sprites_Screen3B_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C979| dw Overworld_Sprites_Screen3C_1.
 Overworld_Sprites_Screen3C_1:
 |09D292| db $0C, $08, $47 ; SPRITE 47   | xy: { 0x080, 0x0C0 }
 |09D295| db $0F, $14, $08 ; SPRITE 08   | xy: { 0x140, 0x0F0 }
@@ -16129,6 +16840,7 @@ Overworld_Sprites_Screen3C_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09C97F| dw Overworld_Sprites_Screen3F_1.
 Overworld_Sprites_Screen3F_1:
 |09D2A8| db $04, $11, $08 ; SPRITE 08   | xy: { 0x110, 0x040 }
 |09D2AB| db $05, $16, $08 ; SPRITE 08   | xy: { 0x160, 0x050 }
@@ -16139,6 +16851,7 @@ Overworld_Sprites_Screen3F_1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA21| dw Overworld_Sprites_Screen00_2.
 Overworld_Sprites_Screen00_2:
 |09D2B8| db $11, $0F, $41 ; SPRITE 41   | xy: { 0x0F0, 0x110 }
 |09D2BB| db $12, $07, $E8 ; SPRITE E8   | xy: { 0x070, 0x120 }
@@ -16158,12 +16871,14 @@ Overworld_Sprites_Screen00_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA25| dw Overworld_Sprites_Screen02_2.
 Overworld_Sprites_Screen02_2:
 |09D2E3| db $12, $0D, $3B ; SPRITE 3B   | xy: { 0x0D0, 0x120 }
 |09D2E6| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA27| dw Overworld_Sprites_Screen03_2.
 Overworld_Sprites_Screen03_2:
 |09D2E7| db $00, $00, $F4 ; OVERLORD 02 | xy: { 0x000, 0x000 }
 |09D2EA| db $04, $0B, $F2 ; SPRITE F2   | xy: { 0x0B0, 0x040 }
@@ -16184,6 +16899,7 @@ Overworld_Sprites_Screen03_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA2B| dw Overworld_Sprites_Screen05_2.
 Overworld_Sprites_Screen05_2:
 |09D315| db $0B, $07, $27 ; SPRITE 27   | xy: { 0x070, 0x0B0 }
 |09D318| db $0D, $08, $C9 ; SPRITE C9   | xy: { 0x080, 0x0D0 }
@@ -16204,6 +16920,7 @@ Overworld_Sprites_Screen05_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA2F| dw Overworld_Sprites_Screen07_2.
 Overworld_Sprites_Screen07_2:
 |09D343| db $07, $0E, $27 ; SPRITE 27   | xy: { 0x0E0, 0x070 }
 |09D346| db $0D, $0A, $27 ; SPRITE 27   | xy: { 0x0A0, 0x0D0 }
@@ -16214,6 +16931,7 @@ Overworld_Sprites_Screen07_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA35| dw Overworld_Sprites_Screen0A_2.
 Overworld_Sprites_Screen0A_2:
 |09D353| db $04, $0E, $79 ; SPRITE 79   | xy: { 0x0E0, 0x040 }
 |09D356| db $0D, $10, $41 ; SPRITE 41   | xy: { 0x100, 0x0D0 }
@@ -16226,6 +16944,7 @@ Overworld_Sprites_Screen0A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA3F| dw Overworld_Sprites_Screen0F_2.
 Overworld_Sprites_Screen0F_2:
 |09D369| db $02, $06, $37 ; SPRITE 37   | xy: { 0x060, 0x020 }
 |09D36C| db $0D, $0D, $58 ; SPRITE 58   | xy: { 0x0D0, 0x0D0 }
@@ -16238,6 +16957,7 @@ Overworld_Sprites_Screen0F_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA41| dw Overworld_Sprites_Screen10_2.
 Overworld_Sprites_Screen10_2:
 |09D37F| db $0C, $05, $41 ; SPRITE 41   | xy: { 0x050, 0x0C0 }
 |09D382| db $0C, $07, $AC ; SPRITE AC   | xy: { 0x070, 0x0C0 }
@@ -16248,6 +16968,7 @@ Overworld_Sprites_Screen10_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA43| dw Overworld_Sprites_Screen11_2.
 Overworld_Sprites_Screen11_2:
 |09D38F| db $0C, $17, $41 ; SPRITE 41   | xy: { 0x170, 0x0C0 }
 |09D392| db $0D, $1A, $41 ; SPRITE 41   | xy: { 0x1A0, 0x0D0 }
@@ -16257,6 +16978,7 @@ Overworld_Sprites_Screen11_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA45| dw Overworld_Sprites_Screen12_2.
 Overworld_Sprites_Screen12_2:
 |09D39C| db $0A, $14, $E3 ; SPRITE E3   | xy: { 0x140, 0x0A0 }
 |09D39F| db $0E, $15, $41 ; SPRITE 41   | xy: { 0x150, 0x0E0 }
@@ -16266,6 +16988,7 @@ Overworld_Sprites_Screen12_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA47| dw Overworld_Sprites_Screen13_2.
 Overworld_Sprites_Screen13_2:
 |09D3A9| db $09, $18, $79 ; SPRITE 79   | xy: { 0x180, 0x090 }
 |09D3AC| db $0C, $07, $DE ; SPRITE DE   | xy: { 0x070, 0x0C0 }
@@ -16275,6 +16998,7 @@ Overworld_Sprites_Screen13_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA49| dw Overworld_Sprites_Screen14_2.
 Overworld_Sprites_Screen14_2:
 |09D3B6| db $0D, $0D, $19 ; SPRITE 19   | xy: { 0x0D0, 0x0D0 }
 |09D3B9| db $0F, $19, $19 ; SPRITE 19   | xy: { 0x190, 0x0F0 }
@@ -16286,6 +17010,7 @@ Overworld_Sprites_Screen14_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA4B| dw Overworld_Sprites_Screen15_2.
 Overworld_Sprites_Screen15_2:
 |09D3C9| db $09, $11, $BA ; SPRITE BA   | xy: { 0x110, 0x090 }
 |09D3CC| db $0E, $16, $45 ; SPRITE 45   | xy: { 0x160, 0x0E0 }
@@ -16296,6 +17021,7 @@ Overworld_Sprites_Screen15_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA4D| dw Overworld_Sprites_Screen16_2.
 Overworld_Sprites_Screen16_2:
 |09D3D9| db $0A, $0D, $0D ; SPRITE 0D   | xy: { 0x0D0, 0x0A0 }
 |09D3DC| db $15, $0F, $36 ; SPRITE 36   | xy: { 0x0F0, 0x150 }
@@ -16304,6 +17030,7 @@ Overworld_Sprites_Screen16_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA4F| dw Overworld_Sprites_Screen17_2.
 Overworld_Sprites_Screen17_2:
 |09D3E3| db $08, $18, $0D ; SPRITE 0D   | xy: { 0x180, 0x080 }
 |09D3E6| db $0A, $17, $0D ; SPRITE 0D   | xy: { 0x170, 0x0A0 }
@@ -16314,6 +17041,7 @@ Overworld_Sprites_Screen17_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA51| dw Overworld_Sprites_Screen18_2.
 Overworld_Sprites_Screen18_2:
 |09D3F3| db $08, $12, $41 ; SPRITE 41   | xy: { 0x120, 0x080 }
 |09D3F6| db $0A, $18, $DB ; SPRITE DB   | xy: { 0x180, 0x0A0 }
@@ -16331,6 +17059,7 @@ Overworld_Sprites_Screen18_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA55| dw Overworld_Sprites_Screen1A_2.
 Overworld_Sprites_Screen1A_2:
 |09D418| db $08, $0F, $41 ; SPRITE 41   | xy: { 0x0F0, 0x080 }
 |09D41B| db $0E, $0C, $41 ; SPRITE 41   | xy: { 0x0C0, 0x0E0 }
@@ -16341,6 +17070,7 @@ Overworld_Sprites_Screen1A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA57| dw Overworld_Sprites_Screen1B_2.
 Overworld_Sprites_Screen1B_2:
 |09D428| db $0D, $06, $45 ; SPRITE 45   | xy: { 0x060, 0x0D0 }
 |09D42B| db $14, $16, $AC ; SPRITE AC   | xy: { 0x160, 0x140 }
@@ -16356,6 +17086,7 @@ Overworld_Sprites_Screen1B_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA5B| dw Overworld_Sprites_Screen1D_2.
 Overworld_Sprites_Screen1D_2:
 |09D447| db $06, $0B, $79 ; SPRITE 79   | xy: { 0x0B0, 0x060 }
 |09D44A| db $0C, $1B, $46 ; SPRITE 46   | xy: { 0x1B0, 0x0C0 }
@@ -16365,6 +17096,7 @@ Overworld_Sprites_Screen1D_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA5D| dw Overworld_Sprites_Screen1E_2.
 Overworld_Sprites_Screen1E_2:
 |09D454| db $0E, $0E, $51 ; SPRITE 51   | xy: { 0x0E0, 0x0E0 }
 |09D457| db $1A, $11, $45 ; SPRITE 45   | xy: { 0x110, 0x1A0 }
@@ -16390,6 +17122,7 @@ Overworld_Sprites_Screen1E_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA65| dw Overworld_Sprites_Screen22_2.
 Overworld_Sprites_Screen22_2:
 |09D491| db $04, $0C, $D1 ; SPRITE D1   | xy: { 0x0C0, 0x040 }
 |09D494| db $14, $0C, $0B ; SPRITE 0B   | xy: { 0x0C0, 0x140 }
@@ -16398,6 +17131,7 @@ Overworld_Sprites_Screen22_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA6B| dw Overworld_Sprites_Screen25_2.
 Overworld_Sprites_Screen25_2:
 |09D49B| db $08, $0E, $41 ; SPRITE 41   | xy: { 0x0E0, 0x080 }
 |09D49E| db $0C, $05, $41 ; SPRITE 41   | xy: { 0x050, 0x0C0 }
@@ -16407,6 +17141,7 @@ Overworld_Sprites_Screen25_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA71| dw Overworld_Sprites_Screen28_2.
 Overworld_Sprites_Screen28_2:
 |09D4A8| db $0C, $12, $41 ; SPRITE 41   | xy: { 0x120, 0x0C0 }
 |09D4AB| db $13, $07, $EB ; SPRITE EB   | xy: { 0x070, 0x130 }
@@ -16417,6 +17152,7 @@ Overworld_Sprites_Screen28_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA73| dw Overworld_Sprites_Screen29_2.
 Overworld_Sprites_Screen29_2:
 |09D4B8| db $05, $0E, $41 ; SPRITE 41   | xy: { 0x0E0, 0x050 }
 |09D4BB| db $0C, $0C, $45 ; SPRITE 45   | xy: { 0x0C0, 0x0C0 }
@@ -16425,6 +17161,7 @@ Overworld_Sprites_Screen29_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA75| dw Overworld_Sprites_Screen2A_2.
 Overworld_Sprites_Screen2A_2:
 |09D4C2| db $09, $09, $1D ; SPRITE 1D   | xy: { 0x090, 0x090 }
 |09D4C5| db $0C, $0E, $9E ; SPRITE 9E   | xy: { 0x0E0, 0x0C0 }
@@ -16439,6 +17176,7 @@ Overworld_Sprites_Screen2A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA77| dw Overworld_Sprites_Screen2B_2.
 Overworld_Sprites_Screen2B_2:
 |09D4DE| db $06, $08, $41 ; SPRITE 41   | xy: { 0x080, 0x060 }
 |09D4E1| db $0D, $16, $E3 ; SPRITE E3   | xy: { 0x160, 0x0D0 }
@@ -16449,6 +17187,7 @@ Overworld_Sprites_Screen2B_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA79| dw Overworld_Sprites_Screen2C_2.
 Overworld_Sprites_Screen2C_2:
 |09D4EE| db $14, $18, $41 ; SPRITE 41   | xy: { 0x180, 0x140 }
 |09D4F1| db $19, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x190 }
@@ -16456,6 +17195,7 @@ Overworld_Sprites_Screen2C_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA7B| dw Overworld_Sprites_Screen2D_2.
 Overworld_Sprites_Screen2D_2:
 |09D4F5| db $08, $0F, $0A ; SPRITE 0A   | xy: { 0x0F0, 0x080 }
 |09D4F8| db $0B, $12, $41 ; SPRITE 41   | xy: { 0x120, 0x0B0 }
@@ -16465,6 +17205,7 @@ Overworld_Sprites_Screen2D_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA7D| dw Overworld_Sprites_Screen2E_2.
 Overworld_Sprites_Screen2E_2:
 |09D502| db $09, $0C, $E3 ; SPRITE E3   | xy: { 0x0C0, 0x090 }
 |09D505| db $0B, $14, $79 ; SPRITE 79   | xy: { 0x140, 0x0B0 }
@@ -16476,6 +17217,7 @@ Overworld_Sprites_Screen2E_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA7F| dw Overworld_Sprites_Screen2F_2.
 Overworld_Sprites_Screen2F_2:
 |09D515| db $0C, $0F, $45 ; SPRITE 45   | xy: { 0x0F0, 0x0C0 }
 |09D518| db $17, $07, $51 ; SPRITE 51   | xy: { 0x070, 0x170 }
@@ -16484,6 +17226,7 @@ Overworld_Sprites_Screen2F_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA81| dw Overworld_Sprites_Screen30_2.
 Overworld_Sprites_Screen30_2:
 |09D51F| db $14, $12, $57 ; SPRITE 57   | xy: { 0x120, 0x140 }
 |09D522| db $19, $12, $B3 ; SPRITE B3   | xy: { 0x120, 0x190 }
@@ -16509,6 +17252,7 @@ Overworld_Sprites_Screen30_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA85| dw Overworld_Sprites_Screen32_2.
 Overworld_Sprites_Screen32_2:
 |09D55C| db $09, $1A, $D8 ; SPRITE D8   | xy: { 0x1A0, 0x090 }
 |09D55F| db $0C, $0B, $42 ; SPRITE 42   | xy: { 0x0B0, 0x0C0 }
@@ -16520,6 +17264,7 @@ Overworld_Sprites_Screen32_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA87| dw Overworld_Sprites_Screen33_2.
 Overworld_Sprites_Screen33_2:
 |09D56F| db $06, $13, $08 ; SPRITE 08   | xy: { 0x130, 0x060 }
 |09D572| db $0B, $14, $0A ; SPRITE 0A   | xy: { 0x140, 0x0B0 }
@@ -16530,6 +17275,7 @@ Overworld_Sprites_Screen33_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA89| dw Overworld_Sprites_Screen34_2.
 Overworld_Sprites_Screen34_2:
 |09D57F| db $0E, $17, $33 ; SPRITE 33   | xy: { 0x170, 0x0E0 }
 |09D582| db $13, $08, $00 ; SPRITE 00   | xy: { 0x080, 0x130 }
@@ -16540,6 +17286,7 @@ Overworld_Sprites_Screen34_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA8B| dw Overworld_Sprites_Screen35_2.
 Overworld_Sprites_Screen35_2:
 |09D58F| db $07, $0E, $00 ; SPRITE 00   | xy: { 0x0E0, 0x070 }
 |09D592| db $09, $0D, $08 ; SPRITE 08   | xy: { 0x0D0, 0x090 }
@@ -16568,6 +17315,7 @@ Overworld_Sprites_Screen35_2:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA8D| dw Overworld_Sprites_Screen37_2 and |09CA8F| dw Overworld_Sprites_Screen37_2.
 Overworld_Sprites_Screen37_2:
 |09D5D5| db $08, $08, $58 ; SPRITE 58   | xy: { 0x080, 0x080 }
 |09D5D8| db $08, $10, $58 ; SPRITE 58   | xy: { 0x100, 0x080 }
@@ -16578,6 +17326,7 @@ Overworld_Sprites_Screen37_2:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA91| dw Overworld_Sprites_Screen3A_2, |09CA93| dw Overworld_Sprites_Screen3A_2, and |09CA95| dw Overworld_Sprites_Screen3A_2.
 Overworld_Sprites_Screen3A_2:
 |09D5E5| db $05, $17, $39 ; SPRITE 39   | xy: { 0x170, 0x050 }
 |09D5E8| db $0A, $0B, $3E ; SPRITE 3E   | xy: { 0x0B0, 0x0A0 }
@@ -16591,6 +17340,7 @@ Overworld_Sprites_Screen3A_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA97| dw Overworld_Sprites_Screen3B_2.
 Overworld_Sprites_Screen3B_2:
 |09D5FE| db $0D, $13, $D2 ; SPRITE D2   | xy: { 0x130, 0x0D0 }
 |09D601| db $0F, $0C, $08 ; SPRITE 08   | xy: { 0x0C0, 0x0F0 }
@@ -16602,6 +17352,7 @@ Overworld_Sprites_Screen3B_2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09CA99| dw Overworld_Sprites_Screen3C_2.
 Overworld_Sprites_Screen3C_2:
 |09D611| db $09, $0B, $00 ; SPRITE 00   | xy: { 0x0B0, 0x090 }
 |09D614| db $0A, $08, $41 ; SPRITE 41   | xy: { 0x080, 0x0A0 }
@@ -16612,6 +17363,7 @@ Overworld_Sprites_Screen3C_2:
 
 ;===================================================================================================
 
+; The pointer table entries are |09CA9B| dw Overworld_Sprites_Screen3F_2, |09CA9D| dw Overworld_Sprites_Screen3F_2, and |09CA9F| dw Overworld_Sprites_Screen3F_2.
 Overworld_Sprites_Screen3F_2:
 |09D621| db $05, $16, $0A ; SPRITE 0A   | xy: { 0x160, 0x050 }
 |09D624| db $0C, $07, $BA ; SPRITE BA   | xy: { 0x070, 0x0C0 }
@@ -16650,6 +17402,7 @@ Overworld_Sprites_Screen3F_2:
 ;   Z is the layer (U: upper layer | L: lower layer)
 ;   S is the auxiliary value
 ;===================================================================================================
+; The source line is |09C297| LDA.w RoomData_SpritePointers,Y.
 RoomData_SpritePointers:
 |09D62E| dw RoomData_Sprites_Room0000
 |09D630| dw RoomData_Sprites_Empty
@@ -17038,6 +17791,7 @@ RoomData_SpritePointers:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D62E| dw RoomData_Sprites_Room0000.
 RoomData_Sprites_Room0000:
 |09D92E| db $00 ; Unlayered OAM
 |09D92F| db $05, $17, $D6 ; SPRITE D6   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -17045,6 +17799,7 @@ RoomData_Sprites_Room0000:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D632| dw RoomData_Sprites_Room0002.
 RoomData_Sprites_Room0002:
 |09D933| db $00 ; Unlayered OAM
 |09D934| db $85, $12, $6D ; SPRITE 6D   | xy: { 0x120, 0x050, L } | s: 0x00
@@ -17067,6 +17822,7 @@ RoomData_Sprites_Room0002:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D636| dw RoomData_Sprites_Room0004.
 RoomData_Sprites_Room0004:
 |09D965| db $00 ; Unlayered OAM
 |09D966| db $04, $09, $1E ; SPRITE 1E   | xy: { 0x090, 0x040, U } | s: 0x00
@@ -17089,6 +17845,7 @@ RoomData_Sprites_Room0004:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D63A| dw RoomData_Sprites_Room0006.
 RoomData_Sprites_Room0006:
 |09D997| db $00 ; Unlayered OAM
 |09D998| db $17, $07, $8C ; SPRITE 8C   | xy: { 0x070, 0x170, U } | s: 0x00
@@ -17109,6 +17866,7 @@ RoomData_Sprites_Room0006:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D63C| dw RoomData_Sprites_Room0007.
 RoomData_Sprites_Room0007:
 |09D9C3| db $00 ; Unlayered OAM
 |09D9C4| db $0E, $12, $09 ; SPRITE 09   | xy: { 0x120, 0x0E0, U } | s: 0x00
@@ -17116,6 +17874,7 @@ RoomData_Sprites_Room0007:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D63E| dw RoomData_Sprites_Room0008.
 RoomData_Sprites_Room0008:
 |09D9C8| db $00 ; Unlayered OAM
 |09D9C9| db $16, $07, $C8 ; SPRITE C8   | xy: { 0x070, 0x160, U } | s: 0x00
@@ -17123,6 +17882,7 @@ RoomData_Sprites_Room0008:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D640| dw RoomData_Sprites_Room0009.
 RoomData_Sprites_Room0009:
 |09D9CD| db $00 ; Unlayered OAM
 |09D9CE| db $08, $07, $C5 ; SPRITE C5   | xy: { 0x070, 0x080, U } | s: 0x00
@@ -17132,6 +17892,7 @@ RoomData_Sprites_Room0009:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D642| dw RoomData_Sprites_Room000A.
 RoomData_Sprites_Room000A:
 |09D9D8| db $00 ; Unlayered OAM
 |09D9D9| db $08, $17, $8E ; SPRITE 8E   | xy: { 0x170, 0x080, U } | s: 0x00
@@ -17145,6 +17906,7 @@ RoomData_Sprites_Room000A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D644| dw RoomData_Sprites_Room000B.
 RoomData_Sprites_Room000B:
 |09D9EF| db $00 ; Unlayered OAM
 |09D9F0| db $04, $1C, $1E ; SPRITE 1E   | xy: { 0x1C0, 0x040, U } | s: 0x00
@@ -17161,6 +17923,7 @@ RoomData_Sprites_Room000B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D648| dw RoomData_Sprites_Room000D.
 RoomData_Sprites_Room000D:
 |09DA0F| db $00 ; Unlayered OAM
 |09DA10| db $15, $07, $7A ; SPRITE 7A   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -17168,6 +17931,7 @@ RoomData_Sprites_Room000D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D64A| dw RoomData_Sprites_Room000E.
 RoomData_Sprites_Room000E:
 |09DA14| db $00 ; Unlayered OAM
 |09DA15| db $12, $16, $A1 ; SPRITE A1   | xy: { 0x160, 0x120, U } | s: 0x00
@@ -17179,6 +17943,7 @@ RoomData_Sprites_Room000E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D650| dw RoomData_Sprites_Room0011.
 RoomData_Sprites_Room0011:
 |09DA25| db $00 ; Unlayered OAM
 |09DA26| db $0A, $17, $6D ; SPRITE 6D   | xy: { 0x170, 0x0A0, U } | s: 0x00
@@ -17193,6 +17958,7 @@ RoomData_Sprites_Room0011:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D652| dw RoomData_Sprites_Room0012.
 RoomData_Sprites_Room0012:
 |09DA3F| db $00 ; Unlayered OAM
 |09DA40| db $07, $0F, $73 ; SPRITE 73   | xy: { 0x0F0, 0x070, U } | s: 0x00
@@ -17201,6 +17967,7 @@ RoomData_Sprites_Room0012:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D654| dw RoomData_Sprites_Room0013.
 RoomData_Sprites_Room0013:
 |09DA47| db $00 ; Unlayered OAM
 |09DA48| db $11, $14, $1E ; SPRITE 1E   | xy: { 0x140, 0x110, U } | s: 0x00
@@ -17218,6 +17985,7 @@ RoomData_Sprites_Room0013:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D656| dw RoomData_Sprites_Room0014.
 RoomData_Sprites_Room0014:
 |09DA6A| db $01 ; Layered OAM
 |09DA6B| db $84, $0C, $B0 ; SPRITE B0   | xy: { 0x0C0, 0x040, L } | s: 0x00
@@ -17234,6 +18002,7 @@ RoomData_Sprites_Room0014:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D658| dw RoomData_Sprites_Room0015.
 RoomData_Sprites_Room0015:
 |09DA8A| db $01 ; Layered OAM
 |09DA8B| db $8C, $04, $AE ; SPRITE AE   | xy: { 0x040, 0x0C0, L } | s: 0x00
@@ -17250,6 +18019,7 @@ RoomData_Sprites_Room0015:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D65A| dw RoomData_Sprites_Room0016.
 RoomData_Sprites_Room0016:
 |09DAAA| db $00 ; Unlayered OAM
 |09DAAB| db $07, $15, $8F ; SPRITE 8F   | xy: { 0x150, 0x070, U } | s: 0x00
@@ -17263,6 +18033,7 @@ RoomData_Sprites_Room0016:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D65C| dw RoomData_Sprites_Room0017.
 RoomData_Sprites_Room0017:
 |09DAC1| db $00 ; Unlayered OAM
 |09DAC2| db $0B, $07, $93 ; SPRITE 93   | xy: { 0x070, 0x0B0, U } | s: 0x00
@@ -17278,6 +18049,7 @@ RoomData_Sprites_Room0017:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D660| dw RoomData_Sprites_Room0019.
 RoomData_Sprites_Room0019:
 |09DADE| db $00 ; Unlayered OAM
 |09DADF| db $0A, $16, $86 ; SPRITE 86   | xy: { 0x160, 0x0A0, U } | s: 0x00
@@ -17288,6 +18060,7 @@ RoomData_Sprites_Room0019:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D662| dw RoomData_Sprites_Room001A.
 RoomData_Sprites_Room001A:
 |09DAEC| db $00 ; Unlayered OAM
 |09DAED| db $06, $08, $13 ; SPRITE 13   | xy: { 0x080, 0x060, U } | s: 0x00
@@ -17305,6 +18078,7 @@ RoomData_Sprites_Room001A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D664| dw RoomData_Sprites_Room001B.
 RoomData_Sprites_Room001B:
 |09DB0F| db $00 ; Unlayered OAM
 |09DB10| db $04, $07, $1E ; SPRITE 1E   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -17317,6 +18091,7 @@ RoomData_Sprites_Room001B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D666| dw RoomData_Sprites_Room001C.
 RoomData_Sprites_Room001C:
 |09DB23| db $00 ; Unlayered OAM
 |09DB24| db $15, $14, $53 ; SPRITE 53   | xy: { 0x140, 0x150, U } | s: 0x00
@@ -17334,6 +18109,7 @@ RoomData_Sprites_Room001C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D66A| dw RoomData_Sprites_Room001E.
 RoomData_Sprites_Room001E:
 |09DB46| db $00 ; Unlayered OAM
 |09DB47| db $09, $1A, $1E ; SPRITE 1E   | xy: { 0x1A0, 0x090, U } | s: 0x00
@@ -17347,6 +18123,7 @@ RoomData_Sprites_Room001E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D66C| dw RoomData_Sprites_Room001F.
 RoomData_Sprites_Room001F:
 |09DB5D| db $00 ; Unlayered OAM
 |09DB5E| db $15, $04, $99 ; SPRITE 99   | xy: { 0x040, 0x150, U } | s: 0x00
@@ -17361,6 +18138,7 @@ RoomData_Sprites_Room001F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D66E| dw RoomData_Sprites_Room0020.
 RoomData_Sprites_Room0020:
 |09DB77| db $00 ; Unlayered OAM
 |09DB78| db $15, $07, $7A ; SPRITE 7A   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -17368,6 +18146,7 @@ RoomData_Sprites_Room0020:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D670| dw RoomData_Sprites_Room0021.
 RoomData_Sprites_Room0021:
 |09DB7C| db $00 ; Unlayered OAM
 |09DB7D| db $06, $05, $6D ; SPRITE 6D   | xy: { 0x050, 0x060, U } | s: 0x00
@@ -17386,6 +18165,7 @@ RoomData_Sprites_Room0021:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D672| dw RoomData_Sprites_Room0022.
 RoomData_Sprites_Room0022:
 |09DBA2| db $00 ; Unlayered OAM
 |09DBA3| db $14, $06, $6D ; SPRITE 6D   | xy: { 0x060, 0x140, U } | s: 0x00
@@ -17399,6 +18179,7 @@ RoomData_Sprites_Room0022:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D674| dw RoomData_Sprites_Room0023.
 RoomData_Sprites_Room0023:
 |09DBB9| db $00 ; Unlayered OAM
 |09DBBA| db $14, $15, $97 ; SPRITE 97   | xy: { 0x150, 0x140, U } | s: 0x00
@@ -17410,6 +18191,7 @@ RoomData_Sprites_Room0023:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D676| dw RoomData_Sprites_Room0024.
 RoomData_Sprites_Room0024:
 |09DBCA| db $00 ; Unlayered OAM
 |09DBCB| db $04, $13, $C5 ; SPRITE C5   | xy: { 0x130, 0x040, U } | s: 0x00
@@ -17423,12 +18205,14 @@ RoomData_Sprites_Room0024:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D678| dw RoomData_Sprites_Room0025.
 RoomData_Sprites_Room0025:
 |09DBE1| db $00 ; Unlayered OAM
 |09DBE2| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D67A| dw RoomData_Sprites_Room0026.
 RoomData_Sprites_Room0026:
 |09DBE3| db $00 ; Unlayered OAM
 |09DBE4| db $04, $03, $C5 ; SPRITE C5   | xy: { 0x030, 0x040, U } | s: 0x00
@@ -17447,6 +18231,7 @@ RoomData_Sprites_Room0026:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D67C| dw RoomData_Sprites_Room0027.
 RoomData_Sprites_Room0027:
 |09DC09| db $00 ; Unlayered OAM
 |09DC0A| db $09, $17, $18 ; SPRITE 18   | xy: { 0x170, 0x090, U } | s: 0x00
@@ -17460,6 +18245,7 @@ RoomData_Sprites_Room0027:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D67E| dw RoomData_Sprites_Room0028.
 RoomData_Sprites_Room0028:
 |09DC20| db $00 ; Unlayered OAM
 |09DC21| db $06, $0A, $9A ; SPRITE 9A   | xy: { 0x0A0, 0x060, U } | s: 0x00
@@ -17471,6 +18257,7 @@ RoomData_Sprites_Room0028:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D680| dw RoomData_Sprites_Room0029.
 RoomData_Sprites_Room0029:
 |09DC31| db $00 ; Unlayered OAM
 |09DC32| db $16, $18, $88 ; SPRITE 88   | xy: { 0x180, 0x160, U } | s: 0x00
@@ -17479,6 +18266,7 @@ RoomData_Sprites_Room0029:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D682| dw RoomData_Sprites_Room002A.
 RoomData_Sprites_Room002A:
 |09DC39| db $00 ; Unlayered OAM
 |09DC3A| db $17, $10, $1E ; SPRITE 1E   | xy: { 0x100, 0x170, U } | s: 0x00
@@ -17493,6 +18281,7 @@ RoomData_Sprites_Room002A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D684| dw RoomData_Sprites_Room002B.
 RoomData_Sprites_Room002B:
 |09DC53| db $00 ; Unlayered OAM
 |09DC54| db $11, $0A, $1E ; SPRITE 1E   | xy: { 0x0A0, 0x110, U } | s: 0x00
@@ -17507,6 +18296,7 @@ RoomData_Sprites_Room002B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D686| dw RoomData_Sprites_Room002C.
 RoomData_Sprites_Room002C:
 |09DC6D| db $00 ; Unlayered OAM
 |09DC6E| db $05, $17, $C8 ; SPRITE C8   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -17517,6 +18307,7 @@ RoomData_Sprites_Room002C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D68A| dw RoomData_Sprites_Room002E.
 RoomData_Sprites_Room002E:
 |09DC7B| db $00 ; Unlayered OAM
 |09DC7C| db $06, $14, $99 ; SPRITE 99   | xy: { 0x140, 0x060, U } | s: 0x00
@@ -17529,6 +18320,7 @@ RoomData_Sprites_Room002E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D68E| dw RoomData_Sprites_Room0030.
 RoomData_Sprites_Room0030:
 |09DC8F| db $00 ; Unlayered OAM
 |09DC90| db $05, $07, $C1 ; SPRITE C1   | xy: { 0x070, 0x050, U } | s: 0x00
@@ -17536,6 +18328,7 @@ RoomData_Sprites_Room0030:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D690| dw RoomData_Sprites_Room0031.
 RoomData_Sprites_Room0031:
 |09DC94| db $00 ; Unlayered OAM
 |09DC95| db $1A, $18, $1E ; SPRITE 1E   | xy: { 0x180, 0x1A0, U } | s: 0x00
@@ -17554,6 +18347,7 @@ RoomData_Sprites_Room0031:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D692| dw RoomData_Sprites_Room0032.
 RoomData_Sprites_Room0032:
 |09DCBA| db $00 ; Unlayered OAM
 |09DCBB| db $0D, $0B, $6F ; SPRITE 6F   | xy: { 0x0B0, 0x0D0, U } | s: 0x00
@@ -17565,6 +18359,7 @@ RoomData_Sprites_Room0032:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D694| dw RoomData_Sprites_Room0033.
 RoomData_Sprites_Room0033:
 |09DCCB| db $00 ; Unlayered OAM
 |09DCCC| db $17, $06, $54 ; SPRITE 54   | xy: { 0x060, 0x170, U } | s: 0x00
@@ -17574,6 +18369,7 @@ RoomData_Sprites_Room0033:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D696| dw RoomData_Sprites_Room0034.
 RoomData_Sprites_Room0034:
 |09DCD6| db $00 ; Unlayered OAM
 |09DCD7| db $0B, $0F, $81 ; SPRITE 81   | xy: { 0x0F0, 0x0B0, U } | s: 0x00
@@ -17587,6 +18383,7 @@ RoomData_Sprites_Room0034:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D698| dw RoomData_Sprites_Room0035.
 RoomData_Sprites_Room0035:
 |09DCED| db $00 ; Unlayered OAM
 |09DCEE| db $06, $16, $1E ; SPRITE 1E   | xy: { 0x160, 0x060, U } | s: 0x00
@@ -17604,6 +18401,7 @@ RoomData_Sprites_Room0035:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D69A| dw RoomData_Sprites_Room0036.
 RoomData_Sprites_Room0036:
 |09DD10| db $00 ; Unlayered OAM
 |09DD11| db $02, $F7, $12 ; OVERLORD 12 | xy: { 0x170, 0x020, U }
@@ -17621,6 +18419,7 @@ RoomData_Sprites_Room0036:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D69C| dw RoomData_Sprites_Room0037.
 RoomData_Sprites_Room0037:
 |09DD33| db $00 ; Unlayered OAM
 |09DD34| db $04, $0B, $21 ; SPRITE 21   | xy: { 0x0B0, 0x040, U } | s: 0x00
@@ -17637,6 +18436,7 @@ RoomData_Sprites_Room0037:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D69E| dw RoomData_Sprites_Room0038.
 RoomData_Sprites_Room0038:
 |09DD53| db $00 ; Unlayered OAM
 |09DD54| db $06, $0C, $81 ; SPRITE 81   | xy: { 0x0C0, 0x060, U } | s: 0x00
@@ -17650,6 +18450,7 @@ RoomData_Sprites_Room0038:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A0| dw RoomData_Sprites_Room0039.
 RoomData_Sprites_Room0039:
 |09DD6A| db $00 ; Unlayered OAM
 |09DD6B| db $18, $04, $18 ; SPRITE 18   | xy: { 0x040, 0x180, U } | s: 0x00
@@ -17664,6 +18465,7 @@ RoomData_Sprites_Room0039:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A2| dw RoomData_Sprites_Room003A.
 RoomData_Sprites_Room003A:
 |09DD84| db $00 ; Unlayered OAM
 |09DD85| db $11, $0E, $8E ; SPRITE 8E   | xy: { 0x0E0, 0x110, U } | s: 0x00
@@ -17676,6 +18478,7 @@ RoomData_Sprites_Room003A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A4| dw RoomData_Sprites_Room003B.
 RoomData_Sprites_Room003B:
 |09DD98| db $00 ; Unlayered OAM
 |09DD99| db $06, $03, $8A ; SPRITE 8A   | xy: { 0x030, 0x060, U } | s: 0x00
@@ -17689,6 +18492,7 @@ RoomData_Sprites_Room003B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A6| dw RoomData_Sprites_Room003C.
 RoomData_Sprites_Room003C:
 |09DDAF| db $00 ; Unlayered OAM
 |09DDB0| db $08, $09, $26 ; SPRITE 26   | xy: { 0x090, 0x080, U } | s: 0x00
@@ -17698,6 +18502,7 @@ RoomData_Sprites_Room003C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6A8| dw RoomData_Sprites_Room003D.
 RoomData_Sprites_Room003D:
 |09DDBA| db $00 ; Unlayered OAM
 |09DDBB| db $17, $05, $1E ; SPRITE 1E   | xy: { 0x050, 0x170, U } | s: 0x00
@@ -17719,6 +18524,7 @@ RoomData_Sprites_Room003D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6AA| dw RoomData_Sprites_Room003E.
 RoomData_Sprites_Room003E:
 |09DDE9| db $00 ; Unlayered OAM
 |09DDEA| db $15, $06, $1E ; SPRITE 1E   | xy: { 0x060, 0x150, U } | s: 0x00
@@ -17738,6 +18544,7 @@ RoomData_Sprites_Room003E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6AC| dw RoomData_Sprites_Room003F.
 RoomData_Sprites_Room003F:
 |09DE12| db $00 ; Unlayered OAM
 |09DE13| db $15, $04, $04 ; SPRITE 04   | xy: { 0x040, 0x150, U } | s: 0x00
@@ -17749,6 +18556,7 @@ RoomData_Sprites_Room003F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6AE| dw RoomData_Sprites_Room0040.
 RoomData_Sprites_Room0040:
 |09DE23| db $00 ; Unlayered OAM
 |09DE24| db $88, $09, $41 ; SPRITE 41   | xy: { 0x090, 0x080, L } | s: 0x00
@@ -17761,12 +18569,14 @@ RoomData_Sprites_Room0040:
 
 ;===================================================================================================
 
+; No label references these two bytes. They are an unlayered flag and an end marker.
 UNREACHABLE_09DE37:
 |09DE37| db $00 ; Unlayered OAM
 |09DE38| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B0| dw RoomData_Sprites_Room0041.
 RoomData_Sprites_Room0041:
 |09DE39| db $00 ; Unlayered OAM
 |09DE3A| db $0A, $11, $6D ; SPRITE 6D   | xy: { 0x110, 0x0A0, U } | s: 0x00
@@ -17777,6 +18587,7 @@ RoomData_Sprites_Room0041:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B2| dw RoomData_Sprites_Room0042.
 RoomData_Sprites_Room0042:
 |09DE47| db $00 ; Unlayered OAM
 |09DE48| db $06, $12, $6E ; SPRITE 6E   | xy: { 0x120, 0x060, U } | s: 0x00
@@ -17789,6 +18600,7 @@ RoomData_Sprites_Room0042:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B4| dw RoomData_Sprites_Room0043.
 RoomData_Sprites_Room0043:
 |09DE5B| db $00 ; Unlayered OAM
 |09DE5C| db $06, $0C, $84 ; SPRITE 84   | xy: { 0x0C0, 0x060, U } | s: 0x00
@@ -17797,6 +18609,7 @@ RoomData_Sprites_Room0043:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B6| dw RoomData_Sprites_Room0044.
 RoomData_Sprites_Room0044:
 |09DE63| db $00 ; Unlayered OAM
 |09DE64| db $06, $09, $93 ; SPRITE 93   | xy: { 0x090, 0x060, U } | s: 0x00
@@ -17812,6 +18625,7 @@ RoomData_Sprites_Room0044:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6B8| dw RoomData_Sprites_Room0045.
 RoomData_Sprites_Room0045:
 |09DE80| db $00 ; Unlayered OAM
 |09DE81| db $06, $19, $B7 ; SPRITE B7   | xy: { 0x190, 0x060, U } | s: 0x00
@@ -17829,6 +18643,7 @@ RoomData_Sprites_Room0045:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6BA| dw RoomData_Sprites_Room0046.
 RoomData_Sprites_Room0046:
 |09DEA3| db $00 ; Unlayered OAM
 |09DEA4| db $05, $16, $81 ; SPRITE 81   | xy: { 0x160, 0x050, U } | s: 0x00
@@ -17840,12 +18655,14 @@ RoomData_Sprites_Room0046:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6BC| dw RoomData_Sprites_Room0047.
 RoomData_Sprites_Room0047:
 |09DEB4| db $00 ; Unlayered OAM
 |09DEB5| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C0| dw RoomData_Sprites_Room0049.
 RoomData_Sprites_Room0049:
 |09DEB6| db $00 ; Unlayered OAM
 |09DEB7| db $05, $0B, $18 ; SPRITE 18   | xy: { 0x0B0, 0x050, U } | s: 0x00
@@ -17865,6 +18682,7 @@ RoomData_Sprites_Room0049:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C2| dw RoomData_Sprites_Room004A.
 RoomData_Sprites_Room004A:
 |09DEDF| db $00 ; Unlayered OAM
 |09DEE0| db $07, $14, $1C ; SPRITE 1C   | xy: { 0x140, 0x070, U } | s: 0x00
@@ -17874,6 +18692,7 @@ RoomData_Sprites_Room004A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C4| dw RoomData_Sprites_Room004B.
 RoomData_Sprites_Room004B:
 |09DEEA| db $00 ; Unlayered OAM
 |09DEEB| db $04, $07, $84 ; SPRITE 84   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -17888,6 +18707,7 @@ RoomData_Sprites_Room004B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C6| dw RoomData_Sprites_Room004C.
 RoomData_Sprites_Room004C:
 |09DF04| db $00 ; Unlayered OAM
 |09DF05| db $11, $15, $93 ; SPRITE 93   | xy: { 0x150, 0x110, U } | s: 0x00
@@ -17902,6 +18722,7 @@ RoomData_Sprites_Room004C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6C8| dw RoomData_Sprites_Room004D.
 RoomData_Sprites_Room004D:
 |09DF1E| db $00 ; Unlayered OAM
 |09DF1F| db $0E, $0E, $09 ; SPRITE 09   | xy: { 0x0E0, 0x0E0, U } | s: 0x00
@@ -17909,6 +18730,7 @@ RoomData_Sprites_Room004D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6CA| dw RoomData_Sprites_Room004E.
 RoomData_Sprites_Room004E:
 |09DF23| db $00 ; Unlayered OAM
 |09DF24| db $08, $14, $8F ; SPRITE 8F   | xy: { 0x140, 0x080, U } | s: 0x00
@@ -17919,6 +18741,7 @@ RoomData_Sprites_Room004E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6CC| dw RoomData_Sprites_Room004F.
 RoomData_Sprites_Room004F:
 |09DF31| db $00 ; Unlayered OAM
 |09DF32| db $06, $17, $E3 ; SPRITE E3   | xy: { 0x170, 0x060, U } | s: 0x00
@@ -17928,6 +18751,7 @@ RoomData_Sprites_Room004F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6CE| dw RoomData_Sprites_Room0050.
 RoomData_Sprites_Room0050:
 |09DF3C| db $00 ; Unlayered OAM
 |09DF3D| db $8E, $17, $42 ; SPRITE 42   | xy: { 0x170, 0x0E0, L } | s: 0x00
@@ -17937,6 +18761,7 @@ RoomData_Sprites_Room0050:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D0| dw RoomData_Sprites_Room0051.
 RoomData_Sprites_Room0051:
 |09DF47| db $01 ; Layered OAM
 |09DF48| db $02, $0E, $EE ; SPRITE EE   | xy: { 0x0E0, 0x020, U } | s: 0x00
@@ -17946,6 +18771,7 @@ RoomData_Sprites_Room0051:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D2| dw RoomData_Sprites_Room0052.
 RoomData_Sprites_Room0052:
 |09DF52| db $00 ; Unlayered OAM
 |09DF53| db $8D, $07, $42 ; SPRITE 42   | xy: { 0x070, 0x0D0, L } | s: 0x00
@@ -17955,6 +18781,7 @@ RoomData_Sprites_Room0052:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D4| dw RoomData_Sprites_Room0053.
 RoomData_Sprites_Room0053:
 |09DF5D| db $00 ; Unlayered OAM
 |09DF5E| db $07, $17, $4E ; SPRITE 4E   | xy: { 0x170, 0x070, U } | s: 0x00
@@ -17974,6 +18801,7 @@ RoomData_Sprites_Room0053:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D6| dw RoomData_Sprites_Room0054.
 RoomData_Sprites_Room0054:
 |09DF86| db $00 ; Unlayered OAM
 |09DF87| db $05, $0E, $9A ; SPRITE 9A   | xy: { 0x0E0, 0x050, U } | s: 0x00
@@ -17988,6 +18816,7 @@ RoomData_Sprites_Room0054:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6D8| dw RoomData_Sprites_Room0055.
 RoomData_Sprites_Room0055:
 |09DFA0| db $00 ; Unlayered OAM
 |09DFA1| db $08, $0E, $73 ; SPRITE 73   | xy: { 0x0E0, 0x080, U } | s: 0x00
@@ -17997,6 +18826,7 @@ RoomData_Sprites_Room0055:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6DA| dw RoomData_Sprites_Room0056.
 RoomData_Sprites_Room0056:
 |09DFAB| db $00 ; Unlayered OAM
 |09DFAC| db $05, $EB, $0A ; OVERLORD 0A | xy: { 0x0B0, 0x050, U }
@@ -18016,6 +18846,7 @@ RoomData_Sprites_Room0056:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6DC| dw RoomData_Sprites_Room0057.
 RoomData_Sprites_Room0057:
 |09DFD4| db $00 ; Unlayered OAM
 |09DFD5| db $04, $08, $D1 ; SPRITE D1   | xy: { 0x080, 0x040, U } | s: 0x00
@@ -18038,6 +18869,7 @@ RoomData_Sprites_Room0057:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6DE| dw RoomData_Sprites_Room0058.
 RoomData_Sprites_Room0058:
 |09E006| db $00 ; Unlayered OAM
 |09E007| db $14, $0C, $18 ; SPRITE 18   | xy: { 0x0C0, 0x140, U } | s: 0x00
@@ -18053,6 +18885,7 @@ RoomData_Sprites_Room0058:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E0| dw RoomData_Sprites_Room0059.
 RoomData_Sprites_Room0059:
 |09E023| db $01 ; Layered OAM
 |09E024| db $10, $07, $18 ; SPRITE 18   | xy: { 0x070, 0x100, U } | s: 0x00
@@ -18071,6 +18904,7 @@ RoomData_Sprites_Room0059:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E2| dw RoomData_Sprites_Room005A.
 RoomData_Sprites_Room005A:
 |09E049| db $00 ; Unlayered OAM
 |09E04A| db $16, $17, $92 ; SPRITE 92   | xy: { 0x170, 0x160, U } | s: 0x00
@@ -18078,6 +18912,7 @@ RoomData_Sprites_Room005A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E4| dw RoomData_Sprites_Room005B.
 RoomData_Sprites_Room005B:
 |09E04E| db $01 ; Layered OAM
 |09E04F| db $8C, $17, $1E ; SPRITE 1E   | xy: { 0x170, 0x0C0, L } | s: 0x00
@@ -18093,6 +18928,7 @@ RoomData_Sprites_Room005B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E6| dw RoomData_Sprites_Room005C.
 RoomData_Sprites_Room005C:
 |09E06B| db $00 ; Unlayered OAM
 |09E06C| db $02, $0B, $68 ; SPRITE 68   | xy: { 0x0B0, 0x020, U } | s: 0x00
@@ -18104,6 +18940,7 @@ RoomData_Sprites_Room005C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6E8| dw RoomData_Sprites_Room005D.
 RoomData_Sprites_Room005D:
 |09E07C| db $00 ; Unlayered OAM
 |09E07D| db $05, $07, $A7 ; SPRITE A7   | xy: { 0x070, 0x050, U } | s: 0x00
@@ -18123,6 +18960,7 @@ RoomData_Sprites_Room005D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6EA| dw RoomData_Sprites_Room005E.
 RoomData_Sprites_Room005E:
 |09E0A5| db $00 ; Unlayered OAM
 |09E0A6| db $05, $FB, $0A ; OVERLORD 0A | xy: { 0x1B0, 0x050, U }
@@ -18134,6 +18972,7 @@ RoomData_Sprites_Room005E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6EC| dw RoomData_Sprites_Room005F.
 RoomData_Sprites_Room005F:
 |09E0B6| db $00 ; Unlayered OAM
 |09E0B7| db $18, $04, $24 ; SPRITE 24   | xy: { 0x040, 0x180, U } | s: 0x00
@@ -18143,6 +18982,7 @@ RoomData_Sprites_Room005F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6EE| dw RoomData_Sprites_Room0060.
 RoomData_Sprites_Room0060:
 |09E0C1| db $01 ; Layered OAM
 |09E0C2| db $48, $73, $41 ; SPRITE 41   | xy: { 0x130, 0x080, U } | s: 0x13
@@ -18150,6 +18990,7 @@ RoomData_Sprites_Room0060:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F0| dw RoomData_Sprites_Room0061.
 RoomData_Sprites_Room0061:
 |09E0C6| db $00 ; Unlayered OAM
 |09E0C7| db $0E, $2C, $42 ; SPRITE 42   | xy: { 0x0C0, 0x0E0, U } | s: 0x01
@@ -18159,6 +19000,7 @@ RoomData_Sprites_Room0061:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F2| dw RoomData_Sprites_Room0062.
 RoomData_Sprites_Room0062:
 |09E0D1| db $01 ; Layered OAM
 |09E0D2| db $48, $6C, $41 ; SPRITE 41   | xy: { 0x0C0, 0x080, U } | s: 0x13
@@ -18168,6 +19010,7 @@ RoomData_Sprites_Room0062:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F4| dw RoomData_Sprites_Room0063.
 RoomData_Sprites_Room0063:
 |09E0DC| db $00 ; Unlayered OAM
 |09E0DD| db $08, $E7, $14 ; OVERLORD 14 | xy: { 0x070, 0x080, U }
@@ -18176,6 +19019,7 @@ RoomData_Sprites_Room0063:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F6| dw RoomData_Sprites_Room0064.
 RoomData_Sprites_Room0064:
 |09E0E4| db $00 ; Unlayered OAM
 |09E0E5| db $12, $05, $6F ; SPRITE 6F   | xy: { 0x050, 0x120, U } | s: 0x00
@@ -18195,6 +19039,7 @@ RoomData_Sprites_Room0064:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6F8| dw RoomData_Sprites_Room0065.
 RoomData_Sprites_Room0065:
 |09E10D| db $00 ; Unlayered OAM
 |09E10E| db $15, $13, $6D ; SPRITE 6D   | xy: { 0x130, 0x150, U } | s: 0x00
@@ -18206,6 +19051,7 @@ RoomData_Sprites_Room0065:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6FA| dw RoomData_Sprites_Room0066.
 RoomData_Sprites_Room0066:
 |09E11E| db $00 ; Unlayered OAM
 |09E11F| db $85, $0B, $81 ; SPRITE 81   | xy: { 0x0B0, 0x050, L } | s: 0x00
@@ -18224,6 +19070,7 @@ RoomData_Sprites_Room0066:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6FC| dw RoomData_Sprites_Room0067.
 RoomData_Sprites_Room0067:
 |09E144| db $00 ; Unlayered OAM
 |09E145| db $0C, $07, $93 ; SPRITE 93   | xy: { 0x070, 0x0C0, U } | s: 0x00
@@ -18240,6 +19087,7 @@ RoomData_Sprites_Room0067:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D6FE| dw RoomData_Sprites_Room0068.
 RoomData_Sprites_Room0068:
 |09E164| db $00 ; Unlayered OAM
 |09E165| db $07, $0E, $93 ; SPRITE 93   | xy: { 0x0E0, 0x070, U } | s: 0x00
@@ -18254,6 +19102,7 @@ RoomData_Sprites_Room0068:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D702| dw RoomData_Sprites_Room006A.
 RoomData_Sprites_Room006A:
 |09E17E| db $00 ; Unlayered OAM
 |09E17F| db $0A, $17, $8E ; SPRITE 8E   | xy: { 0x170, 0x0A0, U } | s: 0x00
@@ -18266,6 +19115,7 @@ RoomData_Sprites_Room006A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D704| dw RoomData_Sprites_Room006B.
 RoomData_Sprites_Room006B:
 |09E192| db $00 ; Unlayered OAM
 |09E193| db $04, $07, $1E ; SPRITE 1E   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -18286,6 +19136,7 @@ RoomData_Sprites_Room006B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D706| dw RoomData_Sprites_Room006C.
 RoomData_Sprites_Room006C:
 |09E1BE| db $00 ; Unlayered OAM
 |09E1BF| db $17, $06, $54 ; SPRITE 54   | xy: { 0x060, 0x170, U } | s: 0x00
@@ -18297,6 +19148,7 @@ RoomData_Sprites_Room006C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D708| dw RoomData_Sprites_Room006D.
 RoomData_Sprites_Room006D:
 |09E1CF| db $00 ; Unlayered OAM
 |09E1D0| db $06, $05, $A6 ; SPRITE A6   | xy: { 0x050, 0x060, U } | s: 0x00
@@ -18312,6 +19164,7 @@ RoomData_Sprites_Room006D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D70A| dw RoomData_Sprites_Room006E.
 RoomData_Sprites_Room006E:
 |09E1EC| db $00 ; Unlayered OAM
 |09E1ED| db $08, $13, $99 ; SPRITE 99   | xy: { 0x130, 0x080, U } | s: 0x00
@@ -18323,6 +19176,7 @@ RoomData_Sprites_Room006E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D710| dw RoomData_Sprites_Room0071.
 RoomData_Sprites_Room0071:
 |09E1FD| db $00 ; Unlayered OAM
 |09E1FE| db $98, $06, $42 ; SPRITE 42   | xy: { 0x060, 0x180, L } | s: 0x00
@@ -18332,6 +19186,7 @@ RoomData_Sprites_Room0071:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D712| dw RoomData_Sprites_Room0072.
 RoomData_Sprites_Room0072:
 |09E208| db $00 ; Unlayered OAM
 |09E209| db $06, $B1, $41 ; SPRITE 41   | xy: { 0x110, 0x060, U } | s: 0x05
@@ -18341,6 +19196,7 @@ RoomData_Sprites_Room0072:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D714| dw RoomData_Sprites_Room0073.
 RoomData_Sprites_Room0073:
 |09E213| db $00 ; Unlayered OAM
 |09E214| db $18, $18, $64 ; SPRITE 64   | xy: { 0x180, 0x180, U } | s: 0x00
@@ -18354,6 +19210,7 @@ RoomData_Sprites_Room0073:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D716| dw RoomData_Sprites_Room0074.
 RoomData_Sprites_Room0074:
 |09E22A| db $00 ; Unlayered OAM
 |09E22B| db $18, $08, $64 ; SPRITE 64   | xy: { 0x080, 0x180, U } | s: 0x00
@@ -18368,6 +19225,7 @@ RoomData_Sprites_Room0074:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D718| dw RoomData_Sprites_Room0075.
 RoomData_Sprites_Room0075:
 |09E244| db $00 ; Unlayered OAM
 |09E245| db $07, $08, $64 ; SPRITE 64   | xy: { 0x080, 0x070, U } | s: 0x00
@@ -18384,6 +19242,7 @@ RoomData_Sprites_Room0075:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D71A| dw RoomData_Sprites_Room0076.
 RoomData_Sprites_Room0076:
 |09E264| db $00 ; Unlayered OAM
 |09E265| db $03, $19, $21 ; SPRITE 21   | xy: { 0x190, 0x030, U } | s: 0x00
@@ -18397,6 +19256,7 @@ RoomData_Sprites_Room0076:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D71C| dw RoomData_Sprites_Room0077.
 RoomData_Sprites_Room0077:
 |09E27B| db $00 ; Unlayered OAM
 |09E27C| db $89, $0B, $18 ; SPRITE 18   | xy: { 0x0B0, 0x090, L } | s: 0x00
@@ -18409,6 +19269,7 @@ RoomData_Sprites_Room0077:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D724| dw RoomData_Sprites_Room007B.
 RoomData_Sprites_Room007B:
 |09E28F| db $00 ; Unlayered OAM
 |09E290| db $07, $0B, $24 ; SPRITE 24   | xy: { 0x0B0, 0x070, U } | s: 0x00
@@ -18426,6 +19287,7 @@ RoomData_Sprites_Room007B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D726| dw RoomData_Sprites_Room007C.
 RoomData_Sprites_Room007C:
 |09E2B2| db $00 ; Unlayered OAM
 |09E2B3| db $1C, $19, $18 ; SPRITE 18   | xy: { 0x190, 0x1C0, U } | s: 0x00
@@ -18439,6 +19301,7 @@ RoomData_Sprites_Room007C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D728| dw RoomData_Sprites_Room007D.
 RoomData_Sprites_Room007D:
 |09E2C9| db $00 ; Unlayered OAM
 |09E2CA| db $06, $11, $80 ; SPRITE 80   | xy: { 0x110, 0x060, U } | s: 0x00
@@ -18456,6 +19319,7 @@ RoomData_Sprites_Room007D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D72A| dw RoomData_Sprites_Room007E.
 RoomData_Sprites_Room007E:
 |09E2EC| db $00 ; Unlayered OAM
 |09E2ED| db $11, $17, $93 ; SPRITE 93   | xy: { 0x170, 0x110, U } | s: 0x00
@@ -18469,6 +19333,7 @@ RoomData_Sprites_Room007E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D72C| dw RoomData_Sprites_Room007F.
 RoomData_Sprites_Room007F:
 |09E303| db $00 ; Unlayered OAM
 |09E304| db $07, $06, $23 ; SPRITE 23   | xy: { 0x060, 0x070, U } | s: 0x00
@@ -18483,6 +19348,7 @@ RoomData_Sprites_Room007F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D72E| dw RoomData_Sprites_Room0080.
 RoomData_Sprites_Room0080:
 |09E31D| db $00 ; Unlayered OAM
 |09E31E| db $03, $16, $76 ; SPRITE 76   | xy: { 0x160, 0x030, U } | s: 0x00
@@ -18493,6 +19359,7 @@ RoomData_Sprites_Room0080:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D730| dw RoomData_Sprites_Room0081.
 RoomData_Sprites_Room0081:
 |09E32B| db $01 ; Layered OAM
 |09E32C| db $EB, $6B, $42 ; SPRITE 42   | xy: { 0x0B0, 0x0B0, L } | s: 0x1B
@@ -18501,6 +19368,7 @@ RoomData_Sprites_Room0081:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D732| dw RoomData_Sprites_Room0082.
 RoomData_Sprites_Room0082:
 |09E333| db $00 ; Unlayered OAM
 |09E334| db $E5, $69, $41 ; SPRITE 41   | xy: { 0x090, 0x050, L } | s: 0x1B
@@ -18510,6 +19378,7 @@ RoomData_Sprites_Room0082:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D734| dw RoomData_Sprites_Room0083.
 RoomData_Sprites_Room0083:
 |09E33E| db $00 ; Unlayered OAM
 |09E33F| db $08, $1B, $63 ; SPRITE 63   | xy: { 0x1B0, 0x080, U } | s: 0x00
@@ -18526,6 +19395,7 @@ RoomData_Sprites_Room0083:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D736| dw RoomData_Sprites_Room0084.
 RoomData_Sprites_Room0084:
 |09E35E| db $00 ; Unlayered OAM
 |09E35F| db $05, $03, $71 ; SPRITE 71   | xy: { 0x030, 0x050, U } | s: 0x00
@@ -18539,6 +19409,7 @@ RoomData_Sprites_Room0084:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D738| dw RoomData_Sprites_Room0085.
 RoomData_Sprites_Room0085:
 |09E375| db $00 ; Unlayered OAM
 |09E376| db $0E, $07, $63 ; SPRITE 63   | xy: { 0x070, 0x0E0, U } | s: 0x00
@@ -18555,12 +19426,14 @@ RoomData_Sprites_Room0085:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D73A| dw RoomData_Sprites_Room0086.
 RoomData_Sprites_Room0086:
 |09E395| db $01 ; Layered OAM
 |09E396| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D73C| dw RoomData_Sprites_Room0087.
 RoomData_Sprites_Room0087:
 |09E397| db $00 ; Unlayered OAM
 |09E398| db $05, $14, $18 ; SPRITE 18   | xy: { 0x140, 0x050, U } | s: 0x00
@@ -18580,6 +19453,7 @@ RoomData_Sprites_Room0087:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D740| dw RoomData_Sprites_Room0089.
 RoomData_Sprites_Room0089:
 |09E3C0| db $00 ; Unlayered OAM
 |09E3C1| db $0A, $10, $E3 ; SPRITE E3   | xy: { 0x100, 0x0A0, U } | s: 0x00
@@ -18588,6 +19462,7 @@ RoomData_Sprites_Room0089:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D744| dw RoomData_Sprites_Room008B.
 RoomData_Sprites_Room008B:
 |09E3C8| db $00 ; Unlayered OAM
 |09E3C9| db $07, $15, $93 ; SPRITE 93   | xy: { 0x150, 0x070, U } | s: 0x00
@@ -18602,6 +19477,7 @@ RoomData_Sprites_Room008B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D746| dw RoomData_Sprites_Room008C.
 RoomData_Sprites_Room008C:
 |09E3E2| db $00 ; Unlayered OAM
 |09E3E3| db $03, $1A, $06 ; SPRITE 06   | xy: { 0x1A0, 0x030, U } | s: 0x00
@@ -18624,6 +19500,7 @@ RoomData_Sprites_Room008C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D748| dw RoomData_Sprites_Room008D.
 RoomData_Sprites_Room008D:
 |09E414| db $00 ; Unlayered OAM
 |09E415| db $08, $E7, $14 ; OVERLORD 14 | xy: { 0x070, 0x080, U }
@@ -18643,6 +19520,7 @@ RoomData_Sprites_Room008D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D74A| dw RoomData_Sprites_Room008E.
 RoomData_Sprites_Room008E:
 |09E43D| db $00 ; Unlayered OAM
 |09E43E| db $02, $1B, $A1 ; SPRITE A1   | xy: { 0x1B0, 0x020, U } | s: 0x00
@@ -18657,6 +19535,7 @@ RoomData_Sprites_Room008E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D74E| dw RoomData_Sprites_Room0090.
 RoomData_Sprites_Room0090:
 |09E457| db $00 ; Unlayered OAM
 |09E458| db $15, $07, $BD ; SPRITE BD   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -18664,6 +19543,7 @@ RoomData_Sprites_Room0090:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D750| dw RoomData_Sprites_Room0091.
 RoomData_Sprites_Room0091:
 |09E45C| db $00 ; Unlayered OAM
 |09E45D| db $04, $18, $1E ; SPRITE 1E   | xy: { 0x180, 0x040, U } | s: 0x00
@@ -18677,6 +19557,7 @@ RoomData_Sprites_Room0091:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D752| dw RoomData_Sprites_Room0092.
 RoomData_Sprites_Room0092:
 |09E473| db $00 ; Unlayered OAM
 |09E474| db $09, $18, $1E ; SPRITE 1E   | xy: { 0x180, 0x090, U } | s: 0x00
@@ -18695,6 +19576,7 @@ RoomData_Sprites_Room0092:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D754| dw RoomData_Sprites_Room0093.
 RoomData_Sprites_Room0093:
 |09E499| db $00 ; Unlayered OAM
 |09E49A| db $09, $09, $C5 ; SPRITE C5   | xy: { 0x090, 0x090, U } | s: 0x00
@@ -18709,6 +19591,7 @@ RoomData_Sprites_Room0093:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D758| dw RoomData_Sprites_Room0095.
 RoomData_Sprites_Room0095:
 |09E4B3| db $00 ; Unlayered OAM
 |09E4B4| db $0C, $16, $43 ; SPRITE 43   | xy: { 0x160, 0x0C0, U } | s: 0x00
@@ -18720,6 +19603,7 @@ RoomData_Sprites_Room0095:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D75A| dw RoomData_Sprites_Room0096.
 RoomData_Sprites_Room0096:
 |09E4C4| db $00 ; Unlayered OAM
 |09E4C5| db $0B, $08, $7E ; SPRITE 7E   | xy: { 0x080, 0x0B0, U } | s: 0x00
@@ -18731,6 +19615,7 @@ RoomData_Sprites_Room0096:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D75C| dw RoomData_Sprites_Room0097.
 RoomData_Sprites_Room0097:
 |09E4D5| db $00 ; Unlayered OAM
 |09E4D6| db $0F, $EF, $15 ; OVERLORD 15 | xy: { 0x0F0, 0x0F0, U }
@@ -18738,6 +19623,7 @@ RoomData_Sprites_Room0097:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D75E| dw RoomData_Sprites_Room0098.
 RoomData_Sprites_Room0098:
 |09E4DA| db $00 ; Unlayered OAM
 |09E4DB| db $13, $10, $8F ; SPRITE 8F   | xy: { 0x100, 0x130, U } | s: 0x00
@@ -18749,6 +19635,7 @@ RoomData_Sprites_Room0098:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D760| dw RoomData_Sprites_Room0099.
 RoomData_Sprites_Room0099:
 |09E4EB| db $00 ; Unlayered OAM
 |09E4EC| db $06, $15, $15 ; SPRITE 15   | xy: { 0x150, 0x060, U } | s: 0x00
@@ -18766,6 +19653,7 @@ RoomData_Sprites_Room0099:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D764| dw RoomData_Sprites_Room009B.
 RoomData_Sprites_Room009B:
 |09E50E| db $00 ; Unlayered OAM
 |09E50F| db $08, $06, $1E ; SPRITE 1E   | xy: { 0x060, 0x080, U } | s: 0x00
@@ -18785,6 +19673,7 @@ RoomData_Sprites_Room009B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D766| dw RoomData_Sprites_Room009C.
 RoomData_Sprites_Room009C:
 |09E537| db $00 ; Unlayered OAM
 |09E538| db $09, $13, $26 ; SPRITE 26   | xy: { 0x130, 0x090, U } | s: 0x00
@@ -18798,6 +19687,7 @@ RoomData_Sprites_Room009C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D768| dw RoomData_Sprites_Room009D.
 RoomData_Sprites_Room009D:
 |09E54E| db $00 ; Unlayered OAM
 |09E54F| db $06, $1C, $1E ; SPRITE 1E   | xy: { 0x1C0, 0x060, U } | s: 0x00
@@ -18813,6 +19703,7 @@ RoomData_Sprites_Room009D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D76A| dw RoomData_Sprites_Room009E.
 RoomData_Sprites_Room009E:
 |09E56B| db $00 ; Unlayered OAM
 |09E56C| db $05, $18, $23 ; SPRITE 23   | xy: { 0x180, 0x050, U } | s: 0x00
@@ -18824,6 +19715,7 @@ RoomData_Sprites_Room009E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D76C| dw RoomData_Sprites_Room009F.
 RoomData_Sprites_Room009F:
 |09E57C| db $00 ; Unlayered OAM
 |09E57D| db $12, $04, $9D ; SPRITE 9D   | xy: { 0x040, 0x120, U } | s: 0x00
@@ -18836,6 +19728,7 @@ RoomData_Sprites_Room009F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D76E| dw RoomData_Sprites_Room00A0.
 RoomData_Sprites_Room00A0:
 |09E590| db $00 ; Unlayered OAM
 |09E591| db $08, $03, $C5 ; SPRITE C5   | xy: { 0x030, 0x080, U } | s: 0x00
@@ -18845,6 +19738,7 @@ RoomData_Sprites_Room00A0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D770| dw RoomData_Sprites_Room00A1.
 RoomData_Sprites_Room00A1:
 |09E59B| db $00 ; Unlayered OAM
 |09E59C| db $08, $0A, $1E ; SPRITE 1E   | xy: { 0x0A0, 0x080, U } | s: 0x00
@@ -18860,12 +19754,14 @@ RoomData_Sprites_Room00A1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D774| dw RoomData_Sprites_Room00A3.
 RoomData_Sprites_Room00A3:
 |09E5B8| db $00 ; Unlayered OAM
 |09E5B9| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D776| dw RoomData_Sprites_Room00A4.
 RoomData_Sprites_Room00A4:
 |09E5BA| db $00 ; Unlayered OAM
 |09E5BB| db $15, $07, $CB ; SPRITE CB   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -18875,6 +19771,7 @@ RoomData_Sprites_Room00A4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D778| dw RoomData_Sprites_Room00A5.
 RoomData_Sprites_Room00A5:
 |09E5C5| db $00 ; Unlayered OAM
 |09E5C6| db $05, $16, $9B ; SPRITE 9B   | xy: { 0x160, 0x050, U } | s: 0x00
@@ -18893,6 +19790,7 @@ RoomData_Sprites_Room00A5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D77A| dw RoomData_Sprites_Room00A6.
 RoomData_Sprites_Room00A6:
 |09E5EB| db $00 ; Unlayered OAM
 |09E5EC| db $0F, $EF, $15 ; OVERLORD 15 | xy: { 0x0F0, 0x0F0, U }
@@ -18901,6 +19799,7 @@ RoomData_Sprites_Room00A6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D77C| dw RoomData_Sprites_Room00A7.
 RoomData_Sprites_Room00A7:
 |09E5F3| db $00 ; Unlayered OAM
 |09E5F4| db $08, $06, $E3 ; SPRITE E3   | xy: { 0x060, 0x080, U } | s: 0x00
@@ -18909,6 +19808,7 @@ RoomData_Sprites_Room00A7:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D77E| dw RoomData_Sprites_Room00A8.
 RoomData_Sprites_Room00A8:
 |09E5FB| db $01 ; Layered OAM
 |09E5FC| db $0E, $16, $A7 ; SPRITE A7   | xy: { 0x160, 0x0E0, U } | s: 0x00
@@ -18920,6 +19820,7 @@ RoomData_Sprites_Room00A8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D780| dw RoomData_Sprites_Room00A9.
 RoomData_Sprites_Room00A9:
 |09E60C| db $00 ; Unlayered OAM
 |09E60D| db $85, $09, $83 ; SPRITE 83   | xy: { 0x090, 0x050, L } | s: 0x00
@@ -18934,6 +19835,7 @@ RoomData_Sprites_Room00A9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D782| dw RoomData_Sprites_Room00AA.
 RoomData_Sprites_Room00AA:
 |09E626| db $01 ; Layered OAM
 |09E627| db $06, $18, $15 ; SPRITE 15   | xy: { 0x180, 0x060, U } | s: 0x00
@@ -18946,6 +19848,7 @@ RoomData_Sprites_Room00AA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D784| dw RoomData_Sprites_Room00AB.
 RoomData_Sprites_Room00AB:
 |09E63A| db $00 ; Unlayered OAM
 |09E63B| db $18, $04, $1E ; SPRITE 1E   | xy: { 0x040, 0x180, U } | s: 0x00
@@ -18960,6 +19863,7 @@ RoomData_Sprites_Room00AB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D786| dw RoomData_Sprites_Room00AC.
 RoomData_Sprites_Room00AC:
 |09E654| db $00 ; Unlayered OAM
 |09E655| db $15, $19, $CE ; SPRITE CE   | xy: { 0x190, 0x150, U } | s: 0x00
@@ -18967,6 +19871,7 @@ RoomData_Sprites_Room00AC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D78A| dw RoomData_Sprites_Room00AE.
 RoomData_Sprites_Room00AE:
 |09E659| db $00 ; Unlayered OAM
 |09E65A| db $07, $13, $24 ; SPRITE 24   | xy: { 0x130, 0x070, U } | s: 0x00
@@ -18975,6 +19880,7 @@ RoomData_Sprites_Room00AE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D78C| dw RoomData_Sprites_Room00AF.
 RoomData_Sprites_Room00AF:
 |09E661| db $00 ; Unlayered OAM
 |09E662| db $08, $0A, $7E ; SPRITE 7E   | xy: { 0x0A0, 0x080, U } | s: 0x00
@@ -18982,6 +19888,7 @@ RoomData_Sprites_Room00AF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D78E| dw RoomData_Sprites_Room00B0.
 RoomData_Sprites_Room00B0:
 |09E666| db $00 ; Unlayered OAM
 |09E667| db $07, $07, $43 ; SPRITE 43   | xy: { 0x070, 0x070, U } | s: 0x00
@@ -19002,6 +19909,7 @@ RoomData_Sprites_Room00B0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D790| dw RoomData_Sprites_Room00B1.
 RoomData_Sprites_Room00B1:
 |09E692| db $00 ; Unlayered OAM
 |09E693| db $07, $15, $C5 ; SPRITE C5   | xy: { 0x150, 0x070, U } | s: 0x00
@@ -19018,6 +19926,7 @@ RoomData_Sprites_Room00B1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D792| dw RoomData_Sprites_Room00B2.
 RoomData_Sprites_Room00B2:
 |09E6B2| db $01 ; Layered OAM
 |09E6B3| db $88, $14, $9B ; SPRITE 9B   | xy: { 0x140, 0x080, L } | s: 0x00
@@ -19038,6 +19947,7 @@ RoomData_Sprites_Room00B2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D794| dw RoomData_Sprites_Room00B3.
 RoomData_Sprites_Room00B3:
 |09E6DE| db $00 ; Unlayered OAM
 |09E6DF| db $15, $03, $A7 ; SPRITE A7   | xy: { 0x030, 0x150, U } | s: 0x00
@@ -19049,6 +19959,7 @@ RoomData_Sprites_Room00B3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D798| dw RoomData_Sprites_Room00B5.
 RoomData_Sprites_Room00B5:
 |09E6EF| db $00 ; Unlayered OAM
 |09E6F0| db $0A, $16, $7E ; SPRITE 7E   | xy: { 0x160, 0x0A0, U } | s: 0x00
@@ -19058,6 +19969,7 @@ RoomData_Sprites_Room00B5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D79A| dw RoomData_Sprites_Room00B6.
 RoomData_Sprites_Room00B6:
 |09E6FA| db $00 ; Unlayered OAM
 |09E6FB| db $07, $06, $CA ; SPRITE CA   | xy: { 0x060, 0x070, U } | s: 0x00
@@ -19074,6 +19986,7 @@ RoomData_Sprites_Room00B6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D79C| dw RoomData_Sprites_Room00B7.
 RoomData_Sprites_Room00B7:
 |09E71A| db $00 ; Unlayered OAM
 |09E71B| db $09, $04, $5F ; SPRITE 5F   | xy: { 0x040, 0x090, U } | s: 0x00
@@ -19082,6 +19995,7 @@ RoomData_Sprites_Room00B7:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D79E| dw RoomData_Sprites_Room00B8.
 RoomData_Sprites_Room00B8:
 |09E722| db $00 ; Unlayered OAM
 |09E723| db $0B, $15, $4E ; SPRITE 4E   | xy: { 0x150, 0x0B0, U } | s: 0x00
@@ -19094,6 +20008,7 @@ RoomData_Sprites_Room00B8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A0| dw RoomData_Sprites_Room00B9.
 RoomData_Sprites_Room00B9:
 |09E736| db $01 ; Layered OAM
 |09E737| db $85, $F1, $03 ; OVERLORD 03 | xy: { 0x110, 0x050, L }
@@ -19101,6 +20016,7 @@ RoomData_Sprites_Room00B9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A2| dw RoomData_Sprites_Room00BA.
 RoomData_Sprites_Room00BA:
 |09E73B| db $00 ; Unlayered OAM
 |09E73C| db $04, $14, $A7 ; SPRITE A7   | xy: { 0x140, 0x040, U } | s: 0x00
@@ -19114,6 +20030,7 @@ RoomData_Sprites_Room00BA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A4| dw RoomData_Sprites_Room00BB.
 RoomData_Sprites_Room00BB:
 |09E752| db $00 ; Unlayered OAM
 |09E753| db $04, $1B, $A6 ; SPRITE A6   | xy: { 0x1B0, 0x040, U } | s: 0x00
@@ -19131,6 +20048,7 @@ RoomData_Sprites_Room00BB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A6| dw RoomData_Sprites_Room00BC.
 RoomData_Sprites_Room00BC:
 |09E775| db $00 ; Unlayered OAM
 |09E776| db $05, $06, $A5 ; SPRITE A5   | xy: { 0x060, 0x050, U } | s: 0x00
@@ -19149,12 +20067,14 @@ RoomData_Sprites_Room00BC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7A8| dw RoomData_Sprites_Room00BD.
 RoomData_Sprites_Room00BD:
 |09E79B| db $00 ; Unlayered OAM
 |09E79C| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7AA| dw RoomData_Sprites_Room00BE.
 RoomData_Sprites_Room00BE:
 |09E79D| db $00 ; Unlayered OAM
 |09E79E| db $08, $17, $15 ; SPRITE 15   | xy: { 0x170, 0x080, U } | s: 0x00
@@ -19168,6 +20088,7 @@ RoomData_Sprites_Room00BE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7AC| dw RoomData_Sprites_Room00BF.
 RoomData_Sprites_Room00BF:
 |09E7B4| db $00 ; Unlayered OAM
 |09E7B5| db $18, $0B, $1E ; SPRITE 1E   | xy: { 0x0B0, 0x180, U } | s: 0x00
@@ -19176,6 +20097,7 @@ RoomData_Sprites_Room00BF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7AE| dw RoomData_Sprites_Room00C0.
 RoomData_Sprites_Room00C0:
 |09E7BC| db $00 ; Unlayered OAM
 |09E7BD| db $05, $17, $41 ; SPRITE 41   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -19191,6 +20113,7 @@ RoomData_Sprites_Room00C0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B0| dw RoomData_Sprites_Room00C1.
 RoomData_Sprites_Room00C1:
 |09E7D9| db $00 ; Unlayered OAM
 |09E7DA| db $17, $15, $1E ; SPRITE 1E   | xy: { 0x150, 0x170, U } | s: 0x00
@@ -19210,6 +20133,7 @@ RoomData_Sprites_Room00C1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B2| dw RoomData_Sprites_Room00C2.
 RoomData_Sprites_Room00C2:
 |09E802| db $01 ; Layered OAM
 |09E803| db $8B, $15, $80 ; SPRITE 80   | xy: { 0x150, 0x0B0, L } | s: 0x00
@@ -19224,6 +20148,7 @@ RoomData_Sprites_Room00C2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B4| dw RoomData_Sprites_Room00C3.
 RoomData_Sprites_Room00C3:
 |09E81C| db $00 ; Unlayered OAM
 |09E81D| db $06, $05, $C5 ; SPRITE C5   | xy: { 0x050, 0x060, U } | s: 0x00
@@ -19238,6 +20163,7 @@ RoomData_Sprites_Room00C3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B6| dw RoomData_Sprites_Room00C4.
 RoomData_Sprites_Room00C4:
 |09E836| db $00 ; Unlayered OAM
 |09E837| db $0A, $0B, $1E ; SPRITE 1E   | xy: { 0x0B0, 0x0A0, U } | s: 0x00
@@ -19254,6 +20180,7 @@ RoomData_Sprites_Room00C4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7B8| dw RoomData_Sprites_Room00C5.
 RoomData_Sprites_Room00C5:
 |09E856| db $00 ; Unlayered OAM
 |09E857| db $09, $0E, $96 ; SPRITE 96   | xy: { 0x0E0, 0x090, U } | s: 0x00
@@ -19268,6 +20195,7 @@ RoomData_Sprites_Room00C5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7BA| dw RoomData_Sprites_Room00C6.
 RoomData_Sprites_Room00C6:
 |09E870| db $00 ; Unlayered OAM
 |09E871| db $04, $0B, $A7 ; SPRITE A7   | xy: { 0x0B0, 0x040, U } | s: 0x00
@@ -19281,6 +20209,7 @@ RoomData_Sprites_Room00C6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7BE| dw RoomData_Sprites_Room00C8.
 RoomData_Sprites_Room00C8:
 |09E887| db $00 ; Unlayered OAM
 |09E888| db $15, $14, $53 ; SPRITE 53   | xy: { 0x140, 0x150, U } | s: 0x00
@@ -19294,6 +20223,7 @@ RoomData_Sprites_Room00C8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7C0| dw RoomData_Sprites_Room00C9.
 RoomData_Sprites_Room00C9:
 |09E89E| db $00 ; Unlayered OAM
 |09E89F| db $05, $10, $4F ; SPRITE 4F   | xy: { 0x100, 0x050, U } | s: 0x00
@@ -19303,6 +20233,7 @@ RoomData_Sprites_Room00C9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7C4| dw RoomData_Sprites_Room00CB.
 RoomData_Sprites_Room00CB:
 |09E8A9| db $01 ; Layered OAM
 |09E8AA| db $04, $14, $D1 ; SPRITE D1   | xy: { 0x140, 0x040, U } | s: 0x00
@@ -19321,6 +20252,7 @@ RoomData_Sprites_Room00CB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7C6| dw RoomData_Sprites_Room00CC.
 RoomData_Sprites_Room00CC:
 |09E8CF| db $01 ; Layered OAM
 |09E8D0| db $04, $13, $80 ; SPRITE 80   | xy: { 0x130, 0x040, U } | s: 0x00
@@ -19341,6 +20273,7 @@ RoomData_Sprites_Room00CC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7CA| dw RoomData_Sprites_Room00CE.
 RoomData_Sprites_Room00CE:
 |09E8FB| db $00 ; Unlayered OAM
 |09E8FC| db $05, $16, $23 ; SPRITE 23   | xy: { 0x160, 0x050, U } | s: 0x00
@@ -19355,6 +20288,7 @@ RoomData_Sprites_Room00CE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7CE| dw RoomData_Sprites_Room00D0.
 RoomData_Sprites_Room00D0:
 |09E915| db $00 ; Unlayered OAM
 |09E916| db $05, $0B, $6F ; SPRITE 6F   | xy: { 0x0B0, 0x050, U } | s: 0x00
@@ -19372,6 +20306,7 @@ RoomData_Sprites_Room00D0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7D0| dw RoomData_Sprites_Room00D1.
 RoomData_Sprites_Room00D1:
 |09E938| db $00 ; Unlayered OAM
 |09E939| db $06, $14, $61 ; SPRITE 61   | xy: { 0x140, 0x060, U } | s: 0x00
@@ -19386,6 +20321,7 @@ RoomData_Sprites_Room00D1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7D2| dw RoomData_Sprites_Room00D2.
 RoomData_Sprites_Room00D2:
 |09E952| db $00 ; Unlayered OAM
 |09E953| db $06, $18, $9B ; SPRITE 9B   | xy: { 0x180, 0x060, U } | s: 0x00
@@ -19402,6 +20338,7 @@ RoomData_Sprites_Room00D2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7D8| dw RoomData_Sprites_Room00D5.
 RoomData_Sprites_Room00D5:
 |09E972| db $00 ; Unlayered OAM
 |09E973| db $09, $0E, $96 ; SPRITE 96   | xy: { 0x0E0, 0x090, U } | s: 0x00
@@ -19413,6 +20350,7 @@ RoomData_Sprites_Room00D5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7DA| dw RoomData_Sprites_Room00D6.
 RoomData_Sprites_Room00D6:
 |09E983| db $00 ; Unlayered OAM
 |09E984| db $02, $07, $97 ; SPRITE 97   | xy: { 0x070, 0x020, U } | s: 0x00
@@ -19422,6 +20360,7 @@ RoomData_Sprites_Room00D6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7DE| dw RoomData_Sprites_Room00D8.
 RoomData_Sprites_Room00D8:
 |09E98E| db $00 ; Unlayered OAM
 |09E98F| db $05, $17, $84 ; SPRITE 84   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -19439,6 +20378,7 @@ RoomData_Sprites_Room00D8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E0| dw RoomData_Sprites_Room00D9.
 RoomData_Sprites_Room00D9:
 |09E9B1| db $00 ; Unlayered OAM
 |09E9B2| db $14, $EC, $02 ; OVERLORD 02 | xy: { 0x0C0, 0x140, U }
@@ -19449,6 +20389,7 @@ RoomData_Sprites_Room00D9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E2| dw RoomData_Sprites_Room00DA.
 RoomData_Sprites_Room00DA:
 |09E9BF| db $00 ; Unlayered OAM
 |09E9C0| db $18, $07, $15 ; SPRITE 15   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -19457,6 +20398,7 @@ RoomData_Sprites_Room00DA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E4| dw RoomData_Sprites_Room00DB.
 RoomData_Sprites_Room00DB:
 |09E9C7| db $01 ; Layered OAM
 |09E9C8| db $04, $03, $D1 ; SPRITE D1   | xy: { 0x030, 0x040, U } | s: 0x00
@@ -19470,6 +20412,7 @@ RoomData_Sprites_Room00DB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7E6| dw RoomData_Sprites_Room00DC.
 RoomData_Sprites_Room00DC:
 |09E9DE| db $01 ; Layered OAM
 |09E9DF| db $8A, $09, $A5 ; SPRITE A5   | xy: { 0x090, 0x0A0, L } | s: 0x00
@@ -19487,6 +20430,7 @@ RoomData_Sprites_Room00DC:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7EA| dw RoomData_Sprites_Room00DE.
 RoomData_Sprites_Room00DE:
 |09EA01| db $00 ; Unlayered OAM
 |09EA02| db $05, $17, $A3 ; SPRITE A3   | xy: { 0x170, 0x050, U } | s: 0x00
@@ -19496,6 +20440,7 @@ RoomData_Sprites_Room00DE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7EC| dw RoomData_Sprites_Room00DF.
 RoomData_Sprites_Room00DF:
 |09EA0C| db $00 ; Unlayered OAM
 |09EA0D| db $95, $0C, $18 ; SPRITE 18   | xy: { 0x0C0, 0x150, L } | s: 0x00
@@ -19504,6 +20449,7 @@ RoomData_Sprites_Room00DF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7EE| dw RoomData_Sprites_Room00E0.
 RoomData_Sprites_Room00E0:
 |09EA14| db $00 ; Unlayered OAM
 |09EA15| db $06, $04, $6A ; SPRITE 6A   | xy: { 0x040, 0x060, U } | s: 0x00
@@ -19514,6 +20460,7 @@ RoomData_Sprites_Room00E0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F0| dw RoomData_Sprites_Room00E1.
 RoomData_Sprites_Room00E1:
 |09EA22| db $00 ; Unlayered OAM
 |09EA23| db $0D, $17, $EB ; SPRITE EB   | xy: { 0x170, 0x0D0, U } | s: 0x00
@@ -19522,6 +20469,7 @@ RoomData_Sprites_Room00E1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F2| dw RoomData_Sprites_Room00E2.
 RoomData_Sprites_Room00E2:
 |09EA2A| db $00 ; Unlayered OAM
 |09EA2B| db $06, $07, $E3 ; SPRITE E3   | xy: { 0x070, 0x060, U } | s: 0x00
@@ -19533,6 +20481,7 @@ RoomData_Sprites_Room00E2:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F4| dw RoomData_Sprites_Room00E3.
 RoomData_Sprites_Room00E3:
 |09EA3B| db $00 ; Unlayered OAM
 |09EA3C| db $85, $17, $3A ; SPRITE 3A   | xy: { 0x170, 0x050, L } | s: 0x00
@@ -19540,6 +20489,7 @@ RoomData_Sprites_Room00E3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F6| dw RoomData_Sprites_Room00E4.
 RoomData_Sprites_Room00E4:
 |09EA40| db $00 ; Unlayered OAM
 |09EA41| db $07, $19, $6F ; SPRITE 6F   | xy: { 0x190, 0x070, U } | s: 0x00
@@ -19550,6 +20500,7 @@ RoomData_Sprites_Room00E4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7F8| dw RoomData_Sprites_Room00E5.
 RoomData_Sprites_Room00E5:
 |09EA4E| db $00 ; Unlayered OAM
 |09EA4F| db $09, $0F, $6F ; SPRITE 6F   | xy: { 0x0F0, 0x090, U } | s: 0x00
@@ -19562,6 +20513,7 @@ RoomData_Sprites_Room00E5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7FA| dw RoomData_Sprites_Room00E6.
 RoomData_Sprites_Room00E6:
 |09EA62| db $00 ; Unlayered OAM
 |09EA63| db $0B, $1B, $6F ; SPRITE 6F   | xy: { 0x1B0, 0x0B0, U } | s: 0x00
@@ -19573,6 +20525,7 @@ RoomData_Sprites_Room00E6:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7FC| dw RoomData_Sprites_Room00E7.
 RoomData_Sprites_Room00E7:
 |09EA73| db $00 ; Unlayered OAM
 |09EA74| db $04, $10, $6F ; SPRITE 6F   | xy: { 0x100, 0x040, U } | s: 0x00
@@ -19586,6 +20539,7 @@ RoomData_Sprites_Room00E7:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D7FE| dw RoomData_Sprites_Room00E8.
 RoomData_Sprites_Room00E8:
 |09EA8A| db $00 ; Unlayered OAM
 |09EA8B| db $05, $07, $26 ; SPRITE 26   | xy: { 0x070, 0x050, U } | s: 0x00
@@ -19596,6 +20550,7 @@ RoomData_Sprites_Room00E8:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D802| dw RoomData_Sprites_Room00EA.
 RoomData_Sprites_Room00EA:
 |09EA98| db $00 ; Unlayered OAM
 |09EA99| db $0B, $0B, $EB ; SPRITE EB   | xy: { 0x0B0, 0x0B0, U } | s: 0x00
@@ -19603,6 +20558,7 @@ RoomData_Sprites_Room00EA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D804| dw RoomData_Sprites_Room00EB.
 RoomData_Sprites_Room00EB:
 |09EA9D| db $00 ; Unlayered OAM
 |09EA9E| db $14, $17, $93 ; SPRITE 93   | xy: { 0x170, 0x140, U } | s: 0x00
@@ -19610,6 +20566,7 @@ RoomData_Sprites_Room00EB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D80A| dw RoomData_Sprites_Room00EE.
 RoomData_Sprites_Room00EE:
 |09EAA2| db $00 ; Unlayered OAM
 |09EAA3| db $04, $10, $18 ; SPRITE 18   | xy: { 0x100, 0x040, U } | s: 0x00
@@ -19621,6 +20578,7 @@ RoomData_Sprites_Room00EE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D80C| dw RoomData_Sprites_Room00EF.
 RoomData_Sprites_Room00EF:
 |09EAB3| db $00 ; Unlayered OAM
 |09EAB4| db $09, $17, $18 ; SPRITE 18   | xy: { 0x170, 0x090, U } | s: 0x00
@@ -19631,6 +20589,7 @@ RoomData_Sprites_Room00EF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D80E| dw RoomData_Sprites_Room00F0.
 RoomData_Sprites_Room00F0:
 |09EAC1| db $00 ; Unlayered OAM
 |09EAC2| db $03, $09, $6F ; SPRITE 6F   | xy: { 0x090, 0x030, U } | s: 0x00
@@ -19647,6 +20606,7 @@ RoomData_Sprites_Room00F0:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D810| dw RoomData_Sprites_Room00F1.
 RoomData_Sprites_Room00F1:
 |09EAE1| db $00 ; Unlayered OAM
 |09EAE2| db $10, $19, $6F ; SPRITE 6F   | xy: { 0x190, 0x100, U } | s: 0x00
@@ -19663,6 +20623,7 @@ RoomData_Sprites_Room00F1:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D814| dw RoomData_Sprites_Room00F3.
 RoomData_Sprites_Room00F3:
 |09EB01| db $00 ; Unlayered OAM
 |09EB02| db $14, $06, $78 ; SPRITE 78   | xy: { 0x060, 0x140, U } | s: 0x00
@@ -19670,6 +20631,7 @@ RoomData_Sprites_Room00F3:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D816| dw RoomData_Sprites_Room00F4.
 RoomData_Sprites_Room00F4:
 |09EB06| db $00 ; Unlayered OAM
 |09EB07| db $14, $17, $32 ; SPRITE 32   | xy: { 0x170, 0x140, U } | s: 0x00
@@ -19677,6 +20639,7 @@ RoomData_Sprites_Room00F4:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D818| dw RoomData_Sprites_Room00F5.
 RoomData_Sprites_Room00F5:
 |09EB0B| db $00 ; Unlayered OAM
 |09EB0C| db $14, $08, $32 ; SPRITE 32   | xy: { 0x080, 0x140, U } | s: 0x00
@@ -19684,6 +20647,7 @@ RoomData_Sprites_Room00F5:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D820| dw RoomData_Sprites_Room00F9.
 RoomData_Sprites_Room00F9:
 |09EB10| db $00 ; Unlayered OAM
 |09EB11| db $05, $1A, $18 ; SPRITE 18   | xy: { 0x1A0, 0x050, U } | s: 0x00
@@ -19694,6 +20658,7 @@ RoomData_Sprites_Room00F9:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D822| dw RoomData_Sprites_Room00FA.
 RoomData_Sprites_Room00FA:
 |09EB1E| db $00 ; Unlayered OAM
 |09EB1F| db $0E, $17, $E3 ; SPRITE E3   | xy: { 0x170, 0x0E0, U } | s: 0x00
@@ -19703,6 +20668,7 @@ RoomData_Sprites_Room00FA:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D824| dw RoomData_Sprites_Room00FB.
 RoomData_Sprites_Room00FB:
 |09EB29| db $00 ; Unlayered OAM
 |09EB2A| db $0D, $17, $93 ; SPRITE 93   | xy: { 0x170, 0x0D0, U } | s: 0x00
@@ -19712,12 +20678,14 @@ RoomData_Sprites_Room00FB:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D826| dw RoomData_Sprites_Room00FC.
 RoomData_Sprites_Room00FC:
 |09EB34| db $00 ; Unlayered OAM
 |09EB35| db $FF ; END
 
 ;===================================================================================================
 
+; The pointer table entry is |09D828| dw RoomData_Sprites_Room00FD.
 RoomData_Sprites_Room00FD:
 |09EB36| db $00 ; Unlayered OAM
 |09EB37| db $0E, $09, $18 ; SPRITE 18   | xy: { 0x090, 0x0E0, U } | s: 0x00
@@ -19729,6 +20697,7 @@ RoomData_Sprites_Room00FD:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D82A| dw RoomData_Sprites_Room00FE.
 RoomData_Sprites_Room00FE:
 |09EB47| db $00 ; Unlayered OAM
 |09EB48| db $12, $16, $18 ; SPRITE 18   | xy: { 0x160, 0x120, U } | s: 0x00
@@ -19740,6 +20709,7 @@ RoomData_Sprites_Room00FE:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D82C| dw RoomData_Sprites_Room00FF.
 RoomData_Sprites_Room00FF:
 |09EB58| db $00 ; Unlayered OAM
 |09EB59| db $04, $07, $BB ; SPRITE BB   | xy: { 0x070, 0x040, U } | s: 0x00
@@ -19747,6 +20717,7 @@ RoomData_Sprites_Room00FF:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D82E| dw RoomData_Sprites_Room0100.
 RoomData_Sprites_Room0100:
 |09EB5D| db $00 ; Unlayered OAM
 |09EB5E| db $1B, $0B, $BB ; SPRITE BB   | xy: { 0x0B0, 0x1B0, U } | s: 0x00
@@ -19754,6 +20725,7 @@ RoomData_Sprites_Room0100:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D830| dw RoomData_Sprites_Room0101.
 RoomData_Sprites_Room0101:
 |09EB62| db $00 ; Unlayered OAM
 |09EB63| db $13, $08, $33 ; SPRITE 33   | xy: { 0x080, 0x130, U } | s: 0x00
@@ -19761,6 +20733,7 @@ RoomData_Sprites_Room0101:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D832| dw RoomData_Sprites_Room0102.
 RoomData_Sprites_Room0102:
 |09EB67| db $00 ; Unlayered OAM
 |09EB68| db $18, $03, $1F ; SPRITE 1F   | xy: { 0x030, 0x180, U } | s: 0x00
@@ -19768,6 +20741,7 @@ RoomData_Sprites_Room0102:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D834| dw RoomData_Sprites_Room0103.
 RoomData_Sprites_Room0103:
 |09EB6C| db $00 ; Unlayered OAM
 |09EB6D| db $15, $06, $BC ; SPRITE BC   | xy: { 0x060, 0x150, U } | s: 0x00
@@ -19777,6 +20751,7 @@ RoomData_Sprites_Room0103:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D836| dw RoomData_Sprites_Room0104.
 RoomData_Sprites_Room0104:
 |09EB77| db $00 ; Unlayered OAM
 |09EB78| db $17, $1A, $73 ; SPRITE 73   | xy: { 0x1A0, 0x170, U } | s: 0x00
@@ -19784,6 +20759,7 @@ RoomData_Sprites_Room0104:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D838| dw RoomData_Sprites_Room0105.
 RoomData_Sprites_Room0105:
 |09EB7C| db $00 ; Unlayered OAM
 |09EB7D| db $18, $07, $16 ; SPRITE 16   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -19791,6 +20767,7 @@ RoomData_Sprites_Room0105:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D83A| dw RoomData_Sprites_Room0106.
 RoomData_Sprites_Room0106:
 |09EB81| db $00 ; Unlayered OAM
 |09EB82| db $1B, $08, $BB ; SPRITE BB   | xy: { 0x080, 0x1B0, U } | s: 0x00
@@ -19798,6 +20775,7 @@ RoomData_Sprites_Room0106:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D83C| dw RoomData_Sprites_Room0107.
 RoomData_Sprites_Room0107:
 |09EB86| db $00 ; Unlayered OAM
 |09EB87| db $15, $03, $3B ; SPRITE 3B   | xy: { 0x030, 0x150, U } | s: 0x00
@@ -19807,6 +20785,7 @@ RoomData_Sprites_Room0107:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D83E| dw RoomData_Sprites_Room0108.
 RoomData_Sprites_Room0108:
 |09EB91| db $00 ; Unlayered OAM
 |09EB92| db $16, $09, $0B ; SPRITE 0B   | xy: { 0x090, 0x160, U } | s: 0x00
@@ -19817,6 +20796,7 @@ RoomData_Sprites_Room0108:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D840| dw RoomData_Sprites_Room0109.
 RoomData_Sprites_Room0109:
 |09EB9F| db $00 ; Unlayered OAM
 |09EBA0| db $1B, $0A, $E9 ; SPRITE E9   | xy: { 0x0A0, 0x1B0, U } | s: 0x00
@@ -19824,6 +20804,7 @@ RoomData_Sprites_Room0109:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D842| dw RoomData_Sprites_Room010A.
 RoomData_Sprites_Room010A:
 |09EBA4| db $00 ; Unlayered OAM
 |09EBA5| db $04, $19, $16 ; SPRITE 16   | xy: { 0x190, 0x040, U } | s: 0x00
@@ -19831,6 +20812,7 @@ RoomData_Sprites_Room010A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D844| dw RoomData_Sprites_Room010B.
 RoomData_Sprites_Room010B:
 |09EBA9| db $00 ; Unlayered OAM
 |09EBAA| db $03, $0F, $06 ; SPRITE 06   | xy: { 0x0F0, 0x030, U } | s: 0x00
@@ -19844,6 +20826,7 @@ RoomData_Sprites_Room010B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D846| dw RoomData_Sprites_Room010C.
 RoomData_Sprites_Room010C:
 |09EBC0| db $00 ; Unlayered OAM
 |09EBC1| db $07, $17, $E3 ; SPRITE E3   | xy: { 0x170, 0x070, U } | s: 0x00
@@ -19858,6 +20841,7 @@ RoomData_Sprites_Room010C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D848| dw RoomData_Sprites_Room010D.
 RoomData_Sprites_Room010D:
 |09EBDA| db $00 ; Unlayered OAM
 |09EBDB| db $16, $05, $5B ; SPRITE 5B   | xy: { 0x050, 0x160, U } | s: 0x00
@@ -19866,6 +20850,7 @@ RoomData_Sprites_Room010D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D84A| dw RoomData_Sprites_Room010E.
 RoomData_Sprites_Room010E:
 |09EBE2| db $00 ; Unlayered OAM
 |09EBE3| db $06, $06, $28 ; SPRITE 28   | xy: { 0x060, 0x060, U } | s: 0x00
@@ -19874,6 +20859,7 @@ RoomData_Sprites_Room010E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D84C| dw RoomData_Sprites_Room010F.
 RoomData_Sprites_Room010F:
 |09EBEA| db $00 ; Unlayered OAM
 |09EBEB| db $15, $07, $BB ; SPRITE BB   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -19881,6 +20867,7 @@ RoomData_Sprites_Room010F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D84E| dw RoomData_Sprites_Room0110.
 RoomData_Sprites_Room0110:
 |09EBEF| db $00 ; Unlayered OAM
 |09EBF0| db $15, $07, $BB ; SPRITE BB   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -19888,6 +20875,7 @@ RoomData_Sprites_Room0110:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D850| dw RoomData_Sprites_Room0111.
 RoomData_Sprites_Room0111:
 |09EBF4| db $00 ; Unlayered OAM
 |09EBF5| db $1B, $0B, $65 ; SPRITE 65   | xy: { 0x0B0, 0x1B0, U } | s: 0x00
@@ -19895,6 +20883,7 @@ RoomData_Sprites_Room0111:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D852| dw RoomData_Sprites_Room0112.
 RoomData_Sprites_Room0112:
 |09EBF9| db $00 ; Unlayered OAM
 |09EBFA| db $0A, $07, $28 ; SPRITE 28   | xy: { 0x070, 0x0A0, U } | s: 0x00
@@ -19903,6 +20892,7 @@ RoomData_Sprites_Room0112:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D856| dw RoomData_Sprites_Room0114.
 RoomData_Sprites_Room0114:
 |09EC01| db $00 ; Unlayered OAM
 |09EC02| db $18, $07, $72 ; SPRITE 72   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -19911,6 +20901,7 @@ RoomData_Sprites_Room0114:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D858| dw RoomData_Sprites_Room0115.
 RoomData_Sprites_Room0115:
 |09EC09| db $00 ; Unlayered OAM
 |09EC0A| db $16, $17, $C8 ; SPRITE C8   | xy: { 0x170, 0x160, U } | s: 0x00
@@ -19923,6 +20914,7 @@ RoomData_Sprites_Room0115:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D85A| dw RoomData_Sprites_Room0116.
 RoomData_Sprites_Room0116:
 |09EC1D| db $00 ; Unlayered OAM
 |09EC1E| db $18, $17, $72 ; SPRITE 72   | xy: { 0x170, 0x180, U } | s: 0x00
@@ -19930,6 +20922,7 @@ RoomData_Sprites_Room0116:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D85E| dw RoomData_Sprites_Room0118.
 RoomData_Sprites_Room0118:
 |09EC22| db $00 ; Unlayered OAM
 |09EC23| db $1B, $19, $BB ; SPRITE BB   | xy: { 0x190, 0x1B0, U } | s: 0x00
@@ -19937,6 +20930,7 @@ RoomData_Sprites_Room0118:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D860| dw RoomData_Sprites_Room0119.
 RoomData_Sprites_Room0119:
 |09EC27| db $00 ; Unlayered OAM
 |09EC28| db $18, $0E, $29 ; SPRITE 29   | xy: { 0x0E0, 0x180, U } | s: 0x00
@@ -19944,6 +20938,7 @@ RoomData_Sprites_Room0119:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D862| dw RoomData_Sprites_Room011A.
 RoomData_Sprites_Room011A:
 |09EC2C| db $00 ; Unlayered OAM
 |09EC2D| db $17, $18, $28 ; SPRITE 28   | xy: { 0x180, 0x170, U } | s: 0x00
@@ -19951,6 +20946,7 @@ RoomData_Sprites_Room011A:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D864| dw RoomData_Sprites_Room011B.
 RoomData_Sprites_Room011B:
 |09EC31| db $00 ; Unlayered OAM
 |09EC32| db $09, $18, $EB ; SPRITE EB   | xy: { 0x180, 0x090, U } | s: 0x00
@@ -19959,6 +20955,7 @@ RoomData_Sprites_Room011B:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D866| dw RoomData_Sprites_Room011C.
 RoomData_Sprites_Room011C:
 |09EC39| db $00 ; Unlayered OAM
 |09EC3A| db $19, $09, $B5 ; SPRITE B5   | xy: { 0x090, 0x190, U } | s: 0x00
@@ -19966,6 +20963,7 @@ RoomData_Sprites_Room011C:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D86A| dw RoomData_Sprites_Room011E.
 RoomData_Sprites_Room011E:
 |09EC3E| db $00 ; Unlayered OAM
 |09EC3F| db $07, $05, $E3 ; SPRITE E3   | xy: { 0x050, 0x070, U } | s: 0x00
@@ -19977,6 +20975,7 @@ RoomData_Sprites_Room011E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D86C| dw RoomData_Sprites_Room011F.
 RoomData_Sprites_Room011F:
 |09EC4F| db $00 ; Unlayered OAM
 |09EC50| db $16, $17, $BB ; SPRITE BB   | xy: { 0x170, 0x160, U } | s: 0x00
@@ -19984,6 +20983,7 @@ RoomData_Sprites_Room011F:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D86E| dw RoomData_Sprites_Room0120.
 RoomData_Sprites_Room0120:
 |09EC54| db $00 ; Unlayered OAM
 |09EC55| db $07, $17, $B2 ; SPRITE B2   | xy: { 0x170, 0x070, U } | s: 0x00
@@ -19993,6 +20993,7 @@ RoomData_Sprites_Room0120:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D870| dw RoomData_Sprites_Room0121.
 RoomData_Sprites_Room0121:
 |09EC5F| db $00 ; Unlayered OAM
 |09EC60| db $17, $04, $1A ; SPRITE 1A   | xy: { 0x040, 0x170, U } | s: 0x00
@@ -20000,6 +21001,7 @@ RoomData_Sprites_Room0121:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D872| dw RoomData_Sprites_Room0122.
 RoomData_Sprites_Room0122:
 |09EC64| db $00 ; Unlayered OAM
 |09EC65| db $18, $07, $31 ; SPRITE 31   | xy: { 0x070, 0x180, U } | s: 0x00
@@ -20008,6 +21010,7 @@ RoomData_Sprites_Room0122:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D874| dw RoomData_Sprites_Room0123.
 RoomData_Sprites_Room0123:
 |09EC6C| db $00 ; Unlayered OAM
 |09EC6D| db $16, $03, $18 ; SPRITE 18   | xy: { 0x030, 0x160, U } | s: 0x00
@@ -20019,6 +21022,7 @@ RoomData_Sprites_Room0123:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D876| dw RoomData_Sprites_Room0124.
 RoomData_Sprites_Room0124:
 |09EC7D| db $00 ; Unlayered OAM
 |09EC7E| db $16, $08, $BB ; SPRITE BB   | xy: { 0x080, 0x160, U } | s: 0x00
@@ -20026,6 +21030,7 @@ RoomData_Sprites_Room0124:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D878| dw RoomData_Sprites_Room0125.
 RoomData_Sprites_Room0125:
 |09EC82| db $00 ; Unlayered OAM
 |09EC83| db $16, $08, $BB ; SPRITE BB   | xy: { 0x080, 0x160, U } | s: 0x00
@@ -20033,6 +21038,7 @@ RoomData_Sprites_Room0125:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D87A| dw RoomData_Sprites_Room0126.
 RoomData_Sprites_Room0126:
 |09EC87| db $00 ; Unlayered OAM
 |09EC88| db $15, $07, $E3 ; SPRITE E3   | xy: { 0x070, 0x150, U } | s: 0x00
@@ -20044,6 +21050,7 @@ RoomData_Sprites_Room0126:
 
 ;===================================================================================================
 
+; The pointer table entry is |09D87C| dw RoomData_Sprites_Room0127.
 RoomData_Sprites_Room0127:
 |09EC98| db $00 ; Unlayered OAM
 |09EC99| db $16, $07, $EB ; SPRITE EB   | xy: { 0x070, 0x160, U } | s: 0x00
@@ -20051,6 +21058,7 @@ RoomData_Sprites_Room0127:
 
 ;===================================================================================================
 
+; The pointer table entries are |09D630| dw RoomData_Sprites_Empty, |09D634| dw RoomData_Sprites_Empty, |09D638| dw RoomData_Sprites_Empty, |09D646| dw RoomData_Sprites_Empty, |09D64C| dw RoomData_Sprites_Empty, |09D64E| dw RoomData_Sprites_Empty, |09D65E| dw RoomData_Sprites_Empty, |09D668| dw RoomData_Sprites_Empty, |09D688| dw RoomData_Sprites_Empty, |09D68C| dw RoomData_Sprites_Empty, |09D6BE| dw RoomData_Sprites_Empty, |09D700| dw RoomData_Sprites_Empty, |09D70C| dw RoomData_Sprites_Empty, |09D70E| dw RoomData_Sprites_Empty, |09D71E| dw RoomData_Sprites_Empty, |09D720| dw RoomData_Sprites_Empty, |09D722| dw RoomData_Sprites_Empty, |09D73E| dw RoomData_Sprites_Empty, |09D742| dw RoomData_Sprites_Empty, |09D74C| dw RoomData_Sprites_Empty, |09D756| dw RoomData_Sprites_Empty, |09D762| dw RoomData_Sprites_Empty, |09D772| dw RoomData_Sprites_Empty, |09D788| dw RoomData_Sprites_Empty, |09D796| dw RoomData_Sprites_Empty, |09D7BC| dw RoomData_Sprites_Empty, |09D7C2| dw RoomData_Sprites_Empty, |09D7C8| dw RoomData_Sprites_Empty, |09D7CC| dw RoomData_Sprites_Empty, |09D7D4| dw RoomData_Sprites_Empty, |09D7D6| dw RoomData_Sprites_Empty, |09D7DC| dw RoomData_Sprites_Empty, |09D7E8| dw RoomData_Sprites_Empty, |09D800| dw RoomData_Sprites_Empty, |09D806| dw RoomData_Sprites_Empty, |09D808| dw RoomData_Sprites_Empty, |09D812| dw RoomData_Sprites_Empty, |09D81A| dw RoomData_Sprites_Empty, |09D81C| dw RoomData_Sprites_Empty, |09D81E| dw RoomData_Sprites_Empty, |09D854| dw RoomData_Sprites_Empty, |09D85C| dw RoomData_Sprites_Empty, |09D868| dw RoomData_Sprites_Empty, |09D87E| dw RoomData_Sprites_Empty, |09D880| dw RoomData_Sprites_Empty, |09D882| dw RoomData_Sprites_Empty, |09D884| dw RoomData_Sprites_Empty, |09D886| dw RoomData_Sprites_Empty, |09D888| dw RoomData_Sprites_Empty, |09D88A| dw RoomData_Sprites_Empty, |09D88C| dw RoomData_Sprites_Empty, |09D88E| dw RoomData_Sprites_Empty, |09D890| dw RoomData_Sprites_Empty, |09D892| dw RoomData_Sprites_Empty, |09D894| dw RoomData_Sprites_Empty, |09D896| dw RoomData_Sprites_Empty, |09D898| dw RoomData_Sprites_Empty, |09D89A| dw RoomData_Sprites_Empty, |09D89C| dw RoomData_Sprites_Empty, |09D89E| dw RoomData_Sprites_Empty, |09D8A0| dw RoomData_Sprites_Empty, |09D8A2| dw RoomData_Sprites_Empty, |09D8A4| dw RoomData_Sprites_Empty, |09D8A6| dw RoomData_Sprites_Empty, |09D8A8| dw RoomData_Sprites_Empty, |09D8AA| dw RoomData_Sprites_Empty, |09D8AC| dw RoomData_Sprites_Empty, |09D8AE| dw RoomData_Sprites_Empty, |09D8B0| dw RoomData_Sprites_Empty, |09D8B2| dw RoomData_Sprites_Empty, |09D8B4| dw RoomData_Sprites_Empty, |09D8B6| dw RoomData_Sprites_Empty, |09D8B8| dw RoomData_Sprites_Empty, |09D8BA| dw RoomData_Sprites_Empty, |09D8BC| dw RoomData_Sprites_Empty, |09D8BE| dw RoomData_Sprites_Empty, |09D8C0| dw RoomData_Sprites_Empty, |09D8C2| dw RoomData_Sprites_Empty, |09D8C4| dw RoomData_Sprites_Empty, |09D8C6| dw RoomData_Sprites_Empty, |09D8C8| dw RoomData_Sprites_Empty, |09D8CA| dw RoomData_Sprites_Empty, |09D8CC| dw RoomData_Sprites_Empty, |09D8CE| dw RoomData_Sprites_Empty, |09D8D0| dw RoomData_Sprites_Empty, |09D8D2| dw RoomData_Sprites_Empty, |09D8D4| dw RoomData_Sprites_Empty, |09D8D6| dw RoomData_Sprites_Empty, |09D8D8| dw RoomData_Sprites_Empty, |09D8DA| dw RoomData_Sprites_Empty, |09D8DC| dw RoomData_Sprites_Empty, |09D8DE| dw RoomData_Sprites_Empty, |09D8E0| dw RoomData_Sprites_Empty, |09D8E2| dw RoomData_Sprites_Empty, |09D8E4| dw RoomData_Sprites_Empty, |09D8E6| dw RoomData_Sprites_Empty, |09D8E8| dw RoomData_Sprites_Empty, |09D8EA| dw RoomData_Sprites_Empty, |09D8EC| dw RoomData_Sprites_Empty, |09D8EE| dw RoomData_Sprites_Empty, |09D8F0| dw RoomData_Sprites_Empty, |09D8F2| dw RoomData_Sprites_Empty, |09D8F4| dw RoomData_Sprites_Empty, |09D8F6| dw RoomData_Sprites_Empty, |09D8F8| dw RoomData_Sprites_Empty, |09D8FA| dw RoomData_Sprites_Empty, |09D8FC| dw RoomData_Sprites_Empty, |09D8FE| dw RoomData_Sprites_Empty, |09D900| dw RoomData_Sprites_Empty, |09D902| dw RoomData_Sprites_Empty, |09D904| dw RoomData_Sprites_Empty, |09D906| dw RoomData_Sprites_Empty, |09D908| dw RoomData_Sprites_Empty, |09D90A| dw RoomData_Sprites_Empty, |09D90C| dw RoomData_Sprites_Empty, |09D90E| dw RoomData_Sprites_Empty, |09D910| dw RoomData_Sprites_Empty, |09D912| dw RoomData_Sprites_Empty, |09D914| dw RoomData_Sprites_Empty, |09D916| dw RoomData_Sprites_Empty, |09D918| dw RoomData_Sprites_Empty, |09D91A| dw RoomData_Sprites_Empty, |09D91C| dw RoomData_Sprites_Empty, |09D91E| dw RoomData_Sprites_Empty, |09D920| dw RoomData_Sprites_Empty, |09D922| dw RoomData_Sprites_Empty, |09D924| dw RoomData_Sprites_Empty, |09D926| dw RoomData_Sprites_Empty, |09D928| dw RoomData_Sprites_Empty, |09D92A| dw RoomData_Sprites_Empty, and |09D92C| dw RoomData_Sprites_Empty.
 RoomData_Sprites_Empty:
 |09EC9D| db $00 ; Unlayered OAM
 |09EC9E| db $FF ; END
@@ -20104,6 +21112,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |068548| JSL SpriteModule_Explode.
 SpriteModule_Explode:
 |09ED9F| PHB
 |09EDA0| PHK
@@ -20199,6 +21208,8 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; Heart container spawn
+; The source line is |09EDAA| BEQ VerifyExplosionPrize.
 VerifyExplosionPrize:
 |09EE0F| LDA.b #$02
 |09EE11| STA.w $0F20,X
@@ -20324,6 +21335,9 @@ VerifyExplosionPrize:
 
 ;===================================================================================================
 
+; The source line is |09EE1B| JMP.w SpawnExplosion.
+; The source line is |09EE41| JMP.w SpawnExplosion.
+; The source line is |09EE49| JMP.w SpawnExplosion.
 SpawnExplosion:
 |09EEAD| CMP.b #$40
 |09EEAF| BCC .delay
@@ -20454,6 +21468,10 @@ SpawnExplosion:
 
 ;===================================================================================================
 
+; The source line is |06EFF2| JSL KillFellowSprites.
+; The source line is |06F064| JSL KillFellowSprites.
+; The source line is |06F0D4| JSL KillFellowSprites.
+; The source line is |1DA331| JSL KillFellowSprites.
 KillFellowSprites:
 |09EF56| LDY.b #$0F
 
@@ -20577,6 +21595,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09B14E| dw Garnish16_ThrownItemDebris.
 Garnish16_ThrownItemDebris:
 |09F0CB| JSR Garnish_PrepOAMCoord
 
@@ -20747,6 +21766,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F0E3| JSR GarnishDraw_ThrownItemDebris.
 GarnishDraw_ThrownItemDebris:
 |09F198| LDA.l $7FF90E,X
 |09F19C| CMP.b #$10
@@ -20839,6 +21859,11 @@ GarnishDraw_ThrownItemDebris:
 
 ;===================================================================================================
 
+; The source line is |0599C9| JSL KillThisSprite.
+; The source line is |059AE9| JSL KillThisSprite.
+; The source line is |059E46| JSL KillThisSprite.
+; The source line is |06E493| JSL KillThisSprite.
+; The source line is |06FF73| JSL KillThisSprite.
 KillThisSprite:
 |09F1F8| LDA.w $0CAA,X
 |09F1FB| AND.b #$40
@@ -20918,12 +21943,15 @@ KillThisSprite:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09C10E| AND.w SpriteDeathMasks,Y.
+; The source line is |09F22E| AND.l SpriteDeathMasks,X.
 SpriteDeathMasks:
 |09F24B| db $7F, $BF, $DF, $EF, $F7, $FB, $FD, $FE
 
 ;===================================================================================================
 ; FREE ROM 0x1D
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_09F253:
 |09F253| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |09F25B| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -20956,8 +21984,9 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080AB| db ^Module12_GameOver, |00808F| db >Module12_GameOver, and |008073| db <Module12_GameOver.
 Module12_GameOver:
-|09F290| LDA.b $11
+|09F290| LDA.b $11 ; SUBMODE
 |09F292| ASL A
 |09F293| TAX
 
@@ -20974,11 +22003,13 @@ Module12_GameOver:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F270| dw GameOver_AdvanceImmediately.
 GameOver_AdvanceImmediately:
 |09F2A2| INC.b $11
 
 ;===================================================================================================
 
+; The pointer table entry is |09F272| dw GameOver_InitializeAndFadeMusic.
 GameOver_InitializeAndFadeMusic:
 |09F2A4| LDA.w $0130
 |09F2A7| STA.l $7EC227
@@ -21066,6 +22097,7 @@ GameOver_InitializeAndFadeMusic:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F274| dw GameOver_DelayBeforeIris.
 GameOver_DelayBeforeIris:
 |09F33B| DEC.b $C8
 |09F33D| BNE .exit
@@ -21084,6 +22116,7 @@ GameOver_DelayBeforeIris:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F276| dw GameOver_IrisWipe.
 GameOver_IrisWipe:
 |09F350| JSL PaletteFilter_RestoreBGSubstractiveStrict
 
@@ -21182,6 +22215,7 @@ GameOver_IrisWipe:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F27A| dw GameOver_SplatAndFade.
 GameOver_SplatAndFade:
 |09F3DE| LDA.b $C8
 |09F3E0| BNE .delay
@@ -21274,6 +22308,7 @@ GameOver_SplatAndFade:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F27C| dw GameOver_LoadGAMEOVR.
 GameOver_LoadGAMEOVR:
 |09F45C| LDA.b #$0C
 |09F45E| STA.b $C8
@@ -21300,6 +22335,7 @@ GameOver_LoadGAMEOVR:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F278| dw SpinAndDie_bounce.
 SpinAndDie_bounce:
 |09F47E| JSL SpinAndDie
 
@@ -21307,6 +22343,7 @@ SpinAndDie_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F27E| dw Animate_GAMEOVER_Letters_bounce.
 Animate_GAMEOVER_Letters_bounce:
 |09F483| JSL Animate_GAMEOVER_Letters
 
@@ -21314,6 +22351,7 @@ Animate_GAMEOVER_Letters_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F280| dw GameOver_Finalize_GAMEOVR.
 GameOver_Finalize_GAMEOVR:
 |09F488| JSL Animate_GAMEOVER_Letters
 
@@ -21343,11 +22381,14 @@ GameOver_Finalize_GAMEOVR:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F508| BEQ EXIT_09F4AB.
 #EXIT_09F4AB:
 |09F4AB| RTS
 
 ;===================================================================================================
 
+; The source line is |09F566| LDA.l MaxHealthBasedSpawnHP,X.
+; The source line is |0EE6A3| LDA.l MaxHealthBasedSpawnHP,X.
 MaxHealthBasedSpawnHP:
 |09F4AC| db $18, $18, $18, $18, $18, $20, $20, $28
 |09F4B4| db $28, $30, $30, $38, $38, $38, $40, $40
@@ -21355,6 +22396,8 @@ MaxHealthBasedSpawnHP:
 
 ;===================================================================================================
 
+; or up!
+; The pointer table entry is |09F282| dw GameOver_SaveAndOrContinue.
 GameOver_SaveAndOrContinue:
 |09F4C1| JSR GameOver_AnimateChoiceFairy
 
@@ -21421,6 +22464,9 @@ GameOver_SaveAndOrContinue:
 
 ;===================================================================================================
 
+; handle keys
+; merge castle and sewers keys
+; The source line is |09F7BA| JMP.w GameOver_FadeAndRevive.
 GameOver_FadeAndRevive:
 |09F50F| LDA.b #$F1 ; SONG F1 - fade
 |09F511| STA.w $012C
@@ -21600,6 +22646,7 @@ GameOver_FadeAndRevive:
 
 ;===================================================================================================
 
+; The source line is |09F5A9| BEQ GameOver_SaveAndQuit.
 GameOver_SaveAndQuit:
 |09F601| LDA.l $7EF3C5
 |09F605| BEQ .no_progress
@@ -21686,6 +22733,7 @@ endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F4C1| JSR GameOver_AnimateChoiceFairy.
 GameOver_AnimateChoiceFairy:
 |09F677| PHB
 |09F678| PHK
@@ -21721,6 +22769,8 @@ GameOver_AnimateChoiceFairy:
 
 ;===================================================================================================
 
+; heal 7 hearts
+; The pointer table entry is |09F284| dw GameOver_InitializeRevivalFairy.
 GameOver_InitializeRevivalFairy:
 |09F6A1| JSL ConfigureRevivalAncillae
 
@@ -21736,6 +22786,7 @@ GameOver_InitializeRevivalFairy:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F286| dw RevivalFairy_bounce.
 RevivalFairy_bounce:
 |09F6B1| JSL RevivalFairy
 
@@ -21743,6 +22794,7 @@ RevivalFairy_bounce:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F288| dw GameOver_RiseALittle.
 GameOver_RiseALittle:
 |09F6B6| LDA.l $7EF372
 |09F6BA| BNE GameOver_RunFairyRefill
@@ -21793,11 +22845,14 @@ GameOver_RiseALittle:
 
 ;===================================================================================================
 
+; The source line is |09F730| BRA GameOver_AriseAdvancement.
 GameOver_AriseAdvancement:
 |09F70F| INC.b $11
 
 ;===================================================================================================
 
+; The source line is |09F6BA| BNE GameOver_RunFairyRefill.
+; The source line is |09F71D| BNE GameOver_RunFairyRefill.
 GameOver_RunFairyRefill:
 |09F711| JSL RevivalFairy
 |09F715| JSL HandleItemRefills
@@ -21806,6 +22861,7 @@ GameOver_RunFairyRefill:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F28A| dw GameOver_Restore0D.
 GameOver_Restore0D:
 |09F71A| LDA.w $020A
 |09F71D| BNE GameOver_RunFairyRefill
@@ -21822,6 +22878,7 @@ GameOver_Restore0D:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F28C| dw GameOver_Restore0E.
 GameOver_Restore0E:
 |09F732| JSL SwapSpriteSheet1
 
@@ -21834,6 +22891,7 @@ GameOver_Restore0E:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F28E| dw GameOver_ResituateLink.
 GameOver_ResituateLink:
 |09F73F| JSL PaletteFilter_RestoreBGAdditiveStrict
 
@@ -21883,6 +22941,8 @@ GameOver_ResituateLink:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09F759| BNE EXIT_09F797.
+; The source line is |09F7B0| BNE EXIT_09F797.
 #EXIT_09F797:
 |09F797| RTS
 
@@ -21891,15 +22951,16 @@ GameOver_ResituateLink:
 pool Module17_SaveAndQuit
 
 .submodules
-|09F798| dw Module17_00
-|09F79A| dw Module17_01
+|09F798| dw Module17_00_AdvanceToFade
+|09F79A| dw Module17_01_FadeOut
 
 endpool
 
 ;---------------------------------------------------------------------------------------------------
 
+; The load table entries are |0080B0| db ^Module17_SaveAndQuit, |008094| db >Module17_SaveAndQuit, and |008078| db <Module17_SaveAndQuit.
 Module17_SaveAndQuit:
-|09F79C| LDA.b $11
+|09F79C| LDA.b $11 ; SUBMODE
 |09F79E| ASL A
 |09F79F| TAX
 
@@ -21915,13 +22976,16 @@ Module17_SaveAndQuit:
 ; This submodule is probably super short so that the submode is nonzero
 ; but really, they could have just written it every frame
 ; and skipped the submodulization
-Module17_00:
-|09F7AC| INC.b $11
+; The pointer table entry is |09F798| dw Module17_00_AdvanceToFade.
+Module17_00_AdvanceToFade:
+|09F7AC| INC.b $11 ; SUBMODE
 
 ;===================================================================================================
 
-Module17_01:
-|09F7AE| DEC.b $13 ; darken the screen every frame
+; INIDISPQ; darken the screen every frame
+; The pointer table entry is |09F79A| dw Module17_01_FadeOut.
+Module17_01_FadeOut:
+|09F7AE| DEC.b $13 ; INIDISPQ; darken the screen every frame
 |09F7B0| BNE EXIT_09F797
 
 |09F7B2| LDA.b #$0F
@@ -21935,6 +22999,7 @@ Module17_01:
 ;===================================================================================================
 ; FREE ROM: 0x21
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_09F7BD:
 |09F7BD| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
 |09F7C5| db $FF, $FF, $FF, $FF, $FF, $FF, $FF, $FF
@@ -21948,6 +23013,9 @@ NULL_09F7BD:
 ;
 ; This beautiful code is the work of one Yasunari Nishida.
 ;===================================================================================================
+; The source line is |0297E5| JSL Polyhedral_InitializeThread.
+; The source line is |09F807| MVN ^Polyhedral_InitializeThread, $00.
+; The source line is |0CC335| JSL Polyhedral_InitializeThread.
 Polyhedral_InitializeThread:
 |09F7DE| PHP
 |09F7DF| PHB
@@ -21996,6 +23064,7 @@ Polyhedral_InitializeThread:
 
 ;===================================================================================================
 
+; The pointer table entry is |09F81A| dl Polyhedral_RunThread.
 Polyhedral_RunThread:
 
 .wait
@@ -22020,6 +23089,7 @@ Polyhedral_RunThread:
 
 ;===================================================================================================
 
+; The source line is |09F829| JSR Polyhedral_SetShapePointer.
 Polyhedral_SetShapePointer:
 |09F83D| REP #$30
 
@@ -22047,6 +23117,7 @@ Polyhedral_SetShapePointer:
 
 ;===================================================================================================
 
+; The source line is |09F82C| JSR Polyhedral_SetRotationMatrix.
 Polyhedral_SetRotationMatrix:
 |09F864| SEP #$30
 
@@ -22166,6 +23237,7 @@ Polyhedral_SetRotationMatrix:
 
 ;===================================================================================================
 
+; The source line is |09F82F| JSR Polyhedral_OperateRotation.
 Polyhedral_OperateRotation:
 |09F8FB| SEP #$30
 
@@ -22219,6 +23291,7 @@ Polyhedral_OperateRotation:
 
 ;===================================================================================================
 
+; The source line is |09F917| JSR Polyhedral_RotatePoint.
 Polyhedral_RotatePoint:
 |09F931| LDY.b $001F56
 
@@ -22343,6 +23416,7 @@ Polyhedral_RotatePoint:
 
 ;===================================================================================================
 
+; The source line is |09F91A| JSR Polyhedral_ProjectPoint.
 Polyhedral_ProjectPoint:
 |09F9D6| LDA.b $001F48
 |09F9D8| BPL .positive_a
@@ -22458,6 +23532,7 @@ Polyhedral_ProjectPoint:
 
 ;===================================================================================================
 
+; The source line is |09F832| JSR Polyhedral_DrawPolyhedron.
 Polyhedral_DrawPolyhedron:
 |09FA4F| SEP #$30
 
@@ -22581,6 +23656,7 @@ Polyhedral_DrawPolyhedron:
 
 ;===================================================================================================
 
+; The source line is |09FA8A| JSR Polyhedral_SetForegroundColor.
 Polyhedral_SetForegroundColor:
 |09FACA| LDA.b $001F01
 |09FACC| BNE Polyhedral_SetFGShadeColor
@@ -22593,6 +23669,7 @@ Polyhedral_SetForegroundColor:
 
 ;===================================================================================================
 
+; The source line is |09FAC0| JSR Polyhedral_SetBackgroundColor.
 Polyhedral_SetBackgroundColor:
 |09FAD7| LDA.b $001F01
 |09FAD9| BNE Polyhedral_SetBGShadeColor
@@ -22610,6 +23687,7 @@ Polyhedral_SetBackgroundColor:
 
 ;===================================================================================================
 
+; The source line is |09FAD9| BNE Polyhedral_SetBGShadeColor.
 Polyhedral_SetBGShadeColor:
 |09FAE8| REP #$20
 
@@ -22621,6 +23699,7 @@ Polyhedral_SetBGShadeColor:
 
 ;===================================================================================================
 
+; The source line is |09FACC| BNE Polyhedral_SetFGShadeColor.
 Polyhedral_SetFGShadeColor:
 |09FAF2| REP #$20
 
@@ -22628,6 +23707,7 @@ Polyhedral_SetFGShadeColor:
 
 ;===================================================================================================
 
+; The source line is |09FAF0| BRA Polyhedral_SetShadeColor.
 Polyhedral_SetShadeColor:
 |09FAF6| PHA
 
@@ -22677,6 +23757,7 @@ Polyhedral_SetShadeColor:
 
 ;===================================================================================================
 
+; The source line is |09FA83| JSR Polyhedral_CalculateCrossProduct.
 Polyhedral_CalculateCrossProduct:
 |09FB24| SEP #$05
 
@@ -22738,6 +23819,8 @@ Polyhedral_CalculateCrossProduct:
 
 ;===================================================================================================
 
+; The source line is |09F868| LDA.w Polyhedral_SineTable,Y.
+; The source line is |09F884| LDA.w Polyhedral_SineTable,Y.
 Polyhedral_SineTable:
 |09FB6D| db $00, $02, $03, $05, $06, $08, $09, $0B
 |09FB75| db $0C, $0E, $10, $11, $13, $14, $16, $17
@@ -22750,6 +23833,8 @@ Polyhedral_SineTable:
 
 ;===================================================================================================
 
+; The source line is |09F875| LDA.w Polyhedral_CosineTable,Y.
+; The source line is |09F891| LDA.w Polyhedral_CosineTable,Y.
 Polyhedral_CosineTable:
 |09FBAD| db $40, $40, $40, $40, $40, $40, $3F, $3F
 |09FBB5| db $3F, $3E, $3E, $3E, $3D, $3D, $3C, $3C
@@ -22787,11 +23872,15 @@ Polyhedral_CosineTable:
 ;===================================================================================================
 ; FREE ROM: 0x01
 ;===================================================================================================
+; No label references these $FF bytes.
 NULL_09FCAD:
 |09FCAD| db $FF
 
 ;===================================================================================================
 
+; The source line is |09FAD2| JSL Polyhedral_SetColorMask.
+; The source line is |09FAE3| JSL Polyhedral_SetColorMask.
+; The source line is |09FB1F| JSL Polyhedral_SetColorMask.
 Polyhedral_SetColorMask:
 |09FCAE| PHP
 
@@ -22835,6 +23924,7 @@ Polyhedral_SetColorMask:
 
 ;===================================================================================================
 
+; The source line is |09F825| JSL Polyhedral_EmptyBitMapBuffer.
 Polyhedral_EmptyBitMapBuffer:
 |09FD04| PHP
 |09FD05| PHB
@@ -22857,6 +23947,8 @@ Polyhedral_EmptyBitMapBuffer:
 
 ;===================================================================================================
 
+; The source line is |09FA8D| JSL Polyhedral_DrawFace.
+; The source line is |09FAC3| JSL Polyhedral_DrawFace.
 Polyhedral_DrawFace:
 |09FD1E| PHP
 |09FD1F| PHB
@@ -22931,6 +24023,9 @@ Polyhedral_DrawFace:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09FD6A| BCS EXIT_09FD71.
+; The source line is |09FD9E| BCS EXIT_09FD71.
+; The source line is |09FDB2| BCS EXIT_09FD71.
 #EXIT_09FD71:
 |09FD71| PLB
 |09FD72| PLP
@@ -22939,6 +24034,7 @@ Polyhedral_DrawFace:
 
 ;===================================================================================================
 
+; The source line is |09FD6F| BCC Polyhedral_PaintBucket.
 Polyhedral_PaintBucket:
 
 .next
@@ -23023,6 +24119,7 @@ Polyhedral_PaintBucket:
 
 ;===================================================================================================
 
+; No label references this entry. It restores the data bank and processor status, then returns long.
 UNREACHABLE_09FDCC:
 |09FDCC| PLB
 |09FDCD| PLP
@@ -23031,6 +24128,7 @@ UNREACHABLE_09FDCC:
 
 ;===================================================================================================
 
+; The source line is |09FD74| JSR Polyhedral_FillLine.
 Polyhedral_FillLine:
 |09FDCF| LDA.b $001FE6
 |09FDD1| AND.b #$07
@@ -23084,6 +24182,7 @@ Polyhedral_FillLine:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The source line is |09FE1E| BCC EXIT_09FE1B.
 EXIT_09FE1B:
 |09FE1B| SEP #$30
 
@@ -23091,6 +24190,7 @@ EXIT_09FE1B:
 
 ;===================================================================================================
 
+; The source line is |09FDE8| BNE Polyhedral_FillBigLine.
 Polyhedral_FillBigLine:
 |09FE1E| BCC EXIT_09FE1B
 
@@ -23180,6 +24280,10 @@ Polyhedral_FillBigLine:
 
 ;===================================================================================================
 
+; The source line is |09FDEC| LDA.l Polyhedral_LineFillMask.right,X.
+; The source line is |09FDF1| AND.l Polyhedral_LineFillMask.left,X.
+; The source line is |09FE29| LDA.l Polyhedral_LineFillMask.right,X.
+; The source line is |09FE71| LDA.l Polyhedral_LineFillMask.left,X.
 Polyhedral_LineFillMask:
 
 .left
@@ -23204,6 +24308,8 @@ Polyhedral_LineFillMask:
 
 ;===================================================================================================
 
+; The source line is |09FD67| JSR Polyhedral_SetLeft.
+; The source line is |09FD9B| JSR Polyhedral_SetLeft.
 Polyhedral_SetLeft:
 
 .restart
@@ -23307,6 +24413,8 @@ Polyhedral_SetLeft:
 
 ;===================================================================================================
 
+; The source line is |09FD6C| JSR Polyhedral_SetRight.
+; The source line is |09FDAF| JSR Polyhedral_SetRight.
 Polyhedral_SetRight:
 .restart
 |09FF1E| DEC.b $001FE0
@@ -23413,6 +24521,8 @@ Polyhedral_SetRight:
 
 ;===================================================================================================
 
+; The source line is |09F856| ADC.w #PolyhedralPropertyTable.
+; The source line is |09F860| MVN ^PolyhedralPropertyTable, ^PolyhedralPropertyTable.
 PolyhedralPropertyTable:
 
 .crystal
@@ -23429,6 +24539,7 @@ PolyhedralPropertyTable:
 
 ;===================================================================================================
 
+; The pointer table entry is |09FF8E| dw CrystalVertices.
 CrystalVertices:
 |09FF98| db   0,  65,   0
 |09FF9B| db   0, -65,   0
@@ -23439,6 +24550,7 @@ CrystalVertices:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09FF90| dw CrystalFaces.
 CrystalFaces:
 |09FFAA| db   3,   0,   5,   2,   4
 |09FFAF| db   3,   0,   2,   3,   1
@@ -23452,6 +24564,7 @@ CrystalFaces:
 
 ;===================================================================================================
 
+; The pointer table entry is |09FF94| dw TriforceVertices.
 TriforceVertices:
 |09FFD2| db   0,  40,  10
 |09FFD5| db  40, -40,  10
@@ -23462,6 +24575,7 @@ TriforceVertices:
 
 ;---------------------------------------------------------------------------------------------------
 
+; The pointer table entry is |09FF96| dw TriforceFaces.
 TriforceFaces:
 |09FFE4| db   3,   0,   1,   2,   7
 |09FFE9| db   3,   3,   4,   5,   6
