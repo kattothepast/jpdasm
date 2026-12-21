@@ -52,4 +52,4 @@ Details live in `.claude/skills/alttp-jp-asm/reference/`.
 
 - `../alttpr-baserom` — Futaba randomizer baserom; FastROM `$80`–`$9F` hooks map to SlowROM `$00`–`$1F` here (e.g. `$808056` → `$008056`).
 - `../alttpr-python` — Python randomizer / seed generator.
-- `../bizhawk-mcp/mcp` — BizHawk MCP server for emulator verification.
+- `../MesenCE/mcp` — MesenCE MCP server for emulator verification.
